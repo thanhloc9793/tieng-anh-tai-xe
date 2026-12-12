@@ -1,0 +1,97 @@
+[
+  {
+    "stage": 1,
+    "name_vi": "Tai và âm",
+    "hours": [0, 200],
+    "daily_minutes": {
+      "listen": 70,
+      "sounds": 25,
+      "read": 0,
+      "write": 0,
+      "review": 15,
+      "speak": 10
+    },
+    "exit_criteria_vi": [
+      "phân biệt đúng từ 90% cặp tối thiểu",
+      "theo kịp ý chính của video mức dễ nhất"
+    ],
+    "detail": "full",
+    "summary_vi": "Nghe: kênh nghe hiểu cho người học ở mức dễ nhất (người nói chậm, vẽ hoặc chỉ vào hình), bài hát và vần điệu thiếu nhi. Âm: 44 âm của giọng Mỹ, học theo nhóm. Luyện phân biệt cặp tối thiểu bằng cách nghe rồi chọn (ship/sheep, thin/tin). Mỗi âm có hình khẩu hình và video. Chưa có chữ tiếng Anh. Âm được giới thiệu bằng âm thanh và hình miệng, không bằng ký hiệu IPA. Nói: chỉ nhại lại âm và từ, như trẻ bập bẹ. Không ép tự tạo câu (giai đoạn im lặng)."
+  },
+  {
+    "stage": 2,
+    "name_vi": "Từ và cụm đầu tiên",
+    "hours": [200, 500],
+    "daily_minutes": {
+      "listen": 70,
+      "sounds": 15,
+      "read": 0,
+      "write": 0,
+      "review": 15,
+      "speak": 20
+    },
+    "exit_criteria_vi": [
+      "hiểu ý chính một tập phim thiếu nhi giọng Mỹ chưa xem không phụ đề",
+      "đáp lại được câu hỏi đơn giản bằng cụm"
+    ],
+    "detail": "full",
+    "summary_vi": "Nghe: kênh cho người học giảm dần, phim thiếu nhi tăng dần (Peppa Pig, Bluey, Sesame Street, Super Simple Songs). Học khoảng 1.000 từ và cụm tần suất cao, dạng cả khối (\"I don't know\", \"Can I have...\"). Nói: đáp lại bằng một đến ba từ hoặc một cụm có sẵn."
+  },
+  {
+    "stage": 3,
+    "name_vi": "Câu và ghép âm với chữ",
+    "hours": [500, 1000],
+    "daily_minutes": {
+      "listen": 50,
+      "sounds": 10,
+      "read": 20,
+      "write": 5,
+      "review": 15,
+      "speak": 20
+    },
+    "exit_criteria_vi": [
+      "đọc to đúng từ một âm tiết theo quy tắc đã học",
+      "kể lại tập phim bằng câu ngắn"
+    ],
+    "detail": "full",
+    "summary_vi": "Bắt đầu thấy chữ. Dạy ghép âm với chữ theo trình tự Letters and Sounds Phase 2–4, chỉnh cho giọng Mỹ. Đọc sách decodable (chỉ dùng các quy tắc âm–chữ đã học). Nói câu ba đến sáu từ, kể lại một tập phim ngắn."
+  },
+  {
+    "stage": 4,
+    "name_vi": "Đọc phân cấp, ngữ pháp tự thấy",
+    "hours": [1000, 1700],
+    "daily_minutes": {
+      "listen": 45,
+      "sounds": 0,
+      "read": 35,
+      "write": 10,
+      "review": 10,
+      "speak": 20
+    },
+    "exit_criteria_vi": [
+      "đọc được sách ở mức cao nhất của Key Stage 1",
+      "nói liên tục một đến hai phút"
+    ],
+    "detail": "full",
+    "summary_vi": "Phase 5–6 (các cách viết khác nhau của cùng một âm, quy tắc chính tả). Đọc sách phân cấp theo hệ book band. Ngữ pháp: chỉ chỉ ra quy luật cho các mẫu người học đã nghe quen, không học trước. Nói liên tục một đến hai phút về một chủ đề."
+  },
+  {
+    "stage": 5,
+    "name_vi": "Đọc rộng, viết, nghe tự nhiên",
+    "hours": [1700, 2500],
+    "daily_minutes": {
+      "listen": 40,
+      "sounds": 0,
+      "read": 40,
+      "write": 20,
+      "review": 0,
+      "speak": 20
+    },
+    "exit_criteria_vi": [
+      "xem phim người lớn hiểu phần lớn",
+      "viết được đoạn văn mạch lạc"
+    ],
+    "detail": "full",
+    "summary_vi": "Truyện dài cho thiếu nhi lớn, podcast, phim cho người lớn. Viết nhật ký, viết đoạn văn. Trò chuyện với người bản xứ."
+  }
+]

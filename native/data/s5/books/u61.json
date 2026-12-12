@@ -1,0 +1,690 @@
+{
+ "unit": 61,
+ "title": "Where the Rain Goes",
+ "kind": "News features",
+ "names": [
+  "Reedbank",
+  "Lan",
+  "Minh",
+  "Hoa",
+  "Mai"
+ ],
+ "keys": [
+  "Rain at the market",
+  "Water runs downhill",
+  "Drivers lose time",
+  "Minh takes another road",
+  "Workers clear drains",
+  "Shops move trash bags",
+  "Garden catches rain",
+  "Heavy rain still floods"
+ ],
+ "journal": [
+  "Why does water gather at Lan's corner? What does she do when it reaches her shop?",
+  "Write about a time heavy rain changed your route while you were driving for work. What did you do?",
+  "What did Hoa's crew find in the drain? How did the shop owners help?",
+  "Think of a place you often drive past where people have trouble walking in the rain. Describe one change that would help."
+ ],
+ "opinion": [
+  "Do you think the city should fix flooded market streets first? Why?",
+  "Do you think customers should pay more for a delivery during heavy rain? Why?",
+  "Do you think market shops should help keep the drains clear? Why?",
+  "Do you think a rain garden would help near a school in your city? Why?"
+ ],
+ "summary_prompt": "Summarize how rain changes daily life in Reedbank and what people do to deal with it.",
+ "model_summary": "When rain falls hard in Reedbank, water runs off roofs and roads. It gathers at a low corner by the market, where Lan has to lift her rice sacks off the floor. On the same wet afternoon, a delivery driver named Minh takes another road because he cannot see the edge of the street under the water. The longer trip costs him time. At the market, Hoa and her crew pull leaves and a torn bag out of the drains. Shop owners agree to put their trash bags in a better place. Near a school, Mai shows city workers where families walk into the road to get around a big pool. Workers make a shallow garden that catches some rain before it reaches the path. After a few more storms, the path is easier to use, and the market corner clears faster after some showers. It still floods in heavy rain, so Lan starts keeping notes on how long the water stays.",
+ "chapters": [
+  {
+   "id": "s5-u61-c1",
+   "n": 1,
+   "title": "The Corner That Fills First",
+   "pages": [
+    {
+     "text": "Rain was already running over the tops of shoppers’ shoes at the Reedbank market when Lan saw water come in under her door. She sold rice in a narrow shop with just enough room for two people to stand side by side. On busy days she left the door open so people could call in their orders from the street. Now she had to leave it open because a sack of rice was in the way.\nShe put both arms around the sack at her feet and lifted it onto a low wooden table. Then she called to her neighbor. “Can you get the one by the door?”\n“Where do you want it?” he asked.\n“Up here. I’ll make room.”\nLan pushed her money box to the back of the table. Outside, a man held his shopping bag high against his chest as he crossed the street. A woman buying eggs had been in a hurry to get home. Now she stood under the roof of the egg shop, watching the water pass.\nAcross the street, a woman was still selling hot food from a deep pot. Her shop was only six doors up from Lan’s, but her customers could stand in front of it without getting their feet wet. One man finished his lunch there and then stood with his bowl in his hand. He had left his bike near Lan’s door. He could see its seat, but the bottom of one wheel was under water."
+    },
+    {
+     "text": "The corner had filled so quickly that some shoppers had left their bikes there. Lan knew the first sign by now. Water reached the bottom of the white step outside the egg shop and stayed there. Then, if the rain kept coming, it spread across the street toward her door.\n“You can watch it happen while you’re counting change,” she said later.\nLan and her neighbor got the last sack up before the water reached it. There was room for one more on the table, if they moved the money box again. Lan had three more sacks on the floor at the back of the shop.\nBy the time Hoa, a city worker, came to the market that afternoon, the rain had stopped. The shop next door was open again. A shopper had set a bag of green beans on the step while she changed out of her wet shoes.\nLan was pushing water out of her shop with a broom. She had already checked the sacks at the back. All three were dry. Hoa waited for her to finish a long push from the back wall to the door."
+    },
+    {
+     "text": "“How far did it come in?” Hoa asked.\nLan pointed to the leg of a chair. There was a dark line just above the floor. Then she pointed across the road, where the woman with the soup pot was putting away bowls.\n“How does she stay so dry up there?” Lan asked. “It’s the same rain.”\n“Come and stand by her door for a minute,” Hoa said.\nLan set the broom against the wall. She asked her neighbor to watch the shop, then followed Hoa up the street.\nFrom the soup shop, the street looked almost flat. Hoa asked Lan to look at the bottom of the shop doors. At this end of the block, most people could walk straight into a shop. Farther down, there were steps. The doors were still about as high as the ones by the soup shop, but the street was lower.\n“I carry rice up here every week,” Lan said. “I never feel like I’m walking up a hill.”\n“It’s a small slope,” Hoa said. “Take a look down by your feet.”"
+    },
+    {
+     "text": "A thin line of water was still running along the curb, the raised edge between the road and the place where people walk. Hoa and Lan followed it past the fruit shop. It carried a small brown leaf with it. When the leaf stopped against a stone, the water went around both and kept going.\nAt the next shop, Lan stepped off the curb to see where the water went. From there, she could see another thin line of water on the far side of the road. It was going the same way.\nAt the fruit shop, the owner was moving his boxes back outside. While he worked, water was still falling from the edge of the roof. It hit the ground beside his empty chair, crossed the narrow space in front of the shop, and dropped into the road.\n“See that?” Hoa asked. “That roof is still sending water down.”\nFrom the next roof, water came down through a pipe fixed to the side of the building. The pipe ended just above the ground. There was a small puddle under it, and water ran out of the puddle toward the curb."
+    },
+    {
+     "text": "Some of the water on the road had fallen there as rain. More had come from the roofs, and some had crossed the hard ground outside the shops. A little bare ground by the fruit shop had gone dark. Some water had gone into the earth there. On the road, most of it kept moving.\nLan looked back up the block. From where she stood, she could see the roofs of five shops. She had been thinking about how much rain had fallen right outside her own door.\nAt the corner, they stopped beside a metal cover with long holes in it. Lan walked past it every time she went to buy eggs. When the street was dry, she sometimes heard water under it. Today she could see water running in through the holes.\n“This cover is called a grate,” Hoa said. “The drain is down below.”\nHoa bent down and pointed through one of the holes. Just under the grate was a space where water fell from the street. A pipe carried water out of that space and away under the road."
+    },
+    {
+     "text": "The water they had followed from the soup shop reached the grate as they stood there. From the side street, a second line of water came in under a parked bike. Both went through the holes.\nLan looked across the road and saw a wet mark on the wall by her door. It was higher than the water in the street now.\n“So it comes from both streets,” she said.\n“Right here,” Hoa said. “And your door is a few steps away.”\n“Then what happens when all that water gets here at once?” Lan asked.\nHoa pointed down at the grate again. There was only a little water going in now. During heavy rain, she said, water could come down both streets faster than the pipe below could carry it away.\nWater rose in the space under the grate when the pipe was full. Once that space filled too, the extra water stayed on the road. Hoa moved her hand out from the curb to show how the water spread. It covered the low part of the corner first. As more came in, it spread farther, until it reached the white step at the egg shop and the door of Lan’s rice shop."
+    },
+    {
+     "text": "“Even if all those holes are open?” Lan asked.\n“Yes,” Hoa said. “The pipe can carry only so much at a time.”\nHoa put the toe of her shoe on a dry part of the road near the grate. Earlier that day, she would have had to put her foot down through several inches of water to touch that same spot.\nThe two women stayed at the corner a little longer. Every now and then, a drop still fell from the roof of the egg shop. The long lines of water they had seen coming down the street were getting thinner. The pipe could carry away the water that was still coming, as well as some of the water that had already gathered at the corner. Slowly, the edge of the water drew back from the white step.\nA man came out of the soup shop and walked down to his bike. The road was clear enough for him to get to it. He lifted a bag off the back, took out a cloth, and wiped the seat. Then he walked the bike along the curb until he found a dry place to get on."
+    },
+    {
+     "text": "At Lan’s shop, her neighbor had sold two bags of rice while she was gone. He had written down both sales on the back of an old piece of paper.\n“Did you find out where it comes from?” he asked.\n“Walk up to the soup shop with me later,” Lan said. “I can show you.”\nBefore Hoa left, Lan asked if the corner would fill again the next time it rained.\n“It depends on how fast the rain comes down,” Hoa said. “If it comes down slowly, the pipe has more time to carry the water away.”\nLan thought of a morning the week before when it had rained through breakfast and well past lunch. She had sold rice all morning with the door open. People had come in with wet backs and wet bags, and she had swept a little water off the floor where they stood. The water outside had stayed by the curb. That morning, she had never once had to move a sack.\nShe went inside and set the money box where she could reach it from the door. A customer came in for enough rice to last the week. Lan opened one of the sacks on the table and filled a bag for him. While he counted his money, she looked out. The white step at the egg shop was dry again. She left the sacks on the table."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sack",
+     "def": "a large, strong bag"
+    },
+    {
+     "word": "slope",
+     "def": "ground that goes up or down"
+    },
+    {
+     "word": "curb",
+     "def": "the raised edge of a road"
+    },
+    {
+     "word": "pipe",
+     "def": "a long, round thing that water can run through"
+    },
+    {
+     "word": "puddle",
+     "def": "a small pool of water on the ground"
+    },
+    {
+     "word": "grate",
+     "def": "a metal cover with holes that water can run through"
+    },
+    {
+     "word": "drain",
+     "def": "a place where water goes in so it can be carried away"
+    }
+   ],
+   "read_aloud": "Hoa and Lan followed it past the fruit shop. It carried a small brown leaf with it. When the leaf stopped against a stone, the water went around both and kept going.\nAt the next shop, Lan stepped off the curb to see where the water went. From there, she could see another thin line of water on the far side of the road.",
+   "questions": [
+    {
+     "q": "Where does Lan put the first sack of rice?",
+     "choices": [
+      "On a chair",
+      "By the door",
+      "On a table",
+      "On the white step"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is the street by the soup shop drier?",
+     "choices": [
+      "It is higher up.",
+      "It has fewer shops.",
+      "It has a wider step.",
+      "It is closed to bikes."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does water go after it falls from the fruit shop roof?",
+     "choices": [
+      "Into a fruit box",
+      "Into the shop",
+      "Onto a chair",
+      "Into the road"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happens when water comes in faster than the pipe can carry it away?",
+     "choices": [
+      "The white step gets dry.",
+      "Water spreads on the road.",
+      "Water runs back up the street.",
+      "The grate comes off."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Lan do with the sacks at the end?",
+     "choices": [
+      "She leaves them on the table.",
+      "She puts them by the door.",
+      "She takes them next door.",
+      "She moves them to the floor."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Wet shoes at market",
+    "Rice sacks lifted",
+    "Higher soup shop",
+    "Water from roofs",
+    "Two streets meet",
+    "Pipe fills up"
+   ],
+   "dictation": [
+    "Lan pushed her money box to the back of the table.",
+    "It carried a small brown leaf with it.",
+    "The white step at the egg shop was dry again."
+   ]
+  },
+  {
+   "id": "s5-u61-c2",
+   "n": 2,
+   "title": "One More Stop Before Home",
+   "pages": [
+    {
+     "text": "By four on Friday afternoon, Minh had three stops left and a wet line across the front of his shirt. Every time he opened the window of his little white car, rain came in.\nAt his first stop, a man was waiting under the open door of a garage. Minh took a small box from the seat beside him. He held it under his shirt for the few steps from the car to the door.\n“You can put it right here,” the man said. “Did the box get wet?”\n“Just me,” Minh said.\nThe man opened the box and took out a part for a car. He had been waiting for it since lunch. Now he could finish the job before the owner came back.\nMinh made a mark on the paper beside his seat. One stop down. He had two more before he could go home. On a dry afternoon in Reedbank, he would have been home by five.\nThe second stop was at a small office. Minh had a bag of papers for a woman who worked on the third floor. There was nowhere to leave his car near the door, so he parked halfway down the street and walked back."
+    },
+    {
+     "text": "The woman was already on her way down. They met just inside the glass doors.\n“I saw you go past,” she said. “I thought I'd save you the stairs.”\n“You just gave me two minutes,” Minh said.\n“Then go before I take them back.”\nHe laughed and went out into the rain. The walk back to the car took longer than the walk to the office. Water was running down the street, and at the corner he had to go almost to the middle to find a place he could step across.\nHe still had one delivery left. He stopped at a kitchen near the office, picked up a hot dinner, and set the bag on the floor beside him, where it would stay flat.\nThe dinner was for a woman who lived across town. Minh knew two ways to her building. The short route took him behind the market, down a little hill, and across a bridge. The long way went past the bus station and over a second bridge. He took the short way most days.\nAt the top of the hill, he could see the lights of a shop at the bottom. He could also see those same lights in the water. He slowed down. A few car lengths ahead of him, the whole street was flooded."
+    },
+    {
+     "text": "He knew there was a curb on his right and a drain near the corner. From his seat, he could see neither one. He could see where the water began, but he couldn't see the edge of the road.\nMinh stopped before he reached the water. He waited for a car behind him to pass, then turned into a side street. He found a dry place to pull over and called the woman who was waiting for dinner.\n“I'm still on this side of the bridge,” Minh told her. “The street behind the market is under water. I can't see where the road ends.”\n“Take the long way,” she said. “I'll put the rice on when you get close.”\n“You haven't made it yet?”\n“I was waiting to hear from you. I've got time.”\nMinh looked at the clock. He had told her he would be there by five. It was ten to five now, and the bus station was in the other direction.\nHe told her he would call again from the second bridge. Then he put his phone down, checked for cars, and pulled back onto the road."
+    },
+    {
+     "text": "The detour took him past the office again. The woman who had come down to meet him was leaving. She stood under the roof by the glass doors, looking up at the rain. She had saved him two minutes, and now, half an hour later, he was right back where they'd met.\nNear the bus station, the cars ahead of Minh moved a little and then stopped. From his seat he could see people sharing the small roof over a bus stop. A man holding a bag of fruit made room for a woman in work shoes. Water ran off the roof between them and the road.\nMinh could have walked to the bridge faster than he drove. Once he got there, though, the line of cars opened up. The road across the bridge was clear enough that he could see the white lines all the way to the other side.\nHe called from a place where he could pull over just past the bridge.\n“Rice is on,” the woman said when she heard his voice. “Can you come to the back door? There's a dry step there.”"
+    },
+    {
+     "text": "The back door was new to him. She told him to turn just after a red wall. He found it on the first try. She was waiting on the step in her house shoes.\nMinh lifted the dinner bag from the floor and carried it to the dry step. The woman put a hand under the bag as he gave it to her.\n“Still warm,” she said.\n“Was the rice ready?”\n“Just now. You and the rice got here at the same time.”\nIt was ten past five. From the kitchen where he picked up the dinner to this door, the trip usually took him ten minutes. On Friday it had taken thirty. He wrote down the time and put a small mark beside it for rain.\nMinh started keeping those notes after a wet week the year before. Some nights he got home late and could remember only the last street that had held him up. By the next morning, even that street was hard to place.\nNow he writes down where he turned back, how long a trip took, and how long it takes on a good day. He keeps the paper in the car so he can write while he still remembers."
+    },
+    {
+     "text": "At home that night, Minh set his notes on the kitchen table. He went down the page with his finger. On Monday, he had lost about fifteen minutes waiting for water to go down near a shop door. Tuesday had been dry. On Wednesday, he had spent twenty extra minutes going around a low road. On Thursday, a line of cars at a wet corner had cost him another twenty-five.\nThen there was Friday. He added the twenty minutes from his last stop. The total was eighty minutes, or an hour and twenty minutes.\n“That's about how long it takes me to make dinner and eat it,” he said.\nHis numbers were an estimate. A line of cars could cost him time on a dry day, too. But on each of those four days, he could point to a place where water had made him wait or turn back. On one day the trouble was at his customer's door. On another it was halfway across town.\nOn Saturday morning, another driver, Binh, was waiting outside the same kitchen where Minh had picked up the dinner. Binh gets paid for each trip he finishes. On most afternoons he tries to fit one more trip in before his shift ends at six."
+    },
+    {
+     "text": "“If I'm back here by twenty to six, I can take another bag,” he said. “If I get here at ten to, the bags are gone.”\nOn Thursday, he said, he had taken a longer road around a flooded corner. When he got back to the kitchen, he saw the last bag go out with another driver. That trip would have paid him six dollars.\n“Six dollars doesn't sound like much until you're putting gas in the car,” he said. “I still have to buy enough to get back here tomorrow.”\nThe kitchen pays him the same amount for a trip that takes ten minutes as it does for one that takes thirty. The extra time comes out of the part of the day when he could take another bag.\nThe people at the kitchen hear about the rain from both sides of the door. Drivers come in with wet sleeves and tell them which streets are hard to get through. Customers call to ask when they should set the table. On Friday, the woman handing out the bags had heard that the road by the market was open when a driver came through at four. By the time Minh got there, water covered it."
+    },
+    {
+     "text": "A few blocks away, people were still coming to buy food at the market. Some stepped off the high part of the walk to get around one another, then stepped back up when a car came by. From the door of the rice shop, Lan could see cars go down the hill and come back a minute later.\n“You can tell who knows the street,” she said. “Some people stop up here and look first.”\nFor the people waiting in houses across town, all of that could look like a late dinner. Minh's call gave one woman time to decide when to put her rice on.\nBy Saturday afternoon, the rain had stopped. Minh drove down the hill behind the market on his way to pick up a bag. He could see the curb again. A dark line on a shop door showed where the water had reached the day before. A man stood on the step with a brush, pushing wet leaves into a small pile.\nAt the corner, Minh turned toward the bridge. In a few seconds he was past the spot where he'd had to turn back on Friday. The bus station was four streets behind him now. On Friday, he had gone all the way there before he could start getting closer to the woman's house again.\nHe pulled up outside the kitchen a little early and looked at the clock. The bag for his next stop was still being filled. He had time to stand in the doorway and finish a cup of tea while it was hot. When the woman inside called his name, he set the cup down and took the bag."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "garage",
+     "def": "A place where people keep or fix cars."
+    },
+    {
+     "word": "delivery",
+     "def": "A trip to bring food or another thing to someone."
+    },
+    {
+     "word": "route",
+     "def": "The way you go from one place to another."
+    },
+    {
+     "word": "flooded",
+     "def": "Covered with water where there is usually no water."
+    },
+    {
+     "word": "detour",
+     "def": "A different way you take when you can't use your usual road."
+    },
+    {
+     "word": "estimate",
+     "def": "A number you think is close to the real number."
+    },
+    {
+     "word": "shift",
+     "def": "The part of the day when someone is at work."
+    },
+    {
+     "word": "sleeves",
+     "def": "The parts of a shirt or coat that cover your arms."
+    }
+   ],
+   "read_aloud": "He told her he would call again from the second bridge. Then he put his phone down, checked for cars, and pulled back onto the road.\nThe detour took him past the office again. The woman who had come down to meet him was leaving. She stood under the roof by the glass doors, looking up at the rain.",
+   "questions": [
+    {
+     "q": "What did Minh bring to his first stop?",
+     "choices": [
+      "A bag of papers",
+      "A hot dinner",
+      "A part for a car",
+      "A bag of fruit"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Minh turn back before the first bridge?",
+     "choices": [
+      "He couldn't see the road's edge.",
+      "He forgot the dinner.",
+      "He needed to buy gas.",
+      "He missed the office."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the woman tell Minh on his first call?",
+     "choices": [
+      "Leave the bag outside.",
+      "Come back tomorrow.",
+      "Wait at the kitchen.",
+      "Take the long way."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How much extra time did Minh count for the week?",
+     "choices": [
+      "Twenty minutes",
+      "Eighty minutes",
+      "Thirty minutes",
+      "Fifteen minutes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did missing the last trip on Thursday matter to Binh?",
+     "choices": [
+      "He lost the chance to earn six dollars.",
+      "He had to bring the bag home.",
+      "He missed his ride home.",
+      "He had to open the kitchen."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Three stops left",
+    "Car part and papers",
+    "Water covers the road",
+    "Dinner by another bridge",
+    "Eighty minutes that week",
+    "Binh loses a trip"
+   ],
+   "dictation": [
+    "He had been waiting for it since lunch.",
+    "He told her he would call again from the second bridge.",
+    "A line of cars could cost him time on a dry day, too."
+   ]
+  },
+  {
+   "id": "s5-u61-c3",
+   "n": 3,
+   "title": "What the Crew Finds",
+   "pages": [
+    {
+     "text": "At seven in the morning, Lan set a bag of rice by the door of her shop. Then she looked down at the street and moved it back.\n“The sky’s clear,” said the man opening the shop next door.\n“It was clear yesterday morning, too,” Lan said.\nAt the market in Reedbank, it had rained hard the day before. Water had come up over the curb and into Lan’s shop. Now the floor was dry, but a dark line still ran across the bottom of the door.\nA city truck stopped at the corner. Three workers got out. One of them, a woman named Hoa, walked over to Lan. She had a pair of thick gloves in one hand and a paper cup in the other.\n“Which door did the water reach first?” she asked.\n“Mine,” Lan said. “I was sweeping it out when I saw water come up through the grate.”\nHoa put her cup down on the back of the truck. “You saw it come up?”\n“Right through the holes. I thought that was where it was meant to go down.”"
+    },
+    {
+     "text": "Hoa and her crew put bright yellow signs around the grate so people would walk around them. A woman with a bag of eggs stopped to see what was going on. Behind her, two men carrying boxes had to turn sideways to get past.\nHoa put on her gloves. One worker slipped a long hook into a hole in the grate. Another took hold of the other end with a second hook. Together they lifted the heavy grate and set it down beside the hole.\nFrom where Lan stood, she could see a dark pile of wet leaves. One of the workers took them out with a tool that looked like a big spoon. Under the leaves was a torn rice bag. He lifted it slowly. Brown water ran from one corner of the bag into the street.\n“That looks like one of mine,” Lan said.\n“Could be from anywhere on this block,” said Hoa. “The water brings things down here.”\nThe worker turned the bag over. A few grains of rice fell out. A bird came down to look, then flew off when a bus went by."
+    },
+    {
+     "text": "When the leaves were out, Lan went back to her door. A customer wanted two bags of rice, and by the time he left, she could see the bottom of the drain from where she stood.\n“That should do it,” she called to Hoa.\nHoa asked one of the workers to bring a bucket of water. He poured it through the open drain. It went down at once. For a few seconds, Lan heard it running under the road. Then the sound stopped.\n“Come over here a minute,” Hoa said. “Stay on the sidewalk. You can see from here.”\nHoa had opened a second cover a little way down the street. Lan could see water on one side of a metal screen. The screen had small holes that let water through and held back things the pipe could carry. This morning, most of those holes were full of old leaves and bits of plastic.\n“The water we just poured in is here,” Hoa said. “See how slowly it’s going through?”\nLan could see a little water on the far side of the screen. Most of it was still on the side nearest her shop."
+    },
+    {
+     "text": "Hoa pointed back up the street. “This is one reason you can see water come up at the corner,” she said. “More water comes down the street, but there’s already water in the pipe. If it can’t get past this screen fast enough, it fills the pipe all the way back to the grate.”\nLan looked toward her shop. From there, she could see the grate easily. The cover by Hoa’s feet was almost hidden behind a parked cart.\n“I check the grate every time it rains,” Lan said. “Last week it looked fine.”\n“It may have been fine,” Hoa said. “You can have trouble down here even when it looks clear up there.”\nA worker reached down with a long tool and pulled a wet lump off the screen. It made a soft sound when it landed in his bucket. The water on the near side began to drop. Lan could hear it running again, first with a low rush and then with the steady sound of water going down a sink.\nShe stayed until the sound was gone. Then she went back inside to open a fresh bag of rice."
+    },
+    {
+     "text": "By nine, people were stopping at the market for greens, fish, and rice. The crew moved from one drain to the next. At the corner, Lan’s neighbor came out with a black trash bag and set it by the curb. He went back inside for another.\n“Is that where the bags go every day?” Hoa asked when he came out again.\n“Most days,” he said. “The truck stops right there. We used to put them by the wall, but the man who drives the truck couldn’t see them.”\nLan said that on wet days, she sometimes came out to find a bag in the street with a hole in it. She would pick up what she could before going back to her customers. Once, she had found an onion skin in her doorway and the rest of the onion halfway down the block.\n“Can we put them somewhere the driver can see?” Lan asked.\nHer neighbor was still holding the second bag. “Somewhere I can get to without walking through the fish shop would be nice,” he said."
+    },
+    {
+     "text": "The woman who ran the fish shop had heard him. “That would be nice for me, too,” she said.\nThey walked up the block together. The first place they tried was by a side door. It was dry there, but as they stood looking at it, a man came out with a cart. He had just enough room to make the turn.\nA few steps farther up, there was a low wall with a wide bit of ground beside it. From there, they could see the back of the city truck at the corner. Hoa asked Lan to walk out to the road with her. They looked back at the wall from where the driver would sit. The whole spot was easy to see.\nLan’s neighbor brought his two bags over. The woman from the fish shop walked past them with a box held out in front of her. There was room to get by.\n“Here, then?” Lan asked. The two shop owners said yes. Hoa said she would tell the people on the trash truck where to look. Lan and her neighbors would show the other shop owners as they came in that morning."
+    },
+    {
+     "text": "Before she went back to her shop, Lan picked up a loose bag by the corner and carried it up to the wall.\nWhile the crew put the last cover back, Hoa asked Lan how she had told the city about the water the day before.\n“I didn’t,” Lan said. “I thought someone would see it on the way home.”\n“Someone might,” Hoa said. “But you know when it starts.”\nHoa took out her phone and showed Lan a page where people in Reedbank could report water in the street. At the top was a place to put the street name. Below that was a place to say what was happening.\n“What would you write about yesterday?” Hoa asked.\nLan thought about it. “Water at the market?”\n“If I read that in the truck, where would I stop?”\nLan looked up the long line of shops. There were four ways into the market, and people called all four of them the market door.\n“By the rice shop at the low corner,” she said. “Water coming up through the grate. It’s over the curb now.”"
+    },
+    {
+     "text": "“That would get us to your door,” Hoa said. She showed Lan where to add the time, and Lan saved the page on her phone.\n“Do you need a picture?” Lan asked.\n“If you can take one from your door, it helps,” said Hoa. “Put something in the picture we can see again when we get here. Your step would do.”\nLan stood inside the shop with her phone. In one picture, she could get the step, the curb, and the grate. She showed it to Hoa. The road was dry now, but Lan could imagine what the same picture would have looked like the day before. By the time she reached for her broom, the curb had been under water.\n“Could I call instead?” asked her neighbor. He had come over to return a bowl he had borrowed.\nHoa showed him the city phone number on the same page. Lan wrote it on the back of a piece of paper from the shop and handed it to him. He looked at the number and put the paper in his shirt pocket."
+    },
+    {
+     "text": "“I can get to that faster than I can get to anything on my phone,” he said. Then he held up the bowl. “I did wash it this time.”\nJust before eleven, the yellow signs went back into the truck. The crew had taken two buckets of wet leaves and trash out of the drains around the market. Hoa walked down to the low corner once more. A worker poured a final bucket of water into the grate while she checked where it passed the screen. This time, she could hear it keep going.\nLan came out to see the truck leave. “So I can put the rice by the door again?” she asked.\n“You can put it there today,” Hoa said, looking up at the blue sky. “When we get another big rain, tell me what you see. It can still come down faster than the pipe can carry it away.”\nLan brought one bag of rice back to the door. It was easier to reach there when people stopped to buy a little on their way home. She left the broom beside it, where she could get to it quickly. Up the street, her neighbor was showing a shop owner where to put a trash bag. Lan could hear him from her door. “A little closer to the wall,” he called. “That’s it.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "crew",
+     "def": "A group of people who work together."
+    },
+    {
+     "word": "gloves",
+     "def": "Things you wear on your hands to keep them warm or safe."
+    },
+    {
+     "word": "hook",
+     "def": "A piece of metal with a bent end that can catch or hold things."
+    },
+    {
+     "word": "grains",
+     "def": "Small, hard pieces of food like rice."
+    },
+    {
+     "word": "screen",
+     "def": "Here, a piece of metal with small holes that let water through."
+    },
+    {
+     "word": "lump",
+     "def": "A small mass of something with no clear shape."
+    },
+    {
+     "word": "report",
+     "def": "To tell someone what happened or what is happening."
+    }
+   ],
+   "read_aloud": "A worker reached down with a long tool and pulled a wet lump off the screen. It made a soft sound when it landed in his bucket. The water on the near side began to drop. Lan could hear it running again, first with a low rush and then with the steady sound of water going down a sink.",
+   "questions": [
+    {
+     "q": "What did Lan see during the rain?",
+     "choices": [
+      "A cart hit her door.",
+      "Water came up through the grate.",
+      "The trash truck got stuck.",
+      "Leaves fell from the roof."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the crew find under the wet leaves in the first drain?",
+     "choices": [
+      "A shirt",
+      "An onion",
+      "A bowl",
+      "A torn rice bag"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did water move slowly past the metal screen?",
+     "choices": [
+      "Leaves and plastic filled most of its holes.",
+      "A worker was holding it shut.",
+      "The bucket had run out of water.",
+      "A cart was parked on the cover."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did the shop owners agree to put their trash bags?",
+     "choices": [
+      "By Lan’s door",
+      "Inside the fish shop",
+      "Beside a low wall",
+      "Next to the grate"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What can Lan tell the city so workers know where to stop?",
+     "choices": [
+      "How much rice she sold",
+      "Which shop and corner are near the water",
+      "Where she keeps her broom",
+      "When the fish shop opens"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Water above the grate",
+    "The torn rice bag",
+    "Leaves in the screen",
+    "A new trash spot",
+    "Lan saves the page",
+    "Water keeps going"
+   ],
+   "dictation": [
+    "The crew moved from one drain to the next.",
+    "Lan stood inside the shop with her phone.",
+    "Just before eleven, the yellow signs went back into the truck."
+   ]
+  },
+  {
+   "id": "s5-u61-c4",
+   "n": 4,
+   "title": "A Garden by the School Gate",
+   "pages": [
+    {
+     "text": "The school bell had just rung when Mai saw her son on the other side of the gate. He waved with both hands. She waved back with one. In the other, she held the shoes she wore to work.\nThe water was wide enough to cover most of the path. Mai had changed into an old pair of shoes at work, so she could walk through it. A father beside her tried to go around. He took one step into the road and stopped when a car came by.\n“Wait there,” Mai called to her son. “I'll come to you.”\nBy the time she reached him, he had put his hands in his pockets. “I could have come to you,” he said.\n“I know,” she said. “Then we'd both have wet feet.”\nThe rain had stopped before the bell rang, but water was still coming down from the school roof. I watched it fall from a pipe, run along the wall, and spread out in front of the gate. More parents were coming down the street. The pool was still getting wider."
+    },
+    {
+     "text": "Two days later, I met Mai at the gate again. It was dry enough for her to keep her work shoes on. Hoa, who works for the city of Reedbank, had come with two people from her crew. Mai had called the city after another wet walk home the week before. She had asked them to come at the end of the school day.\n“If you come in the morning, you see people drop off their children and go,” Mai said. “Now look where we stand.”\nA few parents were already waiting along the wall. A woman with a small child stood back from the gate so the older children could get past. When the doors opened, the line of parents moved forward. For a moment, people filled the whole path.\n“On a wet day, this is where we run out of room,” Mai told Hoa. She walked to the edge of the path and pointed to the road. “People go out there, even when there are cars. I did it myself last month. I had to get back to work.”"
+    },
+    {
+     "text": "When most of the families had left, Hoa walked the path with Mai. The ground below the roof pipe was a little higher than the gate. Hoa asked one of the workers to bring a bottle of water from the truck. She poured a little on the ground below the pipe.\n“Let's see where it goes,” she said.\nA thin line of water ran along the wall. Then it turned across the path. It stopped in a low spot where the bottom of the gate left just enough room for a child's fingers.\n“That bit makes it all the way here,” Mai said. “And that's from half a bottle.”\nHoa pointed across the path to a strip of grass next to the wall. There was room to make a shallow garden there, she said. If the workers could lead some of the roof water into it before it reached the gate, the soil could take in some of that water.\n“Would we still have room to wait?” Mai asked.\nHoa looked back at the place where the parents had stood. “Show me where you'd want the edge,” she said."
+    },
+    {
+     "text": "Mai put the toe of her shoe on the grass. She wanted to keep enough room on the path for two people to walk side by side. Her son sometimes came out holding a friend's hand. When there were people coming the other way, the boys were slow to let go.\nOne of the workers put a small stick in the ground where Mai had pointed. Then he walked to the far end of the grass and put in another. They stood back to look at the space between the sticks.\n“What happens when the garden gets full?” Mai asked.\n“It needs a way out,” Hoa said. She walked past the end of the grass, away from the gate. From there Mai could see a street drain farther down the road. Hoa said the crew would leave a low place at the far end of the garden. If water rose high enough to overflow, it could run out there and follow the curb toward the drain.\nMai took a picture of the two sticks. “I'll show him tonight,” she said. “He'll ask if he can help dig.”"
+    },
+    {
+     "text": "The crew came back on a Saturday. By the time I got to the school, they had cut away the grass and were taking turns with a shovel. They stopped now and then to look from the roof pipe to the place they were digging. From the gate, I could see that the hole was long and low. At its deepest point, it came partway up a worker's boot.\nThe workers left the middle of the garden lower than its sides. They put in soil that water could soak into and made a short channel from the roof pipe to the garden. At the place where water would come in, they set down a few flat stones so the water would hit the stones first and leave the soil in place. They put gravel at the low place where extra water could leave.\nIn the afternoon, they set out small plants. Hoa pressed the soil around one with both hands. The plants could live through wet days and dry ones, she said. As their roots grew, they would help hold the soil in place."
+    },
+    {
+     "text": "On Monday, Mai's son came out of the gate and walked straight to the garden. He had seen the picture of the sticks. Now he wanted to find them. One was gone, but the other was still in the grass near the far end.\n“Is it done?” he asked.\n“Yes,” Mai said.\nHe looked down at the small plants. “It looks like they just got here.”\n“They did,” she said. “Give them a week.”\nThey stood on the path while two other families went by. Mai moved closer to the garden, leaving room for a girl who was pushing her little brother in a chair with wheels. The wheels stayed on the wide part of the path all the way to the gate.\nThat afternoon, Hoa told me she would come back in the rain if she could. She wanted to see the place where the water came in. A little earth in the wrong spot could send water straight past the garden.\n“You can pour a bottle out and learn something,” she said. “I'd like to see what comes off that whole roof.”"
+    },
+    {
+     "text": "The first storm came on Thursday, about twenty minutes before the bell. I went to the school and stood under the roof just inside the gate. At first, the rain was light enough that people on the street kept walking at the same speed. Then I heard it hit the roof hard. A man carrying a bag of food ran the last few steps to the gate.\nWater came out of the roof pipe and ran between the stones. It reached the first plant, went around it, and spread across the low part of the garden. I could see the soil turn dark. A leaf floated past the plant and stopped against a stone.\nI walked over to the far end. The gravel there was still dry. Water was running along the curb, but I could see it coming down the road from farther up the block. The water from the roof was still in the garden.\nAt the gate, a thin pool had formed in the old low spot. Rain was falling right on it. I watched for a minute. It covered a piece of the path about as wide as my hand."
+    },
+    {
+     "text": "Mai arrived just as the bell rang. She slowed down at the spot where she usually changed direction and walked toward the road. Then she kept coming along the path.\nHer son was waiting inside the gate. When he saw her looking down, he called, “Did you bring your old shoes?”\n“They're in my bag,” she said. “Come see.”\nHe came through the gate and stepped around the small pool. They stood together at the edge of the garden. Some of the plants had water around them. The tops of all the stones by the pipe were wet now.\n“Can we stay till it goes out?” he asked.\n“For a minute,” Mai said. “Then we have to start dinner.”\nWe watched the far end. The water rose a little more, but it stayed below the gravel. The rain grew lighter, and the water from the pipe slowed to a thin stream. There was still water in the garden when the last family left. Mai and her son walked down the path together. Her work shoes were wet on top from the rain. Her feet, she told me, were dry."
+    },
+    {
+     "text": "I went back about an hour after the rain stopped. The gate was shut, and the street was quiet. There was still a little water at one end of the garden, near the leaf I had seen during the storm. Most of the soil was dark and wet, but I could see it again. The gravel at the far end was dry when I touched it.\nWhen I told Hoa what I had seen, she asked how far the water had spread across the path. I told her about the pool by the gate and how Mai and her son had walked around it. Hoa said the crew would look again after a longer rain, when more water might reach the far end of the garden.\nBefore I left, I stood where Mai had stood in her work shoes. From there I could see the place in the road where the father had stopped for a car on my first visit. A woman came up the path with a boy a few steps behind her. He paused to look at the leaf in the garden. She waited for him right there on the path."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shallow",
+     "def": "Only a little deep."
+    },
+    {
+     "word": "soil",
+     "def": "The earth that plants grow in."
+    },
+    {
+     "word": "overflow",
+     "def": "To flow out when a place is too full."
+    },
+    {
+     "word": "shovel",
+     "def": "A tool with a long handle and a wide end for digging."
+    },
+    {
+     "word": "soak",
+     "def": "To go into something and make it wet."
+    },
+    {
+     "word": "channel",
+     "def": "A narrow path for water to run through."
+    },
+    {
+     "word": "gravel",
+     "def": "A lot of very small stones."
+    },
+    {
+     "word": "roots",
+     "def": "The parts of a plant that usually grow under the ground."
+    }
+   ],
+   "read_aloud": "Water came out of the roof pipe and ran between the stones. It reached the first plant, went around it, and spread across the low part of the garden. I could see the soil turn dark. A leaf floated past the plant and stopped against a stone.",
+   "questions": [
+    {
+     "q": "Why did some parents step into the road?",
+     "choices": [
+      "To get out of the rain",
+      "To get around the pool",
+      "To talk to Hoa",
+      "To pick up their bags"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Hoa use to show where the roof water went?",
+     "choices": [
+      "A stick",
+      "A flat stone",
+      "A picture",
+      "A bottle of water"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Mai want to leave room for on the path?",
+     "choices": [
+      "Two people walking side by side",
+      "A truck full of plants",
+      "A wider garden",
+      "A place to set bags"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened to the roof water during the first storm?",
+     "choices": [
+      "It ran across the road",
+      "It stayed on the roof",
+      "It spread across the low part of the garden",
+      "It covered the path from side to side"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the reporter see an hour after the rain stopped?",
+     "choices": [
+      "Water over the gravel",
+      "A little water in the garden",
+      "Workers digging again",
+      "Water still running from the roof"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Pool by the gate",
+    "Mai shows Hoa",
+    "Room on the path",
+    "A shallow garden",
+    "First storm arrives",
+    "Mai's feet stay dry"
+   ],
+   "dictation": [
+    "The water was wide enough to cover most of the path.",
+    "The workers left the middle of the garden lower than its sides.",
+    "There was still water in the garden when the last family left."
+   ]
+  },
+  {
+   "id": "s5-u61-c5",
+   "n": 5,
+   "title": "After the Next Big Rain",
+   "pages": [
+    {
+     "text": "At four on a wet Thursday, Lan set a bag of rice on a low shelf by her shop door. The last time I came to this corner of the Reedbank market, she had been lifting rice off the floor as fast as she could. This time, I could see the edge of the curb again. A thin line of water still ran past the shop.\n\"Would you have put that bag there last month?\" I asked.\n\"On a day like this? No,\" Lan said. Then she looked up at the sky. \"Ask me again when it really rains.\"\nSeveral storms had come through Reedbank since Hoa and her crew cleared the market drains and the city put in a garden by the school gate. The people who worked at the market and waited outside the school had been taking pictures and writing down what they saw. At Lan's shop, two pictures on her phone told very different stories. In one, a woman could stand at the corner with dry feet. In the other, the water was up to that same woman's ankles."
+    },
+    {
+     "text": "Lan took the first picture on a Tuesday. She remembered the day because a man came in for his usual bag of rice just as the rain stopped. He waited inside while she counted his change. By the time he left, he could walk around the corner without getting his feet wet.\n\"Twelve minutes,\" Lan said. She had looked at the time when the rain stopped and again when she saw the man step out. \"I used to tell him to go out the back.\"\nThe second picture was from a Friday. Rain beat on the roof so hard that Lan had to ask her customers to speak up. Water ran downhill from two streets and met at the market corner. The woman in the picture had come out to help Lan move the rice. She took one step off the curb and water went right over the tops of her shoes.\nLan moved the rice to the high shelf that day. After the rain stopped, it took fifty-two minutes for the corner to clear far enough for people to cross without stepping in water."
+    },
+    {
+     "text": "Hoa came by the following morning. Lan walked her to the corner and pointed to the place where the water had been deepest. The grate was clear enough for Hoa to see down into it. The shop owners had been putting their trash bags in the new spot, away from the corner. There were a few wet leaves by the curb, but no pile of trash over the drain.\n\"So what held the water up?\" Lan asked.\nHoa looked down the street. \"I'd like to see what was happening at the other end of the pipe,\" she said. \"The water has to go somewhere after it goes through here.\"\nShe told me later that a clear drain can still have trouble in a hard rain. Water can come down the street faster than the pipe can carry it away. If water is already high where the pipe lets out, that can slow things down, too. Hoa had seen the corner after the rain. To tell what happened on Friday, her crew would need to see it while the water was still high."
+    },
+    {
+     "text": "On the same Friday, Mai left work and went to the school to pick up her son. She took a picture from the place where she usually waited for him. She had an older picture taken from there, too. In the old one, a wide pool covered the path just outside the gate. A father was holding his daughter's hand as they walked in the road to get around it.\nIn Friday's picture, water stood in the low garden beside the gate. The path was wet, but Mai could see the lines between the stones all the way across it. She watched her son come out with his school bag held over his head. He came straight to her along the path.\n\"He asked why I was smiling,\" Mai said. \"I told him I'd brought dry socks for him. They were still in my bag.\"\nIn the picture, a little water lay near the far end of the path. Mai said families still had to watch where they stepped there. By the gate, she could wait for her son without moving into the road."
+    },
+    {
+     "text": "I met Mai at the gate after another shower the next week. We stood where she had taken her pictures and watched water run off the schoolyard. It came through a low opening at the edge of the path and spread between the plants. A few leaves turned slowly on the surface. Water that used to cross the path now sat in the garden.\n\"How long does it stay there?\" I asked.\n\"Come back in the morning,\" Mai said. \"I walk past on my way to work. Most days there isn't much left by then.\"\nThe next morning, the ground between the plants was dark and wet. At the lowest point, there was a little mud. I could see where the water had stood the day before because it had left a line of small leaves. On the path, someone had drawn a house in blue chalk. Mai's son pointed it out on his way through the gate. He put one foot inside the chalk door, then ran to catch up with a friend.\nMai's pictures showed where the water had gone at the school. Lan's notes showed how long the corner had taken to clear after two very different rains. I could see what had happened on those days. I couldn't tell from the pictures how much rain had fallen at each place, or how either place would look if it rained hard for an entire afternoon."
+    },
+    {
+     "text": "Back at the market, I asked Lan what the difference between twelve minutes and fifty-two minutes meant for her shop. She set down the bowl she used to fill small bags of rice.\n\"Twelve minutes is about how long it takes me to finish with a few people,\" she said. \"Fifty-two is long enough for the people across the street to give up and go home.\"\nOn Friday, one woman had called from under the roof of a shop across the road. She needed rice for dinner and asked if Lan could bring it over. Lan told her to wait where she was. By the time there was a clear place to cross, the woman had gone.\nAt the city office, I asked what would happen before the next big rain. Hoa spread a map of the market streets across a table. She put her finger on Lan's corner and followed the line of the pipe to a place farther down the block. During the next hard rain, she said, she wanted someone to watch from a safe place at each end. They could write down when the water rose and when it started to fall."
+    },
+    {
+     "text": "\"What if it fills again before you get there?\" I asked.\n\"Call when it starts coming over the curb,\" she said. \"If Lan can see that from her door, that's a good time to call.\"\nThe city would keep clearing the drains at the market. What it would do about the pipe depended on what the crew found. At the school, workers planned to check the low opening to the garden after storms and clear away leaves. They would also look at the small dip at the far end of the path, where Mai had seen water left behind.\nLan had started keeping a notebook beside her cash box. At first she wrote things like \"rain after lunch\" or \"water by the door.\" Then she began to write down the time. She made one line for when the rain stopped and another for when people could cross at the corner again. If she was busy, she asked the man at the next shop to call out the time.\n\"Why stop the clock when people can cross?\" I asked. There was still water along the curb when she showed me where she looked."
+    },
+    {
+     "text": "\"See that woman with the shopping bag?\" Lan said.\nA woman stood across the street, looking down at the corner. She walked a few steps along the curb, found a place to cross, and came into the rice shop.\n\"That's when I stop,\" Lan said. \"There's always a little water somewhere.\"\nOn a day when the crossing stayed open the whole time, Lan wrote that down, too. She showed me one line from the week before. It said, \"Rain at three. People kept coming in.\"\nNear the end of my last visit, a short, steady rain sent shoppers under the market roofs. Lan stayed by her door. Across the street, a man shook the water from his hat. A narrow stream followed the curb to the drain and went in. For a few minutes, water covered part of the crossing.\nWhen the rain stopped, Lan looked at her phone. She went back inside to sell two small bags of rice. Then she came to the door again. The man across the street put his hat on and crossed. He looked down once, took a long step, and kept walking."
+    },
+    {
+     "text": "\"How long?\" I asked.\n\"Sixteen minutes,\" she said. \"Put that next to Friday.\"\nHer notebook lay open on the counter. There was a wet mark near the bottom of the page where someone had set down a bag. Lan moved the book away from the edge, found the line with Friday's fifty-two minutes, and wrote sixteen just below it. Before she closed the book, she added two words beside the new number: light rain."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "ankle",
+     "def": "the part of your body where your foot meets your leg"
+    },
+    {
+     "word": "downhill",
+     "def": "from a higher place to a lower place"
+    },
+    {
+     "word": "mud",
+     "def": "very wet dirt"
+    },
+    {
+     "word": "chalk",
+     "def": "a soft stick you can use to write or draw on the ground"
+    },
+    {
+     "word": "dip",
+     "def": "a place that is a little lower than the ground around it"
+    },
+    {
+     "word": "notebook",
+     "def": "a book of empty pages for writing things down"
+    },
+    {
+     "word": "steady",
+     "def": "going on without much change or a stop"
+    }
+   ],
+   "read_aloud": "I met Mai at the gate after another shower the next week. We stood where she had taken her pictures and watched water run off the schoolyard. It came through a low opening at the edge of the path and spread between the plants. A few leaves turned slowly on the surface. Water that used to cross the path now sat in the garden.",
+   "questions": [
+    {
+     "q": "How long did it take before people could cross after the hard Friday rain?",
+     "choices": [
+      "Twelve minutes",
+      "Sixteen minutes",
+      "Fifty-two minutes",
+      "All night"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Hoa see when she looked at the grate after the Friday rain?",
+     "choices": [
+      "She could see down into it.",
+      "A rice bag covered it.",
+      "A stone held it open.",
+      "The crew had taken it away."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did much of the water by the school gate go?",
+     "choices": [
+      "Into the road",
+      "Under the gate",
+      "Across the path",
+      "Into the garden"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Hoa want people to watch during the next hard rain?",
+     "choices": [
+      "At both school doors",
+      "At both ends of the pipe",
+      "Inside two rice shops",
+      "On two market roofs"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When did Lan stop counting the minutes?",
+     "choices": [
+      "When she sold her first bag",
+      "When the rain stopped",
+      "When people could cross again",
+      "When every bit of water was gone"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Two market pictures",
+    "A hard Friday rain",
+    "Hoa checks the grate",
+    "The garden catches water",
+    "Plans for the pipe",
+    "Lan tracks the minutes"
+   ],
+   "dictation": [
+    "The city would keep clearing the drains at the market.",
+    "She went back inside to sell two small bags of rice.",
+    "Lan had started keeping a notebook beside her cash box."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,629 @@
+{
+ "unit": 23,
+ "title": "The Last Bus Home",
+ "kind": "Realistic fiction",
+ "names": [
+  "Maya",
+  "Leo",
+  "Rosa"
+ ],
+ "keys": [
+  "Missed bus after class",
+  "Last bus may go",
+  "Rosa explains the schedule",
+  "Ten extra minutes",
+  "Rain ruins the sign",
+  "Twelve possible riders",
+  "One month to try",
+  "Riders catch the bus"
+ ],
+ "journal": [
+  "Why does Leo's joke make Maya think about the bus in a new way?",
+  "Think of a time when ten minutes made a difference while you were driving for work in your city. What happened?",
+  "What does Maya do after the rain ruins the sign? How do people respond?",
+  "Write about a busy spot you drive past for work. What small change would make it easier for people to get around?"
+ ],
+ "opinion": [
+  "Do you think it's fair to stop a bus because few people ride it? Why?",
+  "Do you think Rosa should ever wait for someone running to the stop? Why?",
+  "Do you think talking to people worked better than putting up a sign? Why?",
+  "Do you think one month is enough time to see if the new schedule works? Why?"
+ ],
+ "summary_prompt": "Tell the story from the night Maya misses the bus to the first ride on the new schedule.",
+ "model_summary": "Maya and Leo miss the last bus because their art class ends too late. They learn the last bus will soon stop running because few people ride it. Rosa, the driver, tells them she often sees people running to the stop after she pulls away. Maya thinks ten extra minutes would help. When rain ruins the sign Leo made, they talk to people in person. They find twelve people who could catch a later bus. Maya tells the bus manager that some of them will only ride on certain nights. The manager agrees to try a later bus for one month. On the first night, several people are there when Rosa opens the doors, and Maya and Leo finally get to ride home.",
+ "chapters": [
+  {
+   "id": "s5-u23-c1",
+   "n": 1,
+   "title": "Three Minutes Late",
+   "pages": [
+    {
+     "text": "At eight o’clock, the teacher said, “All right, time to go.”\nMaya looked down at the bright red paint on her hands. She was sixteen, old enough to know she should start cleaning up before the end of art class. Next week, she told herself, she would.\n“Three minutes,” she said to Leo.\n“I know.” He was still painting.\n“Three minutes until the bus comes.”\n“I know what you mean.” Leo pulled his hand away from his picture. Then he put one last bit of yellow in an upstairs window.\nThe picture showed a house with blue steps. Leo had been working on it for weeks. Every time Maya thought it was done, he found something else to change.\n“Who’s up there?” she asked.\n“What?”\n“In the room with the light on.”\n“Nobody yet,” he said. “I just think somebody should leave a light on.”\nMaya liked that. She wanted to tell him so, but he had already picked up his brush again. She held out a cup of water. He looked at the cup, looked at her, and finally dropped the brush in."
+    },
+    {
+     "text": "There were four people at the sink. Maya got in line, then looked at the clock and got right back out. She took a bit of paper from the table and rubbed her hands. Now they were pink.\n“Good enough,” she said.\nLeo set his picture on a high shelf so it could dry. As they ran into the hallway, Maya heard the teacher call, “See you Wednesday!” She called back, “If we make it home!”\nLeo laughed so hard he almost ran into the door. Maya pushed it open, and the cold air hit her face. Out on the street, a woman was walking a little white dog. The dog saw them running and decided to run, too. The woman had to take a few quick steps to keep up.\n“Sorry!” Maya called.\nThen she heard the bus. She knew the sound from all the nights she had heard it coming while she waited. She and Leo still had half a block to go. He ran past her, his bag hitting his back with every step. Maya could see the bus stop now. There was nobody there."
+    },
+    {
+     "text": "Maya saw the back of the bus just as it turned the corner. She stopped running. Leo kept going for a few steps before he stopped, too.\nFor a moment they both stood there breathing hard. Then Leo put his hands on his knees and said, “I hope that dog got home.”\nMaya laughed, though she was still a little angry. “You and your yellow window.”\n“You and your red hands.”\n“They’re pink now.” She held them up so he could see. There was a line of red on her sleeve, too. She pulled her hand inside it, which made her feel about six years old.\nLeo took out his phone. “I’ll call Dad.”\n“Is he still at work?”\n“He should be leaving.”\nMaya stepped around a puddle by the curb and sat down on the seat at the bus stop. Her mom was working until ten. If Leo’s dad couldn’t come, she could wait for her mom at the school, as long as the teacher was still there to let her in. She looked back. The light over the school door had already gone out."
+    },
+    {
+     "text": "“He’s coming,” Leo said. “He says fifteen minutes. I told him you were here, too.”\nMaya moved her bag so he could sit. “Did he sound mad?”\n“He asked if I wanted anything to eat.”\n“That’s how I know your dad likes me. He always brings enough for two.”\n“He might think I eat that much.”\nWhile Leo sent his dad one more message, Maya looked at the timetable. She knew which line to read, even when it was too dark to see the small words at the top. The last bus came at 8:03. She had always thought the three minutes were strange. If class ended at eight, why did getting to the bus feel like it took only a minute on some days and ten on others?\nShe was about to sit back down when she saw a white sign next to the timetable. It was held on with clear tape. One corner had come away, and it moved a little in the wind. Maya held it flat with her hand. The date at the top was from that morning."
+    },
+    {
+     "text": "“Leo,” she said. “Look at this.”\nHe came over and read the sign out loud. “After Friday, the 8:03 bus will stop running. Very few people ride this bus.”\nHe looked down the empty street. “Hard to ride a bus that's already gone.”\nMaya kept her hand on the sign. “What do we do next week?”\n“I guess I ask Dad again.”\n“Every time we have class?”\nLeo put his phone away. “He starts work early on Thursdays. He’s usually in bed by the time I get home on Wednesdays.”\nMaya had never thought about that. At her own house, sometimes she was the one who left the porch light on for her mom. Leo’s dad must leave a light on for him, too, before he went to bed.\nShe took a picture of the sign. When she looked at it on her phone, she could see the pink ends of her fingers holding down the corner. She sent the picture to her mom with a message saying she had a ride. Then she read the little sign one more time."
+    },
+    {
+     "text": "“Didn’t we see someone running for it last week?” Maya asked.\nLeo sat back down. “The guy with the green bag?”\nThat was the one. They had been on the bus that night. The man came around the corner just as it started to move. Maya had watched through the back window as he slowed to a walk. She had forgotten him by the time she got home.\n“I wonder how many people miss it,” she said.\n“How would we know?”\nMaya looked toward the corner. From where she sat, she couldn’t see anyone coming from the next street until they were almost at the stop. Maybe that was how it looked from the front of the bus, too.\nA car turned onto their street, and Leo stood up. “That’s Dad.”\n“Wait,” Maya said. She took a picture of the timetable, too.\nLeo opened the back door for her. The car was warm, and there was a paper bag on the seat between them. Leo’s dad had brought two sandwiches. Maya took one and watched the bus stop get smaller through the window. If somebody came running now, there would be no one there to see."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "hallway",
+     "def": "A long space inside a building that you walk through to get to rooms."
+    },
+    {
+     "word": "sleeve",
+     "def": "The part of a shirt or coat that covers your arm."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the road and the place where people walk."
+    },
+    {
+     "word": "timetable",
+     "def": "A list that shows the times when buses or trains come and go."
+    },
+    {
+     "word": "tape",
+     "def": "A long, thin piece of material with a side that sticks."
+    },
+    {
+     "word": "porch",
+     "def": "A place just outside the door of a house, often with a roof over it."
+    }
+   ],
+   "read_aloud": "“Didn’t we see someone running for it last week?” Maya asked.\nLeo sat back down. “The guy with the green bag?”\nThat was the one. They had been on the bus that night. The man came around the corner just as it started to move. Maya had watched through the back window as he slowed to a walk.",
+   "questions": [
+    {
+     "q": "What does Leo add to his picture at the end of class?",
+     "choices": [
+      "A white dog",
+      "A green bag",
+      "Some yellow paint",
+      "A red door"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do Maya and Leo see when they run toward the stop?",
+     "choices": [
+      "The bus turning the corner",
+      "Leo’s dad getting out",
+      "Their teacher waiting",
+      "A man getting on"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who comes to pick up Maya and Leo?",
+     "choices": [
+      "Maya’s mom",
+      "Their art teacher",
+      "The bus driver",
+      "Leo’s dad"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does the sign say the last bus will stop running?",
+     "choices": [
+      "The road is closed",
+      "Very few people ride it",
+      "Art class is ending",
+      "The bus needs work"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Maya wonder about near the end of the chapter?",
+     "choices": [
+      "Where the dog lives",
+      "When Leo will finish painting",
+      "How many people miss the bus",
+      "What is in the bag"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Art class ends",
+    "The bus turns away",
+    "Leo calls his dad",
+    "Maya finds the sign",
+    "They remember a runner",
+    "Maya wonders who else"
+   ],
+   "dictation": [
+    "Maya saw the back of the bus just as it turned the corner.",
+    "The man came around the corner just as it started to move.",
+    "For a moment they both stood there breathing hard."
+   ]
+  },
+  {
+   "id": "s5-u23-c2",
+   "n": 2,
+   "title": "Ten More Minutes",
+   "pages": [
+    {
+     "text": "Maya put the lid on her paint while there was still a little light in the sky. Across the table, Leo was adding a second floor to a yellow house. He had been working on the picture for weeks. Every night, just when Maya thought it was done, he found something else to paint.\n“Time to go,” she said.\nLeo looked at the clock. “We have seven minutes left.”\n“In class, yes. If we stay for those seven minutes, we'll miss the bus again.”\nLeo looked down at his picture. A girl was sitting in one of the upstairs windows. She had one bare foot outside. Last week there had been a boy in that window, and he had been wearing shoes.\n“I just need to give her a hand,” Leo said.\nMaya looked at the girl. “What kind of help does she need?”\n“A left hand. See?” He pointed to a white space by the girl's knee.\nMaya laughed. “She can wait one night.”\nLeo picked up his brush. “She already waited all week.”\nTheir teacher let them leave early. Leo put his picture on a shelf to dry and followed Maya out. They walked fast down the hall. Then they ran."
+    },
+    {
+     "text": "This time, when they turned the corner, the bus was still there. Its doors were open.\n“Walk now,” Leo said. “Let's look like people who catch buses all the time.”\nMaya took two slow steps. Then she ran again.\nThe driver smiled as they got on. A little card by her seat said ROSA.\n“Did you see us last night?” Maya asked.\n“Were you the two running down the street?”\n“Yes. I waved both arms.”\n“I saw one arm,” Rosa said. “By then I was turning the corner.”\nMaya had a lot more to ask, but a man behind her was trying to get past with two bags of food. She moved out of his way.\n“Could we talk to you after the last stop?” Maya asked.\n“Sure,” said Rosa. “I'll have a minute then. Go find a seat.”\nLeo sat by the window. Maya sat next to him and watched the shops go by. At the next stop, the man with the bags got off. One woman stayed on until the bus crossed the river. After that, Maya and Leo were the only people left."
+    },
+    {
+     "text": "At the end of the route, Rosa pulled up beside a low wall. She set the brake and turned in her seat. “Okay. What did you want to ask me?”\nMaya had practiced what to say on the way there. Now that Rosa was looking right at her, she started with the shortest question.\n“Do a lot of people miss this bus?”\n“I don't know how many,” Rosa said. “But I often see someone running toward the stop just as I pull away. One man takes off his hat and waves it at me.”\n“Could you wait for him?” Maya asked.\n“If I see him while I'm still at the stop, I can give him a few seconds. But I have to follow the schedule. People are waiting at the other stops, too.”\nMaya thought about how quiet the street had been after they missed the bus. “The sign says Friday is the last night because hardly anyone rides,” she said. “Do they count the people who miss it?”\nRosa shook her head. “They count the people who get on.”"
+    },
+    {
+     "text": "“Our class ends three minutes after the bus leaves,” Maya said. “Then we have to wash our brushes and walk down the street.”\n“And get the paint off our hands,” Leo said. He rubbed a yellow spot on his thumb. It stayed right where it was.\nMaya looked at him. “We wouldn't have to run if it came ten minutes later.”\n“I'd still have to run,” Leo said. “I always leave my bag under the table.”\nMaya smiled and turned back to Rosa. “Could they change the time? Just by ten minutes?”\n“They could,” said Rosa. “You'll want to talk to the manager at the bus office. It's next to the library. Tell her which bus you take and what time you'd like it to come.”\n“Will she listen to me?” Maya asked.\n“She listens when you give her something she can use,” Rosa said. “If you tell her the bus is too early for you, she'll know about one rider. Find out who else could take it if it came later. And ask what time they can get to the stop.”"
+    },
+    {
+     "text": "Maya took out her phone and wrote two lines. Who could ride? What time could they get there?\n“Can I tell her about the man with the hat?” she asked.\n“You can tell her what I saw,” said Rosa. “I don't know his name or where he needs to go. If you see him, ask him.”\nMaya thanked her, and she and Leo got off. The end of the route was two blocks from Maya's home. Leo lived just across the street from her.\n“We could go to the bus office tomorrow,” Maya said as they started walking.\nLeo pushed his hands into his pockets. “You mean after school?”\n“Sure. We could go before art.”\nLeo walked a few more steps before he answered. “I was going to get to art early.”\n“For the girl with one hand?” Maya asked.\n“For the whole picture. I want to put it in the school art show. I still have to finish the upstairs room, and I haven't even found a frame.”\n“You didn't tell me about the show.”\n“I wanted to see if I could finish first,” Leo said. “Every time I fix one part, I see something else I want to fix.”"
+    },
+    {
+     "text": "They stopped where their street met the big road. A car went by, and they waited for the next one to pass.\nMaya thought about Leo's yellow house. She had watched him paint the same front door three times. The third time, he had left it open a little, and Maya had wanted to see who was inside.\n“How about I do the talking?” she said. “I'll ask people at the stop, and I'll go to the office when I have some names. Could you help me make a sign?”\nLeo took his hands out of his pockets. “What would it say?”\n“Could you catch this bus if it came ten minutes later?” Maya said.\nLeo held his hands up as if he were looking at a piece of paper between them. “That's a lot of words for one line.”\n“It can be two lines.”\n“And I'll draw a bus. People can see what it's about from across the street.”\n“A big bus,” Maya said. “With the doors open.”\nThey crossed the road. Under the light outside Maya's house, Leo pulled a little book from his bag. He made a quick sketch of the sign. The bus took up most of the page. It leaned a little to one side, and the front wheel was bigger than the back one.\n“Can you make it look like Rosa's bus?” Maya asked.\n“Sure.” He added a small shape at the front window. “That's her in the driver's seat.”\nMaya bent closer. “Is she waving?”\nLeo looked down at the page. “She is now.” He drew five short lines. “See? I do know how to finish a hand.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bare",
+     "def": "with nothing covering it"
+    },
+    {
+     "word": "route",
+     "def": "the way a bus goes from its first stop to its last stop"
+    },
+    {
+     "word": "brake",
+     "def": "a part that stops a car or bus or keeps it still"
+    },
+    {
+     "word": "schedule",
+     "def": "a list that shows when things are set to happen"
+    },
+    {
+     "word": "rider",
+     "def": "a person who travels on a bus, train, or other kind of ride"
+    },
+    {
+     "word": "frame",
+     "def": "something that goes around the outside of a picture and holds it"
+    },
+    {
+     "word": "sketch",
+     "def": "a quick drawing"
+    }
+   ],
+   "read_aloud": "Maya thought about Leo's yellow house. She had watched him paint the same front door three times. The third time, he had left it open a little, and Maya had wanted to see who was inside.\n“How about I do the talking?” she said. “I'll ask people at the stop, and I'll go to the office when I have some names.",
+   "questions": [
+    {
+     "q": "Why do Maya and Leo leave art class early?",
+     "choices": [
+      "To buy paint",
+      "To catch the last bus",
+      "To look for Leo's bag",
+      "To visit the library"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Rosa have to leave on time?",
+     "choices": [
+      "She needs to eat dinner",
+      "Her bus is full",
+      "The road will close",
+      "People are waiting at other stops"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What change does Maya suggest?",
+     "choices": [
+      "Move the bus ten minutes later",
+      "Add a stop at the art room",
+      "Move the bus ten minutes earlier",
+      "Give Rosa a bigger bus"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who does Rosa tell Maya to talk to?",
+     "choices": [
+      "The art teacher",
+      "Leo's dad",
+      "The bus office manager",
+      "The man with the bags"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Leo agree to help make?",
+     "choices": [
+      "A list of street names",
+      "A sign with a bus on it",
+      "A frame for the bus office",
+      "A gift for the art teacher"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Leave art class early",
+    "Catch the last bus",
+    "Hear about missed rides",
+    "Suggest ten more minutes",
+    "Find more riders",
+    "Plan a sign together"
+   ],
+   "dictation": [
+    "Maya took out her phone and wrote two lines.",
+    "She had watched him paint the same front door three times.",
+    "Leo took his hands out of his pockets."
+   ]
+  },
+  {
+   "id": "s5-u23-c3",
+   "n": 3,
+   "title": "The Wet Sign",
+   "pages": [
+    {
+     "text": "Leo drew a bus big enough to fill most of the sign. A girl stood at the back window with her hands up in the air.\n“Is that me?” Maya asked.\n“Of course. Who else would stand up on a bus?”\n“Why are my hands up?”\n“You finally caught it.”\nMaya laughed. Under the bus, she wrote two lines in big black letters.\nWHAT TIME CAN YOU GET HERE?\nTELL MAYA. I'LL BE BY THE STOP AT 8:20.\nLeo pointed to the second line. “How will they know which one of us is Maya?”\n“You could stay and find out.”\nHe looked back at the picture he had been working on for weeks. It was still on the table behind him. “I thought you were doing the talking.”\n“I am,” she said. “Thanks for the bus.”\nMaya took the sign outside and put it up on the wall beside the stop. She walked to the corner to see if she could read it from there. She could even see the girl's hands in the window. Then a cold drop hit the back of her neck."
+    },
+    {
+     "text": "Maya pulled up her coat and went back to the stop. By the time she got there, rain was running down the wall. The word MAYA had turned into a black smudge. The girl's face dripped down into her hands.\nMaya tried to take the sign down in one piece. It was soaked, and the bottom came off in her hands. She put both pieces in the trash and got under the little shelter at the stop. Water was coming in at one end, so she moved to the other.\nA man came around the corner with a bag over his head.\n“Excuse me,” Maya called. “What time can you get here to catch the bus?”\n“Right now,” he said. “If it gets me out of this rain.”\n“Do you usually come at this time?”\nBut he was already halfway across the street.\nA woman said, “Ask me when I'm dry.” Another person said, “Around eight, I guess,” without slowing down.\nMaya opened her notebook. She had made a place for names and a place for times. So far, both were empty."
+    },
+    {
+     "text": "At 8:20, Rosa stopped the bus and opened the doors.\n“Coming?” she asked.\nMaya shook her head. “I'm waiting to see who comes after you leave.”\nRosa looked at the rain. “Stand back a little when I go. There's a big puddle by the curb.”\nMaya stepped back. She watched Rosa drive away with only one person on the bus.\nA few minutes later, the side door of the building across the street opened. A woman came out carrying a mop. She went back inside, came out again without it, and locked the door. Then she crossed the street and looked both ways.\n“Did I miss it again?” she asked.\n“By about six minutes,” Maya said. “Do you finish work at this time every night?”\n“Most nights. I'm the cleaner over there. I can get here by 8:30. I've tried getting here by 8:20, but there's always one last thing to do.”\n“What do you do when you miss it?”\n“I walk.” The woman looked down at her shoes. “On a night like this, I try not to think about how far it is.”"
+    },
+    {
+     "text": "Maya asked if she could write down the woman's name and the time she could get to the stop. She held the notebook open with one hand and tried to keep the rain off it with the other.\n“Here,” the woman said. “I'll hold your notebook. You write.”\nWhile Maya was writing, two students from art class came around the corner. One had paint on his sleeve. The other was holding a picture flat under her coat.\n“Did we miss it?” the boy asked.\n“Yes,” Maya said. “What time is it now?”\nThe boy looked at his phone. “8:28.”\n“Could you both get here by 8:30 most nights?”\nThe girl looked down at the picture under her coat. “If we wash our brushes as soon as class ends, sure.”\n“I'd take it,” the boy said. “My brother says he can pick me up, and then he forgets. Last week he forgot twice.”\nThe girl held out her hand for Maya's pen. She spelled her name slowly as she wrote it, so Maya would know how to say it the next time she saw her."
+    },
+    {
+     "text": "Leo came out of the art room a little later. His dad was on his way to pick them up. Leo looked at the wall beside the stop.\n“Where's my bus?”\n“In the trash.”\n“That bad?”\n“You should have seen what happened to my face.”\nLeo laughed and came under the shelter. Maya showed him the three names. Each person had said they could catch the bus if it came ten minutes later.\n“Three people,” he said.\n“I know. It doesn't look like much.”\n“I was thinking about the bus tonight,” Leo said. “I saw it go past the art room. There was one person on it.”\nMaya looked down at the list again. The girl's name was darker than the other two. She had gone over one letter twice to make sure Maya could read it.\n“I'll come back tomorrow,” Maya said. “People are still coming out of these buildings after the bus goes.”\nLeo looked up the street. The lights from his dad's car came around the corner.\n“I could ask people inside the art room,” he said. “While they're washing their brushes.”"
+    },
+    {
+     "text": "The next evening, Maya stood by the stop with her notebook open. Leo came out of the art room at 8:24 with four names on a piece of paper.\n“How did you get four?” Maya asked.\n“I started with the people who were still washing up,” he said. “Then I asked who had a way home tonight.”\nMaya had spoken to a man who worked in the kitchen next door. When two more workers came out, he called them over. One woman looked at the time and said she would need until 8:35. Maya thanked her and wrote that time at the bottom of the page.\n“What about you?” Leo asked.\nMaya looked up. “What about me?”\n“You get here by 8:30. So do I.”\nShe had been so busy asking everyone else that she had forgotten to put down her own name. She wrote it next to Leo's, then counted the names of the people who could make it by 8:30. There were twelve.\nLeo leaned over to look. “Will they all fit on my bus?”\n“Sure,” Maya said. “I'll sit down this time.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "smudge",
+     "def": "A dirty mark made when something wet or soft gets rubbed or spread."
+    },
+    {
+     "word": "dripped",
+     "def": "Fell in small drops."
+    },
+    {
+     "word": "soaked",
+     "def": "Completely wet."
+    },
+    {
+     "word": "shelter",
+     "def": "A place that keeps people out of the rain, wind, or sun."
+    },
+    {
+     "word": "mop",
+     "def": "A tool with a long handle and a soft end for washing floors."
+    },
+    {
+     "word": "cleaner",
+     "def": "A person whose job is to clean a place."
+    }
+   ],
+   "read_aloud": "Maya tried to take the sign down in one piece. It was soaked, and the bottom came off in her hands. She put both pieces in the trash and got under the little shelter at the stop. Water was coming in at one end, so she moved to the other.",
+   "questions": [
+    {
+     "q": "What did Leo draw on the sign?",
+     "choices": [
+      "A stop sign",
+      "A big bus",
+      "A wet street",
+      "An art room"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Maya start asking people questions herself?",
+     "choices": [
+      "Rosa asked her to.",
+      "She lost her notebook.",
+      "Class ended early.",
+      "The rain ruined the sign."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the cleaner do when she misses the bus?",
+     "choices": [
+      "She walks home.",
+      "She calls her brother.",
+      "She waits for Leo's dad.",
+      "She goes back to work."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When could the two art students get to the stop most nights?",
+     "choices": [
+      "By 8:00",
+      "By 8:20",
+      "By 8:30",
+      "By 8:35"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Whose names did Maya forget to count at first?",
+     "choices": [
+      "Rosa's and the cleaner's",
+      "Her own and Leo's",
+      "The two art students'",
+      "The kitchen workers'"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Leo draws a bus",
+    "Rain ruins the sign",
+    "Maya asks people herself",
+    "Three can come later",
+    "Leo asks art students",
+    "Twelve by eight thirty"
+   ],
+   "dictation": [
+    "Leo drew a bus big enough to fill most of the sign.",
+    "Maya tried to take the sign down in one piece.",
+    "She watched Rosa drive away with only one person on the bus."
+   ]
+  },
+  {
+   "id": "s5-u23-c4",
+   "n": 4,
+   "title": "Maya Speaks Up",
+   "pages": [
+    {
+     "text": "On Friday afternoon, Maya and Leo stood outside the bus office. Through the glass door, Maya could see a woman eating an apple at a desk. A little clock on the wall said four ten. The office closed at four thirty.\n“We've been out here for five minutes,” Leo said.\n“I know.”\n“Is the door locked?”\n“No.” Maya had already tried it once, very quietly.\nLeo looked at the paper in her hand. “Want me to hold that while you go in?”\n“Then what would I show her?”\n“Good point.”\nMaya had folded the list so many times that the paper felt soft. It had twelve names on it, with a time beside each one. Last night, twelve had felt like a big number. Now she could see all the buses parked behind the office. There were more than twelve buses back there.\nLeo put one hand on the door. “We can go in together.”\nMaya let out a breath. “Just let me talk first.”\n“I was really hoping you'd say that.”\nA bell rang as Leo opened the door. The woman set down her apple and came over to the counter."
+    },
+    {
+     "text": "“Can I help you?”\nMaya had said the first line in her head all the way there. Now that someone was waiting to hear it, she could only remember the last two words.\n“Last bus,” she said.\nThe woman waited.\nMaya tried again. “We're here about the last bus home. Rosa told us we could bring an idea to the manager.”\n“That's me,” the woman said. She pulled up a chair on her side of the counter. “What have you got?”\nMaya opened the list and pressed it flat with both hands. “We asked people near the stop when they could get there. These twelve people could catch the bus if it came ten minutes later.”\nThe manager turned the paper around so she could read it. Maya wanted to put her finger on the first name and tell her about the cleaner right away. But the woman was reading every line. Maya kept her hands in her pockets.\nWhen the manager got to the bottom of the page, she stood up. “Let me show you something.”\nShe took a clipboard from a hook by her desk and brought it over. On it was a page with days down one side and numbers down the other. She ran her finger along the bottom of the page."
+    },
+    {
+     "text": "“These are the numbers for the last bus this week,” she said. “Two people on Monday. One on Tuesday. One on Wednesday. Nobody last night.”\nMaya looked at the zero beside Thursday. Last night, she and Leo had been at the stop when Rosa drove by. They had already made plans to get a ride with Leo's dad, so they had waved and gone on talking to people. She remembered that she had put her own name on the list.\n“Thursday was the night we got most of these names,” she said.\nThe manager looked up. “You were at the stop when the bus came?”\n“Some of us were,” Maya said. “We were still there when the cleaner came around the corner. By then the bus was gone.”\nThe manager put the two pages side by side. She pointed to one of the times Maya had written down.\n“Is that when the art class ends?”\n“That's when we can get here,” Maya said. “We have to wash our brushes before we go.”\n“And some of us have more brushes than others,” Leo said."
+    },
+    {
+     "text": "Maya looked at him. “You use six.”\n“It was seven last night.”\nThe manager smiled, but her finger stayed on the page. “Let me ask you something. If I move the bus ten minutes later, will all twelve people ride every night?”\nMaya's mouth was already open. Yes was such a small word. She could say it now, before she lost her nerve, and there would be twelve people in the manager's mind instead of a zero on a page.\nThen she looked down at Leo's name. His dad picked him up on Mondays when he had time. And one of the art students had told her that her sister often drove her home. Maya could still hear the girl saying, “It's the nights she works late that get me.”\n“Some nights they'll get a ride home,” she says, “but on the other nights, they'll be there.”\nThe manager leaned back in her chair. Maya took her hands out of her pockets. She had been holding on to the inside of one pocket so hard that it came out with her hand. She pushed it back in."
+    },
+    {
+     "text": "“Last week we had to call my dad,” Leo said. “He was already home. He came back out for us in his house shoes.”\n“Did he say anything?” the manager asked.\n“He said next time we could sit in the back if we got paint on his car again.”\nThe manager laughed. Then she looked at the list again. “The cleaner works most nights?”\nMaya nodded. “She gets off work after the bus leaves. She told me she can see it go by from the front door.”\nThe manager turned to look out the window. From where Maya stood, she could see the lights come on inside one of the buses. There was someone walking down the middle, checking the seats.\n“Let me see what ten minutes looks like on our end,” the manager said.\nShe took the pages to her desk and picked up the phone. While she talked, Maya watched Leo draw a little bus on the back of an old class paper. He gave it seven wheels.\n“One for each brush?” Maya asked.\nHe looked down at it. “I thought it looked funny.”"
+    },
+    {
+     "text": "The manager put down the phone and came back to the counter. “We can start Monday. The last bus will come ten minutes later for one month. We'll count how many people ride each night.”\nMaya looked up. “So it's still running after Friday?”\n“For a month,” the manager said. “Let's see what happens when people have time to catch it.” She picked up Maya's list. “Can I keep this?”\n“Sure,” Maya said. She had meant to take it home and show her mom. But she liked the idea of it staying here, right beside the page with the zero on it.\n“Can I tell Rosa?” Maya asked.\n“I expect she'll want to hear it from you.”\nOutside, Leo held up his drawing. “I can make a new sign. A small one this time. Just the bus and the new time.”\nMaya looked at the seven wheels. “People might wait for that bus and let Rosa go right by.”\nLeo folded the paper and put it away. “I'll give it four.”\nThey walked to the stop. The sign about Friday was still there. Maya stood in front of it and counted back ten minutes from the time the bus would come on Monday. That was when she and Leo usually had their hands in the sink at school. She could almost feel the cold water on her fingers.\n“Think you'll finish your picture on Monday?” she asked.\n“If you stop asking me when I'll finish it.”\nShe bumped his arm with hers. He bumped her back.\nAcross the street, a light came on above the door where the cleaner worked. Maya could just see her through the glass, setting a chair on top of a table. Maya crossed the street to tell her about Monday."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "folded",
+     "def": "Bent one part over another part."
+    },
+    {
+     "word": "counter",
+     "def": "A high table where workers help people."
+    },
+    {
+     "word": "manager",
+     "def": "The person who makes decisions about how a place is run."
+    },
+    {
+     "word": "clipboard",
+     "def": "A hard board that holds paper so you can write on it."
+    },
+    {
+     "word": "zero",
+     "def": "The number 0, meaning none."
+    },
+    {
+     "word": "nerve",
+     "def": "The feeling that you can do something even when you are afraid."
+    },
+    {
+     "word": "bumped",
+     "def": "Hit lightly."
+    }
+   ],
+   "read_aloud": "The manager put down the phone and came back to the counter. “We can start Monday. The last bus will come ten minutes later for one month. We'll count how many people ride each night.”\nMaya looked up. “So it's still running after Friday?”",
+   "questions": [
+    {
+     "q": "What did Maya bring to the bus office?",
+     "choices": [
+      "A picture of Rosa",
+      "A list of names and times",
+      "A wet sign",
+      "A box of brushes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many people rode the last bus on Thursday?",
+     "choices": [
+      "Two",
+      "Twelve",
+      "One",
+      "Nobody"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why couldn't Maya promise that all twelve people would ride every night?",
+     "choices": [
+      "Some would get rides home.",
+      "Some lived near the office.",
+      "Some worked on the bus.",
+      "Some had left town."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How long did the manager agree to try the later time?",
+     "choices": [
+      "One night",
+      "One week",
+      "One month",
+      "One year"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who did Maya cross the street to tell about Monday?",
+     "choices": [
+      "Leo's dad",
+      "The cleaner",
+      "Her mom",
+      "Rosa"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Outside the bus office",
+    "Twelve names and times",
+    "Nobody rode Thursday",
+    "Some nights, rides home",
+    "Ten minutes later",
+    "The cleaner hears next"
+   ],
+   "dictation": [
+    "It had twelve names on it, with a time beside each one.",
+    "The manager put the two pages side by side.",
+    "Maya had already tried it once, very quietly."
+   ]
+  },
+  {
+   "id": "s5-u23-c5",
+   "n": 5,
+   "title": "A Seat by the Window",
+   "pages": [
+    {
+     "text": "On the first night of the new bus schedule, Maya watched the clock at the back of the art room. It was two minutes before the end of class, and Leo still had his brush in his hand.\nFor weeks, he'd been painting the view from his kitchen window. There were the backs of three houses, a wall with a broken top, and a tree that leaned over it. Tonight he'd painted a light in one of the windows.\nMaya stood beside his easel. \"I thought you were done ten minutes ago.\"\n\"So did I.\" Leo put his brush down. Then he picked it up again.\n\"What is it this time?\"\n\"The light on the wall.\" He pointed with the end of his brush. \"If somebody turns on a light, it has to go somewhere.\"\nHe drew a thin yellow streak across the top of the wall. Then he pulled back his hand and looked at the picture. Around them, chairs went back under tables and bags came up off the floor.\n\"Done,\" he said, just as the teacher called time."
+    },
+    {
+     "text": "Maya took Leo's bag so he could carry the picture with both hands. At the door, she looked down and saw a line of blue paint across her thumb. It was still wet. The yellow on Leo's wall was wet, too.\n\"We could put it in my bag,\" she said.\n\"Then I'd have the same picture on both sides of my math book.\"\n\"Would that make you like math more?\"\n\"I'd have to open the book to find out.\"\nOutside, Maya started to walk as fast as she always did when they left class. Leo kept up for half a block before he said, \"We can walk, you know.\"\nMaya slowed down. At the next corner, she waited for the light to change, even though there were no cars coming. She could see the bus stop from there. A streetlight shone on the little shelter and the bench inside it.\nThere was a new timetable on the post. From across the street, Maya couldn't read the times, but she could see that the paper was clean and white.\nShe could also see that the bench was empty."
+    },
+    {
+     "text": "Maya crossed the street and went straight to the timetable. She ran her finger down the times until she came to the last one. There it was, ten minutes later than before. When she took her hand away, there was a little blue mark next to it.\n\"Well,\" Leo said, looking at the bench. \"At least we'll get a seat.\"\nMaya knew he was trying to make her laugh. She sat down and took out the list she'd brought to the bus office. She had folded it so many times that it was starting to split along one side.\n\"I told the cleaner tonight,\" she said. \"I saw her this morning. She said she'd come.\"\nLeo rested one end of the picture on the bench. The other end wobbled, and Maya put a hand under it.\n\"What if she got a ride?\" Maya asked.\n\"Then she got home early. She'll come another night.\"\nMaya looked down the street again. She'd told the manager that some people would get rides on some nights. She'd just hoped they wouldn't all do it on the first night."
+    },
+    {
+     "text": "A car went past. Then a man came around the corner with a bag of food. He walked right past the stop, and Maya looked down at the list again.\n\"You two going to sit there all night?\" a woman called.\nMaya looked up. The cleaner was coming around the corner, pulling on her coat as she walked. Behind her were the two students from art class. One of them had a brush sticking out of his bag, its bristles still white with paint. Several other people were coming up behind them.\n\"I thought you might have gone home,\" Maya said to the cleaner.\n\"I tried. The woman I work with offered me a ride, but she was still on the phone when I finished. So I told her I'd take the bus. It felt good to say that.\"\nOne of the students looked at Leo's picture. \"You finished it! How'd you get the light to look like that?\"\nLeo opened his mouth to answer. Just then, two bright lights swept across the wall behind the bench, and everybody turned to look."
+    },
+    {
+     "text": "The bus pulled up to the curb. For a second, Maya could see Rosa through the front window, looking down at the clock. Then Rosa looked up. Her eyes moved from Maya and Leo to the people behind them. She opened the doors and smiled.\n\"Look at that. For once, I'm the one who had to wait.\"\n\"How long?\" Leo asked.\n\"One whole minute. I thought I'd have to get out and walk around to keep warm.\"\nThe cleaner laughed and got on first. The two students followed her, and the people behind them moved up close to the doors. Maya and Leo stepped to one side to give everyone room. Maya had meant to count the people as they got on, but a man stopped to hold Leo's bag while Leo turned the picture sideways to get it through the door. By the time Maya had both feet on the bus, people were already sitting down.\n\"There's a seat by the window,\" Leo said. He took his bag back and put it on the floor between his shoes. \"Want to hold the picture?\""
+    },
+    {
+     "text": "Maya sat by the window and held Leo's picture flat on her knees. As the bus pulled away, the light inside made it hard to see the street. For a while, all she could see in the glass was her own reflection and, just behind her, the cleaner leaning back with her eyes closed.\n\"How many did we get?\" Leo asked.\n\"I lost count.\"\n\"Really? You counted me twice last night to make sure I was coming.\"\n\"You said 'maybe' the first time.\"\n\"I hadn't finished my picture.\"\nAt the next stop, one person got off and another got on. Maya moved one hand to let the man beside her pass, then put it back under the picture. The yellow paint caught the light every time the bus went past a store.\nWhen they turned onto Maya's street, Leo reached for the picture, but she held on to it until the bus came to a full stop. Out the window, she could see the light her family had left on for her. This time, nobody had needed to come and get her."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "easel",
+     "def": "A stand that holds a picture while you paint."
+    },
+    {
+     "word": "streak",
+     "def": "A long, thin mark."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved a little from side to side."
+    },
+    {
+     "word": "bristles",
+     "def": "The hairs on a brush."
+    },
+    {
+     "word": "reflection",
+     "def": "The picture you see in glass or still water."
+    }
+   ],
+   "read_aloud": "Maya slowed down. At the next corner, she waited for the light to change, even though there were no cars coming. She could see the bus stop from there. A streetlight shone on the little shelter and the bench inside it.",
+   "questions": [
+    {
+     "q": "What does Leo add to his picture at the end of class?",
+     "choices": [
+      "A tree",
+      "A yellow line",
+      "A blue door",
+      "A broken window"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Maya see when she first looks at the bus stop?",
+     "choices": [
+      "Rosa's bus",
+      "A man with food",
+      "The cleaner",
+      "An empty bench"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who comes around the corner with the cleaner?",
+     "choices": [
+      "Two art students",
+      "Leo's dad",
+      "Maya's family",
+      "The art teacher"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who gets on the bus first?",
+     "choices": [
+      "Maya",
+      "Leo",
+      "The cleaner",
+      "An art student"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Maya hold the wet picture on the way home?",
+     "choices": [
+      "In Leo's bag",
+      "On her knees",
+      "Under her seat",
+      "Against the window"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Leo finishes his picture",
+    "They walk to the stop",
+    "The bench is empty",
+    "People come around the corner",
+    "Rosa opens the doors",
+    "Maya holds the picture"
+   ],
+   "dictation": [
+    "Maya took Leo's bag so he could carry the picture with both hands.",
+    "When she took her hand away, there was a little blue mark next to it.",
+    "The yellow paint caught the light every time the bus went past a store."
+   ]
+  }
+ ]
+}

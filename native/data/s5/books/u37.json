@@ -1,0 +1,630 @@
+{
+ "unit": 37,
+ "title": "The Night the Screen Went Dark",
+ "kind": "Realistic Fiction",
+ "names": [
+  "Lena",
+  "Sam"
+ ],
+ "keys": [
+  "Last bus movie",
+  "Early crowd",
+  "Shortcut through the park",
+  "Broken projector",
+  "Paper bus shadow",
+  "The cook helps",
+  "Paying for the repair",
+  "Another bus ride"
+ ],
+ "journal": [
+  "Day 1. What might the cook want people to know about his ride home?",
+  "Day 2. Write about a time you took a different street while driving for work. What happened?",
+  "Day 3. How do Lena and Sam turn the paper bus into a show?",
+  "Day 4. Write about someone who helped you on a hard day of driving for work. What did they do?"
+ ],
+ "opinion": [
+  "Day 1. Do you think Lena should have asked Sam to help carry the projector? Why?",
+  "Day 2. Do you think Lena should have told Sam about the fall on the phone? Why?",
+  "Day 3. Do you think the shadow show is worth trying? Why?",
+  "Day 4. Do you think the cook did the right thing when he called out? Why?"
+ ],
+ "summary_prompt": "Summarize the whole book from the making of the movie to Lena and Sam's plans for their next ride.",
+ "model_summary": "Lena and Sam make a movie about people who ride the last bus home from work. They plan to show it at the town hall. Lena takes a shortcut through the park with the projector on a cart. It falls down some steps and breaks. Lena is afraid to tell Sam, but she shows him what happened. Then she sees the shadow of a paper bus on the wall. They use the paper bus and the voices from the movie to put on a shadow show. When a paper wheel falls off, a cook in the front row makes everyone laugh. The next morning, Lena offers to help pay for the repair. Later, she and Sam decide to ride the bus to the end of the line and see who is still on it.",
+ "chapters": [
+  {
+   "id": "s5-u37-c1",
+   "n": 1,
+   "title": "One Night Only",
+   "pages": [
+    {
+     "text": "At eleven at night, the bus doors opened in front of Lena and Sam. There were only four people inside. One man was asleep with his head against the window.\n\"We can still go home,\" Sam said.\n\"We are going home,\" Lena said. \"Just the long way.\"\nShe got on first. Sam followed with his phone in his hand. They had tried to make two short movies that summer. The first one was about a dog that kept walking out of the picture. The second one was about Sam's little brother, who wanted five dollars every time he had to say his one line.\nThis time, Lena wanted to make a movie about the last bus of the night. She had seen it go past her house for years. From her room, she could see the lights inside and sometimes a face at the window. She wanted to know who was still out when most of the town had gone to bed.\nSam sat next to her and held up his phone. On the screen, Lena could see the empty seat across from them."
+    },
+    {
+     "text": "\"Good start,\" she said. \"We've made a movie about a seat.\"\nAt the next stop, a man got on with a white bag under his arm. He sat across from Lena and put the bag beside him.\n\"Can we ask you something for a movie?\" Lena said.\nThe man looked down at his shirt. There was a dark spot on it. \"You picked a good night. I only dropped one thing on myself.\"\n\"What did you drop?\" Sam asked.\n\"Soup. You can put that in the movie. My boss already knows.\"\nHe said they could record him, so Sam held up his phone. The man told them he was a cook. He got on at this stop six nights a week. The white bag held two pieces of bread.\n\"I make dinner for fifty people, then go home and eat toast.\"\nSam laughed so hard the picture moved. Lena asked the cook to say it again. The second time, he put on a deep voice and looked right at the phone. That made Sam laugh even harder.\n\"Use the first one,\" the cook said as he got up to leave. \"I sound like my dad in the second one.\""
+    },
+    {
+     "text": "They rode the bus again the next night. This time, Lena met a woman who cleaned rooms at the hospital. She said they could record her voice, but she kept her face turned away from the phone. Lena asked what she liked about the ride home.\n\"This part,\" the woman said. \"After we turn here, you can see the river.\"\nLena had lived in town all her life. She had never seen the river from the bus. She moved over to the window. Out on the water, the lights from the bridge broke into long yellow lines.\n\"There it is,\" the woman said. She sounded as happy as if someone had just turned the lights on for her.\nLater, they talked to a rider who worked at a store. He got off with them near Lena's house. His daughter was waiting for him at the stop with a bike. She walked it beside him, and he carried her bag. Before they turned the corner, the girl said something that made him laugh.\nSam had already put his phone away. Lena was glad they got to see it anyway."
+    },
+    {
+     "text": "On Saturday, Sam brought his phone over to Lena's house. Lena cut the movie down to six minutes while Sam ate most of the bread her mother had left on the table. They put the empty seat at the start. A second later, the cook came down the bus and sat in it.\n\"See?\" Sam said. \"The seat was important.\"\nThey watched the whole thing with the sound up. Lena heard the doors open and close, the cook talk about toast, and the woman say, \"There it is.\" Sam had held his phone so still at the window that the bus seemed to be standing in the middle of the river.\nLena reached for her phone and called the town hall. She had been helping there on Saturdays since she turned sixteen. The hall manager had asked her weeks ago if she wanted to run a movie night. This time, Lena said yes.\n\"What if only our moms come?\" Sam asked after she hung up.\n\"Then we can ask them to sit far apart so it looks like more people.\""
+    },
+    {
+     "text": "Sam made a poster with a bus cut out of blue paper. Lena wrote ONE NIGHT ONLY across the top. They put it up by the front door of the town hall, with the time in big numbers at the bottom. Then Lena took a picture of it and sent it to the people from the bus who had given her their numbers.\nThe cook wrote back first. He said he had the night off. Then he asked if there would be toast.\nOn the night of the show, Lena got to the hall nearly an hour early. Light from the front doors fell across the floor. Inside, Sam was pulling chairs out of a room at the back. He had set up half a row when two people came in and asked where they should sit.\n\"Anywhere you like,\" Lena said.\nOne of them looked at the six chairs. \"You sure?\"\nLena laughed and went to help Sam. By the time they finished the second row, there were people waiting by the doors. One little boy kept looking up at the paper bus. He wanted to know if he could sit close to the front."
+    },
+    {
+     "text": "Lena found the boy a chair. When she turned around, Sam was standing beside her with his phone out.\n\"We've got forty minutes,\" he said. \"Where's the projector?\"\nLena looked at the blank wall. The manager had left the projector in a room at the other end of the park. Lena had said she would bring it over before anyone came. She had thought she would have the hall to herself for a while.\n\"I'll go with you,\" Sam said. He put his phone in his pocket.\nJust then, three more people came through the door. One of them held it open for someone still coming up the walk. Lena could hear chairs moving behind her. The little boy had pulled his chair so close to the wall that he could reach out and touch it.\n\"Stay here,\" she told Sam. \"I can get it on my own. There's a cart in the room.\"\n\"Okay,\" he said. \"I'll find us two seats.\"\nLena took the room key from her pocket and pushed open the door. On her way out, she held it for an older woman who was coming in.\n\"Is this where the bus movie is?\" the woman asked.\n\"Right here,\" Lena said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rider",
+     "def": "A person who is on a bus, bike, or other thing that takes them somewhere."
+    },
+    {
+     "word": "record",
+     "def": "To save what you see or hear so you can see or hear it again."
+    },
+    {
+     "word": "toast",
+     "def": "Bread that has been heated until the outside is brown and hard."
+    },
+    {
+     "word": "poster",
+     "def": "A large piece of paper with words or pictures that people put up for others to see."
+    },
+    {
+     "word": "projector",
+     "def": "A machine that uses light to show a large picture or movie on a wall."
+    },
+    {
+     "word": "cart",
+     "def": "A small thing with wheels that you push or pull to carry things."
+    }
+   ],
+   "read_aloud": "Lena heard the doors open and close, the cook talk about toast, and the woman say, \"There it is.\" Sam had held his phone so still at the window that the bus seemed to be standing in the middle of the river.",
+   "questions": [
+    {
+     "q": "Why does Lena want to ride the last bus?",
+     "choices": [
+      "To get to the hospital",
+      "To see who rides it",
+      "To look for her brother",
+      "To bring dinner home"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the cook say he eats at home?",
+     "choices": [
+      "Soup",
+      "Rice",
+      "Eggs",
+      "Toast"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the woman like to see on her way home?",
+     "choices": [
+      "The river",
+      "The town hall",
+      "The store",
+      "The park"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the little boy want to do?",
+     "choices": [
+      "Make a paper bus",
+      "Ride the last bus",
+      "Sit near the front",
+      "Open the doors"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Lena tell Sam she can get by herself?",
+     "choices": [
+      "The poster",
+      "The projector",
+      "His phone",
+      "Two chairs"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The last bus",
+    "The cook eats toast",
+    "Lights on the river",
+    "A six-minute movie",
+    "People come early",
+    "Lena goes alone"
+   ],
+   "dictation": [
+    "Sam followed with his phone in his hand.",
+    "The man told them he was a cook.",
+    "They watched the whole thing with the sound up."
+   ]
+  },
+  {
+   "id": "s5-u37-c2",
+   "n": 2,
+   "title": "Three Little Steps",
+   "pages": [
+    {
+     "text": "Lena put the projector on the cart and gave it a little push. It was heavier than it looked, but the wheels moved easily over the floor. She put the long black cord beside it. Then she put her phone in her back pocket and pushed the cart out the door.\nSam had offered to come back for her. She had told him to stay at the hall. People were already there, and somebody had to show them where to sit.\nBesides, she liked the idea of Sam looking up from the chairs and seeing her come through the door with everything he needed. He had done most of the work on the sound for their movie. He could hear a bus door open under three people talking. Lena could hardly hear her own phone when it was in her pocket.\nAt the corner, she stopped. The road went all the way around the park. The path went right through it. From where she stood, she could see a light over the back door of the town hall.\nShe took the shortcut."
+    },
+    {
+     "text": "At first, the park path was even better than the road. There were no cars to wait for, and she could walk right down the middle. The black cord moved a little every time a wheel hit a stone. Lena stopped and set it on top of the projector.\nShe thought about the part of the movie where the cook got on the bus. He had been so tired that he had sat down before he even saw the camera. Then Sam had asked what he liked to eat after work.\n\"I make dinner for fifty people, then go home and eat toast,\" the cook had said.\nHe had looked straight at the camera when he said it. Lena hoped people would laugh in the right place. She hoped he would come and hear them.\nAs she came out from under the trees, she saw the steps. There were only three. She knew them well. She'd gone down them on her bike once, and her feet had come off the pedals.\nShe stopped the cart with its front wheels just before the first step."
+    },
+    {
+     "text": "Lena looked back along the path. She could go all the way around. Or she could get the cart down three little steps and be at the hall before Sam even thought to call.\nShe went down the first two steps herself. Then she turned and took the handle with both hands. She would pull the front wheels over the edge and let them down, nice and slow. Once they were on the first step, she could do it again.\nThe front wheels dropped sooner than she thought they would. The cart hit the first step hard. The projector slid forward. Lena let go of the handle and reached for it. Her fingers caught the cord, but the projector was already falling.\nIt hit the next step and turned over. The cord ran through her fingers and landed beside it. For a second there was no sound at all. Then the cart rolled down one more step and hit the back of her shoe.\nLena stood there with both hands still out, as if there were something left to catch."
+    },
+    {
+     "text": "She picked up the projector and turned it over. The top had a white mark where it had hit the step. She ran her hand over the mark. For one good second, she thought that was all.\nThen she looked at the lens, the round piece of glass at the front. A crack went right across it. Near the bottom, a small piece of glass was missing. She saw it on the step by her foot. It was no bigger than a bit of ice you might find at the bottom of a glass.\nHer phone rang. She let it ring twice before she took it out.\n\"Where are you?\" Sam asked. She could hear chairs moving behind him. \"I've got a place for the projector. Just come in the back.\"\nLena looked up at the light over the door. She could see it from right where she stood.\n\"I'll be there in a minute.\"\nShe ended the call. Sam was going to leave a space for her on the table. She could almost see him moving things out of the way."
+    },
+    {
+     "text": "Lena carried the projector down the last step and set it on the ground. Then she lifted the empty cart down after it. The cart was so light that she could have done it with one hand.\nShe stood looking at the two things on the ground. She could have done exactly this a minute ago. She could have taken two trips down the steps. The hall was so close that she could hear someone laugh when the back door opened.\nA woman came out holding the hand of a little boy. The boy jumped down from the door with both feet. His mother said, \"Careful,\" after he had already landed.\nLena set the projector back on the cart. She turned the broken glass toward herself. Every few feet she put a hand on top to keep it steady, even though the ground was flat now.\nAt the back door, she heard Sam inside. \"Sure,\" he was saying. \"You can sit anywhere you like.\"\nShe had heard him say those words a dozen times that evening. This time, she stayed outside until he finished."
+    },
+    {
+     "text": "Lena pulled the door open and brought the cart inside. The room was warm. Somebody had put a chair in front of the door to hold it open, and Lena had to turn the cart sideways to get past it.\nFrom there, she could see down the space between the chairs. The cook was in the front row. He had a clean blue shirt on. In the movie, he wore a white shirt with a dark spot on the front. He had tried to cover the spot with his hand until Sam asked him about dinner. Then he forgot all about it.\nThe cook saw Lena and lifted a hand. She lifted hers. He turned back toward the white wall where he thought the movie would be. The seat next to him was empty, and he had his coat folded across his knees.\nLena had been thinking about what she could say if Sam asked why she'd taken so long. Now she knew what she had to tell him first.\nSam came down the side of the room toward her. She took her hand off the cart.\n\"Sam,\" she said. \"I dropped it.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cord",
+     "def": "A long covered wire that brings power to something."
+    },
+    {
+     "word": "shortcut",
+     "def": "A way to get somewhere that takes less time."
+    },
+    {
+     "word": "pedals",
+     "def": "The parts of a bike you push with your feet to make it go."
+    },
+    {
+     "word": "lens",
+     "def": "A piece of glass that bends light to make a picture clear."
+    },
+    {
+     "word": "crack",
+     "def": "A thin line where something hard has started to break."
+    },
+    {
+     "word": "steady",
+     "def": "Held so it does not shake or move."
+    },
+    {
+     "word": "sideways",
+     "def": "With the side going first."
+    }
+   ],
+   "read_aloud": "The front wheels dropped sooner than she thought they would. The cart hit the first step hard. The projector slid forward. Lena let go of the handle and reached for it. Her fingers caught the cord, but the projector was already falling.",
+   "questions": [
+    {
+     "q": "Where does Lena take a shortcut?",
+     "choices": [
+      "Past the bus stop",
+      "Through the park",
+      "Behind the school",
+      "Across the hall"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Lena catch when the projector falls?",
+     "choices": [
+      "A wheel",
+      "The lens",
+      "Her phone",
+      "The cord"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What part of the projector breaks?",
+     "choices": [
+      "The front glass",
+      "The top",
+      "The cord",
+      "The back"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Lena tell Sam on the phone?",
+     "choices": [
+      "She needs his help.",
+      "She has gone home.",
+      "She'll be there in a minute.",
+      "She's waiting by the road."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is sitting in the front row?",
+     "choices": [
+      "The little boy",
+      "The cook",
+      "Sam",
+      "The boy's mother"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Projector on the cart",
+    "Shortcut through the park",
+    "Three steps ahead",
+    "Projector falls and breaks",
+    "Sam calls from inside",
+    "Lena tells Sam"
+   ],
+   "dictation": [
+    "The front wheels dropped sooner than she thought they would.",
+    "Lena carried the projector down the last step and set it on the ground.",
+    "The boy jumped down from the door with both feet."
+   ]
+  },
+  {
+   "id": "s5-u37-c3",
+   "n": 3,
+   "title": "A Bus Made of Paper",
+   "pages": [
+    {
+     "text": "Lena found Sam by the hall door. He had one hand on the wall, right under their movie poster. On it, a little paper bus was on its way past a row of dark houses.\n“You made it,” he said. “Come on. I saved you a seat.”\n“Can you come out here for a second?”\nSam followed her into the hallway. Lena pulled back the coat she had put over the projector. A small piece of glass fell onto the cart.\nSam looked at the glass. “What happened?”\n“I took it through the park. It fell down the steps.”\n“You said you'd be here in a minute.”\n“I know.”\n“Had it already fallen when I called?”\nLena nodded. Sam took his hand off the cart. Out in the hall, someone called to a friend to come sit with them. The friend called back that she was getting a cup of water first. They sounded like they had all the time in the world.\n“The cook is here,” Lena said. “I saw him in the front row.”\n“I know. I asked him to come.” Sam looked through the open door. “Now I have to ask him to go home.”"
+    },
+    {
+     "text": "Sam started for the door. Lena put a hand on his arm, then took it away.\n“Wait. There might be another projector in the building.”\n“You think so?”\n“I can ask.”\nThe woman at the front desk called the hall manager. He was on his way back to the building. She said they could wait in the little room next to the hall. The manager would come find them there.\nLena pushed the cart into the room. Sam came in behind her with their poster. He set it down on a table beside a roll of tape.\n“Why did you take it down?” Lena asked.\n“It says the movie starts at seven.”\nLena looked at her phone. It was two minutes past. She could hear somebody moving chairs on the other side of the wall.\n“I could have helped you with the steps,” Sam said.\n“I should've called you from the park.”\n“Yeah,” he said. “You should've.”\nHe sat down. Lena pulled up a chair, too, but she stayed on her feet. Every time she heard someone pass the door, she looked up. She had never wanted to see the hall manager so badly in her life."
+    },
+    {
+     "text": "The little bus had come loose at one end. Lena pulled it off the poster and held it by a wheel. One of the windows had a hole in it. She and Sam had cut it out so the yellow paper behind it would show. Now she could see her finger through the hole.\nLena turned on the light on her phone to look for a piece of tape under the table. Her hand passed in front of the light. On the wall, a bus as big as her arm went by.\n“Sam. Look.”\nHe looked up just as the bus went off the wall.\n“Wait,” she said. “Here it comes again.”\nShe moved the paper back into the light. The bus had two round wheels and a bright square window. She tipped it a little, and it went up a hill that only she could see.\n“Can you make it stop?” Sam asked.\nLena held the paper still.\n“At the bus stop,” he said. “Where the cook gets on.”\nLena looked down at her phone. “We have his voice right here.”"
+    },
+    {
+     "text": "Sam stood the phone up against the roll of tape. Lena turned off the room light. With the door half open, she could still see enough to find the little picture of their movie on the phone screen.\n“You drive,” she told Sam. “I'll play it.”\nShe touched the screen. They heard the bus pull up, then the sound of its doors. Sam moved the paper bus across the wall. By the time he stopped it, the cook was already talking.\n“I make dinner for fifty people, then go home and eat toast.”\nSam made the bus wait. The doors shut in the movie, and the sound of the bus grew softer. On the wall, it was still at the stop.\n“Go,” Lena said.\n“Now?”\n“About three seconds ago.”\nShe went back to the start. This time Sam sent the bus across the wall so fast that the cook was still getting on when it went around the corner.\n“That's the last bus,” Sam said. “He'd better run.”\nLena laughed once, before she could help it. Then a chair moved in the hall, and she remembered how many people were waiting."
+    },
+    {
+     "text": "They tried again with the woman who cleaned the school. In the movie, she got on with a bag of books that kids had left behind. She was taking them home to fix their torn pages.\nSam stopped the bus too soon. Lena tried to stop the sound, but her hand went in front of the light. For a second her thumb was bigger than the bus.\n“We can do it again,” she said.\n“How many times?”\nLena put the phone down. In the hall, the cook said something she couldn't quite hear. A few people laughed. It was easy to pick out his voice now. She had heard it so many times while they worked on the movie.\nSam set the paper bus on the table. “When we talked to him on the bus, remember how he stopped to think?”\n“He asked if bread counted as dinner.”\n“And you waited for him.” Sam picked up the bus again. “What if I pull up to his stop and wait? Then he can tell us when he's ready to go.”\n“You mean he could say his part right here?”"
+    },
+    {
+     "text": "“If he wants to.”\nLena opened the door a little wider. The cook was still in the front row. So was the woman with the books. Lena could see a paper cup in one of her hands. The other was on the empty chair beside her, as if she was saving it for someone.\n“We could ask both of them,” Lena said.\nSam came to the door. “And the man by the window. He could tell us which stop is his.”\n“What about the people who couldn't come?”\n“We can still play their voices. One at a time.” He ran the bus along the edge of the table. “I stop here. You play a bit. When it's done, you tell me to go.”\nLena tried it without the phone. She said, “This is my stop,” and put her hand up. Sam stopped the bus. He waited until she dropped her hand to move it again.\nOut in the hall someone asked if they should turn off the lights. Lena reached for the door, then looked back at Sam.\n“Will you come out with me?” she asked. “I want to tell them what happened.”\nSam put the paper bus in his pocket. “Yeah. Come on.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "hallway",
+     "def": "a long space inside a building that leads to rooms"
+    },
+    {
+     "word": "manager",
+     "def": "a person who is in charge of a place"
+    },
+    {
+     "word": "tape",
+     "def": "a thin piece of material that sticks to things"
+    },
+    {
+     "word": "wheel",
+     "def": "a round part that turns to let a bus or car move"
+    },
+    {
+     "word": "screen",
+     "def": "the part of a phone or other thing where pictures and words appear"
+    }
+   ],
+   "read_aloud": "Lena turned on the light on her phone to look for a piece of tape under the table. Her hand passed in front of the light. On the wall, a bus as big as her arm went by.\n“Sam. Look.”\nHe looked up just as the bus went off the wall.",
+   "questions": [
+    {
+     "q": "When did Sam find out the projector was broken?",
+     "choices": [
+      "When Lena called from the park",
+      "When Lena pulled the coat back",
+      "When the cook came in",
+      "When the hall manager called"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Sam take down the poster?",
+     "choices": [
+      "He needed the paper bus.",
+      "It was too dark to see it.",
+      "He wanted to fix a window.",
+      "It said the movie started at seven."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What made the shape of the bus appear on the wall?",
+     "choices": [
+      "Lena's phone light",
+      "A light in the hall",
+      "The movie projector",
+      "A light outside the window"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What went wrong when they first tried the show?",
+     "choices": [
+      "The cook's voice was gone.",
+      "The paper bus lost a wheel.",
+      "The bus moves and sounds came at different times.",
+      "The phone fell off the table."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did Sam think the cook could help?",
+     "choices": [
+      "By holding up the phone",
+      "By telling his part when he was ready",
+      "By turning off the hall lights",
+      "By moving the paper bus"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lena shows the damage",
+    "Sam wants everyone home",
+    "Waiting for the manager",
+    "A bus shadow",
+    "The sounds come early",
+    "Ask the riders"
+   ],
+   "dictation": [
+    "A small piece of glass fell onto the cart.",
+    "The little bus had come loose at one end.",
+    "The bus had two round wheels and a bright square window."
+   ]
+  },
+  {
+   "id": "s5-u37-c4",
+   "n": 4,
+   "title": "All Aboard",
+   "pages": [
+    {
+     "text": "Lena stood in front of the room. From there she could see every face, which seemed wrong. When you were in a movie, at least you couldn't see the people looking back at you.\nSam stood by the wall with the paper bus in his hand. He gave her a little nod.\n\"I dropped the projector,\" Lena said. \"I tried to take it down the park steps on a cart. It fell out, and the glass broke. I'm sorry. I know you came to see our movie.\"\nA man near the back put on his coat. Lena couldn't blame him. She almost wished she had a coat on, too, so she could put her hands in her pockets.\n\"We still have the sound from the movie,\" she said. \"And we have a bus. It's made of paper, but it can get all the way across this wall. Will you stay for a shadow show?\"\nFor a second the crowd was quiet. Then the cook in the front row took off his coat.\n\"How long till the bus comes?\" the cook asked."
+    },
+    {
+     "text": "\"About a minute,\" Lena said.\n\"Good. The real one takes longer.\"\nThe man at the back sat down with his coat still on. Sam set his phone on a table with its light pointing at the wall. Lena put her own phone beside the little speaker. She had the first clip ready to play. It was just the sound of the bus door opening, but they had missed it twice when they tried the show by themselves.\nSam went to the front row. \"Can you help us?\" he asked. \"When I stop the bus, someone can tell me where we are. We need three stops.\"\n\"The hospital,\" said a girl in a blue shirt.\n\"The food store,\" said the woman next to her.\nThe cook put up his hand. \"How about my kitchen?\"\n\"That's three,\" Sam said. He went back to the table and held up the paper bus. Its shadow covered half the wall.\n\"All aboard!\" he called.\nSomeone turned off the hall lights. Lena could still see her own hands in the light from her phone. She pressed play, and the bus door opened with a long, soft sound. A few people in the front row moved their feet as if they were making room for someone to get on."
+    },
+    {
+     "text": "Sam stopped the bus and looked at the girl in blue.\n\"Hospital,\" she said in a whisper.\n\"A little louder for the back seats,\" Sam said.\n\"Hospital!\" she called. This time she sounded like she had been doing it every night for years.\nLena played the voice of a woman who cleaned rooms at the hospital. \"My shoes are white when I leave home,\" the woman said. \"That's all I'm going to tell you about my shoes.\"\nThe girl in blue laughed first. Her white shoes were just about the only things Lena could see in the front row.\nLena waited for the room to get quiet before she played the sound of the door closing. Sam waited with her. Then the bus moved.\nAt the food store, the woman in the front row called out the stop before Sam had even put his hand down. Lena played a voice from the movie. A young man said he brought home the bread the store couldn't sell. His brother always met him at the door.\n\"Does he say hello?\" Sam had asked him in the movie."
+    },
+    {
+     "text": "\"No. He says, 'What kind?'\"\nBy the time they reached the kitchen, Lena had stopped looking at the clock. She looked at Sam's hand and listened for the people in the front row. When the cook called his stop, she knew just when to press play.\n\"I make dinner for fifty people, then go home and eat toast,\" said the cook's voice. In the movie, he had still been wearing his apron. Here in the hall he had on a good shirt, but he was sitting with his hands folded just as he had on the bus.\nSam started to move the bus again. One paper wheel caught on his finger and fell off.\nThe wheel fell through the light. On the wall it looked as big as a dinner plate. Then it landed on the table, where it was no bigger than a coin.\nSam held the bus in the air. Lena could see him looking at the wheel. She had a piece of tape in her pocket, but before she could get it out, the cook stood up."
+    },
+    {
+     "text": "\"That's all right. I'll walk from here,\" he called.\nFor a second Lena could hear one person laughing. Then laughter filled the whole room. The cook took two big steps past his chair, as if he were getting off a real bus. The girl in blue moved her feet to let him pass.\nLena found the sound of the bus door one more time. Sam moved the bus slowly toward the end of the wall. It still had one wheel, and he made it go up and down a little as it went. When it was gone, people started to clap. Lena heard the cook clap twice, very loud, right before the lights came on.\nPeople took their coats and went out into the night. The cook stayed in his seat while Lena and Sam picked up their phones. He had found the little wheel. He put it on the table next to the bus.\n\"I do walk home sometimes,\" he said. \"When I miss the last one. Takes me an hour and ten minutes. I know because my daughter timed me once.\""
+    },
+    {
+     "text": "\"Did she walk with you?\" Lena asked.\n\"She was at home. She called me when I left work and stayed on the phone the whole way. She was nine. She kept saying she wasn't tired, and then I'd ask her something and hear nothing at all. Five seconds later she'd come back with 'I'm still here.'\"\nHe smiled down at the paper bus.\n\"I take the late shift so I can walk her to school in the morning,\" he said. \"When I catch that bus, I get home in time to sleep. Then we can take the long way to school, past the ducks. She likes to count them. So do I, now.\"\nLena thought of the cook in their movie. They had asked him what he ate after work, and he'd given them a line they both loved. She wondered what else she might have heard if she'd stayed in the seat beside him for one more stop.\n\"How many ducks?\" Sam asked.\n\"Six on a good day. Eight if you count the ones she says are just hiding.\""
+    },
+    {
+     "text": "Lena laughed. Then she saw the clock over the door. \"Are we going to make you miss it tonight?\"\nThe cook looked up. \"I've got four minutes. Two if I stop to put my coat on right.\"\nHe put it on as he went out, with one side hanging lower than the other. Lena and Sam stood in the open door. They could see the bus stop from there, and they watched until the bus pulled up and the cook got on.\nSam held up the paper wheel. \"What do you think? Put it back?\"\nLena took the tape out of her pocket. \"Yeah,\" she said. \"It's got to get home, too.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "aboard",
+     "def": "On or onto a bus, train, boat, or plane."
+    },
+    {
+     "word": "crowd",
+     "def": "A large group of people in one place."
+    },
+    {
+     "word": "speaker",
+     "def": "A thing that plays sound so people can hear it."
+    },
+    {
+     "word": "clip",
+     "def": "A short part of a movie or a piece of sound."
+    },
+    {
+     "word": "whisper",
+     "def": "A very quiet voice."
+    },
+    {
+     "word": "apron",
+     "def": "Something you wear over your clothes to keep them clean."
+    },
+    {
+     "word": "shift",
+     "def": "The hours in a day when someone is at work."
+    }
+   ],
+   "read_aloud": "The wheel fell through the light. On the wall it looked as big as a dinner plate. Then it landed on the table, where it was no bigger than a coin.\nSam held the bus in the air. Lena could see him looking at the wheel.",
+   "questions": [
+    {
+     "q": "What does Lena tell the crowd at the start?",
+     "choices": [
+      "The cook missed his bus.",
+      "She dropped the projector.",
+      "Sam lost his phone.",
+      "The movie is too long."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How do the people in the front row help?",
+     "choices": [
+      "They turn on the hall lights.",
+      "They draw a new bus.",
+      "They hold up a screen.",
+      "They call out the stops."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the cook say when the wheel falls off?",
+     "choices": [
+      "I'll walk from here.",
+      "I'll wait for the next bus.",
+      "Let's find the wheel.",
+      "Take me to the kitchen."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the cook work late?",
+     "choices": [
+      "He likes the long walk home.",
+      "He wants to eat dinner at work.",
+      "He can walk his daughter to school.",
+      "He can feed the ducks at night."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do Lena and Sam see from the hall door?",
+     "choices": [
+      "The cook gets on the bus.",
+      "The cook finds a duck.",
+      "The cook drops his coat.",
+      "The cook walks past the bus."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Lena tells the truth",
+    "The crowd stays",
+    "Front row names stops",
+    "A paper wheel falls",
+    "The cook makes everyone laugh",
+    "Why the bus matters"
+   ],
+   "dictation": [
+    "The man at the back sat down with his coat still on.",
+    "The cook stayed in his seat while Lena and Sam picked up their phones.",
+    "When it was gone, people started to clap."
+   ]
+  },
+  {
+   "id": "s5-u37-c5",
+   "n": 5,
+   "title": "The Next Ride",
+   "pages": [
+    {
+     "text": "The paper bus was still on the front table when Lena came back to the town hall the next morning. Someone had put its wheel beside it. She picked up the wheel and set it under the bus, where it belonged.\n“You came early,” said the hall manager.\n“I woke up early.” Lena had gone over what she wanted to say while she got dressed, while she ate, and all the way to the hall. Now that the manager was right in front of her, she had to start twice.\n“I work on Saturdays,” she said at last. “At the little store by the park. I could put some of my weekend pay toward the repair.”\nThe manager took a chair from under the table and sat down. She put one foot on the leg of the empty chair beside her and pushed it out for Lena.\n“How much are you thinking?” she asked.\nLena told her.\n“Let's find out what it costs first,” the manager said. “I'll take it to the repair shop when it opens.”\nLena sat down. She had been so busy getting ready to speak that she had forgotten to think about what the manager might say back."
+    },
+    {
+     "text": "The manager opened the box on the table. Lena could see the broken glass at the front of the projector. In the morning light, one little piece shone like the top of an ice cube.\n“Can they fix it?” Lena asked.\n“That's what I'm going to ask.” The manager closed the box. “Can you get the door for me?”\nLena held the door open while the manager walked out with the box in both arms. At the car, the manager put it down on the floor behind her seat.\n“I could have gone back for Sam,” Lena said. “He would have helped me carry it.”\n“Where would you go if you had to bring it over again?”\n“Around the park. By the road.”\n“How much longer would that take?”\nLena thought about it. “Four minutes, maybe.”\nA bird landed on the roof of the car. It looked down at them and then flew off.\n“Four minutes,” Lena said again. It sounded like such a small bit of time out here in the sun. Last night, when she could almost see the hall from the top of the steps, it had felt like more time than she had."
+    },
+    {
+     "text": "Before she left for the shop, the manager asked Lena to help set up for the next movie night. There were rows of chairs to put back, and the front row needed to be a little closer to the wall. A boy in that row had told her he couldn't see past the man in front of him when he moved back to sit with his dad.\nLena had just put down the first chair when Sam came in. He was holding two bags from the store. He gave Lena one. Inside was a piece of toast wrapped in paper.\n“Guess what I had for breakfast,” he said.\nLena laughed. “Did you make dinner for fifty people first?”\n“I put bread in twice. That was hard enough.”\nThey sat in the front row to eat. From her chair, Lena could reach out and touch the front table. She moved it to the side so there would be more room to walk.\n“Did he tell you his name?” Sam asked.\n“The cook? No. We asked him what time he got off work. We asked him what he ate. We never asked him his name.”"
+    },
+    {
+     "text": "Sam brushed a crumb off his knee. “I guess we can ask him next time.”\nThey set their bags on the table and got back to the chairs. Sam started at one end of a row and Lena started at the other. They met in the middle, where there was room for half a chair. Sam stood in the gap and looked down at his feet.\n“A very good seat,” he said. “If you come with your own chair.”\nLena moved two chairs to make a wider path through the room. Sam moved the rest of the row to match.\n“Were you there when the cook told us about his son?” Lena asked.\n“I was putting the wheel back on the bus. I heard some of it.”\n“He said his son tries to stay awake until he gets home. Some nights he makes it. He sits on the front steps with a glass of milk and asks his dad who was on the bus.”\n“What if he falls asleep?”\n“Then the cook tells him in the morning.”\nSam picked up the last chair in the row. “I wonder what he told him about us.”"
+    },
+    {
+     "text": "Lena thought of the paper wheel rolling off the table and the cook calling out from the front row. “I bet he told him he had to walk home.”\nThey had finished the chairs when the manager came back. She took a slip of paper out of her bag and laid it on the table. The name of the hall was at the top. Under it was a space where the shop would write down the cost.\n“The man at the shop needs to open it up,” she said. “He'll call me on Monday.”\n“Will you call me after?” Lena asked.\n“I will.” The manager looked around the hall. “Mind if I try one of these seats?”\nShe sat in the middle of the front row. Lena sat beside her, and Sam took the chair across the path. For a moment all three of them looked up at the empty wall.\n“Where were you sitting last night?” Lena asked the manager.\n“In the back. I came in just as you held up the bus.”\n“You saw the wheel fall off, then.”"
+    },
+    {
+     "text": "“I saw you look at Sam when it fell.”\nLena turned to him. “I thought you were going to stop.”\n“I almost did,” Sam said. “Then the cook said he'd walk, so I kept the bus going. It looked fine from where I was.”\n“It drove right up the wall,” Lena said.\n“Well, it only had one wheel.”\nLena put the paper bus on the table before they left. Sam set its wheel back beside it. There was a little piece of tape still stuck to the wheel, so Lena pressed it down to keep it from rolling away again.\nThey took the long way home. At the corner of the park, they could see the three steps from the road. A woman with a bag of food came down them one at a time. Lena and Sam walked on past.\nAt the bus stop, Sam leaned close to the map. The bus they had filmed went across town, past both their streets, and then out along the river. Lena could see two more stops after the last one she knew. At the very end, the blue line bent back toward town."
+    },
+    {
+     "text": "“Have you ever been out there?” she asked.\nSam shook his head. “I always get off when you do.”\nA bus came around the corner. Through the window Lena saw a girl about her age with a bunch of flowers in her lap. There was a man asleep behind her, his head against the glass. The bus went by.\n“So what should we film next?” Sam asked.\n“Let's ride all the way to the end of the line and see who's still on.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "repair",
+     "def": "work that fixes something broken"
+    },
+    {
+     "word": "cube",
+     "def": "a solid shape with six square sides of the same size"
+    },
+    {
+     "word": "wrapped",
+     "def": "covered by something put around it"
+    },
+    {
+     "word": "crumb",
+     "def": "a very small piece of bread or other food"
+    },
+    {
+     "word": "gap",
+     "def": "an open space between two things"
+    },
+    {
+     "word": "slip",
+     "def": "a small piece of paper"
+    }
+   ],
+   "read_aloud": "At the bus stop, Sam leaned close to the map. The bus they had filmed went across town, past both their streets, and then out along the river. Lena could see two more stops after the last one she knew. At the very end, the blue line bent back toward town.",
+   "questions": [
+    {
+     "q": "What does Lena offer to help pay for?",
+     "choices": [
+      "A bus ride",
+      "The projector repair",
+      "New chairs",
+      "Food for the show"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Sam bring Lena at the hall?",
+     "choices": [
+      "A glass of milk",
+      "A paper bus",
+      "A bag of flowers",
+      "A piece of toast"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the cook's son ask when his dad comes home?",
+     "choices": [
+      "Who was on the bus",
+      "When the movie starts",
+      "What his dad ate",
+      "Where his dad works"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When will the repair shop call the manager?",
+     "choices": [
+      "Friday",
+      "Saturday",
+      "Monday",
+      "Sunday"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How far does Lena want to ride next time?",
+     "choices": [
+      "To her street",
+      "To the end of the line",
+      "To the park",
+      "To the first stop by the river"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lena offers weekend pay",
+    "Projector goes to shop",
+    "Sam brings toast",
+    "The cook's son waits",
+    "Chairs for movie night",
+    "The last bus stop"
+   ],
+   "dictation": [
+    "A bird landed on the roof of the car.",
+    "They sat in the front row to eat.",
+    "Sam picked up the last chair in the row."
+   ]
+  }
+ ]
+}

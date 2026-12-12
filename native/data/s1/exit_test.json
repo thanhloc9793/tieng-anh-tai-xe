@@ -1,0 +1,337 @@
+{
+ "discrimination": {
+  "pass_ratio": 0.9,
+  "items": [
+   {
+    "target": "sheep",
+    "other": "ship",
+    "play": "target"
+   },
+   {
+    "target": "light",
+    "other": "right",
+    "play": "other"
+   },
+   {
+    "target": "then",
+    "other": "den",
+    "play": "target"
+   },
+   {
+    "target": "night",
+    "other": "light",
+    "play": "other"
+   },
+   {
+    "target": "bird",
+    "other": "bud",
+    "play": "target"
+   },
+   {
+    "target": "yet",
+    "other": "jet",
+    "play": "other"
+   },
+   {
+    "target": "pin",
+    "other": "bin",
+    "play": "target"
+   },
+   {
+    "target": "bed",
+    "other": "bad",
+    "play": "other"
+   },
+   {
+    "target": "bad",
+    "other": "bed",
+    "play": "target"
+   },
+   {
+    "target": "map",
+    "other": "nap",
+    "play": "other"
+   },
+   {
+    "target": "beer",
+    "other": "bear",
+    "play": "target"
+   },
+   {
+    "target": "they",
+    "other": "day",
+    "play": "other"
+   },
+   {
+    "target": "think",
+    "other": "sink",
+    "play": "target"
+   },
+   {
+    "target": "beige",
+    "other": "bay",
+    "play": "other"
+   },
+   {
+    "target": "bear",
+    "other": "beer",
+    "play": "target"
+   },
+   {
+    "target": "ship",
+    "other": "sheep",
+    "play": "other"
+   },
+   {
+    "target": "chip",
+    "other": "ship",
+    "play": "target"
+   },
+   {
+    "target": "fool",
+    "other": "full",
+    "play": "other"
+   },
+   {
+    "target": "car",
+    "other": "core",
+    "play": "target"
+   },
+   {
+    "target": "mama",
+    "other": "mommy",
+    "play": "other"
+   },
+   {
+    "target": "beige",
+    "other": "base",
+    "play": "target"
+   },
+   {
+    "target": "tuba",
+    "other": "tuber",
+    "play": "other"
+   },
+   {
+    "target": "pool",
+    "other": "pull",
+    "play": "target"
+   },
+   {
+    "target": "bike",
+    "other": "bake",
+    "play": "other"
+   },
+   {
+    "target": "sip",
+    "other": "zip",
+    "play": "target"
+   },
+   {
+    "target": "caught",
+    "other": "coat",
+    "play": "other"
+   },
+   {
+    "target": "wet",
+    "other": "vet",
+    "play": "target"
+   },
+   {
+    "target": "bat",
+    "other": "pat",
+    "play": "other"
+   },
+   {
+    "target": "hat",
+    "other": "cat",
+    "play": "target"
+   },
+   {
+    "target": "seat",
+    "other": "sit",
+    "play": "other"
+   },
+   {
+    "target": "core",
+    "other": "car",
+    "play": "target"
+   },
+   {
+    "target": "ship",
+    "other": "sip",
+    "play": "other"
+   },
+   {
+    "target": "van",
+    "other": "ban",
+    "play": "target"
+   },
+   {
+    "target": "cup",
+    "other": "cap",
+    "play": "other"
+   },
+   {
+    "target": "coat",
+    "other": "caught",
+    "play": "target"
+   },
+   {
+    "target": "full",
+    "other": "fool",
+    "play": "other"
+   },
+   {
+    "target": "she",
+    "other": "see",
+    "play": "target"
+   },
+   {
+    "target": "loud",
+    "other": "load",
+    "play": "other"
+   },
+   {
+    "target": "right",
+    "other": "light",
+    "play": "target"
+   },
+   {
+    "target": "rice",
+    "other": "lice",
+    "play": "other"
+   },
+   {
+    "target": "goat",
+    "other": "coat",
+    "play": "target"
+   },
+   {
+    "target": "ten",
+    "other": "den",
+    "play": "other"
+   },
+   {
+    "target": "zip",
+    "other": "sip",
+    "play": "target"
+   },
+   {
+    "target": "sit",
+    "other": "seat",
+    "play": "other"
+   },
+   {
+    "target": "boy",
+    "other": "buy",
+    "play": "target"
+   },
+   {
+    "target": "hot",
+    "other": "hat",
+    "play": "other"
+   },
+   {
+    "target": "sing",
+    "other": "sin",
+    "play": "target"
+   },
+   {
+    "target": "fan",
+    "other": "van",
+    "play": "other"
+   },
+   {
+    "target": "late",
+    "other": "let",
+    "play": "target"
+   },
+   {
+    "target": "coat",
+    "other": "goat",
+    "play": "other"
+   },
+   {
+    "target": "dip",
+    "other": "tip",
+    "play": "target"
+   },
+   {
+    "target": "pull",
+    "other": "pool",
+    "play": "other"
+   },
+   {
+    "target": "lock",
+    "other": "rock",
+    "play": "target"
+   },
+   {
+    "target": "three",
+    "other": "tree",
+    "play": "other"
+   },
+   {
+    "target": "jeep",
+    "other": "cheap",
+    "play": "target"
+   }
+  ]
+ },
+ "comprehension": {
+  "pass_ratio": 0.7,
+  "videos": [
+   {
+    "source": "ci-test-1",
+    "questions": [
+     {
+      "q_vi": "Lúc đầu truyện, thời tiết thế nào?",
+      "a_vi": "Trời nắng đẹp, không mưa."
+     },
+     {
+      "q_vi": "Bob muốn đi đâu, để làm gì?",
+      "a_vi": "Ra biển để bơi."
+     },
+     {
+      "q_vi": "Ở biển, Bob thấy gì dưới nước?",
+      "a_vi": "Một con cá mập."
+     },
+     {
+      "q_vi": "Rời biển, Bob tìm được chỗ nào khác để bơi?",
+      "a_vi": "Một hồ bơi lớn."
+     },
+     {
+      "q_vi": "Cuối truyện Bob làm gì, và vì sao?",
+      "a_vi": "Chạy một mạch về nhà, vì trong hồ bơi cũng có cá mập và Bob rất sợ."
+     }
+    ]
+   },
+   {
+    "source": "ci-test-2",
+    "questions": [
+     {
+      "q_vi": "Dan đi làm những ngày nào?",
+      "a_vi": "Từ thứ Hai đến thứ Sáu, 9 giờ sáng đến 5 giờ chiều."
+     },
+     {
+      "q_vi": "Khi thức dậy, Dan lo điều gì?",
+      "a_vi": "Sợ đi làm trễ: dậy lúc 8 giờ mà 9 giờ đã vào làm."
+     },
+     {
+      "q_vi": "Vì sao Dan không đi làm bằng xe hơi hay xe buýt được?",
+      "a_vi": "Xe hơi không nổ máy, còn xe buýt đợi mãi không tới."
+     },
+     {
+      "q_vi": "Cuối cùng Dan đến chỗ làm bằng gì?",
+      "a_vi": "Đi taxi."
+     },
+     {
+      "q_vi": "Vì sao cửa tòa nhà bị khóa?",
+      "a_vi": "Vì hôm đó là thứ Bảy, Dan không phải đi làm."
+     }
+    ]
+   }
+  ]
+ }
+}

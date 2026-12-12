@@ -1,0 +1,618 @@
+{
+ "unit": 15,
+ "title": "The Bell on the Hill",
+ "kind": "Animal story",
+ "names": [
+  "Nell",
+  "Kit",
+  "Moss"
+ ],
+ "keys": [
+  "Nell's first bell turn",
+  "River floods the mill",
+  "Animals head uphill",
+  "Apples beside the path",
+  "Kit on the roof",
+  "Nell rings the bell",
+  "Kit climbs down safely",
+  "Pie at the barn"
+ ],
+ "journal": [
+  "Why does ringing the bell matter so much to Nell?",
+  "Write about a time heavy rain changed your route while you were driving for work.",
+  "How do Nell and Moss find Kit?",
+  "Write about a sound you listen for when you drive for work. What does it tell you?"
+ ],
+ "opinion": [
+  "Do you think Nell will be nervous when she rings the bell for the first time? Why?",
+  "Do you think Moss was right to lead everyone out as soon as she saw the water rising? Why?",
+  "Do you think Kit made a good choice when he climbed onto his roof? Why?",
+  "Do you think Kit was joking when he asked if it was time to eat? Why?"
+ ],
+ "summary_prompt": "Summarize the whole story in your own words, from Nell's first turn at the bell to dinner on the hill.",
+ "model_summary": "Nell the otter is excited to ring the dinner bell at the old mill. Then heavy rain makes the river rise, and Moss the turtle leads the animals to a barn on a hill. Nell takes the bell with her and notices that Kit the mouse is missing. Apples on the ground give her a clue, and Moss shows her a high path near Kit's house. They find him on his roof. Nell rings the bell so Kit can hear where she is, then calls to him to climb down a tree. They reach the barn safely, make an apple pie, and ring the bell for dinner.",
+ "chapters": [
+  {
+   "id": "s5-u15-c1",
+   "n": 1,
+   "title": "A Turn at the Bell",
+   "pages": [
+    {
+     "text": "Nell stood on her toes and put one finger against the little brass bell. The bell hung from a hook by the front door of the old mill. It was green in one spot and bright where years of paws had rubbed it.\nEvery evening, the bell called the animals to dinner. Nell had heard it from the river, from her bed when she was sick, and once from the top of a tree she had been too scared to climb down. That time, the thought of hot bread had got her down in a hurry.\nNow she was old enough to ring it herself. She had been waiting all week for her first turn.\nNell was an otter, and she loved to swim. Still, she had turned down a swim that afternoon just to make sure she got to the mill early. Now she was so early that the front door was still shut.\nShe took her finger off the bell. One little ring would bring everyone running. Then what would she tell them when they asked where dinner was?"
+    },
+    {
+     "text": "From the road came a soft thump. Then came another.\nKit, a young mouse, was pulling a sack up the hill. Each time he took a step, the sack slid back a little. One red apple rolled out and went past him down the road.\n\"Come back here,\" Kit told it.\nNell caught the apple with her foot. \"Does that ever work?\"\n\"Well, it worked just now.\"\nShe picked up the apple and went down to meet him. The sack was nearly as big as Kit. When Nell lifted one end, he held on to the other.\n\"I can take the whole thing,\" she said.\n\"I know. But I told my dad I'd bring them in.\"\n\"All right. Tell me when to lift.\"\nKit set his feet wide. \"Now.\"\nThey made it three steps before the sack hit Nell in the knees. On the next try, she took shorter steps. Soon they could walk without looking down at their feet.\n\"Have you ever made an apple pie?\" Kit asked.\n\"I've eaten one. Does that count?\"\n\"Only if you left me a piece.\""
+    },
+    {
+     "text": "By the time they reached the mill, the front door was open. Warm air came out, carrying the smell of bread. Kit took a deep breath and forgot to lift his end of the sack. Nell felt it drop against her foot.\n\"Sorry,\" he said. \"That bread smells like it's ready.\"\n\"So do you want to carry the apples in, or shall we stand here and smell dinner?\"\n\"Can we do both?\"\nThey carried the sack inside and set it beside the kitchen table. Kit picked up the apple that had rolled down the road. It had a soft brown spot now. He turned the good side up and set it on the table.\n\"That one's mine,\" he said. \"It did most of the walking on its own.\"\nNell laughed. Then she heard someone move a chair in the next room. It sounded like the noise everyone made when they sat down to eat.\nShe looked back at the bell. From inside the mill, she could see just the bottom of it through the open door.\n\"How do you know when it's time?\" Kit asked."
+    },
+    {
+     "text": "\"Someone from the kitchen will wave to me. Then I have to ring twice.\"\n\"Why twice?\"\n\"Once, and you might think you heard something else. Twice, and you know it's dinner.\"\nKit thought about that. \"I'd come the first time.\"\n\"You came before I rang at all.\"\n\"That's because I know what bread smells like.\"\nNell went back to the front door to wait. Across the road, the leaves on a tree turned over in the wind. A drop of rain landed on her nose. While she was wiping it away, three more drops hit the step.\nSoon the rain began to drum on the roof. It was so loud that Nell tried to count to three under her breath and could hardly hear herself.\nShe leaned out to look down the road. Moss the turtle was coming up the hill. Water ran off her back, and she was moving so fast that she went right past the step. Nell had never seen her do that before.\n\"Moss! Over here!\" Nell called.\nMoss turned and came in. Nell moved to shut the door, but Moss put out a foot to hold it open. She looked back down the hill. From the doorway, Nell could see the road as far as the first bend. Beyond that, there was only rain."
+    },
+    {
+     "text": "Kit came up beside her with his apple in both paws.\n\"Is it time?\" he asked.\nNell looked toward the kitchen. Someone had come out with a plate of bread. No one had waved, but the bread was ready, and the bowls were all on the tables. Nell reached up. She could just get her fingers around the bottom of the bell.\nThen she saw that Moss was still looking down the hill. Moss always had something to say when she came in, even if it was only to ask what was for dinner.\nNell let go of the bell. \"Moss, what is it?\"\nMoss finally took her foot off the door. \"The river is rising,\" she said. \"It's already over the low road. How many of us are here?\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "brass",
+     "def": "A hard, yellow metal."
+    },
+    {
+     "word": "hook",
+     "def": "A bent piece of metal or wood that holds something up."
+    },
+    {
+     "word": "mill",
+     "def": "A building with a machine that can turn grain into flour."
+    },
+    {
+     "word": "otter",
+     "def": "An animal with a long body and short legs that swims well."
+    },
+    {
+     "word": "thump",
+     "def": "A low sound made when something hits the ground or a wall."
+    },
+    {
+     "word": "sack",
+     "def": "A large bag used to carry things."
+    },
+    {
+     "word": "drum",
+     "def": "To hit something again and again and make a sound."
+    },
+    {
+     "word": "turtle",
+     "def": "An animal with a hard cover on its back."
+    }
+   ],
+   "read_aloud": "By the time they reached the mill, the front door was open. Warm air came out, carrying the smell of bread. Kit took a deep breath and forgot to lift his end of the sack. Nell felt it drop against her foot.",
+   "questions": [
+    {
+     "q": "Why did Nell get to the mill early?",
+     "choices": [
+      "To bake a pie",
+      "To find Kit",
+      "To be ready to ring the bell",
+      "To swim in the river"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was Kit carrying up the hill?",
+     "choices": [
+      "A sack of apples",
+      "A plate of bread",
+      "A bag of bowls",
+      "A little bell"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Kit want to hold one end of the sack?",
+     "choices": [
+      "He wanted to count the apples",
+      "He wanted to stop and eat",
+      "He thought Nell was tired",
+      "He told his dad he would bring the apples in"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How many times was Nell supposed to ring the bell?",
+     "choices": [
+      "Once",
+      "Twice",
+      "Three times",
+      "Four times"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What news did Moss bring?",
+     "choices": [
+      "The bread was ready",
+      "The rain had stopped",
+      "The river was rising",
+      "The front door was shut"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Nell's first turn",
+    "Kit's sack of apples",
+    "Carrying the sack together",
+    "Two rings for dinner",
+    "Rain on the roof",
+    "Moss brings news"
+   ],
+   "dictation": [
+    "Every evening, the bell called the animals to dinner.",
+    "One red apple rolled out and went past him down the road.",
+    "Across the road, the leaves on a tree turned over in the wind."
+   ]
+  },
+  {
+   "id": "s5-u15-c2",
+   "n": 2,
+   "title": "Water at the Door",
+   "pages": [
+    {
+     "text": "Nell was still looking at Moss when she heard a new sound under the rain. It was the sound of water running fast, and it came from just outside the mill.\nShe went to the front door and looked down. When she and Kit had brought the apples, the ditch beside the mill had been almost dry. Now it was full. A stick went by so fast that Nell turned her head to follow it.\n“Come away from the door,” Moss said.\nNell stepped back. A little water came in under the door and ran around one of her feet. She lifted it, and the water went right on toward the table.\n“Should I get a cloth?” she asked.\n“Get your bag,” said Moss. She turned to the room. “Everyone, we're going out the back. The barn is up on the hill. We'll be dry there.”\nA rabbit had been putting bowls on the table. She set the last one down and looked at the pot on the stove.\n“What about dinner?” she asked.\nMoss went over and turned off the stove. “It can wait.”"
+    },
+    {
+     "text": "Moss opened the back door. The rain blew in, and the rabbit caught a bowl just before it fell off the table.\n“Leave it right there,” Moss told her. “Come with me. The ground is still dry by the back steps.”\nNell put her bag over her shoulder. Then she saw the little brass bell beside the door. All week, she had tried to guess how it would feel to give it that first shake. She had even made Kit guess how many times she would ring it.\n“Three,” he had said. “Unless I'm late. Then four.”\nThe bell was cold in her hand. Nell lifted it off its hook and slipped it into her bag. It gave one small ring as it touched the bottom. No one turned around. They were all watching their feet on the wet steps.\nNell held the bag close and looked around for Kit. His seat was empty. She looked under the table, where he sometimes sat with his feet up on a chair. There was only a bit of apple skin on the floor."
+    },
+    {
+     "text": "Outside, the animals went up the bank behind the mill. It was a short climb, but the wet grass made it hard to keep their feet. Moss waited at the top and held out a hand to each one.\nNell stood on the top step and looked at the faces going past her. She saw the rabbit and her two children. She saw an old duck with a coat over his head. Kit was small enough to pass behind any one of them without her seeing him.\n“Did Kit go up with you?” she asked the duck.\n“I thought he was with you,” he said. He took his coat off his head and looked back down the steps. Water was running out through the open door now. “Come on up, Nell.”\nShe climbed the bank with one hand on her bag and the other in the grass. At the top, Moss took her hand and pulled her onto the path.\n“Is Kit here?” Nell asked.\nMoss looked up the hill. The rabbit's two children had stopped to wait for their mother. They were the smallest animals Nell could see."
+    },
+    {
+     "text": "From the top of the bank, Nell could see the grass beside the mill. She saw something dark near the place where she and Kit had stopped to rest on their way in. At first she thought it was a coat. Then she saw the long white string Kit had used to tie his sack.\n“There's his sack,” she said.\nIt lay on its side in the grass. The string was open. One apple lay beside it, half in the water.\nNell moved a little farther along the bank. Down below, a narrow path led away from the mill. She knew where it went. She had sat with Kit on his porch the day they picked the apples. He had rolled the biggest one between his feet because it was too big to hold in one hand.\nNow there were two apples beside the path to Kit's house. One was close to the mill. The other lay farther down the slope, where the grass was already under water.\n“Moss,” Nell said. “I think he went home.”\nNell leaned forward. From where she stood, she could see the first bend in the path. Beyond it, the trees stood so close together that she could see nothing but wet leaves."
+    },
+    {
+     "text": "Kit's house was just beyond those trees. On a clear day, when he sat on the porch, he could see anyone coming from the mill. Sometimes he called hello before Nell even saw his house.\n“Kit!” Nell called.\nThe rain hit the leaves and the grass and the roof of the mill. It was so loud she could hardly hear her own voice. She took a deep breath, put both hands around her mouth, and tried again.\nFor a moment she thought she heard him. She stood as still as she could. Then the sound came again. It was the mill door hitting the wall in the wind.\nUp the hill, someone called for Nell to come to the barn. She could just make out the words. She looked down at the two apples. The one farther away moved a little, then turned slowly in the water.\nNell kept her hands around her mouth. “Kit!”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "ditch",
+     "def": "a long, low place in the ground where water can run"
+    },
+    {
+     "word": "barn",
+     "def": "a farm building for animals or food"
+    },
+    {
+     "word": "bank",
+     "def": "raised ground beside water or lower ground"
+    },
+    {
+     "word": "porch",
+     "def": "a place to stand or sit just outside a door, often with a roof"
+    },
+    {
+     "word": "slope",
+     "def": "ground that goes up or down at an angle"
+    }
+   ],
+   "read_aloud": "From the top of the bank, Nell could see the grass beside the mill. She saw something dark near the place where she and Kit had stopped to rest on their way in. At first she thought it was a coat. Then she saw the long white string Kit had used to tie his sack.",
+   "questions": [
+    {
+     "q": "What filled the ditch beside the mill?",
+     "choices": [
+      "Water",
+      "Apples",
+      "Leaves",
+      "Stones"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Moss tell everyone to go?",
+     "choices": [
+      "Kit's house",
+      "The river",
+      "The barn",
+      "The front steps"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Nell put in her bag?",
+     "choices": [
+      "A bowl",
+      "The bell",
+      "A cloth",
+      "An apple"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What made Nell think Kit had gone home?",
+     "choices": [
+      "A call from the barn",
+      "His empty seat",
+      "A light in the trees",
+      "Apples beside his path"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why could Nell hardly hear herself call?",
+     "choices": [
+      "The rain was loud",
+      "The bell was ringing",
+      "The duck was calling",
+      "The animals were singing"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Water fills the ditch",
+    "Moss leads everyone out",
+    "Nell takes the bell",
+    "Kit's seat is empty",
+    "Apples by Kit's path",
+    "Nell calls through rain"
+   ],
+   "dictation": [
+    "Outside, the animals went up the bank behind the mill.",
+    "One apple lay beside it, half in the water.",
+    "The rabbit's two children had stopped to wait for their mother."
+   ]
+  },
+  {
+   "id": "s5-u15-c3",
+   "n": 3,
+   "title": "The Path by the Wall",
+   "pages": [
+    {
+     "text": "The last of the animals went up the hill toward the barn. Nell stood with her mouth open, ready to call Kit again. Then she looked down at the two apples beside his path. One had rolled a little farther from the other. Both were under water now.\n“Nell.” Moss was still beside her.\n“I thought you went with the others.”\n“I saw you looking down here,” said Moss. “What did you find?”\n“His apples. I think he went home.” Nell took a step down the bank.\nMoss put out a foot. “Wait. Where are you going to put your next foot?”\nNell looked. The path ended in brown water. She could see the tops of the plants that grew beside it, but she could not see the ground between them.\n“I could swim,” she said.\nA long stick came rushing down the path. It hit a stone, broke in two, and went on. Nell took back her foot.\n“Come with me,” said Moss. “There's a way to see his house from up here.”\nMoss went uphill for a little way and turned behind a tree. Nell followed her around it. A low stone wall ran across the hill. On their side, it came up to Nell's knees. On the other side, the ground dropped away."
+    },
+    {
+     "text": "“Up there?” Nell asked.\nMoss set one foot on a wide stone. “It's an old path. You can walk right along the top.”\nNell climbed up. There was room for both of them if they stood close. Water ran down the sides of the wall, but the tops of the stones were clear.\n“Step where I step,” said Moss. “Some of these stones are loose.”\nNell kept looking over the edge. She wanted to see Kit's house, but all she could see ahead were wet leaves. Then her foot went into a gap between two stones. Her bag swung out and pulled her to one side. She caught herself with both hands.\n“Can you get your foot out?” Moss asked.\nNell pulled it free. “I think I can look at my feet for a while.”\n“That would be a help,” said Moss.\nThe path turned, and Moss stopped. Nell took one more step and stood beside her. Below them was Kit's house. The water had reached the front window. His little chair, the one he sat in to take off his shoes, was caught against the wall of the house. Its legs stuck up in the air."
+    },
+    {
+     "text": "Then Nell saw an apple on the roof. It sat on a narrow ledge above the door.\n“How did that get up there?” she said.\nSomething moved at the far end of the roof. For a moment Nell thought it was a leaf. Then she saw two round ears.\n“Kit!”\nHe was flat on his belly, with his feet tucked under him. When he lifted his head, Nell could see water drip from the end of his nose. She waved both arms. Kit saw her and lifted one hand. It slipped on the roof, and he put it down again.\n“Stay where you are!” Nell called.\nKit opened his mouth. He seemed to be calling back. Nell leaned forward, but all she heard was the rain.\nKit had heard the water before he saw it. When it came through his front door, it pushed the little chair across the floor. Kit had jumped onto the table. From there he could reach the back window, and above it there was a low part of the roof. He had pulled himself up and had to crawl the rest of the way. He'd had one apple in his pocket. He had taken it out to eat, but it rolled away before he got a bite."
+    },
+    {
+     "text": "Now Nell was standing on the wall. She looked close enough to throw an apple to. Kit wanted to tell her how glad he was to see her, but first he wanted to know one thing.\n“Can you hear me?” he called.\nNell put a hand to her ear. For a second Kit thought she could hear him after all. He called again, as loud as he could. Then she shook her head.\nKit laid his cheek against the roof. It was cold and hard. He watched Nell lift her hand and hold it up in the rain. This time he kept both hands where they were and lifted just one finger.\nNell saw the little finger go up. She held hers up too.\n“He can see us,” she told Moss. “But what if he thinks we're asking him to come down?”\n“Keep your hand still,” said Moss. “Let him see you're staying.”\nSo Nell stood with her hand up. Her feet were soaked. She could feel a shiver start in her legs, and she tried to think how much colder Kit must be. At least she could stand up and move if she wanted to."
+    },
+    {
+     "text": "Kit turned his head toward the front of the house. Nell looked that way too. The chair had come free. It went past the door and out into the water, turning slowly as it went. Nell was glad when Kit looked back at her.\n“I wish he could hear just one thing,” she said. “I wish he knew we're going to get him down.”\nMoss came a little closer. Nell moved her bag to make room, and something round and hard bumped her arm. She had been waiting all week to make that little bell heard. She had almost forgotten she had it."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "loose",
+     "def": "Able to move when it should stay in place."
+    },
+    {
+     "word": "gap",
+     "def": "An open space between two things."
+    },
+    {
+     "word": "ledge",
+     "def": "A narrow place that sticks out from a wall or roof."
+    },
+    {
+     "word": "drip",
+     "def": "To fall a little at a time, like water."
+    },
+    {
+     "word": "crawl",
+     "def": "To move close to the ground on your hands and knees."
+    },
+    {
+     "word": "soaked",
+     "def": "Wet all the way through."
+    },
+    {
+     "word": "shiver",
+     "def": "A small shake your body makes when you are cold or afraid."
+    }
+   ],
+   "read_aloud": "Then Nell saw an apple on the roof. It sat on a narrow ledge above the door.\n“How did that get up there?” she said.\nSomething moved at the far end of the roof. For a moment Nell thought it was a leaf. Then she saw two round ears.",
+   "questions": [
+    {
+     "q": "Where did the other animals go?",
+     "choices": [
+      "To Kit's house",
+      "To the barn",
+      "To the mill",
+      "To the river"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who showed Nell the path along the wall?",
+     "choices": [
+      "Kit",
+      "Kit's father",
+      "One of the animals at the barn",
+      "Moss"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Nell see on the roof before she saw Kit?",
+     "choices": [
+      "An apple",
+      "A chair",
+      "A shoe",
+      "A bag"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Kit climb onto the roof?",
+     "choices": [
+      "He wanted to see the barn.",
+      "He went to get an apple.",
+      "Water came through his door.",
+      "He heard Nell calling."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why couldn't Nell hear what Kit said?",
+     "choices": [
+      "He was inside the house.",
+      "The rain was too loud.",
+      "Moss was talking.",
+      "Nell had walked away."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Others go uphill",
+    "Moss shows the path",
+    "Apple on the roof",
+    "Kit climbs from window",
+    "Rain covers Kit's voice",
+    "Nell feels the bell"
+   ],
+   "dictation": [
+    "A low stone wall ran across the hill.",
+    "Nell took one more step and stood beside her.",
+    "It went past the door and out into the water, turning slowly as it went."
+   ]
+  },
+  {
+   "id": "s5-u15-c4",
+   "n": 4,
+   "title": "Ring It Again",
+   "pages": [
+    {
+     "text": "The rain grew so light that Nell could no longer feel it on her head. Then a thin white mist came up from the river. It covered the bottom of the wall first. A moment later, it began to hide the roof of Kit's house.\n“Kit!” Nell called.\n“I can't see you anymore,” he called back.\n“We're still here!”\n“Where's here?”\nNell opened her mouth, then shut it again. She could say they were on the wall, but that would tell him very little. The wall ran all the way past his house.\nBeside her, Moss put a foot against Nell's bag. Something inside it gave a little knock.\n“Your bell,” Moss said.\nNell had carried it all the way from the mill. She had thought about her first ring all week. She had even picked out the spot where she would stand so everyone could see her.\nNow there was only one small face she wanted to see. For a moment she thought she could make it out. Then the mist moved, and the whole roof was gone.\nNell took out the dinner bell. Its handle was wet, so she held it with both paws. She gave it one good shake."
+    },
+    {
+     "text": "The sound went out over the water. Nell held still until she couldn't hear it anymore.\n“Is it time to eat already?” Kit called.\nNell let out a laugh. It surprised her. A moment ago, she had been too worried to laugh at anything.\n“You can ask me that when you're up here,” she said.\n“Could you ring it again?” Kit asked. “I think I know where you are.”\nNell rang it twice.\n“You're on the side with the tree,” he said.\n“The tree!” Nell turned to Moss. “It hangs right over his roof.”\n“I saw it before the mist came in,” Moss said. “The bottom branch is close enough for him to reach.”\nNell remembered Kit bringing apples to the mill that afternoon. He had stopped twice to pick up apples that had fallen out of his sack. He could move quickly when he knew just where to put his feet. She wanted to give him that same feeling now.\nNell took a few steps along the path on top of the wall. She stopped when she was as near the tree as she could get. Moss came up beside her."
+    },
+    {
+     "text": "“Turn toward the bell,” Nell called, and rang it again. “There's a branch over your roof on this side.”\nFor a while Kit said nothing. Nell could hear water moving below the wall. Then she heard a small sound on the roof.\n“An apple just rolled past my foot,” Kit said.\n“Let it go,” said Nell. “Can you see the branch?”\n“I can see leaves. Ring it once more.”\nShe rang it once. This time his voice came from a little closer.\n“I found the branch,” he said. “It's just above my head.”\n“Take hold with both paws,” Nell called. “Keep your feet on the roof until you have a good grip.”\nThere was another long wait. Nell wanted to ask what he was doing, but Kit had enough to think about. She held the bell low by her side and listened.\n“I'm holding it,” Kit said at last. “It's wet.”\n“Can you get one foot up?” Nell asked.\n“I think so. Wait.”\nNell waited. A few leaves shook, and drops fell from them. Then she heard Kit take a deep breath."
+    },
+    {
+     "text": "“Both feet are up now,” he said.\n“Good,” said Moss. “Follow the branch back to the trunk. The uphill side is dry. That's the side you want to come down.”\n“Which side is that?” Kit asked.\nNell rang the bell. “This side,” she called.\nThe mist was thinner near the top of the wall. Nell began to make out a dark line where the branch met the trunk. Then something small moved against it. Kit had his front paws flat against the bark. One back foot reached down and felt around until it found a place to rest.\nNell held the bell still. She could see Kit well enough now to know that he was going the right way. She watched him take one careful step down, then another. At the bottom of the tree, he put one foot on dry ground, then the other.\nKit stood by the tree for a moment with one paw still on the trunk. Then he saw Nell and Moss on the path and ran the last few steps to meet them.\n“Your ears are wet inside,” Nell said. It was the first thing that came out of her mouth."
+    },
+    {
+     "text": "Kit rubbed one ear. “I know. I can hear it when I shake my head.”\nHe shook it to show her, and Nell laughed again. This time Kit did, too. Then he leaned against her, and she put an arm around him. They stood that way until his feet stopped shaking.\nMoss looked back at the tree. “You found a good way down,” she said.\n“I kept thinking the bell was a little farther away than it was,” Kit said. “Then it would ring again, and I'd know where to look.”\nNell put the bell back in her bag. Kit reached for her free paw, and she took his. Moss went first up the path. Through the mist ahead of them, Nell could see a warm light in the barn window."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "mist",
+     "def": "A thin cloud close to the ground."
+    },
+    {
+     "word": "branch",
+     "def": "A part of a tree that grows out to the side and often has leaves."
+    },
+    {
+     "word": "grip",
+     "def": "A firm hold on something."
+    },
+    {
+     "word": "trunk",
+     "def": "The main part of a tree that grows up from the ground."
+    },
+    {
+     "word": "uphill",
+     "def": "Toward higher ground."
+    },
+    {
+     "word": "bark",
+     "def": "The hard outside of a tree."
+    }
+   ],
+   "read_aloud": "Nell took out the dinner bell. Its handle was wet, so she held it with both paws. She gave it one good shake.\nThe sound went out over the water. Nell held still until she couldn't hear it anymore.\n“Is it time to eat already?” Kit called.",
+   "questions": [
+    {
+     "q": "Why does Kit lose sight of Nell and Moss?",
+     "choices": [
+      "They go to the barn.",
+      "Mist hides the wall.",
+      "He goes inside.",
+      "They climb down the wall."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Kit ask when he first hears the bell?",
+     "choices": [
+      "Where is the tree?",
+      "Can you see me?",
+      "Is the rain over?",
+      "Is it time to eat?"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What helps Kit tell where Nell is?",
+     "choices": [
+      "The sound of the bell",
+      "A light in the barn",
+      "An apple on the roof",
+      "Water below the wall"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Kit hold to get off the roof?",
+     "choices": [
+      "The wall",
+      "Nell's paw",
+      "A tree branch",
+      "The bell handle"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Moss tell Kit to come down on the uphill side?",
+     "choices": [
+      "The roof is lower there.",
+      "The ground is dry there.",
+      "His sack is there.",
+      "The leaves are bigger there."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mist hides the wall",
+    "Nell rings the bell",
+    "Kit asks about dinner",
+    "Kit finds the branch",
+    "Down the uphill side",
+    "Together on the path"
+   ],
+   "dictation": [
+    "Nell could hear water moving below the wall.",
+    "Kit reached for her free paw, and she took his.",
+    "This time his voice came from a little closer."
+   ]
+  },
+  {
+   "id": "s5-u15-c5",
+   "n": 5,
+   "title": "Dinner on the Hill",
+   "pages": [
+    {
+     "text": "Warm light fell across the grass outside the barn. Nell could smell bread. She had been hungry down by the river, but she had been too busy looking for Kit to think about it. Now her stomach made a sound like a little dog.\nKit looked up at her. \"Was that you?\"\n\"I was hoping it was you,\" Nell said.\nMoss pushed open the door. Someone put a blanket around Kit and brought him a cup of warm milk. Nell sat beside him on a low step just inside the door. For a little while, they watched the rain fall off the roof.\n\"I went back for my father's pie dish,\" Kit said at last. \"I wanted to make my first apple pie for everyone. He always lets me put the apples in. This time I wanted to do the whole thing.\"\n\"Where's the dish now?\" asked Nell.\n\"On the roof. I put it down when you told me to take hold of the branch.\" He looked into his cup. \"I had two hands. I wanted both of them for the tree.\""
+    },
+    {
+     "text": "\"I'm glad you used both,\" Nell said. \"I like that dish, but I like you more.\"\nKit took a drink. Then he asked, \"Did you see my sack?\"\n\"It was down by the path,\" said Nell. \"There were apples all over the grass.\"\n\"I brought some up from the mill,\" Moss said. \"They're on the table. Come see how many we've got.\"\nKit left his blanket on the step. The three of them went over to a long table where the animals were cutting bread and setting out bowls. Moss set the apples in a row. Nell counted eight. One had a soft brown spot. Kit turned it over and said they could use the good half.\n\"That's enough for a pie,\" he said. \"If we had something to put it in.\"\nNell looked under the table and found three big pots. Kit shook his head at each one. Then Moss opened a box beside the oven and pulled out an old round pan.\nKit put both hands around it. \"This is just about the size of Dad's!\"\nThere was flour in a bag by the oven. One of the animals brought butter, and another found some sugar. Kit stood on a box so he could reach the table."
+    },
+    {
+     "text": "\"Can we help?\" Nell asked.\nKit looked at the apples. At home, his father always did most of the work. Kit had hoped to do every bit of it this time, but eight apples were a lot to peel. He could hear his own stomach now.\n\"You can do the apples,\" he told Nell. \"I'll make the dough.\"\n\"And I'll keep the box still,\" said Moss. \"It moves every time you lean over.\"\nKit mixed the flour and butter in a bowl. He added a pinch of salt and a little water. When he pushed the dough with his hands, it came together in a soft ball.\n\"My father does this part fast,\" he said.\n\"He's had more pies to practice on,\" said Moss.\nBy the time Nell had cut the last apple, there was a thin sheet of dough in the pan. Kit held it up for her to see. \"Look. I only made one hole.\"\nKit pressed a bit of dough over the hole. Then he put in the apples and shook sugar over them. He laid another sheet of dough on top and pressed the edges with a fork, just as his father did."
+    },
+    {
+     "text": "\"There,\" he said. \"Now it's a pie.\"\n\"It's going to be a pie,\" said Nell. \"It still has to go in the oven.\"\n\"I know that,\" Kit said. Then he smiled. \"I was just telling it.\"\nMoss slid the pan into the hot oven. While the pie cooked, Kit helped carry spoons to the table. Nell took the bell out of her bag. The cloth around it was wet, so she dried the bell with the corner of her shirt.\nThe smell of warm apples soon filled the barn. When Moss took out the pie, its crust was brown, and a little juice was coming through the top. She set it on the table to cool.\nMore animals were coming up the hill. Some stopped in the yard to talk. Nell carried the bell to the door. There was an empty hook beside it, just above her head.\nNell hung the brass bell on the hook. She had waited all week to ring it for dinner. Back on the wall she had rung it as hard as she could, with Kit somewhere out in the mist. Now she could see every face in the yard."
+    },
+    {
+     "text": "She rang the bell once. A few heads turned. She rang it again, and the animals began to smile and come toward the door. Kit was waiting on the other side with his hand on the door. As the bell rang a third time, he pulled it wide open.\n\"Is it time to eat already?\" he asked.\n\"It is this time,\" said Nell.\nKit held the door while everyone came in. Then he took his place beside Nell. They passed the bread and bowls down the table. When it was time for pie, Moss cut it into small pieces so everyone could have some.\nNell took a bite of her slice. The crust broke under her teeth, and the apples were still warm.\n\"What do you think?\" Kit asked.\nNell held up her empty fork. \"I think your father had better save you a place in his kitchen.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "flour",
+     "def": "A soft white or light brown powder used to make bread and other foods."
+    },
+    {
+     "word": "oven",
+     "def": "A box that gets very hot inside and is used to cook food."
+    },
+    {
+     "word": "peel",
+     "def": "Take the skin off a fruit or another food."
+    },
+    {
+     "word": "dough",
+     "def": "A soft mix made with flour that you can use to make bread or pie."
+    },
+    {
+     "word": "pinch",
+     "def": "The small amount you can hold between your thumb and one finger."
+    },
+    {
+     "word": "crust",
+     "def": "The outside part of a pie that holds the food inside."
+    },
+    {
+     "word": "slice",
+     "def": "A piece cut from a larger food, such as bread or pie."
+    }
+   ],
+   "read_aloud": "She rang the bell once. A few heads turned. She rang it again, and the animals began to smile and come toward the door. Kit was waiting on the other side with his hand on the door. As the bell rang a third time, he pulled it wide open.",
+   "questions": [
+    {
+     "q": "Why did Kit go home before the rescue?",
+     "choices": [
+      "To get a blanket",
+      "To get the pie dish",
+      "To bring back the bell",
+      "To find his father"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Kit leave the dish on the roof?",
+     "choices": [
+      "The dish broke.",
+      "He forgot where he put it.",
+      "He wanted to wash it.",
+      "He needed both hands for the tree."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Moss find in the box beside the oven?",
+     "choices": [
+      "An old round pan",
+      "A bag of apples",
+      "A small bell",
+      "A clean blanket"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Nell help Kit make the pie?",
+     "choices": [
+      "She made the dough.",
+      "She held the box still.",
+      "She got the apples ready.",
+      "She put the pie in the oven."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Kit do when Nell rang the bell for dinner?",
+     "choices": [
+      "He went to look for his dish.",
+      "He opened the barn door.",
+      "He brought out the pie.",
+      "He rang the bell again."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Kit explains the dish",
+    "Moss finds a pan",
+    "Nell cuts the apples",
+    "Kit makes his pie",
+    "Nell rings the bell",
+    "Kit opens the door"
+   ],
+   "dictation": [
+    "Kit pressed a bit of dough over the hole.",
+    "While the pie cooked, Kit helped carry spoons to the table.",
+    "Nell hung the brass bell on the hook."
+   ]
+  }
+ ]
+}

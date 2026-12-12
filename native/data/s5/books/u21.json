@@ -1,0 +1,640 @@
+{
+ "unit": 21,
+ "title": "A Place to Wait",
+ "kind": "Realistic fiction",
+ "names": [
+  "Mina",
+  "Toby"
+ ],
+ "keys": [
+  "Stop moves to library",
+  "Grandma's tired feet",
+  "Tight turn by market",
+  "Wide turn at side gate",
+  "Fish delivery moves",
+  "Empty bus test",
+  "One-month trial",
+  "Bench for riders"
+ ],
+ "journal": [
+  "Why does Mina want the bus to keep stopping near the market?",
+  "Think of a tight turn on one of your work routes. How do you get through it?",
+  "How does talking to the fish seller help Mina and Toby?",
+  "Where do you wait between work trips in your city? What makes it a good place to wait?"
+ ],
+ "opinion": [
+  "Do you think the town was right to plan a move to the library? Why?",
+  "Do you think Mina should send the picture right away? Why?",
+  "Do you think it is fair to ask the fish seller to use the back door? Why?",
+  "Do you think a month is enough time to try the new stop? Why?"
+ ],
+ "summary_prompt": "Summarize the whole book by explaining why the bus stop had to move, what Mina and Toby did, and how the story ended.",
+ "model_summary": "Mina learns that the market bus stop will move to the library because the bus has trouble making a tight turn. She worries about her grandma, whose feet hurt after work. Mina and Toby find a side gate with a wider turn and a roof to keep riders dry. A fish truck uses the gate, so they help arrange for it to unload at the back door. Mina shows the town a map, and the driver tests the turn with an empty bus. The town tries the stop for a month. On a rainy day, Mina sees that riders need a place to sit. The town keeps the stop, and the market manager puts out a bench.",
+ "chapters": [
+  {
+   "id": "s5-u21-c1",
+   "n": 1,
+   "title": "The Sign at the Stop",
+   "pages": [
+    {
+     "text": "The sign was so low on the bus stop pole that Mina almost stood on it. One end had come loose and was hanging over the sidewalk. She caught it with her shoe, then bent down to read it.\nSTARTING MONDAY, BUSES WILL STOP AT THE LIBRARY INSTEAD OF THE MARKET.\nMina looked at the bench beside the pole. Grandma always put her bag on the bench first, then sat down beside it with a long breath. She said the bag needed a rest as much as she did.\nFrom Grandma's stall, it took Mina less than a minute to get to the stop. For Grandma, after a whole day on her feet, it took longer. Some days she stopped at the market gate and waited for the pain in her feet to pass before she took the last few steps.\nMina pressed the loose end of the sign against the pole. It fell right back down.\nShe was sixteen. If she missed this bus, she could walk home. She tried to picture Grandma walking all the way to the library with her work bag."
+    },
+    {
+     "text": "Mina went back through the gate. Grandma was putting little green apples into paper bags. There was a chair behind her, but the bag of apples took up the whole seat.\n\"Did you miss the bus?\" Grandma asked.\n\"It hasn't come yet. Did you know they're moving our stop?\"\nGrandma set an apple down. \"Where to?\"\n\"The library. On Monday.\"\n\"Well,\" Grandma said. \"I guess I'll get there in time to read a book while I wait.\"\nMina gave her a look.\n\"A short book,\" Grandma said. Then she looked at her feet. \"Some nights that walk is going to feel very long.\"\nMina lifted the apples off the chair and set them on the table. Grandma sat down and pulled one shoe halfway off. There was a red mark above her heel.\n\"I can come and carry your bag,\" Mina said.\n\"On school days? I get home after you start making dinner.\"\nMina wanted to say she could make dinner later. But Grandma had already closed her eyes, just for a second, and Mina could see how much she wanted to be home."
+    },
+    {
+     "text": "A bell rang at the fish stall. Then Mina heard the bus out on the road.\n\"Go,\" Grandma said, pushing her foot back into her shoe. \"I've got another hour here. Take an apple.\"\nMina took the apple Grandma held out to her and ran. The bus was still at the curb, but the doors were almost shut. The driver saw her and opened them again.\n\"Thanks,\" she said. She paid and started down the bus. Then she turned back. \"Are you really going to stop at the library on Monday?\"\n\"That's what they tell me.\"\n\"My grandma works here. Her feet are sore by the end of the day. It's already hard for her to get this far.\"\nThe driver looked past her at the market gate. \"You see that corner just past the gate? That's why we're moving. It's a tight turn for a bus this long. When there's a truck at the gate, it's tighter.\"\nMina had walked around that corner that morning. She'd been eating toast and looking for her keys at the same time. She couldn't even remember looking up."
+    },
+    {
+     "text": "The driver shut the doors and pulled away from the stop. Before Mina could sit down, he put his foot on the brake. She caught hold of the bar by the first seat.\nA white delivery truck was backing out of the market gate. It came out a little way, then stopped. The man driving it leaned out of his window to look down the road.\n\"He has to back out,\" the bus driver said. \"There's no room to turn around in there.\"\nSomeone at the back of the bus let out a long breath. Mina knew that sound. She'd made it herself when the bus was slow and she wanted to get home.\nThe truck came back another foot. The bus didn't move.\nFrom the first seat, Mina could see the truck and a piece of the road beside it. She thought there might be room to get by. Then she looked at the driver. He was going from the big front window to the long mirror on his right, then back to the window. He hadn't taken his foot off the brake."
+    },
+    {
+     "text": "\"Could we go around him?\" Mina asked.\n\"Come look from right behind me,\" the driver said. \"Hold on to the bar.\"\nMina stood where he told her to stand. From there, she could see the corner almost as he saw it. There was room for the front of the bus to go past the truck. But to make the turn, it would have to go close to the curb, right beside the market wall. The back of the bus would come around after it.\n\"See that young man with the red bag?\" the driver asked.\nMina saw him step out from the gate. A second later he walked behind the truck, and the red bag was gone from sight.\n\"Which way is he going?\" the driver asked.\nMina waited for the red bag to come out on the other side. It didn't. Then she saw it again, back at the gate. The young man had turned around.\n\"I thought he'd keep walking,\" she said.\n\"He could have,\" said the driver. He kept his foot on the brake until the truck pulled away."
+    },
+    {
+     "text": "When the road was clear, Mina sat down. She watched the driver bring the front of the bus out into the road before he turned. From her seat, she saw the market wall slide past her window. The back of the bus came around so close to the curb that she couldn't see the sidewalk for a second.\nAt the next stop, Mina moved up to the front again.\n\"Is the library turn easier?\" she asked.\n\"Much easier,\" the driver said. \"And I can see who's waiting before I pull in.\"\nMina looked down at the apple in her hand. She'd held it so hard that her thumb had left a mark. She ate it on the ride home, starting with that spot.\nThat night, when Grandma came in, Mina pulled out a chair for her. She put one hand behind the seat to keep it still while Grandma sat down.\n\"Did you find out why?\" Grandma asked.\nMina told her about the truck and the boy with the red bag. Then she got a piece of paper and drew the turn. Before she put the pencil down, she drew the bench, too."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "pole",
+     "def": "A long, thin piece of wood or metal that stands up."
+    },
+    {
+     "word": "sidewalk",
+     "def": "A path for people to walk on beside a road."
+    },
+    {
+     "word": "bench",
+     "def": "A long seat with room for more than one person."
+    },
+    {
+     "word": "stall",
+     "def": "A small place in a market where someone sells things."
+    },
+    {
+     "word": "heel",
+     "def": "The back part of your foot."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge where the road meets the path beside it."
+    },
+    {
+     "word": "sore",
+     "def": "Hurting, often when you touch or move it."
+    },
+    {
+     "word": "brake",
+     "def": "The part of a car or bus that slows it down or stops it."
+    },
+    {
+     "word": "delivery",
+     "def": "Taking something to the person or place that is waiting for it."
+    }
+   ],
+   "read_aloud": "Mina saw him step out from the gate. A second later he walked behind the truck, and the red bag was gone from sight.\n\"Which way is he going?\" the driver asked.\nMina waited for the red bag to come out on the other side. It didn't. Then she saw it again, back at the gate.",
+   "questions": [
+    {
+     "q": "Where will the bus stop starting Monday?",
+     "choices": [
+      "At the market",
+      "At the school",
+      "At the library",
+      "At the fish stall"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is Mina worried about Grandma getting to the new stop?",
+     "choices": [
+      "Grandma's feet hurt after work.",
+      "Grandma leaves work early.",
+      "Grandma gets lost easily.",
+      "Grandma has to buy apples."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What reason does the driver give for moving the stop?",
+     "choices": [
+      "The bench is too small.",
+      "The market closes too early.",
+      "The bus stop sign is broken.",
+      "The turn by the gate is tight."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does the young man with the red bag go out of sight?",
+     "choices": [
+      "He gets on the bus.",
+      "He walks behind the truck.",
+      "He sits on the bench.",
+      "He goes around the corner."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mina draw for Grandma that night?",
+     "choices": [
+      "The library and the road",
+      "The apple and the bag",
+      "The turn and the bench",
+      "The bus and the driver"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Sign at the stop",
+    "Grandma's sore feet",
+    "Tight turn by gate",
+    "Truck backs out",
+    "Boy goes out of sight",
+    "Mina draws the turn"
+   ],
+   "dictation": [
+    "Mina lifted the apples off the chair and set them on the table.",
+    "The driver shut the doors and pulled away from the stop.",
+    "When the road was clear, Mina sat down."
+   ]
+  },
+  {
+   "id": "s5-u21-c2",
+   "n": 2,
+   "title": "One More Corner",
+   "pages": [
+    {
+     "text": "The next afternoon, Mina found two bags under the table at Grandma's stall. She pulled one out by its strap. The bottom came up an inch and went right back down.\n\"What's in here?\" she asked.\n\"Things to take home. I took them off the table when I closed last night.\" Grandma put a hand on the other bag. \"Are you taking these now?\"\n\"In a minute. Toby's coming with me to see where the bus will stop. I thought we'd take the bags with us.\"\nGrandma looked out through the front gate. From the stall, she could see the top of the old bus sign. \"You can leave them here while you go.\"\nMina lifted the first bag again, this time with both hands. \"How much do you usually carry home?\"\n\"About that much, if it's been a slow day.\"\nJust then Toby came through the gate, eating the last of an apple. Mina held up the bag, and he put out both hands.\nThey went past the old stop and crossed the street. For the first block, Toby told Mina about a bird that had got into his classroom. By the time they turned the corner, the bird was still in the classroom and Toby had stopped telling the story."
+    },
+    {
+     "text": "Halfway to the library, he put his bag down beside a low wall. He opened and closed his hand a few times. There was a red line across his fingers where the strap had been.\n\"Please tell me this one is full of rocks.\"\n\"Three jars of beans and a bag of rice.\"\n\"Good. For a minute I thought there might be four jars.\"\nMina laughed and set her own bag down. She leaned against the wall and looked back. From there she could still see the top of the market gate. The library was out of sight.\n\"One more corner,\" she told Toby.\n\"You said that at the last corner.\"\n\"I thought it was true then.\"\nAt the next corner they finally saw the library. Toby carried his bag the rest of the way with both arms around it. Mina found a bench near the front steps and sat down with her bag between her feet.\nHer bus came along the street while they were sitting there. She could see the driver through the front window. He was the man who had told her about the tight turn by the market gate. Here the bus went straight past the library without slowing down. Next week it would stop here, and Grandma would have to walk all the way from the market to catch it."
+    },
+    {
+     "text": "\"We got to sit down halfway,\" Mina said.\n\"We put the bags down halfway,\" said Toby. \"We got to sit down here. I remember every part of it.\"\nMina smiled, but she kept looking at the street. Grandma usually came out of the market just a few minutes before her bus. There would be days when she'd have to hurry.\nMina took the bag with the jars on the way back. Toby carried the other one for a while, then asked to trade again.\n\"The jars don't move around,\" he said. \"Whatever's in this one keeps hitting my leg.\"\nThey took a different street back to the market. Mina knew it came out near the last row of stalls, so they could get to Grandma without going past the busy front gate. As they came down the street, she saw the old side gate standing open. She'd walked past it plenty of times when it was shut. She had never stopped to look at the way the street went around it.\nThere was a long wall on one side and an empty space on the other. At the corner, the street made a wide turn. Mina walked to the edge of the sidewalk and looked both ways. She tried to see it the way the driver had seen the front gate the day before, with a whole bus behind him."
+    },
+    {
+     "text": "\"Come stand here,\" Mina said.\nToby set his bag down under the roof by the gate. The roof stuck out over the sidewalk, far enough to keep both of them in the shade. Mina came back from the corner and stood beside him.\n\"The bus could turn down there and stop right here,\" she said. \"Grandma could come out this gate. Her stall's just on the other side of that wall.\"\nToby looked up. \"You could wait here in the rain, too.\"\nMina took out her phone. She walked back toward the corner until she could get the roof and the turn in one picture. It took two tries. The first time, Toby and the bags took up most of the picture.\n\"I'm going to send this to the town office,\" she said. She could already see herself showing Grandma the picture and walking her out here to wait for the bus.\n\"Wait a second,\" Toby said. He was looking down at the road.\nTwo dark tire marks ran out of the gate and across the place where Mina wanted the bus to stop. One went over a piece of white paper in the road. The paper was still clean except for the black line across it."
+    },
+    {
+     "text": "\"Those look fresh,\" Toby said. He followed the marks with his eyes. \"A truck comes out here, and it needs that wide turn, too.\"\nMina lowered her phone. Yesterday she'd watched from the bus while a delivery truck backed out of the front gate. The driver had kept his foot on the brake, even after the truck started to move. From her seat she could see how little room he had.\n\"Could be just one truck,\" she said.\n\"Could be. When does it come?\"\nShe looked through the gate. She could see a stack of empty boxes and the back of a table. Somewhere inside, a man called out the price of eggs. Nobody came through the gate while they stood there.\n\"I don't know,\" she said.\nThey picked up the bags and went in through the side gate. Grandma was folding the cloth she used to cover her table. She looked down at the bags as Mina put them back under it.\n\"So my beans went to the library,\" she said. \"Did they learn anything?\"\n\"They learned how far it is,\" Toby said, rubbing his hand."
+    },
+    {
+     "text": "Mina showed Grandma the picture. Grandma held the phone a little farther away so she could see the whole thing.\n\"That's where we used to go out when the front gate got too busy,\" she said. \"Is it still open?\"\n\"It is today. Do you know who drives in there?\"\nGrandma shook her head. \"I'm here at the table most of the morning. I hear trucks, but I couldn't tell you which door they use.\"\nMina looked at the picture again. She had been so glad to get the turn and the roof in one shot that she'd cut off the road right in front of the gate.\n\"What time do you open tomorrow?\" she asked."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "strap",
+     "def": "A long, narrow part of a bag that you hold to carry it."
+    },
+    {
+     "word": "inch",
+     "def": "A small measure of length, about as wide as the end of a man's finger."
+    },
+    {
+     "word": "jar",
+     "def": "A glass thing with a top that you can keep food in."
+    },
+    {
+     "word": "shade",
+     "def": "A place where something keeps the sun from shining on you."
+    },
+    {
+     "word": "tire",
+     "def": "The round black outside part of a wheel that touches the road."
+    },
+    {
+     "word": "shot",
+     "def": "A picture taken with a phone or camera."
+    }
+   ],
+   "read_aloud": "Two dark tire marks ran out of the gate and across the place where Mina wanted the bus to stop. One went over a piece of white paper in the road. The paper was still clean except for the black line across it.\n\"Those look fresh,\" Toby said.",
+   "questions": [
+    {
+     "q": "Why did Mina and Toby walk to the library?",
+     "choices": [
+      "To return books",
+      "To meet Grandma",
+      "To see where the bus would stop",
+      "To buy food"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Toby do halfway to the library?",
+     "choices": [
+      "He put his bag down.",
+      "He called Grandma.",
+      "He took a picture.",
+      "He got on the bus."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mina take a picture of the side gate?",
+     "choices": [
+      "To show what was for sale",
+      "To find out who built it",
+      "To remember where she left a bag",
+      "To show the town a possible bus stop"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What made Toby think a truck had used the gate recently?",
+     "choices": [
+      "A driver waved to him.",
+      "He saw fresh tire marks.",
+      "He heard a truck start.",
+      "Grandma told him."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Mina ask Grandma at the end?",
+     "choices": [
+      "How much the beans cost",
+      "Where she bought the bags",
+      "What time she opens tomorrow",
+      "When the last bus leaves"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Two heavy bags",
+    "Toby stops halfway",
+    "The library stop",
+    "A wide turn",
+    "Fresh tire marks",
+    "Grandma's opening time"
+   ],
+   "dictation": [
+    "Mina laughed and set her own bag down.",
+    "Toby carried his bag the rest of the way with both arms around it.",
+    "At the corner, the street made a wide turn."
+   ]
+  },
+  {
+   "id": "s5-u21-c3",
+   "n": 3,
+   "title": "Who Uses the Gate?",
+   "pages": [
+    {
+     "text": "The next morning, Mina got to the market while the street lights were still on. Toby was already there, standing under the roof by the side gate. He held out a paper bag.\n“Want some bread?” he asked.\n“Where did you get that?”\nToby pointed through the gate. A white truck stood just inside it. A man was taking dark bread out of the back. The bread was still warm. Mina could feel the heat through the bag.\n“I guess we know who made those tire marks,” she said.\n“Some of them, anyway.” Toby took the bag back and pulled out his piece. “We’ve been here for about a minute.”\nMina smiled. Yesterday she’d been ready to take one picture of the wide turn and send it to the town office. In that picture, the gate would have been empty. It would have looked like a perfect place for the bus to stop.\nToday, if she stood in the same place, all she’d get was the back of a truck.\n“Come on,” she said. “Let’s find out how long he stays.”"
+    },
+    {
+     "text": "The bread driver set a box on the ground and reached for another one. Mina waited until he had both feet on the ground.\n“Do you always come in this way?” she asked.\n“Every morning.” He picked up the box again. “I used to go in at the front, but I had to carry the bread past all the other stalls. The bread stall is right here.”\n“We’re trying to find a place for the bus to stop,” Mina said. “Would you still be here when the first bus comes?”\n“What time does it come?”\n“Seven ten.”\nThe driver looked at the clock above the gate. “I’ll be gone before seven. You can stay and see.”\nMina and Toby moved out of his way. They watched him unload the last two boxes. Then he shut the truck, drove out through the gate, and turned so easily that he could have had a whole truck beside him.\nMina checked the clock. Six fifty-two.\n“We could go now,” Toby said. “My hands are cold.”\n“You said we’d only been here a minute.”"
+    },
+    {
+     "text": "“I was hoping you’d forget that.”\nToby went to see if Grandma had anything warm to drink. Mina stayed and wrote down the time the bread truck had left. Across the street, a woman came out of a house with a little boy. He had one shoe on and was carrying the other. They sat on the front step while the woman helped him put it on.\nAt seven oh-five, a little blue truck came around the corner. It went past the side gate, then stopped. Its white lights came on, and it began to move backward.\nMina stepped close to the wall. The truck went back through the gate, but only halfway. The front was still out in the street. A man in a green coat opened the back and pulled out a white crate. Mina knew him. He worked at the fish stall, two stalls down from Grandma.\nThen she heard the bus. She could see it at the far end of the street, coming toward the market. She looked from the bus to the truck. If the bus stopped here, where would it go while the man carried in his fish?"
+    },
+    {
+     "text": "The bus slowed to get past the blue truck and went on to the old stop by the front gate. Mina watched a woman with two shopping bags get off. Then she wrote down the time. Seven ten. The fish truck was still there.\nToby came back with two cups. “Your grandma says you can warm your hands on this. She also says you have to bring the cup back.”\nShe showed him the truck.\n“Oh,” he said. “That’s a problem.”\nMina took a drink. It was hot water with a little lemon in it. “Maybe he can come earlier, like the bread truck.”\nThe fish seller came out for the next crate. A drop of cold water fell from it onto his shoe. He looked down and sighed.\n“Could I ask you something?” Mina said.\n“If it’s about my wet foot, I’d like to think about something else.”\nMina laughed and told him about the bus. “Do you have to bring the fish at this time?”\n“About this time, yes. I pick it up first. Some days I have to wait for it myself.”"
+    },
+    {
+     "text": "The fish seller set the crate down just inside the gate. “I could unload at the back,” he said. “There’s room for a truck back there. I’d need the market manager to open the door for me, though. It’s always locked when I get here.”\n“You’d do that?” Mina asked.\n“Sure. My stall’s closer to the back door. Come look.”\nThey followed him past the fish stall and down a short hall. On the inside of the back door was a metal latch. The fish seller lifted it and pushed the door open with his foot.\nOutside, there was a wide space with a low wall at the end. He pointed to a gate on the far side. “I can drive in there. If the manager opens this door, I can put the crates on my cart and go right through.”\nToby looked back down the hall. “How far do you carry them now?”\n“All the way from where you met me.” The fish seller held up both hands. The crate had left red lines across his fingers. “I’d be glad to give my hands a shorter walk.”"
+    },
+    {
+     "text": "Mina asked when the manager came in. The fish seller said he usually saw her just before seven, so she might already be there when the fish came. He had never asked her to open the back door that early.\n“Tell her I’ll bring the truck around if she can,” he said. Then he went back to get the rest of the fish.\nAt Grandma’s stall, Mina put both cups down safely away from the edge. Grandma had just come back from getting a bag out of a car. She sat down and pulled one shoe halfway off.\n“Did you find out who uses the gate?” she asked.\nMina told her about both trucks. When she got to the part about the back door, Grandma looked down the hall.\n“I walk past that door every day,” she said. “I never think about what’s on the other side.”\nMina took out the paper with the times on it. There was room below them to draw the two gates. She drew the back door, too, and put the tip of her pen down where the fish truck could go."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "unload",
+     "def": "take things out of a truck, car, or boat"
+    },
+    {
+     "word": "crate",
+     "def": "a strong box used to carry things"
+    },
+    {
+     "word": "manager",
+     "def": "the person who is in charge of a place or a group of workers"
+    },
+    {
+     "word": "latch",
+     "def": "a small part that holds a door or gate closed"
+    },
+    {
+     "word": "cart",
+     "def": "something with wheels that you push or pull to carry things"
+    }
+   ],
+   "read_aloud": "At seven oh-five, a little blue truck came around the corner. It went past the side gate, then stopped. Its white lights came on, and it began to move backward.\nMina stepped close to the wall. The truck went back through the gate, but only halfway. The front was still out in the street.",
+   "questions": [
+    {
+     "q": "Why do Mina and Toby go to the market early?",
+     "choices": [
+      "To buy fish",
+      "To see who uses the side gate",
+      "To meet the bus driver",
+      "To help open Grandma’s stall"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When does the bread truck leave?",
+     "choices": [
+      "At seven ten",
+      "After the fish truck leaves",
+      "After the first bus comes",
+      "Before seven"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why could the fish truck be a problem for the bus?",
+     "choices": [
+      "Part of it stays in the street",
+      "It brings too many crates",
+      "Its driver leaves too early",
+      "It goes to the front gate"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the fish seller need from the market manager?",
+     "choices": [
+      "Help carrying the fish",
+      "A new cart",
+      "An open back door",
+      "A ride to the market"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mina draw at Grandma’s stall?",
+     "choices": [
+      "A bus and a clock",
+      "The two gates and the back door",
+      "The bread stall and the fish stall",
+      "The street lights"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Early at the market",
+    "Bread truck leaves early",
+    "Fish truck sticks out",
+    "First bus goes past",
+    "Fish seller offers another way",
+    "Mina draws the gates"
+   ],
+   "dictation": [
+    "Mina could feel the heat through the bag.",
+    "At seven oh-five, a little blue truck came around the corner.",
+    "Mina took out the paper with the times on it."
+   ]
+  },
+  {
+   "id": "s5-u21-c4",
+   "n": 4,
+   "title": "Show Me the Turn",
+   "pages": [
+    {
+     "text": "Mina had drawn the market three times. In the first drawing, she forgot the back door. In the second, she made the bus so big that it looked like it could eat the whole market. She took the third drawing to the town meeting.\n“Too bad,” Toby said as they found seats near the front. “I liked the bus that ate things.”\nMina laughed, but she kept both hands on her map. The town meeting was in a room above the library. From her chair, she could see the corner where the town planned to put the bus stop. She and Toby had walked all the way there with Grandma's bags. By the time they reached the library, Mina had wanted to leave both bags right there on the steps.\nA woman from the town office stood up. “Is someone here to talk about the market stop?”\nMina had been ready for the woman to say her name. Somehow, having to put up her hand was harder. Toby held her map while she took off her coat. Then she stood."
+    },
+    {
+     "text": "The woman gave Mina a thumbtack so she could put her map up where everyone could see it. Mina pushed it into the board and took a step back. The lines looked a lot smaller from here than they had on her kitchen table.\n“This is the old stop,” she said, pointing to a red square. “And this is the side gate. The turn there is wider. There's also a roof over part of the sidewalk.”\n“Trucks use that gate,” someone said.\n“They do,” Mina said. “Toby and I watched them. The bread truck leaves before the first bus comes. The fish truck comes later.” She ran her finger along a blue line on the map. “The fish seller said he could bring his boxes in this way if someone opened the back door.”\nThe market manager leaned forward. “How early does he need it open?”\n“By eight,” said Mina.\n“I'm there by seven. I can open it when I come in.”\nMina looked at Toby. Getting that door open had taken one question. She wished she had asked it days ago."
+    },
+    {
+     "text": "Then the bus driver got up. Mina knew him from the ride when he'd had to wait for a truck to back out by the old stop. He came over to the board and tapped the map.\n“Can you show me the turn from my seat?”\nMina looked down at her finger. It was still on the blue line. “You mean on the bus?”\n“Come by before my first run tomorrow,” he said. “I'll have an empty bus. You can sit up front and tell me where you want me to go.”\n“Do I have to tell you when to turn?”\nHe smiled. “I'll do the driving. I just want to see the place you're talking about.”\nThe woman from the town office said she'd meet them at the gate. Then she called on a man who wanted to talk about a broken light on his street.\nMina took her map down and sat beside Toby.\n“Think it'll fit?” he whispered.\n“I thought so when I drew it,” Mina said. She looked down at the little bus on the page. She'd drawn it no bigger than her thumb."
+    },
+    {
+     "text": "The next morning, Mina heard the bus before she saw it. Then its headlights came around the corner. It stopped by the library, and the doors opened with a long breath of warm air.\n“Good morning,” said the driver. “Take the first seat on this side. You'll see what I see.”\nThere were no wet coats hanging over the seats, no bags between people's feet, and nobody calling for a friend to hold the door. Mina could hear the map move when she opened it on her knees.\nAs they came along the market wall, Mina leaned forward. From the sidewalk, she could see the side gate as soon as she passed the bread shop. Through the wide windshield, all she could see at first was the wall. She had to wait until they were much closer to see where it ended.\n“There,” she said. “Just past the gate. See where the woman is standing?”\nThe woman from the town office had a clipboard under one arm. She stepped back under the roof as the bus came up the street."
+    },
+    {
+     "text": "The driver slowed down. The front of the bus went past the gate, out into the wide part of the street. For a second, Mina thought he had gone too far. Then he turned the wheel, and the side of the bus came around behind them.\nMina watched the wall in the mirror. There was a strip of gravel at the bottom. She could still see it as the back of the bus went past. Nothing touched. She had been waiting for a scrape, and the only sound was the map moving in her hands.\nThe driver pulled up beside the sidewalk and opened the doors. The woman with the clipboard walked over. She could step right onto the bus from under the roof.\n“How was it?” she asked.\n“I'd stop here,” he said. “Can we keep that part of the street clear?” He pointed to the wide part where he'd started the turn.\nThe woman went outside again and made a mark on the ground with chalk. “Show me how far back the space needs to go,” she called."
+    },
+    {
+     "text": "While the driver helped the woman mark the space, Mina went around to the back of the market. The door was open. The fish seller came out with an empty box tucked under his arm.\n“How was the back door?” Mina asked.\n“Closer to my table,” he said. “I should've asked for it years ago.”\nThat afternoon, the woman from the town office called Mina. The town had agreed to try the side gate stop for one month. They would put up a sign and keep the space for the turn clear. The first bus would stop there on Monday.\nMina found Grandma counting money at her table in the market. She waited until Grandma finished, then told her about the test ride and the new stop.\n“Show me where,” Grandma said.\nMina reached for the map in her bag. Then she saw that Grandma had already put away her money and picked up her coat.\n“Come on,” Mina said, taking one of Grandma's bags. They walked out the side gate and stood together where the bus doors had opened that morning."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "thumbtack",
+     "def": "A small pin with a flat top that holds paper on a wall or board."
+    },
+    {
+     "word": "headlights",
+     "def": "Lights on the front of a bus or car that help the driver see."
+    },
+    {
+     "word": "windshield",
+     "def": "The big front window of a bus or car."
+    },
+    {
+     "word": "clipboard",
+     "def": "A small board that holds paper so you can write while you stand."
+    },
+    {
+     "word": "gravel",
+     "def": "Small stones that cover a path or a piece of ground."
+    },
+    {
+     "word": "scrape",
+     "def": "The sound made when one hard thing rubs against another."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick that can make marks on a board or on the ground."
+    }
+   ],
+   "read_aloud": "Mina watched the wall in the mirror. There was a strip of gravel at the bottom. She could still see it as the back of the bus went past. Nothing touched. She had been waiting for a scrape, and the only sound was the map moving in her hands.",
+   "questions": [
+    {
+     "q": "Why was the bread truck able to keep using the side gate?",
+     "choices": [
+      "It carried small boxes.",
+      "It left before the first bus came.",
+      "It came only at night.",
+      "It parked under the roof."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the market manager agree to do?",
+     "choices": [
+      "Move the bread shop.",
+      "Drive the empty bus.",
+      "Draw a new map.",
+      "Open the back door."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did the driver ask Mina to come the next morning?",
+     "choices": [
+      "He wanted to see the turn from the bus.",
+      "He needed help finding the library.",
+      "He wanted her to bring Grandma.",
+      "He needed her to open the gate."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the driver ask the town to keep clear?",
+     "choices": [
+      "The library steps.",
+      "The seats at the front.",
+      "The part of the street where he began the turn.",
+      "The path to the fish seller's table."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How long did the town agree to try the side gate stop?",
+     "choices": [
+      "One day.",
+      "One month.",
+      "Two weeks.",
+      "One year."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mina shows her map",
+    "Fish through the back",
+    "Driver asks to see",
+    "Empty bus makes turn",
+    "One month to try",
+    "Mina shows Grandma"
+   ],
+   "dictation": [
+    "The bread truck leaves before the first bus comes.",
+    "The woman from the town office said she'd meet them at the gate.",
+    "The driver pulled up beside the sidewalk and opened the doors."
+   ]
+  },
+  {
+   "id": "s5-u21-c5",
+   "n": 5,
+   "title": "Room on the Bench",
+   "pages": [
+    {
+     "text": "The first rain of the trial came just as Mina and Grandma closed the stall. Mina put the last two apples in Grandma's bag and picked it up.\n\"I can carry that,\" Grandma said.\n\"I know. You can carry the keys.\"\nGrandma held up the keys. \"Both of them?\"\nThey walked to the side gate, where the market roof stuck out over the sidewalk. A thin line of water fell from the edge of the roof. Mina stepped across it and set the bag against the wall. She could hear the rain on the roof above her.\nA truck went by, and Grandma turned to look.\n\"That's the fish truck,\" Mina said. \"Watch where it goes.\"\nIt went right past them. A moment later, they heard the market manager call out from the back door. The driver called back, and the two of them began to unload the fish.\nGrandma looked down the street. \"Now let's see if your bus knows where to find us.\"\n\"Our bus,\" Mina said.\nThe bus came around the corner with its headlights on. It went through the wide turn easily, with room left on both sides. The driver pulled up close to the curb. His front wheel stopped just short of a puddle."
+    },
+    {
+     "text": "He opened the door. \"How's the new stop treating you?\"\n\"Ask me when I'm sitting down,\" Grandma said.\nMina laughed. Then Grandma pushed herself away from the wall with one hand. Mina had been watching the road. She hadn't seen Grandma lean against the wall or take her weight off one foot.\nMina picked up the bag and followed her onto the bus. Grandma took the first open seat and let out a long breath.\n\"Do your feet ache?\" Mina asked.\n\"A little. They always do by this time.\"\nMina looked back at the roof as the bus pulled away. It had kept their heads dry, and the bus had come right to them. She'd spent so much time thinking about the turn that she'd hardly thought about the wait.\nThe next day, Toby came by the stall while Mina was writing on the back of an old price sign.\n\"What are you selling?\" he asked.\nMina held up the sign. It said, HOW IS THE NEW BUS STOP WORKING FOR YOU?\n\"That's a lot to sell,\" Toby said.\n\"The town office asked people to come in and talk about the stop. Grandma says most people she knows are at work when the office is open. I thought I could ask them here.\""
+    },
+    {
+     "text": "Mina took some paper to the side gate after school. The wall was still damp, and a drop of water fell from the roof onto her first page.\n\"You could move back a little,\" said a woman with a green bag. She pointed to the ground. \"The drip lands right there. I found out yesterday.\"\nMina moved back and showed her the question. The woman took the pen.\n\"Can I write two things?\" she asked.\n\"You can have the whole page,\" Mina said.\nThe woman wrote that she liked having shelter from the rain. Then she wrote that she needed a place to sit while she waited. She handed back the pen just as the bus came.\nOver the next few weeks, some people wrote their own notes. Others asked Mina to write for them. One man liked the stop because he could buy his dinner at the market and still catch the bus home. A woman who came with two small children wanted a seat where she could hold the younger one on her lap.\nOne afternoon, Toby walked over with an empty box from Grandma's stall. He set it down and sat on it. The top went down in the middle, and he put both feet out to keep himself steady."
+    },
+    {
+     "text": "\"Well?\" Mina said.\n\"I think it's still a good box,\" he said, getting up. \"For apples.\"\nThat evening, Grandma added her own note. She wrote slowly, with the paper flat on the stall. Mina read it after Grandma had gone to wash her hands.\nI can get to this stop. I would like to rest when I get there.\nNear the end of the month, Mina brought the notes to the town office. The map she had drawn for the meeting was still on the wall. She could see the little bus she had drawn at the side gate. There wasn't a single person on the map.\nA woman at the front desk remembered her. \"How's the turn?\" she asked.\n\"It works,\" Mina said. \"I brought some things people said about waiting.\"\nThe woman read a few notes while Mina stood at the desk. She stopped at Grandma's and read it again.\n\"Where would you put a bench?\" she asked.\nMina went over to the map. \"Against this wall. People could still walk past it, and the driver could see everyone from the road.\""
+    },
+    {
+     "text": "The woman brought the notes over and set them below the map. \"We'll read these when we talk about the stop on Thursday.\"\nOn her way home, Mina went by the side gate. She stood with her back to the wall and watched two people walk past her, side by side.\nOn Friday, the market manager came to Grandma's stall while Mina was putting apples out.\n\"The town is keeping the stop,\" he said. \"And they asked me if we had a spare bench. I told them we had one in the back room, if I could get to it.\"\n\"What's in the way?\" Mina asked.\n\"Would you like the whole list?\"\nMina went with him. They moved a stack of crates and two old signs. Behind them was a wooden bench. It was dusty, but when the manager sat down on it, it held him just fine.\nMina wiped the seat with a wet cloth. Then she and the manager carried the bench out to the side gate. They set it against the wall, well back from the edge of the roof."
+    },
+    {
+     "text": "Toby came by and sat down at one end. He slid over to the middle and tried that, too.\n\"What do you think?\" Mina asked.\nHe looked down at his feet. \"I think the apples can have their box back.\"\nGrandma came out at the end of the day with her bag on her arm. Mina was standing by the bus sign, trying to look like she'd been there all along.\nGrandma looked at the bench. \"Well,\" she said. \"I think I'll miss that wall.\"\nShe sat down and put her bag beside her. For a while she and Mina listened to the sounds from the market. Someone called out a price. A cart rolled past the back door. Then a woman with a green bag came around the corner.\nMina knew her right away. The woman looked down the street for the bus. Grandma picked up her bag and set it on her lap.\n\"Here,\" she said. \"There's room.\"\nThe woman sat beside her. \"Oh, that feels good.\"\nMina saw the bus coming and raised her hand. Then she looked at Grandma, who had stopped rubbing one foot against the other. Grandma was looking into the woman's green bag.\n\"Are those pears?\" she asked. \"I've been waiting all week for those.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "trial",
+     "def": "A short time to try something and see how it works."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "ache",
+     "def": "To hurt for some time."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "drip",
+     "def": "A drop of water that falls."
+    },
+    {
+     "word": "shelter",
+     "def": "A place that keeps you safe from rain, wind, or sun."
+    },
+    {
+     "word": "steady",
+     "def": "Able to stay in place without falling."
+    },
+    {
+     "word": "spare",
+     "def": "Extra and ready to use if someone needs it."
+    }
+   ],
+   "read_aloud": "She sat down and put her bag beside her. For a while she and Mina listened to the sounds from the market. Someone called out a price. A cart rolled past the back door. Then a woman with a green bag came around the corner.",
+   "questions": [
+    {
+     "q": "Where did the fish truck stop on the rainy day?",
+     "choices": [
+      "At the library",
+      "At the back door",
+      "At the side gate",
+      "At the old stop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Mina notice when Grandma got on the bus?",
+     "choices": [
+      "Grandma dropped her keys.",
+      "Grandma waved to Toby.",
+      "Grandma had lost her bag.",
+      "Grandma pushed away from the wall."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Mina collect from people at the stop?",
+     "choices": [
+      "Notes about the stop",
+      "Old bus tickets",
+      "Money for a bench",
+      "Pictures of the market"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did the manager find the bench?",
+     "choices": [
+      "At the town office",
+      "Beside the library",
+      "In the back room",
+      "At Grandma's stall"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Grandma put her bag on her lap?",
+     "choices": [
+      "To look for her keys",
+      "To make room for a rider",
+      "To give it to Mina",
+      "To take out the apples"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rain at the gate",
+    "Fish at the back",
+    "Grandma needs a seat",
+    "Notes from riders",
+    "Town keeps the stop",
+    "Grandma makes room"
+   ],
+   "dictation": [
+    "The bus came around the corner with its headlights on.",
+    "The woman wrote that she liked having shelter from the rain.",
+    "She sat down and put her bag beside her."
+   ]
+  }
+ ]
+}

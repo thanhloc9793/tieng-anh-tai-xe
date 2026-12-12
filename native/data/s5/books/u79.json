@@ -1,0 +1,683 @@
+{
+ "unit": 79,
+ "title": "A Place to Pull Over",
+ "kind": "Podcast Interview",
+ "names": [
+  "Nina",
+  "Mai"
+ ],
+ "keys": [
+  "Lunch brought home",
+  "One more order",
+  "Bench in the shade",
+  "Worry about money",
+  "Wrong turn in rain",
+  "A week of breaks",
+  "A late lunch",
+  "Room on the bench"
+ ],
+ "journal": [
+  "Why did Mai bring her lunch home? Write about two moments that made it hard for her to stop.",
+  "Think of a street you often drive down for work. Where nearby could you park safely and eat lunch?",
+  "Write about Mai's wrong turn in the rain. What happened, and how did she feel about it later?",
+  "Write about a busy day when you drove for work in your city. What helped you find time to eat, or what got in the way?"
+ ],
+ "opinion": [
+  "Do you think it was easy for Mai to tell herself she would take just one more order? Why?",
+  "Do you think ten minutes on a bench is enough for a good lunch break? Why?",
+  "Do you think Mai should pick a lunch time before she starts work? Why?",
+  "Do you think Mai made a good choice when she took the order just as she opened her lunch box? Why?"
+ ],
+ "summary_prompt": "Tell the story of what Mai learns about taking a lunch break, from the day she brings her lunch home to the day she shares the bench.",
+ "model_summary": "Nina interviews Mai, a delivery driver who often works through lunch. One day, Mai packs rice and eggs, but she keeps taking one more order. When she gets home, her lunch is still in her bag. Later, she finds a bench under a tree next to a repair shop. She has only ten minutes to eat, but the cold rice tastes wonderful. She keeps looking at her phone because she worries about missing an order. Mai tells Nina about a rainy day when she skipped lunch and took a wrong turn. By the time she found the right door, she had spent extra time on the road anyway. Mai decides to try taking breaks for a week. One day, a good order comes in just as she opens her lunch box. She takes it, then finds time to eat before the afternoon gets busy. Later, another driver stops by the bench. Mai makes room for him, and they laugh when they see they brought the same lunch. Mai plans to pack rice and eggs again tomorrow.",
+ "chapters": [
+  {
+   "id": "s5-u79-c1",
+   "n": 1,
+   "title": "The Lunch That Went Home",
+   "pages": [
+    {
+     "text": "Nina: Mai, you told me you once took your lunch to work and brought it home untouched. What was in the box?\nMai: Rice and two eggs.\nNina: That's it?\nMai: There was a little hot sauce. It was a good lunch. I was looking forward to it.\nNina: I thought you were going to say you forgot it was there.\nMai: Oh, no. I thought about that lunch all day. Every time I reached into my bag for my water, I touched the box. It went to more parts of the city than my sister has.\nNina: And you do delivery work. So you spent the day taking food to people.\nMai: Food, flowers, a pair of shoes. But yes, there was a lot of food. I'd say, “Have a good lunch,” and the person would go inside and have one. Then I'd get back in the car with mine.\nNina: Let's go back to your kitchen that morning. Did you know it was going to be a long day?\nMai: No. I even asked myself if two eggs would be too much."
+    },
+    {
+     "text": "Nina: What time were you up?\nMai: A little after six. My kitchen was cold, so I put my hands near the pot while the rice was cooking. There was steam on the window. I drew a little face in it with my finger.\nNina: What kind of face?\nMai: A happy one. I had no idea what was coming.\nNina: Did you eat before you left?\nMai: I had a piece of bread with my coffee. Then I put rice and eggs in the box. I let them cool while I washed my cup. My sister came into the kitchen and reached for an egg with her fingers.\nNina: Did you let her have it?\nMai: I told her she could make her own. I said, “These are for later. I'm going to need them.” Then I put on the lid and went back for a spoon.\nNina: So you remembered everything.\nMai: I did. I even took a clean piece of paper to put under the box in case I had to eat in the car.\nNina: What was your first stop?"
+    },
+    {
+     "text": "Mai: A small shop near my place. I picked up a bag of bread and took it to a man who lived on the fourth floor. He opened the door with one shoe on. He looked down at his feet and said, “I knew there was something else I had to do.”\nNina: Maybe his other shoe was coming in a different car.\nMai: I should have told him to check his phone. Anyway, I went back down the stairs feeling pretty good. It was still early. I had a full tank of gas, and for once I'd found a place to park right by the door.\nNina: When did you think you'd eat?\nMai: Around twelve. That's when my sister eats at her job. We sometimes send each other a picture of our lunch. She always asks why I make so much rice.\nNina: What do you tell her?\nMai: That it's because I work hard. And because if she comes into the kitchen while I'm eating, I might have to give her some.\nNina: What happened at twelve?"
+    },
+    {
+     "text": "Mai: I was parked outside a place that sells fruit. I'd just dropped off the shoes next door. I took a drink of water and put the bottle down. I was about to take out my lunch when my phone buzzed.\nNina: What came up?\nMai: Flowers. The shop was two streets away, and the person getting them lived near a little park I knew. I thought, “I'll take this one and eat at the park.” There was a place to leave the car right by the gate. At least there had been the last time I went.\nNina: So you had a place in mind.\nMai: Yes. I could see it in my head. I could even see myself getting out of the car. My left leg was tired of sitting that way.\nNina: And you took the order.\nMai: I did. That was the first time I said, “One last order.” I said it out loud. There was nobody in the car to hear it but me.\nNina: Did the flowers go straight to the right person?\nMai: After a while. The woman at the door called into the house, “You got flowers!” Then a little voice said, “From who?” And the woman said, “I don't know, but you'd better come and see.”"
+    },
+    {
+     "text": "Nina: Did you get to see who came out?\nMai: No. I had my hand up, ready to wave, but the woman had already shut the door. I stood there for a second with my hand in the air. Then I went to look for my lunch spot.\nNina: Was the space by the gate open?\nMai: There was a big white truck in it. A man was taking boxes out of the back, one at a time. I went around the block, but every space was full. I found a place to stop farther down the street. It was right in the sun, so I left the air on.\nNina: And your phone?\nMai: It was right there beside my lunch. I saw the next order before I even reached for the box.\nNina: What made you take the next one?\nMai: The drop was at an office where I'd been before. I knew which door to use. Sometimes you spend ten minutes looking for a door and then find out it's closed. This one was easy. I said, “One last order,” and took it."
+    },
+    {
+     "text": "Nina: What did you bring them?\nMai: Lunch for six people. I put the bags on the front seat, and the whole car smelled like warm bread. When I got there, a woman held the door for me. She said, “Oh, good. I was just about to eat my own hand.”\nNina: What did you say?\nMai: “That's how I feel!” She laughed and went to get the others. I could hear chairs moving while I waited for someone to sign for the bags.\nNina: Did you think about eating right there when you got back to the car?\nMai: I did. I sat down and took the spoon out of my bag. Then I looked at my phone. I still had the spoon in my hand when I took the third order.\nNina: What was the third order?\nMai: Two bowls of soup from a place I like. I did the same thing again. “One last order.” At the shop, the man behind the counter gave me the bag and told me to hold it from the bottom. He'd filled the bowls all the way up."
+    },
+    {
+     "text": "Nina: I can hear how careful he wanted you to be.\nMai: I took every turn so slowly. At one red light, I looked over at the bag and said, “You're doing great.”\nNina: You talk to your lunch. You talk to other people's lunch.\nMai: I spend a lot of time alone in that car, Nina.\nNina: Did both bowls make it?\nMai: Yes. A woman took the bag and asked if the shop had put in spoons. I went back to the car to check. When I opened the door, there was my own spoon on the seat. I stood there looking at it like I'd never seen a spoon before. Then I heard her call down, “I found them!”\nNina: So you were done with the soup. What was the rest of the day like?\nMai: I called my sister, and she asked if it was too late to talk about dinner. I said, “Dinner? It's two.” She said, “Look at the clock.” It was after three. I told her I'd call back when I was done working."
+    },
+    {
+     "text": "Nina: Did she ask about lunch?\nMai: No, and I was glad. By then I knew I'd missed the part of the day when I usually stop. I drank some water. My stomach hurt a little, but I felt like I'd been sitting forever and I wanted to get the work done and go home.\nNina: Were there many more stops?\nMai: A few. The last one was close to my street. A man came out to get a bag of dog food. His dog came out too, and the man put some food in a bowl right there by the door. I sat in the car and watched the dog eat for a second. He looked very pleased with his day.\nNina: What did you do when you got home?\nMai: I put my keys down in the kitchen. My sister was cutting an apple. I put my bag on a chair and took out the lunch box. She said, “Oh, did you bring it back so I could wash it?”\nNina: What did you tell her?\nMai: I said, “Look inside.” She lifted the lid. There were the two eggs, right where I'd left them. Well, one had moved a little. I'd driven over a lot of holes in the road."
+    },
+    {
+     "text": "Nina: What did she say?\nMai: First she just looked at me. Then she put half the apple in my hand and said, “Come sit down.”\nNina: Did you?\nMai: Right there at the kitchen table. I still had my shoes on. She ate her half and I ate mine. We could hear the man upstairs walking around. I remember that because for the first time all day I was still long enough to hear somebody else moving. Then my sister got out the bread and made us both something to eat.\nNina: Let me ask you something. Say a friend came over after work and pulled a full lunch box out of her bag. She tells you she's been driving all day and hasn't eaten. What would you say to her?\nMai: Oh, I know exactly what I'd say. Sorry, I'm laughing because I can hear myself saying it. “Sit down. Give me your keys. What do you want on your bread?”\nNina: The keys too?\nMai: Well, she'd probably be standing there telling me she had time for one more stop."
+    },
+    {
+     "text": "Nina: Would you ask why she hadn't made time to eat?\nMai: Maybe after she had a few bites. If she told me there was a truck in her lunch spot, I'd say, “Sure, but what about my kitchen?” I'd want her to know she could come over with her lunch any day.\nNina: What do you think she'd say to that?\nMai: “I don't want to be any trouble.” And I'd tell her to get the plates down while I cut the apple. She knows where I keep them."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "untouched",
+     "def": "Still the way it was because no one used it or ate any of it."
+    },
+    {
+     "word": "delivery",
+     "def": "Taking food or other things to the people who are waiting for them."
+    },
+    {
+     "word": "steam",
+     "def": "What you see in the air above very hot water."
+    },
+    {
+     "word": "lid",
+     "def": "The top that closes a box, pot, or cup."
+    },
+    {
+     "word": "buzzed",
+     "def": "Made a low sound, like a phone does when a message comes in."
+    },
+    {
+     "word": "counter",
+     "def": "A long, high table where people pay for or pick up things in a shop."
+    }
+   ],
+   "read_aloud": "I put my keys down in the kitchen. My sister was cutting an apple. I put my bag on a chair and took out the lunch box. She said, “Oh, did you bring it back so I could wash it?”\nNina: What did you tell her?",
+   "questions": [
+    {
+     "q": "What did Mai pack for lunch?",
+     "choices": [
+      "Bread and an apple",
+      "Rice and two eggs",
+      "Two bowls of soup",
+      "Bread and fruit"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was in the space by the park gate?",
+     "choices": [
+      "A red car",
+      "A fruit stand",
+      "A bag of flowers",
+      "A white truck"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Mai take to the office?",
+     "choices": [
+      "Lunch for six people",
+      "A pair of shoes",
+      "A bag of dog food",
+      "Flowers for a child"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mai's sister give her when she saw the full lunch box?",
+     "choices": [
+      "A cup of coffee",
+      "A bowl of rice",
+      "Half an apple",
+      "A piece of bread"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Mai say she'd take her friend's keys?",
+     "choices": [
+      "She wants to move the car.",
+      "Her friend might make another stop.",
+      "Her friend often loses them.",
+      "She needs to open the door."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rice and two eggs",
+    "Flowers near the park",
+    "Truck by the gate",
+    "Office lunch and soup",
+    "The full lunch box",
+    "Advice for a friend"
+   ],
+   "dictation": [
+    "Then I put on the lid and went back for a spoon.",
+    "Then my sister got out the bread and made us both something to eat.",
+    "I had my hand up, ready to wave, but the woman had already shut the door."
+   ]
+  },
+  {
+   "id": "s5-u79-c2",
+   "n": 2,
+   "title": "A Bench in the Shade",
+   "pages": [
+    {
+     "text": "Nina: Last time, you told me about the lunch you took all over the city. You brought it home untouched. How long was it before you took lunch with you again?\nMai: The next day. I opened the box at home, ate the eggs, and washed the box. Then in the morning I put more rice and eggs in it. I like rice and eggs. They didn't do anything wrong.\nNina: Did you tell yourself this time would be different?\nMai: Oh, yes. I said, “Today I'm going to sit down somewhere and eat.” Then I put the box in my bag and took two orders before I'd even left my street.\nNina: So you got busy right away.\nMai: Right away. By the time I picked up an order for a man at a bike repair shop, I was already doing that thing where I say, “I'll eat after this one.” I didn't know there was a place to sit right next to his shop.\nNina: What do you remember about getting there?\nMai: The shop door was open to the street. A man was standing just inside it with a bike turned over in front of him. I called out, and he held up one finger. He was fixing a brake. He wanted to finish before he put his hands on the bag of food."
+    },
+    {
+     "text": "Nina: So you waited.\nMai: For maybe half a minute. I could see a pot of rice through the open door of the place next to him. A woman lifted the lid, and all this steam came out. That's when I thought about the rice in my bag. At that point I'd had a cup of coffee and three bites of bread.\nNina: Three bites? What happened to the rest?\nMai: It was still on a plate at home. I remember looking at it before I went out and thinking, “I could take that with me.” Then I thought, “Don't be silly, Mai. You've got a whole lunch in your bag.”\nNina: When did you see the bench?\nMai: After I gave the man his lunch. I asked him if there was a place nearby where I could get some water. He pointed past the front of the shop and said, “There's a little store on the corner.” I stepped outside to see where he was pointing. That's when I saw the tree.\nNina: Had you been down that street before?"
+    },
+    {
+     "text": "Mai: Lots of times. I usually came from the other end, though. I was always looking for the shop numbers. You could go down that street every day and only ever see the doors.\nNina: What did you see this time?\nMai: A tree and a long wooden bench. One end was in the sun, and the other end was in the shade. There was just enough room between the bench and the shop wall to leave my bike. I stood there with one hand on the seat of my bike. I could have been sitting down already.\nNina: What were you waiting for?\nMai: I think I was still looking up the street for a better place. I had this idea that a lunch break meant going inside somewhere quiet. There'd be a table. I'd wash my hands, sit down, and have plenty of time. I'd even have time to finish a cup of tea while it was still hot.\nNina: Where did that picture come from?\nMai: My old job. There was a little room at the back with a table and two chairs. One chair was too low, so we put an old book on it. If you got that chair, you had to sit on a book about houses while you ate your lunch."
+    },
+    {
+     "text": "Nina: Did you miss that room?\nMai: Some days I did. The door shut all the way, and everyone knew that if it was shut, somebody was eating. Out on the street, nobody was going to close a door for me. I had to decide when I was on a break.\nNina: So what made you sit down?\nMai: I saw a bottle of water in the side of my bag. I'd put it there that morning and forgotten about it. So I had water. I had food. There was a place for my bike and a place for me. I put my hand on the part of the bench in the shade. The wood felt cool.\nNina: That sounds good after a morning on the bike.\nMai: It was. I could hear the man working behind me. Out by the curb, a woman was trying to get her little boy to put both shoes on. He kept telling her he only needed one. I would have liked to hear how that ended, but they went around the corner.\nNina: How much time did you give yourself?"
+    },
+    {
+     "text": "Mai: Ten minutes. I set the timer on my phone. I was thinking that if I set it, I could put the phone down and eat until it rang. That was the idea, anyway.\nNina: Tell me about the first bite.\nMai: The rice was cold. I knew it would be cold, but I still had that little moment where I wished it were hot. Then I took a bite with a piece of egg. It tasted so good that I took another bite before I'd even put my water down.\nNina: Was it the same lunch as the day before?\nMai: Yes, right down to the little bit of salt I put on the eggs. At home I sometimes look at that lunch and think, “Rice and eggs again?” On that bench I was thinking I should have brought more.\nNina: Did you eat it fast?\nMai: At first. I was holding the box right up under my face. Then I put it down on my legs and leaned back. I remember taking a drink of water and looking up through the leaves. There was a little piece of blue sky between two of them. I'd been outside all morning, and that was the first time I'd looked up."
+    },
+    {
+     "text": "Nina: How long before you picked up your phone?\nMai: About as long as it took to look at that little piece of sky.\nNina: What were you looking for when you picked it up?\nMai: I wanted to see if the phone had missed an order. Which is a funny way of saying it, because I was the one who'd told it to stop showing me orders. I knew what I would see when I looked. There was just the time.\nNina: And you looked again?\nMai: I did. I wiped my thumb on my pants first because I'd got some egg on it. I remember that because I thought, “Look at you. You can't even wait till your hands are clean.” Then I held the phone in one hand and ate with the other.\nNina: Why was it so hard to put it down?\nMai: I kept thinking about the money I might be missing. I'd see a bag go out the door of a food shop and think, “I could be taking that to somebody.”\nNina: Was there some amount you wanted to make that day?"
+    },
+    {
+     "text": "Mai: Yes. I had a bill to pay that week. I'd worked out in the morning how much I wanted to bring home. Sitting there, I could think of orders I'd done on that very street. There was one to an office close by. That one had taken less time than my lunch break.\nNina: And you could picture another one coming in.\nMai: Oh, I could see the whole thing. I'd pick up the food, walk it over, and be back at the shop before the rice was any colder. Then I'd look at the bench and think, “What if somebody else sits here while I'm gone?”\nNina: Did anyone come by looking for a seat?\nMai: No. There was room for two other people the whole time I was there. I even moved my bag onto the ground to make room. Then I set my phone where my bag had been, a little too far away to reach without moving.\nNina: Did that work?\nMai: For a while. The man from the shop came out with his lunch. He stood by the open door and took a bite. Then he saw me and said, “Is that side still in the shade?” I said it was and moved over a little. He said, “Oh, I'm fine here. I just wanted to know if I still had time to sit later.”"
+    },
+    {
+     "text": "Nina: Did he go back inside?\nMai: Yes. Somebody brought him a bike with a flat tire. I could hear him saying, “Give me one minute to finish this.” And he did finish. I could see him through the door, taking the last bite while the other man waited with his bike.\nNina: What about you? Did you finish?\nMai: I had two bites left when the timer rang. I remember thinking I could close the box and eat those bites later. Then I just sat there and ate them. It took about as long as saying it out loud.\nNina: How did it feel to get back on your bike?\nMai: My legs felt a little better. Also, the whole morning I'd been telling myself I was about to eat. After the break, I could go down the street and just think about where I was going. At the next corner I had to stop and wait, and I could still taste the salt from the eggs.\nNina: Did you ever find out whether you'd missed a good order?"
+    },
+    {
+     "text": "Mai: No. When I turned the orders back on, there was nothing for a minute or two. Then one came in. Of course I thought, “What if there was a better one ten minutes ago?” I can do that with any ten minutes of my day if you let me.\nNina: When you think about that bench now, what do you remember first?\nMai: The cool wood. I remember putting my hand down and feeling how cool it was. Then I remember the rice. I still have to think for a second to remember where I went on my next order."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bench",
+     "def": "a long seat that two or more people can sit on"
+    },
+    {
+     "word": "shade",
+     "def": "a place where something keeps the sun from shining on you"
+    },
+    {
+     "word": "repair",
+     "def": "to fix something that is broken or does not work well"
+    },
+    {
+     "word": "brake",
+     "def": "the part of a bike or car that makes it slow down or stop"
+    },
+    {
+     "word": "curb",
+     "def": "the raised edge of a street next to the place where people walk"
+    },
+    {
+     "word": "timer",
+     "def": "something that tells you when a set amount of time is up"
+    },
+    {
+     "word": "tire",
+     "def": "the outside part of a wheel that touches the road"
+    }
+   ],
+   "read_aloud": "The rice was cold. I knew it would be cold, but I still had that little moment where I wished it were hot. Then I took a bite with a piece of egg. It tasted so good that I took another bite before I'd even put my water down.",
+   "questions": [
+    {
+     "q": "When did Mai first see the bench?",
+     "choices": [
+      "Before she left home",
+      "After she gave the man his lunch",
+      "While she waited for another order",
+      "After she bought water"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Mai used to think she needed for a good lunch break?",
+     "choices": [
+      "A friend to eat with",
+      "Hot rice and eggs",
+      "A seat by the street",
+      "A quiet room and plenty of time"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How long did Mai set her timer for?",
+     "choices": [
+      "Ten minutes",
+      "Two minutes",
+      "Five minutes",
+      "Half an hour"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mai keep checking her phone?",
+     "choices": [
+      "She wanted to call home.",
+      "She wanted to find a water shop.",
+      "She was thinking about money she might miss.",
+      "She was waiting to hear from the repair shop."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai do when the timer rang?",
+     "choices": [
+      "She got on her bike.",
+      "She ate her last two bites.",
+      "She gave away her rice.",
+      "She set it for ten more minutes."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lunch for the shop",
+    "Bench under a tree",
+    "A quiet room",
+    "Ten minutes to eat",
+    "Cold rice tastes good",
+    "Thinking about missed money"
+   ],
+   "dictation": [
+    "One end was in the sun, and the other end was in the shade.",
+    "I saw a bottle of water in the side of my bag.",
+    "I had two bites left when the timer rang."
+   ]
+  },
+  {
+   "id": "s5-u79-c3",
+   "n": 3,
+   "title": "What Ten Minutes Cost",
+   "pages": [
+    {
+     "text": "Nina: Last time, you told me about eating cold rice on a bench. You had ten minutes under a tree, and it felt pretty good. But you kept looking at your phone. What were you hoping to see?\nMai: A good order. And at the same time, I was hoping there wouldn't be one. I wanted to finish my lunch.\nNina: Let's talk about the money. Say it's a busy day. How much do you make?\nMai: A really good day? I might get a hundred dollars. But that means I go out in the morning, work through lunch, and go back out when people start to order dinner.\nNina: How much of that can you take home?\nMai: Well, I put about eight dollars' worth of fuel in the bike on a day like that. And I try to put five dollars away for work the bike might need. So out of a hundred, I have eighty-seven left.\nNina: And that's on a good day.\nMai: Yes. I wish you could see how fast I did that math. I've had a lot of time to think about it."
+    },
+    {
+     "text": "Nina: How much is one order worth?\nMai: It could be four dollars. It could be seven. If it's seven dollars and the food is ready and the house is close, my hand goes right to the phone. I almost don't have to think.\nNina: What can you do with seven dollars?\nMai: I can buy eggs and some fruit on the way home. That's two things I can take out of my bag and put right on the table. I can see them. When I'm sitting on the bench, what I get from ten minutes is harder to see.\nNina: Even when you're hungry?\nMai: Oh, I know I'm hungry. But I also know what I made all morning. If I only made twenty dollars by noon, that seven looks pretty good.\nNina: And if you let it go, there could be another one in a minute.\nMai: There could be. Or I could sit there for half an hour and hear nothing at all. I've had both kinds of days. The trouble is, they can look just the same at noon."
+    },
+    {
+     "text": "Nina: Is there a day you can remember when you wish you'd stopped?\nMai: Yes. It was raining. I'd had a little bread at home, and by two in the afternoon, I hadn't eaten anything else. I was going to stop under the roof at a gas station. Then a six-dollar order came in.\nNina: Did you take it before you even got to the gas station?\nMai: I was already there. I had both feet on the ground. All I had to do was get off the bike and open my lunch box.\nNina: What did you tell yourself?\nMai: That I'd be back in fifteen minutes. I knew the place where I had to pick up the food. I'd been there twice that week. But when I got there, the woman at the counter said, \"Give me five minutes.\" So I stood by the door and watched the rain come down.\nNina: Did you still have your lunch with you?\nMai: Right there in my bag. I remember thinking the eggs would be cold by the time I ate them. As if they weren't cold already."
+    },
+    {
+     "text": "Nina: What happened when you left with the order?\nMai: I looked at the map before I got back on the bike. The building was on a long block. I saw that there was a door near the corner, and I thought, good, I know where I'm going.\nNina: Was it the right door?\nMai: It was a door, all right. A man inside saw me and came over. I held up the bag, and he shook his head. He opened the door just enough to say, \"The entrance you want is on the other side.\"\nNina: Could you walk around the building?\nMai: There was a fence. I had to get back on the bike and go all the way around the block. The next street only went one way, so I had to go past the building again before I could turn. There was water running down the back of my neck. My socks were soaked. I remember thinking, I could be sitting at the gas station right now, eating an egg.\nNina: And how was the egg in your head?"
+    },
+    {
+     "text": "Mai: Best egg I ever had.\nNina: How long did the whole order take?\nMai: About half an hour. The woman who ordered the food was standing just inside the right door. She said, \"Oh, did you go to the other side? Everybody does that.\" I wanted to ask her why she didn't put that in the note. But I just said, \"Here you go. Have a good day.\"\nNina: Did you go back to the gas station after that?\nMai: No. I found a dry step outside a closed shop. I sat down and ate right there. A little water got into my lunch box every time I moved my arm, so I held it close to my chest.\nNina: Do you think being hungry had something to do with the wrong turn?\nMai: Maybe. I saw a door on the map and stopped looking. On another day I might have looked at the note again and seen that it said to come in from West Street. Then again, that man made it sound like he spent half his day sending people around the block."
+    },
+    {
+     "text": "Nina: So when you think about that six dollars now, what do you think?\nMai: I think I earned it. I got the food there, and it paid for most of the fuel that day. I also think I had more time to eat than I told myself I had. By the time I got to that step, it was almost three. Nothing terrible happened when I sat down at three.\nNina: It sounds like two o'clock would have worked, too.\nMai: Maybe. I wish I'd gotten off the bike at the gas station. But if you'd called me right then and said, \"Mai, just wait ten minutes,\" I'd have said, \"That's easy for you to say. Are you going to give me six dollars?\"\nNina: I can hear you saying that.\nMai: And then I'd have asked if you wanted anything from the gas station.\nNina: What would you get me?\nMai: Something hot. You'd have to come get it yourself, though. I'd be sitting down by then.\nNina: Fair enough.\nNina: Would it help to pick the same time every day? Say, one thirty?"
+    },
+    {
+     "text": "Mai: Some days one thirty is when things get busy. There's a big office where people eat late, after their morning work is done. If I'm near there, I can get three orders in a row. On another day, one thirty comes and goes while I'm standing outside a shop waiting for work.\nNina: Could you eat while you wait outside the shop?\nMai: Sometimes. I used to wait until I got a good order, as if I had to earn my lunch before I ate it. The funny thing is, I'd spend twenty minutes standing there doing nothing. Then an order would come in, and I'd tell myself I was too busy to eat.\nNina: So how do you tell when the busy part of lunch is ending?\nMai: I can hear it in the places where I pick up food. When it's busy, people are calling out names across the room. Later, I come in and hear two people talking about what they're going to eat. That's usually a good sign.\nNina: Say you walk into a place and hear the people behind the counter talking about their own lunch. What do you do next?"
+    },
+    {
+     "text": "Mai: I finish the order I have. Then I look for somewhere to pull over. If I try to find the best place, I'll ride right past three places that would have been fine.\nNina: What makes a place fine?\nMai: I need to get the bike off the road. I need somewhere I can sit without being in anybody's way. On a hot day, I'd like a little shade. If it's raining, dry socks would be nice, but by then it might be too late for that.\nNina: Do you have places in mind when you leave home?\nMai: Yes, now I do. There's the bench by the repair shop. There's a little park near the river. And there's a low wall I can sit on by the place that sells bread. If my route takes me past one of those after lunch gets quiet, I can stop. I don't have to ride all the way back to a certain place.\nNina: What about the phone? You can find a place to sit and still spend ten minutes looking at the screen."
+    },
+    {
+     "text": "Mai: I know. I can tell the phone I'm taking a break so new orders won't come in. That's easy to do with my finger. It's harder to do when I've had a slow morning.\nNina: Would you try it anyway?\nMai: I think so. I'd like to find out what happens if I sit down for ten minutes and eat while my food is still good. Then I can get back on the bike and see what work is there.\nNina: For a week?\nMai: All right, a week. But I'm going to go by how the day is going. I'll look for a place to stop when the lunch orders slow down. If they're already slow, I can eat early. I don't have to wait until the people at the shops get hungry.\nNina: And what if the phone goes off just as you open your lunch box?\nMai: You had to ask me that, didn't you?\nNina: I can wait a week for the answer."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "fuel",
+     "def": "What you put in a bike or car to make it run."
+    },
+    {
+     "word": "entrance",
+     "def": "A door or other place where you can go in."
+    },
+    {
+     "word": "soaked",
+     "def": "Wet all the way through."
+    },
+    {
+     "word": "route",
+     "def": "The way you go to get from one place to another."
+    },
+    {
+     "word": "gas station",
+     "def": "A place where people buy gas for a car or bike."
+    }
+   ],
+   "read_aloud": "Mai: Sometimes. I used to wait until I got a good order, as if I had to earn my lunch before I ate it. The funny thing is, I'd spend twenty minutes standing there doing nothing. Then an order would come in, and I'd tell myself I was too busy to eat.",
+   "questions": [
+    {
+     "q": "How much does Mai have left from a hundred dollars after setting aside money for her bike?",
+     "choices": [
+      "Eighty-seven dollars",
+      "Ninety-two dollars",
+      "Ninety-five dollars",
+      "Seven dollars"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mai leave the gas station without eating?",
+     "choices": [
+      "She had left her lunch at home.",
+      "A six-dollar order came in.",
+      "The gas station was closed.",
+      "The rain had stopped."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Mai get back on her bike after speaking to the man at the door?",
+     "choices": [
+      "She needed to buy fuel.",
+      "The food was still at the shop.",
+      "The right door was on the other side.",
+      "The woman had changed her order."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What tells Mai the busy part of lunch may be ending?",
+     "choices": [
+      "The rain gets lighter.",
+      "Her phone tells her to stop.",
+      "The office workers go home.",
+      "The people at the shop talk about their own lunch."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai agree to try for a week?",
+     "choices": [
+      "Eating at one thirty every day",
+      "Stopping to eat around the time lunch orders slow down",
+      "Taking every order worth six dollars",
+      "Riding back to the same bench every day"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A hundred-dollar day",
+    "Seven dollars buys food",
+    "Skipping the rainy break",
+    "The wrong door",
+    "Hearing lunch slow down",
+    "Trying breaks for a week"
+   ],
+   "dictation": [
+    "And I try to put five dollars away for work the bike might need.",
+    "There was water running down the back of my neck.",
+    "I'll look for a place to stop when the lunch orders slow down."
+   ]
+  },
+  {
+   "id": "s5-u79-c4",
+   "n": 4,
+   "title": "One More Order",
+   "pages": [
+    {
+     "text": "Nina: Last time we talked, you said the hard part was knowing when to stop. Did you ever find a good time?\nMai: I found a good time on Monday. By Tuesday it was gone.\nNina: That sounds about right for your job.\nMai: On Monday, the lunch orders slowed down at twelve thirty. On Tuesday, I was still taking bags of food to people at one fifteen. I went to the same office twice. The woman at the door said, “Back already?” I said, “Yes. Is any of this for me?”\nNina: What did she say?\nMai: “You can have a cup of water.” And she went and got me one. That was nice of her. I drank it while she looked for the man who had ordered the food.\nNina: So if you couldn't pick a time, what did you do?\nMai: I picked a place. Well, I picked the first safe place I could find after the busiest part of lunch. I said I'd try that for one week.\nNina: How did you know the busiest part was over?"
+    },
+    {
+     "text": "Mai: I could tell when I had time to look up. In the middle of lunch, I'd drop off one bag and already know where I had to pick up the next one. Then there'd be a few minutes with nothing on my phone. On Monday, I was outside a building with blue doors when that happened.\nNina: Did you eat right there?\nMai: I had to move. There wasn't room by the door. Every time it opened, someone stepped out right where I was standing. I went around the corner and saw a little park. There was a place to leave my bike off the road, and I could see it from where I sat.\nNina: How long did you stay?\nMai: Long enough to eat an egg and most of my rice. I had water, too. Then a man walked by with a little dog. The dog looked at my egg like it had paid for it.\nNina: Did you share?\nMai: It had a better lunch than I did. I saw what was in its bag.\nNina: And on Tuesday, after you got that cup of water?"
+    },
+    {
+     "text": "Mai: I found a bench near a shop. I sat down and took out my lunch. Then I saw a man inside the shop trying to get a big box out the door. I moved my feet. He came out with the box and set it down right where my feet had been.\nNina: So much for a quiet lunch.\nMai: Oh, he was nice. He said I could stay. Then he went back in for another box. I could see where this was going, so I moved to the far end of the bench. There was a little shade there, too. I ate the whole thing.\nNina: What about Wednesday?\nMai: Wednesday was easy. I stopped by the repair shop where I'd eaten before. I tucked my phone into my bag. I could still hear it, but at least I couldn't see it light up while I ate.\nNina: Did it go off?\nMai: Just once. It was my sister asking if I'd had lunch. I sent her a picture of my empty box.\nNina: Which day was the hardest?"
+    },
+    {
+     "text": "Mai: Thursday. I was off to a slow start, and lunch never got as busy as it usually does. One place took twenty minutes to get an order ready. I stood by the counter and watched three people come in, buy food, and leave. By the time I got the bag, I was ready to buy something myself.\nNina: How far behind were you?\nMai: I had made thirty-two dollars. I'd hoped to have forty-five by then. And my back tire was getting soft again. It still held air, but I knew I'd have to pay to get it looked at soon.\nNina: Where did you go after that order?\nMai: There was a low wall by a row of trees. I could park my bike there and sit with my feet out of the way. I folded my jacket and put it beside me. I set my lunch box on it so it wouldn't slide off the wall.\nNina: What was for lunch?\nMai: Rice, eggs, and the last of the chicken from dinner. I was really looking forward to that chicken."
+    },
+    {
+     "text": "Nina: Did you get a bite?\nMai: I got the lid off. That's how far I got. My phone buzzed, and I looked down. Nine dollars to pick up two bags on the next street and take them to one house.\nNina: Was it far?\nMai: A little over a mile. I knew the house. It was the one with the red chair by the front door. I'd been there the week before, so I knew where I could leave my bike and which way to go after the turn.\nNina: What did you do?\nMai: I took it. I sat there for a few seconds with the box open. I could smell the chicken. I almost took a bite standing up, but I put the lid back on. I didn't want to ride off with rice all over my shirt.\nNina: What made you say yes?\nMai: The money. Nine dollars would get me close to what I wanted to make by lunch. And I knew where both stops were. I could see how I'd do the whole job and still have time to eat."
+    },
+    {
+     "text": "Nina: You'd told yourself “one more order” before. What was different this time?\nMai: Before, I'd say it when I was already on my bike. I didn't have a place in mind. I just thought I'd eat when things got quiet. Then I'd get another order, and suddenly I was eating dinner at home.\nNina: So what did you tell yourself on Thursday?\nMai: I said, “Take these bags to the house with the red chair. Then find a place to sit.” I could see the chair in my head. That was where the job ended.\nNina: Did it go as fast as you'd hoped?\nMai: Pretty close. The bags were ready when I got there. One rattled when I picked it up. There were two cups with ice inside, so I asked the man at the counter for something to hold them steady. He brought me a little tray.\nNina: Did it work?\nMai: Yes. I got to the red chair and looked inside the bag. Nothing had spilled. I wish I could say the same for my own bag."
+    },
+    {
+     "text": "Nina: What happened to your bag?\nMai: I'd put my water in sideways when I packed up by the wall. I hadn't closed it all the way. So when I took out my lunch box again, the bottom of my bag was wet. My lunch was fine. I had half a bottle of water left, which was enough.\nNina: Where were you when you opened it again?\nMai: There was a small park just past the house. I could see a picnic table from the road. I pulled in, got off my bike, and carried my bag over. The table had a long scratch down the middle. I set the wet bag on one side and my lunch on the other.\nNina: And your phone?\nMai: I looked at the time. It was one twenty. I turned off the sound and put the phone next to my water. Then I ate a piece of chicken. I'd been thinking about it for so long that I took another bite before I even opened my bottle.\nNina: Did you keep looking at your phone while you ate?"
+    },
+    {
+     "text": "Mai: I looked once. There was a new order on the screen. I read the first line before I even thought about it. Then I turned the phone over. I could finish the rice in about the same time it would take me to ride back to the main road.\nNina: Did you see how much the order paid?\nMai: No, and I'm glad, because then I would have spent lunch doing math. Instead, I watched a woman and a little boy come into the park. He had two toy cars. He put one in each of her hands and told her to race herself.\nNina: Who won?\nMai: The blue car. She got it all the way across the table. The red one went off the side. The boy said, “Mom, you have to look where you're going.” I nearly laughed with my mouth full.\nNina: How long did you stay?\nMai: About ten minutes. I finished my lunch, drank the rest of my water, and gave my hands a minute to warm up in the sun.\nNina: What was waiting when you turned the sound back on?"
+    },
+    {
+     "text": "Mai: Nothing for a minute or two. Then an order came from a place near the park. I took it. By the time I dropped off that food, the afternoon was starting to get busy. People were ordering drinks and things to eat before they went home. I had work all the way to four.\nNina: Did you get to the number you wanted that day?\nMai: I came in a few dollars under. Thursday was still a slow day on the whole. But I was glad I took that nine-dollar order. I was also glad I'd eaten when I could. At three, I passed the park with two bags on my bike. I saw the table from the road and thought, “Well, I couldn't sit down now.”\nNina: Would you have kept going if you hadn't eaten there?\nMai: I know myself. I'd have said, “I'll eat after these two.” Then somebody would have wanted a drink on the other side of town.\nNina: You had one day left in your week. How did Friday go?\nMai: Friday made me laugh. I was looking for somewhere to stop and went right past a short wall with room for my bike. I was thinking about a bench a few streets away. I wanted a seat with a back."
+    },
+    {
+     "text": "Nina: Did you get your bench?\nMai: I got to the next corner and thought, “Mai, you can sit on a wall.” So I went back. There was someone there by then, eating an orange. I asked if there was room, and she moved her bag. We sat there for a few minutes. You could hear the cars every time the light changed.\nNina: What did you have for lunch?\nMai: Rice and eggs again. The woman smelled the eggs and said, “I should have brought more than an orange.” I knew just how she felt. I had two eggs, so I asked if she wanted one.\nNina: Did she take it?\nMai: She did. And she gave me half her orange. It was cold and sweet. I ate it right down to the last little piece."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "tucked",
+     "def": "Put something into a small place to keep it there."
+    },
+    {
+     "word": "folded",
+     "def": "Bent one part of something over another part."
+    },
+    {
+     "word": "rattled",
+     "def": "Made little sounds as things hit each other."
+    },
+    {
+     "word": "steady",
+     "def": "Held in place without moving from side to side."
+    },
+    {
+     "word": "tray",
+     "def": "A flat thing you use to carry food or drinks."
+    },
+    {
+     "word": "spilled",
+     "def": "Fell out of a cup, bag, or box by chance."
+    },
+    {
+     "word": "sideways",
+     "def": "On its side or toward one side."
+    },
+    {
+     "word": "picnic",
+     "def": "A meal you eat outside."
+    },
+    {
+     "word": "scratch",
+     "def": "A thin cut or mark on something."
+    }
+   ],
+   "read_aloud": "I looked at the time. It was one twenty. I turned off the sound and put the phone next to my water. Then I ate a piece of chicken. I'd been thinking about it for so long that I took another bite before I even opened my bottle.",
+   "questions": [
+    {
+     "q": "When did Mai plan to look for a place to eat?",
+     "choices": [
+      "Before her first order",
+      "After the busiest lunch orders",
+      "At noon every day",
+      "After her last order"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Mai take the nine-dollar order?",
+     "choices": [
+      "She wanted to buy lunch.",
+      "Her sister asked her to.",
+      "She needed to leave the park.",
+      "She was short of her goal and knew both stops."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What was by the front door of the house?",
+     "choices": [
+      "A red chair",
+      "A blue car",
+      "A water bottle",
+      "A lunch box"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Mai finally eat on Thursday?",
+     "choices": [
+      "At the repair shop",
+      "On the low wall",
+      "At a table in a park",
+      "At home"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai do when she saw a new order while eating?",
+     "choices": [
+      "She took it right away.",
+      "She turned her phone over.",
+      "She called her sister.",
+      "She checked how much it paid."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "First safe place",
+    "A slow Thursday",
+    "Nine-dollar order",
+    "The red chair",
+    "Ten minutes to eat",
+    "Half an orange"
+   ],
+   "dictation": [
+    "I drank it while she looked for the man who had ordered the food.",
+    "I sat there for a few seconds with the box open.",
+    "I turned off the sound and put the phone next to my water."
+   ]
+  },
+  {
+   "id": "s5-u79-c5",
+   "n": 5,
+   "title": "Room for a Friend",
+   "pages": [
+    {
+     "text": "Nina: When we talked last week, you were trying to stop for lunch after your busiest orders were done. What have you kept from that week?\nMai: I still put lunch in my bag every morning. And when the orders slow down, I start looking for a place to eat.\nNina: Looking while you ride?\nMai: At first, yes. I'd pass a place and think, Could I stop there? Then I'd be two streets away before I had an answer. Now I think about it when I'm at a door waiting for someone to come out. I ask myself if I've seen a good place nearby.\nNina: What makes a place good?\nMai: I need somewhere to leave my bike where it won't be in the way. And a place to sit. I tried to eat standing up once. I had my lunch box in one hand and my spoon in the other. Then my nose started to run.\nNina: What did you do?\nMai: I put the spoon in my mouth and stood there with it. I'm glad nobody asked me a question."
+    },
+    {
+     "text": "Nina: Do you go back to the bench by the repair shop very often?\nMai: When I'm close. I went back on Tuesday. I'd spent the morning going up and down stairs. At one door, I walked up four floors, looked at the number, and saw that I was in the wrong building.\nNina: Did the right building have stairs, too?\nMai: Of course it did. By the time I got to the shop, all I wanted to do was sit down. I put my bag on one end of the bench and sat in the middle. I even took my shoes off for a minute.\nNina: That sounds good after all those stairs.\nMai: It was. I could feel the air on my feet. Then a bike came up the street. The driver stopped by the shop and took off his helmet. He looked at the bench, looked at me, and started to put his helmet back on.\nNina: Did you know him?\nMai: I'd seen him at a few doors. We'd both be waiting for someone to come down, but we'd never really talked."
+    },
+    {
+     "text": "Nina: Why do you think he was about to leave?\nMai: Well, there I was in the middle, with my bag at one end and my shoes on the ground at the other. I think that was the first time I saw how much room I take up when I think I'm alone.\nNina: Did you call him over?\nMai: I moved my bag onto my knees and asked if he wanted to sit. He looked down at my feet. I thought he was going to say something about my shoes, but he just asked if the ground was hot.\nNina: Was it?\nMai: A little. He sat down anyway and took his own shoes off. Then we both sat there moving our toes. It felt like we'd known each other for years, which was funny because I still had to ask his name.\nNina: What did he say?\nMai: His name was An. He said he'd been going past the shop for months. He'd seen the bench on his way to work that morning and thought he might come back when he got hungry."
+    },
+    {
+     "text": "Nina: Did he have food with him?\nMai: Yes, but he left it on his bike at first. He said he was only going to sit for a minute. Then I opened my lunch box, and he looked down at it and said, 'Wait here.'\nNina: With your shoes off, where were you going to go?\nMai: Right! He came back with his lunch box and opened it next to mine. We both had rice and two eggs. His eggs were cut in half, just like mine. We looked at the two boxes for a second. Then he asked how long I'd been getting up early to make his lunch.\nNina: What did you say?\nMai: I said if I'd made his lunch, he would have a thank-you note in there for washing the box. He laughed so hard he had to put his food down. Then he opened this little bag of pepper and tipped some onto the corner of my rice. I gave him my extra napkin. His was still on the bike, and by then he didn't want to get up again."
+    },
+    {
+     "text": "Nina: Did you end up talking about work?\nMai: For a bit. We both knew the building with the blue door. He'd done the same thing I had there. He'd walked up to the fourth floor of the wrong building. He said he did it twice in one week.\nNina: Twice?\nMai: The second time, he knew something was wrong because the same little dog was barking at him. He told me he stood on the stairs and said, 'Yes, I know,' to the dog.\nNina: I'd have liked to hear the dog's side of that.\nMai: After that, we talked about eggs. He asked why I cut mine at home. I said it was easier with a knife. He said his daughter cut his. She'd just learned how and wanted to do it herself. He picked up a piece and showed me where she'd cut one half much bigger than the other.\nNina: Did she give him both halves?\nMai: She did that day. Sometimes she tells him the small one is for her, even if she's already had breakfast."
+    },
+    {
+     "text": "Nina: You've told me before that when you sit down to eat, you keep looking at your phone. Did you look at it that day?\nMai: I did when I first sat down. Then I put it next to me with the screen down. It buzzed while An was telling me about his daughter. I reached for it, and he stopped talking. I said, 'Go on. What did she do with the other egg?' I wanted to hear the rest.\nNina: And what did she do with it?\nMai: She carried it to the door to give him one last bite before he left. He already had his helmet on, and she asked him to take it off again.\nNina: Did he?\nMai: He said it was easier to take it off than to tell her he'd had enough. I can see why. When someone walks all the way to the door with an egg in their hand, it feels good to eat it.\nNina: When did you look at the phone again?\nMai: After I put my shoes back on. I'd been there about twelve minutes."
+    },
+    {
+     "text": "Nina: Did you and An make a plan to eat together again?\nMai: We tried. I said I might be back the next day, and he asked what time. I opened my mouth to tell him, and then I looked at him. He was already laughing. He knows what a day out here is like.\nNina: Did you see him the next day?\nMai: No. I was across town when I got hungry. I ate on a low wall by a small store. I asked the woman inside if it was all right to sit there. She said yes and came out a minute later with a glass of water. She'd seen me trying to open my bottle. The top was stuck.\nNina: Did you ever get it open?\nMai: That night, at home. I handed it to my sister. She opened it so fast I asked her to close it and let me try again.\nNina: And you got it the second time?\nMai: No. She'd closed it even tighter. We left it open on the table after that."
+    },
+    {
+     "text": "Nina: What did you do the next time you got to the bench?\nMai: I put my bag under my feet. There was room beside me without my having to move anything. An didn't come by, but a man from the shop came out to drink some water. I thought he might sit with me. He just stood by the door and looked up at the tree.\nNina: What was he looking at?\nMai: A bird had been bringing bits of grass up there all day. He pointed, and I could just see the grass between two small branches. We watched for a minute. Then someone called him back inside.\nNina: How long did you stay?\nMai: Long enough to finish my rice. When I stood up, the bird came back. It had a piece of grass so long that one end kept getting caught in the leaves. I stood there till it got through.\nNina: Were you late for anything?\nMai: No. I had time to fill my water bottle before the next order came in. I left the top a little loose."
+    },
+    {
+     "text": "Nina: Do you still have days when you get home with some of your lunch left?\nMai: Sure. On Friday, I ate one egg outside a building while I waited for someone to open the door. I ate the rice later and brought the second egg home. My sister saw it when I opened the box. She asked if she could have it, and I said yes before she could ask me to open anything else.\nNina: Do you think you'll see An again this week?\nMai: I hope so. I put two napkins in my bag this morning. I used both of them myself, but I can put two more in tomorrow.\nNina: And what will you do tomorrow?\nMai: I'll pack my rice and eggs again. I'll look for a good place to eat them when the orders slow down. If I'm near the shop, I'll see if there's room on the bench.\nNina: What if An gets there first?\nMai: I'll ask him to move his bag. And if his daughter cut his eggs again, I want to see how she's doing."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "helmet",
+     "def": "A hard thing you wear on your head to keep it safe."
+    },
+    {
+     "word": "toes",
+     "def": "The five small parts at the front of each foot."
+    },
+    {
+     "word": "pepper",
+     "def": "A dark powder you put on food to give it a strong taste."
+    },
+    {
+     "word": "napkin",
+     "def": "A small piece of paper or cloth you use to clean your hands or mouth when you eat."
+    },
+    {
+     "word": "barking",
+     "def": "Making the loud sound a dog makes."
+    },
+    {
+     "word": "branches",
+     "def": "The parts of a tree that grow out from its main part and hold its leaves."
+    }
+   ],
+   "read_aloud": "We watched for a minute. Then someone called him back inside. Nina: How long did you stay? Mai: Long enough to finish my rice. When I stood up, the bird came back. It had a piece of grass so long that one end kept getting caught in the leaves.",
+   "questions": [
+    {
+     "q": "What does Mai do when the orders slow down?",
+     "choices": [
+      "She goes home.",
+      "She looks for a place to eat.",
+      "She calls her sister.",
+      "She buys more rice."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Mai make room for An on the bench?",
+     "choices": [
+      "She takes off her shoes.",
+      "She asks a man to move.",
+      "She stands by her bike.",
+      "She puts her bag on her knees."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What do Mai and An both bring for lunch?",
+     "choices": [
+      "Rice and two eggs",
+      "Rice and fish",
+      "Bread and two eggs",
+      "Bread and fruit"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who cuts An's eggs for him?",
+     "choices": [
+      "Mai",
+      "An's sister",
+      "An's daughter",
+      "The man from the shop"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When does Mai look at her phone again after it buzzes during An's story?",
+     "choices": [
+      "When An opens his lunch box",
+      "After she puts her shoes back on",
+      "When he shows her an egg",
+      "After she gets home"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Orders slow down",
+    "Back at the bench",
+    "Room for An",
+    "The same lunch",
+    "Phone screen down",
+    "Rice and eggs tomorrow"
+   ],
+   "dictation": [
+    "I moved my bag onto my knees and asked if he wanted to sit.",
+    "His eggs were cut in half, just like mine.",
+    "I'll look for a good place to eat them when the orders slow down."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2524 @@
+{
+ "items": [
+  {
+   "id": "p5-pastcont-2",
+   "unit": 2,
+   "hint_vi": "Đang làm thì việc khác xảy ra: was / were + -ing.",
+   "examples": [
+    {
+     "text": "Mina kept her grip on the rope, though her hands were starting to hurt.",
+     "marks": [
+      "starting"
+     ]
+    },
+    {
+     "text": "But Ben was looking at the bus, and she could see what he meant.",
+     "marks": [
+      "looking"
+     ]
+    },
+    {
+     "text": "Aunt Ruth was standing behind it with one hand up.",
+     "marks": [
+      "standing"
+     ]
+    },
+    {
+     "text": "A dark knot was coming up out of the water.",
+     "marks": [
+      "coming"
+     ]
+    },
+    {
+     "text": "He set it where the water was falling.",
+     "marks": [
+      "falling"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "It was ___ over the water, and it was coming their way.",
+     "choices": [
+      "moving",
+      "move"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "The fog was ___, and Mina could see a little of the far bank.",
+     "choices": [
+      "lifting",
+      "lift"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Usually she was ___ someone to hurry up or the ferry would leave without them.",
+     "choices": [
+      "tell",
+      "telling"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-would-4",
+   "unit": 4,
+   "hint_vi": "would + động từ thường, không có to: I would go.",
+   "examples": [
+    {
+     "text": "Maybe then Leo would know she had been playing.",
+     "marks": [
+      "know"
+     ]
+    },
+    {
+     "text": "Ruth often made jokes, but when she said she would wait, she waited.",
+     "marks": [
+      "wait"
+     ]
+    },
+    {
+     "text": "She could even see the spot where Leo always set his apple so it would roll toward her.",
+     "marks": [
+      "roll"
+     ]
+    },
+    {
+     "text": "The first visitors would come at eleven.",
+     "marks": [
+      "come"
+     ]
+    },
+    {
+     "text": "Mia wanted to say that no one would take a bridge right out of a town.",
+     "marks": [
+      "take"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "For a second she thought it would ___.",
+     "choices": [
+      "break",
+      "to break"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Nina moved her feet so there would ___ room under the table, too.",
+     "choices": [
+      "to be",
+      "be"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "She hoped Aunt Ruth would ___ it up with both hands, too.",
+     "choices": [
+      "pick",
+      "to pick"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-could-6",
+   "unit": 6,
+   "hint_vi": "could + động từ thường, không có to: She could see.",
+   "examples": [
+    {
+     "text": "She could hear the water under the dock and Ben breathing beside her.",
+     "marks": [
+      "hear"
+     ]
+    },
+    {
+     "text": "At the next turn they could see the old mill.",
+     "marks": [
+      "see"
+     ]
+    },
+    {
+     "text": "Nina could see Grandma's yellow lamp from the corner.",
+     "marks": [
+      "see"
+     ]
+    },
+    {
+     "text": "Nina could see a pale face under a dark blue hat.",
+     "marks": [
+      "see"
+     ]
+    },
+    {
+     "text": "Nina could see where she was putting her feet again.",
+     "marks": [
+      "see"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "For a second, Nina could ___ the wall outside through the window behind him.",
+     "choices": [
+      "see",
+      "to see"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "She could ___ Leo in his high chair, dropping bread and looking down to see where it went.",
+     "choices": [
+      "remember",
+      "to remember"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "When Mia looked closer, she could ___ a bit of white in both, too.",
+     "choices": [
+      "see",
+      "to see"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-who-8",
+   "unit": 8,
+   "hint_vi": "Nói thêm về người: who (không dùng which cho người).",
+   "examples": [
+    {
+     "text": "The woman who had waved to Ben stood up and reached for the bottom of the window.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "Rose was at her workbench with the woman who lived next door.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "Ben lifted the lunch bag as if the person who had called could see it.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "Other days he made up stories about the people who walked past.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "One of them belonged to the girl who had borrowed the chair.",
+     "marks": [
+      "who"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "She thought about the boy ___ had read it yesterday.",
+     "choices": [
+      "which",
+      "who"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "As she did, she saw the boy ___ had stopped to read their sign two days before.",
+     "choices": [
+      "who",
+      "which"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "The man ___ opened the gate usually kept a chair beside the post.",
+     "choices": [
+      "who",
+      "which"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-hadpp-10",
+   "unit": 10,
+   "hint_vi": "Việc xảy ra trước một việc khác trong quá khứ: had + -ed.",
+   "examples": [
+    {
+     "text": "He had moved the table away from the wall.",
+     "marks": [
+      "moved"
+     ]
+    },
+    {
+     "text": "She remembered how Rose had carried the bridge to the hall that morning, with both hands under it.",
+     "marks": [
+      "carried"
+     ]
+    },
+    {
+     "text": "June had asked if they could share the apple.",
+     "marks": [
+      "asked"
+     ]
+    },
+    {
+     "text": "His sister had moved into the little space between two roots where she liked to sleep.",
+     "marks": [
+      "moved"
+     ]
+    },
+    {
+     "text": "They had used sandpaper to make the top smooth, then put a little rail on each side.",
+     "marks": [
+      "used"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "She was about to say that she had ___, but that wasn't what she'd said at all.",
+     "choices": [
+      "ask",
+      "asked"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Mia could see one little wheel resting on the board Rose had ___.",
+     "choices": [
+      "fixed",
+      "fix"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Nina had ___ that, too.",
+     "choices": [
+      "miss",
+      "missed"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-usedto-12",
+   "unit": 12,
+   "hint_vi": "Ngày trước hay làm: used to + động từ thường.",
+   "examples": [
+    {
+     "text": "Leo came back with the little stool he used to reach the sink.",
+     "marks": [
+      "reach"
+     ]
+    },
+    {
+     "text": "Grandma sat down on the floor where her chair used to be.",
+     "marks": [
+      "be"
+     ]
+    },
+    {
+     "text": "When she was small, she used to sit on that step and wait for Ada to go by.",
+     "marks": [
+      "sit"
+     ]
+    },
+    {
+     "text": "When she was little, her mother used to lift her up so she could touch them.",
+     "marks": [
+      "lift"
+     ]
+    },
+    {
+     "text": "At the old table, she used to have to walk around to put down the last bowl.",
+     "marks": [
+      "have"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "At the old place, she used to ___ with her back to the window.",
+     "choices": [
+      "sat",
+      "sit"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "The smallest one was the one Leo used to ___ from with both hands.",
+     "choices": [
+      "drank",
+      "drink"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "She used to ___ one of them.",
+     "choices": [
+      "was",
+      "be"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-didnt-14",
+   "unit": 14,
+   "hint_vi": "Phủ định quá khứ: didn't + động từ thường (không -ed).",
+   "examples": [
+    {
+     "text": "But when she picked up the pencil, she didn't feel like drawing at all.",
+     "marks": [
+      "feel"
+     ]
+    },
+    {
+     "text": "Then I didn't want to.",
+     "marks": [
+      "want"
+     ]
+    },
+    {
+     "text": "Then she heard people talking in voices she didn't know, and the door shut again.",
+     "marks": [
+      "know"
+     ]
+    },
+    {
+     "text": "Even if they got down the hill without falling, she didn't know how far they could go.",
+     "marks": [
+      "know"
+     ]
+    },
+    {
+     "text": "His mouth was open, but he didn't say anything.",
+     "marks": [
+      "say"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "This time he didn't ___ if it was time.",
+     "choices": [
+      "asked",
+      "ask"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Something about that empty space didn't ___ right.",
+     "choices": [
+      "seem",
+      "seemed"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "She still didn't ___ what Rose had heard.",
+     "choices": [
+      "know",
+      "knew"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-pastcont-16",
+   "unit": 16,
+   "hint_vi": "Đang làm thì việc khác xảy ra: was / were + -ing.",
+   "examples": [
+    {
+     "text": "A bowl was catching the drops now.",
+     "marks": [
+      "catching"
+     ]
+    },
+    {
+     "text": "It was running down the street past her house, carrying leaves and bits of wood.",
+     "marks": [
+      "running"
+     ]
+    },
+    {
+     "text": "When Mia told her what she was looking for, June lifted the edge of the blanket.",
+     "marks": [
+      "looking"
+     ]
+    },
+    {
+     "text": "One person in the boat was looking straight ahead.",
+     "marks": [
+      "looking"
+     ]
+    },
+    {
+     "text": "More animals were coming up the hill.",
+     "marks": [
+      "coming"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Inside, families were ___ out their food on long tables under the high roof.",
+     "choices": [
+      "spread",
+      "spreading"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Moss the turtle was ___ up the hill.",
+     "choices": [
+      "come",
+      "coming"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Ben held up his hands as if he were ___ to fit the word between them.",
+     "choices": [
+      "try",
+      "trying"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-hadpp-18",
+   "unit": 18,
+   "hint_vi": "Việc xảy ra trước một việc khác trong quá khứ: had + -ed.",
+   "examples": [
+    {
+     "text": "From there, even Mia's first tree had looked big.",
+     "marks": [
+      "looked"
+     ]
+    },
+    {
+     "text": "The puddle was wider than it had looked when she was standing up.",
+     "marks": [
+      "looked"
+     ]
+    },
+    {
+     "text": "Then she had laughed because the girl had done the same thing.",
+     "marks": [
+      "laughed"
+     ]
+    },
+    {
+     "text": "Back then, Nina had picked the spot because it was close to the door.",
+     "marks": [
+      "picked"
+     ]
+    },
+    {
+     "text": "She had dreamed about standing here while everybody waited to hear her ring the bell.",
+     "marks": [
+      "dreamed"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "The people who had ___ there looked small enough to fit in her hand.",
+     "choices": [
+      "stayed",
+      "stay"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "He had ___ right in the middle of a puddle.",
+     "choices": [
+      "step",
+      "stepped"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Then she saw the long white string Kit had ___ to tie his sack.",
+     "choices": [
+      "used",
+      "us"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-would-20",
+   "unit": 20,
+   "hint_vi": "would + động từ thường, không có to: I would go.",
+   "examples": [
+    {
+     "text": "Dad had let them pick which wall their beds would go against.",
+     "marks": [
+      "go"
+     ]
+    },
+    {
+     "text": "Then what would she tell them when they asked where dinner was?",
+     "marks": [
+      "she"
+     ]
+    },
+    {
+     "text": "Everyone would know the evening fair was open.",
+     "marks": [
+      "know"
+     ]
+    },
+    {
+     "text": "A girl asked if there would be a real boat.",
+     "marks": [
+      "be"
+     ]
+    },
+    {
+     "text": "He could see her from there, and the bell would sound softer that far away.",
+     "marks": [
+      "sound"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Then Grandpa used his pliers to bend the end of the pin so it would ___ in place.",
+     "choices": [
+      "stay",
+      "to stay"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "He had even thought about what he would ___ first.",
+     "choices": [
+      "to say",
+      "say"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "All week, she had tried to guess how it would ___ to give it that first shake.",
+     "choices": [
+      "feel",
+      "to feel"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-could-22",
+   "unit": 22,
+   "hint_vi": "could + động từ thường, không có to: She could see.",
+   "examples": [
+    {
+     "text": "Sam could hear his sister reading before he got the school door open.",
+     "marks": [
+      "hear"
+     ]
+    },
+    {
+     "text": "Mai could see it now that she knew where to look.",
+     "marks": [
+      "see"
+     ]
+    },
+    {
+     "text": "Now they could see the whole boat and all four little wheels.",
+     "marks": [
+      "see"
+     ]
+    },
+    {
+     "text": "She set the red thread beside the flag so she could use both hands.",
+     "marks": [
+      "use"
+     ]
+    },
+    {
+     "text": "Inside it, she could see a blue bowl with a white line around the top.",
+     "marks": [
+      "see"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "She could ___ just the end of his nose.",
+     "choices": [
+      "see",
+      "to see"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Mia could ___ an old stone wall through the rain.",
+     "choices": [
+      "see",
+      "to see"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Mai could ___ the soft scrape of Linh's shoe on the floor.",
+     "choices": [
+      "hear",
+      "to hear"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-pastcont-24",
+   "unit": 24,
+   "hint_vi": "Đang làm thì việc khác xảy ra: was / were + -ing.",
+   "examples": [
+    {
+     "text": "Once several sticks were burning, her mother set a larger piece across them.",
+     "marks": [
+      "burning"
+     ]
+    },
+    {
+     "text": "Water was running down it.",
+     "marks": [
+      "running"
+     ]
+    },
+    {
+     "text": "His family was coming down the path behind him.",
+     "marks": [
+      "coming"
+     ]
+    },
+    {
+     "text": "She was walking up the far bank, away from them.",
+     "marks": [
+      "walking"
+     ]
+    },
+    {
+     "text": "Kit, a young mouse, was pulling a sack up the hill.",
+     "marks": [
+      "pulling"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "But the woman was ___ every line.",
+     "choices": [
+      "read",
+      "reading"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Kit was ___ on the other side with his hand on the door.",
+     "choices": [
+      "waiting",
+      "wait"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Later she asked Sam when Anna was ___ back.",
+     "choices": [
+      "coming",
+      "come"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-who-26",
+   "unit": 26,
+   "hint_vi": "Nói thêm về người: who (không dùng which cho người).",
+   "examples": [
+    {
+     "text": "Maya had spoken to a man who worked in the kitchen next door.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "A girl who had been waiting behind the boys stepped up to the table.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "He was the man who had told her about the tight turn by the market gate.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "Grandma took out her phone and called the woman who took care of the building.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "After the play, the girl who had asked about a real boat came up to the stage.",
+     "marks": [
+      "who"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "May was by the posts, talking to a man ___ was tall enough to touch the hook.",
+     "choices": [
+      "who",
+      "which"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Mia wanted the people ___ came to their table to have something to do.",
+     "choices": [
+      "who",
+      "which"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "She wrote it next to Leo's, then counted the names of the people ___ could make it by 8:30.",
+     "choices": [
+      "which",
+      "who"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-would-28",
+   "unit": 28,
+   "hint_vi": "would + động từ thường, không có to: I would go.",
+   "examples": [
+    {
+     "text": "Nell was thinking about how good it would feel to sit there alone tomorrow.",
+     "marks": [
+      "feel"
+     ]
+    },
+    {
+     "text": "Mia could see where Dad would sit and where June would put the big bowl of rice.",
+     "marks": [
+      "sit"
+     ]
+    },
+    {
+     "text": "The doors would close at six.",
+     "marks": [
+      "close"
+     ]
+    },
+    {
+     "text": "Anne knew just where her mother would be sitting.",
+     "marks": [
+      "be"
+     ]
+    },
+    {
+     "text": "They would be waiting a long time to eat out there.",
+     "marks": [
+      "be"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Grandma would ___ at the end, where she could get up without asking anyone to move.",
+     "choices": [
+      "sit",
+      "to sit"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "I would ___ to rest when I get there.",
+     "choices": [
+      "like",
+      "to like"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Tomorrow they would ___ in the new apartment.",
+     "choices": [
+      "to sleep",
+      "sleep"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-goingto-30",
+   "unit": 30,
+   "hint_vi": "Sắp làm (đã định): going to + động từ thường.",
+   "examples": [
+    {
+     "text": "She was going to say that five minutes should have been enough.",
+     "marks": [
+      "say"
+     ]
+    },
+    {
+     "text": "For a second Mia thought he was going to have to put it on the window sill.",
+     "marks": [
+      "have"
+     ]
+    },
+    {
+     "text": "For a moment Mia thought he was going to laugh.",
+     "marks": [
+      "laugh"
+     ]
+    },
+    {
+     "text": "She thought he was going to tell her to leave him alone.",
+     "marks": [
+      "tell"
+     ]
+    },
+    {
+     "text": "By then his feet were warm, and he had forgotten what he was going to ask.",
+     "marks": [
+      "ask"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "He was going to ___ something funny, and he wanted them to wait until it was done.",
+     "choices": [
+      "making",
+      "make"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "She was going to ___ the people in the yard if they'd seen the bell.",
+     "choices": [
+      "ask",
+      "asking"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Lan had to go find the other students who were going to ___.",
+     "choices": [
+      "speaking",
+      "speak"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-could-32",
+   "unit": 32,
+   "hint_vi": "could + động từ thường, không có to: She could see.",
+   "examples": [
+    {
+     "text": "After a hard rain, a car could get stuck in the same deep mud as a wagon.",
+     "marks": [
+      "get"
+     ]
+    },
+    {
+     "text": "Today she could get as close as she liked.",
+     "marks": [
+      "get"
+     ]
+    },
+    {
+     "text": "Rain could mix it right into the mud that people carried home on their shoes.",
+     "marks": [
+      "mix"
+     ]
+    },
+    {
+     "text": "He could feel the far end getting heavy, so he took a quick step toward it.",
+     "marks": [
+      "feel"
+     ]
+    },
+    {
+     "text": "Then all she could hear was the bell.",
+     "marks": [
+      "hear"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "She could ___ from the door to the window in a straight line now.",
+     "choices": [
+      "to walk",
+      "walk"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "From their spot, Nina could ___ the end of one table and the backs of three chairs.",
+     "choices": [
+      "to see",
+      "see"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "From where she stood, she could ___ the table in the yard.",
+     "choices": [
+      "see",
+      "to see"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-who-34",
+   "unit": 34,
+   "hint_vi": "Nói thêm về người: who (không dùng which cho người).",
+   "examples": [
+    {
+     "text": "The man who counted change went next.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "She said them to anyone who held the recorder.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "The supports hold up the sidewalk and carry the weight of the people who use it.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "Back in her truck, she called the driver who had reported the trouble.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "The people who lived there would still hear it after she went home.",
+     "marks": [
+      "who"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Two kids ___ had been playing ball came over to see what she was doing.",
+     "choices": [
+      "which",
+      "who"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "A few people ___ knew the same songs could make their own music.",
+     "choices": [
+      "which",
+      "who"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Then she called on a man ___ wanted to talk about a broken light on his street.",
+     "choices": [
+      "who",
+      "which"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-usedto-36",
+   "unit": 36,
+   "hint_vi": "Ngày trước hay làm: used to + động từ thường.",
+   "examples": [
+    {
+     "text": "Three big boxes stood where the chairs used to be.",
+     "marks": [
+      "be"
+     ]
+    },
+    {
+     "text": "I used to go that way when I was young.",
+     "marks": [
+      "go"
+     ]
+    },
+    {
+     "text": "She had asked him to copy it that way because that was how she used to write it.",
+     "marks": [
+      "write"
+     ]
+    },
+    {
+     "text": "There was a yellow smudge where its toes used to be.",
+     "marks": [
+      "be"
+     ]
+    },
+    {
+     "text": "Grandma was folding the cloth she used to cover her table.",
+     "marks": [
+      "cover"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "There was a white line on the wall where the back of the hook used to ___.",
+     "choices": [
+      "sit",
+      "sat"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Mai put her hand out where the rope used to ___.",
+     "choices": [
+      "hang",
+      "hung"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "She used to ___ it was just a door with nothing much behind it.",
+     "choices": [
+      "thought",
+      "think"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-should-38",
+   "unit": 38,
+   "hint_vi": "should + động từ thường: You should rest.",
+   "examples": [
+    {
+     "text": "Out in the hall someone asked if they should turn off the lights.",
+     "marks": [
+      "turn"
+     ]
+    },
+    {
+     "text": "Now they could see where the bus should go even when the string was loose.",
+     "marks": [
+      "go"
+     ]
+    },
+    {
+     "text": "She was sixteen, old enough to know she should start cleaning up before the end of art class.",
+     "marks": [
+      "start"
+     ]
+    },
+    {
+     "text": "A driver already in the middle should keep going until the way is clear.",
+     "marks": [
+      "keep"
+     ]
+    },
+    {
+     "text": "When you said we should bring the fish in, I heard you.",
+     "marks": [
+      "bring"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "At the door, May asked what she should ___ Ruth about the day.",
+     "choices": [
+      "tell",
+      "to tell"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "He had set up half a row when two people came in and asked where they should ___.",
+     "choices": [
+      "sit",
+      "to sit"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "At lunch they found the blue piece on the table, right where it should ___.",
+     "choices": [
+      "be",
+      "to be"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-hadpp-40",
+   "unit": 40,
+   "hint_vi": "Việc xảy ra trước một việc khác trong quá khứ: had + -ed.",
+   "examples": [
+    {
+     "text": "Mia thought about the drop that had landed on her hand in the hall.",
+     "marks": [
+      "landed"
+     ]
+    },
+    {
+     "text": "He had walked to that rock in the summer without getting his knees wet.",
+     "marks": [
+      "walked"
+     ]
+    },
+    {
+     "text": "Mina had wanted that spot for herself.",
+     "marks": [
+      "wanted"
+     ]
+    },
+    {
+     "text": "I thought about the drop that had landed on the road when the rain began.",
+     "marks": [
+      "landed"
+     ]
+    },
+    {
+     "text": "Two people had stopped between them to talk.",
+     "marks": [
+      "stopped"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "The rain had ___ the trail away.",
+     "choices": [
+      "washed",
+      "wash"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "She asked them to recite a few lines they had ___ the day before.",
+     "choices": [
+      "learn",
+      "learned"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "She had ___ with both hands and made one thin sound.",
+     "choices": [
+      "pulled",
+      "pull"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-who-42",
+   "unit": 42,
+   "hint_vi": "Nói thêm về người: who (không dùng which cho người).",
+   "examples": [
+    {
+     "text": "A driver who was still some way back slowed down.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "The woman who fixed shoes put both hands on her knees.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "It was the woman who fixed shoes.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "The people who care for the street would check those views before putting a tree here.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "Towns and people who lived out in the country also had reasons to ask for better roads.",
+     "marks": [
+      "who"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "The people ___ set the lights might watch how traffic moves along that stretch of road.",
+     "choices": [
+      "who",
+      "which"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "It gave the same message to anyone ___ came up to the curb.",
+     "choices": [
+      "who",
+      "which"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "The driver ___ had been waiting made her turn, and the car behind her went straight.",
+     "choices": [
+      "which",
+      "who"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-didnt-44",
+   "unit": 44,
+   "hint_vi": "Phủ định quá khứ: didn't + động từ thường (không -ed).",
+   "examples": [
+    {
+     "text": "Ben didn't make a sound.",
+     "marks": [
+      "make"
+     ]
+    },
+    {
+     "text": "Moss lived close by, but what if he didn't know a way across?",
+     "marks": [
+      "know"
+     ]
+    },
+    {
+     "text": "She had to watch the oatmeal so it didn't burn.",
+     "marks": [
+      "burn"
+     ]
+    },
+    {
+     "text": "She was glad she didn't have to.",
+     "marks": [
+      "have"
+     ]
+    },
+    {
+     "text": "I didn't get to say hello.",
+     "marks": [
+      "get"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "She heard the buzz, but she didn't ___ the air move against her hand.",
+     "choices": [
+      "feel",
+      "felt"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "This time he didn't ___.",
+     "choices": [
+      "sing",
+      "sang"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "This time she didn't ___ to lose anyone in the trees.",
+     "choices": [
+      "wanted",
+      "want"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-more-46",
+   "unit": 46,
+   "hint_vi": "So sánh từ dài: more + từ + than.",
+   "examples": [
+    {
+     "text": "The low sounds from a bus can bend around those edges more easily than many higher sounds can.",
+     "marks": [
+      "more"
+     ]
+    },
+    {
+     "text": "He had driven to that part of town more times than he could count.",
+     "marks": [
+      "more"
+     ]
+    },
+    {
+     "text": "By the time breakfast was over, the chickens were making more noise than anyone in the house.",
+     "marks": [
+      "more"
+     ]
+    },
+    {
+     "text": "She could hear the change much more easily than she could see it.",
+     "marks": [
+      "more"
+     ]
+    },
+    {
+     "text": "They caught fire more easily than big pieces of wood.",
+     "marks": [
+      "more"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "After days of rain, they all bring ___ water than usual.",
+     "choices": [
+      "most",
+      "more"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "One of the bowls had a little ___ rice than the others.",
+     "choices": [
+      "most",
+      "more"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "There were ___ children than she could count without stopping.",
+     "choices": [
+      "most",
+      "more"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-hadpp-48",
+   "unit": 48,
+   "hint_vi": "Việc xảy ra trước một việc khác trong quá khứ: had + -ed.",
+   "examples": [
+    {
+     "text": "The town had agreed to try the side gate stop for one month.",
+     "marks": [
+      "agreed"
+     ]
+    },
+    {
+     "text": "The shop had closed at six.",
+     "marks": [
+      "closed"
+     ]
+    },
+    {
+     "text": "At noon, the woman who had called the night before came to the door.",
+     "marks": [
+      "called"
+     ]
+    },
+    {
+     "text": "Mina had watched him make it.",
+     "marks": [
+      "watched"
+     ]
+    },
+    {
+     "text": "Mia had measured it with her finger and said it would fit.",
+     "marks": [
+      "measured"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "The last voice had ___ close enough to follow.",
+     "choices": [
+      "seemed",
+      "seem"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "The rain had ___, but water still stood in the ruts.",
+     "choices": [
+      "stop",
+      "stopped"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "This time, nobody had ___ to come and get her.",
+     "choices": [
+      "need",
+      "needed"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-perfect-50",
+   "unit": 50,
+   "hint_vi": "Đã từng / vừa xong: has / have + -ed (I have finished).",
+   "examples": [
+    {
+     "text": "The drain is still taking in water, even though the sky above us has cleared.",
+     "marks": [
+      "cleared"
+     ]
+    },
+    {
+     "text": "The rain has stopped, but water is still falling from the tree.",
+     "marks": [
+      "stopped"
+     ]
+    },
+    {
+     "text": "The line between sun and shade has moved since you first saw the little fish.",
+     "marks": [
+      "moved"
+     ]
+    },
+    {
+     "text": "In a busy room, there may be a new sound before the last one has died away.",
+     "marks": [
+      "died"
+     ]
+    },
+    {
+     "text": "All those feet have pressed the soil together.",
+     "marks": [
+      "pressed"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "The ground is hard and smooth where all those feet have ___ it down.",
+     "choices": [
+      "pushed",
+      "push"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "A timer keeps track of how much time has ___.",
+     "choices": [
+      "passed",
+      "pass"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "A little gray thing on the bottom has ___ moving.",
+     "choices": [
+      "stopped",
+      "stop"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-didnt-52",
+   "unit": 52,
+   "hint_vi": "Phủ định quá khứ: didn't + động từ thường (không -ed).",
+   "examples": [
+    {
+     "text": "She said it so softly that even Bao didn't turn.",
+     "marks": [
+      "turn"
+     ]
+    },
+    {
+     "text": "She had just washed the floor and didn't want Mai walking in with wet shoes.",
+     "marks": [
+      "want"
+     ]
+    },
+    {
+     "text": "She didn't touch either one.",
+     "marks": [
+      "touch"
+     ]
+    },
+    {
+     "text": "He picked up the marker again, but he didn't write anything.",
+     "marks": [
+      "write"
+     ]
+    },
+    {
+     "text": "Ben didn't say anything for a moment.",
+     "marks": [
+      "say"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Now everyone was looking at her, and she didn't ___ anywhere she wanted to go.",
+     "choices": [
+      "had",
+      "have"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "She didn't ___ Linh wave.",
+     "choices": [
+      "see",
+      "saw"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "It didn't ___ strange to her anymore.",
+     "choices": [
+      "look",
+      "looked"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-pastcont-54",
+   "unit": 54,
+   "hint_vi": "Đang làm thì việc khác xảy ra: was / were + -ing.",
+   "examples": [
+    {
+     "text": "On the landing below, Rosa was holding her door open with her foot.",
+     "marks": [
+      "holding"
+     ]
+    },
+    {
+     "text": "Inside, a woman was buying a bar of soap.",
+     "marks": [
+      "buying"
+     ]
+    },
+    {
+     "text": "While Maya was writing, two students from art class came around the corner.",
+     "marks": [
+      "writing"
+     ]
+    },
+    {
+     "text": "In the quiet kitchen, Hoa sounded as close as if she were standing by the door.",
+     "marks": [
+      "standing"
+     ]
+    },
+    {
+     "text": "He looked like he was trying to lift something much too heavy.",
+     "marks": [
+      "trying"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Mai's looked up, as if the fish were ___ a bird fly over the street.",
+     "choices": [
+      "watch",
+      "watching"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "It showed the corner where they were ___, but the shelf wasn't there.",
+     "choices": [
+      "stand",
+      "standing"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Then it turned, slowly at first, until its front was ___ right at the light in the window.",
+     "choices": [
+      "point",
+      "pointing"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-goingto-56",
+   "unit": 56,
+   "hint_vi": "Sắp làm (đã định): going to + động từ thường.",
+   "examples": [
+    {
+     "text": "While they ate, he told her he was going to drive for part of the morning.",
+     "marks": [
+      "drive"
+     ]
+    },
+    {
+     "text": "Sam was going to leave a space for her on the table.",
+     "marks": [
+      "leave"
+     ]
+    },
+    {
+     "text": "She had told the shop owner she was going to meet Hoa nearby.",
+     "marks": [
+      "meet"
+     ]
+    },
+    {
+     "text": "For a moment Mai thought she was going to cross out the total.",
+     "marks": [
+      "cross"
+     ]
+    },
+    {
+     "text": "I was going to wave at him to wait.",
+     "marks": [
+      "wave"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "I thought she was going to ___ her brother and tell him what I'd done.",
+     "choices": [
+      "call",
+      "calling"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "He was going to ___ his daughter at work.",
+     "choices": [
+      "see",
+      "seeing"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Linh almost asked when she was going to ___.",
+     "choices": [
+      "calling",
+      "call"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-would-58",
+   "unit": 58,
+   "hint_vi": "would + động từ thường, không có to: I would go.",
+   "examples": [
+    {
+     "text": "He walked a little faster so he could see which light would change.",
+     "marks": [
+      "change"
+     ]
+    },
+    {
+     "text": "Mai stood where a person would wait to get on.",
+     "marks": [
+      "wait"
+     ]
+    },
+    {
+     "text": "Lena hoped people would laugh in the right place.",
+     "marks": [
+      "laugh"
+     ]
+    },
+    {
+     "text": "Lan would bring out a bowl of soup and sit with her until someone came to the stall.",
+     "marks": [
+      "bring"
+     ]
+    },
+    {
+     "text": "They would look at the new place together and run the second test the morning after that.",
+     "marks": [
+      "look"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "By the end of the day, it would ___ dirty again.",
+     "choices": [
+      "to be",
+      "be"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Then he would ___ back and ask if there was room for him at his own table.",
+     "choices": [
+      "come",
+      "to come"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Then June would ___ this piece out, and everybody would sit down again.",
+     "choices": [
+      "to bring",
+      "bring"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-could-60",
+   "unit": 60,
+   "hint_vi": "could + động từ thường, không có to: She could see.",
+   "examples": [
+    {
+     "text": "They were the smallest animals Nell could see.",
+     "marks": [
+      "see"
+     ]
+    },
+    {
+     "text": "If she made her town a little bigger, the houses could go there.",
+     "marks": [
+      "go"
+     ]
+    },
+    {
+     "text": "Pip could hear Fern, but for a moment he couldn't see her.",
+     "marks": [
+      "hear"
+     ]
+    },
+    {
+     "text": "Before Mina could sit down, he put his foot on the brake.",
+     "marks": [
+      "sit"
+     ]
+    },
+    {
+     "text": "She could see a woman inside the shop putting eggs into a little paper box for someone.",
+     "marks": [
+      "see"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Lan could ___ him through the front window.",
+     "choices": [
+      "to see",
+      "see"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Now that he had to think of something to say, all he could ___ about was the nail.",
+     "choices": [
+      "think",
+      "to think"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Last week a man showed up at three and asked if he could ___ something.",
+     "choices": [
+      "wash",
+      "to wash"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-who-62",
+   "unit": 62,
+   "hint_vi": "Nói thêm về người: who (không dùng which cho người).",
+   "examples": [
+    {
+     "text": "There's a man who looks in at my big pot every day.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "The man who had wiped the table took a drink of water.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "I called the woman who opens the room.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "They'd talk about the price of fish or about someone who had moved away.",
+     "marks": [
+      "who"
+     ]
+    },
+    {
+     "text": "She was the woman who made the bus schedule.",
+     "marks": [
+      "who"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Bao said it kept better hours than some of the people ___ worked there.",
+     "choices": [
+      "who",
+      "which"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "The woman ___ fixed shoes laughed louder than anyone.",
+     "choices": [
+      "who",
+      "which"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "The woman ___ had come down to meet him was leaving.",
+     "choices": [
+      "which",
+      "who"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-should-64",
+   "unit": 64,
+   "hint_vi": "should + động từ thường: You should rest.",
+   "examples": [
+    {
+     "text": "I kept looking at that corner, trying to decide if I should open the box.",
+     "marks": [
+      "open"
+     ]
+    },
+    {
+     "text": "I just think the people on the side streets should get a say.",
+     "marks": [
+      "get"
+     ]
+    },
+    {
+     "text": "You should hear him when his shoes get wet.",
+     "marks": [
+      "hear"
+     ]
+    },
+    {
+     "text": "For now, I think the city should keep the street open.",
+     "marks": [
+      "keep"
+     ]
+    },
+    {
+     "text": "The flowers were all where they should be.",
+     "marks": [
+      "be"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Her mother had put down her ladle and asked what she should ___.",
+     "choices": [
+      "say",
+      "to say"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "They talked about what he could carry and what he should ___ help with.",
+     "choices": [
+      "to get",
+      "get"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "If the whole bell had fallen, it should ___ right there where she'd found the piece.",
+     "choices": [
+      "be",
+      "to be"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-usedto-66",
+   "unit": 66,
+   "hint_vi": "Ngày trước hay làm: used to + động từ thường.",
+   "examples": [
+    {
+     "text": "Water that used to cross the path now sat in the garden.",
+     "marks": [
+      "cross"
+     ]
+    },
+    {
+     "text": "I used to think a job was over when I handed over the bag.",
+     "marks": [
+      "think"
+     ]
+    },
+    {
+     "text": "The woman asked how much soup Lan used to sell on a good day.",
+     "marks": [
+      "sell"
+     ]
+    },
+    {
+     "text": "She set down the bowl she used to fill small bags of rice.",
+     "marks": [
+      "fill"
+     ]
+    },
+    {
+     "text": "It was the chair their mother used to sit in when she took a break.",
+     "marks": [
+      "sit"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "For a second, he almost looked around for the table where he used to ___.",
+     "choices": [
+      "sat",
+      "sit"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "She was sitting on the step where the blue chair used to ___.",
+     "choices": [
+      "stood",
+      "stand"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "The blue tin at the back used to ___ cookies.",
+     "choices": [
+      "held",
+      "hold"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-hadpp-68",
+   "unit": 68,
+   "hint_vi": "Việc xảy ra trước một việc khác trong quá khứ: had + -ed.",
+   "examples": [
+    {
+     "text": "Her head went up before she had finished the fold.",
+     "marks": [
+      "finished"
+     ]
+    },
+    {
+     "text": "Inside were the bills Linh had helped her count, with a few more on top.",
+     "marks": [
+      "helped"
+     ]
+    },
+    {
+     "text": "The man who had turned the sign was putting on his coat.",
+     "marks": [
+      "turned"
+     ]
+    },
+    {
+     "text": "She went back for the chair Huy had moved and carried it out with both hands.",
+     "marks": [
+      "moved"
+     ]
+    },
+    {
+     "text": "They had waited for good weather to cut the grass.",
+     "marks": [
+      "waited"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Then she picked up an orange that had ___ out of the box.",
+     "choices": [
+      "rolled",
+      "roll"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Minh had ___ about asking for help all the way from the office.",
+     "choices": [
+      "worried",
+      "worry"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "One looked like an alley Linh had ___ without looking down it.",
+     "choices": [
+      "pass",
+      "passed"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-didnt-70",
+   "unit": 70,
+   "hint_vi": "Phủ định quá khứ: didn't + động từ thường (không -ed).",
+   "examples": [
+    {
+     "text": "He had Mai's number, but he didn't have Lan's.",
+     "marks": [
+      "have"
+     ]
+    },
+    {
+     "text": "She could call work, but she didn't know who was there or how much bread they had.",
+     "marks": [
+      "know"
+     ]
+    },
+    {
+     "text": "Mai didn't pick up, so Lan left a message.",
+     "marks": [
+      "pick"
+     ]
+    },
+    {
+     "text": "It didn't make much of a sound when she bit it.",
+     "marks": [
+      "make"
+     ]
+    },
+    {
+     "text": "He told me that didn't count.",
+     "marks": [
+      "count"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Mai: I didn't ___ to.",
+     "choices": [
+      "have",
+      "had"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "I wanted to get Mom a fridge, and I didn't ___ the money to do it.",
+     "choices": [
+      "had",
+      "have"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "She didn't ___ a single thing about the girl except what was in the bag.",
+     "choices": [
+      "know",
+      "knew"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-perfect-72",
+   "unit": 72,
+   "hint_vi": "Đã từng / vừa xong: has / have + -ed (I have finished).",
+   "examples": [
+    {
+     "text": "The boy on the bench has moved over again.",
+     "marks": [
+      "moved"
+     ]
+    },
+    {
+     "text": "A wave has reached a rock that was dry when you got here.",
+     "marks": [
+      "reached"
+     ]
+    },
+    {
+     "text": "She has used it before with small bags.",
+     "marks": [
+      "used"
+     ]
+    },
+    {
+     "text": "A bus that stops to pick someone up may reach the next corner after the light has changed.",
+     "marks": [
+      "changed"
+     ]
+    },
+    {
+     "text": "Then look for a place where the water has slowed down.",
+     "marks": [
+      "slowed"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "By the time you come back after lunch, the water has ___ away from it.",
+     "choices": [
+      "pulled",
+      "pull"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "A few have ___ a long time.",
+     "choices": [
+      "lasted",
+      "last"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "He could still have ___ up his brother and gone on with his day.",
+     "choices": [
+      "picked",
+      "pick"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-pastcont-74",
+   "unit": 74,
+   "hint_vi": "Đang làm thì việc khác xảy ra: was / were + -ing.",
+   "examples": [
+    {
+     "text": "Even the water in her bottle was moving.",
+     "marks": [
+      "moving"
+     ]
+    },
+    {
+     "text": "Outside, a line of cars was starting to move away from the corner.",
+     "marks": [
+      "starting"
+     ]
+    },
+    {
+     "text": "I think he was giving me time to laugh, so I did.",
+     "marks": [
+      "giving"
+     ]
+    },
+    {
+     "text": "He was coming up to the curb.",
+     "marks": [
+      "coming"
+     ]
+    },
+    {
+     "text": "A truck was waiting behind hers.",
+     "marks": [
+      "waiting"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "She was ___ to tiptoe around a puddle with her arms out.",
+     "choices": [
+      "trying",
+      "try"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Across the street, a man was ___ his shop.",
+     "choices": [
+      "opening",
+      "open"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "A second later, she was ___ in the boat.",
+     "choices": [
+      "sit",
+      "sitting"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p5-hadpp-76",
+   "unit": 76,
+   "hint_vi": "Việc xảy ra trước một việc khác trong quá khứ: had + -ed.",
+   "examples": [
+    {
+     "text": "She stopped where she had pointed that afternoon, and I got out.",
+     "marks": [
+      "pointed"
+     ]
+    },
+    {
+     "text": "Linh had asked for the hospital time to be big enough to read from outside.",
+     "marks": [
+      "asked"
+     ]
+    },
+    {
+     "text": "He had opened the back of his van right at the curb.",
+     "marks": [
+      "opened"
+     ]
+    },
+    {
+     "text": "All he had to do was tell her why he had picked up the town.",
+     "marks": [
+      "picked"
+     ]
+    },
+    {
+     "text": "By the time I could come back, my rider had called twice.",
+     "marks": [
+      "called"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "All day, he had ___ to get home.",
+     "choices": [
+      "wanted",
+      "want"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "A road repair had ___ the way ahead.",
+     "choices": [
+      "closed",
+      "close"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "He had ___ it to both of us.",
+     "choices": [
+      "offered",
+      "offer"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-didnt-78",
+   "unit": 78,
+   "hint_vi": "Phủ định quá khứ: didn't + động từ thường (không -ed).",
+   "examples": [
+    {
+     "text": "I came out and saw a street I didn't know.",
+     "marks": [
+      "know"
+     ]
+    },
+    {
+     "text": "He didn't agree at first.",
+     "marks": [
+      "agree"
+     ]
+    },
+    {
+     "text": "A driver who waited at a red light didn't get a mark.",
+     "marks": [
+      "get"
+     ]
+    },
+    {
+     "text": "His box didn't get in the way at all.",
+     "marks": [
+      "get"
+     ]
+    },
+    {
+     "text": "She turned a page, but she didn't start reading it.",
+     "marks": [
+      "start"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "He smiled, but he didn't ___.",
+     "choices": [
+      "move",
+      "moved"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "I didn't ___ to go.",
+     "choices": [
+      "had",
+      "have"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Some days they didn't ___ much at all.",
+     "choices": [
+      "talk",
+      "talked"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p5-perfect-80",
+   "unit": 80,
+   "hint_vi": "Đã từng / vừa xong: has / have + -ed (I have finished).",
+   "examples": [
+    {
+     "text": "I may have walked past her a dozen times.",
+     "marks": [
+      "walked"
+     ]
+    },
+    {
+     "text": "He has called ahead, and Lan has put his food in a bag beside the door.",
+     "marks": [
+      "called"
+     ]
+    },
+    {
+     "text": "Some of the water that stayed in the puddle has joined the air.",
+     "marks": [
+      "joined"
+     ]
+    },
+    {
+     "text": "By eight, people are stopping for breakfast, and the open space by the pole has filled up.",
+     "marks": [
+      "filled"
+     ]
+    },
+    {
+     "text": "The road has a low spot, and water has filled it.",
+     "marks": [
+      "filled"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "The van has ___ in a long piece of open curb between a pole and the corner.",
+     "choices": [
+      "stop",
+      "stopped"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "She waits until the last of the water has ___ in before she picks up the bucket.",
+     "choices": [
+      "soaked",
+      "soak"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "The fruit man has ___ his table back, so there's room for me under his roof.",
+     "choices": [
+      "move",
+      "moved"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

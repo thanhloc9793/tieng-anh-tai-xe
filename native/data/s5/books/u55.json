@@ -1,0 +1,633 @@
+{
+ "unit": 55,
+ "title": "One More Stop",
+ "kind": "Short story",
+ "names": [
+  "Lan",
+  "Minh",
+  "Hoa"
+ ],
+ "keys": [
+  "Dinner with Minh",
+  "Rain and traffic",
+  "Half the bread",
+  "Wet bread bag",
+  "A call to Hoa",
+  "Bread from the van",
+  "The truck door",
+  "Rice and eggs"
+ ],
+ "journal": [
+  "Day 1. What does Lan tell Minh at breakfast? Why does she leave her coffee at work?",
+  "Day 2. Think of a time you had to change your route while driving for work in your city. Where did you go, and what happened?",
+  "Day 3. What does Lan tell the sandwich shop owner? How does he respond?",
+  "Day 4. Think of a time you needed help while driving for work in your city. Who helped you, and what did they do?"
+ ],
+ "opinion": [
+  "Do you think Lan should have agreed to bring the bread early? Why?",
+  "Do you think the first shop owner was right to buy bread from someone else? Why?",
+  "Do you think Lan was right to tell the sandwich shop owner about the wet bread as soon as she saw it? Why?",
+  "Do you think it was a good idea for Lan and Hoa to trade bread while they were both out driving? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from Lan's promise at breakfast to dinner with Minh.",
+ "model_summary": "Lan drives a truck that brings bread to shops. One morning, she tells her son Minh that they will cook dinner together. She leaves work in a hurry after a shop owner asks for his bread early. Then it rains hard, and the street she usually takes is closed. By the time she reaches the shop, the owner has bought bread from someone else. He takes only half of Lan's bread.\nAt the next shop, Lan finds a wet bag of bread in the truck. She gives the owner the dry bread and calls her coworker Hoa for help. They meet and trade some bread, so Lan can bring the owner the rest of his order. She calls Minh to say she'll be late. After her last stop, she and Hoa find where the rain got into the truck. At home, Minh has made rice. Lan fries two eggs, and they sit down to eat.",
+ "chapters": [
+  {
+   "id": "s5-u55-c1",
+   "n": 1,
+   "title": "Out the Door",
+   "pages": [
+    {
+     "text": "Lan put two bowls on the table and called down the hall. “Minh, if you want an egg, come now. I’m about to eat yours.”\n“You say that every morning,” he called back.\n“One morning it’ll be true.”\nHe came in with one shoe on and sat down. Lan put his bowl in front of him. Steam rose from the rice. Through the open kitchen window, she could hear the woman next door talking to her dog. The dog was getting a long talk about a missing shoe.\n“Maybe he took yours too,” Lan said.\nMinh looked down at his foot. “I know where mine is. I wanted to get here before you ate my egg.”\nLan laughed. She had ten minutes before she had to leave. She sat down and took a bite while it was still hot.\n“Are we making dinner together tonight?” Minh asked.\n“That’s the plan.”\n“You said that last night.”\nLast night, by the time Lan got home, Minh had already eaten. He had left her a bowl of rice with a plate over it to keep it warm. She had eaten it standing up."
+    },
+    {
+     "text": "“I’ll be home in time to cook with you tonight,” Lan said.\n“Can I do the eggs this time?”\n“Sure. Pick a pan that’s easy to wash.”\nMinh took another bite. “I was going to use the good one.”\n“That is the good one.”\nHe laughed. Then he got up and put two eggs on the top shelf in the fridge, where he could see them. Lan watched him move a bowl out of the way to make room. All week they had been talking about cooking together. The eggs on the shelf made it feel like they had finally picked a day.\nLan took the bowls to the sink. Minh reached past her to turn on the water.\n“Go on,” he said. “I’ll get these.”\nAt the front door she found his other shoe. It was right next to hers. She called to tell him, and he called back that he knew. The water was still running when she stepped outside.\nThe sky was gray over the houses. Lan went back for her jacket. It was light, and she could put it on over her work shirt if the day turned cold."
+    },
+    {
+     "text": "By the time Lan got to work, the room where they kept the bread was already warm. A truck had brought it in from the ovens across town while most of the city was still asleep. Now it was her job to take it to the small food shops. One shop sold bread by the bag. Another used it to make sandwiches for people on their lunch break.\nHoa stood at the long table, counting bags. She looked up when Lan came in.\n“Eight,” she said.\n“Good morning to you too,” said Lan.\nHoa put a hand on the last bag. “I had eight before you got here. Then you made me look up. Now I might have seven.”\nLan counted the bags from the other end of the table. There were eight. She lifted the first one into a crate and held the crate still while Hoa added the next.\n“Did you make coffee?” Hoa asked.\n“I just walked in.”\n“I know. I was hoping you’d tell me you made it at home and brought some for me.”"
+    },
+    {
+     "text": "Lan went to get the pot. “How long have you been thinking about this?”\n“Since eight bags ago,” Hoa said.\nLan filled the pot with water and set the coffee going. Her cup was on the counter next to Hoa’s. Hoa’s cup had a green fish on it. Lan’s was plain white, with a handle big enough for all four fingers. She liked to hold it that way when her hands were cold.\nWhile the coffee made its slow way into the pot, Lan took the day’s list off the wall. Her route started on the west side of the city. From there, she would go to the sandwich shop and then work her way east. On a good day she could get to the first shop just as the owner was putting his chairs outside.\nOut back, Hoa opened the truck doors. Lan stepped up into the truck and took the first crate from her. They put the bread for the last shop deep inside. The first shop’s bread would go by the doors, where Lan could reach it without climbing in."
+    },
+    {
+     "text": "“You’re quiet up there,” Hoa said.\n“I’m thinking about dinner.”\n“And I thought you were counting.”\n“I can do both. Hand me that one.”\nThey went in for the last of the bread. Hoa picked up a bag and ran a finger along the side.\n“This one’s open,” she said.\nLan held the bag while Hoa got another one. The bread inside had a dark top. It was still just a little warm. Lan could smell it even over the coffee.\n“I could eat that whole loaf,” Hoa said.\n“What did you have for breakfast?”\nHoa thought about it for a moment. “I had a glass of water.”\nLan dug in her jacket and found the banana she had brought for later. She set it beside the cup with the fish on it.\nHoa gave her a look. “What are you going to eat when you get hungry?”\n“I’ll come back and ask you for half.”\n“You’d better come back fast.”\nThey put the bread in the new bag and carried the last load out together. Lan shut the truck doors and pulled on each one to check that it was closed. When she came back inside, the coffee was still falling into the pot, one drop at a time. She had just picked up her cup when the phone rang."
+    },
+    {
+     "text": "It was the owner of the first shop. Behind him, Lan could hear chairs moving across the floor.\n“Any chance you could get here early today?” he asked. “There’s a group coming in before work. One of them says there’ll be twelve. One says fifteen.”\n“Have they told you what they want?”\n“Toast. All of them, so far.”\nLan looked out at the truck. She usually had a few minutes after loading to drink her coffee and go over the list. The list was already in her pocket. The truck was ready. If the lights went her way, she could get there early.\n“I can leave now,” she said.\n“That would help. I’ll put the water on for tea.”\nShe put down the phone. Hoa had come in behind her and was holding the pot.\n“Early delivery?” Hoa asked.\n“Everybody wants toast.”\n“Everybody always wants toast when you’re about to sit down.”\nHoa poured coffee into Lan’s cup. Lan picked it up by the big handle and blew across the top. She could hear a car out on the street, going past slowly on the wet road. It had started to rain while they were on the phone."
+    },
+    {
+     "text": "Lan took her cup to the back door. There was a small table there for things people needed to remember on their way out. Hoa’s van keys were on it, beside a roll of tape. Lan set her full cup down so she could put on her jacket.\n“You could take a minute,” Hoa said. She stood by the table with the banana in her hand.\nLan looked at the cup. At home she had sat down for her egg, and she was glad she had. She wanted to sit down now, too. But she could see the owner in his shop, pulling out chairs for people who would all come in at once.\n“I’ll get some at the next stop,” Lan said.\nHoa opened the door for her. “Ask for toast.”\nLan laughed and went out into the rain. In the truck she pulled the list from her pocket and laid it on the seat beside her. Then she started the truck and waited for the glass in front of her to clear. Across the yard, Hoa lifted the banana to wave goodbye. Lan waved back and drove out, leaving her coffee by the door."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "counter",
+     "def": "A long, high table where you can put things or make food."
+    },
+    {
+     "word": "crate",
+     "def": "A strong box for carrying things."
+    },
+    {
+     "word": "delivery",
+     "def": "Taking something to the person or place that needs it."
+    },
+    {
+     "word": "loaf",
+     "def": "One whole piece of bread before it is cut."
+    },
+    {
+     "word": "route",
+     "def": "The way you go to get from one place to another."
+    },
+    {
+     "word": "steam",
+     "def": "The white cloud you see rising from hot water or food."
+    }
+   ],
+   "read_aloud": "Lan took her cup to the back door. There was a small table there for things people needed to remember on their way out. Hoa’s van keys were on it, beside a roll of tape. Lan set her full cup down so she could put on her jacket.",
+   "questions": [
+    {
+     "q": "What does Lan tell Minh they will do that evening?",
+     "choices": [
+      "Go to a shop",
+      "Cook dinner together",
+      "Wash the truck",
+      "Eat at Hoa’s house"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Lan bring to the food shops?",
+     "choices": [
+      "Eggs",
+      "Rice",
+      "Tea",
+      "Bread"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where do Lan and Hoa put the bread for the first shop?",
+     "choices": [
+      "By the truck doors",
+      "Under the front seat",
+      "Deep inside the truck",
+      "In Hoa’s van"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the first shop owner ask Lan to come early?",
+     "choices": [
+      "He wants to close early",
+      "He has to move his chairs",
+      "A group is coming for toast",
+      "He wants to give Hoa some tea"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is Lan’s coffee when she drives away?",
+     "choices": [
+      "Beside her on the seat",
+      "On the table by the door",
+      "In the coffee pot",
+      "On the kitchen counter at home"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Breakfast with Minh",
+    "A promise about dinner",
+    "Coffee begins to drip",
+    "Lan and Hoa load bread",
+    "The shop owner calls",
+    "Coffee by the door"
+   ],
+   "dictation": [
+    "Lan put two bowls on the table and called down the hall.",
+    "Lan set her full cup down so she could put on her jacket.",
+    "It had started to rain while they were on the phone."
+   ]
+  },
+  {
+   "id": "s5-u55-c2",
+   "n": 2,
+   "title": "The Wrong Turn",
+   "pages": [
+    {
+     "text": "The rain got heavy before Lan reached the first big road. At the red light, she could see the back of the car in front of her, but the cars farther ahead were just red lights in the rain. She turned her wipers up as high as they would go.\nThe light changed. The line of cars moved past one shop and then stopped again.\nLan looked at the clock. The first shop owner had asked her to get there by eight. When he called, eight had sounded easy. She had even told him she was just about to leave, which was true. She had been standing by the door with her coffee in her hand.\nNow she wished she had taken one drink before she put the cup down.\nThe woman in the next car had a cup. Lan watched her take a drink and set it down again. Then the woman looked over and smiled. Neither of them had moved an inch.\nAt last, Lan reached the corner where she usually turned. There was a sign in the middle of the street. Behind it, water ran so deep that she could hardly see the curb."
+    },
+    {
+     "text": "A man in a yellow coat stood beside the sign. Lan opened her window a little.\n“Can I get through to the food shop?” she called.\n“Not this way,” he said. “We had to close the whole street.”\nLan thanked him and shut the window. Rain had already left a dark line on her sleeve.\nShe went straight. There was a side street up ahead that she knew from walking to a place that sold soup. She could picture the shop with its blue door and the little street beside it. She was almost sure the street came out on the other side of the closed road.\nA bus pulled in front of her. She waited for it to move and saw the blue door just in time. She turned beside it.\nFor the first few yards, the side street looked just wide enough. Then Lan passed a shop with boxes stacked outside, and the street grew so narrow that there was barely room for the truck. She could see a door at the far end. She had always thought it was the door of a shop on the next street. Now she could see that it was set into a wall across the end of this one."
+    },
+    {
+     "text": "Lan stopped. There was no room to turn the truck around.\nOn her right, a man stood under a shop roof with a small broom in his hand. He had been pushing water away from the door. He stopped when he saw her looking at him.\n“Does this go through?” she asked, though she knew the answer now.\n“Only if your truck can go up steps,” he said. He put down his broom. “Want me to watch the back?”\n“Yes, please,” Lan said. “I can't see much in this rain.”\nThe man walked back under the shop roof. Lan put the truck in reverse and took her foot off the brake. The truck began to move. She could see the man in her side mirror. He held up one hand and looked past the back of the truck.\n“A little more. You've got room.”\nLan went a little farther. The left wheel went into a puddle, and water ran over the man's shoes.\n“Oh, I'm sorry!” she called.\nHe looked down. “They were wet when I got here.”\nAt the corner, he held up both hands. Lan stepped on the brake. A woman with a bag of food walked behind the truck, holding the bag close to her chest. Then the man waved Lan back again."
+    },
+    {
+     "text": "When she had enough room to turn, she called her thanks. The man picked up his broom and went back to his door. Lan waited for a bus to pass, then pulled into the line of cars again. She was only one shop farther along than she had been before.\nLan stayed on the big road until she reached a corner she knew. From there she could get to the food shop by going past the park. It took her all the way around the park fence, but at least every street was open.\nBy the time she pulled up outside the shop, it was well past eight. The owner was inside, putting bread on a shelf. Lan could see him through the front window. Two customers stood by the counter, and one of them was already paying for a loaf.\nLan turned off the truck. She opened the back door and looked at the four bags she had set aside for this shop. Six loaves in each bag. She took two bags, one in each hand, and left the others in the truck. She would make a second trip for those."
+    },
+    {
+     "text": "A customer held the shop door open for her on his way out.\n“Thanks,” she said. He lifted his loaf to keep it out of her way.\nThe owner looked up as Lan set the bags on the counter.\n“I'm sorry I'm late,” she said. “They closed the street by the corner.”\n“I wondered what happened,” he said. “I had people waiting. The man who brings my rolls had bread with him, so I bought some.”\nLan looked at the shelf. There were only a few open spaces left.\n“I've brought all twenty-four,” she said.\n“I can take twelve. That's about as much as I can sell today.”\n“Twelve,” Lan said. She had hoped he might take three bags, but she could see how much bread he already had. A woman by the shelf picked up a loaf and asked how much it cost. The owner told her, then turned back to Lan.\n“You can leave these two bags here,” he said. “Is that twelve?”\nLan opened one bag so he could count with her. “Six in this one. Six in that one.”"
+    },
+    {
+     "text": "He cleared a space beside the counter. She lifted the bags again and set them where he pointed.\nWhile the owner helped the woman at the shelf, Lan wrote twelve on the shop's order and drew a line through twenty-four. The paper was damp where she had held it. She put it flat on the counter and smoothed it with her palm.\n“Here you go,” she said when he came back.\n“Thanks, Lan.” He looked down at her shoes. “You've got water coming out of those.”\nShe took one step. Her left shoe made a small sound against the floor.\n“I was hoping that was your floor,” she said.\nHe laughed and pulled an old towel from under the counter. Lan stood on it for a moment. Her socks were soaked, but at least she could leave without making a wet path to the door.\nAt the truck, she lifted the other two bags from the edge, where they had been ready to carry in. She put the extra bread back with the rest and shut the door. She gave the handle a pull to make sure it was closed."
+    },
+    {
+     "text": "Back in her seat, Lan left the key where it was and sat with her hands in her lap. With the wipers off, drops of rain joined up and ran down the windshield. Across the street, a woman turned on the lights in a small shop. Lan could see her set a chair by the window and take off her wet shoes. She had a dry pair waiting under the chair.\nLan moved her toes inside her own wet shoes. She thought of what she'd said to Minh over breakfast. She'd be home in time to cook dinner with him. He had asked if they could have eggs, and she'd told him to leave two on the kitchen table. By now he would have gone to school. The eggs would be there when she got home.\nShe took one more breath and pulled the next order from the pile beside her. The sandwich shop. She knew a way there along the big road. She set the order on top of the pile and started the truck."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wipers",
+     "def": "Parts that move across the front window of a car to push rain away."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between a road and the place where people walk."
+    },
+    {
+     "word": "reverse",
+     "def": "A setting that makes a car or truck move back."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "soaked",
+     "def": "Wet all the way through."
+    },
+    {
+     "word": "windshield",
+     "def": "The large front window of a car or truck."
+    }
+   ],
+   "read_aloud": "The man walked back under the shop roof. Lan put the truck in reverse and took her foot off the brake. The truck began to move. She could see the man in her side mirror. He held up one hand and looked past the back of the truck.",
+   "questions": [
+    {
+     "q": "Why couldn't Lan take her usual street?",
+     "choices": [
+      "A bus was too wide.",
+      "The street was closed.",
+      "She missed the corner.",
+      "A truck had stopped."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Lan have to back out of the side street?",
+     "choices": [
+      "A customer waved to her.",
+      "A bus needed to pass.",
+      "She had passed the shop.",
+      "The street ended at a wall."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did the man with the broom help Lan?",
+     "choices": [
+      "He watched the back of the truck.",
+      "He carried bread into the shop.",
+      "He opened the truck door.",
+      "He showed her the park."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the shop owner take only twelve loaves?",
+     "choices": [
+      "He was closing the shop.",
+      "Lan had brought only twelve.",
+      "He had already bought bread.",
+      "His customers wanted only rolls."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Lan do just after she got back in her seat?",
+     "choices": [
+      "She called Minh.",
+      "She sat with her hands in her lap.",
+      "She took off her shoes.",
+      "She started the truck right away."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rain slows traffic",
+    "Usual street closed",
+    "Side street ends",
+    "Man guides Lan back",
+    "Owner takes half",
+    "Lan sits before leaving"
+   ],
+   "dictation": [
+    "Rain had already left a dark line on her sleeve.",
+    "She could see the man in her side mirror.",
+    "The paper was damp where she had held it."
+   ]
+  },
+  {
+   "id": "s5-u55-c3",
+   "n": 3,
+   "title": "The Bag by the Door",
+   "pages": [
+    {
+     "text": "At her next stop, Lan pulled up beside a small shop with two tables in the window. A man at one of the tables had both hands around a cup. Lan could almost feel how warm it was. Her own coffee was still where she had left it that morning, by the door at work.\nShe turned off the truck. For a few seconds she sat and listened to the rain hit the roof. Then the shop owner saw her through the glass and lifted a hand. She lifted hers, too, and got out.\nThe back of the truck was close to the shop door. If she moved fast, she could be inside with the bread before much rain got on her. She pulled the back door open and reached for the first bag.\nThen she saw the water. It lay in a thin line across the floor of the truck. At first she thought it had come in when she opened the door. But the line went under a bag that had been there all morning.\nLan put one hand under the bag and tried to lift it. The top felt dry. The bottom felt soft, and when she pulled her hand away, there was a little piece of brown paper on her finger."
+    },
+    {
+     "text": "She set the bag down again. A drop of water fell from the edge of the door and hit her arm. She moved the bag away from the drip. There were four loaves inside. She opened the bag and touched the end of one loaf. It felt like bread she had left in the sink.\n\"Need a hand?\"\nThe shop owner was standing in his open door. He had a white towel over one arm.\n\"Have you got a dry place I can put a few bags?\" Lan asked.\n\"Right here by the door.\" He looked down at the towel on his arm and held it out to her. \"Here. Your hands are wet.\"\nLan took the towel. Her hands were so cold that she hadn't felt the water on them until he said it. She dried them and gave it back.\nLan carried two bags into the shop. The air inside was warm, and she could smell onions. A woman behind the counter was cutting them into thin pieces. She looked up when Lan came in.\n\"Bread's here,\" the woman said."
+    },
+    {
+     "text": "\"Some of it is,\" Lan said.\nThe owner shut the door. \"How much have you got?\"\n\"Four loaves got wet in the truck. The rest of your order will be here in a few—\"\nLan stopped. She had been about to say a few minutes. She looked down at her phone. She could call work, but she didn't know who was there or how much bread they had.\nThe owner waited.\n\"I don't know when I can get the rest here,\" she said. \"Let me see what's dry.\"\nHe looked at the clock above the counter. Lan thought he might ask her to guess anyway. Instead he pulled one of the bags toward him.\n\"Let's start with what we've got,\" he said. \"I need to know how many sandwiches I can make for lunch.\"\nLan opened the first bag. There were four loaves in it. She lifted them out one at a time and checked the bottom of each one. The owner made a small stack on the counter.\n\"Four here,\" she said.\nThe second bag felt damp on one side. Lan turned it so that side was up and opened it slowly. The owner took out the first loaf. He held it in both hands and turned it over. Then he set it beside the others."
+    },
+    {
+     "text": "They checked the other three together. All four were dry.\n\"Eight,\" Lan said. \"You asked for twelve.\"\nThe owner looked over at the woman cutting onions. \"Could we start with eight?\"\nShe put down her knife. \"If we cut it now. The big lunch order isn't until twelve.\"\n\"Eight will get us through lunch,\" he told Lan. \"I'll take them. I still need the other four for later.\"\nLan wrote down the number he had taken. She read it back to him. For the first time since she had opened the truck, she knew just what she had to find.\nThe owner picked up two loaves, then looked around for a place to put them. The shelf behind him held a row of cups and a box of clean spoons. He put the bread down again and began moving the cups one by one.\nLan took out her phone. There was a message from Minh from before the rain had started. He wanted to know if two eggs would be enough for dinner. She had meant to answer at the first stop. For a moment she tried to remember how many eggs were in the kitchen. Then a cup hit another cup behind her, and she looked up."
+    },
+    {
+     "text": "\"You can make your call in here,\" the owner said. \"You don't have to go back out.\"\nLan had already taken a step toward the door. She moved to the end of the counter instead and found Hoa's number. As the phone rang, she watched the owner pick up three cups at once. The woman took them from him and slid the first loaf over to her board.\nHoa answered on the third ring. For a moment, all Lan could hear was the rain and then a door closing.\n\"Lan?\" Hoa said. \"How's it going out there?\"\n\"I'm at the sandwich shop,\" Lan said. She had meant to say she was fine first. \"There's water on the truck floor. I found it when I opened the back door. It got into one of the bags.\"\n\"How much bread?\"\n\"Four loaves. I checked the other eight with the owner. He can use those for lunch. He needs the four later.\"\nHoa was quiet for a moment. Lan could hear her moving something on the other end of the line.\n\"Is the wet bag still with the others?\" Hoa asked."
+    },
+    {
+     "text": "\"I moved it away when I saw the water. It's on the floor by itself.\"\n\"Good. Where are you now? In the truck?\"\n\"Inside the shop. He said I could stay here to call.\"\nLan heard a knife go through bread behind her, then touch the board. She turned. The woman was already cutting a second piece.\nThe owner put the last cup away and ran the towel over the empty shelf. Lan moved her two bags closer so he could reach them. He took the bread out and set the loaves in a row. There was room at the end of the shelf for the four that were still missing.\n\"Hoa,\" Lan said, \"I almost told him the bread would be here in a few minutes. I don't know why I said that.\"\n\"Did you tell him that?\"\n\"I stopped halfway through. Then I told him I didn't know.\"\nThe owner looked over. Lan held the phone a little away from her ear.\n\"I can start lunch now,\" he said. \"Call me when you know about the rest. I've got my phone right here.\"\nHe patted his shirt and then laughed. The phone was on the counter beside his hand. He picked it up and put it in his shirt pocket.\nLan smiled and brought her own phone back to her ear. Outside, a car went past and sent water over the curb. She stayed where she was and waited for Hoa to speak."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "drip",
+     "def": "A drop of water that falls from something."
+    },
+    {
+     "word": "towel",
+     "def": "A piece of cloth you use to dry your hands or other things."
+    },
+    {
+     "word": "sandwich",
+     "def": "Food made with bread and something between the pieces."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things with one on top of another."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "shelf",
+     "def": "A flat place where you put things, often on a wall."
+    }
+   ],
+   "read_aloud": "Then she saw the water. It lay in a thin line across the floor of the truck. At first she thought it had come in when she opened the door. But the line went under a bag that had been there all morning.",
+   "questions": [
+    {
+     "q": "Where did Lan first see the water?",
+     "choices": [
+      "On the shop floor",
+      "On the truck floor",
+      "On the counter",
+      "On a table"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the shop owner give Lan for her wet hands?",
+     "choices": [
+      "A cup",
+      "A bag",
+      "A box",
+      "A towel"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Lan stop before she gave the owner a time?",
+     "choices": [
+      "She didn't know when the bread could come.",
+      "The owner took a call.",
+      "She had to move the truck.",
+      "The shop was about to close."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many dry loaves did the owner take?",
+     "choices": [
+      "Two",
+      "Four",
+      "Eight",
+      "Twelve"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the owner ask Lan to do once she knew about the rest?",
+     "choices": [
+      "Wash the cups",
+      "Call him",
+      "Come in for lunch",
+      "Bring the wet bread inside"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Water on the floor",
+    "Four wet loaves",
+    "Lan stops herself",
+    "Eight dry loaves",
+    "A shelf for bread",
+    "Lan calls Hoa"
+   ],
+   "dictation": [
+    "It lay in a thin line across the floor of the truck.",
+    "The owner made a small stack on the counter.",
+    "Lan moved her two bags closer so he could reach them."
+   ]
+  },
+  {
+   "id": "s5-u55-c4",
+   "n": 4,
+   "title": "Where Can We Meet?",
+   "pages": [
+    {
+     "text": "“How much are you short?” Hoa asked.\nLan looked through the shop window. The owner was making room on a shelf for the bread they had just counted. He had enough to make sandwiches for lunch. He still needed twelve more loaves for the rest of the day.\n“Twelve,” Lan said. “I can’t use any of the bread in the wet bag.”\n“I’m out in the small van,” Hoa said. “I’ve got fourteen extra. Where can we meet?”\nLan looked up and down the street. She had been lucky to find a place for her truck. There wasn’t room for another car, much less a van.\n“Where are you now?” she asked.\n“At the bakery on King Street. I’m just leaving.”\nLan knew the bakery. It sold little cakes as well as bread. Sometimes she and Hoa stopped there on the way back to work and bought one cake to share.\n“Give me a minute,” Lan said. “I know a place near here. I’ll see if there’s room.”\nAcross the street, a woman came out of a food shop with a bag in each hand. She stood under the awning for a moment, looking at the rain. Then she turned and walked around the side of the building."
+    },
+    {
+     "text": "Lan remembered going that way when she needed to turn the truck around. There was a parking lot behind the building. It had a wide entrance and more room at the far end, away from the shop door.\n“I’ll be back in a minute,” Lan told the sandwich shop owner. “Hoa has the rest of your bread. I’m going to meet her nearby.”\n“Go ahead,” he said. “I can start with what we’ve got.”\nLan waited for a bus to go by and crossed the street. At the back of the lot, there were four empty spaces together. She stood there long enough to watch a truck come in and turn easily.\nThen she called Hoa again. “Come in behind the food shop on Hill Street. I’ll meet you at the far end.”\nOn the way back to her truck, Lan thought about the last shop on her list. It was on Bell Street, on the other side of town. She would have to go there after she came back to the sandwich shop. The owner always asked for six plain loaves, and Lan still had all six in a dry crate."
+    },
+    {
+     "text": "Then she remembered where Hoa usually finished her route. Hoa’s last shop was just around the corner from Bell Street.\nLan called her one more time.\n“Are you still going to the shop near Bell Street?”\n“Last stop,” Hoa said. “Why?”\n“Could you take six loaves to the little shop on Bell while you’re there? I have them with me.”\n“Sure. I walk past that shop when I go to buy lunch.”\n“Really? I always drive there from this side of town. It feels like a long way.”\n“It is from where you are,” Hoa said. “Put the name of the shop on the bag for me. There are two little shops on Bell.”\nLan set her phone down and opened the back of the truck. The wet bag was still beside the door. She moved it into an empty crate so it wouldn’t touch the dry bags when she drove. Then she wrote the name of the Bell Street shop on the bag with the six loaves.\nBy the time she pulled into the parking lot, Hoa was there. She had left an empty space between the van and the nearest car. Lan parked beside her and left enough room to open both back doors."
+    },
+    {
+     "text": "When Lan got out, Hoa held up a dry bag of bread. “Twelve right here. Want to count them?”\n“Yes,” Lan said. “I’ve had enough surprises today.”\nHoa set the bag down inside the van and held it open. Lan counted the loaves twice. The second time, Hoa counted with her.\n“Twelve,” they said together.\nLan laughed. It was the first time that day she had heard herself laugh.\nHoa handed the bag to Lan, who carried it to the front of her truck. There was room on the floor beside the driver’s seat. Lan set it there and checked that it stood flat.\n“Now yours,” she said. She took the dry bread for Bell Street out of the back. Hoa read the name on the bag before she put it in the van.\n“Oh, that shop,” Hoa said. “The owner always eats his lunch right by the door.”\n“And he always asks if I’ve eaten,” Lan said. “Today I might have had time if I’d taken him up on it.”\n“Have you eaten?”\n“Since breakfast? No.”"
+    },
+    {
+     "text": "Hoa reached into the van and held up her lunch bag. “There’s an apple in here. I brought two.”\nLan took it and put it in her coat pocket. “Thanks. And I owe you a cup of coffee.”\nHoa laughed. “You had one this morning. I can still see it by the door.”\nLan could see it too, full to the top, right where she had left it.\nFor a minute they stood with their hands in their coat pockets. It was easier to hear each other now that the rain had slowed. From behind the food shop came the sound of someone setting out empty boxes.\n“I should call Bell Street,” Lan said. “He’ll be looking for my truck.”\nShe called the shop and told the owner that Hoa would bring his bread. He asked how to spell her name. Lan told him, and she heard him say each letter as he wrote it down.\n“I’ll put it by the door,” he said. “My sister will be here when Hoa comes.”\nLan put away her phone. “His sister will take the bread.”"
+    },
+    {
+     "text": "“Good,” Hoa said. “You’d better get those twelve back to your shop.”\nHoa shut the back doors of the van and walked around to the front. Before she got in, she pointed at Lan’s coat pocket.\n“Eat the apple while you’re parked.”\nLan took it out. “I will.”\nLan sat in the truck and ate the apple. She had only been parked for a few minutes, but when she looked at the time, she thought of Minh. That morning he had asked if he could help make dinner. She had told him to wait for her and they would do it together.\nShe had meant it when she said it. Now she still had to bring the bread to the sandwich shop, make another stop with the last of her bread, and take the truck back to work.\nMinh picked up on the second ring. “Are you almost home?”\n“I’m still out with the truck,” Lan said. “Dinner’s going to be late.”\n“How late?”\nLan looked out at the street. The bus she had seen earlier had been full. Now another one was coming, moving slowly behind a line of cars."
+    },
+    {
+     "text": "“I don’t know yet,” she said. “If you’re hungry, have something now. I’ll call when I leave work.”\n“All right,” Minh said. Then, after a moment, he asked, “Do you want me to wash the rice?”\nLan had been thinking about all the little things she would need to do when she got home. She could almost hear the water running into the rice pot.\n“That would help,” she said. “Two cups, please.”\n“I know. I watched you do it last night.”\n“Did you?” Lan said. She remembered him standing beside her in the kitchen, telling her about a friend at school. She had thought he was only there to talk.\n“I can wash it now,” he said. “Then you can show me how much water to put in when you get home.”\n“Let’s do that.”\nAfter they hung up, Lan sat for another moment. The apple was gone, and the rain on the windshield was light enough to see through. She put her hand on the dry bag next to her seat. She had told the shop owner she was going to meet Hoa nearby. Now she could tell him she had his bread.\nShe turned on the wipers and pulled out toward Hill Street."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "van",
+     "def": "a large car with space in the back for carrying people or things"
+    },
+    {
+     "word": "bakery",
+     "def": "a place that makes or sells bread and cakes"
+    },
+    {
+     "word": "awning",
+     "def": "a small cover over a door or window that keeps off rain or sun"
+    },
+    {
+     "word": "parking lot",
+     "def": "an open place where people can leave their cars"
+    },
+    {
+     "word": "entrance",
+     "def": "the place where you go in"
+    }
+   ],
+   "read_aloud": "For a minute they stood with their hands in their coat pockets. It was easier to hear each other now that the rain had slowed. From behind the food shop came the sound of someone setting out empty boxes.\n“I should call Bell Street,” Lan said. “He’ll be looking for my truck.”",
+   "questions": [
+    {
+     "q": "How many more loaves does the sandwich shop need?",
+     "choices": [
+      "Six",
+      "Twelve",
+      "Fourteen",
+      "Two"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where do Lan and Hoa meet?",
+     "choices": [
+      "At the bakery",
+      "Outside Lan’s home",
+      "On Bell Street",
+      "Behind a food shop"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Hoa take the bread for Bell Street?",
+     "choices": [
+      "Her last stop is nearby",
+      "She wants to buy lunch",
+      "Lan gives her the wrong bag",
+      "She needs more bread"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Hoa remember seeing by the door?",
+     "choices": [
+      "Lan’s coat",
+      "An apple",
+      "Lan’s cup of coffee",
+      "An empty box"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Minh offer to do?",
+     "choices": [
+      "Fry the eggs",
+      "Wash the rice",
+      "Call Hoa",
+      "Buy bread"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Hoa has extra bread",
+    "Room behind the shop",
+    "Six loaves for Bell",
+    "Twelve loaves for Lan",
+    "Coffee by the door",
+    "Minh offers to help"
+   ],
+   "dictation": [
+    "At the back of the lot, there were four empty spaces together.",
+    "Lan set her phone down and opened the back of the truck.",
+    "She turned on the wipers and pulled out toward Hill Street."
+   ]
+  },
+  {
+   "id": "s5-u55-c5",
+   "n": 5,
+   "title": "Two Bowls",
+   "pages": [
+    {
+     "text": "When Lan got back to the sandwich shop, the owner was at the counter, cutting a tomato. He looked up at the sound of the door.\n“You came back,” he said.\n“With the rest of your bread.” Lan set the bag down where he could reach it. “Where do you want it?”\n“Right there is fine. Let me wash my hands.”\nWhile he was at the sink, Lan looked at the shelf he had cleared at lunch. There were only two loaves left on it.\n“How did lunch go?” she asked.\n“Fine. A woman came in and bought six sandwiches. I thought she had a big family. She said they were all for people at work who couldn't leave.” He dried his hands and came back. “Did you get a chance to eat?”\nLan had to think. “I had half an apple.”\n“Was it a big apple?”\nShe held up two fingers with a little space between them. He laughed and took a sandwich from the shelf behind him.\n“How much?” Lan asked.\n“It's the end of the day. Take it.”"
+    },
+    {
+     "text": "“I still have one more stop.”\n“Then you'd better eat it now.”\nHe pushed the sandwich across the counter, then opened the bag she'd brought. They counted the loaves together. He put them on the shelf to use in the morning, and Lan ate half the sandwich by the window. It had thick pieces of tomato. When she took a bite, a drop of juice ran down her hand. She caught it with her other hand and laughed at herself.\n“Got you a towel right here,” the owner said.\nOutside, the rain had almost stopped. Lan put the other half of the sandwich on the seat beside her. She thought about calling Minh to tell him she was close to done. Then she looked at the line of cars at the corner and put her phone away. She'd call when she was ready to leave work. Then she could tell him she was on her way.\nAt the last shop, Lan could see a woman inside taking the fruit off the stand by the door. Lan turned off the truck and lifted the last bag of bread with both hands. The bag felt light after all the others she had carried that day."
+    },
+    {
+     "text": "“Are you still taking bread?” she called from the door.\n“Yes. I left a place for it by the milk.”\nLan carried the bag to the back of the shop. As she took out the bread, the woman came by with a box of oranges. She put the box down and counted the loaves with Lan. Then she picked up an orange that had rolled out of the box.\n“Here,” she said. “This one's got a soft spot. The rest of it should be good.”\nLan put it in her coat pocket. “I'll see you on Thursday.”\nAs she stepped outside, the street lights came on, one after another all the way to the corner. She walked to the truck with one hand on the orange in her pocket.\nHoa was still at work when Lan pulled in. She came out carrying two towels and handed one to Lan. Together they took the wet bag out of the truck. Then Lan dried the floor while Hoa looked at the back door.\n“Close it for me,” Hoa said. “The way you did this morning.”"
+    },
+    {
+     "text": "Lan shut the door and pushed down the latch.\n“Did you hear that click?” she asked. “I heard it this morning too.”\nHoa pulled on the door. It stayed shut. Then she took a small flashlight from her pocket and moved it along the edge of the door. At the top, she stopped.\n“Look up here.”\nLan stood beside her. The black rubber seal went all the way around the door. At the top corner, a bit of it had come loose and folded over. Lan could see a thin gap.\n“Think that's it?” Lan asked.\n“Let's see,” Hoa said. “Is the floor dry now?”\nLan ran her hand across it. “It is here by the door.”\nHoa brought out a cup of water. Lan shut the door again, and Hoa poured a little water over the top corner. They counted to five. When Lan opened the door, there was a thin line of water down the inside, right below the gap. One drop fell to the floor while they watched.\n“Well,” Lan said. “There you are.”\nShe dried the floor again. Inside, she found a piece of paper and wrote, “Water comes in at the top corner of the back door. Please fix the seal before this truck goes out in the morning.” She left the note on the driver's seat, where the person who opened the truck would see it."
+    },
+    {
+     "text": "On her way out, she passed the little table by the door. Her cup of coffee was still there. She picked it up. It was as cold as the water Hoa had poured on the truck.\n“Want me to warm it up?” Hoa asked.\nLan smiled. “If I drink it now, I'll be up when you make the next pot.”\nLan drank a glass of water while Hoa put the towels away. Then she took out her phone and called Minh.\n“I'm on my way,” she said. “How's the rice?”\n“It's been done for ten minutes. I pushed the button when you usually do.”\n“Good. Leave the lid on. I'll be there soon.”\nAt the door, she found the orange in her pocket and showed it to Hoa. “Got a knife?”\nHoa cut away the soft spot, then cut what was left into four pieces. They stood at the little table and ate two pieces each. The orange was sweet, and the juice was cold. Lan could hear the last of the rain falling from the roof.\n“Did your last shop have room for all that bread?” she asked."
+    },
+    {
+     "text": "“Just enough,” Hoa said. “The owner had to move his radio.”\nLan put on her coat. Hoa held the door for her with one hand and reached back for the light with the other. “See you in the morning,” she said.\nWhen Lan got home, Minh was sitting at the kitchen table with his feet on the empty chair. He moved them as soon as he saw her.\n“Sit down a minute,” he said.\nLan sat. She hadn't known how good that would feel. Minh got her a glass of water and waited while she drank some.\n“Did you eat anything?” he asked.\n“Half a sandwich and half an orange.”\n“What happened to the other half of the sandwich?”\nLan shut her eyes. “It's in the truck.”\nMinh laughed. “You've got to stop leaving a little food everywhere you go.”\nLan laughed too. She thought of her cup by the door that morning, full to the top. She'd even moved it closer to her keys so she would see it on the way out.\n“Two eggs?” she asked.\n“One for each of us?”"
+    },
+    {
+     "text": "“Unless you can talk me out of mine.”\nHe got up to get the eggs while she took off her coat. By the time she'd washed her hands, he'd set two bowls on the table.\nMinh lifted the lid, and steam rose from the rice. He held the lid away from his face the way Lan had shown him. While he filled the two bowls, Lan broke the eggs into the hot pan. They made a small, sharp sound. Minh brought the bowls over and stood beside her.\n“Which egg do you want?” she asked.\n“The one with the soft yolk.”\n“They both have soft yolks.”\n“Then you can pick.”\nShe put an egg on top of the rice in each bowl. Minh carried both bowls to the table and pulled out her chair. Lan took a bite. In the truck she'd kept thinking about how late it was. Now the rice was hot, and Minh was waiting for her to pass him the salt.\n“Did you have a bad day?” he asked.\n“Some of it was bad.” She passed him the salt. “Some of it was pretty good.”\n“Do you want to tell me about it?”\nLan took another bite and gave herself a moment to chew.\n“I think I'll start with the coffee.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "latch",
+     "def": "A small part that holds a door shut."
+    },
+    {
+     "word": "flashlight",
+     "def": "A small light you can carry in your hand."
+    },
+    {
+     "word": "rubber",
+     "def": "A soft material that bends easily, like the black part of a bike wheel."
+    },
+    {
+     "word": "seal",
+     "def": "A soft piece around a door that keeps out air or water."
+    },
+    {
+     "word": "gap",
+     "def": "An open space between two things."
+    },
+    {
+     "word": "lid",
+     "def": "A cover that fits on top of a pot, bowl, or box."
+    },
+    {
+     "word": "yolk",
+     "def": "The yellow part inside an egg."
+    }
+   ],
+   "read_aloud": "Minh lifted the lid, and steam rose from the rice. He held the lid away from his face the way Lan had shown him. While he filled the two bowls, Lan broke the eggs into the hot pan. They made a small, sharp sound. Minh brought the bowls over and stood beside her.",
+   "questions": [
+    {
+     "q": "What does the sandwich shop owner give Lan?",
+     "choices": [
+      "An orange",
+      "A sandwich",
+      "A cup of coffee",
+      "A bowl of rice"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens as Lan steps out of the last shop?",
+     "choices": [
+      "Hoa drives up",
+      "Her phone rings",
+      "It starts to rain",
+      "The street lights come on"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How does Hoa find out where the water gets in?",
+     "choices": [
+      "She pours water over the corner",
+      "She drives the truck in the rain",
+      "She takes the door off",
+      "She asks a shop owner"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Lan leave her note?",
+     "choices": [
+      "On the little table",
+      "Under a towel",
+      "On the driver's seat",
+      "In her coat pocket"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Lan say she'll talk about first?",
+     "choices": [
+      "The last shop",
+      "The coffee",
+      "The wet bread",
+      "The orange"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The rest of the bread",
+    "One last stop",
+    "Water at the corner",
+    "A note for morning",
+    "Rice and eggs",
+    "Start with the coffee"
+   ],
+   "dictation": [
+    "Minh brought the bowls over and stood beside her.",
+    "She held up two fingers with a little space between them.",
+    "The black rubber seal went all the way around the door."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,688 @@
+{
+ "unit": 73,
+ "title": "Five Minutes at the Curb",
+ "kind": "News features",
+ "names": [
+  "Mai",
+  "Lan",
+  "Huy",
+  "Binh"
+ ],
+ "keys": [
+  "Mai needs a stop",
+  "Many share the curb",
+  "Clear sidewalk access",
+  "Two morning loading spaces",
+  "Signs drivers can read",
+  "Trouble on another block",
+  "One afternoon space",
+  "A return visit"
+ ],
+ "journal": [
+  "Why does Mai have trouble making her delivery even after she finds the shop?",
+  "Think of a place where you stop during a work drive in your city. Who else needs that space, and when?",
+  "What happens when Mai comes back the next day? What do the city workers change?",
+  "Write about a time you had to stop somewhere else while driving for work. How did it affect your day?"
+ ],
+ "opinion": [
+  "Do you think Mai should drive around the block again if she can't find a safe place to stop? Why?",
+  "Do you think shops should have set hours for deliveries on a busy bus street? Why?",
+  "Do you think a clear sign is enough to keep a loading space open? Why?",
+  "Do you think one afternoon loading space near the repair shop is worth a try? Why?"
+ ],
+ "summary_prompt": "Sum up what people needed from the curb, what the city tried, and what changed by the last visit.",
+ "model_summary": "Mai drives a delivery van in a busy Vietnamese city. One morning, she can see the shop that needs her boxes, but she has nowhere safe to stop. Lan needs room for sacks of rice to come into her shop. Huy needs space to pull his bus close to the curb, and Binh needs a clear way onto the sidewalk in his wheelchair.\nCity workers try making two spaces for drivers to load and unload before noon. Mai uses one on the first day. When she comes back, someone has left a car there. The workers put up a sign that drivers can read before they pull in.\nSome drivers still come after noon. They stop on the next block and get in the way of a repair shop. The city tries one afternoon loading space there and keeps the corner clear. A month later, the reporter comes back. Binh can reach the sidewalk, and Mai can make a late delivery. On a rainy morning, both loading spaces fill up, and a van stops in traffic again.",
+ "chapters": [
+  {
+   "id": "s5-u73-c1",
+   "n": 1,
+   "title": "Where Can Mai Stop?",
+   "pages": [
+    {
+     "text": "Mai can see the door of the shop from her seat. A woman in a blue shirt stands there with a bowl in her hand. That is Lan, the woman waiting for the four boxes in the back of Mai’s van. Mai could walk to her in less than a minute. First, she needs somewhere to leave the van.\nIt’s a little after eight in the morning in a busy Vietnamese city. The food shops on this block are open, and the curb is full. Motorbikes stand side by side in front of Lan’s shop. A car takes up the space in front of the next door. Just past the car, two people are waiting at a bus stop.\nFrom the seat next to Mai, I can see a bus coming up behind us in the side mirror. Mai takes her foot off the gas. The bus gets bigger in the glass.\n“See that door?” she says.\nLan puts down her bowl and lifts a hand. Mai lifts hers, too. Then she puts both hands back on the wheel and drives past."
+    },
+    {
+     "text": "“I thought you were going to stop,” I say.\n“So did she,” Mai says. “Look.”\nIn the mirror, Lan is still standing at the door. Her hand has dropped to her side. A man steps around her and goes in for breakfast.\nMai could stop beside the motorbikes. She would be right outside the shop, close enough for Lan to come out and take a box from her. But the van would still be in the lane. The bus would have to wait or move out into the next lane, where cars and motorbikes are passing us.\n“Some days I get here and there’s a space right at her door,” Mai says. “You see it and think, ‘This is going to be a good day.’”\nShe checks her mirror again. The bus puts on its brakes and pulls up to the curb. The two people who were waiting step inside. A third person comes running from a shop with a bag of breakfast in one hand. The driver holds the door open. By then, Mai is already at the corner."
+    },
+    {
+     "text": "Mai turns right. The next street is quieter, but the first open space she sees is in front of a gate. Through the bars she can see the front wheel of a motorbike. A man inside is putting his shoes on.\n“He’ll want to get out in a minute,” she says, and keeps going.\nFarther down, there is a space along a low wall. Mai drives past it slowly. A woman is coming toward us on a motorbike, so Mai waits for her to go by. Then she backs in. The van fits between a tree and a white car. There’s room behind it for Mai to open both back doors.\n“That’ll do,” she says.\nThe clock in the van says 8:14. Mai takes out her phone and calls Lan.\n“I saw you,” Lan says as soon as she picks up.\n“I saw you, too,” Mai says. “I’m around the corner by the low wall.”\n“Do you want me to come?”\n“Stay with your customers. Can you leave a little room by the door?”\nThe boxes hold bags of dry noodles. Mai lifts two and rests them against her chest. She can see over the top box, but she can’t see her feet. At the corner she slows down until she can see where the sidewalk drops to the street."
+    },
+    {
+     "text": "The walk takes her past a man washing bowls and a woman cutting green leaves into a bowl of soup. Outside Lan’s shop, a customer stands up to let Mai pass. Lan has moved a small table away from the door.\n“Here?” Mai asks.\n“Right there is good.”\nMai sets the boxes down. Lan bends to pick one up, but someone at a table calls for more hot water. She leaves the boxes by the door and takes a pot from the shelf.\nOn her second trip, Mai has to wait at the corner for a line of motorbikes to pass. A few seconds later, she sees the space in front of Lan’s shop open up. One motorbike pulls away. Before Mai gets to the door with the last two boxes, another motorbike has taken its place.\nLan opens one box, checks the bags inside, and signs a piece of paper. Mai folds it and puts it in her pocket. By the time she gets back to the van, it’s 8:24. From the time she parked, the stop took ten minutes. Most of that time went into walking back and forth."
+    },
+    {
+     "text": "Mai has more boxes to drop off that morning. At some shops she can leave the van by the door. At others she calls ahead so someone can come out and help carry things.\n“Do you tell them when you’ll get there?” I ask.\n“I tell them when I think I’ll get there,” she says. “Then I call again if the street is busy.”\nShe looks over her shoulder and waits for a man on a bicycle to pass. Then she pulls out. As we turn back onto the busy street, I catch one more look at Lan’s shop. Lan has moved the table back to its old place. A customer sits there with his breakfast. The four boxes are gone from the door.\nMai comes back later that morning, when Lan has time to step outside. The two of them walk the block together. They want to count how many places a driver could pull over, get out, and unload without making someone else go around the van.\nLan starts at her own door. The motorbikes are still there, though the people eating breakfast have left and others have come in. Lan points at one red motorbike. “That one’s mine,” she says. “I put it out here as soon as I open.”"
+    },
+    {
+     "text": "“Would you move it if I called?” Mai asks.\n“Of course.” Lan looks at the row. “Where would I put it?”\nMai holds her hands about as far apart as the motorbike is long. Then she walks several steps along the row to show how much room the van needs. Lan follows her, counting the motorbikes she passes. There are five in that much space, and another one comes up as they stand there. The man riding it puts one foot down and asks Lan if she has a table free.\nThey walk on to the place where the car was. It has gone. For a moment there is a clear space, and Lan looks at Mai.\n“Here?”\nMai stands at one end while Lan walks to the other. It’s long enough for the van, but Mai would have to open her back doors right where people step off the curb to get on the bus. While they’re looking, a woman with a shopping bag comes out of a shop and goes there to wait. Lan moves aside to give her room."
+    },
+    {
+     "text": "At the end of the block, there’s another open stretch of curb. Lan can see her shop from there. Mai looks back toward the corner. A small car turns in, and the driver has to go wide to get around a motorbike coming the other way.\n“Stand here a second,” Mai says.\nLan comes to stand beside her. They watch the next car turn. It passes close to the curb, right where the front of the van would be.\n“All right,” Lan says. “I see it.”\nOn the shop side of the block, their count is zero. There’s room for a van in places if someone moves, and room in other places if a bus or a car can go around it. The only place they’ve seen that morning where Mai can pull completely out of traffic and open her doors is around the corner by the wall.\nOn the way back, Lan stops at a shop that sells rice. The owner is sweeping in front of his door. She asks him where his driver leaves the van."
+    },
+    {
+     "text": "“Depends when he comes,” the man says. “Yesterday he was right here.” He points at the curb. A motorbike stands there now, with a bag of rice tied to the back. The man sets his broom against the wall and holds the bag while a customer pulls the motorbike out.\nMai and Lan wait for the rider to go. As he leaves, another customer walks up and asks for a small bag of rice. The owner reaches for one just inside the door. Lan steps back to let him pass.\nBack at Lan’s door, Mai asks what would happen if she could bring the van right up to the shop. Lan looks at the little table. She could move it before Mai came. There would be room to set down all four boxes at once, and Lan could check them while Mai was still there.\n“You only need five minutes, right?” Lan asks.\n“Sure, if I can find somewhere to spend them.”\nLan laughs. She looks down the block again. The woman with the shopping bag has been joined by two more people at the bus stop. One of them leans out to look for the bus, then steps back onto the sidewalk."
+    },
+    {
+     "text": "“Call me when you’re close next time,” Lan says. “If there’s a space, I can come out and help.”\nMai says she will. She heads toward the corner, taking the same path she took twice that morning with the boxes. A shop door opens behind her. Someone asks Lan if it’s too late for breakfast. Mai turns at the corner in time to hear Lan say, “Come in. I’ve got a table.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "curb",
+     "def": "The raised edge between the street and the place where people walk."
+    },
+    {
+     "word": "van",
+     "def": "A large road vehicle with room inside for people or things."
+    },
+    {
+     "word": "block",
+     "def": "The part of a street between two places where streets cross."
+    },
+    {
+     "word": "motorbike",
+     "def": "A bike with a motor that you ride on the road."
+    },
+    {
+     "word": "lane",
+     "def": "One part of a road with room for a line of cars to travel."
+    },
+    {
+     "word": "brakes",
+     "def": "The parts of a car or bike that slow it down or stop it."
+    },
+    {
+     "word": "noodles",
+     "def": "Long, thin pieces of food that you cook in water."
+    },
+    {
+     "word": "sidewalk",
+     "def": "A path along a street where people can walk."
+    },
+    {
+     "word": "unload",
+     "def": "To take things out of a car, truck, or other vehicle."
+    },
+    {
+     "word": "traffic",
+     "def": "The cars, buses, and other vehicles moving along a road."
+    }
+   ],
+   "read_aloud": "Mai can see the door of the shop from her seat. A woman in a blue shirt stands there with a bowl in her hand. That is Lan, the woman waiting for the four boxes in the back of Mai’s van. Mai could walk to her in less than a minute. First, she needs somewhere to leave the van.",
+   "questions": [
+    {
+     "q": "Why does Mai drive past Lan’s shop the first time?",
+     "choices": [
+      "Lan’s shop is closed.",
+      "There’s nowhere safe to stop.",
+      "She has the wrong boxes.",
+      "Lan asks her to come back later."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Mai finally leave her van?",
+     "choices": [
+      "In front of a gate",
+      "At the bus stop",
+      "Beside Lan’s door",
+      "By a low wall"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What takes up most of Mai’s ten minutes after she parks?",
+     "choices": [
+      "Walking back and forth",
+      "Waiting for Lan to sign",
+      "Checking the bags",
+      "Talking on the phone"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why would the space where the car was be a bad place to unload?",
+     "choices": [
+      "The van would be too long.",
+      "The driver couldn’t see the shop.",
+      "The back doors would open where people get on the bus.",
+      "The space is in front of a gate."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many safe places to unload do Mai and Lan count on the shop side of the block?",
+     "choices": [
+      "One",
+      "Zero",
+      "Two",
+      "Five"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A full curb",
+    "The bus behind Mai",
+    "A space around the corner",
+    "Four boxes on foot",
+    "Counting places to stop",
+    "Five minutes for unloading"
+   ],
+   "dictation": [
+    "A woman in a blue shirt stands there with a bowl in her hand.",
+    "The van fits between a tree and a white car.",
+    "Lan has moved a small table away from the door."
+   ]
+  },
+  {
+   "id": "s5-u73-c2",
+   "n": 2,
+   "title": "Who Needs This Spot?",
+   "pages": [
+    {
+     "text": "At six in the morning, Lan stands outside her food shop with her keys in one hand and a cup of hot tea in the other. She has been watching the end of the block for ten minutes. When a small white van turns the corner, she puts her tea down on the sidewalk.\nThe man in the van brings her rice twice a week. Some days he calls from the street because he has to stop where Lan can't see him. Today he has room to pull in right by her door. He puts one hand out the window and waves.\n“Here?” he calls.\n“Right there,” Lan says. “I'll get the cart.”\nShe leaves her tea by the door and goes inside. The van has stopped in a long piece of open curb between a pole and the corner. The pole has a bus sign on it. At the corner, the sidewalk goes down in a little slope to meet the street. In a few hours, there will be three very different reasons to look for this same bit of space."
+    },
+    {
+     "text": "Lan comes out with a low cart. The man opens the back of the van and puts the first two sacks of rice on it. The sacks are heavy enough to make the cart drop a little. Lan puts both hands on it and pushes. At the door, one small wheel catches, and the man lifts the front of the cart just enough to get it over.\n“How many today?” he asks.\n“Four. I've still got one from Tuesday.”\nThe cart makes two trips from the van to the shop. Lan moves the sacks away from the door so her first customers will have room to walk in. She goes straight back out to pay the man. By the time she picks up her tea, the van is already at the end of the block.\n“How long was that?” she asks.\nIt took five minutes. Lan looks down at her cup and takes a drink. The tea is still hot.\nWhen the van can stop at her door, five minutes will do. If it has to stop farther away, every trip with the cart takes longer."
+    },
+    {
+     "text": "By eight, people are stopping for breakfast, and the open space by the pole has filled up. Two motorbikes stand near the bus sign. A third pulls in behind them. Its rider takes off his hat, puts it on the seat, and walks into the shop next to Lan's. He is still inside when Huy's bus turns onto the block.\nHuy drives this street several times a day. As he comes up to the stop, he looks for enough room to bring the front of the bus in close. He needs room for the whole bus. If the front goes in at a sharp angle, the back will still be out in the street.\nThis time, the motorbikes are right where the front of the bus needs to go. Huy slows down and stops in the lane beside them. He opens the front door. A woman with a bag in each hand comes up to the edge of the sidewalk. She looks down at the street, then up at the first step of the bus. From where she stands, it looks high."
+    },
+    {
+     "text": "“Can you get a little closer?” the woman asks.\nHuy leans toward the open door and points. From there, the woman can see the back of one motorbike and the front wheel of the next. The third one is just past the door.\n“I'd come right in if I had room,” he says.\nShe looks at the step again. “Give me a second. My knee's bad today.”\nShe steps down into the street and passes one bag to Huy. With that hand free, she takes hold of the rail by the door and pulls herself up. Huy waits until she sits down, then hands her bag back. The bus has been there less than a minute. Behind it, the driver of a small truck waits with both hands on the wheel.\nFrom the curb, the woman would have started that climb a little higher. She would also have had less of a gap to cross. Huy sees the difference from his seat on days when he can pull in close. A passenger with a bad knee can get on more easily, even with two bags."
+    },
+    {
+     "text": "Just before noon, Binh comes down the other side of the street in his wheelchair. He's going to Lan's shop to pick up lunch. He has called ahead, and Lan has put his food in a bag beside the door.\nAt the corner, Binh crosses the street and heads for the low part of the sidewalk. This is the little slope that was clear when the rice came in. Binh calls it the ramp. One of the motorbikes from earlier is gone. A different one now stands across the bottom of the ramp, with its back wheel in the street.\nBinh stops a few feet away and looks toward the shops. Most of the people he can see are eating. He calls over to a man standing by Lan's door.\n“Do you know whose bike this is?”\nThe man shakes his head. “Want me to help you up?”\n“Could you find the owner?” Binh says. “I can get up once there's room.”\nThe man goes into the shop next door. Binh backs up a little to give anyone coming out space to move the bike."
+    },
+    {
+     "text": "A young man comes out with a spoon still in his hand. He looks at Binh, then at his motorbike. He sets the spoon down on a table by the door and goes back for his keys.\n“I thought I was far enough over,” he says as he moves it.\n“See where the street meets the sidewalk?” Binh says. “I need to go straight up there.”\nThe young man looks down. From the table where he was eating, he could see his seat and the top of his front wheel. From the street, he can see that his back wheel was in the middle of the way up.\nHe rolls the motorbike to a space beyond the next shop. Binh sets both hands on his wheels and pushes. His small front wheels go up first, then the big ones. A moment later, he is beside Lan's door with his lunch on his knees.\n“Still warm?” he asks.\n“Put your hand under the bag,” she says.\nHe does, then smiles and puts his hand back on the wheel. He's going to eat at home."
+    },
+    {
+     "text": "At three, Huy comes down the block again. The breakfast crowd is gone. A woman has just ridden off on the last motorbike by the bus sign, and he has room to bring the bus alongside the curb. This time the front door opens right next to the sidewalk.\nA man waiting at the pole picks up a box from between his feet. He carries it onto the bus with both hands. Behind him, a woman gets off. For a moment her shoe is beside the curb. Then she steps onto it and walks away. Huy closes the door and goes on. The whole stop takes about as long as the one in the morning.\nLan sees the bus from her door. She has just finished washing some bowls and has come out to let her hands dry.\n“That's where my rice came in,” she says, pointing to the front of the bus as it moves off.\nShe can put a time to most things on this street. The rice comes early. People come for breakfast soon after. The bus comes through all day."
+    },
+    {
+     "text": "Near six, Binh comes back along the block to buy eggs. This time he starts out on Lan's side of the street. When he gets to the corner, the ramp is clear. He rolls down it to cross, with the eggs in a small bag on his knees.\nOn his way home, he comes back across at the same corner. A man on a motorbike pulls up near the ramp and looks toward the food shops. Binh waits in the street for a second. The rider sees him and moves forward a few feet. Binh goes up to the sidewalk while the man gets off and walks back to buy his dinner.\nSometimes Binh comes here at noon. Sometimes he comes after work, when it is getting dark. The trip with his lunch and the trip with his eggs both go through the same small opening.\nFrom her door, Lan sees him come up the ramp in one push. The bag of eggs hardly moves. By then, the lights are on in the shops, and another bus is coming.\nThe bus stops close to the curb under the shop lights. Two people get off, and one stands by the pole to look through her bag for her keys. The bus moves on. She finds the keys and walks up the block. For a little while, the only thing by the stop is the pole and its shadow."
+    },
+    {
+     "text": "In the morning, the rice van used the open stretch long enough for Lan to make two trips with her cart. In the afternoon and again after dark, Huy used it to bring his doors close to the sidewalk. At the corner, a few clear feet gave Binh a way up and down whenever he came by. Each time, the space was ready for someone else as soon as the person using it moved on.\nLan brings her empty cart inside and puts it beside the sacks of rice. She takes one last look out the door before she turns off the light. Across the street, a man is coming home with a bag of food. He crosses at the corner and walks up the ramp."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cart",
+     "def": "A small thing with wheels that you push to carry things."
+    },
+    {
+     "word": "sacks",
+     "def": "Large, strong bags for things like rice."
+    },
+    {
+     "word": "rail",
+     "def": "A bar you can hold as you go up or down steps."
+    },
+    {
+     "word": "gap",
+     "def": "An open space between two things."
+    },
+    {
+     "word": "passenger",
+     "def": "A person who rides in a bus, car, or other vehicle."
+    },
+    {
+     "word": "wheelchair",
+     "def": "A chair with wheels for a person who has trouble walking or cannot walk."
+    },
+    {
+     "word": "ramp",
+     "def": "A path that goes up or down without steps."
+    },
+    {
+     "word": "slope",
+     "def": "A piece of ground or a surface that goes up or down."
+    }
+   ],
+   "read_aloud": "At six in the morning, Lan stands outside her food shop with her keys in one hand and a cup of hot tea in the other. She has been watching the end of the block for ten minutes. When a small white van turns the corner, she puts her tea down on the sidewalk.",
+   "questions": [
+    {
+     "q": "What does Lan take from the van into her shop?",
+     "choices": [
+      "Boxes of tea",
+      "Sacks of rice",
+      "Bags of eggs",
+      "A bus sign"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Huy stop away from the curb in the morning?",
+     "choices": [
+      "He misses the sign.",
+      "A truck stops first.",
+      "The bus door won't open.",
+      "Motorbikes are in the way."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How does Huy help the woman with two bags?",
+     "choices": [
+      "He holds one bag.",
+      "He carries her up.",
+      "He moves a motorbike.",
+      "He brings out a chair."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happens before Binh can go up the ramp at noon?",
+     "choices": [
+      "Lan brings out the cart.",
+      "The bus pulls away.",
+      "A man moves his motorbike.",
+      "A truck backs up."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What can Huy do at three that he couldn't do at eight?",
+     "choices": [
+      "Open the front door",
+      "Pull close to the curb",
+      "Turn onto the block",
+      "Stop beside the pole"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rice comes early",
+    "Motorbikes fill the space",
+    "A high bus step",
+    "Binh's way is blocked",
+    "Huy pulls in close",
+    "The evening ramp is clear"
+   ],
+   "dictation": [
+    "The cart makes two trips from the van to the shop.",
+    "Huy drives this street several times a day.",
+    "This time the front door opens right next to the sidewalk."
+   ]
+  },
+  {
+   "id": "s5-u73-c3",
+   "n": 3,
+   "title": "A Place to Unload",
+   "pages": [
+    {
+     "text": "At half past six, two city workers stood in the street outside Lan’s shop. One held a long tape. The other made a white line on the road with chalk. A man came out of the shop next door with a cup of hot tea. He looked at the line, then at his motorbike.\n“Is that for me?” he asked.\n“Did you bring us breakfast?” one of the workers said.\nThe man laughed and moved his motorbike away from the line.\nBy seven, there would be room for two vehicles to stop here and unload. The workers had picked a stretch of curb with room for a driver to pull in from the road. It was far enough from the bus stop for Huy to pull his bus in close. It also left Binh’s way onto the sidewalk clear.\nLan stood in her door and watched the second white line go down. From there, she could see both spaces. She could also see the place in the road where her rice driver used to stop when he had nowhere else to go."
+    },
+    {
+     "text": "The city had asked the shop owners what hours would work best. They talked it over one evening after the shops closed. Lan wanted the spaces to open early. Her rice often came just after seven, when she was still setting out bowls and cutting green onions.\n“If the driver has to wait for me to clear a place,” she said, “we both start the day behind.”\nThe man next door got most of his boxes later in the morning. He asked for the spaces to stay open until noon. A woman from the end of the block said she sometimes had a delivery at one. She asked what she should tell her driver.\n“Tell him to come at eleven if he can,” the man said.\n“If he could come when I asked, I’d tell him to come at seven,” she said. “I’d have him help me open the shop.”\nThey agreed to try seven to noon. Most of their goods came in during those hours. The city workers said they would come back to see how the street worked with the new spaces."
+    },
+    {
+     "text": "One worker went over the chalk lines with white paint. He used a wide brush that left a few thin white marks where he lifted it. The other worker put a small sign on a pole by the middle of the two spaces. The sign gave the hours and said what the spaces were for.\nLan walked out to look at it. She could read every word from the sidewalk. A driver coming down the street would see the narrow side of the sign first. From there, the new white lines were much easier to see than the words.\nA little after eight, Mai came down the block with a full load of boxes. From her seat, she could see the white lines and a space long enough for her van. She slowed down and looked in her mirror. Then she pulled in and shut off the engine.\nLan came out just as Mai opened the back door.\n“Did you see the sign?” Lan asked.\n“Where?” Mai said.\nLan pointed to the pole. Mai turned around and read the sign from the sidewalk."
+    },
+    {
+     "text": "Mai set the first box down just inside Lan’s door. She knew the shop well enough to leave a way through for the woman who carried hot bowls from the back. Lan took the smaller boxes while Mai went back for the heavy ones.\n“What did you put in this one?” Lan asked as she reached for a box near the door of the van.\n“Bowls,” Mai said. “I heard them all the way here.”\n“Did they all make it?”\n“They did if you put that box down the way you picked it up.”\nLan set it down with both hands.\nWhile they worked, a bus went past. Mai could hear it slow near the bus stop. She could keep her hands on the box and walk straight to the shop door.\nWhen they finished, Mai checked the time. She had spent six minutes at the curb. On some mornings, she had spent longer than that looking for a place to stop. She closed the back doors, and Lan stepped inside to open the box of bowls.\nThe next morning, Mai came back at about the same time. A gray car sat in the first space. Its windows were up, and there was nobody inside. In the second space, a driver was taking bags out of a van. Mai went around the block. When she came back, the gray car was still there."
+    },
+    {
+     "text": "She found a place to pull over around the corner and walked back to Lan’s shop. From the door, she could see when one of the spaces opened up. A man who also had goods to bring in walked up beside her. He looked at the gray car, then at Mai.\n“How long have you been waiting?” he asked.\n“Long enough to go around once and come back on foot,” Mai said.\nThe man looked through the car window. There was a bottle of water on the front seat. The back seat was empty.\n“Maybe they’re coming right back,” he said.\n“That’s what I thought the first time I went by,” Mai said.\nAcross the street, one of the city workers opened a small book and wrote down the time.\nThe worker had come back to see how the two spaces were used. Beside each time she wrote down, she added a few words about what she could see. At eight ten, a driver carried two bags into a shop. At eight twelve, he came out for two more. After his van left, the man who had spoken to Mai brought his vehicle into that space."
+    },
+    {
+     "text": "The gray car stayed through all of this. A woman came back for it with a bag of food in each hand. The worker crossed the street and asked what she had seen when she pulled in.\n“I saw the white lines,” the woman said. “I thought they meant I could leave my car here.”\n“Did you see the sign on the pole?”\nThe woman looked up. “I see it now.”\nThe worker wrote that down, too. After the woman drove away, Mai walked around the corner for her van. By the time she came back, she could pull into the first space. The other driver was still carrying goods from the second one.\nI stood with the worker for part of the morning. We could read the sign from where we stood near the shop door. Then we walked up the sidewalk in the direction the drivers came from. When we turned to look back, we could see little more than the side of the sign.\nFrom the shop door, the words had been easy to read. From this end of the street, I could see the white lines first. A driver had to decide what to do well before reaching the pole. By then, a bus or a line of motorbikes might be close behind."
+    },
+    {
+     "text": "The worker watched as one driver pulled up next to the sign and opened his window. He read it, looked at the space, and drove on. Two motorbikes went around him while he was stopped. A little later, another driver got out and asked Lan if he could leave his car there while he ate.\n“What did the sign say to you?” Lan asked him.\n“I saw seven to twelve,” he said. “I thought I had till twelve.”\nThe next day, the workers brought a bigger sign. They put it at the end of the spaces a driver would reach first and turned it to face the street. One worker stayed by the pole while the other walked up the block. She raised a hand and asked him to turn the sign a little more. Then she walked farther up the street and looked again.\nThe new sign had big letters across the top that said LOADING ONLY. Below that, it gave the hours, 7 A.M. TO NOON. The last line said to leave as soon as the goods were in or out. A driver with boxes could see where to pull in. A driver who wanted to sit down for breakfast could look for a place to park farther down the street."
+    },
+    {
+     "text": "Lan went out with a cup of tea for the worker at the pole.\n“Can you read it from up there?” she called to the other worker.\n“I can,” the worker called back.\n“Good,” Lan said. “My voice only goes about that far.”\nToward the end of the morning, a driver came up the street with a stack of boxes beside him. He slowed as he passed the new sign and pulled into the first space. At the same time, a man had the back of his van open in the second space. He was taking out bags of rice, one in each hand.\nThe driver with the boxes opened his door and looked at the sign again. Then he carried two boxes into the shop next to Lan’s. He came back for a third, shut his door, and drove away.\nAt eleven fifty, Mai came by with one last box for Lan. She read the hours through her front window. The rice van was gone by then, and she had a choice of spaces. She took the one nearer Lan’s door.\n“Ten minutes,” Lan said when Mai walked in. “Do you need all ten?”\nMai put the box down on the counter. “I need about as long as it takes you to tell me where this goes.”\n“Right there,” Lan said.\n“Then I’m done.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "chalk",
+     "def": "A soft stick that leaves a mark when you write or draw with it."
+    },
+    {
+     "word": "tape",
+     "def": "Here, a long, thin strip with numbers that shows how long something is."
+    },
+    {
+     "word": "vehicle",
+     "def": "Something like a car, bus, or truck that carries people or things."
+    },
+    {
+     "word": "delivery",
+     "def": "When someone brings things to a person or place."
+    },
+    {
+     "word": "brush",
+     "def": "A tool with many short hairs used here to put paint on something."
+    },
+    {
+     "word": "pole",
+     "def": "A long, thin piece of wood or metal that stands up."
+    },
+    {
+     "word": "loading",
+     "def": "Putting things into a car, truck, or other vehicle."
+    }
+   ],
+   "read_aloud": "From the shop door, the words had been easy to read. From this end of the street, I could see the white lines first. A driver had to decide what to do well before reaching the pole. By then, a bus or a line of motorbikes might be close behind.",
+   "questions": [
+    {
+     "q": "When could drivers use the two new spaces to unload?",
+     "choices": [
+      "All day",
+      "From noon to dark",
+      "From seven to noon",
+      "Before seven"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai bring to Lan’s shop the first morning?",
+     "choices": [
+      "A full load of boxes",
+      "Two cups of tea",
+      "A bag of onions",
+      "A new sign"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why couldn’t Mai pull in when she first came back the next morning?",
+     "choices": [
+      "The paint was wet.",
+      "The street was closed.",
+      "She came after noon.",
+      "A car and a van filled the spaces."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did the woman leave her gray car in one of the spaces?",
+     "choices": [
+      "Lan asked her to.",
+      "She thought the lines showed a place to park.",
+      "She had boxes to carry.",
+      "She was waiting for the bus."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did the workers make the new sign easier to see?",
+     "choices": [
+      "They moved it inside Lan’s shop.",
+      "They put it by the bus stop.",
+      "They made it bigger and turned it toward drivers.",
+      "They took the hours off it."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Two spaces marked",
+    "Seven to noon",
+    "Mai brings boxes",
+    "Gray car stays",
+    "Workers watch the street",
+    "Bigger sign faces drivers"
+   ],
+   "dictation": [
+    "Lan stood in her door and watched the second white line go down.",
+    "She had spent six minutes at the curb.",
+    "The driver with the boxes opened his door and looked at the sign again."
+   ]
+  },
+  {
+   "id": "s5-u73-c4",
+   "n": 4,
+   "title": "The Trouble Moves Down the Block",
+   "pages": [
+    {
+     "text": "At twenty past noon, a man came out of a small repair shop with the key to his motorbike in his hand. The bike was ready. He could see it just inside the door. He could also see a white van right across the front of the shop.\n“Can I get out?” he asked.\n“Let me try,” said the woman who had fixed his bike.\nShe took it by the handlebar and began to walk it out, with both feet on the ground. The front wheel came through the door. Then she stopped. There was room for her to walk past the van, but there was too little room to turn the bike.\nThe man put his key back in his pocket. He had come to get the bike on his lunch break. Now he stood in the open door and looked up and down the street for the driver.\nOne block away were the two new places for drivers to unload. The sign there gave them until noon. Here, outside the repair shop, the afternoon had already begun.\nThe driver came back a few minutes later. He had carried two boxes into a food shop, and he came out holding a piece of paper. When he saw the motorbike in the door, he went straight to the van."
+    },
+    {
+     "text": "“Were you waiting for me?” he asked.\n“Just him,” the woman said, nodding toward her customer. “I get to stay here all day.”\nThe driver smiled. He got in and moved the van. The woman turned the bike out into the street, and the man was on his way before she had time to wipe her hands.\nThe woman told me that on some days a driver came back before anyone needed to get out. On other days, two customers might need their bikes while a driver was still inside a shop. She could never tell how long a stop would last. A driver might set down a box and come right back. Or someone inside might ask the driver to wait while they opened the box and counted what was in it. From her door, those two stops looked the same at first.\nI walked back to the two new spaces. Earlier that morning, I had watched a driver carry a stack of boxes from one of them to a shop. He had opened the back of his van right at the curb. When he was done, another driver pulled into the same space."
+    },
+    {
+     "text": "At noon, the morning hours on the sign had ended. By the time I got back, a car sat in one space and motorbikes stood in the other. No one was taking boxes out of the car. A woman came out of a shop, put a bag on one of the bikes, and rode off. There was still no room for a van.\nFrom there, I walked toward the repair shop again. Just before it, there was a corner where the street met the sidewalk. Past the corner, the shop had a wide door and an open stretch of curb in front. A driver coming down the street could see that open space from far away. The motorbikes waiting inside the shop were much harder to see.\nLan was at her food shop, putting bowls on a shelf. She had helped pick the morning hours. She still liked them. If the rice came early, she could put it away before people started coming in for lunch.\n“But the rice comes from nearby,” she said. “The cooking oil comes from much farther away.”"
+    },
+    {
+     "text": "She showed me where she kept the oil, on a low shelf behind the door. There was room for just one more box. Her supplier brought oil to several shops on the same trip. The driver started close to home and worked his way across the city. On the days he came to Lan’s part of town, her shop was near the end of his route.\n“I asked him if he could come here first,” Lan said. “He asked me what he should tell the shops he goes to first now.”\nShe set the last bowl on the shelf. A driver could change the order of his stops, she said, but that would change the time for every shop along the way. For now, she still got her oil after lunch.\nThe next afternoon, Binh met me near the corner by the repair shop. From across the street, he pointed to the place where the sidewalk came down to meet the road. A parked van stood in front of it. I could see the top of the ramp past the van’s back window. From his wheelchair, Binh could see even less of it."
+    },
+    {
+     "text": "“Follow me for a minute,” he said.\nWe crossed when the street was clear. Binh went past the back of the van and stopped. The edge of the sidewalk was too high there for his front wheels. At the other end of the van, the first part of the ramp was behind a tire. He could go around the van, but he still could not reach the ramp.\n“Where do you go from here?” I asked.\n“Down to the next corner.”\nHe turned and went back the way we had come. At the next corner he went up onto the sidewalk, turned again, and came back toward the repair shop. We ended up a few steps from where we had started.\nAt about two, the driver of the van came back with an empty crate. He put it in the back, shut the doors, and pulled away. Binh and I were still by the shop. He showed me how he would have come up if the corner had been open. He went down the ramp, turned in the street, and came straight back up."
+    },
+    {
+     "text": "A few minutes later, another driver slowed near the shop. The woman who worked there was rolling a bike out. The driver saw her, kept going, and stopped farther down. There was enough room there for her customer to leave and for Binh to use the ramp. But when the driver opened the back doors, he had a longer walk to the shop that needed his boxes.\nOn his second trip, he stopped to let two people pass on the sidewalk. Then he picked up the box he had set down and went on. By the time he came back for the last one, the woman at the repair shop had brought another bike out through the door.\nA few evenings later, people from both blocks met outside Lan’s shop. She brought out some low seats. A city worker came with a large piece of paper. He drew the two blocks and asked people to show him where they had seen drivers stop.\nLan put her finger by the two morning spaces. The woman from the repair shop pointed farther down the paper. Binh asked for the pen and drew a short line at the corner."
+    },
+    {
+     "text": "“That’s where I go up,” he said. Then he drew a box over the line. “And that’s where the van was.”\nThe city worker had left part of the corner blank on his drawing. He bent down and wrote in the word ramp. Then he asked Binh how much space he needed to get to it. Binh moved his finger from the street toward the line to show where he had to turn.\nA woman who lived upstairs asked about the hours. Her son sometimes picked her up after work. If there was a new place to unload, she wanted to know what time it would be open to other drivers.\nThe woman from the repair shop looked at the drawing. Near her door, the city worker had put a small mark where the white van had stood. Farther down was the place where the second driver had stopped and walked back with his boxes.\n“Could we try one space in the afternoon and see what happens?” she asked.\n“Somewhere about here?” the worker asked. He pointed partway between the two marks."
+    },
+    {
+     "text": "She leaned over to look. “Can we go stand there?”\nThey took the paper with them. At the spot he had pointed to, she opened her arms to show how far she sometimes had to go into the street to turn a big motorbike. They moved a little farther down. Here, she could see a driver carrying boxes back to the shops without having to walk around a bike in her doorway.\nLan said she could ask her afternoon drivers when they usually came. The city worker wrote that down. He also wrote down the question about when other drivers could use the space. He wanted to hear from the shop beside it before they picked the hours for a trial.\nBefore the meeting broke up, Binh asked everyone to walk back to the corner with him. A motorbike was parked near the top of the ramp. There was room for him to get by, but he had to turn as soon as he reached the sidewalk. The city worker watched his front wheels and went back to the drawing. He made the mark at the corner longer."
+    },
+    {
+     "text": "Lan stood beside the woman from the repair shop. There were only a few shop doors between them and the place they had just looked at for afternoon stops. Lan said she could walk that far to help with the oil if the boxes were heavy.\nAs people started home, a customer came for a bike. The woman went inside to get the key. A car slowed at the curb, and for a moment she stood in the door with one hand on the bike. Then the car moved on. She walked the bike out and held it steady while the customer got on. Down at the corner, Binh was already on the sidewalk, on his way home."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "repair",
+     "def": "to fix something that is broken or does not work"
+    },
+    {
+     "word": "handlebar",
+     "def": "the bar you hold to turn a bike"
+    },
+    {
+     "word": "supplier",
+     "def": "a person or group that brings shops the things they need"
+    },
+    {
+     "word": "route",
+     "def": "the way someone goes to get from one place to another"
+    },
+    {
+     "word": "crate",
+     "def": "a strong box used to carry things"
+    },
+    {
+     "word": "trial",
+     "def": "a short time when you try something to see how well it works"
+    }
+   ],
+   "read_aloud": "A few minutes later, another driver slowed near the shop. The woman who worked there was rolling a bike out. The driver saw her, kept going, and stopped farther down. There was enough room there for her customer to leave and for Binh to use the ramp.",
+   "questions": [
+    {
+     "q": "Why did the man have to wait for his motorbike?",
+     "choices": [
+      "The shop had lost his key.",
+      "A van left too little room.",
+      "His bike still needed work.",
+      "The shop was closed."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Lan’s cooking oil usually come after lunch?",
+     "choices": [
+      "Lan ordered it at noon.",
+      "The driver stopped to eat.",
+      "Her morning shelf was full.",
+      "Her shop was near the end of the trip."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Binh reach the sidewalk when the van covered the ramp?",
+     "choices": [
+      "He used the next corner.",
+      "He went through the shop.",
+      "He asked someone to lift him.",
+      "He went up behind the van."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the city worker add to the drawing after Binh showed him the corner at the meeting?",
+     "choices": [
+      "A food shop",
+      "A bus stop",
+      "The word ramp",
+      "The morning hours"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the woman from the repair shop ask the group to try?",
+     "choices": [
+      "Closing the street at noon",
+      "One afternoon space",
+      "Moving the repair shop",
+      "Two more morning spaces"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Van at the door",
+    "Morning hours end",
+    "Lan’s oil comes late",
+    "Binh’s way is blocked",
+    "Two blocks on paper",
+    "One afternoon space"
+   ],
+   "dictation": [
+    "The man put his key back in his pocket.",
+    "The driver started close to home and worked his way across the city.",
+    "The city worker had left part of the corner blank on his drawing."
+   ]
+  },
+  {
+   "id": "s5-u73-c5",
+   "n": 5,
+   "title": "Back on the Same Street",
+   "pages": [
+    {
+     "text": "At nine in the morning, a driver came around the corner, slowed down, and pulled into a space by the curb. He got out with a white box in his arms. A bus came up behind him and went by without slowing down. By the time the driver came out of the shop, another driver was waiting for the space.\nFrom across the street, I put a mark in my notebook. I had stood in the same place a month earlier, at the same hour. That morning, a driver with a box had stopped right in front of the shop. There was nowhere for the bus to go. Its driver had to wait while the man carried his box inside.\nThis time I was back to see what had changed. The city had opened one space near the repair shop for drivers who came in the afternoon. It had also asked people to keep the corner clear all day. The white box had gone in just fine. I wanted to see what would happen when three people came with boxes at the same time."
+    },
+    {
+     "text": "I watched for half an hour in the morning and another half hour in the afternoon. I picked the same times I had watched a month before. From my side of the street, I could see the two morning spaces, the corner, and the front of the repair shop on the next block.\nI wrote down a mark each time a driver stopped in traffic to take something into a shop or pick something up. A driver who waited at a red light didn't get a mark. A driver who left a van in the lane and went into a shop did. I also set my phone to ring four times in each half hour. Every time it rang, I looked at the corner to see if the way to the sidewalk was clear.\nThe first time I had watched, I wrote down six stops in traffic. On this visit I counted two. The path to the sidewalk had been clear five times out of eight on my first visit. This time I could see all the way up the ramp every time I looked."
+    },
+    {
+     "text": "Just after two, Lan came out of her food shop to look down the street. She was waiting for Mai, who had called to say she was running late. In the past Lan might have gone back inside to get someone to help. Two people could take the boxes out of the van faster, and then Mai could get out of the lane sooner.\nA month ago, the shop owners had asked for more time to take things in. The people at the repair shop had asked for more room to get motorbikes out. Now a sign gave drivers a place to stop near the repair shop between two and four. The space was a few steps past the door. Anyone coming out with a motorbike could keep going straight before turning into the street.\nA man from the repair shop came out with a motorbike. He stopped to let a woman walk past, then rolled it down to the street.\n“That's where the last van was,” he said, looking at the new space. “I used to have to ask the driver to move before I could bring this out.”"
+    },
+    {
+     "text": "Mai arrived a few minutes later. She went past Lan's door and pulled into the afternoon space. Lan, who had come out to meet her, took a few steps after the van. When Mai got out, Lan was already beside her.\n“Which end do you want me to take?” Lan asked.\n“Neither,” Mai said. “I can do these one at a time.”\nLan walked back with her anyway. At the door Mai put down the first box, then went back for two more. The man at the repair shop had brought out a second motorbike by the time she was done. There was room for him to roll it out even with Mai's van right there.\nMai took a drink of water before she got back in. Her next stop was across town. A shop there needed cooking oil before it started making dinner.\n“I thought you'd be in a hurry,” Lan said.\n“I am,” Mai said. She put the top back on her bottle. “But I've got time to put the water away.”\nShe set the bottle beside her seat and drove off."
+    },
+    {
+     "text": "Binh came to the corner later that afternoon. At the end of the block he turned his wheelchair toward the sidewalk. He went up the ramp and kept going for a few feet. Then he stopped beside me to see what I was writing.\n“Did you see me come up?” he asked.\nI said I had.\n“Good,” he said. “I was looking at the shop window. They put the price of eggs up again.”\nThe last time we had talked here, he had been watching a van. It stood across the bottom of the ramp with its lights on and nobody inside. He had waited a little, then gone back to cross at the other end of the block. To get to the egg shop, he had to go past it first and come back from the other side.\nThis time he asked if I needed anything else. When I said no, he went to buy his eggs. A driver started to slow down at the corner, saw the sign, and went on. I could still see the whole ramp from where I stood."
+    },
+    {
+     "text": "The next morning I went back again. Rain had been falling since before the shops opened. Water ran along the curb, and there was a puddle beside one of the two morning spaces. A driver got out there and put one foot right in it. He looked down at his shoe and laughed. The woman waiting at the shop door held it open a little wider for him.\nThe other space was open for about a minute. Then a driver pulled in with bags for the shop two doors down. He carried one bag in each hand and came back for more. By the time he went inside again, another van had come around the corner. It slowed beside the two spaces and stopped in traffic.\nHuy was driving the bus behind it. He stopped with enough room for the van to pull away. A man on the bus leaned over to look out the window. From where he was sitting, he could see the driver of the van get out and run to a shop with a box held over his head."
+    },
+    {
+     "text": "The van driver came out without his box. He was holding a piece of paper under his shirt to keep it dry. As he got back into his seat, the driver in the first space shut his door. For a moment it looked as if the two vans would move at the same time. Huy kept the bus still until he could see where both drivers were going.\nWhen I spoke to Huy later, he remembered the man on the bus leaning toward the window. “He wanted to know how long we'd be there,” Huy said. “I told him, ‘Watch the van. I'll know when you do.’”\nThe stop in the rain came after the two half hours I'd counted the day before. I wrote it on a fresh page in my notebook. Two drivers had been able to get their things into the shops from the curb. The third had come while both spaces were full. All three had come during the hours on the sign. From the bus, Huy could see the whole thing happen in front of him."
+    },
+    {
+     "text": "Lan had seen the bus wait from her doorway. She had also seen the man step into the puddle. When I went over, she was pushing water away from the door with a broom.\n“On a dry day I'd put the boxes here for a minute,” she said, pointing to the ground next to her feet. “Today they have to come right inside.”\nShe moved a chair and made space beside the wall. There was just room for the boxes she was waiting for without making anyone step around them on the way to a table. Then she went back to the door and looked out.\n“Is Mai coming this morning?” I asked.\n“She said she was close. She asked me to look for a space.”\nLan could see the first driver sitting in his seat, ready to go. She could also see the van that had stopped in traffic. It was still next to him. She took out her phone, looked at it for a second, and put it down again.\n“I'll tell her when she gets here,” she said."
+    },
+    {
+     "text": "Mai came around the corner with her wipers going. The two morning spaces were still full. In front of her, the van that had stopped in traffic began to move. Mai waited and let it pass. Then the driver by the puddle pulled out, and Mai turned into the space he had left.\nShe sat for a second and watched the rain hit the glass. Lan was at the door, holding it open. Mai reached behind her for a box and got out. Just as she put her foot down, she saw the puddle and took a long step over it. A bus went by as she reached the sidewalk.\nLan pointed to the place she had made by the wall. Mai set the box there and stood up. A little water ran down the back of her neck. She wiped it away with her hand.\n“Did you get my message?” Lan asked.\n“My phone's in my bag,” Mai said.\n“I was going to tell you there was a space.”\nMai looked out the door at her van. “I saw it open,” she said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "notebook",
+     "def": "A small book with pages you write on."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "broom",
+     "def": "A long stick with many short, stiff parts at one end, used to clean the floor."
+    },
+    {
+     "word": "wipers",
+     "def": "Long, thin parts that move across a car's front window to push away rain."
+    },
+    {
+     "word": "doorway",
+     "def": "The open space you walk through when you go in or out of a room or building."
+    }
+   ],
+   "read_aloud": "Mai came around the corner with her wipers going. The two morning spaces were still full. In front of her, the van that had stopped in traffic began to move. Mai waited and let it pass. Then the driver by the puddle pulled out, and Mai turned into the space he had left.",
+   "questions": [
+    {
+     "q": "Why did the reporter watch at the same times as before?",
+     "choices": [
+      "To meet Huy after work",
+      "To see what had changed",
+      "To wait for the rain",
+      "To help Lan carry boxes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many stops in traffic did the reporter count during the two half hours on the return visit?",
+     "choices": [
+      "Six",
+      "Five",
+      "Eight",
+      "Two"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Mai stop for her afternoon delivery?",
+     "choices": [
+      "In the space near the repair shop",
+      "Across the ramp",
+      "In front of Huy's bus",
+      "At the next red light"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What could Binh do when he reached the corner?",
+     "choices": [
+      "Move a van",
+      "Open the repair shop",
+      "Go straight up the ramp",
+      "Ask Huy to wait"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did a van stop in traffic on the rainy morning?",
+     "choices": [
+      "A red light came on",
+      "Both morning spaces were full",
+      "Huy waved it over",
+      "The driver missed Lan's call"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Same hours a month later",
+    "Fewer stops in traffic",
+    "Mai's late delivery",
+    "Binh uses the ramp",
+    "Both morning spaces fill",
+    "Mai carries a box"
+   ],
+   "dictation": [
+    "The other space was open for about a minute.",
+    "A bus went by as she reached the sidewalk.",
+    "Lan pointed to the place she had made by the wall."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "unit": 5,
+ "title": "A Line Across the River",
+ "kind": "Animal adventure",
+ "names": [
+  "Nell",
+  "Pip",
+  "Ada"
+ ],
+ "keys": [
+  "Nell's first chance",
+  "Rabbits on the island",
+  "River rises fast",
+  "Ferry tied up",
+  "Basket on a ring",
+  "Ada carries string",
+  "Pip pulls food across",
+  "Bean cakes shared"
+ ],
+ "journal": [
+  "Why does Nell want to steer the ferry by herself?",
+  "Write about a time heavy rain changed your route while you were driving for work.",
+  "What goes wrong in Nell's first test, and how does she fix it?",
+  "Write about a time someone helped you make a difficult pickup or delivery in your city."
+ ],
+ "opinion": [
+  "Do you think Nell should get a chance to steer the ferry by herself? Why?",
+  "Do you think Ada was right to ask Nell to watch the tree? Why?",
+  "Do you think testing the basket between fence posts was a good idea? Why?",
+  "Do you think Pip was brave to help from the island? Why?"
+ ],
+ "summary_prompt": "Retell the whole story in your own words, from the last ferry ride to the meal at the dock.",
+ "model_summary": "Nell, a young otter, wants to steer the ferry. Then the river rises, and her friend Pip and his family get stuck on the island without food. The water is too rough for the ferry, so Nell makes a basket that can slide along a rope. Ada the heron flies across with thin string, and Pip's family uses it to pull the heavy rope over. Pip pulls the food basket to the island. The next morning, the water is calmer. Nell brings the family home, and they all share bean cakes at the dock.",
+ "chapters": [
+  {
+   "id": "s5-u5-c1",
+   "n": 1,
+   "title": "One More Trip",
+   "pages": [
+    {
+     "text": "Nell sat at the back of the little ferry with both paws on the oar. She could see her house from here. It was the one with a blue door and a step that went right down to the river. When she was small, she used to sit on that step and wait for Ada to go by. Now she got to help Ada take people across.\n“See that white post?” Ada said. “Bring us in beside it.”\nThe old heron folded her wings. Nell waited for her to say more, but Ada just stood there, so Nell pulled on the oar. The boat turned a little too far. Nell pushed the other way, and this time the boat went right where she wanted it to go.\n“Did you see that?” Nell asked as the boat came up to the dock.\n“I did,” said Ada. “You looked at the post instead of looking at me. That helped.”\n“Could I steer by myself tomorrow?”\n“Ask me in the morning,” said Ada. “I want to see what the river looks like first.”"
+    },
+    {
+     "text": "Nell had just tied the boat when she heard feet on the boards. Pip came running down the dock with his lunch bag under one arm. The young rabbit stopped so fast that his bag flew out of his paws. Nell caught it just above the water.\n“Good catch,” Pip said. “There's still half a piece of bread in there.”\nNell handed it back. “Is that why you ran all the way here?”\n“I thought I'd miss the last boat. My family's still picking beans on the island. I said I'd help them finish.”\nAda looked across the river. “If you get in now, we can take you.”\nPip jumped into the boat and sat down beside Nell. He opened his bag, tore the bread in two, and gave her the bigger piece. Pip always did that. If Nell tried to give him the bigger piece, he ate his own so fast she couldn't trade.\n“Will you come back for us when we're done?” he asked. “Everyone's coming to our house for supper.”\n“Of course,” said Nell. “I know where you live.”"
+    },
+    {
+     "text": "“I should hope so,” said Pip. “You live next door.”\nAda took the oar for the trip to the island. Nell sat in front with Pip and looked for his family. She found them in the bean field, going up and down the long green rows. Pip's little sister saw the boat and held up a bean that was almost as long as her ear.\n“Save that one for me!” Pip called.\nAda brought the boat up beside the island dock. As soon as Nell put one foot on the boards, Pip's sister ran over and gave her the long bean.\n“Pip gets plenty at home,” she said.\nPip laughed. “Come on. I'll race you back to the field.”\nHe had already started to run when he turned around. “How will you know when we're ready?”\n“Wave your bag,” said Nell. “I'll keep an eye out.”\nPip waved it once to show her, then ran after his sister.\nOn the way back, Ada let Nell take the oar again. Nell was thinking about how good it would feel to sit there alone tomorrow. She could almost hear Pip calling to her from the dock, asking if she had room for one more."
+    },
+    {
+     "text": "A small branch went past the boat. Then another came by, this one with wet leaves still on it. Nell looked up the river. The sky above the far hills was dark, though there was still sun on the water near the boat.\n“Give me the oar, Nell,” said Ada.\nNell moved over. Ada took them straight to the dock. By the time Nell stepped out, branches were rushing past so fast that she could hardly follow one with her eyes. One hit the end of the dock with a sound like a door being kicked shut.\n“Where did all those come from?” Nell asked.\n“It's been raining upstream,” Ada said. “All that water is coming down here now.”\nShe tied the ferry to its post and pulled the rope tight. Then she took a second rope and tied the other end of the boat to another post. Nell had only seen her do that at night, when all the trips were over.\n“What about Pip?” Nell asked.\nAda gave the second rope one more pull. “We're staying here until the river slows down.”"
+    },
+    {
+     "text": "Nell walked to the end of the dock. She could see Pip and his family coming down from the field. They had three baskets between them, and they had to stop twice to set them down. Pip's sister held one end of a basket with both paws. Even from here, Nell could see how hard she was trying to keep it from touching the ground.\n“They're ready,” Nell said.\nAda came to stand beside her. “I see them.”\nPip set his basket down and looked across. He took his lunch bag out from under his arm and held it high, just as Nell had told him to do. The wind blew it flat against his paw. There was nothing left inside it.\nNell lifted her hand. She had meant to wave back, but she let it fall again. A branch caught for a moment on the corner of the dock. The water pulled it free and sent it spinning away.\nAcross the river, Pip put his free paw beside his mouth.\n“You said you'd come back!”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "ferry",
+     "def": "A boat that takes people or things across water."
+    },
+    {
+     "word": "oar",
+     "def": "A long piece of wood with a wide, flat end used to move a boat."
+    },
+    {
+     "word": "heron",
+     "def": "A tall bird with long legs that often stands in water to catch fish."
+    },
+    {
+     "word": "dock",
+     "def": "A place by the water where people get on and off boats."
+    },
+    {
+     "word": "upstream",
+     "def": "Farther up a river, in the direction the water comes from."
+    }
+   ],
+   "read_aloud": "A small branch went past the boat. Then another came by, this one with wet leaves still on it. Nell looked up the river. The sky above the far hills was dark, though there was still sun on the water near the boat.",
+   "questions": [
+    {
+     "q": "What does Nell hope to do tomorrow?",
+     "choices": [
+      "Pick beans",
+      "Paint a door",
+      "Steer by herself",
+      "Visit Pip's house"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Pip go to the island?",
+     "choices": [
+      "To help pick beans",
+      "To find his lunch bag",
+      "To get a rope",
+      "To learn to steer"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Pip's sister give Nell?",
+     "choices": [
+      "A piece of bread",
+      "A wet leaf",
+      "A lunch bag",
+      "A long bean"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What makes Ada tie up the ferry?",
+     "choices": [
+      "Pip misses the boat",
+      "Branches rush past",
+      "The oar breaks",
+      "The sun goes down"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Pip hold up his lunch bag?",
+     "choices": [
+      "To keep it dry",
+      "To give Nell bread",
+      "To show he's ready",
+      "To catch the wind"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Nell wants to steer",
+    "Pip takes the last ride",
+    "Pip will wave his bag",
+    "Branches rush past",
+    "Ada ties the ferry",
+    "Pip calls to Nell"
+   ],
+   "dictation": [
+    "Nell sat at the back of the little ferry with both paws on the oar.",
+    "Ada took the oar for the trip to the island.",
+    "A branch caught for a moment on the corner of the dock."
+   ]
+  },
+  {
+   "id": "s5-u5-c2",
+   "n": 2,
+   "title": "The Empty Basket",
+   "pages": [
+    {
+     "text": "Pip's empty lunch bag was the last thing Nell saw before he stepped back from the edge of the island dock. His family was coming down the path behind him. They had spent the afternoon picking beans. By now, they must all be ready for supper.\nNell ran to the little house by the ferry dock. She took a basket from under the table and put in a round loaf of bread. Then she added six red apples. She counted them again. Pip had two little sisters, and one of them always wanted to hold her own apple, even if it took her all day to eat it.\nNell carried the basket down to the ferry and set it on the floor of the boat. She pushed it under the bench with one foot. The basket fit just right under the low wooden bench.\nAda stood at the end of the dock with one foot on the rope that held the ferry.\n\"I'll take it over,\" Nell said. \"I know how to get there.\"\n\"Come here a minute,\" said Ada. \"Bring both feet back onto the dock.\""
+    },
+    {
+     "text": "Nell stepped out of the ferry. She thought Ada might tell her to wait for a space between the branches. Nell had been watching for one. There would be a few feet of brown water, then a dark stick would come up where she could have sworn there was nothing.\nAda pointed past the bend in the river. A whole tree came around it, turning slowly in the current. At first Nell saw only the top, with its wet green leaves. Then the roots came around, higher out of the water than Nell's head.\n\"Watch where that goes,\" Ada said.\nThe tree swung out toward the middle of the river. For a moment it looked as if it would go right past the island. Then its top turned away, and the roots went straight for the dock.\nPip jumped back. There was a crack that Nell heard all the way across the river. One end of a board flew up. The other end hung down and slapped the water. The tree went on down the river as if it had hardly touched a thing."
+    },
+    {
+     "text": "Nell waited for Pip to come back into sight. When he did, he was farther up the bank, with one little sister on each side of him. He waved with both hands. Nell waved back until he stopped.\nThen she climbed into the ferry, took the basket out from under the bench, and set it down beside Ada.\n\"I was going to tie up right where that board was,\" she said.\nAda looked across at the broken dock. \"I know.\"\nNell sat down. The wind blew cold through the wet fur on her legs. She pulled her feet close to her and looked at the bread through the top of the basket.\n\"He thinks I forgot him,\" she said.\n\"He saw you wave.\"\n\"I waved when I left him there, too.\" Nell picked up an apple. It was the biggest one. She'd put it on top for Pip. \"I told him I'd be back before he got hungry.\"\nAda bent down until her head was close to Nell's. \"I could fly some food over,\" she said. \"A little at a time.\""
+    },
+    {
+     "text": "\"Start with this one,\" said Nell, holding up the apple. Then she looked at Ada's thin legs and put it back. \"Wait. Take a small one.\"\nShe found the smallest apple at the bottom. Ada took it by its stem. She opened her wide wings and rose from the dock. The apple swung under her head as she turned toward the island.\nNell stood up to watch. Ada had only gone as far as the end of the ferry when a gust caught one wing and turned her sideways. She beat her wings hard. For a second she hung over the same spot, with the apple shaking below her. Then she turned back. She was low enough for the tips of her feet to touch the water.\nAda landed on the wet boards and set the apple between her feet. It rolled toward the edge, and Nell stopped it with her hand.\n\"That was the small one,\" Nell said.\n\"I could feel it pulling every time I turned my head,\" said Ada. She folded one wing, then the other. \"Let me get my breath.\""
+    },
+    {
+     "text": "Nell carried the basket up to the little house. She put the bread and five apples on the table. Then she dried the small apple on the end of her shirt and set it with the others. A drop of river water ran off the empty basket and fell on her foot.\nFrom the door she could see Pip and his sisters under a tree. One sister kept looking down at the path to the dock. Pip said something to her, and she sat down beside him. Nell wished she could hear what he said.\nAda came up from the dock and stood in the doorway. A feather on her head stuck straight up in the wind.\n\"Will it stop soon?\" Nell asked.\n\"I hope so,\" said Ada. She leaned against the side of the house and closed her eyes for a moment.\nNell could have gone inside and shut the door. Instead, she pulled the bench over where Ada could sit out of the wind. Then she sat on the step with the empty basket beside her, where Pip could still see her."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "basket",
+     "def": "A thing you can carry food or other things in, often with a handle."
+    },
+    {
+     "word": "loaf",
+     "def": "One whole piece of bread before it is cut."
+    },
+    {
+     "word": "current",
+     "def": "The way water moves from one place to another."
+    },
+    {
+     "word": "bank",
+     "def": "The land right beside a river."
+    },
+    {
+     "word": "stem",
+     "def": "The little part that joins an apple to the tree."
+    },
+    {
+     "word": "gust",
+     "def": "A sudden, strong blow of wind."
+    }
+   ],
+   "read_aloud": "Pip jumped back. There was a crack that Nell heard all the way across the river. One end of a board flew up. The other end hung down and slapped the water. The tree went on down the river as if it had hardly touched a thing.",
+   "questions": [
+    {
+     "q": "What does Nell pack for Pip's family?",
+     "choices": [
+      "Beans and bread",
+      "Bread and apples",
+      "Apples and eggs",
+      "Bread and cheese"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What breaks a board on the island dock?",
+     "choices": [
+      "The ferry",
+      "Pip's foot",
+      "A falling apple",
+      "A tree in the river"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Nell do after she sees the board break?",
+     "choices": [
+      "She takes the basket out of the ferry.",
+      "She unties the ferry.",
+      "She calls Pip to the dock.",
+      "She eats an apple."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Ada turn back with the apple?",
+     "choices": [
+      "Pip goes home.",
+      "The apple falls.",
+      "The wind turns her sideways.",
+      "Nell calls her back."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Nell wait at the end?",
+     "choices": [
+      "Under the island tree",
+      "On the step by the house",
+      "On the ferry bench",
+      "At the end of the dock"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Bread and apples",
+    "Tree in the river",
+    "Island dock board breaks",
+    "Basket leaves the ferry",
+    "Wind turns Ada back",
+    "Nell waits in sight"
+   ],
+   "dictation": [
+    "The basket fit just right under the low wooden bench.",
+    "There was a crack that Nell heard all the way across the river.",
+    "Ada landed on the wet boards and set the apple between her feet."
+   ]
+  },
+  {
+   "id": "s5-u5-c3",
+   "n": 3,
+   "title": "A Bit of String",
+   "pages": [
+    {
+     "text": "Nell set the basket down by the well. From there she could see the island through a gap in the trees. Pip stood at the water's edge with his empty lunch bag under one arm. The wind kept lifting the bag, and he kept pushing it back down.\nAda came up the path with the apple still in her mouth. She put it back in the basket.\n“Did you get as far as the island?” Nell asked.\n“I got as far as the end of the dock,” said Ada. “Then I came back while I still had the apple.”\nNell picked it up. There were two little marks in its skin where Ada had held it.\n“He can have that one,” she said. “He likes the little ones best.”\n“Let's give the wind a little time,” said Ada. She sat down with her back to the well. “Could you get me a drink while we wait?”\nNell let the bucket down. It hit the water with a sound like a big fish jumping.\nNell began to pull. The wet rope felt cold between her paws. She pulled a little more, and the bucket came up into the light. Water ran down its sides. Nell stopped with the bucket still hanging just above the edge of the well."
+    },
+    {
+     "text": "“Ada,” she said, “look at my paws.”\nAda opened one eye. “I see them.”\n“They're up here, and the bucket was all the way down there. I didn't have to go down to get it.”\n“I like a well that works that way.”\n“Could I do it sideways?” Nell asked. “Could I stand here and pull something from over there?”\nAda opened her other eye. “What are you thinking of pulling?”\n“The basket. Only Pip would do the pulling.”\nNell poured Ada a cup of water. Then she took the bread out of the basket and set it on the bench. She left three apples inside. If the basket fell, she could pick up apples. Bread with dirt in it was harder to fix.\nAda took her cup over to the fence. “How wide do you want your river to be?”\nNell chose two fence posts with bare ground between them. Ada tied a short rope from one post to the other. Nell hung the basket by its handle, right on the rope. Then she tied one end of a second rope to the handle and carried the other end to Ada."
+    },
+    {
+     "text": "“You can be Pip,” said Nell.\n“Do I get to eat the apples?”\n“If you can get them over the river.”\nAda took a step back and pulled. The basket moved a little. Then the handle caught on the rope. Ada pulled again, and the basket tipped so suddenly that an apple flew right past her foot. The other two hit the ground and rolled away.\n“Good thing you took out the bread,” Ada said.\nNell went after the smallest apple. It had rolled under the bench. She lay on her belly and reached for it. Her paw hit something hard.\n“Is this yours?” She held up a wooden ring. It was as wide as her paw, with a hole big enough to put her foot through.\n“I wondered where that went,” said Ada.\nNell turned the ring in her paws. The inside felt smooth. She slipped it over the end of the rope while Ada held it loose, then Ada tied the rope back to the post. Nell gave the ring a push. It slid halfway to the other post before it stopped."
+    },
+    {
+     "text": "“Try hanging the basket from that,” said Ada.\nNell tied the handle to the bottom of the ring. She tied the pulling rope to the ring too. This time, when Ada pulled, the ring moved first. The basket swung a little underneath it, but it stayed straight. At the far post, Ada reached in and took out an apple.\n“Do I get to eat it now?”\nNell laughed. “You still owe that one to Pip.”\nShe looked past Ada at the river. It was a much longer way than the space between two fence posts. The rope they had tried would hardly reach past the end of the dock. But there was a long rope in the ferry, under the front seat. Nell set off down the path to get it.\nThe long rope lay in a coil under the seat. Nell lifted one end. The rest of it hardly moved.\n“Can you fly with this end?” she asked when Ada came down the steps.\nAda took it and lifted her wings. For a moment Nell thought she might get into the air. Then Ada set the rope down."
+    },
+    {
+     "text": "“It gets heavier as I go,” she said. “I'd have to lift more of it with every step away from the boat.”\nNell sat on the front seat. Across the water, Pip had put his lunch bag over his head. Whenever it blew up enough for him to see, he looked toward them.\nNell opened the toolbox. Under a little hammer lay a ball of thin string. She picked it up. She could hardly feel its weight.\n“What if you took just this end?” she asked. “I'd keep the ball here and let the string come off as you fly.”\nAda looked down at the string. “And when I get there?”\n“I tie it to the big rope. Pip pulls.”\nThe wind lifted the loose end of the string. Nell caught it and held it tight. She could wait a little longer now."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "well",
+     "def": "A deep hole in the ground that people get water from."
+    },
+    {
+     "word": "bucket",
+     "def": "An open round thing with a handle, used to carry water."
+    },
+    {
+     "word": "sideways",
+     "def": "From one side toward the other side."
+    },
+    {
+     "word": "fence",
+     "def": "A line of wood or wire that goes around a place or divides two places."
+    },
+    {
+     "word": "posts",
+     "def": "Long pieces of wood or metal that stand up from the ground."
+    },
+    {
+     "word": "coil",
+     "def": "A shape made by winding something like rope into circles."
+    },
+    {
+     "word": "toolbox",
+     "def": "A box that holds things used to make or fix other things."
+    }
+   ],
+   "read_aloud": "Nell tied the handle to the bottom of the ring. She tied the pulling rope to the ring too. This time, when Ada pulled, the ring moved first. The basket swung a little underneath it, but it stayed straight. At the far post, Ada reached in and took out an apple.",
+   "questions": [
+    {
+     "q": "What gives Nell the idea to pull the basket sideways?",
+     "choices": [
+      "Pip lifts his bag.",
+      "She pulls up a bucket.",
+      "Ada opens the toolbox.",
+      "An apple rolls away."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Nell take the bread out before the test?",
+     "choices": [
+      "Ada wants to eat it.",
+      "It makes the rope too heavy.",
+      "Pip only wants apples.",
+      "Dirt is harder to get out of bread."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happens the first time Ada pulls the basket?",
+     "choices": [
+      "The apples fall out.",
+      "The rope breaks.",
+      "A post falls over.",
+      "The basket reaches Ada."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What helps the basket slide along the rope?",
+     "choices": [
+      "A cup",
+      "A lunch bag",
+      "A wooden ring",
+      "A hammer"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nell want Ada to carry to the island?",
+     "choices": [
+      "The long rope",
+      "The end of the string",
+      "The basket of food",
+      "The whole ball of string"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Waiting for less wind",
+    "Bucket from the well",
+    "Test between fence posts",
+    "Apples fall out",
+    "Ring holds basket straight",
+    "Thin string for Ada"
+   ],
+   "dictation": [
+    "Then she took the bread out of the basket and set it on the bench.",
+    "The basket swung a little underneath it, but it stayed straight.",
+    "For a moment Nell thought she might get into the air."
+   ]
+  },
+  {
+   "id": "s5-u5-c4",
+   "n": 4,
+   "title": "Pull When I Wave",
+   "pages": [
+    {
+     "text": "Nell held a bit of grass up between two fingers. All afternoon, the wind had pulled it flat against her hand. Now the grass stood up. She waited, but it only moved a little at the top.\n“Ada,” she said. “Look.”\nThe old heron opened one wing, then the other. “I think I can get across now. Give me the end.”\nNell found the loose end of the string and laid it across Ada’s open bill. “You don’t have to pull,” she said. “I’ll let it roll off the ball.”\nAda closed her bill and took three long steps down the dock. On the last step, she spread her wings and rose into the air. The string ran out over Nell’s palm. It left a thin white line in the dust on her hand.\nHalfway across, Ada dropped so low that Nell could see the tips of her wings in the water below her. Then Ada rose again. On the island, Pip ran out from under the trees. He jumped up and down until his ears fell over his eyes."
+    },
+    {
+     "text": "Ada landed in the grass near Pip. He took the string from her and held it up for Nell to see. She could just make out his little white paw.\n“Hold on to it!” Nell called.\nShe set the ball between her feet and found the heavy rope by the ferry. It was still wet from the rain. It took both hands to lift one end.\nNell cut the string close to the ball and tied it to the rope. She gave the knot a tug. It held. Then she raised both arms and waved.\nPip pulled. The rope slipped into the river and went straight down. For a moment Nell could see nothing but string.\n“Keep going!” she called.\nPip’s mother came down from the trees and took hold behind him. His brother took hold behind her. All three walked back together. The rope came up out of the water, dark and shining. Pip’s brother sat down hard when it came over the edge of the bank. Pip turned to help him up, and their mother put her foot on the rope to hold it."
+    },
+    {
+     "text": "Nell tied her end of the rope to the tree beside the dock. On the island, Pip and his family carried their end to a tree close to the water. Their tree was a little higher than Nell’s. When they pulled the rope taut, there was room for a branch to float under it without touching it.\nAda flew back with the end of the string again. This time Pip held the other end, and his brother let the string run out from a pile on the grass.\n“Pip wants to know what’s for supper,” Ada said when she landed.\n“Tell him it’s a surprise,” Nell said.\n“He saw the apples from here.”\n“Then tell him to leave one for his brother.”\nAda took hold of the heavy rope while Nell worked it free from the tree. Nell slipped the wooden ring over the end. The basket was already tied to the ring by its handle. Ada held the rope up while Nell pulled it tight and tied it to the tree again. The basket hung just above the dock. One apple rolled against the bread and stopped."
+    },
+    {
+     "text": "Nell tied the thin string to the basket handle. She lifted the basket just enough to clear the edge of the dock and gave it a little push. The wooden ring slid along the rope. Across the river, Pip began to pull.\nFor the first few feet, the basket moved as well as it had between the fence posts. Then Pip gave the string a hard pull. The basket began to sway. The wooden ring turned a little, caught on the rope, and stopped halfway across.\nPip leaned back. Even from the dock, Nell could see how hard he was pulling. The basket tipped toward the water. A corner of the bread stuck out over the side.\n“Easy, Pip!” Nell called. “Let the string go loose for a second.”\nPip stepped forward. The basket swung back under the rope. Nell watched the bread fall flat again.\n“Now pull slowly,” she called.\nThis time Pip walked backward in little steps. The ring began to slide again. Nell could hear it moving along the rope as long as Pip kept the same slow pace."
+    },
+    {
+     "text": "The basket came close enough for Pip to reach, but he kept both hands on the string. He took one more little step. Only then did he let go with one paw and catch the basket by its handle. His brother ran up beside him and looked in.\n“Is there one for me?” his brother asked. Nell could hear him all the way across the water.\nPip took out an apple and rubbed it on his shirt. For a moment Nell thought he meant to eat it himself. Then he held it out to his brother, who took a bite before he even had both paws around it.\n“Are you coming over now?” Pip called.\nNell looked down at the ferry. It was still tied to the dock, rising and falling as the water went by. A branch bumped against the side and spun away.\n“I’ll see you in the morning,” she called.\nPip raised an apple in one paw. Nell raised her empty hand. She stayed by the tree until Pip’s family had carried the basket into the grass and sat down to eat."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bill",
+     "def": "The hard part of a bird’s mouth."
+    },
+    {
+     "word": "palm",
+     "def": "The inside part of your hand below your fingers."
+    },
+    {
+     "word": "knot",
+     "def": "The place where string or rope is tied."
+    },
+    {
+     "word": "tug",
+     "def": "A short, quick pull."
+    },
+    {
+     "word": "taut",
+     "def": "Pulled so tight that it does not hang down."
+    },
+    {
+     "word": "sway",
+     "def": "To move from side to side."
+    },
+    {
+     "word": "pace",
+     "def": "How fast someone or something moves."
+    }
+   ],
+   "read_aloud": "The basket came close enough for Pip to reach, but he kept both hands on the string. He took one more little step. Only then did he let go with one paw and catch the basket by its handle. His brother ran up beside him and looked in.",
+   "questions": [
+    {
+     "q": "How does Nell know the wind has dropped?",
+     "choices": [
+      "The boat stops moving.",
+      "The grass stands up.",
+      "The river gets lower.",
+      "The trees lose their leaves."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who carries the loose end of the string to the island?",
+     "choices": [
+      "Pip",
+      "Nell",
+      "Pip’s brother",
+      "Ada"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where do they tie the heavy rope?",
+     "choices": [
+      "To two trees",
+      "To two fence posts",
+      "To the ferry",
+      "To the island dock"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the basket stop halfway across?",
+     "choices": [
+      "The string breaks.",
+      "A branch hits it.",
+      "The ring catches on the rope.",
+      "Pip drops the string."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who takes a bite of the first apple?",
+     "choices": [
+      "Pip’s mother",
+      "Pip’s brother",
+      "Pip",
+      "Ada"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The wind drops",
+    "Ada carries the string",
+    "Pip’s family pulls together",
+    "Rope between two trees",
+    "The basket stops halfway",
+    "Pip pulls more slowly"
+   ],
+   "dictation": [
+    "Nell held a bit of grass up between two fingers.",
+    "Nell tied her end of the rope to the tree beside the dock.",
+    "This time Pip walked backward in little steps."
+   ]
+  },
+  {
+   "id": "s5-u5-c5",
+   "n": 5,
+   "title": "Room for Everyone",
+   "pages": [
+    {
+     "text": "In the morning, Nell ran down to the dock. Yesterday the river had covered the lowest step. Today she could see it again, with a little fish swimming past it.\nAcross the river, Pip stood under the tree that held their rope. He waved both ears at once. Nell tried to do the same, but all she could move was her head.\nAda came down the steps with the oar.\n“Can we go now?” Nell asked.\n“I'll take the empty ferry out first,” Ada said. “Some of yesterday's branches may still be under the water.”\n“Will you go all the way to the island?”\n“I'll check the way to the beach. Their dock still has a broken board.”\nNell held the ferry while Ada stepped in. Then she let go and watched Ada take the boat out, well away from the rope across the river.\nNear the island, Ada stopped. She put the end of her oar into the water and pushed. A long piece of driftwood came up, turned once, and went on down the river.\nNell looked at the place where it had been. A moment ago, there had been nothing to see."
+    },
+    {
+     "text": "When Ada came back, Nell took the rope at the front of the ferry.\n“There are two more branches by the island dock,” Ada said. “I went between them once. I don't want to do it with a boat full of rabbits. We'll use the beach.”\nNell looked down at the rope in her hands. “Who will steer?”\n“You will,” said Ada. “I'll sit beside you.”\nNell got in so fast that the boat rocked. Ada sat down, and Nell sat too. For a moment they both watched the water move between the boat and the dock.\n“Ready?” Ada asked.\n“Nearly.” Nell moved her wet foot a little farther from the edge. “Now I am.”\nShe pushed away from the dock with the oar. The ferry began to turn sooner than she had meant it to.\n“Where do you want the front to go?” Ada asked.\n“Toward those two white stones.”\nNell looked at the stones and pulled the oar through the water. The front of the boat came around. She could see Pip running down through the grass toward the beach."
+    },
+    {
+     "text": "Pip's mother and little brother were waiting at the water's edge. Pip ran straight past them and into the shallows.\n“Stay there, Pip,” Nell called. “I want to bring the ferry right up to you.”\nPip stopped. Water ran into the tops of his shoes. “Well,” he said, “I was going to wash these anyway.”\nThe ferry came in slowly. Nell heard the bottom scrape against the small stones. Then the boat stopped, and Pip put one wet foot on the front.\n“One at a time,” Ada said, and stepped into the water to hold the boat.\nPip got in and sat down. His little brother handed him the food basket before he got in himself. Then their mother stepped aboard.\n“Did you get all the beans picked?” Nell asked her.\n“Every last one,” she said. “And we had plenty of time to cook.”\nPip's little brother put his nose close to the basket.\n“You can smell them through the cloth,” he told Nell.\n“Smell what?” Nell asked.\nPip held the basket tight between his feet. “Wait till we're out past the white stones.”"
+    },
+    {
+     "text": "Ada pushed the ferry off the beach and stepped in. Nell worked the oar until they were past the white stones and headed for home.\n“Now?” Pip's brother asked.\n“Now,” said Pip. He lifted the cloth from the basket. Inside were little brown cakes, each about as wide as Nell's hand.\n“Bean cakes,” said Pip. “We made them with some of the bread you sent. We broke the bread up and mixed it in with the beans.”\n“I helped break it,” his brother said. “I ate one crumb. Maybe two.”\nNell wanted to lean over the basket for a better smell. Just then the ferry began to turn, and she had to put the oar back in the water.\n“Save me one,” she said.\nPip looked down into the basket. “We counted them before we left. There are two for everybody.”\n“Even if one of us is very hungry?” his brother asked.\n“Then that one can eat both of his,” said Pip's mother.\nNell heard the cloth go back over the cakes. She kept her eyes on the dock. This time the boat turned just when she wanted it to."
+    },
+    {
+     "text": "At the dock, Ada held the ferry while everyone got out. Nell tied the boat and pulled once on the rope to check her knot. When she turned around, Pip was holding out the basket to her.\n“Go on,” he said. “You've been smelling them all the way across.”\nNell took the top cake and carried it to Ada. Ada had just sat down at the far end of the bench. She took a small bite, and Nell waited to see what she would say. Ada took another bite before she said anything at all.\n“Good thing you sent that bread,” Ada said at last.\nPip and his brother sat down beside her. Nell sat next to Pip and set the basket on the bench. Then she saw Pip's mother standing with a cake in her hand.\n“Here,” Nell said.\nShe put the basket under the bench and scooted over until her knee touched Pip's. His brother moved closer to Ada, and their mother sat down. There was just enough room.\nNell took a bite of her cake. It was still a little warm in the middle."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "driftwood",
+     "def": "Wood that floats or has been carried by water."
+    },
+    {
+     "word": "shallows",
+     "def": "The part of the water where it is easy to stand on the bottom."
+    },
+    {
+     "word": "scrape",
+     "def": "To rub hard against something as you move past it."
+    },
+    {
+     "word": "crumb",
+     "def": "A very small piece of bread or cake."
+    },
+    {
+     "word": "scooted",
+     "def": "Moved a little while staying in a sitting position."
+    },
+    {
+     "word": "aboard",
+     "def": "onto a boat, train, or plane"
+    }
+   ],
+   "read_aloud": "Nell took the top cake and carried it to Ada. Ada had just sat down at the far end of the bench. She took a small bite, and Nell waited to see what she would say. Ada took another bite before she said anything at all.",
+   "questions": [
+    {
+     "q": "How could Nell tell the river had dropped?",
+     "choices": [
+      "The rope was gone.",
+      "She could see the lowest step.",
+      "The island dock was dry.",
+      "Pip was picking beans."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Ada take the empty ferry out first?",
+     "choices": [
+      "To bring back the basket",
+      "To fix the island dock",
+      "To pick up Pip",
+      "To check for branches"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Nell pick up Pip and his family?",
+     "choices": [
+      "At the island beach",
+      "At the island dock",
+      "By the well",
+      "At the steps near home"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Pip's family mix with the beans?",
+     "choices": [
+      "Small bits of apple",
+      "Water from the well",
+      "Bits of the bread Nell sent",
+      "Cakes they had made earlier"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did Nell make room for Pip's mother?",
+     "choices": [
+      "She brought another bench.",
+      "She moved the basket and slid over.",
+      "She asked Ada to stand up.",
+      "She sat in the ferry."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The river drops",
+    "Ada checks for branches",
+    "Nell steers the ferry",
+    "Pip's family gets aboard",
+    "Pip shows the cakes",
+    "Everyone shares the bench"
+   ],
+   "dictation": [
+    "Nell held the ferry while Ada stepped in.",
+    "His little brother handed him the food basket before he got in himself.",
+    "Nell took the top cake and carried it to Ada."
+   ]
+  }
+ ]
+}

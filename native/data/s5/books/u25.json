@@ -1,0 +1,649 @@
+{
+ "unit": 25,
+ "title": "The Fish That Hated Rain",
+ "kind": "Realistic fiction",
+ "names": [
+  "Mai",
+  "Linh",
+  "Huy"
+ ],
+ "keys": [
+  "A giant paper fish",
+  "Huy's little bell",
+  "Linh's warning",
+  "Rain ruins the paper",
+  "Cloth from broken umbrellas",
+  "Mai tells the truth",
+  "Huy leads the fish",
+  "Kids follow in rain"
+ ],
+ "journal": [
+  "What does Huy want to do at the festival? How does Mai answer him?",
+  "Write about a time when rain changed your plans while you were driving for work in your city.",
+  "How does Huy help Mai find a way to fix the fish?",
+  "Write about a time when someone helped you find your way while you were driving for work in your city."
+ ],
+ "opinion": [
+  "Do you think Mai should have let Huy pull the cart when he first asked? Why?",
+  "Do you think Linh was right to speak up when Mai said the storm came out of nowhere? Why?",
+  "Do you think you would have stayed to help if you were Linh? Why?",
+  "Do you think watching Huy practice helped Mai trust him with the cart? Why?"
+ ],
+ "summary_prompt": "Tell the story in your own words, from the paper fish to the parade in the rain.",
+ "model_summary": "Mai and Linh make a big paper fish for their street festival. Huy, Mai's younger brother, puts a bell in its mouth and asks to pull the cart. Mai tells him she and Linh already have a plan. Later, Mai leaves the fish outside after Linh warns her about the rain. The paper falls apart. Huy helps Mai find a way to fix the fish with cloth from broken umbrellas. Mai tells Linh what happened, and Linh helps them finish the fish. After watching Huy practice, Mai asks him to lead. It rains again during the parade, but the fish holds up. Huy pulls it down the street, and kids in raincoats follow the sound of the bell.",
+ "chapters": [
+  {
+   "id": "s5-u25-c1",
+   "n": 1,
+   "title": "A Fish on Wheels",
+   "pages": [
+    {
+     "text": "At fifteen, Mai was too old to ride in the little cart behind her house. Her knees came up to her ears when she tried. But she could still pull it, and all four wheels still went around.\n“What if we put a fish on it?” she asked Linh, her best friend.\nLinh looked up from the festival sign she was making. “A fish in a bowl?”\n“A fish as big as the cart. We can take it down the street in the parade.”\nLinh set down her paintbrush. “Can I make the eyes?”\n“You can make one. I want to make the other.”\n“What if they don't look the same?”\n“Then people will have to walk around it to see which eye they like better.”\nLinh laughed and turned her sign over. On the back she drew a fish with a wide open mouth. It looked as if it had just been told a very good secret.\n“That one,” Mai said. “That's our fish.”\nShe went to get the cart. One wheel made a terrible sound, but the other three were fine."
+    },
+    {
+     "text": "They made a frame out of thin sticks and tied it to the cart with string. Then they put paper over the sticks. Linh held the paper flat while Mai put tape along the edges. Every time Mai got a piece of tape stuck to her hand, Linh told her to hold still. Every time, Mai moved anyway.\nBy the time they were ready to paint, the fish was much bigger than the cart. The tail hung out over the back, and the sides stuck out over the wheels.\nMai's little brother Huy came outside with three cups of cold water. He gave Linh the cup with the most water in it.\n“That's because you let me use your blue paint,” he told her.\nMai looked in her cup. “What did I do?”\n“You told me to stop using her blue paint.”\nLinh laughed so hard that she spilled some water on her foot. Huy offered her his cup, too.\nThen he walked all the way around the cart. “How are you going to get that out of the yard?”"
+    },
+    {
+     "text": "“Through the gate,” Mai said.\nAfter lunch, the girls gave the fish a blue back and a yellow tail. They made the two eyes out of cardboard. Linh's eye looked straight ahead. Mai's looked up, as if the fish were watching a bird fly over the street.\nWhen the paint on the sides was dry, Mai took the front of the cart and pulled. Linh walked behind with both hands under the tail to keep it from hitting the ground.\n“Here comes the best fish in the parade,” Mai called.\nThe front wheels went through the gate. Then the fish got stuck.\n“Here stays the best fish in the parade,” said Linh.\nMai gave the cart one more little pull. She heard the paper start to tear and stopped. She pushed the cart back into the yard. A bit of blue paint had come off on the gate.\nHuy put his hands in his pockets. He opened his mouth to say something.\nMai pointed a finger at him. “I know. You asked.”\n“I was going to say I like the blue on the gate.”"
+    },
+    {
+     "text": "This time even Mai had to laugh.\nMai stood at the gate and looked at the fish. It was wide, but it wasn't very tall. She held one hand flat in front of her, then turned it on its side.\n“Like this,” she said. “We can lift it off the cart and turn it.”\nLinh looked down at her blue hands. “Tell me where to hold it. I don't want to put my fingers through its face.”\n“Hold the sticks under the paper. I'll take the head.”\nThey untied the frame. Huy held the gate wide open while the girls lifted the fish and turned it on its side. Mai went through first, with the fish's big mouth right next to her ear. She took one slow step, then another.\n“Your end is clear,” Huy told her. “Keep going.”\nA moment later, Linh and the tail were out on the street, too. Huy held the gate while Mai went back for the cart. Then the girls set the fish on it and tied the frame down again.\nA boy across the street stopped his bike to look. Mai liked that he put both feet on the ground."
+    },
+    {
+     "text": "They rolled the cart a short way down the street to see how it would go. When Mai pulled too fast, the tail hit the back of Linh's legs.\n“Slow down,” Linh said. “Your fish is trying to eat me.”\n“It has no teeth.”\n“It's still trying.”\nMai slowed down. When they came back, they left the cart by the wall beside the gate. There was room to walk past it, even with the tail sticking out. Mai bent down to look at the tear. It was short enough to cover with one piece of tape.\nHuy came back with one hand behind his back. He stood in front of the fish and held up a little bell. It was about as big as the end of Mai's thumb. He shook it once, and all three of them stopped talking.\n“Where did you get that?” Linh asked.\n“Off my old bike. I kept it when the bike broke.”\nHuy reached into the fish's mouth and tied the bell to a stick inside. Then he put one hand on the cart and gave it a little push. The bell rang."
+    },
+    {
+     "text": "“Do it again,” Linh said.\nHuy pulled the cart back toward him. The bell rang twice, and the fish's yellow tail went up and down.\n“Can I pull it at the festival?” he asked.\nMai still had a piece of tape on her finger. She pressed it over the tear and ran her hand across it. “Linh and I already have a plan. I'm going to pull, and she's going to walk behind to watch the tail.”\nHuy looked down the street. “I can go slow.”\n“I know,” Mai said. “But we worked out where we're going to stand and everything.”\nLinh looked at Mai, then at the cart. “We did work out where to stand,” she said. “You were in front, and I was getting hit by a fish.”\nHuy smiled a little. He bent down and moved the bell so it hung right in the middle of the mouth.\n“There,” he said. “Now you can see it from both sides.”\nAs he went in through the gate, Mai took hold of the cart. She moved it just enough to make the bell ring one more time."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cart",
+     "def": "Something with wheels that you push or pull to carry things."
+    },
+    {
+     "word": "festival",
+     "def": "A special day or time when people come together to have fun."
+    },
+    {
+     "word": "parade",
+     "def": "A line of people or cars moving down a street for others to watch."
+    },
+    {
+     "word": "paintbrush",
+     "def": "A brush you use to put paint on something."
+    },
+    {
+     "word": "frame",
+     "def": "The set of hard parts that gives something its shape."
+    },
+    {
+     "word": "tape",
+     "def": "A thin strip that sticks to things and holds them together."
+    },
+    {
+     "word": "cardboard",
+     "def": "Thick, stiff paper like the kind used to make boxes."
+    },
+    {
+     "word": "bell",
+     "def": "A small thing, often made of metal, that rings when you move or hit it."
+    },
+    {
+     "word": "thumb",
+     "def": "The short, thick finger at the side of your hand."
+    }
+   ],
+   "read_aloud": "Huy came back with one hand behind his back. He stood in front of the fish and held up a little bell. It was about as big as the end of Mai's thumb. He shook it once, and all three of them stopped talking.",
+   "questions": [
+    {
+     "q": "Why do Mai and Linh build the fish?",
+     "choices": [
+      "To sell it",
+      "To put it in the parade",
+      "To give it to Huy",
+      "To hang it over the gate"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the fish get stuck at the gate?",
+     "choices": [
+      "The gate is locked",
+      "The tail hits the ground",
+      "A wheel falls off",
+      "The fish is too wide"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How do Mai and Linh get the fish through the gate?",
+     "choices": [
+      "They lift it and turn it on its side",
+      "They take off its tail",
+      "They open a bigger gate",
+      "They pull the cart faster"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Huy get the bell?",
+     "choices": [
+      "From a shop",
+      "From Linh",
+      "From his old bike",
+      "From the gate"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Mai say Huy can't pull the cart at the festival?",
+     "choices": [
+      "She thinks the cart is broken",
+      "She and Linh already have a plan",
+      "She wants Huy to carry the fish",
+      "She thinks the bell is too loud"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A fish for the parade",
+    "Paper over the sticks",
+    "Stuck at the gate",
+    "Turned on its side",
+    "Huy adds a bell",
+    "Mai and Linh's plan"
+   ],
+   "dictation": [
+    "They made a frame out of thin sticks and tied it to the cart with string.",
+    "The bell rang twice, and the fish's yellow tail went up and down.",
+    "He shook it once, and all three of them stopped talking."
+   ]
+  },
+  {
+   "id": "s5-u25-c2",
+   "n": 2,
+   "title": "Five More Minutes",
+   "pages": [
+    {
+     "text": "The day before the festival, the fish stood in Mai’s yard with its mouth wide open. It looked as if it wanted to eat the whole street.\n“Don’t look at me like that,” Mai told it. “Your tail is almost done.”\nShe put one hand under the tail so it would hold still. The blue line went on just the way she wanted it to, thin at first and then wide at the end.\nLinh came around the side of the cart. She had blue paint on her cheek. “We should roll it inside,” she said. “Look at the sky.”\nAbove the roofs, the sky had gone dark. Mai looked down at the tail again. Three lines. That was all she had left to paint.\n“Five more minutes,” she said.\n“We can finish in the back room.”\n“You can’t see a thing in there.”\n“Then I’ll hold up my phone for you.”\nMai moved her brush closer to the paper. “I’ll be so quick you won’t even have time to get your phone out.”"
+    },
+    {
+     "text": "Linh didn’t laugh.\nFrom over the wall, Linh’s dad called her name. He wanted help taking the clothes down before the rain.\n“I’ll come back when we’re done,” Linh said. She pointed to the back room. “Leave both doors open. We’ll need all the space we can get.”\n“I know,” Mai said. They had already spent half the morning getting the fish through the gate. She didn’t need another lesson in how wide it was.\nWhen Linh left, Huy came out of the house. He got down on his knees in front of the fish and put his head inside its mouth.\n“What are you doing?” Mai asked.\n“Seeing what the street looks like if you’re a fish.”\n“And?”\n“Blue.”\n“The street isn’t blue.”\n“It is if you’ve got a blue fish head all around you.”\nMai smiled and painted the next line. It took longer than the first one. She had to go back over a white spot near the end.\nHuy pulled his head out. “Do you want me to hold the tail?”"
+    },
+    {
+     "text": "“Thanks, but I’ve got it,” Mai said.\nBy the time Mai finished, the tail had five blue lines. She stood back to look at them. In the parade, people would see the tail last. She wanted them to see something worth turning their heads for.\nA gust lifted the hair off her neck. The tail wobbled, and Huy put both hands out to catch it.\n“Careful,” Mai said. “The paint’s still wet.”\nHe dropped his hands. “What do you want me to do if it falls off? Let it?”\nMai almost said yes, just to see his face. Then she heard thunder.\n“Open the back room,” she said. “I’ll wash my brush and come right out.”\n“Can’t we move it now?”\n“It’ll take ten seconds.”\nIn the kitchen, Mai held the brush under the water. Blue ran off it and down the sink. She turned the brush over. There was still paint on the other side.\nThen she heard a sound like a whole bucket of water hitting the roof. She dropped the brush in the sink. By the time she reached the back door, she could hardly see the far wall of the yard."
+    },
+    {
+     "text": "Huy stood between the open doors of the back room. Rain was already running down the fish’s face. One blue streak went straight through its eye.\n“Get the handle!” Mai called.\nShe ran out in her socks. Water splashed up around her feet. Huy grabbed the handle and pulled. Mai pushed from behind, with both hands on the wood so she wouldn’t hurt the paper. The cart moved a little, then stopped. One wheel had sunk into the soft ground.\n“Again,” she said.\nHuy pulled so hard that he sat down in the water. He got right back up. This time Mai put her foot behind the wheel and pushed it with the side of her shoe. Then she remembered she wasn’t wearing shoes. The wheel hurt her foot, but it came out.\nThey got the cart halfway to the doors. Then the tail bent down. Mai reached for it, and the wet paper came away in her hand. She stood there holding it. The five blue lines ran together and dripped onto her white socks.\n“Mai,” Huy said. “Come inside.”"
+    },
+    {
+     "text": "From the back room, Mai watched the paper sag between the thin pieces of wood. She had spent a whole evening making the fish’s round cheeks. One cheek slipped off and landed by the wheel. The other hung on for a little while.\nHuy stood beside her. Water ran off the ends of his hair.\n“Can you hear it?” he asked.\n“All I can hear is rain.”\n“I mean the bell.”\nMai looked at the fish’s open mouth. Yesterday she had told Huy where to hang his bell. A little farther back, she’d said, so people would hear it before they saw it. He had made her close her eyes while he pulled the cart past her. She’d heard his feet first. Then came the little ring, just like he’d promised.\n“We’ll look when the rain stops,” she said.\nHuy nodded. He sat down just inside the doors and pulled off one wet sock, then the other. Mai could feel the wet paper in her hand. She opened her fingers and laid it on the floor beside her. She didn’t know why she’d brought it in."
+    },
+    {
+     "text": "When the rain grew softer, Linh came around the side of the house. She held a bag over her head. At first she looked straight past the cart. Then she stopped and lowered the bag.\n“Oh, Mai,” she said.\nMai wanted to walk out and stand in front of the fish, as if she could still keep Linh from seeing it. Instead she stayed by the door.\n“The storm came out of nowhere,” she said.\nLinh looked right at her. “I told you it was coming.”\nMai opened her mouth. She was going to say that five minutes should have been enough. But she could still see Linh standing by the tail with blue paint on her cheek, offering to hold up her phone.\nHuy moved over to make room for Linh. She stayed where she was for a moment. Then she stepped under the roof and sat beside him. The three of them watched the rain fall through the places where the paper had been.\nOut in the yard, the little bell rang once. Nobody had touched the cart."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "gust",
+     "def": "A short, strong push of wind."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved from side to side as if it might fall."
+    },
+    {
+     "word": "thunder",
+     "def": "The loud sound in the sky during a storm."
+    },
+    {
+     "word": "streak",
+     "def": "A long, thin mark."
+    },
+    {
+     "word": "splashed",
+     "def": "Hit something and sent drops of water into the air."
+    },
+    {
+     "word": "dripped",
+     "def": "Fell in small drops."
+    },
+    {
+     "word": "sag",
+     "def": "Hang down in the middle."
+    }
+   ],
+   "read_aloud": "They got the cart halfway to the doors. Then the tail bent down. Mai reached for it, and the wet paper came away in her hand. She stood there holding it. The five blue lines ran together and dripped onto her white socks.",
+   "questions": [
+    {
+     "q": "Why does Linh want to move the fish inside?",
+     "choices": [
+      "The cart is in the way.",
+      "The sky is getting dark.",
+      "The tail needs more paint.",
+      "The bell is too loud."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Mai ask for five more minutes?",
+     "choices": [
+      "To clean the yard",
+      "To find her phone",
+      "To help Linh’s dad",
+      "To finish painting the tail"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where is Mai when the rain starts?",
+     "choices": [
+      "At the kitchen sink",
+      "By the front gate",
+      "In the back room",
+      "Beside the cart"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the cart stop when Huy first pulls it?",
+     "choices": [
+      "The doors are closed.",
+      "The tail hits a wall.",
+      "A wheel sinks into the ground.",
+      "Huy lets go of the handle."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Linh say when Mai says the storm came out of nowhere?",
+     "choices": [
+      "We can still paint it.",
+      "I told you it was coming.",
+      "Let’s shut the doors.",
+      "I heard the bell too."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh sees dark sky",
+    "Mai keeps painting",
+    "Rain starts during washing",
+    "Mai and Huy pull",
+    "Wet paper falls",
+    "Linh comes back"
+   ],
+   "dictation": [
+    "She put one hand under the tail so it would hold still.",
+    "In the kitchen, Mai held the brush under the water.",
+    "Out in the yard, the little bell rang once."
+   ]
+  },
+  {
+   "id": "s5-u25-c3",
+   "n": 3,
+   "title": "What the Rain Left",
+   "pages": [
+    {
+     "text": "The next morning, Mai heard the bell before she saw what was left of the fish. It gave one small ring out in the yard. Then she heard her brother say, \"Come on. Let go.\"\nHuy was sitting beside the cart with an old green umbrella over his head. Water was still falling from the tree above him. He had a bowl between his feet and was dropping wet scraps of paper into it.\n\"You don't have to do that,\" Mai said.\n\"I know.\" He pulled another piece free. \"But this bit keeps getting in the bell.\"\nThe fish still had its big round mouth. One blue eye hung from the side of its head. There was almost nothing left of the tail Mai had stayed out to paint.\n\"I wanted to hear it in the parade,\" Huy said. \"From the other end of the street. I wanted to know if it was loud enough.\"\nMai put her hand on the cart. It moved a little, and the bell rang again. Huy stopped picking at the paper. For a second they both stood still, listening."
+    },
+    {
+     "text": "A drop hit Huy's umbrella and ran right off the green cloth. A second drop fell through a hole and landed on his nose.\n\"This thing is no good,\" he said, wiping his face on his shirt.\n\"Can I cut a piece off it?\" Mai asked. \"I want to try a patch.\"\n\"On the umbrella?\"\n\"On the fish. That part over your left ear still keeps the water out.\"\nHuy had to turn the umbrella twice to see what she meant. He looked at the hole, then at the fish. \"Take the good part,\" he said. \"I'll move my chair.\"\nMai brought out the scissors. She cut one piece of cloth free from the thin metal ribs that held the umbrella open. Huy found some string in the kitchen. At each corner, Mai made a little hole with the end of the scissors. She put string through the holes and tied the cloth to the frame just above the fish's mouth. Huy pulled on each knot to see if it would hold.\nThen he brought out a cup of water. \"Can I make it rain now?\""
+    },
+    {
+     "text": "Huy poured the water slowly. It ran down the new green patch and fell into the yard. He put his hand under the cloth. When he took it out, it was dry.\n\"Do it again,\" Mai said.\nThis time Huy used the whole cup at once. The patch held, but the water ran straight onto the wet paper below it. A long strip fell off and landed on Mai's foot.\n\"Well,\" said Huy, \"that part was coming off anyway.\"\nMai lifted her foot and pulled the paper away. She looked at all the open space between the fish's head and tail. \"How many umbrellas do you think it would take to cover that?\"\nHuy held up his old one and looked from it to the fish. \"More than we have.\"\nMai looked down the street. After a hard rain, there was nearly always a broken umbrella beside someone's door. She had seen a red one two houses down just the week before.\n\"Come with me?\" she asked.\nHuy picked up the empty bowl. \"What if they want to know why we're asking?\""
+    },
+    {
+     "text": "\"Tell them our fish needs a coat.\"\nThe woman with the red umbrella opened her door with a piece of bread in her hand. When Huy told her about the fish, she went inside and came back with the umbrella and the rest of the bread. She broke the bread in two and gave them each a piece.\n\"Bring the fish past my door if you get it done,\" she said.\nAt the next house, a man said he had nothing for them. They were halfway to the next door when he called them back. He had found a blue umbrella under the stairs. It opened just far enough for Mai to see that all the cloth was good.\nBy the time they reached the end of the street, Huy had a yellow one under his arm and Mai had two black ones that had lost their handles. On the way home, a boy ran after them with a striped umbrella. One of its ribs stuck straight out.\n\"My dad says you can have it if you can close it,\" he said."
+    },
+    {
+     "text": "Mai tried. Huy tried. The boy tried again. In the end, the three of them carried it open all the way back to the yard.\nMai and Huy cut the cloth off the umbrellas and laid the pieces on the ground. The big black pieces could go along the sides. The blue could cover the top, and the yellow would fit over the head. They had enough for the whole frame, including the wide tail.\nHuy picked up the striped piece. \"This goes right here,\" he said, holding it under his own mouth. \"Then when it rings, people will look up and see all the colors.\"\nMai set the piece beside the cart so they would remember. Just then the gate opened. Linh stood there, looking down at all the cloth on the ground.\n\"I left my paints here,\" she said.\n\"They're inside. I'll get them.\" Mai took a step toward the door. Then she turned back. \"I heard you yesterday. When you said we should bring the fish in, I heard you. I wanted to finish the tail.\"\nLinh looked at the little bits of blue paper still stuck to the frame. \"You said the storm came out of nowhere.\""
+    },
+    {
+     "text": "\"I know,\" Mai said. \"I shouldn't have said that.\"\nFor a moment, all Mai could hear was water falling from the tree. Then Huy picked up the green umbrella and held it over his head. With the cloth cut away, there was just enough left to cover one ear.\nLinh looked at him. \"What happened to you?\"\n\"I gave the fish the good part,\" he said.\nMai showed her the green patch. She told her how Huy had come out to clear the paper away from the bell and how they had gone from door to door. Linh bent down to look at the string. She put two fingers under the cloth and pulled it gently.\n\"It held when we poured water on it,\" Mai said. \"We have enough cloth now. Will you stay and help us put it on?\"\nLinh looked at the door to the house. Then she looked at the wide, bare tail. The red cloth was lying beside it. She lifted one end and held it up to the light.\n\"You know,\" she said, \"I've never seen a fish with a red tail.\"\nHuy took the other end from her. \"Neither have I. Hold it higher so we can see.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "umbrella",
+     "def": "Something you open and hold over your head to keep rain off."
+    },
+    {
+     "word": "scraps",
+     "def": "Small pieces left after something is cut or broken."
+    },
+    {
+     "word": "cloth",
+     "def": "What shirts and other clothes are made from."
+    },
+    {
+     "word": "patch",
+     "def": "A piece put over a hole or a bad part to fix it."
+    },
+    {
+     "word": "ribs",
+     "def": "Thin parts that hold the top of an umbrella open."
+    },
+    {
+     "word": "knot",
+     "def": "A place where string is tied so it will hold."
+    },
+    {
+     "word": "striped",
+     "def": "Marked with long lines of different colors."
+    }
+   ],
+   "read_aloud": "\"They're inside. I'll get them.\" Mai took a step toward the door. Then she turned back. \"I heard you yesterday. When you said we should bring the fish in, I heard you. I wanted to finish the tail.\" Linh looked at the little bits of blue paper still stuck to the frame.",
+   "questions": [
+    {
+     "q": "Why was Huy pulling wet paper off the fish?",
+     "choices": [
+      "He wanted to save the blue eye.",
+      "The paper kept getting in the bell.",
+      "He needed paper for a new tail.",
+      "Mai had asked him to clean the cart."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Huy test the green patch?",
+     "choices": [
+      "He pulled the cart down the street.",
+      "He held the patch under the tree.",
+      "He put wet paper on it.",
+      "He poured water on it."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Mai and Huy get enough cloth to cover the fish?",
+     "choices": [
+      "They asked people for broken umbrellas.",
+      "They cut up some old shirts.",
+      "They found a bag of cloth in the kitchen.",
+      "They used the green umbrella alone."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mai tell Linh about the day before?",
+     "choices": [
+      "She had gone inside before Linh spoke.",
+      "She had asked Huy to roll the fish inside.",
+      "She had heard Linh and wanted to finish the tail.",
+      "She had put the fish inside when the sky got dark."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Linh first come back to the yard?",
+     "choices": [
+      "To get her paints.",
+      "To hear Huy's bell.",
+      "To bring a red umbrella.",
+      "To help pull the cart."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Huy clears the bell",
+    "Cloth from Huy's umbrella",
+    "Water runs off",
+    "Neighbors give broken umbrellas",
+    "Mai admits she heard",
+    "Mai asks Linh to stay"
+   ],
+   "dictation": [
+    "Water was still falling from the tree above him.",
+    "It ran down the new green patch and fell into the yard.",
+    "Mai and Huy cut the cloth off the umbrellas and laid the pieces on the ground."
+   ]
+  },
+  {
+   "id": "s5-u25-c4",
+   "n": 4,
+   "title": "Who's Pulling?",
+   "pages": [
+    {
+     "text": "Linh set her box of paints down. Then she took off her shoes and sat beside Mai on the front step.\n“Show me where this goes,” she said, holding up a piece of red cloth.\nMai had been ready to ask her to stay one more time. She was glad she didn't have to.\n“On the tail,” she said. “I think it needs a little red.”\n“A little?” Linh held the cloth up again. It was almost as big as her shirt.\n“Fine. A lot.”\nThey put it on together. When they stepped back, one side of the tail was red and the other was green. The fish had a blue head, a yellow back, and one eye that was higher than the other.\n“Can it see where it's going?” Linh asked.\n“Only if it goes sideways.”\nLinh laughed, and Mai looked down at her hands. She had missed that sound.\n“I should have listened to you yesterday,” Mai said.\nLinh picked a short white thread off the fish's tail. “Next time, when I say it's going to rain, you get two more minutes.”"
+    },
+    {
+     "text": "“One,” said Mai.\nLinh looked at her. “I'll take it.”\nOnce the tail was on, Mai went to the front of the cart. She lifted the handle with both hands. “I'll pull, and you can walk by the back wheel. Tell me if the tail gets too close to anyone.”\n“Have you heard Huy out here this morning?” Linh asked.\n“I heard the bell. I thought he was playing with it.”\n“He's been practicing the whole route in the yard.”\n“The whole route? How?”\n“Look down.”\nMai looked at the ground. A line of white chalk ran from the gate to the back wall. It went around a chair, turned by the front step, and came back to the gate. There were two buckets near the wall. Someone had written SHOP on the ground next to them.\n“The turn by the shop is the hardest part,” Huy called from the back door. He had a piece of bread in one hand. “I made it too small the first time.”\nMai looked at the little space between the buckets. “That's bigger than it was?”"
+    },
+    {
+     "text": "“By about this much.” Huy held his finger and thumb a little way apart. Then he put the rest of the bread in his mouth.\nHuy came down the steps, brushed his hands on his shorts, and took the handle from Mai. He stopped at a line across the path.\n“That's where they tell us to go,” he said. “Want to see?”\nMai stepped back. “Go.”\nThe bell rang once as the cart began to move. Huy walked slowly around the chair, then a little faster along the wall. At the buckets, he took one step to the left before he turned right. Mai almost called out. From where she stood, the back wheel looked close enough to touch the blue bucket.\nBut there was no sound from either bucket. There was only the bell. Huy took the cart all the way back to the gate and stopped with both front wheels right on the line.\n“How many times have you done that?” Mai asked.\n“Today?”\nMai blinked. “You did it yesterday, too?”\n“Before you put the fish on. It was much easier to see over the cart then.” He went back to the blue bucket and picked it up. “This one still has a mark from when I hit it this morning.”"
+    },
+    {
+     "text": "“Leave it there,” Mai said. “I want to see that turn again.”\nThis time Mai stood by the buckets. She saw Huy look back at the wheel before he made the turn. He waited until it passed the first bucket, then brought the cart around the second one. The fish's tail moved a little, but the cart stayed steady.\n“Where did you learn to do that?” she asked.\n“Here,” Huy said. “Mostly by hitting the buckets.”\nLinh sat on the step with her box of paints on her knees. She was smiling at the ground.\nMai walked back to the gate with Huy. “Do you still want to lead?”\n“Yes, but you have to walk where I can see you.”\n“Where should I stand?”\nHe pointed to a spot on his left, a step ahead of him. “There. In case I get to the shop and forget which way to go.”\nMai stood where he pointed. She could see his face and the fish's big blue head. “Can you see me now?”\n“Yes. And Linh can tell me if the tail gets too close to anyone.”"
+    },
+    {
+     "text": "“I can do that,” Linh said. “It nearly got me twice just now.”\n“You were sitting inside the shop,” said Huy.\nThey had to get the fish through the gate again. Mai started to tell Huy when to turn. Then she saw that he had already stopped the cart at the right place.\n“Can you lift this side?” he asked her. “I'll tell you when.”\nMai took hold of one side of the frame. Linh took the other. At Huy's word, they turned the fish on its side and got it through the gate. When they set it right again, the bell rang so hard that Linh put her hand over the fish's mouth.\n“Save some of that for the parade,” she told it.\nOut on the street, Huy pulled the cart away from the curb. Mai walked a step ahead on his left. She had to slow down twice to stay where he wanted her. The third time, Huy reached over and pulled the back of her shirt.\n“You walk faster when you're thinking,” he said.\n“What if I stop thinking?”"
+    },
+    {
+     "text": "“Good. Then you can listen to me.”\nBehind them, Linh laughed so loudly that a man putting chairs outside his shop looked up and laughed, too.\nAt the start of the parade, a boy with a drum was trying to play with one hand while he tied his shoe with the other. Two girls in long yellow skirts held their hands out to keep people from stepping on them.\n“Where do we go?” Huy asked.\nMai saw a space behind the girls. Before she could point to it, one of them saw the fish and waved Huy over. He brought the cart into line, slowly enough to keep the tail clear of her skirt.\n“Are you close enough?” Mai asked him.\nHuy looked past the fish's head at the girls. “I think so.”\n“I meant to me.”\nHe turned to look at her. “You're just right.”\nThe boy with the drum got his shoe tied at last. He stood up and lifted both hands. Huy put both of his on the handle.\nSomething cold touched the back of Mai's hand. A second drop fell on the fish's blue head and sat there, round and clear. Huy looked up. Then another drop hit the ground between his shoes."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "thread",
+     "def": "A very thin string used to hold pieces of cloth together."
+    },
+    {
+     "word": "sideways",
+     "def": "Toward one side."
+    },
+    {
+     "word": "handle",
+     "def": "The part of something you hold to use or move it."
+    },
+    {
+     "word": "route",
+     "def": "The way you go from one place to another."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick you can use to write on the ground or on a board."
+    },
+    {
+     "word": "blinked",
+     "def": "Closed and opened the eyes very quickly."
+    },
+    {
+     "word": "steady",
+     "def": "Keeping still or moving without shaking."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge of the street."
+    }
+   ],
+   "read_aloud": "The bell rang once as the cart began to move. Huy walked slowly around the chair, then a little faster along the wall. At the buckets, he took one step to the left before he turned right. Mai almost called out. From where she stood, the back wheel looked close enough to touch the blue bucket.",
+   "questions": [
+    {
+     "q": "What do Mai and Linh put on the fish's tail?",
+     "choices": [
+      "A blue eye",
+      "A piece of red cloth",
+      "A little bell",
+      "A piece of white thread"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Huy use to make the turn by the shop in the yard?",
+     "choices": [
+      "Two chairs",
+      "A box of paints",
+      "Two old shoes",
+      "Two buckets"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Huy do when Mai first watches him make the turn?",
+     "choices": [
+      "He misses both buckets",
+      "He hits the blue bucket",
+      "He asks Mai to pull",
+      "He goes back for his bread"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Huy want Mai to walk?",
+     "choices": [
+      "Behind the fish",
+      "By the back wheel",
+      "A step ahead on his left",
+      "Next to the boy with the drum"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happens after they get in line?",
+     "choices": [
+      "The tail comes off",
+      "Rain starts to fall",
+      "The fish loses an eye",
+      "Huy goes back home"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh helps finish the tail",
+    "Huy's route in chalk",
+    "A turn between buckets",
+    "Mai asks Huy to lead",
+    "Mai walks beside Huy",
+    "Rain at the start"
+   ],
+   "dictation": [
+    "Linh picked a short white thread off the fish's tail.",
+    "The bell rang once as the cart began to move.",
+    "Something cold touched the back of Mai's hand."
+   ]
+  },
+  {
+   "id": "s5-u25-c5",
+   "n": 5,
+   "title": "A Bell in the Rain",
+   "pages": [
+    {
+     "text": "The first drops left dark spots on Huy's shirt. He tipped his head back and opened his mouth. Then a drop went straight into his eye.\n“That was a bad idea,” he said.\nMai laughed. She was still laughing when the rain grew louder. People ran under the shop roofs, holding bags and folded chairs over their heads. A man left his chair in the middle of the street and came back for it with a bag over his hair.\n“Is it over?” Huy asked.\nHe had both hands on the cart. All morning he had been ready to pull it, and now he stood so still that the bell inside the fish didn't make a sound.\nMai looked down the street. A minute ago, she could hardly see the space between people. Now she could see all the way to the tree at the far end.\n“I don't know,” she said.\nLinh stepped out of the way as water began to run down the gutter. Then she looked up at the fish. A drop ran down its nose and fell right between Huy's shoes."
+    },
+    {
+     "text": "“Can I see your fish?” a voice called.\nA little girl stood under the green awning of a shop. She had one hand around her father's finger. With her other hand, she pointed at the fish.\n“You can see it from there,” her father said. “Stay where it's dry.”\n“I can only see its tail.”\nHuy looked at Mai. She almost told him to wait while she worked out how to turn the cart. Then she saw that he was already looking from the girl's dry shoes to the wet street between them.\n“Can you go on that side?” he asked Mai. “So I can see you?”\nShe went where he pointed. He took one step, then another, and the bell rang twice. The girl let go of her father's finger and put both hands on her knees. She bent down to look up into the fish's open mouth.\n“Did it eat a bell?” she asked.\n“Yes,” Huy said. “It was still hungry after breakfast.”\nThe girl laughed so hard that her father had to catch her by the back of her shirt."
+    },
+    {
+     "text": "Water ran over the red cloth on the fish's back. It slipped down the blue cloth and fell off the end of the tail. Mai put a hand under one of the places where the two colors met. Her hand stayed dry.\n“Look, Linh,” she said. “It's holding.”\nLinh put her hand under the next patch. “Here too.”\nThe night before, Mai had watched water go through the paper until there was almost nothing left. She had kept thinking about those five minutes. She had wanted them so badly, and she couldn't even remember which line on the tail she had been painting.\n“You were right about the rain yesterday,” Mai said.\n“I know.” Linh pulled her hand back and wiped it on her shorts. “I wish I'd been wrong.”\nMai looked at her. They both smiled a little.\n“Can it ring again?” the girl asked.\nHuy looked down the long, wet street. Then he looked back at the girl.\n“You could walk with us,” he said. “I think it'll ring all the way to the tree.”\nThe girl's father took a yellow raincoat out of his bag. She put it on so fast that one hand went in the wrong hole. By the time she got it out again, two more children had come out from under the next shop roof."
+    },
+    {
+     "text": "Huy started down the street. The bell rang with each pull, and one wheel gave a little squeak. After a few steps, the girl began to make the same sound each time the wheel did. It took Mai a moment to tell which sound came from the girl.\nThen Huy came to a puddle that reached almost all the way across the street. He stopped. Mai could see a dry place by the wall, but the fish was too wide to go through there.\n“Can you see how deep it is?” he asked her.\nMai put one foot in the water. It came halfway up her shoe.\n“The wheels can do it,” she said.\nHuy pulled. The cart rolled through, and the girl jumped in after it with both feet. Her father, still under the awning, looked down at his own dry shoes and laughed.\nOn the other side of the water, a flap of green cloth lifted near the fish's tail. Linh walked back to have a look. The thread was still in place. The green piece just had a loose end."
+    },
+    {
+     "text": "“It's fine,” she called. “Keep going.”\nInstead of staying back by the tail, she came up on Huy's other side. Mai moved a little closer too. Now Huy could see both of them without turning his head.\nMore children came out in raincoats. Some had been waiting to watch the parade with their families. One boy had been sent out to bring in a chair, and he brought it along for half a block before his sister took it from him.\nThe little girl in yellow held her arms out and moved them slowly up and down. The children behind her did the same. They looked like small fish trying to keep up with a very big one.\nHuy looked back once. “Are they all still there?”\nMai looked too. There were more children than she could count without stopping.\n“They're right behind us,” she said.\nAt the end of the street, Huy pulled the fish under the big tree. The children came around to look in its mouth. This time the girl in yellow stood back so the smallest ones could get close."
+    },
+    {
+     "text": "Huy let go of the cart. He opened and closed his hands a few times.\n“Do your hands hurt?” Mai asked.\n“A little,” he said. Then he smiled. “I wanted to be the one to get it here.”\nMai looked back up the street. From the start, the tree had seemed a long way off. Now she could hardly see the shop with the green awning. There were people out in the street again, some walking toward them and some just standing in the rain.\n“Could you pull it one more time?” the little girl asked Huy. “My dad's coming. He couldn't hear it from the shop.”\nHuy put his hands back on the cart, then looked to either side. Linh was there, and so was Mai.\nWhen the girl's father was close enough, Huy took one small step. The children went quiet, and the bell rang under the tree."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "gutter",
+     "def": "A low place along the side of a street where water runs."
+    },
+    {
+     "word": "awning",
+     "def": "A cover that sticks out over a door or window to keep off sun or rain."
+    },
+    {
+     "word": "raincoat",
+     "def": "A coat that keeps you dry in the rain."
+    },
+    {
+     "word": "squeak",
+     "def": "A short, high sound like the sound a mouse makes."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "flap",
+     "def": "A piece that is held at one edge and can move at the other."
+    }
+   ],
+   "read_aloud": "Water ran over the red cloth on the fish's back. It slipped down the blue cloth and fell off the end of the tail. Mai put a hand under one of the places where the two colors met. Her hand stayed dry.",
+   "questions": [
+    {
+     "q": "Why does Huy stop when the rain gets louder?",
+     "choices": [
+      "His hands hurt.",
+      "He thinks the parade may be over.",
+      "A wheel falls off.",
+      "Mai asks him to wait."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the girl ask Huy to bring the fish closer?",
+     "choices": [
+      "She wants to pull the cart.",
+      "She wants to touch the wheel.",
+      "She sees water in its mouth.",
+      "She can only see its tail."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How does Mai check if the cloth is keeping water out?",
+     "choices": [
+      "She puts a hand under it.",
+      "She looks inside the bell.",
+      "She pulls on the tail.",
+      "She asks the girl to look."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who walks on either side of Huy?",
+     "choices": [
+      "The girl and her father",
+      "Mai and the girl",
+      "Mai and Linh",
+      "Linh and the boy"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Huy ring the bell again under the tree?",
+     "choices": [
+      "He wants everyone to go home.",
+      "The girl's father is close enough to hear it.",
+      "The children are too loud.",
+      "Linh wants to try pulling."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rain empties the street",
+    "Girl calls to Huy",
+    "Fish stays dry inside",
+    "Cart crosses the puddle",
+    "Children follow the fish",
+    "Bell under the tree"
+   ],
+   "dictation": [
+    "A drop ran down its nose and fell right between Huy's shoes.",
+    "The girl's father took a yellow raincoat out of his bag.",
+    "At the end of the street, Huy pulled the fish under the big tree."
+   ]
+  }
+ ]
+}

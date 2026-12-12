@@ -1,0 +1,613 @@
+{
+ "unit": 10,
+ "title": "The Fox Under the Steps",
+ "kind": "Animal story",
+ "names": [
+  "Kit",
+  "Fern"
+ ],
+ "keys": [
+  "River rising after rain",
+  "Sister under the steps",
+  "A board blocks escape",
+  "Kit keeps her talking",
+  "Drainpipe behind boat house",
+  "Sister helps Kit",
+  "Both climb to safety",
+  "Fern finds them"
+ ],
+ "journal": [
+  "Day 1. What does Kit hear under the steps? What does he find when he goes closer?",
+  "Day 2. Think of a rainy day when you drove for work in your city. What changed about your trip?",
+  "Day 3. Why does Kit go into the pipe? What might he say to his sister when he reaches her?",
+  "Day 4. Write about a time someone helped you find your way while you were driving for work. What did they do?"
+ ],
+ "opinion": [
+  "Do you think Kit was right to go closer when he heard his sister cry? Why?",
+  "Do you think Kit's funny story helped his sister? Why?",
+  "Would you have gone into the dark pipe if you were Kit? Why or why not?",
+  "Do you think Kit's sister was brave when he slipped? Why?"
+ ],
+ "summary_prompt": "Summarize the whole book in your own words, from the night of heavy rain to the foxes' first night in their new home.",
+ "model_summary": "After heavy rain, the river rises and Kit hears his little sister cry under the steps of a boat house. A loose board blocks her way out. Kit tells her a funny story while he tries to help. His mother, Fern, calls from across the water and asks him to look behind the boat house. Kit finds a dark pipe and crawls inside. When he slips, his sister tells him to take his time. Kit reaches her and leads her out through the pipe. They run up the hill before the water reaches them. Fern crosses on a fallen tree and takes them to a dry place to sleep.",
+ "chapters": [
+  {
+   "id": "s5-u10-c1",
+   "n": 1,
+   "title": "A Sound in the Rain",
+   "pages": [
+    {
+     "text": "All night, rain fell on the tree above Kit's head. It came down through the leaves and ran over the roots. Now and then a cold drop fell into the hole where Kit lived with his mother and his little sister.\nOne drop landed right in his ear.\nKit moved closer to his sister. She put one foot on his nose without even waking up. He moved back.\nBy morning, the floor of the den was wet. Kit could hear the river. He heard it most days, but today it sounded as if it were right outside.\nHis mother, Fern, put her head out of the hole. She stayed that way for so long that Kit got up to see what she was looking at.\nThe flat stones where he liked to play were gone. So was the little patch of grass where his sister liked to lie in the sun. In their place was brown water.\nAs Kit watched, a stick went by. Then a whole tree went by, with its roots up in the air.\n\"We need to get up the hill,\" Fern said."
+    },
+    {
+     "text": "Kit looked back into the den. His sister had moved into the little space between two roots where she liked to sleep. All he could see was the end of her tail.\n\"I'll get her,\" he said.\n\"I will. Stay close to me, Kit. The path is already under water.\"\nFern led him out of the hole and up over a root as wide as his back. On the other side, water ran across the dirt. It covered Kit's feet. He took the next step too fast and slid into Fern's back legs.\n\"Easy,\" she said. \"Put your foot where I put mine.\"\nThey went up past the old boat house. Its big doors were shut, and a small set of wooden steps led up to a door on the side. Kit had hidden under those steps once when Fern called him home. She had found him because his tail was sticking out.\nHe almost asked if she remembered. Then he felt her stop beside him.\nThey had reached a big rock on the hill. The grass around it was wet from the rain, but the river was still well below them."
+    },
+    {
+     "text": "\"Wait by this rock,\" Fern said. \"I'll bring your sister.\"\n\"I know the way now. I could come with you.\"\nFern touched her nose to his. \"I know you could. I need you here so I can find you when I come back.\"\nKit sat down. Fern ran back down the hill, past the boat house and out of sight behind the trees.\nKit tried to sit still. He put one foot on top of the other. He took it off again. Then he moved around the rock so he could see farther down the hill.\nFrom there he saw water come over the low river bank. It ran between two trees and down through a low place that had been dry a moment before. It crossed the very ground he and Fern had just walked over.\nIn a little while, there was a whole new stream between Kit and home.\nKit could see the tree above their den on the far side of the stream. He could just make out the dark hole under its roots. He kept his eyes on it, waiting for Fern to come out with his sister."
+    },
+    {
+     "text": "Then he heard a little cry.\nIt came from below him, on his side of the stream. Kit turned his head. All he could see down there was the boat house and the grass around it. Rain fell from the roof in long, thin lines.\nHe heard the cry again. This time it ended with a word.\n\"Kit?\"\nHe knew that voice. It was the same voice that called his name when his sister wanted him to wake up and play.\n\"I'm here!\" Kit called. \"Where are you?\"\n\"Under the steps.\"\nHe could see the steps from where he stood. The rain had turned the wood dark. He looked for a foot or the end of a tail. There was nothing.\nThen he saw Fern come out from behind the tree on the far side.\n\"Kit!\" Fern called. \"She isn't in the den.\"\n\"She's here! Under the boat house steps. I heard her.\"\nFern came down to the edge of the stream. She put one foot in. The water came up over her leg, and she pulled it out. Kit had never seen water that deep where there had been grass. He watched a piece of wood turn over and over as it went past her."
+    },
+    {
+     "text": "Fern looked up the stream, then down it. \"Is she still calling?\"\nKit listened. For a moment there was only the rain. Then his sister said his name again, so softly he nearly missed it.\n\"Yes!\" he called back.\nHe looked down at the boat house. The river had reached the flat ground below it. A brown line of water was moving through the grass toward the steps.\nHis sister had always come running when he called. He called her now, and she stayed where she was.\nKit took one last look at Fern across the stream. Then he got up and ran down the hill.\n\"Keep calling,\" he said. \"I'm coming.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "roots",
+     "def": "The parts of a plant or tree that grow down into the ground."
+    },
+    {
+     "word": "den",
+     "def": "A place where a wild animal lives and sleeps."
+    },
+    {
+     "word": "patch",
+     "def": "A small area, like a bit of grass in the middle of dirt."
+    },
+    {
+     "word": "boat house",
+     "def": "A building near the water where people keep boats."
+    },
+    {
+     "word": "bank",
+     "def": "The ground along the side of a river."
+    },
+    {
+     "word": "stream",
+     "def": "Water that runs along the ground like a small river."
+    }
+   ],
+   "read_aloud": "Then he heard a little cry.\nIt came from below him, on his side of the stream. Kit turned his head. All he could see down there was the boat house and the grass around it. Rain fell from the roof in long, thin lines.",
+   "questions": [
+    {
+     "q": "Where does Kit live at the start of the story?",
+     "choices": [
+      "Inside a boat",
+      "Under some steps",
+      "In a hole under a tree",
+      "Behind a big rock"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Fern take Kit up the hill?",
+     "choices": [
+      "The river is rising.",
+      "Kit wants to play.",
+      "A tree is in the way.",
+      "Fern hears someone calling."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Fern leave Kit by the rock?",
+     "choices": [
+      "To look for food",
+      "To open the boat house",
+      "To find a way up the hill",
+      "To bring his sister back"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where is Kit's sister when he hears her cry?",
+     "choices": [
+      "Between two roots",
+      "Under the boat house steps",
+      "On the big rock",
+      "Across the river"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What keeps Fern from getting back to Kit?",
+     "choices": [
+      "A door that is shut",
+      "A tree across the path",
+      "A deep new stream",
+      "A rock in the way"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Rain all night",
+    "Fern leads Kit uphill",
+    "Kit waits by a rock",
+    "A new stream forms",
+    "His sister calls",
+    "Kit runs to her"
+   ],
+   "dictation": [
+    "She put one foot on his nose without even waking up.",
+    "The flat stones where he liked to play were gone.",
+    "Then he saw Fern come out from behind the tree on the far side."
+   ]
+  },
+  {
+   "id": "s5-u10-c2",
+   "n": 2,
+   "title": "Room for a Mouse",
+   "pages": [
+    {
+     "text": "“Kit!”\nThis time he knew where the cry came from. It came from under the steps of the boat house.\nHe ran down the hill. At the foot of the steps, he dropped flat on his belly. A wide board hung down under the top step, almost to the ground. One end was lower than the other.\n“I'm here,” he said. “Can you see me?”\n“No. I can see one of your feet, I think.”\nKit moved his front foot.\n“Did it move?”\n“Yes.”\n“Then it's mine.”\nHe put his eye close to the low end of the board. He could see a little way past it. His sister sat on a flat stone with all four feet close together. The ground around the stone was dark with water, but the stone itself was dry.\n“Is there room for you to get down here with me?” she asked.\nKit looked at the thin line of light under the board. He couldn't have put his nose through it.\n“Give me a minute,” he said. “This end looks loose.”\nKit got his front feet under the loose end and pulled. The board came toward him with a scrape. Then it stopped so fast that his feet came off it and he fell back into the mud."
+    },
+    {
+     "text": "“What was that?” his sister asked.\n“Me falling over.”\n“Are you all right?”\n“Yes. I just wish I'd fallen somewhere dry.”\nHe got up and looked at the board again. This time he saw what held it. A bent nail stuck out of the wood above it. The head of the nail had caught the board as it moved. Kit pushed the board up a little and tried to pull it past the nail. It slid right back down and caught in the same place.\nThere was a small gap now between the end of the board and the side of the steps. Kit could see his sister's nose through it. When she leaned forward, her whiskers came through, too.\n“Could you get your head through?” he asked.\nShe tried. “Only the front of it.”\n“A mouse could get through,” Kit said.\n“Ask it how,” she said.\nKit pushed at the nail with one foot. It didn't move. He was about to try again when he heard his sister take a quick breath.\n“Are your feet still dry?” he asked."
+    },
+    {
+     "text": "“Yes. But the water's getting closer to my stone.”\nKit looked through the gap. A little stick floated past her. It turned once and was gone under the bottom step.\n“Can you get me out now?” she asked.\nHe wanted to say yes so badly that he almost did.\n“I need a little more time,” he said. “Can you stay where you are?”\nFor a moment he could hear only the rain. He put one foot against the board so she could see it.\n“I can wait if you keep talking,” she said.\n“All right.” Kit looked down at his feet. Now that he had to think of something to say, all he could think about was the nail. He took his foot off the board and lay down with his nose by the gap.\n“Do you remember the time you sat on my head?” he asked.\n“You told me I could wake you up,” she said.\n“I thought you'd call my name.”\n“I did. Twice.”\nKit remembered that morning. He'd been warm in the den, with his nose under his tail. In his dream, he was trying to get past a big rock. Then he opened his eyes and saw one little foot beside his nose."
+    },
+    {
+     "text": "“I thought you were a rock,” he said.\n“A rock with feet?”\n“I was asleep. It made sense then.”\n“Anyway, it worked. You woke up.”\n“I had to. You sat on my ear. I could hear your belly making noises.”\nHer laugh came out in two little bursts. Then Kit laughed, too. He lay with his chin in the mud and was glad she couldn't see him very well. He had so much mud on his face by now that she might think the rock had come back for her.\n“What did my belly say?” she asked.\n“Get up, Kit. I'm hungry.”\n“That sounds like me,” she said, and laughed again.\nAcross the stream, Fern stood where Kit had last seen her. She took a few steps along the edge, then stopped. The water ran fast between them. Kit lifted his head so she could see him, but he stayed close to the gap.\n“Can you see Mom?” his sister asked.\n“Yes. She's looking right at us.”\n“Wave for me.”\nKit raised a muddy foot. Across the water, Fern raised hers."
+    },
+    {
+     "text": "“She waved back,” he said.\nHis sister moved a little on the stone. Kit heard one of her feet touch the water and come up again.\n“It's cold,” she said.\n“Keep that foot up here where I can see it.”\nA small foot came into view behind the gap. There was a drop of water on the end of one toe. Kit put his own foot next to hers on his side of the board. They couldn't quite touch.\n“Tell me another thing I did,” she said.\nKit looked at her foot and thought of the day she'd tried to catch her own tail.\n“Well,” he said, “there was that time you ran around in a circle until you fell over.”\n“Oh, that was a good day,” she said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "loose",
+     "def": "able to move because it is not held tightly"
+    },
+    {
+     "word": "scrape",
+     "def": "a rough sound made when one thing moves hard against another"
+    },
+    {
+     "word": "nail",
+     "def": "a small, thin piece of metal with a sharp end, used to hold things together"
+    },
+    {
+     "word": "gap",
+     "def": "an open space between two things"
+    },
+    {
+     "word": "whiskers",
+     "def": "the long hairs near an animal's nose and mouth"
+    },
+    {
+     "word": "bursts",
+     "def": "short, sudden sounds here"
+    }
+   ],
+   "read_aloud": "“I can wait if you keep talking,” she said.\n“All right.” Kit looked down at his feet. Now that he had to think of something to say, all he could think about was the nail. He took his foot off the board and lay down with his nose by the gap.\n“Do you remember the time you sat on my head?” he asked.",
+   "questions": [
+    {
+     "q": "What was Kit's sister sitting on?",
+     "choices": [
+      "A wet step",
+      "A dry stone",
+      "A wide board",
+      "A little stick"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What kept the board from moving far enough?",
+     "choices": [
+      "A heavy stone",
+      "Kit's foot",
+      "A fallen stick",
+      "A bent nail"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Kit say could fit through the gap?",
+     "choices": [
+      "A mouse",
+      "A little fox",
+      "His front foot",
+      "His sister's head"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Kit's sister ask him to do while she waited?",
+     "choices": [
+      "Go get Fern",
+      "Look for a mouse",
+      "Keep talking",
+      "Pull on the nail"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did Kit's sister once wake him up?",
+     "choices": [
+      "She pulled his tail.",
+      "She sat on his head.",
+      "She ran in circles.",
+      "She put a stick by his nose."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Cries under the steps",
+    "Sister on a stone",
+    "Board catches on nail",
+    "Room for a mouse",
+    "Sister asks for talk",
+    "Kit's story makes her laugh"
+   ],
+   "dictation": [
+    "His sister sat on a flat stone with all four feet close together.",
+    "A bent nail stuck out of the wood above it.",
+    "A small foot came into view behind the gap."
+   ]
+  },
+  {
+   "id": "s5-u10-c3",
+   "n": 3,
+   "title": "The Way Around",
+   "pages": [
+    {
+     "text": "Kit had just made his little sister laugh. Now he could hear her feet move on the stone behind the board.\n\"Can you pull it again?\" she asked.\nKit caught the edge of the board with his teeth. He pulled until his feet slid in the wet grass. The board moved a little and then caught on the nail again. Through the gap he could see one of his sister's eyes.\n\"Still room for a mouse,\" he said.\n\"I wish we knew one.\"\nAcross the stream, Fern stood with her front feet in the water. A stick came past her, went round once, and shot away so fast that Kit lost sight of it.\nFern stepped back. \"Is there a way in from the back?\"\nKit looked at the wall of the boat house. He had come straight to the steps when he heard his sister cry. He had never been around the back.\n\"I'll look,\" he called.\nHis sister put her nose to the gap. \"Will I still hear you?\"\n\"I'll call at every corner,\" Kit said. \"You can tell me if I miss one.\""
+    },
+    {
+     "text": "Kit ran along the wall where the grass was thin and flat from the rain.\n\"First corner!\" he called.\n\"Heard you!\" came the answer. It was so faint that he almost went back to make sure she had said it.\nAt the back of the boat house, the ground went up. Kit had to climb over a wet branch to get close to the wall. There was no door there. There was only a pile of dead leaves and a round hole low in the wall. A leaf stuck out of the hole like a little brown tongue.\nKit pulled the leaf free. Behind it was the mouth of an old drainpipe. He put one foot inside. The bottom was wet, but there was no water running through it. He could fit his head in, and when he leaned forward, his shoulders went in too.\nHe backed out again. He wanted to know where the pipe went before he put the rest of himself in it.\n\"Second corner!\" he called.\nThis time he heard only the stream. Then he put his nose back into the pipe. The sound of the stream grew quieter, and from somewhere ahead came a small cough."
+    },
+    {
+     "text": "\"Can you hear me in here?\" Kit called into the pipe.\n\"Kit?\" His sister sounded much closer now. \"How did you get under the steps?\"\n\"I'm at the back of the boat house. I found a pipe. Can you see the other end?\"\nFor a moment all he heard was his own breath.\n\"There's a round hole next to my stone,\" she said. \"I thought it was just a shadow.\"\nKit moved to one side to let more light into the pipe.\n\"Oh,\" she said. \"I can see a little bit of light now. It looks like the moon when it's very thin.\"\n\"That's where I am. Try coming toward it.\"\nHe waited for the sound of her feet. A drop of water fell off the roof and landed right between his ears. He shook his head and waited some more.\n\"I put a foot in,\" she said at last. \"Then I took it out again.\"\n\"Was the ground too wet?\"\n\"I don't know. I can't see where my feet go. When I look down, it feels like there's nothing there at all.\""
+    },
+    {
+     "text": "Kit looked into the pipe again. From outside, he could see where to put his first foot. After that, the dark hid everything. He thought about how it would feel to leave the stone when it was the one place she knew was safe.\n\"Stay on the stone,\" he said. \"I'll crawl in and meet you.\"\n\"Won't it be dark for you too?\"\n\"Yes,\" he said. He tried to think of something more to say. Then he looked back at the wall and remembered how far away her voice had sounded at the first corner. \"It was worse when I couldn't hear you.\"\nSomething tapped inside the pipe. Kit lifted his head.\n\"That's me,\" she said. \"I'm tapping the stone with my foot.\"\nShe did it twice more, with a little wait between the taps. Kit tapped the bottom of the pipe in answer.\n\"Yours sounds better,\" she said.\n\"I've got a whole pipe to tap on.\"\nHe heard her laugh, just a little. He tapped once more and went back around the first corner to tell Fern what he had found."
+    },
+    {
+     "text": "Kit stopped where he could see Fern across the stream. She was walking up and down beside the water. She stopped as soon as she saw him.\n\"There's a pipe!\" he called. \"It goes right to her stone. I can fit.\"\nFern looked past him at the steps. Kit followed her eyes. The strip of grass below the bottom step looked much smaller than it had before.\n\"Where does the pipe come out?\" she called.\n\"At the back, where the ground goes up.\"\nFern raised her head to look up the hill. \"When you come out, go straight up. I'll find a place to cross.\"\nKit ran back to the pipe. He was out of breath when he got there, and he had to wait a moment before he could speak.\n\"I'm here,\" he said.\n\"I saved you a bit of stone,\" his sister called. \"I moved over.\"\nKit wished he could see her face. He lowered his head and put both front feet into the pipe. The wet bottom felt cold under his toes. He bent his legs until his belly almost touched the ground, then pushed himself forward. Behind him, the last bit of light fell across his back."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "edge",
+     "def": "The part of something where it ends."
+    },
+    {
+     "word": "faint",
+     "def": "Hard to hear or see."
+    },
+    {
+     "word": "drainpipe",
+     "def": "A long, round tube that carries water away."
+    },
+    {
+     "word": "leaned",
+     "def": "Moved part of the body forward, back, or to one side."
+    },
+    {
+     "word": "strip",
+     "def": "A long, thin piece or area."
+    },
+    {
+     "word": "belly",
+     "def": "The soft part of the body below the chest."
+    }
+   ],
+   "read_aloud": "Kit looked into the pipe again. From outside, he could see where to put his first foot. After that, the dark hid everything. He thought about how it would feel to leave the stone when it was the one place she knew was safe.",
+   "questions": [
+    {
+     "q": "What does Fern ask Kit to look for?",
+     "choices": [
+      "A way in from the back",
+      "A stick in the stream",
+      "A mouse in the grass",
+      "A dry place on the hill"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is sticking out of the hole Kit finds?",
+     "choices": [
+      "A nail",
+      "A stick",
+      "A leaf",
+      "A stone"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Kit's sister pull her foot out of the pipe?",
+     "choices": [
+      "She hears Fern call.",
+      "She can't see where to step.",
+      "She wants to move the board.",
+      "She sees water running in."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Kit's sister make a sound for him to hear?",
+     "choices": [
+      "She hits the board.",
+      "She drops a stick.",
+      "She stamps on a step.",
+      "She taps the stone."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where does Fern tell Kit to go after he comes out?",
+     "choices": [
+      "Down to the stream",
+      "Straight up the hill",
+      "Back to the steps",
+      "Around the boat house again"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Fern asks about the back",
+    "Kit finds a drainpipe",
+    "His sister answers",
+    "The pipe feels too dark",
+    "She taps the stone",
+    "Kit goes in"
+   ],
+   "dictation": [
+    "At the back of the boat house, the ground went up.",
+    "A drop of water fell off the roof and landed right between his ears.",
+    "The wet bottom felt cold under his toes."
+   ]
+  },
+  {
+   "id": "s5-u10-c4",
+   "n": 4,
+   "title": "Right Behind You",
+   "pages": [
+    {
+     "text": "Kit put his head into the pipe. The air smelled like wet leaves. When he took another step, water fell from the top of the pipe and ran down the back of his neck.\n“I'm in,” he called.\n“Can you see me?” his sister asked.\n“Not yet. Say something else.”\n“What should I say?”\n“That was good. Say that again.”\n“What should I say?” she asked, a little louder this time.\nKit smiled and went on. The pipe was so low that he had to keep his head down. There was mud under his paws. At first it was soft, and he could walk through it. Then it got slippery. One of his back feet went out from under him. He fell on his side with a gasp.\n“Kit?”\nFor a moment he could hear only his own quick breath. He tried to get up, but one foot began to slide again. He lay still.\n“Take your time. I know where you are.”\nHis sister sounded close. Kit turned his head toward her voice. There was a little gray light up ahead."
+    },
+    {
+     "text": "Kit moved one foot until it touched the side of the pipe. He pushed against the side and got up. This time he took very small steps. He let each foot come to rest before he moved the next one.\n“I'm almost there,” he said.\n“I can see your nose.”\n“Only my nose?”\n“Now I can see one ear. Oh, Kit, you're all brown on that side.”\n“Wait till you see the other side.”\nHis sister laughed. Kit came out of the pipe and lifted his head. There she was, sitting with all four paws close together on the dry stone. A little daylight came through the gap by the board. He could see her eyes and the way her ears stood up when she looked at him.\n“You heard me fall,” he said.\n“I heard you stop talking.”\nKit put one foot on the stone, and his sister moved over just enough to let him stand beside her. He wanted to stay there for a minute. Then he looked through the gap. The water was much closer to the steps than it had been before."
+    },
+    {
+     "text": "Kit turned around on the stone. The pipe looked darker from this end. He could see why his sister had stayed where she was.\n“I'll go first,” he said. “Keep close enough to hear me.”\n“I can hear you from here.”\n“I mean when I'm inside.”\nHis sister looked down at the pipe. One of her front paws lifted, then went back down on the stone.\n“Remember when you sat on my head?” Kit asked.\n“You already told me that story.”\n“I left something out. I was having a dream. I thought a tree had fallen on me.”\n“A whole tree?” she asked.\n“A little one,” said Kit. “With a very heavy bottom.”\nShe gave him a small push with her nose. Kit stepped into the pipe and heard her step down after him.\n“There's a drip right here,” he said. “It got me on the neck when I came in.”\nA drop hit the top of his head.\n“It got me again,” he said.\nHis sister laughed right behind him. A moment later she said, “Oh! Now it got me, too.”"
+    },
+    {
+     "text": "When Kit came to the mud, he felt a shiver go down his back. He put one foot against the side of the pipe, where it had held him before.\n“This is where I fell,” he said. “Put your feet over here by the side.”\n“Which side?”\n“The side my tail is touching.” He moved his tail until it brushed the wall. A small nose touched it, and then he heard his sister take a step.\n“Like that?” she asked.\n“Just like that. I'm going to take another step now.”\nKit took one step and waited for her to take hers. He told her when the mud got soft again. Then he told her he could see the opening. It was a small gray circle at first, but it grew with every step.\n“Can you see it now?” Kit asked.\n“All I can see is your bottom.”\nKit laughed so hard that he had to stop. Then he lowered his head and took the last few steps. He climbed out and moved to one side. A moment later, his sister's muddy nose came out into the light."
+    },
+    {
+     "text": "His sister got her front paws onto the ground outside the pipe. Her back feet slid, and for a second Kit thought she might go right back in. She gave one hard push and came out beside him.\n“Up the hill,” Kit said.\nThey ran around the back of the boat house. From there Kit could see the steps. Water touched the bottom step just as they went past it. A leaf came along on the water, bumped the step, and went on.\n“Don't stop here,” he said.\n“I'm right behind you.”\nThe hill was wet, and near the top it got so steep they had to scramble. Kit caught hold of some grass with his front paws and pulled himself up. His sister came up beside him and dropped down in the grass. Kit dropped down, too. He could feel his heart going fast against the ground.\nDown by the river, the water kept moving. Up here, the grass was wet and cold, but the ground was still under them.\nAfter a while his sister said, “What did the tree in your dream look like?”\nKit turned his head to look at her. “A lot like you.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "pipe",
+     "def": "A long, round thing with an open space inside for water or air to go through."
+    },
+    {
+     "word": "mud",
+     "def": "Wet earth that is soft and sticks to your feet."
+    },
+    {
+     "word": "paws",
+     "def": "The feet of animals like cats and dogs."
+    },
+    {
+     "word": "slippery",
+     "def": "Easy to slide on or hard to hold."
+    },
+    {
+     "word": "gasp",
+     "def": "A quick breath you take when you are hurt, afraid, or surprised."
+    },
+    {
+     "word": "drip",
+     "def": "A small drop of water that falls."
+    },
+    {
+     "word": "shiver",
+     "def": "A small shake that happens when you are cold or afraid."
+    },
+    {
+     "word": "scramble",
+     "def": "To climb quickly, using your hands and feet to help you."
+    }
+   ],
+   "read_aloud": "Kit took one step and waited for her to take hers. He told her when the mud got soft again. Then he told her he could see the opening. It was a small gray circle at first, but it grew with every step.",
+   "questions": [
+    {
+     "q": "Why did Kit fall inside the pipe?",
+     "choices": [
+      "His sister pushed him.",
+      "He slipped in the mud.",
+      "He hit his head.",
+      "A board fell on him."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Kit's sister say after he fell?",
+     "choices": [
+      "Go back outside.",
+      "I can see your nose.",
+      "Wait for Fern.",
+      "Take your time."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where was Kit's sister when he reached her?",
+     "choices": [
+      "On a dry stone.",
+      "On the bottom step.",
+      "In the grass.",
+      "On the board."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Kit show his sister which side of the pipe to walk along?",
+     "choices": [
+      "He pointed with his nose.",
+      "He turned around.",
+      "He touched the side with his tail.",
+      "He kicked the mud."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the water reach as the foxes ran past the steps?",
+     "choices": [
+      "The top step.",
+      "The bottom step.",
+      "The top of the hill.",
+      "Kit's back."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Kit slips in mud",
+    "His sister calls out",
+    "Kit reaches the stone",
+    "Kit leads her back",
+    "Water touches the step",
+    "Both reach the hilltop"
+   ],
+   "dictation": [
+    "He let each foot come to rest before he moved the next one.",
+    "A leaf came along on the water, bumped the step, and went on.",
+    "Her back feet slid, and for a second Kit thought she might go right back in."
+   ]
+  },
+  {
+   "id": "s5-u10-c5",
+   "n": 5,
+   "title": "A Dry Place to Sleep",
+   "pages": [
+    {
+     "text": "At the top of the hill, Kit stopped to look back. Water covered the bottom step of the boat house. From up here, the hole where he and his sister had come out of the pipe looked so small that he could hardly believe they had both fit through it.\nHis sister sat down beside him. She lifted one muddy paw, looked at it, and put it down again.\n“I'm going to wash that later,” she said.\n“Which one?” Kit asked.\nShe looked down at all four. “I haven't decided yet.”\nKit laughed, but he kept looking across the stream. Fern had been right across from the boat house when he went into the pipe. Now he couldn't see her anywhere.\n“Where's Mom?” his sister asked.\nJust then, Kit saw Fern come out from behind a tree. She was walking up the far bank, away from them. Every few steps she stopped to look at the water.\nKit called to her. Fern looked up at once.\n“Stay up there!” she called. “I'm looking for a way across.”\nKit and his sister walked along the top of the hill, keeping Fern in sight. Here the stream turned, and for a moment the trees hid her again. Then they heard her call from farther up the bank."
+    },
+    {
+     "text": "“Look what I found!”\nA fallen tree lay across the stream. Its top rested well up on their side, and the water ran fast under it. Fern stepped onto the tree and lowered her head. She took one slow step, then another.\nKit felt his sister press against his side. In the middle of the tree, Fern stopped to set her feet steady. Then she went on. When she reached the other side, she jumped down into the wet grass.\nHis sister ran along the top of the hill to meet her. She went so fast that when Fern came up over the edge, she almost ran right into her.\nFern pulled her close with one front leg. By the time Kit got there, his sister was trying to tell Fern everything at once.\n“Start with this,” Fern said. “Are you both all right?”\nKit put his head against her. “We are now.”\nFern looked at their feet and noses. Then she looked back at the boat house. From where they stood, they could see water washing over the bottom step."
+    },
+    {
+     "text": "“Can we go home?” Kit asked.\nFern looked down the hill toward the tree where they lived. “There's too much water down there. I know a place up here where we can sleep.”\n“Do we have to go far?” his sister asked.\n“See those rocks?” Fern pointed with her nose. “Just that far.”\nHis sister looked at the rocks, then down at her feet. “I think I can do that.”\nThey followed Fern through the wet grass. At the rocks, Kit saw a bit of green moss and a dark opening low to the ground. Fern went in first. Kit heard her move around inside and then turn back.\n“Come feel the floor,” she said.\nKit put one paw inside. The ground was dry. He had been walking on wet grass for so long that he put his other front paw in just to feel it, too.\n“Move over,” his sister said. “I want some dry.”\nThey went into the hollow among the rocks. There was room for all three if they lay close together. Kit tucked his cold feet under himself. His sister turned around twice and sat down with her back against Fern."
+    },
+    {
+     "text": "For a while, all Kit could hear was water running down the hill. Then Fern asked, “What happened in the pipe?”\n“Kit came to get me,” his sister said.\n“I slipped on the way in,” Kit said. “My feet went out from under me, and I hit my side. For a minute I just lay there. Then she said, ‘Take your time. I know where you are.’ So I got up. I could tell where she was, too.”\n“Did you know he was coming?” Fern asked her.\n“I heard him slip,” she said. “And then he got so quiet. I wanted him to know I was still there.”\n“I was glad you said something,” Kit told her. “You sounded like you knew I could get up.”\nHis sister thought about that. “Well,” she said, “you usually do.”\nFern lay down, and Kit curled up close to her. His sister was quiet for so long that he thought she had already gone to sleep. Then she rested her head on his back.\n“I'll wake you up the nice way next time.”"
+    },
+    {
+     "text": "Kit opened one eye. “What did you do last time?”\n“You know what I did.”\n“I want to hear you say it.”\n“I sat on your head,” she said. “I was little.”\n“That was two days ago.”\n“I was a little littler.”\nFern laughed softly. Kit felt it where his side touched hers. He wanted to ask his sister what the nice way was, but her head was getting heavy on his back. He could feel her breathe, slow and warm, through his wet fur.\nOutside, the stream was still loud. A drop of rain fell just inside the opening, well away from their feet. Kit watched the gray light on the stone until his eyes closed. By then his feet were warm, and he had forgotten what he was going to ask."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "fallen",
+     "def": "Down on the ground after falling."
+    },
+    {
+     "word": "steady",
+     "def": "Firm and able to stay in place."
+    },
+    {
+     "word": "moss",
+     "def": "A small green plant that grows in soft bits on rocks, trees, or the ground."
+    },
+    {
+     "word": "hollow",
+     "def": "An open space inside something or between rocks."
+    },
+    {
+     "word": "tucked",
+     "def": "Put something close in or under something else."
+    },
+    {
+     "word": "curled up",
+     "def": "Lay down with the body bent and the legs pulled in close."
+    }
+   ],
+   "read_aloud": "At the top of the hill, Kit stopped to look back. Water covered the bottom step of the boat house. From up here, the hole where he and his sister had come out of the pipe looked so small that he could hardly believe they had both fit through it.",
+   "questions": [
+    {
+     "q": "How did Fern get across the stream?",
+     "choices": [
+      "She swam across.",
+      "She walked on a fallen tree.",
+      "She went through the pipe.",
+      "She jumped from rock to rock."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Fern meet Kit and his sister?",
+     "choices": [
+      "Under the steps",
+      "Inside the pipe",
+      "At their old home",
+      "At the top of the hill"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Fern take them to a hole among the rocks?",
+     "choices": [
+      "They needed a dry place to sleep.",
+      "They were looking for food.",
+      "They wanted to watch the river.",
+      "They heard someone calling."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Kit's sister do when he slipped?",
+     "choices": [
+      "She ran out of the pipe.",
+      "She called for Fern.",
+      "She told him to take his time.",
+      "She pulled him to his feet."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Kit's sister say she would do next time?",
+     "choices": [
+      "Sleep by the opening.",
+      "Wake him up the nice way.",
+      "Wash her feet first.",
+      "Tell Fern another story."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Fern follows the bank",
+    "Fern crosses the stream",
+    "Together on the hill",
+    "A dry hole",
+    "Kit tells Fern",
+    "A promise at bedtime"
+   ],
+   "dictation": [
+    "At the top of the hill, Kit stopped to look back.",
+    "When she reached the other side, she jumped down into the wet grass.",
+    "A drop of rain fell just inside the opening, well away from their feet."
+   ]
+  }
+ ]
+}

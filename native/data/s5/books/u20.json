@@ -1,0 +1,615 @@
+{
+ "unit": 20,
+ "title": "The Bell Across the Creek",
+ "kind": "Animal story",
+ "names": [
+  "Pip",
+  "Moss",
+  "Fern"
+ ],
+ "keys": [
+  "Three rings for supper",
+  "Fern across the creek",
+  "Rain washes bridge away",
+  "Pip gets Moss",
+  "Stone bridge uphill",
+  "Fern leaves the path",
+  "Bell helps find Fern",
+  "Soup and a plan"
+ ],
+ "journal": [
+  "What is the first thing Pip learns when he runs to the creek? Write how he might feel.",
+  "Think of a time a street was blocked while you were driving for work. How did you find another way?",
+  "What made Pip think the bell might help him find Fern?",
+  "Think of a time someone helped you during a hard day of driving. What did they do?"
+ ],
+ "opinion": [
+  "Do you think Fern should have asked Pip to come with her to pick berries? Why?",
+  "Do you think Pip was right to leave Fern and get Moss? Why?",
+  "Do you think you would remember a small thing like the bell when you were worried? Why?",
+  "Do you think Fern made a good choice when she got out of the rain? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from the first supper bell to the last.",
+ "model_summary": "Pip and his little sister Fern ring a bell three times when supper is ready. One day, heavy rain washes away the footbridge while Fern is picking berries on the other side. Pip tries to cross, but the water is too strong. He gets his neighbor Moss, and they cross a stone bridge farther up the creek. Fern has left the path to get out of the rain. Pip rings the supper bell, and Fern calls back from under a fallen tree. Her foot hurts, so Pip carries her home. Over soup, they choose a dry place to wait if they ever lose each other again.",
+ "chapters": [
+  {
+   "id": "s5-u20-c1",
+   "n": 1,
+   "title": "Three Rings",
+   "pages": [
+    {
+     "text": "Every evening, Pip and his little sister Fern rang the bell by their back door. Three rings meant supper was ready. Across the garden, in a low house under a big tree, their neighbor Moss would put down whatever he was doing and come over.\nOne evening Fern rang the bell twice, then held it still.\n\"What are you doing?\" asked Pip.\n\"I want to see what he does.\"\nMoss opened his door. The old badger stood there with one hand on his walking stick.\n\"Two rings,\" he called. \"Does that mean I should bring half a spoon?\"\nFern laughed so hard that the bell rang all by itself. Moss shut his door and came up the path.\n\"Good thing you finished,\" he said. \"I don't know how to cut a spoon in half.\"\nPip was a rabbit who liked to have supper ready by the time Moss reached the door. Fern was a rabbit who liked to keep Moss talking on the step. By the time they all sat down that evening, Pip had already eaten two pieces of bread."
+    },
+    {
+     "text": "The next day, Pip was cutting carrots for soup when Fern came into the kitchen with a little bowl.\n\"I'm going to get berries,\" she said. \"There were lots of red ones across the creek yesterday.\"\nPip looked out the window. The sky over the trees had turned gray, but there was still sun on the garden wall.\n\"Come back if it starts to rain,\" he said.\n\"I'll be back before you put the bowls out.\"\nFern set her bowl on the table and took the biggest one from the shelf.\n\"For all those berries?\" Pip asked.\n\"For all the ones I don't eat on the way home,\" she said.\nFrom the kitchen window, Pip watched her run down the path. He could see the footbridge through a space between two trees. Fern always took the last two steps in one jump. This time she did it with the big bowl held high over her head. Pip raised his hand, but she'd already turned toward the trees on the other side. The last thing he saw was the white bowl."
+    },
+    {
+     "text": "Pip put the carrots in the pot. He got out three bowls and then put them back. He had plenty of time before supper. He cut the bread and ate the little piece at the end, which usually went to Fern.\nThe first drops fell while Pip was washing the knife. He heard them on the roof and looked up. By the time he dried his hands, rain was running down the window. He could still see the garden wall, but the trees beyond it had almost disappeared.\nHe went to the back door and called Fern's name. He waited, holding the door open with one foot. He could hear water falling from the roof and hitting the ground. For a moment he thought he heard feet on the path. He leaned out a little farther, but there was nothing there.\n\"Come on, Fern,\" he said to himself.\nHe looked at the bell. Fern knew what it meant, and it was much louder than he was. Pip took it down and slipped it into his pocket so he could keep both hands free on the wet path."
+    },
+    {
+     "text": "Pip moved the soup off the heat and ran outside. The rain hit his face so hard that he had to look down. He passed the garden wall and went between the two trees. From there he could usually hear the creek, a soft sound he sometimes forgot was water. Now it was so loud that he almost missed the sound of his own feet.\nAt the last turn, he reached out for the wooden rail of the footbridge. His hand closed on air.\nPip stopped. The bridge was gone. He could see where it had been, because the path on the far bank still came right down to the water. On his side, one short piece of wood stuck out over the creek. A basket would have been too wide to set on it.\nA branch went past, turning in the brown water. Pip watched it hit a rock and shoot away. He had walked to that rock in the summer without getting his knees wet. Now he could only see its top.\nPip could see the path on the other side, but Fern wasn't on it. He moved a few steps along the bank. From there he could see the first berry bush. One little red berry hung from a low branch. He stared at it until he was sure it was a berry and not the tip of Fern's red scarf."
+    },
+    {
+     "text": "\"Fern!\" he called.\nHe tried again, louder this time. A thin sound came from across the creek. He held still to listen. There it was again, and this time he could hear his name.\n\"Fern, where are you?\"\nSomething white moved beside the berry bush. It was the big bowl. Fern set it on the grass and stepped out where he could see her. Her ears were wet and lay flat against her head. She took one step down the path. Then she looked at the water and stopped. Pip wanted to tell her to come home, the way he did when she stayed out too late. Before he could think what to say, Fern called to him.\n\"I'm here, Pip. But I can't get back.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "supper",
+     "def": "The meal you eat in the evening."
+    },
+    {
+     "word": "badger",
+     "def": "An animal with short legs that often lives in a hole in the ground."
+    },
+    {
+     "word": "berries",
+     "def": "Small, soft fruits like the red ones Fern picks."
+    },
+    {
+     "word": "creek",
+     "def": "A small river."
+    },
+    {
+     "word": "footbridge",
+     "def": "A bridge made for people to walk across."
+    },
+    {
+     "word": "rail",
+     "def": "A long piece of wood or metal you can hold at the side of a bridge or stairs."
+    },
+    {
+     "word": "bank",
+     "def": "The ground along the side of a river."
+    }
+   ],
+   "read_aloud": "The first drops fell while Pip was washing the knife. He heard them on the roof and looked up. By the time he dried his hands, rain was running down the window. He could still see the garden wall, but the trees beyond it had almost disappeared.",
+   "questions": [
+    {
+     "q": "What do three rings tell Moss?",
+     "choices": [
+      "Fern is home.",
+      "Supper is ready.",
+      "Rain is coming.",
+      "The bridge is open."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Fern cross the creek?",
+     "choices": [
+      "To visit Moss.",
+      "To wash a bowl.",
+      "To look for Pip.",
+      "To pick berries."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Pip put in his pocket before he leaves?",
+     "choices": [
+      "The bell.",
+      "A piece of bread.",
+      "A spoon.",
+      "A little bowl."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Pip find when he reaches the creek?",
+     "choices": [
+      "Moss is waiting.",
+      "The water is low.",
+      "The bridge is gone.",
+      "Fern is on his side."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Fern tell Pip at the end?",
+     "choices": [
+      "She lost her bowl.",
+      "She can't get back.",
+      "She is ready for supper.",
+      "She can see Moss."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Three rings for supper",
+    "Fern goes for berries",
+    "Pip makes soup",
+    "Hard rain begins",
+    "The bridge is gone",
+    "Fern can't get back"
+   ],
+   "dictation": [
+    "Fern always took the last two steps in one jump.",
+    "The first drops fell while Pip was washing the knife.",
+    "A branch went past, turning in the brown water."
+   ]
+  },
+  {
+   "id": "s5-u20-c2",
+   "n": 2,
+   "title": "Wait for Me",
+   "pages": [
+    {
+     "text": "Pip could hear Fern, but for a moment he couldn't see her. Then she moved out from under a tree on the far bank. She held her basket over her head. It was such a little basket. It hardly kept the rain off her ears.\n\"I'm coming,\" Pip called.\nHe put one foot into the creek. The water was cold, but he could feel the stones under his foot. He took another step. At once the water tugged at his legs. One foot slipped, and suddenly he couldn't feel the bottom at all.\nPip grabbed a low branch with both hands. It bent, and its wet leaves brushed his face. He held on as hard as he could and pulled himself back. At last his feet found the stones again. He took one slow step, then another, until he was back on the grass.\n\"Pip!\" Fern called.\n\"I'm all right,\" he said. His legs were still shaking. He sat down hard and looked at the water. He had only taken two steps. He couldn't believe how far the creek had almost carried him."
+    },
+    {
+     "text": "Across the creek, Fern set her basket down. She took a step toward the water.\n\"Stay there!\" Pip called. It came out so loud that Fern stopped right away.\n\"I was only trying to see you,\" she said.\nPip stood up so she could. \"Stay by the path. I'm going to get Moss.\"\n\"Will you be long?\"\nPip almost said no. Moss lived close by, but what if he didn't know a way across? Pip looked at the place where the footbridge had been. He could still see two posts on Fern's side. Between them there was nothing but gray water.\n\"I'll come back as fast as I can,\" he said.\nFern picked up her basket again. \"I got enough for all three of us. I counted.\"\nPip tried to smile. \"Good. I'm going to want some.\"\nFern went back to the path and sat down beside it. Pip could see her white feet sticking out from under the basket. He held up a hand. She held up hers. Then he turned and ran.\nMoss opened his door with a spoon in his hand. His house smelled of warm bread. Pip had been there that morning, and it seemed like a very long time ago."
+    },
+    {
+     "text": "\"The footbridge is gone,\" Pip said. \"Fern's on the other side. I tried to get to her, but I couldn't.\"\nMoss put the spoon down. \"Where did you leave her?\"\n\"By the path near the berries. I told her to wait. Can we get there some other way?\"\nMoss looked out at the rain. \"There was a stone bridge farther up the hill. I used to go that way when I was young. I haven't been up there in years.\"\n\"Is it still there?\"\n\"I think so.\" Moss took his walking stick from beside the door. \"Come on. You can show me just where you left her.\"\nPip moved aside to let him out. The old badger stepped down slowly. Pip wanted to run ahead, but he didn't even know which way to go. He waited at the gate while Moss came down the steps.\nFrom the gate, they could see the path down to the creek. Pip started toward it, but Moss pointed uphill with his stick.\n\"We'll get a look from up there,\" he said. \"It'll save us a trip down.\""
+    },
+    {
+     "text": "They went up the grassy slope. Pip could hear Moss's stick tap each time it came down. He tried to walk between the taps, one step for each tap, but he kept getting ahead. Then he would stop and look back.\nAt a break between the trees, he saw the far bank again. He could just make out the berry patch. He couldn't see the part of the path where Fern was sitting.\n\"There,\" he told Moss. \"Just past those bushes.\"\nMoss stood beside him and looked. \"All right. When we get across, we'll come down on her side.\"\nThey went on until the grass gave way to a muddy path. Pip slipped once and caught himself. Moss put his stick down in the mud and waited until it was steady. Then he took his next step. Pip watched where Moss put his feet and began to do the same.\nThe path turned away from the creek. Pip stopped at the turn. From there he could see the tree Fern had stood under when she first called to him. Rain dripped from his ears as he looked down at it."
+    },
+    {
+     "text": "\"She asked if I'd be long,\" he said.\nMoss stopped beside him. \"What did you tell her?\"\n\"I said I'd come back as fast as I could.\" Pip looked up at Moss. \"I wish I'd told her how to get to the bridge. She could be walking this way, too.\"\n\"Did you know about the bridge then?\"\nPip shook his head.\n\"Well,\" said Moss, \"you told her where to wait, so we know where to go.\"\nPip looked down once more. If Fern was still holding up her basket, she must be getting tired. He almost called to her, but from here even Moss might have trouble hearing him over the creek.\n\"Wait for me,\" he said quietly.\nThen he turned and caught up with Moss. The next time he wanted to look back, he kept walking until they reached the next bend."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "tugged",
+     "def": "Pulled hard."
+    },
+    {
+     "word": "brushed",
+     "def": "Touched lightly while going past."
+    },
+    {
+     "word": "uphill",
+     "def": "Toward the top of a hill."
+    },
+    {
+     "word": "slope",
+     "def": "Ground that goes up or down."
+    },
+    {
+     "word": "muddy",
+     "def": "Covered with soft, wet dirt."
+    },
+    {
+     "word": "steady",
+     "def": "Firm and still."
+    },
+    {
+     "word": "dripped",
+     "def": "Fell in small drops."
+    }
+   ],
+   "read_aloud": "Pip grabbed a low branch with both hands. It bent, and its wet leaves brushed his face. He held on as hard as he could and pulled himself back. At last his feet found the stones again. He took one slow step, then another, until he was back on the grass.",
+   "questions": [
+    {
+     "q": "What did Pip grab when his foot slipped?",
+     "choices": [
+      "A bridge post",
+      "A low branch",
+      "Fern's basket",
+      "Moss's stick"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Pip ask Fern to wait?",
+     "choices": [
+      "In the creek",
+      "At Moss's gate",
+      "On the hill",
+      "By the path"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Moss remember from when he was young?",
+     "choices": [
+      "A stone bridge",
+      "A boat by the creek",
+      "A road through town",
+      "A dry spot under a tree"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Pip get better at walking on the muddy path?",
+     "choices": [
+      "He took off his shoes",
+      "He held Moss's stick",
+      "He stepped where Moss stepped",
+      "He walked on a rail"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Pip keep looking back on the way up the hill?",
+     "choices": [
+      "He was looking for his house",
+      "He was worried about Fern",
+      "He wanted to pick berries",
+      "He had lost his walking stick"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Pip enters the creek",
+    "Grabs a low branch",
+    "Fern waits by the path",
+    "Moss remembers a bridge",
+    "They walk uphill",
+    "Pip keeps looking back"
+   ],
+   "dictation": [
+    "Pip grabbed a low branch with both hands.",
+    "Then he turned and caught up with Moss.",
+    "Pip looked at the place where the footbridge had been."
+   ]
+  },
+  {
+   "id": "s5-u20-c3",
+   "n": 3,
+   "title": "A Sound in the Rain",
+   "pages": [
+    {
+     "text": "The stone bridge was so low that Pip could see the creek through the spaces between the stones. He took one step onto it and stopped. The last time he had put a foot near that water, it had nearly pulled him in.\nMoss set his stick on the next stone. Tap.\n“Can you hear that?” he asked.\n“Just a little,” said Pip.\n“Then listen for it. One tap, one step.”\nPip kept his eyes on the end of the stick. Tap. He took a step. Tap. He took another. He was glad Moss went slowly, though a little while ago he had wanted him to go faster.\nAt last the end of the stick came down in soft earth. Pip stepped off the bridge and sank up to his toes in mud. He pulled his foot free with a wet pop.\n“Fern would laugh at that,” he said.\n“Tell her about it when we find her,” said Moss.\nPip looked down the path. From here, he could almost see the bush where Fern had waved to him.\nThey followed the path down the far bank. Rain ran down Pip’s ears and into his eyes. On this side of the creek, every bush seemed to lean across the path. Twice he pushed past wet leaves and thought he saw Fern just ahead. Twice it was only more leaves."
+    },
+    {
+     "text": "“There,” he said when they came to the berry patch. “That’s where she was.”\nHe knew the place by the flat stone beside the path. Fern had stood on it to reach the berries at the top of the bush. She always gave him a berry when he held a branch down for her. Once she gave him the smallest one and ate a great big one right in front of him.\n“I did all the reaching,” she had said, with her mouth full.\nNow the stone was empty. Pip went around the bush, stepping over the low branches. Moss went the other way. They met at the back, where the grass was long and wet.\n“Fern?” Pip called.\nHe could hardly hear his own voice over the roar of the creek.\nPip went back to the flat stone and stood on it. From there he could see the spot where the footbridge had been. He could see his own back door across the water. It looked near enough to run to.\n“Fern! We’re here!” he called.\nMoss called too. Pip could see his mouth move, but just then the creek hit a pile of sticks and sent them turning through the brown water. The sound of it filled the air."
+    },
+    {
+     "text": "They stood still and listened. Pip heard rain hit the leaves above his head. He heard water run off the flat stone. He waited for Fern’s voice until he felt sure he had heard it. Then he heard the same thin sound again. It was rain falling into a puddle just behind him.\n“I told her to stay by the path,” he said.\nMoss turned his head so Pip could speak close to his ear.\n“I told her I’d come back,” Pip said, more quietly this time.\n“And here you are,” said Moss. “Come look with me.”\nMoss bent down beside the biggest bush. Its leaves hung so low that they almost touched his head. He lifted one branch with his stick and pointed to a hollow just big enough for a small rabbit.\n“Put your hand there,” he said.\nPip put his hand on the earth under the leaves. It was dry. The grass in the middle lay flat, as if someone had been sitting on it. At the edge were two little bare places in the earth."
+    },
+    {
+     "text": "“She sits with her feet close together,” Pip said. He put two fingers on the bare places. “Like that.”\nMoss let the branch down. At once, drops fell through the leaves and landed on Pip’s hand.\n“It would have been dry here when she first sat down,” Moss said.\nPip looked out at the wet grass. He went a few steps one way, then a few the other. He could see no tracks at all. When he looked back at his own steps, the grass had already come up again.\n“Maybe she went to find better shelter,” said Moss. He stood up slowly and looked along the path. “She might still be close.”\nPip tried to call again, but his voice came out small. He had been so sure that if he could just get across the creek, he would see Fern. He had even thought about what he would say first. Now he would have been glad to hear her say anything at all, even that she had eaten every one of the berries.\nHe put his hands in his pockets to warm them. His fingers closed around something hard and cold. For a moment he could only think how odd it felt. Then he knew what it was.\nWhen he had run out of the house, the supper bell had been on the table by the door. He had put it in his pocket without even stopping to think.\n“Moss,” he said, and held it up between them.\nEach evening Fern listened for those three rings. Sometimes she came running before the last one.\nPip lifted the bell a little higher."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sank",
+     "def": "Went down into water or soft ground."
+    },
+    {
+     "word": "patch",
+     "def": "A small area where something grows."
+    },
+    {
+     "word": "roar",
+     "def": "A loud, deep sound."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "hollow",
+     "def": "A low place in the ground."
+    },
+    {
+     "word": "tracks",
+     "def": "Marks left on the ground by feet."
+    },
+    {
+     "word": "shelter",
+     "def": "A place that keeps you safe or dry."
+    }
+   ],
+   "read_aloud": "They stood still and listened. Pip heard rain hit the leaves above his head. He heard water run off the flat stone. He waited for Fern’s voice until he felt sure he had heard it. Then he heard the same thin sound again. It was rain falling into a puddle just behind him.",
+   "questions": [
+    {
+     "q": "What did Pip listen for as he crossed the stone bridge?",
+     "choices": [
+      "Fern’s laugh",
+      "Moss’s stick",
+      "The supper bell",
+      "Rain on leaves"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Pip find when he went around the berry bush?",
+     "choices": [
+      "Fern’s basket",
+      "A pile of stones",
+      "Fern eating berries",
+      "Moss and wet grass"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why was it hard to hear their calls?",
+     "choices": [
+      "The creek was loud.",
+      "They were far apart.",
+      "The path was closed.",
+      "The leaves were dry."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What made Pip think Fern had sat under the bush?",
+     "choices": [
+      "A broken stick",
+      "A wet stone",
+      "Two bare places",
+      "A pile of berries"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Pip find in his pocket?",
+     "choices": [
+      "A small stone",
+      "The supper bell",
+      "A handful of berries",
+      "A piece of wood"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Across the stone bridge",
+    "An empty berry patch",
+    "Calls lost in noise",
+    "Dry ground under leaves",
+    "No tracks in grass",
+    "Bell in Pip’s pocket"
+   ],
+   "dictation": [
+    "Pip kept his eyes on the end of the stick.",
+    "It was rain falling into a puddle just behind him.",
+    "His fingers closed around something hard and cold."
+   ]
+  },
+  {
+   "id": "s5-u20-c4",
+   "n": 4,
+   "title": "Under the Roots",
+   "pages": [
+    {
+     "text": "Pip took the supper bell out of his pocket. It was so wet that it almost slipped out of his paw.\nHe rang it three times.\nThen he waited. Back at home, three rings meant Moss could put down his book and come over for soup. Pip tried to think what they might mean to Fern out here in the rain.\n“Again,” said Moss.\nPip rang the bell three more times. This time, as soon as he was done, he held it against his coat to stop the sound. For a moment he heard only the rain and the creek.\n“Pip?”\nHe turned toward the water.\n“Pip, I'm over here!”\nMoss put a paw on his arm. “That came from behind us.”\nThey went back up the path, past the last of the berry plants. Pip looked between the trees. Then a little white paw came up out of the ground. It waved once and went down again.\n“Here,” called Fern. “Look down, Pip. You're looking too high!”\nA big tree had fallen near the path. Its roots stuck up in the air with dark earth still hanging from them. Pip got down on his knees. There was a space under the roots, and at the back of it were two very wet ears."
+    },
+    {
+     "text": "“Can you come out?” he asked.\n“I think so. Can you move a little? You're right where my head has to go.”\nPip moved. Fern crawled out on her front paws. When she tried to stand, one of her back feet touched the ground and she sat down hard.\n“Oh,” said Pip. “Your foot.”\n“I can stand on the other one,” Fern said. She got up to show him, but she had to catch his arm to stay up. “Walking is the part I can't do.”\nThere was mud on both her feet, but the hurt one looked bigger. Pip started to reach for it. Then he saw her pull it close to her body, so he took her paw instead.\nFern held on so hard that the bell in his other paw gave one little ring.\n“I'll carry you,” Pip said.\nFern looked at his back. “How do I get up there?”\nPip sat right down in the mud. “The same way you did when you were little.”\n“I was never that little,” said Fern, but she put her arms around his neck and let Moss help her up. Pip stood slowly. He could feel her trying to hold her hurt foot away from his side."
+    },
+    {
+     "text": "“Does it ache when I move?” he asked.\n“Only when you ask me about it.”\nHe heard the smile in her voice. He put the bell back in his pocket and walked three steps. Fern's grip grew tighter on the third.\n“Smaller steps,” she said.\nPip took a very small one.\n“Not that small.”\nMoss went ahead of them with his stick. At the first muddy spot, he pushed the end of it into the ground. It went in deep. He pulled it out with both paws.\n“Come around this side,” he said. “Put your feet where I put mine.”\nPip watched Moss's feet. Fern watched the ground over Pip's shoulder.\nThe path back to the stone bridge seemed longer with Fern on his back. At one turn, Moss stopped them and used his stick to lift a wet branch out of the way. At the next, he tried the mud on both sides before he found a place they could walk.\n“You can put me down for a bit,” Fern said.\nPip stopped beside a wide, flat stone. “Here?”"
+    },
+    {
+     "text": "Fern looked down at the stone. Then she put her cheek against his wet coat. “Maybe just stand still a minute.”\nSo they stood there. Moss waited a few steps ahead. Pip could hear Fern breathing and, farther down the hill, the water going past the place where the little footbridge had been.\n“Ready?” he asked at last.\nFern lifted her head. “Is the soup still on the stove?”\n“Yes. I took the pot off the fire.”\n“Did you put any carrots in it?”\n“Four.”\n“Four carrots or four pieces?”\n“Four carrots, Fern.”\nShe thought about that for a moment. “All right,” she said. “I'm ready.”\nAt last the trees opened up, and Pip saw the stone bridge. Rain ran down its sides. The creek was still loud here, but there was room for all that water to pass under the bridge.\nMoss stepped onto the first stone and felt the next one with his stick. “This one's wet,” he said. “Try the middle.”\nPip was about to follow when Fern leaned close to his ear.\n“I knew it was you when I heard the bell,” she whispered."
+    },
+    {
+     "text": "Pip turned his head a little. “Even the first time?”\n“I counted. Then I waited for you to do it again.”\n“Why didn't you call the first time?”\n“I did,” she said. “I was still all the way under the tree. So I got my head out and tried again.”\nPip could just see the end of one of her ears. He wanted to turn all the way around and look at her, but for that he would have to put her down. So he reached up and gave her paw a squeeze. Then he took his first step onto the bridge, right in the middle of the stone."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "roots",
+     "def": "The parts of a plant or tree that usually grow under the ground."
+    },
+    {
+     "word": "crawled",
+     "def": "Moved close to the ground on hands and knees or paws."
+    },
+    {
+     "word": "ache",
+     "def": "To hurt for a while."
+    },
+    {
+     "word": "grip",
+     "def": "The way someone holds on tight."
+    },
+    {
+     "word": "whispered",
+     "def": "Spoke very quietly."
+    },
+    {
+     "word": "squeeze",
+     "def": "a short, firm press with your hand"
+    }
+   ],
+   "read_aloud": "Moss stepped onto the first stone and felt the next one with his stick. “This one's wet,” he said. “Try the middle.”\nPip was about to follow when Fern leaned close to his ear.\n“I knew it was you when I heard the bell,” she whispered.",
+   "questions": [
+    {
+     "q": "How many times did Pip ring the bell before he first waited?",
+     "choices": [
+      "Once",
+      "Twice",
+      "Three times",
+      "Four times"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where did Fern go to get out of the rain?",
+     "choices": [
+      "Under a tree's roots",
+      "Behind a stone",
+      "Under the stone bridge",
+      "Beside the creek"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Pip carry Fern?",
+     "choices": [
+      "She was sleepy.",
+      "She wanted to see farther.",
+      "She had lost her shoes.",
+      "Her foot hurt."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Moss check the first muddy spot?",
+     "choices": [
+      "He put a stone in it.",
+      "He pushed his stick into it.",
+      "He touched it with his paw.",
+      "He stepped in with both feet."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What told Fern that Pip was near?",
+     "choices": [
+      "His bell",
+      "His steps",
+      "His coat",
+      "His voice"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Three rings, then three more",
+    "Fern under the roots",
+    "Fern's hurt foot",
+    "Pip carries Fern",
+    "Moss checks the mud",
+    "Fern knew the bell"
+   ],
+   "dictation": [
+    "Pip took the supper bell out of his pocket.",
+    "So he reached up and gave her paw a squeeze.",
+    "It was so wet that it almost slipped out of his paw."
+   ]
+  },
+  {
+   "id": "s5-u20-c5",
+   "n": 5,
+   "title": "Supper at Last",
+   "pages": [
+    {
+     "text": "At the top of the hill, Pip saw a little square of yellow light. He had left the lamp on when he ran out to look for Fern. Now he could see it through the kitchen window.\n\"Look,\" he said. \"We're home.\"\nFern lifted her head from his shoulder. \"Is the soup still there?\"\n\"Where would it go?\"\n\"I don't know. You left the door open.\"\nPip looked. She was right. The door moved a little in the wind. Moss went ahead and held it wide while Pip carried Fern inside.\n\"Here will do,\" said Moss, pulling a chair away from the table.\nPip set Fern down. Moss put a low stool under her hurt foot and went to get a clean cloth. Pip shut the door and lifted the latch to make sure it would open easily again. Then he let it fall into place.\nThe house was quiet enough for him to hear water falling from Fern's coat. It fell one drop at a time. Outside, the creek had been so loud he could hardly hear himself think."
+    },
+    {
+     "text": "Moss sat down beside Fern and looked at her foot. \"Tell me if I hurt you,\" he said.\nPip put the pot back over the fire. He began to stir the soup, though it was still cold and there was no need to stir it yet.\n\"You should have stayed by the path,\" he said. \"I told you to stay right there, and when we came back, you were—\"\nFern shivered so hard that her teeth made a little sound. She pulled her wet coat closer around her. There was a leaf stuck to one of her ears.\nPip put down the spoon. He took a dry blanket from the back of his chair and brought it over. Fern held one corner while he pulled the rest around her.\n\"What happened after I left?\" he asked.\nFern looked down at her foot. Moss was wrapping it in a clean bandage. He stopped to let her move her toes.\n\"I did wait,\" she said. \"I waited so long I started to think you'd gone the wrong way.\"\nPip pulled up a chair. \"We went all the way to the stone bridge,\" he said. \"I didn't know it was that far.\""
+    },
+    {
+     "text": "\"I thought I saw you once,\" Fern said. \"There was something moving across the creek. I called, but it was just a branch going by. Then the water came up over the place where I'd been standing. I went back toward the berry patch, and my foot came down between two stones.\"\n\"Is that when you hurt it?\"\nFern nodded. \"I sat down for a bit. Then the rain got harder, so I went under the roots. It was dry way in the back. I couldn't see the path from there, though. I kept trying to look out, but every time I moved, my foot hurt.\"\nMoss tied the ends of the bandage and set her foot back on the stool.\n\"I called when I heard the bell,\" Fern said. \"Then I held my breath so I could hear if you'd ring it again.\"\n\"I almost didn't wait long enough to hear you,\" said Pip. \"Moss put his hand on my arm.\"\nThe lid on the soup pot began to jump. Pip went to turn down the fire. When he lifted the lid, Fern sniffed."
+    },
+    {
+     "text": "\"Did you put all the carrots in?\" she asked.\n\"Even the one you said looked like Moss's nose.\"\nMoss looked over at him. \"I hope you washed it first.\"\nFern laughed and pulled the blanket up to her chin. Pip left the pot on the warm side of the stove and came back to the table.\n\"Do you know the big flat rock above the berry patch?\" he asked. \"The one we sit on when we eat our lunch?\"\n\"With the little ledge under it? I put my basket there when it rains.\"\n\"There's room for you under there, too. And you can see it from the path. If we lose each other near the berries again, let's go there and wait.\"\nFern thought about it. \"What if you're the one who's lost?\"\n\"Then I'll go there and wait for you.\"\nShe put out a hand from under the blanket. Pip shook it. Her hand was warmer now.\nPip filled three bowls. He gave Fern the one with the most carrots. Then he found a piece of bread for each of them and brought the butter to the table."
+    },
+    {
+     "text": "\"You've forgotten something,\" Fern said.\nPip looked at the bowls. He had brought spoons. He had even put a little plate under Fern's bowl so she could hold it on her knees.\nFern held out her hand again. \"The bell. It's my turn tonight.\"\nPip reached into his pocket. The bell was still there. He set it in her hand, and she held it up beside her ear.\nThe first ring was so loud in the kitchen that they all jumped. Fern made the next two softer. After the third ring, there was a little pause. It was just long enough for Pip to think of all the evenings when they had stood at the door, waiting for Moss to call back from his house.\nFern looked toward the door, too. Then she turned to Moss, who had his spoon halfway to his mouth.\n\"This time, I'm already here,\" he called from the table."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stool",
+     "def": "a seat with no back, often used to rest your feet on"
+    },
+    {
+     "word": "latch",
+     "def": "a small part that holds a door shut"
+    },
+    {
+     "word": "shivered",
+     "def": "shook a little because you were cold or afraid"
+    },
+    {
+     "word": "bandage",
+     "def": "a clean piece of cloth you put around a hurt part of the body"
+    },
+    {
+     "word": "sniffed",
+     "def": "took a short breath through the nose to smell something"
+    },
+    {
+     "word": "ledge",
+     "def": "a narrow, flat part that sticks out from a rock or wall"
+    }
+   ],
+   "read_aloud": "The first ring was so loud in the kitchen that they all jumped. Fern made the next two softer. After the third ring, there was a little pause. It was just long enough for Pip to think of all the evenings when they had stood at the door, waiting for Moss to call back from his house.",
+   "questions": [
+    {
+     "q": "What does Moss do for Fern when they get home?",
+     "choices": [
+      "He takes off her coat.",
+      "He wraps her hurt foot.",
+      "He brings her a bowl of soup.",
+      "He gives her a dry blanket."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Pip stop telling Fern she should have stayed by the path?",
+     "choices": [
+      "He hears the bell ring.",
+      "He sees the soup is ready.",
+      "He hears Moss call him.",
+      "He sees that Fern is very cold."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Fern leave the place where she was waiting?",
+     "choices": [
+      "The creek comes up over it.",
+      "She sees Pip by the berries.",
+      "She hears Moss on the bridge.",
+      "She wants to fill her basket."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where will Pip and Fern wait if they lose each other near the berries again?",
+     "choices": [
+      "By the stone bridge",
+      "Under the tree roots",
+      "Under the big flat rock",
+      "At Moss's front door"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is Moss when Fern rings the bell at the end?",
+     "choices": [
+      "At the kitchen table",
+      "At his own house",
+      "Out on the path",
+      "Beside the stove"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Back home at last",
+    "Moss wraps Fern's foot",
+    "Pip warms the soup",
+    "Fern tells what happened",
+    "A dry waiting place",
+    "Three rings for supper"
+   ],
+   "dictation": [
+    "At the top of the hill, Pip saw a little square of yellow light.",
+    "She pulled her wet coat closer around her.",
+    "The first ring was so loud in the kitchen that they all jumped."
+   ]
+  }
+ ]
+}

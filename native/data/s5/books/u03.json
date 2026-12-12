@@ -1,0 +1,607 @@
+{
+ "unit": 3,
+ "title": "A Place at the Table",
+ "kind": "School story",
+ "names": [
+  "Nina",
+  "Leo",
+  "Maya",
+  "Ms. Bell"
+ ],
+ "keys": [
+  "Lunch on the wall",
+  "Maya's first lunch",
+  "A table for everyone",
+  "Students walk past",
+  "Nina's hurtful joke",
+  "Nina misses Leo",
+  "An invitation to draw",
+  "Classmates take turns"
+ ],
+ "journal": [
+  "Why does Nina want to keep eating lunch on the wall?",
+  "Write about a time you drove to an unfamiliar part of your city for work. What helped you find your way?",
+  "What could Nina have said to Leo before she made the joke?",
+  "Write about a time someone helped you during your workday, or a time you helped someone. What happened?"
+ ],
+ "opinion": [
+  "Do you think Leo was right to invite Maya to sit with them? Why?",
+  "Would the sign make you want to sit at the table? Why or why not?",
+  "Do you think Nina should have talked to Leo alone? Why?",
+  "Why do you think the boy invited another student to sit down?"
+ ],
+ "summary_prompt": "Summarize the whole story, including how the lunch table starts, what goes wrong, and what changes by the end.",
+ "model_summary": "Nina and Leo always eat lunch together. After Maya tells them about her lonely first lunch, they start a table anyone can join. They make a sign, but students keep walking past. Maya brings paper and pencils, and Nina makes a joke that hurts Leo. She tells him she misses their time together. Later, Nina asks a boy to help her draw. He sits down and soon welcomes another student himself. Their classmates offer to take turns at the table. Nina and Leo go back to their old lunch spot and make room for Maya.",
+ "chapters": [
+  {
+   "id": "s5-u3-c1",
+   "n": 1,
+   "title": "Same Spot Tomorrow",
+   "pages": [
+    {
+     "text": "Nina always knew where to find Leo at lunch. She could see his shoes from the cafeteria door. He sat on the low wall in the courtyard, swinging his feet. One shoe had a white mark on the side where Nina had stepped on it that morning.\n\"You still owe me a new foot,\" Leo said.\n\"I stepped on your shoe. Your foot is fine.\"\n\"That's what my foot wants you to think.\"\nNina sat down next to him and opened her lunch. She gave Leo half her apple. He gave her two of his cookies, then took one back.\n\"That one was an accident,\" he said.\nThey had eaten on this wall since the first week of school. Back then, Nina had picked the spot because it was close to the door. Now she liked it because she never had to look for Leo. Even on days when he got there first, he always left room on his left.\nWhen the bell rang, Nina brushed the crumbs off her knees.\n\"Same spot tomorrow?\" Leo asked.\n\"Where else?\" said Nina."
+    },
+    {
+     "text": "That afternoon, Ms. Bell wrote a question on the board. How can we help new students feel at home here?\n\"We could give them a map,\" someone said.\n\"A map would have helped me yesterday,\" said Maya. She had joined the class two days ago. \"I went to the wrong room after lunch. I sat down and everything.\"\n\"How long did you stay?\" Leo asked.\n\"Until a kid asked if I was his new teacher.\"\nLeo laughed. Maya laughed too, and lifted her feet off the floor like she was going to do it all over again.\nMs. Bell put down her pen. \"A map can tell you where your room is. What else would you want to know on your first day?\"\nNina thought about her first week. She had known Leo from the year before, but they had never eaten lunch together. On the second day, he had sat down with her and asked if she liked the soft part in the middle of a cookie. She did. They had talked about cookies until the bell rang.\nThe next day, Nina got to the wall first. She set her lunch on her right and left a place for Leo. When he came out, Maya was behind him with her tray."
+    },
+    {
+     "text": "\"Come sit with us,\" Leo said to Maya. \"Nina, can you scoot a little?\"\nNina picked up her lunch and moved over. There was room for all three of them, but the stone at the end was still wet from the rain. Nina sat on it anyway.\nMaya held her tray with both hands. \"Are you sure?\"\n\"Yeah,\" said Leo. \"Unless you're saving that seat for somebody, Nina.\"\n\"Just my lunch,\" Nina said. She put it on her knees.\nMaya sat down. For a while, all three of them ate. Then Leo tried to open a cookie wrapper with one hand. The cookie flew out and landed by his shoe.\n\"Your foot's having a good day,\" Nina said.\nLeo laughed, and Nina was about to tell Maya why when Maya said, \"On my first day, I walked around with my tray until my milk got warm.\"\n\"The whole time?\" Leo asked.\n\"Pretty much. I saw an empty chair, but there was a bag on it. Then I saw another one, and a girl put her hand on it when I came near. I think she was saving it. After that I stopped walking up to chairs.\""
+    },
+    {
+     "text": "\"Where did you eat?\" Nina asked.\n\"By the door. I could hold my tray with one hand if I put one end against the wall. I got milk on my shirt, though.\"\nNina looked at the cafeteria door. She and Leo could see it from their spot. Maya must have been right there while they ate.\n\"You could have sat here,\" Nina said.\n\"I know that now,\" said Maya. \"But you two were talking, and I didn't know if I was allowed to.\"\nNina remembered the lunch when Leo had kept a place for her with one foot on the wall. Two kids had walked past while she was still inside. Maybe one of them had wanted to sit there.\nNina picked up the milk from her lunch and handed it to Maya. \"Is yours warm today?\"\nMaya put her hand around it. \"No. I don't think I've ever started eating this early.\"\nNina left her milk between them anyway. Maya still had half her lunch to eat, so they stayed on the wall a little longer. Leo leaned forward and looked through the open cafeteria door. From their spot, Nina could see the end of one table and the backs of three chairs."
+    },
+    {
+     "text": "\"What if we set up a table anyone could join?\" he said. \"We could tell people they can sit down. They wouldn't have to ask.\"\nMaya looked over too. \"I'd sit there. I mean, even if I didn't know you yet.\"\n\"We could ask Ms. Bell about it after lunch,\" Leo said.\nHe was already standing. Inside, someone pushed a chair back, and its legs made a long, sharp sound. Nina put one hand on the wall between her and Leo's lunch bag. The stone there was warm.\n\"But where will we sit?\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cafeteria",
+     "def": "A room at a school or another place where people can get food and eat."
+    },
+    {
+     "word": "courtyard",
+     "def": "An open space outside, with walls or buildings around it."
+    },
+    {
+     "word": "crumbs",
+     "def": "Very small pieces that fall from food like bread or cookies."
+    },
+    {
+     "word": "tray",
+     "def": "A flat thing you use to carry food and drinks."
+    },
+    {
+     "word": "scoot",
+     "def": "Move a little to one side."
+    },
+    {
+     "word": "wrapper",
+     "def": "Paper or plastic that covers food."
+    }
+   ],
+   "read_aloud": "The next day, Nina got to the wall first. She set her lunch on her right and left a place for Leo. When he came out, Maya was behind him with her tray.\n\"Come sit with us,\" Leo said to Maya. \"Nina, can you scoot a little?\"",
+   "questions": [
+    {
+     "q": "Where did Nina and Leo usually eat lunch?",
+     "choices": [
+      "On a low wall",
+      "By the board",
+      "At a big table",
+      "In their classroom"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Ms. Bell ask the class to think about?",
+     "choices": [
+      "How to draw a map",
+      "How to share cookies",
+      "How to welcome new students",
+      "How to keep lunch warm"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who invited Maya to sit on the wall?",
+     "choices": [
+      "Nina",
+      "Leo",
+      "Ms. Bell",
+      "A girl with a bag"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Maya walk around with her tray on her first day?",
+     "choices": [
+      "She wanted warm milk",
+      "She was looking for Ms. Bell",
+      "She wanted to go outside",
+      "She wasn't sure where she could sit"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Leo want to set up?",
+     "choices": [
+      "A table anyone could join",
+      "A place to play games",
+      "A new wall by the door",
+      "A table for teachers"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Lunch on the wall",
+    "Ms. Bell's question",
+    "Leo invites Maya",
+    "Maya's first lunch",
+    "A table for anyone",
+    "Nina's question"
+   ],
+   "dictation": [
+    "They had eaten on this wall since the first week of school.",
+    "When he came out, Maya was behind him with her tray.",
+    "Nina put one hand on the wall between her and Leo's lunch bag."
+   ]
+  },
+  {
+   "id": "s5-u3-c2",
+   "n": 2,
+   "title": "The Empty Chair",
+   "pages": [
+    {
+     "text": "The next morning, Ms. Bell came over while Nina, Leo, and Maya were putting their books away.\n“I talked to the people who look after the lunchroom,” she said. “You have permission to try your idea for one week.”\n“Where do we get to sit?” Nina asked.\n“There's a small table by the windows. It's free most days. You can use that one.”\nNina knew the table. From there, she could see the low wall where she and Leo usually ate. She could even see the spot where Leo always set his apple so it would roll toward her.\n“What if nobody comes?” Nina asked.\n“Then I get to eat all my lunch with both hands,” Leo said. “Usually I have to keep one hand free to save my apple.”\n“You roll it on purpose,” said Nina.\nLeo smiled at her. “You still catch it.”\nMaya shut her book. “I think we need a sign. I wouldn't sit down at a table full of people unless I knew they wanted me there.”\nMs. Bell gave them a piece of yellow paper and a thick blue marker. Nina wrote SIT WITH US in letters so big that she almost ran out of room for the S."
+    },
+    {
+     "text": "“That last S is going to fall off,” Leo said.\nNina drew a little hand under it. “There. Now somebody's holding it up.”\nAt lunch, they set the sign against a cup in the middle of the table. Nina walked a few steps away to see how it looked. From there, she could read every word. She could even see the little hand.\nWhen she came back, Leo was sitting next to Maya. There were two chairs on Nina's side. She put her bag under her own chair and pulled the empty chair a little way out.\n“Like that?” she asked.\nMaya walked around the table with her tray. She stopped in front of the empty chair and sat down to try it.\n“Easy,” she said. Then she went back to her own seat.\nNina moved her feet so there would be room under the table, too.\nNina had just picked up her sandwich when a girl stopped beside the table. The girl put one hand on the back of the empty chair.\n“Can I borrow this?” she asked.\nNina had been getting ready to say, “Sure, sit down.” She looked at the girl and then at the chair."
+    },
+    {
+     "text": "“You can sit here,” Maya said.\n“Oh, thanks. My brother's over there.” The girl pointed across the room. “His table is one chair short.”\n“Go ahead,” said Nina.\nThe girl carried the chair away. Nina watched her brother move two lunch bags to make room for it. A moment later, the girl was showing him something in her lunch, and he was leaning over to see.\n“We should get another chair,” Leo said.\nHe brought one from the end of a long table. One leg was a little shorter than the others. When he set it down, the chair began to wobble.\n“I can sit on this one.” He moved his lunch next to Nina's. “It'll give me something to do with my feet.”\nMaya pulled his old chair out for a new person.\nFor a while, Nina watched the people come in. It was hard to eat and watch the door at the same time. She took a bite of her sandwich and got a little jam on her nose.\n“Hold still,” Leo said. “You've got a second nose.”"
+    },
+    {
+     "text": "Maya handed Nina a napkin. “I liked that one. It was smaller.”\nNina laughed so hard she had to put her sandwich down. When she looked up, a boy was standing a few steps away with his tray. She saw his eyes move across the big blue letters. Then he looked at Leo, who was still laughing, and at Maya, who had started laughing again just from looking at him.\nNina almost said hello. She was still holding the napkin over her nose, and by the time she took it away, the boy had turned. He carried his lunch to the far end of the room.\n“Did you see him read it?” Nina asked.\nMaya nodded. She pushed the empty chair in with her foot, then pulled it out again.\n“I used to walk past you two like that.”\n“Past us?” Nina asked.\n“By the wall,” Maya said. “That first day, I heard you laughing before I even got outside.”\nNina tried to remember what she and Leo had been laughing about. It could have been anything. They once spent half of lunch trying to say the word apple with their mouths shut."
+    },
+    {
+     "text": "“What did you think we were laughing about?” she asked.\n“I don't know,” Maya said. “I just knew I wouldn't get the joke.”\nA few kids started to get up. Nina could hear chairs move all over the room. The boy was still at the far table. He had one hand under his chin while he finished his lunch.\nLeo picked up the yellow sign. “Should we make the letters bigger tomorrow?”\n“He saw them,” Nina said. She took the sign from Leo and ran her finger over the little hand she'd drawn under the S.\nAcross the room, the boy stood. Nina tried to think of one thing she could say to him if he came by again. While she was thinking, he walked out the door."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "lunchroom",
+     "def": "A room where people eat lunch."
+    },
+    {
+     "word": "permission",
+     "def": "When someone says you can do something."
+    },
+    {
+     "word": "marker",
+     "def": "A pen that makes thick lines, often in a bright color."
+    },
+    {
+     "word": "wobble",
+     "def": "To move a little from side to side."
+    },
+    {
+     "word": "napkin",
+     "def": "A small piece of paper or cloth you use to clean your hands or mouth while you eat."
+    }
+   ],
+   "read_aloud": "Nina laughed so hard she had to put her sandwich down. When she looked up, a boy was standing a few steps away with his tray. She saw his eyes move across the big blue letters. Then he looked at Leo, who was still laughing, and at Maya, who had started laughing again just from looking at him.",
+   "questions": [
+    {
+     "q": "How long can the friends try their idea?",
+     "choices": [
+      "One day",
+      "Two days",
+      "One week",
+      "One month"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nina write on the yellow paper?",
+     "choices": [
+      "SIT WITH US",
+      "LUNCH HERE",
+      "SAVE A CHAIR",
+      "COME BACK"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the girl take the empty chair?",
+     "choices": [
+      "She wants to fix it.",
+      "She likes its color.",
+      "Leo asks her to move it.",
+      "Her brother's table needs one."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the boy do after he reads the sign?",
+     "choices": [
+      "He sits by Maya.",
+      "He keeps walking.",
+      "He asks for a chair.",
+      "He laughs with Leo."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Maya remember doing on her first day?",
+     "choices": [
+      "Writing a sign",
+      "Borrowing a chair",
+      "Walking past Nina and Leo",
+      "Eating with her brother"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "One week to try",
+    "Nina's yellow sign",
+    "A girl borrows a chair",
+    "A boy reads it",
+    "The boy walks on",
+    "Maya remembers walking past"
+   ],
+   "dictation": [
+    "Nina moved her feet so there would be room under the table, too.",
+    "Nina laughed so hard she had to put her sandwich down.",
+    "She pushed the empty chair in with her foot, then pulled it out again."
+   ]
+  },
+  {
+   "id": "s5-u3-c3",
+   "n": 3,
+   "title": "The Wrong Joke",
+   "pages": [
+    {
+     "text": "The next day at lunch, Maya set a stack of paper in the middle of the table. She put four pencils beside it.\n\"Is that for school?\" Nina asked.\n\"It's for here,\" Maya said. \"If someone sits down, they can draw. Then they don't have to think of something to say right away.\"\nNina looked at the bright sign she had made. It still said SIT WITH US. She thought about the boy who had read it yesterday. He might be good at drawing. He might be good at telling jokes, too. She had never heard him say a word.\nLeo took a pencil. \"What should I draw?\"\n\"Something that can swim,\" Maya said.\nLeo put one hand over his paper. Nina knew what that meant. He was going to make something funny, and he wanted them to wait until it was done. At the wall, Nina used to try to look under his arm. This time she stayed where she was. Maya was already trying to look from the other side.\nLeo finally lifted his arm. He had drawn a duck with feet bigger than its head. One foot went right off the side of the paper."
+    },
+    {
+     "text": "\"How does it walk?\" Maya asked.\nLeo moved two fingers across the table. He took one slow step, then another. On the third step, his fingers fell over.\nMaya laughed. Nina wanted to see Leo turn to her with the same big grin he always gave her at the wall. She knew just what to say. She used to say it when he drew long arms or big ears on the people in her pictures.\n\"Careful, Maya, he'll do that to every page.\"\nLeo picked up his pencil as if he were about to draw again. Then he put it down. Nina heard it roll against her tray.\n\"I can stop,\" he said.\n\"It was a joke,\" Nina said. She waited for his smile, but Leo picked up his sandwich. Maya pulled one piece of paper from the stack and set it in front of Nina.\n\"Do you want to draw one, too?\" she asked.\nNina looked down at the clean page. She could draw a duck and give it little feet. Maybe then Leo would know she had been playing. But when she picked up the pencil, she didn't feel like drawing at all."
+    },
+    {
+     "text": "Across the lunchroom, someone dropped a spoon. Leo looked up at the sound. For a second, Nina could see the wall outside through the window behind him. There was a dark spot at one end where she always set her drink.\n\"I miss having lunch with just Leo,\" Nina said to Maya. The words came out fast. She put the pencil down before she could say anything else.\nMaya looked at Leo, then at the empty chair beside her. \"Oh,\" she said. She put both hands on her tray. \"I can go.\"\nHer chair made a scrape against the floor. It was the same chair a student had asked to borrow yesterday. Nina had been glad when Maya sat in it today. She hadn't known how to say that and still say what she missed.\n\"Wait,\" Nina said. \"Will you stay?\"\nMaya stopped with her tray just off the table. \"Do you want me to?\"\n\"Yes,\" said Nina. \"I like eating with you. I liked it yesterday when you got milk up your nose.\"\n\"I didn't like that part,\" Maya said, but she put her tray back down."
+    },
+    {
+     "text": "Nina turned to Leo. He had set his sandwich down, too. \"I should have told you what was bothering me,\" she said. \"I wanted to make you laugh like we used to. But I made it sound like I wanted you to stop drawing. I'm sorry.\"\nLeo looked at his duck. \"I thought you were telling Maya I was a pain.\"\n\"You're a pain when you take the last chip,\" Nina said. Then she pushed her bag of chips toward him. There were two left.\nLeo took one and pushed the bag back. \"I miss the wall sometimes, too,\" he said. \"My legs don't fit under this table.\"\nMaya leaned over to look. \"Have you seen your duck's feet? Think how it feels.\"\nLeo laughed first. Nina laughed, too, and this time she didn't mind who he looked at. Maya gave the duck a little nudge across the table until it was between them all.\n\"It needs somewhere to go,\" Maya said.\nNina picked up her pencil. In one corner of Leo's page, she drew a low wall. She left a space in the middle, just wide enough for two big duck feet."
+    },
+    {
+     "text": "\"It can't swim in that,\" said Leo.\n\"It's where it goes when it's done swimming,\" Nina said.\nMaya took a fresh page for the water, but before she could draw, the bell rang. Leo started to fold his duck to put it in his pocket. Then he opened it up again and handed it to Maya.\n\"Can you keep it flat?\" he asked. \"We can finish it tomorrow.\"\nMaya put the duck between two clean pages. Nina picked up the sign while Leo gathered the pencils. As they left, Nina saw that Maya had kept the page for the water, too."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stack",
+     "def": "Things put one on top of another."
+    },
+    {
+     "word": "duck",
+     "def": "A bird with a wide mouth and feet made for swimming."
+    },
+    {
+     "word": "grin",
+     "def": "A big smile."
+    },
+    {
+     "word": "scrape",
+     "def": "A rough sound made when one thing moves hard against another."
+    },
+    {
+     "word": "nudge",
+     "def": "A small, gentle push."
+    },
+    {
+     "word": "fold",
+     "def": "To bend paper or cloth so one part lies over another."
+    }
+   ],
+   "read_aloud": "Leo looked at his duck. \"I thought you were telling Maya I was a pain.\"\n\"You're a pain when you take the last chip,\" Nina said. Then she pushed her bag of chips toward him. There were two left.\nLeo took one and pushed the bag back.",
+   "questions": [
+    {
+     "q": "Why does Maya bring paper and pencils?",
+     "choices": [
+      "To finish her schoolwork",
+      "To make a new sign",
+      "To give people something to do",
+      "To give Leo a gift"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is funny about Leo's duck?",
+     "choices": [
+      "Its feet are bigger than its head.",
+      "It has three wings.",
+      "It wears a hat.",
+      "Its head is very small."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Leo think Nina's joke means?",
+     "choices": [
+      "She wants to draw a duck.",
+      "She wants to borrow his pencil.",
+      "She thinks the duck needs water.",
+      "She thinks he is a pain."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Nina say she misses?",
+     "choices": [
+      "Making signs with Maya",
+      "Eating lunch with just Leo",
+      "Drawing pictures at home",
+      "Eating lunch in class"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Leo ask Maya to keep the duck flat?",
+     "choices": [
+      "He wants to put it on the wall.",
+      "He wants her to take it home.",
+      "He wants them to finish it tomorrow.",
+      "He wants to show it to Ms. Bell."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Paper for new friends",
+    "Duck with big feet",
+    "Nina's joke goes wrong",
+    "Missing lunch with Leo",
+    "Nina asks Maya to stay",
+    "A place for the duck"
+   ],
+   "dictation": [
+    "Maya was already trying to look from the other side.",
+    "She waited for his smile, but Leo picked up his sandwich.",
+    "Nina picked up the sign while Leo gathered the pencils."
+   ]
+  },
+  {
+   "id": "s5-u3-c4",
+   "n": 4,
+   "title": "Want to Help?",
+   "pages": [
+    {
+     "text": "Just before lunch, Leo stopped by Nina's desk. She was trying to get a pencil out of the bottom of her bag. Every time she touched it, it slipped away.\n“Want to meet at the wall after school?” he asked.\nNina let go of the pencil. “Our wall?”\n“Yeah. I thought we could talk there. I have to wait for my brother anyway.”\nNina looked up. “About what I said yesterday?”\n“Some of that,” Leo said. “And I still haven't told you what happened to my shoe on Tuesday.”\nNina looked down at his feet. His left shoe was clean. His right shoe looked like it had been out in the rain for a week.\n“How did I miss that?” she asked.\n“You've had a lot to look at this week.”\nSomeone near the door called for Leo to hurry up. He took one step away, then turned back.\n“So I'll see you there?”\n“Save me my end,” Nina said.\nLeo smiled. “The whole wall will probably be free.”\n“I still want my end.”\n“I know,” he said.\nAt lunch, Maya had already put out the paper and pencils. Leo set his tray down and pulled yesterday's drawing from his bag. The duck's huge feet hung over the edge of the page."
+    },
+    {
+     "text": "Nina put a clean sheet next to it. “I think he needs some water.”\n“He needs shoes,” Leo said.\n“Where would he buy them?” Maya asked.\nLeo looked down at his own feet. “I know one place he shouldn't go.”\nNina picked up a blue pencil. As she did, she saw the boy who had stopped to read their sign two days before. He was coming past with a tray again. This time he slowed down. His eyes went from the sign to the duck.\nNina almost looked down and let him pass. Then she slid the clean sheet a little farther across the table.\n“Want to help me draw a pond for this duck?”\nThe boy stopped. “Is it your duck?”\n“Mine,” Leo said. “But I don't know what to do with him.”\nThe boy looked at the open chair. Nina took her hand off the back of it so he could pull it out.\nThe boy sat down and put his tray beside Maya's. Nina held out the blue pencil. He turned the paper so they could both reach it."
+    },
+    {
+     "text": "“You can do the water,” he said. “I have an idea.”\nWhile Nina drew, he picked up a brown pencil. He drew a little boat with a tall white sail. The boat was so small that the duck could have stood in it with one foot and sunk the whole thing.\n“That's for him?” Nina asked.\n“Sure. He's going to have to sit very still.”\nLeo bent close to the page. “I don't think he's ever done that.”\nThe boy added a ripple behind the boat. Then he drew a little dock at the side of the pond.\n“What's that for?” Maya asked.\n“So he has somewhere to get out.” The boy picked up another sheet of paper. “I can make a real boat, too. Well, a paper one.”\n“Can you show me?” Maya asked.\nHe pushed the pencils out of the way. “Here. Get a piece the same size as mine.”\nMaya took a sheet and held it up next to his. The boy brought two corners together and ran his finger along the crease. Maya did the same. After a few more folds, he put both thumbs inside the paper and pulled it open. A small boat stood on the table."
+    },
+    {
+     "text": "Maya held up hers. It looked like a hat.\n“I think I missed something,” she said.\nThe boy moved his boat next to hers. “Mine looked like that a second ago. Open this part.”\nMaya tried again. This time her boat stood up. She set it on the blue part of Nina's drawing and blew. The boat began to drift across the paper. It went right past the dock and hit Leo's apple.\n“Land,” Leo said.\nA student with a cup in one hand and a lunch bag in the other stopped beside the table. She watched Maya blow the boat back across the pond.\nThe boy moved his tray closer to himself to make room.\n“You can sit here,” he said.\nThe girl set her cup down. “Can you make one that goes around the apple?”\n“Let's find out,” Maya said, and gave her a sheet of paper.\nBy the end of lunch, the drawing was still on the table and the duck still had nowhere to put his other foot. Nina was about to give him a bigger boat when the boy pointed at the dock."
+    },
+    {
+     "text": "“He could just stand there,” he said.\nNina drew one huge foot on the dock and left the other in the boat. Leo said the duck looked like he was about to fall in. The boy laughed and drew a little fish looking up at him.\nAfter school, Nina found Leo sitting in the middle of the low wall. The end she liked was warm from the sun. She put her bag between her feet and sat down.\nFor a while they watched kids cross the yard. Then Leo stuck out his right foot.\n“There's a hole in the bottom,” he said. “I found out in the deepest part of a puddle.”\n“Did you have a wet sock all day?”\n“Until I took it off.”\n“Where did you put it?”\nLeo looked at his bag. Nina looked at it, too. He reached for the top, and she caught his hand.\n“Some stories are fine without pictures,” she said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "pond",
+     "def": "a small area of water with land all around it"
+    },
+    {
+     "word": "sail",
+     "def": "a piece of cloth that catches the wind to move a boat"
+    },
+    {
+     "word": "ripple",
+     "def": "a small wave on top of water"
+    },
+    {
+     "word": "dock",
+     "def": "a place that sticks out over water where people can get on or off a boat"
+    },
+    {
+     "word": "crease",
+     "def": "a line left in paper after you fold it"
+    },
+    {
+     "word": "drift",
+     "def": "to move slowly as air or water carries you"
+    },
+    {
+     "word": "puddle",
+     "def": "a small area of water on the ground, often after rain"
+    }
+   ],
+   "read_aloud": "The boy sat down and put his tray beside Maya's. Nina held out the blue pencil. He turned the paper so they could both reach it.\n“You can do the water,” he said. “I have an idea.”\nWhile Nina drew, he picked up a brown pencil. He drew a little boat with a tall white sail.",
+   "questions": [
+    {
+     "q": "When does Leo ask Nina to meet him at the wall?",
+     "choices": [
+      "Before class starts",
+      "During lunch",
+      "After school",
+      "The next morning"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nina ask the boy to help her draw?",
+     "choices": [
+      "A pond",
+      "A duck",
+      "A fish",
+      "A shoe"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the boy show Maya how to make?",
+     "choices": [
+      "A big sign",
+      "A paper hat",
+      "A pair of shoes",
+      "A paper boat"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the boy move to make room for the girl?",
+     "choices": [
+      "His chair",
+      "His tray",
+      "His boat",
+      "His apple"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Leo find out his shoe had a hole?",
+     "choices": [
+      "His brother told him.",
+      "He saw it under his desk.",
+      "He stepped in a puddle.",
+      "Nina showed him."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Plans for after school",
+    "Nina invites the boy",
+    "A boat for the duck",
+    "Maya makes a boat",
+    "Room for another student",
+    "Leo's wet shoe"
+   ],
+   "dictation": [
+    "The boy sat down and put his tray beside Maya's.",
+    "The boy moved his tray closer to himself to make room.",
+    "The end she liked was warm from the sun."
+   ]
+  },
+  {
+   "id": "s5-u3-c5",
+   "n": 5,
+   "title": "Room for One More",
+   "pages": [
+    {
+     "text": "On Friday morning, Ms. Bell held up the bright sign Nina had made. The paper was bent at one end.\n“Sit with us,” Ms. Bell read. “How did it go?”\n“Well, we almost lost a chair,” said Leo.\nA few of their classmates laughed. Nina did, too. On Monday, when a girl had come up to ask for that chair, Nina had thought she was going to sit down.\n“There was a boy who came by,” Nina said. “He read the sign on Monday. Then he came back and read it again on Thursday.”\n“Did he sit down that time?” Ms. Bell asked.\n“Yes, but he was about to walk away again. I asked him to help me draw a pond.”\n“What did he say?”\n“He said, ‘How big?’ He still had his lunch in his hands when he said it.”\nNina could see him standing there again, holding his tray with both hands. She had moved her paper over to give him room. It was such a little thing. She wondered why it had taken her until Thursday to do it."
+    },
+    {
+     "text": "Ms. Bell set the sign down. “Is there something you’d like to do differently next week?”\n“Can we keep the table?” Maya asked.\n“Yes,” said Ms. Bell. “Who will be there to say hello?”\nNina looked at Leo. Yesterday after school, he had asked her if she wanted to have lunch on the wall again sometime. She had said yes so fast that he laughed.\n“I want to help,” Nina said. “I just don’t want to be there every day.”\n“I can do Monday,” said a girl by the window. “My friend can come, too.”\nHer friend looked up. “I can?”\n“Can’t you?”\n“Only if I get to draw a duck.”\n“Please do,” said Leo. “Ours could use a friend.”\nMs. Bell took out a piece of paper and wrote the days of the week down one side. She asked for one more volunteer. Three hands went up. One of them belonged to the girl who had borrowed the chair.\nNina watched Ms. Bell write the girls’ names beside Monday. There was still room to add one more, so Maya put up her hand."
+    },
+    {
+     "text": "At lunch, the boy from Thursday came straight to the table. He took a little paper boat out of his pocket and set it on the pond they had drawn. Then he opened his milk.\n“Is that the same boat?” Leo asked.\n“No. My little sister took that one. She put it in her bath.”\n“How did it do?”\n“Fine until she got in.”\nNina laughed so hard she had to put down her sandwich. The boy smiled and pushed the new boat across the paper with one finger.\nThe two girls who had put up their hands for Monday came over to watch. One of them asked Maya if they could use the picture next week.\n“You can make anything you want,” Maya said. “But I think this duck likes it here.”\nThe girl by the window picked up a pencil. “It might want somewhere to eat.”\nShe drew a square with four legs beside the pond. Then she drew a little plate right in the middle.\n“Is that a table?” asked Nina.\n“Of course. Ducks get hungry, too.”"
+    },
+    {
+     "text": "On Monday, Ms. Bell pinned the list of names up by the classroom door. At lunch, Maya went to the table with the two girls. Nina tucked the pond picture under her arm and went with them to drop it off.\nOne girl set out the paper and pencils. The other put up the sign and stepped back to see if she could read it. Maya held the picture flat while Nina set a pencil on each end.\n“Can I have that one?” the girl by the window asked. “I need it for the other duck.”\n“You can use my milk to hold down the paper,” said Maya.\nBy the time Nina left, the girl was already drawing a great big foot.\nOutside, Leo was on the low wall with his lunch. Nina sat down beside him and set her bag on her other side.\n“You left me the warm part,” she said.\n“I sat on it first,” he said. “Then I got too hot.”\nNina put her hand down on the wall. It was just warm enough for her."
+    },
+    {
+     "text": "Leo opened his lunch and took out an apple. “Want half?”\n“You always say that, and then you give me the little half.”\n“You always take the little half.”\n“That’s because you hold on to the big half.”\nThis time he gave her the big piece. They ate for a while without saying anything. Nina had missed that, too. She could hear a ball hit the ground on the other side of the wall.\nThen Leo looked past her. “Look at Maya’s milk.”\nMaya was coming toward them with her lunch. She had squeezed the top of her milk box shut, but a little milk had still come out onto her hand.\n“Did somebody take your place?” Leo asked.\n“I gave it to a kid who wanted to draw,” Maya said. “Then I thought I’d come see if you had room.”\nNina moved her bag to the ground. Maya slid into the space beside her and wiped her hand with a napkin. She still had most of her lunch to eat. Nina was glad. There was plenty of time before the bell.\n“Same spot tomorrow?” Nina asked."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "classmates",
+     "def": "People who are in the same class as you."
+    },
+    {
+     "word": "volunteer",
+     "def": "A person who offers to help."
+    },
+    {
+     "word": "pinned",
+     "def": "Put something up and held it in place with a small, sharp piece of metal."
+    },
+    {
+     "word": "tucked",
+     "def": "Put something into a small space where it would stay."
+    },
+    {
+     "word": "squeezed",
+     "def": "Pressed something hard with your hand or fingers."
+    },
+    {
+     "word": "slid",
+     "def": "Moved smoothly across something or into a space."
+    }
+   ],
+   "read_aloud": "Nina moved her bag to the ground. Maya slid into the space beside her and wiped her hand with a napkin. She still had most of her lunch to eat. Nina was glad. There was plenty of time before the bell.\n“Same spot tomorrow?” Nina asked.",
+   "questions": [
+    {
+     "q": "What did Nina ask the boy to help her draw?",
+     "choices": [
+      "A boat",
+      "A pond",
+      "A chair",
+      "A sign"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did the class help keep the table open?",
+     "choices": [
+      "They bought more chairs.",
+      "They made a bigger sign.",
+      "They moved lunch outside.",
+      "They took turns saying hello."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who got the table ready with Maya on Monday?",
+     "choices": [
+      "Two girls from class",
+      "Nina and Leo",
+      "Ms. Bell and Leo",
+      "The boy and his sister"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Leo give Nina on the wall?",
+     "choices": [
+      "A pencil",
+      "A paper boat",
+      "The bigger piece of apple",
+      "The smaller piece of apple"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Nina move her bag?",
+     "choices": [
+      "To find her lunch",
+      "To make room for Maya",
+      "To pick up an apple",
+      "To get ready for class"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The boy reads twice",
+    "Nina asks him to draw",
+    "Classmates offer to help",
+    "Maya gets the table ready",
+    "Back on the wall",
+    "Nina makes room"
+   ],
+   "dictation": [
+    "On Friday morning, Ms. Bell held up the bright sign Nina had made.",
+    "Maya slid into the space beside her and wiped her hand with a napkin.",
+    "Nina put her hand down on the wall."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,673 @@
+{
+ "unit": 67,
+ "title": "The Road Home",
+ "kind": "Podcast interview",
+ "names": [
+  "Linh",
+  "Mai"
+ ],
+ "keys": [
+  "One more ride",
+  "A promise for seven",
+  "A flooded road",
+  "The last bus",
+  "Reading over the phone",
+  "The upside-down chair",
+  "Two dinners a week",
+  "Choosing another night"
+ ],
+ "journal": [
+  "Why does Mai take one more ride after promising to be home by seven?",
+  "Write about a time heavy rain changed your route while you were driving for work.",
+  "Why does Mai's son save the last page for when she gets home?",
+  "Write about one meal you would like to share more often. How could you fit it around your driving hours?"
+ ],
+ "opinion": [
+  "Do you think Mai was right to take the last ride? Why?",
+  "Do you think Mai made the right choice when she stopped to wait? Why?",
+  "Do you think a phone call can help when you are late for something important? Why?",
+  "Do you think Mai was right to check her work schedule before she answered her son? Why?"
+ ],
+ "summary_prompt": "Tell Mai's story in your own words, from her last ride to her new dinner plan.",
+ "model_summary": "Linh interviews Mai, a city driver who often takes one more ride before she goes home. One day, Mai promises to be home by seven to hear a story her son wrote. She takes a ride that should bring her close to home, but heavy rain covers part of the road. Her passenger has a bus to catch. Mai takes a longer road and waits in a dry parking lot until the rain slows. She gets him to the bus station in time. Then she parks and calls her son, who reads most of his story over the phone. He saves the last page for when she gets home. On that page, a bird brings its tired mother a chair. The chair is upside down, and it makes Mai laugh. After that night, Mai moves some of her work to a busy morning so she can eat with her son two nights a week. When work gets in the way, they choose another night together.",
+ "chapters": [
+  {
+   "id": "s5-u67-c1",
+   "n": 1,
+   "title": "One More Ride",
+   "pages": [
+    {
+     "text": "Linh: Welcome to The Road Home. Today on the podcast, I'm talking with Mai, who drives people around the city for work. Mai, I want to start with something you told me last week. Why did you eat dinner in your car right outside your own home?\nMai: Ha! I was hoping you'd forget that.\nLinh: You said you could see your kitchen from where you were sitting.\nMai: I could. The light over the sink was still on. I'd left it on that morning, so for a second I thought, oh, good, someone's up. Then I saw how late it was. My son had been in bed for two hours.\nLinh: What were you eating?\nMai: Soup. I'd bought it on the way back. I took one spoonful to see if it was still warm, and then I just kept going. I had the house key in one hand and the spoon in the other.\nLinh: And the spoon won.\nMai: It did. I even drank the last bit right out of the bowl.\nLinh: Did sitting out there feel like a little break?"
+    },
+    {
+     "text": "Mai: At first. All day, when I stopped the car, it meant someone was getting in or out. That night I turned off the car and sat there. Nobody needed me to go anywhere. Then I looked up at the kitchen again and thought, I could have been eating with my son three hours ago.\nLinh: Had you told him you'd be home for dinner?\nMai: That morning he asked when I was coming home. I said, \"I'll see how the day goes.\" He asked me again while he was putting on his shoes, and I gave him the same answer. At the time, I thought that was a fair answer. Some days I make enough by five. Some days I'm still out at nine.\nLinh: What makes the days so different?\nMai: On a good day, I drop someone off and the next person is a street away. On a slow day, I wait twenty minutes and then drive ten more just to pick someone up. I'm already working, but I haven't made a thing.\nLinh: So when a ride comes in late on a slow day, it can be hard to turn down."
+    },
+    {
+     "text": "Mai: Where it goes matters, too. Say I've just left a woman at her front door. I get a request from someone nearby who wants to go to the train station. I know I'll find another passenger near the station, so I take that ride. Then I'm farther from home, and I think I should get one more ride before I drive all that way back.\nLinh: Did you actually say \"one more ride\" to yourself?\nMai: Out loud, even. I'd say it at six. Then I'd say it again at six thirty. My son started saying it back to me. Once, when I was putting his shoes by the door, he asked if I could read with him that night. Before I could answer, he said, \"Oh, wait. One more ride.\"\nLinh: How did he say it?\nMai: In my voice. He got it right, too. That was when I heard what my little habit sounded like to him.\nLinh: Was the night with the soup the first time you came home after he was asleep?\nMai: Oh, no. It had happened enough that I knew which part of the front step to stand on so it wouldn't make a sound. I'd go into his room and see a book open on his bed. I'd take it away, pull the covers up, and try to guess where he'd stopped reading."
+    },
+    {
+     "text": "Linh: What did you miss most about being home when he was awake?\nMai: The things he tells me while we're eating. If I ask how school was, he says, \"Fine.\" Then, three bites into dinner, I hear that he lost a tooth in the middle of a math test and had to hold it in his hand until the end. There I am, asking him if he wants more rice, and he's been waiting all day to tell me about this tooth.\nLinh: Did he bring it home?\nMai: In his pocket. He put it next to my plate. I'd have been very happy with just the story.\nLinh: Then came the afternoon he asked you to be home by seven. How did that happen?\nMai: I was home for a late lunch before I went back out. He came in from school with a few sheets of paper held tight against his chest. I held out my hand. I thought he had something from his teacher for me to sign. He took a step back and said, \"You can't see it yet.\""
+    },
+    {
+     "text": "Linh: Did he tell you what it was?\nMai: He said he'd written a story. He wanted to read it to me after dinner, and he wanted me to be the first person to hear it. He'd let his teacher see the first page because he needed help with a word. He told me that didn't count. She hadn't heard him read it.\nLinh: What did you say?\nMai: \"Let's hear it now.\" I had my keys in my hand, but I could sit for five more minutes. He looked at the papers and said, \"It's still missing something.\" Then he asked, \"Can you be home by seven?\"\nLinh: Did you know what was missing?\nMai: I asked, and he said, \"If I tell you that, you'll know what happens.\" I said, \"I don't even know who it's about.\" He almost told me then. I could see it on his face. He put the papers down on the table with the words facing down, just in case I tried to look.\nLinh: And what did you tell him about seven?"
+    },
+    {
+     "text": "Mai: I started to say I'd see how the day went. I got as far as \"I'll see,\" and he looked down at those papers. I put my keys on the table. I said, \"I'll be home by seven. You can save it for me.\"\nLinh: What did he do?\nMai: He asked if that meant I could eat with him, too. I said it did. Then he walked me to the door and told me I had to knock when I got home. He wanted time to hide the story before he let me in.\nLinh: Even though you had a key.\nMai: I wasn't going to bring that up.\nLinh: How did you work out when to stop driving that day?\nMai: I wanted to be on my way home by six thirty. From most places I'd be working, that would give me time to get back. At six I looked at what I'd made, and I was a little short of what I usually try to make in a day. I still had half an hour. I thought I could fit in a short ride."
+    },
+    {
+     "text": "Linh: Did you find one?\nMai: Yes, I took a man home from the food store. He had a bag with six oranges in it, and the bag broke as he got out. One orange went under the front seat. He got down to look for it, and I walked around to open the other door. By the time I found it, he was laughing. He said he should have bought apples.\nLinh: What time was it when you got back in the car?\nMai: Almost six thirty. I still had the orange smell on my hands. I had enough time to get home, so I started to turn off the sound for new rides.\nLinh: Did you think about calling home to say you were on your way?\nMai: I thought about it. Then I thought how nice it would be to show up before seven and knock, just like he'd asked. I could almost hear him running to get the door. He runs down the hall in his socks, and he always has to put a hand on the wall to stop himself."
+    },
+    {
+     "text": "Linh: Had you and he picked what to eat?\nMai: We had rice left from the day before. He'd asked if we could each have an egg with it. He likes to break the egg into the bowl for me. He taps it so softly the first few times that I always think I'll have to help. Then I hear one good hit and he's got it open.\nLinh: So all you had to do was get home, and the two of you could make dinner.\nMai: That's what I was thinking. I was sitting there with my phone in my hand when it made the sound for a new ride.\nLinh: When that request came in, what did you see?\nMai: The person was waiting a few streets away. They wanted to go to the bus station. I could get home from the station in about ten minutes if the roads were clear. I'd gone that way so many times I could see the whole route in my head. I'd go past the station, turn at the big tree, and be on my own street two turns after that."
+    },
+    {
+     "text": "Linh: Did the station feel close enough that the ride could be part of your trip home?\nMai: Yes. It was close enough that I started thinking about which turns I'd make. If the person was ready to get in and the lights went my way, I could drop them off and be at my door by seven. And I'd finish my shift with just about the money I'd hoped to make that day.\nLinh: What time did the phone say?\nMai: Six thirty-three. I remember because I looked at it twice. For some reason I thought the second look might give me another minute.\nLinh: How long did you have to decide?\nMai: A few seconds. The phone makes the same sound again if you leave it alone. I remember hearing it the second time. I'd been ready to go straight home a moment before. Now there was a person waiting a few streets away, and all I could think was how little time it would take to go get them.\nLinh: Did you think of what your son had said that afternoon?"
+    },
+    {
+     "text": "Mai: I thought of him putting those pages down so I couldn't read them. He could have read the first page to me right there. He'd wanted to sit down and read me the whole thing when he had it ready. All he'd asked me to do was come home by seven. He'd even made it easy for me. I didn't have to bring anything. He was going to open the door.\nLinh: And you still had time to be there when you said you'd be there.\nMai: I did. I looked at the bus station on the little map. Then I looked at the time again. I could still hear myself thinking, just one more ride."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "podcast",
+     "def": "A show you can listen to on your phone or computer."
+    },
+    {
+     "word": "request",
+     "def": "When someone asks for something."
+    },
+    {
+     "word": "passenger",
+     "def": "Someone who rides in a car, bus, or train that someone else drives."
+    },
+    {
+     "word": "habit",
+     "def": "Something you do often, sometimes without thinking."
+    },
+    {
+     "word": "route",
+     "def": "The way you go from one place to another."
+    },
+    {
+     "word": "shift",
+     "def": "The hours you work at one time."
+    }
+   ],
+   "read_aloud": "I thought about it. Then I thought how nice it would be to show up before seven and knock, just like he'd asked. I could almost hear him running to get the door. He runs down the hall in his socks, and he always has to put a hand on the wall to stop himself.",
+   "questions": [
+    {
+     "q": "Where did Mai eat her soup?",
+     "choices": [
+      "At the bus station",
+      "In her car outside her home",
+      "At the kitchen table",
+      "At the food store"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What often happened when Mai took one more ride?",
+     "choices": [
+      "Her son went with her.",
+      "She worked near the school.",
+      "She came home before dinner.",
+      "Her son was asleep when she got home."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mai's son ask her to be home by seven?",
+     "choices": [
+      "He wanted her to hear his story first.",
+      "He wanted help with a math test.",
+      "He wanted her to buy him a book.",
+      "He wanted a ride to the station."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mai's son ask her to do when she got home?",
+     "choices": [
+      "Call him",
+      "Bring some soup",
+      "Knock on the door",
+      "Turn on the kitchen light"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where did the person who needed the last ride want to go?",
+     "choices": [
+      "The food store",
+      "The bus station",
+      "The train station",
+      "The school"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Soup outside her home",
+    "One more ride",
+    "Son already asleep",
+    "First to hear",
+    "Home by seven",
+    "Ride to the station"
+   ],
+   "dictation": [
+    "The light over the sink was still on.",
+    "He came in from school with a few sheets of paper held tight against his chest.",
+    "I could get home from the station in about ten minutes if the roads were clear."
+   ]
+  },
+  {
+   "id": "s5-u67-c2",
+   "n": 2,
+   "title": "Water at the Wheels",
+   "pages": [
+    {
+     "text": "Linh: So there you were, about to go home, and a ride came up that would take you almost to your door.\nMai: Well, almost. The man wanted to go to the bus station. From there, it's six minutes to my house if I get the green lights. Seven if I don't. I looked at the time and thought, I can do this. I can get him to his bus and still be home by seven.\nLinh: Home in time to hear your son's story.\nMai: Yes. I'd never seen him work so hard on anything he didn't have to do for school. That morning, he had his papers on the kitchen table. I reached for one, and he put his whole arm over it.\nLinh: So you hadn't read a word of it?\nMai: I knew there was a story and that I was going to hear it first. That was all he'd tell me. So I took the ride. I even thought I might have time to pick up something sweet for us on the way home.\nLinh: What do you remember about picking up the man?"
+    },
+    {
+     "text": "Mai: He was standing outside a little food shop, holding a paper bag under one arm. He got in and put the bag on his knees. There was something warm in it. I could smell the bread from the front seat.\nLinh: Was it raining yet?\nMai: There were a few drops on the glass as I pulled away. The man looked out and said he'd got into the car just in time. Before we'd gone two blocks, it was coming down so hard I could hardly see the car in front of me. I turned the wipers all the way up, and I still had to slow down.\nLinh: Did he tell you then that he had a bus to catch?\nMai: Yes. He leaned forward to ask how long it would take. I told him it usually took about fifteen minutes from the shop. Then I looked at the road and said I couldn't give him a good time anymore. He sat back and took out his phone.\nLinh: When did you realize you couldn't take your usual road?"
+    },
+    {
+     "text": "Mai: At the bottom of a hill. There's a wide turn there, with room for cars to park along the side. I knew water often sat near the curb when it rained. I was looking for the edge of the puddle so I could go around it. Then I saw a little white car. The water was halfway up its wheels.\nLinh: Could you see where the road went under the water?\nMai: I could see the white line near me. Then it went out of sight. A big truck came from the other side and went right through. The water it pushed out went all the way to the first step of a house.\nLinh: That must have looked close from where you were.\nMai: It was. I'd already taken my foot off the gas. When I saw the water reach that step, I knew I was going to turn. There was a road to the left that went back up the hill.\nLinh: Where did the road up the hill take you?\nMai: Behind a row of shops. You can get to the station that way, but you have to go around a school and wait at two more lights. I told him we were taking the long way. He looked back at the turn like he could still see it."
+    },
+    {
+     "text": "Linh: Did the road get any better up there?\nMai: The water was running down the hill, so at first I could see the road a little better. Then the rain got even louder, and I lost sight of the white lines again. I saw the light over the door of a closed shop. Its parking lot was higher than the road, and there was no water standing in it. I pulled in and stopped near the door.\nLinh: What did your passenger do when you stopped?\nMai: He looked up from his phone and asked if I'd dropped him in the wrong place. I said we were going to sit there for a few minutes. That's when he told me it was the last bus.\nLinh: When he wanted you to keep going, what did you say?\nMai: I said, “If I could see the road, I'd be on it.” That came out a little hard. He went quiet, and I could see his fingers pressing into the paper bag. So I turned around and told him I knew it mattered. I'd get him there as soon as I could see enough to drive."
+    },
+    {
+     "text": "Linh: What did he say to that?\nMai: He asked if I thought we'd be there by seven. The bus left a little after that, and he still had to find the right door. I wanted to say yes. I wanted to hear myself say it, too. Instead, I asked him what time the bus left. He showed me the time on his phone, and we both looked at the clock in the car.\nLinh: How much time did you have?\nMai: About twenty minutes. On a clear day, that would have been plenty. Sitting there, with the rain hitting the roof, I couldn't tell what twenty minutes would get us.\nLinh: Was that when you called home?\nMai: Almost. I took out my phone, put it down, and picked it up again. I kept thinking the rain might slow in the next minute. Then I could call from the station and say I was on my way. I looked at the shop door. The rain was falling off the roof in one long sheet. I could wait there, but I couldn't ask my son to sit at home and guess where I was."
+    },
+    {
+     "text": "Linh: Did he pick up right away?\nMai: So fast that I thought I'd touched the wrong thing. He said hello, and then he said he could see the rain from the kitchen.\nLinh: What did you tell him?\nMai: I told him I was safe. I said I had someone in the car who needed to get to the bus station, and we'd stopped to let the worst of the rain pass. Then I said I might not make it home by seven. I heard him set something down on the table before he said anything.\nLinh: What did he say?\nMai: He asked, “Do you mean seven and a little bit, or do you mean when I'm in bed?” I had to look out the side window for a second. He'd had a lot of nights when I'd said I'd be home soon and he'd been asleep by the time I got there. I knew exactly what he was asking me.\nLinh: And you still couldn't tell him when you'd get home.\nMai: Right. I said, “I hope it's seven and a little bit. I'll call you again when I know more.” He said okay. Then he asked if I could hear the thunder where I was. I said I could. We both stayed quiet for a few seconds to see if it would come again."
+    },
+    {
+     "text": "Linh: Did it?\nMai: No. We just heard the rain. Then he said he'd moved his story away from the kitchen window because a few drops had come in. I asked if the pages were all right. He said yes. He'd put them by my plate.\nLinh: What was it like after you hung up?\nMai: I put the phone down with the screen facing up. I don't know what I expected to see on it. Then I heard the paper bag open behind me. He asked if I wanted a piece of bread. He said he had two and he'd only have time to eat one on the bus.\nLinh: So he was still planning to catch it.\nMai: Oh, yes. He'd found a map of the station on his phone. He showed me which door he needed, and I told him I could leave him right by it. I'd been thinking of the main door, where I always dropped people off. We would have saved him a walk even on a dry day.\nLinh: Did you take the bread?"
+    },
+    {
+     "text": "Mai: I did. He gave me the bigger piece. I thought about saying something, but I was hungry, and it was good. We ate with the windows shut and listened to the water going down the drain next to the car.\nLinh: Could you tell when it was time to get back on the road?\nMai: A little at a time. First I could hear him put the paper bag down. A few minutes before that, I couldn't hear a thing over the rain. Then I could see across the road to the other shops. I turned the wipers on again and watched a car go by. I could see both wheels on my side and the white line the whole time.\nLinh: Did he ask you to go again?\nMai: No. He saw me put both hands back on the wheel and put his phone away. I told him we'd stay on the high road. He said, “All right. I'll watch for the bus station.” He was looking out his window before I'd even moved the car.\nLinh: And you still had to get home after that.\nMai: Yes. My son had asked whether it would be seven and a little bit. I pulled out of the lot still hoping I could give him that."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wipers",
+     "def": "The long parts that move across a car window to clear away rain."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the road and the place where people walk."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "thunder",
+     "def": "The loud sound in the sky that comes after a bright flash during heavy rain."
+    },
+    {
+     "word": "drain",
+     "def": "An opening that carries water away."
+    }
+   ],
+   "read_aloud": "I told him I was safe. I said I had someone in the car who needed to get to the bus station, and we'd stopped to let the worst of the rain pass. Then I said I might not make it home by seven. I heard him set something down on the table before he said anything.",
+   "questions": [
+    {
+     "q": "Why did Mai think she could take one more ride?",
+     "choices": [
+      "The rain had stopped.",
+      "The station was near her home.",
+      "Her son was at school.",
+      "The man lived next door."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How high was the water at the parked white car?",
+     "choices": [
+      "Up to the windows",
+      "Over the roof",
+      "Just below the wheels",
+      "Halfway up the wheels"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Mai stop to wait?",
+     "choices": [
+      "In a shop's parking lot",
+      "At the bus station",
+      "In front of her house",
+      "Outside the school"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mai tell her son when she called?",
+     "choices": [
+      "She had lost his story.",
+      "She was already home.",
+      "She might miss seven.",
+      "She would be home by six."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the man share with Mai while they waited?",
+     "choices": [
+      "Some rice",
+      "Some bread",
+      "A cup of tea",
+      "An apple"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Ride to the station",
+    "Rain hides the road",
+    "Water halfway up wheels",
+    "Wait in parking lot",
+    "Last bus to catch",
+    "Call home about seven"
+   ],
+   "dictation": [
+    "I turned the wipers on again and watched a car go by.",
+    "We both stayed quiet for a few seconds to see if it would come again.",
+    "The man wanted to go to the bus station."
+   ]
+  },
+  {
+   "id": "s5-u67-c3",
+   "n": 3,
+   "title": "A Story Over the Phone",
+   "pages": [
+    {
+     "text": "Linh: The last time you looked out the window, you could hardly see the road. How did you know it was time to go?\nMai: I could hear the man in the back seat again. Before that, the rain was so loud on the roof that he had to say everything twice. Then I heard him say, very softly, “Maybe I can still make it.”\nLinh: He was still thinking about his bus.\nMai: I was thinking about it, too. And about my son. I looked out and saw a white line on the road. I hadn't seen it since we pulled in. Water was still running down the street, but there was a dry way out of the lot. I told the man we could try the road up the hill.\nLinh: Did he ask you to hurry?\nMai: He looked at the time on his phone, then put it down on the seat beside him. “Go as slow as you need to,” he said. So I did. We went up that hill so slowly that a man walking his dog got to the top before us."
+    },
+    {
+     "text": "Linh: And the bus was still there when you got to the station?\nMai: Yes. It was the last bus of the night, and it was sitting right by the door. There were still two people waiting to get on. My passenger said, “That's mine.” Then he just sat there for a second. I think he needed to see it with his own eyes.\nLinh: After all that time sitting in the rain.\nMai: Right. He picked up his bag and opened the door. Then he leaned back in and said, “I hope you get home soon, too.” He'd heard me call my son. I'd almost forgotten he was there when I made that call.\nLinh: Did you wait to see him get on?\nMai: I did. He walked the whole way. I liked seeing that. He'd been in such a hurry, and now he had time to walk. At the bus door he had to put down his bag to get his ticket out. That's when I looked at the clock in my car. It said seven.\nLinh: Seven was the time you'd said you'd be home."
+    },
+    {
+     "text": "Mai: Yes. I still had a few streets to go. On a good day, that's nothing. I could almost see my own kitchen in my head. I could see where my son would put his book so there'd be room for our plates.\nLinh: What could you see through the front window?\nMai: Red lights. Two long lines of them. The traffic was barely moving. I watched the car in front of me go far enough for one person to walk between us. Then it stopped again. A woman with a bag of food crossed the street. By the time she got to the other side, I was still in the same place.\nLinh: So you called from there?\nMai: I turned into the first lot I could get to and parked. Even after I turned off the car, my hands stayed on the wheel for a little while. On my first call, I'd told him I might be late. This time I'd have to tell him I was late. I wasn't sure what I'd say after that.\nLinh: What did you say when he picked up?"
+    },
+    {
+     "text": "Mai: I said, “I'm still in the car.” And he said, “I know. I can hear it.” That made me laugh a little, because the car was off. I asked him what he could hear.\nLinh: What was it?\nMai: A drop of water was hitting the roof. There was a tree over the car, and every few seconds a big drop fell from it. He knew the sound from all the times I'd picked him up in the rain.\nLinh: Did he ask how much longer you'd be?\nMai: He asked if I'd had dinner. I said, “No. Have you?” He said he'd had a little rice. Then he said, “I just wanted to see if it was good.” I asked him if it was. He said, “I'll have to try it again later.” He sounded so serious. I could almost see him taking that second bite.\nLinh: And what about the book?\nMai: I asked if it was still on the table. He said, “No. It's right here in my hand.”\nLinh: Had you asked him to read it to you over the phone?"
+    },
+    {
+     "text": "Mai: I was about to, but he said, “Can I read you the first bit?” I said yes. Then I heard a chair move and some paper, and he said, “Wait. I have to put you down.”\nLinh: So he could hold the book with both hands?\nMai: Yes. Except he put the phone down so far away that I could hardly hear him. I said his name twice. When he came back, he said, “Oh. I already read the first part.”\nLinh: Did he start again?\nMai: From the very first word. And this time he put the phone right next to the book. I could hear his hand move across the paper as he read. He was going slowly. He'd read a few words, take a breath, then read a few more. I knew that if I said even a little “Mm-hmm,” he'd stop and ask me what I'd said. So I kept my mouth shut and looked up through the wet glass. There was one light on in a window over the lot.\nLinh: What was the first part of the story?"
+    },
+    {
+     "text": "Mai: There was a little bird that lived high up in a tree. The bird had one job while its mother was out. It had to keep the house nice. The first thing it did was pick up a leaf from the floor. Then the wind blew four more leaves in.\nLinh: That's about how it goes at my house, too.\nMai: That's what I wanted to say! But I kept listening. The bird put a stone on the leaves so they would stay in one place. Then the wind blew one more leaf in, and it landed right on the bird's head. My son waited there. I think he was giving me time to laugh, so I did.\nLinh: Could you hear him laugh, too?\nMai: Just a little. Then he read the next line in a very big voice for such a small bird. “Well, at least I know where that one is.” After that he had to turn the page. He told me where the paper had folded over. He wanted me to know the little sound was him fixing it."
+    },
+    {
+     "text": "Linh: How much did he read before he stopped?\nMai: He got to the part where the bird heard its mother coming. It could always tell when she was close, because she sang the same three notes on the way home. My son sang them for me. The second one came out a little high, so he did all three again.\nLinh: And then you asked how it ended?\nMai: Yes. I said, “So what happens when she gets home?” I'd been looking out at those red lights, and by then I'd turned my whole body away from them. I wanted to hear what that bird did. But the line went so quiet that I thought we'd lost the call.\nLinh: Was he angry with you for asking?\nMai: I thought he might be. I said, “Honey, are you there?” He said yes. Then he said, “I can't read you that part.” I started to say he could take his time. Before I got the words out, he said, “Mom, there aren't any words on the last page.”\nLinh: He'd drawn the last page?"
+    },
+    {
+     "text": "Mai: Yes. He told me he'd used up most of a brown pencil. There was a smudge where his hand had gone over the picture, and he'd tried to rub it off. I asked if he could tell me a little about what he'd drawn. He said, “I want you to see it when you're here.”\nLinh: How did he sound when he said that?\nMai: Like he was trying to keep a smile out of his voice. He wanted to sit next to me when I saw it. He said he was going to watch my face. Then he asked if I could cover the page with my hand until he said I could look.\nLinh: Did you agree to that?\nMai: Sure. I told him I could even close my eyes. He said, “Well, how are you going to find the page?” He had me there. We decided he'd put the book in front of me and open it himself. The only thing I had to do was sit down.\nLinh: What did you tell him before you hung up?"
+    },
+    {
+     "text": "Mai: I told him I was going to drive again. I could see cars going past the lot without stopping now. He asked if I was near the place where we buy eggs. I said I was a little farther away than that. He thought about it and said, “Okay. I'll keep the book here.”\nLinh: Did you want to give him a new time?\nMai: I did. I had my mouth open to say a number. Then I looked down the road and saw all the brake lights come on again. So I said, “I'll see you when I get there.” He said, “Okay, Mom,” and I heard the soft sound of the book closing.\nLinh: Were his three notes still in your head when you started the car?\nMai: They were. I tried to sing them, and I got the second one too high, just like he had. I'd heard him sing it twice, so that was the way it stuck. I sang it like that again as I pulled out."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "station",
+     "def": "A place where people get on and off buses or trains."
+    },
+    {
+     "word": "leaned",
+     "def": "Moved the top part of the body closer to something."
+    },
+    {
+     "word": "traffic",
+     "def": "Cars, buses, and other things moving on a road."
+    },
+    {
+     "word": "barely",
+     "def": "Only a little or almost not at all."
+    },
+    {
+     "word": "folded",
+     "def": "Bent so that one part lay over another part."
+    },
+    {
+     "word": "smudge",
+     "def": "A mark made when something gets rubbed and spreads."
+    },
+    {
+     "word": "brake",
+     "def": "A part of a car that slows it down or stops it."
+    }
+   ],
+   "read_aloud": "Mai: From the very first word. And this time he put the phone right next to the book. I could hear his hand move across the paper as he read. He was going slowly. He'd read a few words, take a breath, then read a few more.",
+   "questions": [
+    {
+     "q": "What did the passenger see when Mai dropped him off?",
+     "choices": [
+      "Mai's son",
+      "His bus",
+      "A man with a dog",
+      "A tree in the road"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Mai park and call home again?",
+     "choices": [
+      "She had lost her phone.",
+      "Her passenger left his bag.",
+      "She wanted to buy eggs.",
+      "It was already seven, and traffic was slow."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the bird put on the leaves?",
+     "choices": [
+      "A stone",
+      "A book",
+      "A plate",
+      "A pencil"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mai's son stop before the end of the story?",
+     "choices": [
+      "He had lost the last page.",
+      "He was too tired to read.",
+      "He wanted her to see his drawing at home.",
+      "He heard someone at the door."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai do as she pulled out of the lot?",
+     "choices": [
+      "She called her son again.",
+      "She sang the bird's three notes.",
+      "She checked her book.",
+      "She ate some rice."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rain slows down",
+    "Passenger catches last bus",
+    "Slow traffic at seven",
+    "Mai parks and calls",
+    "Son reads bird story",
+    "Drawing waits at home"
+   ],
+   "dictation": [
+    "It was the last bus of the night, and it was sitting right by the door.",
+    "There was one light on in a window over the lot.",
+    "There was a little bird that lived high up in a tree."
+   ]
+  },
+  {
+   "id": "s5-u67-c4",
+   "n": 4,
+   "title": "The Last Page",
+   "pages": [
+    {
+     "text": "Linh: When you called from the car, your son stopped reading at the last page. He wanted to show you the picture himself. How late was it when you finally got home?\nMai: A little after eight. I took my shoes off in the hallway. I was trying to be quiet. Part of me thought he might already be in bed.\nLinh: Did you call out to him?\nMai: I didn't have to. From the kitchen he said, \"Mom, your rice is cold.\"\nLinh: No hello?\nMai: Oh, that was his hello. He said it before I even got my other shoe off. I went in and saw him at the table with his story and two plates of rice. He'd put my plate where I always sit, with a glass of water on the left.\nLinh: Was he eating?\nMai: He'd had a little from his plate. He told me he got hungry and couldn't wait. Then he looked down at the rice like he thought I'd be upset.\nLinh: What did you tell him?\nMai: \"Good. I'd have eaten some too.\""
+    },
+    {
+     "text": "Linh: What did you want to do first when you got to the table?\nMai: Pick up both plates and put them in the microwave. I was hungry, and he was right about the rice. I put my hand under my plate. It felt as cold as the table.\nLinh: Did he let you take it?\nMai: He moved his story so I could pick up the plate. Then he asked if I was going to change my clothes too. I said yes, in a minute. And he asked if I needed to wash my hair.\nLinh: He was making a list of all the things you might do before you sat down.\nMai: That's what I heard in his voice. So I put the plate back. I said, \"The rice can wait. Will you read to me now?\"\nLinh: And he said yes?\nMai: He said I could take my coat off first. Very kind of him. So I put my coat on the back of my chair, and he put one hand on the story to hold his place."
+    },
+    {
+     "text": "Linh: Did he start where he'd stopped on the phone?\nMai: No. He took his hand off the last page and went all the way back to the start. He said I'd missed a line. When I'd called him from the car, I'd been listening with the phone in one hand and looking out at the road. I didn't even know I'd missed anything.\nLinh: Do you remember the line now?\nMai: Yes. His bird could tell when its mother was coming home because it knew the sound of her wings. I asked him how one bird could tell the sound of another bird's wings. He said, \"I can tell when it's you on the stairs.\"\nLinh: Can he really?\nMai: I think so. I've heard him call my name before I get my key in the door. That night I had wet socks, so I must have sounded a little different.\nLinh: Did you ask him?\nMai: I started to. Then I saw his finger was already on the next line, so I took a drink of water and let him read."
+    },
+    {
+     "text": "Linh: What else happens before he gets to the last page?\nMai: The little bird knows its mother is tired when she comes home. She tries to sit on a branch, but she keeps having to move her feet. So the little bird goes down to the ground to find something she can sit on.\nLinh: How does it find a chair?\nMai: There was one outside a house. I almost asked who left a chair out there, but I was getting better at keeping my mouth shut. The bird picks it up and tries to fly home with it. It has to stop twice on the way up the tree. By the time it gets near the top, it's tired too.\nLinh: And that's where your son stopped when you were on the phone?\nMai: Right there. At the table, he read that part again. Then he turned the last page toward me and held it flat with both hands. He didn't read a word. He just sat there looking at my face while I looked down at the paper."
+    },
+    {
+     "text": "Linh: What did he draw?\nMai: A bird with three red feathers on its head. It was carrying a chair up the tree so its mother would have somewhere to sit when she got home. You could see how hard the bird was working. My son had drawn little lines under its wings. He told me those were the sounds it made as it went up.\nLinh: Did you laugh or cry?\nMai: I laughed first. The bird was holding the chair upside down. All four legs were up in the air. My son looked at the page, then turned it around. Now the chair was right, but the whole tree was upside down. He turned it back pretty fast.\nLinh: Did he laugh too?\nMai: He did after a second. He said, \"The bird can turn it over when it gets there, Mom. It's already doing a lot.\"\nLinh: Well, it is.\nMai: That's what got to me. I looked at that tired little bird again, and my eyes got wet. I asked him to leave the page open while we ate."
+    },
+    {
+     "text": "Linh: Did you finally warm up the rice?\nMai: I did. He came over and stood beside me while the plates went around in the microwave. When I took them out, there was steam coming off the rice. He carried the glasses back to the table. I carried the plates, and this time we both sat down.\nLinh: What did you talk about while you ate?\nMai: For a while, we just ate. The first bite was so hot I had to open my mouth and wave my hand in front of it. He said, \"You could have left it cold.\" Then he told me he'd tried to draw me on an extra page but couldn't get my hair right.\nLinh: How did he draw it?\nMai: All over the place. He showed me with his hands. I said that sounded about right for the way I'd come in that night. Then he picked up the story again to show me something I'd missed. The branch under the mother bird's feet was crooked, just like the one he could see from his bedroom window."
+    },
+    {
+     "text": "Linh: Did you talk about seven at all?\nMai: Yes. I said I was sorry I'd missed it. He told me that when I called the first time, he'd already put the rice on the plates. After we talked on the phone again, he moved my plate away from the edge of the table. He was worried he'd knock it off while he was working on the picture.\nLinh: He was still drawing after that call?\nMai: Just the last few leaves. He said he needed something to do. I asked him what he did when he ran out of leaves to draw. He said, \"I ate more rice.\"\nLinh: Fair enough.\nMai: Then he wanted to know if the man in my car had caught his bus. I'd told him a little about the passenger on the phone. I said yes, he made it, and my son said, \"Oh, good,\" and went right back to eating. I liked that he'd thought to ask. I'd spent so much of the ride thinking about getting that man home. My son had been thinking about him too."
+    },
+    {
+     "text": "Linh: When did he ask about the next night?\nMai: Near the end of dinner. I was down to the last bite on my plate. He asked, \"Can we eat together again tomorrow?\" I had my spoon halfway to my mouth. I almost said, \"Sure.\"\nLinh: What made you stop?\nMai: I could hear how easy it would be to say it. I wanted another dinner with him. I could have said yes and made him happy right there at the table. Then I'd have to get to the next evening and see how much money I'd made and how far I was from home.\nLinh: Was the next day a workday for you?\nMai: Yes. I knew I would be driving. I couldn't remember what time I'd planned to start, and that mattered. If I started late, I'd need to work later to make enough. So I set my spoon down and said, \"Give me a minute. I need to look at my work schedule.\"\nLinh: What did he say to that?\nMai: \"You can finish your rice first.\""
+    },
+    {
+     "text": "Linh: Did you finish it?\nMai: Yes. One bite. Then I took my phone out of my coat and opened my schedule right there at the table. I looked at tomorrow from the first hour to the last. I'd usually look to see how much time I had to drive. This time I was trying to see where dinner might fit.\nLinh: What was your son doing while you looked?\nMai: He was moving two little bits of rice around on his plate with his spoon. He pushed them together. Then he pulled them apart. I could tell he was waiting for me to say something, even though he was looking down.\nLinh: Did he ask again?\nMai: No. He left his story open between us. I remember putting my phone down beside it for a second. On one side I had the hours I thought I'd work. On the other side there was that bird with the chair. I took another look at the hours before I said a word.\nLinh: You still had to get up the next morning and earn enough money.\nMai: I did. I wanted to find a time I could really be there."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "hallway",
+     "def": "A long space inside a building that you walk through to get to rooms."
+    },
+    {
+     "word": "microwave",
+     "def": "A machine that heats food very fast."
+    },
+    {
+     "word": "branch",
+     "def": "A part of a tree that grows out from its side."
+    },
+    {
+     "word": "feathers",
+     "def": "The soft things that cover a bird's body."
+    },
+    {
+     "word": "steam",
+     "def": "What rises from very hot water and can look like a white cloud."
+    },
+    {
+     "word": "crooked",
+     "def": "Bent or turned to one side."
+    },
+    {
+     "word": "schedule",
+     "def": "A plan that shows when things will happen."
+    }
+   ],
+   "read_aloud": "I laughed first. The bird was holding the chair upside down. All four legs were up in the air. My son looked at the page, then turned it around. Now the chair was right, but the whole tree was upside down. He turned it back pretty fast.",
+   "questions": [
+    {
+     "q": "What was on the kitchen table when Mai got home?",
+     "choices": [
+      "A clean coat",
+      "Two plates of cold rice",
+      "A toy bird",
+      "A bus ticket"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What sound told the little bird its mother was coming home?",
+     "choices": [
+      "Her voice",
+      "The leaves",
+      "The rain",
+      "Her wings"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did the little bird carry a chair up the tree?",
+     "choices": [
+      "So its mother could sit",
+      "So it could see the road",
+      "So it could reach its food",
+      "So its friend could climb"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mai laugh when she saw the last page?",
+     "choices": [
+      "The bird had wet socks",
+      "The tree had no leaves",
+      "The chair was upside down",
+      "The bird looked like her"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai check before answering about dinner the next night?",
+     "choices": [
+      "The weather",
+      "Her work schedule",
+      "The bus times",
+      "The kitchen clock"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Home after eight",
+    "Two plates of rice",
+    "The story from the start",
+    "A chair for Mother",
+    "The upside-down chair",
+    "Checking tomorrow's work hours"
+   ],
+   "dictation": [
+    "I took my shoes off in the hallway.",
+    "The bird was holding the chair upside down.",
+    "He carried the glasses back to the table."
+   ]
+  },
+  {
+   "id": "s5-u67-c5",
+   "n": 5,
+   "title": "Two Nights at Home",
+   "pages": [
+    {
+     "text": "Linh: You were standing in the kitchen, looking at your work schedule. Your son had asked if you could eat together again the next day. What did you finally tell him?\nMai: I said, \"I can be here on Tuesday.\" He said, \"That's three days away.\" He counted them on his fingers so I could see how long three days was.\nLinh: Three days can feel long when you're waiting for someone.\nMai: He'd already waited all evening. I wanted to say yes right then. But Sunday was usually a good night for rides, and we'd just paid for work on the car. I needed that money. So I said, \"I wish I could do tomorrow. On Tuesday, I'll be home before you put the plates out.\"\nLinh: How do you make time for dinner when you still need to earn enough from driving?\nMai: I got out a piece of paper after he went to bed. At the top, I wrote what I needed to make in a week. Then I looked for hours I could move. I'd always thought about work one day at a time. That night I had to look at the whole week."
+    },
+    {
+     "text": "Linh: What was on that piece of paper?\nMai: Gas, food, the money we pay for our home. A little for the next time the car needed work. That was my budget. Then I looked back at four weeks of driving. I wanted to see what I really made after six at night.\nLinh: What did you find?\nMai: On some nights I did well. On other nights I'd sit for half an hour before I got a ride. One Tuesday I ate a whole bag of chips while I waited. When I finally picked someone up, the fare paid for about two bags of chips.\nLinh: And you could have been eating rice at home.\nMai: With something better than chips, I hope. Anyway, I picked Tuesday and Thursday. On those two days, I'd finish early. My son liked that there was only one school day between them. He wanted to know if we could have eggs both nights.\nLinh: Could you?\nMai: I said we could start with Tuesday and see how we felt about eggs by Thursday."
+    },
+    {
+     "text": "Linh: Which morning did you move the work to?\nMai: Monday. There were always people going to work early on Monday. My sister was already taking my son to school that day, so I asked if he could have breakfast at her place, too. She said yes. He was happy because she cuts his toast into little squares.\nLinh: How early did you have to get out?\nMai: A little before six. I took my coffee with me. The streets were still dark, but the lights were on in the little bread shop near our house. By the time I went past it again, there was a line out the door. I'd already taken two people to work.\nLinh: Was the morning rush as good as you hoped?\nMai: The first one was. I made enough in those extra hours to cover most of what I usually made on Tuesday and Thursday evenings. I drove a little longer on Saturday that week to make up the rest. Then I sat down with my piece of paper again. I wanted to know if the numbers still worked after I paid for gas. They did, with a little left over."
+    },
+    {
+     "text": "Linh: What happened when it was time to go home that first Tuesday?\nMai: I dropped someone off about ten minutes from home. Just as I pulled into a parking space, my phone lit up with another ride. I could see where the person wanted to go. It was a good ride. I spent a few seconds working out how late it would make me. Then I thought about my son counting those days on his fingers. I turned off my phone and went home.\nLinh: Were the plates out?\nMai: He was taking the first one down when I walked in. I got the other one, and he told me he knew how to cook the eggs. What he knew was how to break them. He broke the second one right on the edge of the bowl. Some went in the bowl and some went down the side.\nLinh: How was dinner?\nMai: We had enough egg for each of us. After we ate, he told me about a game at school. I still don't know how you win that game. I do know which boy always changes the rules."
+    },
+    {
+     "text": "Linh: Did you ever have a week when the whole thing fell apart?\nMai: The third week. I came out on Monday morning with my coffee and found one of my tires flat. The car shop opened at eight. By the time I got the car back, the people I usually drove were already at work. I put the receipt from the shop in my pocket and drove until lunch. That evening I put the receipt on the kitchen table. I still had to pay for the tire, and I'd lost most of my busy morning.\nLinh: So what happened to your two dinners?\nMai: We kept Tuesday. I thought I'd find some extra work on Wednesday, but I spent a lot of it sitting in traffic. When I came home, my son had put a bag of rice on the table for Thursday. He'd heard me say we were almost out. He'd found a bag at the back of the shelf.\nLinh: And you had to tell him you needed to drive on Thursday.\nMai: Yes. I put my keys down and sat with him. I wanted him to hear it while we had time to talk."
+    },
+    {
+     "text": "Linh: What did he say?\nMai: He looked at the bag of rice and said, \"I got it all the way down by myself.\" I told him I was glad he'd found it. Then I asked him if we could swap Thursday for another night.\nLinh: Did you already know which night you could do?\nMai: I could do Friday or Saturday if I started early on Saturday. I let him pick. He thought about it for a while. On Saturday he wanted to eat at his aunt's because she was making soup. So he picked Friday. Then he asked, \"Do I get to tell you my Thursday thing on Friday?\"\nLinh: What was his Thursday thing?\nMai: His class was going to plant seeds in little cups. He'd been saving a cup all week. I said, \"Tell me on Friday. I want to hear where you put yours.\"\nLinh: Did he leave the rice out?\nMai: He put it away. Then he made a circle around Friday on the paper we keep by the kitchen door. He made it so big that part of Saturday was inside it."
+    },
+    {
+     "text": "Linh: How did Friday go?\nMai: I was home early enough to wash the rice. He brought his cup to the table and set it right next to my plate. I looked in. There was just dirt. He bent down until his eyes were right at the top of the cup. Then he told me to get down there with him. There was one little green bit coming up at the side. I could see it when I got low enough.\nLinh: Did you get to hear the rest of his Thursday thing?\nMai: All of it. The dirt got on the floor at school. The teacher went to get a broom, and while she was gone someone tried to clean the floor with a wet paper towel. Then there was mud. By the time he got to the end, I understood why he'd been saving the story.\nLinh: And the rice?\nMai: We ate it hot. He asked if his cup could stay on the table while we ate. I moved my glass over to make room.\nLinh: What do you do now when you can see a dinner night might fall through?"
+    },
+    {
+     "text": "Mai: I tell him as soon as I know. We pick a backup night, a night I can really be home. Sometimes he asks if Tuesday is still good when I put him to bed on Monday. I tell him what I know. If I say yes, I leave myself time to get home, even if the roads are slow.\nLinh: Does that mean turning down good rides every week?\nMai: Some weeks, yes. And I still take a late ride on other nights. Last Sunday I brought home bread after he'd gone to bed. In the morning he ate some standing right by the kitchen door with one shoe on. I told him he'd get to school faster if he put the other shoe on first. He said he'd eat faster if I stopped talking to him.\nLinh: Did he put it on?\nMai: After the bread. Then, just before he left, he asked if he could cook the eggs on Tuesday. I told him he could break them.\nLinh: Before we go, what happened to the drawing from the last page of his story? The one with the tired bird carrying a chair up the tree?"
+    },
+    {
+     "text": "Mai: It's on the kitchen wall. We put it in a frame we found in a box under my bed. My son held it up while I stood back to see if it was straight. I said, \"A little higher on the left.\" He said, \"Mom, my arm's getting tired.\" So I told him to leave it right there. It's low enough that he can point out all the little things he drew, even the bird's feet.\nLinh: Can you see it from where you sit at dinner?\nMai: Yes. I can see it from the door, too. The other night I came in with my hands full, and he pulled out a chair for me. It made that loud sound chairs make on the kitchen floor. I said, \"Thanks. Let me put these bags down first.\" He said, \"You can sit with the bags.\"\nLinh: And the chair in the drawing?\nMai: Still upside down."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "budget",
+     "def": "A plan for how to use your money."
+    },
+    {
+     "word": "fare",
+     "def": "The money someone pays for a ride."
+    },
+    {
+     "word": "rush",
+     "def": "A busy time when many people are going somewhere."
+    },
+    {
+     "word": "receipt",
+     "def": "A piece of paper that shows what you paid for."
+    },
+    {
+     "word": "swap",
+     "def": "To use one thing in place of another."
+    },
+    {
+     "word": "backup",
+     "def": "Ready to use if the first plan fails."
+    },
+    {
+     "word": "frame",
+     "def": "The part around a picture that holds it in place."
+    }
+   ],
+   "read_aloud": "He brought his cup to the table and set it right next to my plate. I looked in. There was just dirt. He bent down until his eyes were right at the top of the cup. Then he told me to get down there with him. There was one little green bit coming up at the side. I could see it when I got low enough.",
+   "questions": [
+    {
+     "q": "Which two nights did Mai first choose to finish work early?",
+     "choices": [
+      "Monday and Friday",
+      "Tuesday and Thursday",
+      "Wednesday and Saturday",
+      "Friday and Sunday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When did Mai start working extra hours for the dinner plan?",
+     "choices": [
+      "Sunday evening",
+      "Tuesday at noon",
+      "Thursday after school",
+      "Early Monday morning"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mai miss most of her busy morning in the third week?",
+     "choices": [
+      "One of her tires was flat.",
+      "She took her son to school.",
+      "She left her keys at home.",
+      "She stayed home to cook."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which night did Mai's son pick in place of Thursday?",
+     "choices": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is the drawing now?",
+     "choices": [
+      "In a box under the bed",
+      "On the kitchen wall",
+      "By the school door",
+      "In Mai's car"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Tuesday and Thursday dinners",
+    "More Monday morning rides",
+    "Home to cook eggs",
+    "A flat tire",
+    "Friday dinner and seeds",
+    "Drawing on the wall"
+   ],
+   "dictation": [
+    "I dropped someone off about ten minutes from home.",
+    "He made it so big that part of Saturday was inside it.",
+    "He asked if his cup could stay on the table while we ate."
+   ]
+  }
+ ]
+}

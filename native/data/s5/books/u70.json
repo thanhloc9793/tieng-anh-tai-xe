@@ -1,0 +1,666 @@
+{
+ "unit": 70,
+ "title": "A Place to Stop",
+ "kind": "Opinion essays",
+ "names": [
+  "Linh",
+  "Minh",
+  "Hoa",
+  "An",
+  "Mai"
+ ],
+ "keys": [
+  "Five minutes to unload",
+  "Long stops cause trouble",
+  "Clear views at crossings",
+  "Room on the sidewalk",
+  "Heavy boxes arrive early",
+  "Some riders need time",
+  "Clear signs for drivers",
+  "A one-month test"
+ ],
+ "journal": [
+  "Why does Linh want five minutes at the curb?",
+  "Think of a crossing you pass while driving for work. What makes it hard for people to cross?",
+  "When does Hoa want large deliveries to come? How would that help her shop?",
+  "Write about a time you had to wait for someone while driving for work. Where did you stop?"
+ ],
+ "opinion": [
+  "Do you think five minutes is enough time for most deliveries? Why?",
+  "Do you think drivers should have to stop farther away to keep a crossing clear? Why?",
+  "Do you think shops should plan large deliveries for quieter hours? Why?",
+  "Do you think some riders should get more time to get into a car? Why?"
+ ],
+ "summary_prompt": "Summarize all five essays and explain how Mai's plan uses ideas from the first four.",
+ "model_summary": "Should a busy street save a few places for short stops? Linh thinks five minutes at the curb would help her drop off food and move on. When someone stays too long, the next driver may have to stop in the road. Minh sees the street on foot. A van near the crossing makes it hard for him and his father to see cars coming. Hoa needs a place for drivers to unload heavy boxes. She wants big deliveries to come early, when the street is quiet, and she wants people to have room to walk on the sidewalk. An picks up riders for work. Some are late, and some need more time to get into the car. He wants drivers to know where to go if all the spaces are full. Mai suggests trying two spaces away from the crossing for one month. Clear signs would tell drivers how long they can stay. At the end of the month, she wants to hear whether the spaces helped drivers and shops and whether people could still walk and cross safely.",
+ "chapters": [
+  {
+   "id": "s5-u70-c1",
+   "n": 1,
+   "title": "Five Minutes at the Curb",
+   "pages": [
+    {
+     "text": "“Can you bring the rice inside?”\nHoa was calling from her shop. I could see her through the front window, holding her phone in one hand and waving with the other. I had two bags of rice in the back of my van. What I needed was a place to stop.\n“I can,” I said. “As soon as I find somewhere to put the van.”\n“Is the space by my door open?”\n“There’s a blue car in it.”\n“Oh,” she said. “That’s mine.”\nWe both laughed. Then the light ahead of me turned green, and I had to go. I told Hoa I would call her back and put down my phone.\nIt was a little after eight. I had six deliveries to make before ten, and Hoa’s shop was my first stop. The rice was ready. Hoa was ready. I was close enough to see the place where she wanted me to put the bags. Still, I drove past her window with both bags in the back. A man on foot passed the shop at about the same speed I did."
+    },
+    {
+     "text": "I went around the block. On my second trip past the shop, I saw a man open the door of a white car. I slowed down. He got in, closed the door, and looked at his phone. His car didn’t move.\nBehind me, someone gave a short sound on the horn. I lifted my hand so the driver could see it in my mirror. I meant, ‘Give me a second.’ The driver gave me about that much time before I heard the horn again.\nThere was room for one line of cars going each way. A bus was coming toward us. The driver behind me had nowhere to go. When I stopped, the cars behind me had to stop too. And all I’d done was wait to see if a man was leaving.\nI drove on. At the corner I could have gone around the block again. Instead, I turned down a side street and found a space halfway to the next corner. By then, I could have carried the rice inside, asked Hoa how her morning was going, and been on my way."
+    },
+    {
+     "text": "Hoa came to the door when she saw me coming with the first bag. She held it open with her foot.\n“Where did you end up?” she asked.\n“On the side street. Halfway down.”\n“I could have moved my car.”\n“Where would you have put it?”\nShe thought about that while I set the first bag down. “Halfway down the side street,” she said.\nI went back for the other bag. A woman was walking a small dog on the sidewalk. When she saw how much room I needed, she stood by a tree and let me pass. The dog sat down and looked up at me. I was glad it knew how to wait. I couldn’t see my own feet over the bag.\nWhen I got back, Hoa poured me a little water. I drank it standing up. She had already opened one bag of rice and put the water on to cook it.\n“How long did that take you?” she asked.\n“From the van to here, twice? A few minutes.” I showed her the time on my phone. “Getting to the van took most of it.”"
+    },
+    {
+     "text": "My next stop was a shop that sold bread. I had three boxes for them. A green car pulled away just as I came up to the door. I put on my lights to show I was going to turn in. The driver behind me waited while I pulled in next to the curb.\nA man came out of the shop and took the top box. I picked up the other two. The shop was warm, and I could smell the bread. He set his box down, looked to see that all three had come, and wrote his name on my paper.\n“Want a piece of bread?” he asked.\n“I do,” I said. “Can I eat it in the van?”\nHe put a piece in a small bag. By the time I pulled out, another driver was waiting to take the space. I ate the bread at my next stop, where I had room to sit for a minute. The whole job at the bread shop took four minutes. While I was inside, I could see cars going by through the window."
+    },
+    {
+     "text": "My third stop was at a shop that sold things for the home. I had one box. The year before, there had been a little room at the curb just past the door. Now two tables and four chairs stood in that space. People from the shop next door could sit there with a hot drink.\nTwo women were talking over their cups. One of them moved her chair into the sun. I could see why they liked the place. I like to sit outside when I have the time, too.\nThe only space I could find was across the street. As I stood with my box waiting to cross, a driver stopped next to the tables. He jumped out with a paper bag and ran into the shop I was going to. The car behind him waited. A second car came up, then a third. By the time he came out, there were six.\nHe’d been gone for less than a minute. I knew because I was still waiting with my box. When he drove away, all six cars went by before I could cross."
+    },
+    {
+     "text": "Inside, the shop owner was holding the paper bag. It smelled like hot food.\n“That was quick,” she said. “I only ordered it a few minutes ago.”\nI put my box on the floor. “Did you see the line of cars out there?”\nShe looked up, but by then the street was clear. “Was there a line?”\nI told her what I’d seen. Then I told her about waiting for the man in the white car. She took her food out of the bag and held it up.\n“I guess it looks different from in here,” she said.\nIt did. From inside, lunch had come early, and the shelves would soon be full again. From the street, one driver had stopped traffic while he dropped off a bag light enough to carry in one hand. I could see why he wanted to be in and out fast. I wanted the same thing. I’d heard two sounds from a horn that morning, and I hadn’t even opened my door. There had to be a way to get a little work done without making six other people wait."
+    },
+    {
+     "text": "At my next stop, a man was out in front of his shop with a broom. I asked him if the gray car by the door was his.\n“Yes,” he said. “Why?”\n“I have a box for you. I was hoping to stop there.”\nHe looked up and down the street. Then he put the broom inside the door and took his keys out of his pocket. “My sister lives around the corner,” he said. “I can leave it at her house.”\nI drove around the block while he moved his car. When I came back, the space was open. He was still walking back from his sister’s house when I carried his box inside.\n“You can have your space back now,” I said when I saw him at the door.\nHe laughed. “I just got here. The car can stay where it is till I close.”\nI wondered how many of the cars I saw at the curb in the morning were still there when I drove home. This man needed a car to get to work. Once he was at work, he needed room for my van for about two minutes."
+    },
+    {
+     "text": "I think we should give drivers a few marked places to stop for five minutes. Put a sign where I can read it from my seat. Put the spaces a little way from the corner so people can see when they cross. On a block like Hoa’s, I’d try one space near each end. A driver could use one space to bring things to any of the shops nearby.\nFive minutes is enough for a lot of my jobs. I can carry two bags of rice, get a name on a piece of paper, and go. Someone bringing hot food can be even faster. And when a driver leaves, the next one can pull in. I’d like to see how many people could use one space while a shop owner’s car was around the corner for the day.\nSome jobs take longer. If I have ten boxes to bring inside, I can call the shop before I come. We can find a time and a place that will give me room to work. I can count the boxes before I leave, so I know what to ask for."
+    },
+    {
+     "text": "I made my last two stops and went back past Hoa’s shop on my way to pick up more boxes. Her blue car was still by the door. Through the window I could see her putting food into a bowl for a man in a work shirt. I hoped he liked the rice.\nA driver ahead of me slowed down by her shop. For a second, I thought he was going to stop in the street. Then he kept going and turned at the corner. Maybe he’d seen a space down there. Maybe he was going around for the second time, the way I had.\nI tried to picture a sign outside Hoa’s shop: FIVE MINUTES. I could see myself pulling in, bringing her the rice, and leaving before she had time to pour the water. I could see the next driver pulling in as I went. That’s how I’d like my mornings to go. It would work if each driver did a small job and then made room for the next one. But what happens when the first driver stays for half an hour?"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "curb",
+     "def": "the raised edge between the street and the place where people walk"
+    },
+    {
+     "word": "van",
+     "def": "a large car with room inside for people or things"
+    },
+    {
+     "word": "delivery",
+     "def": "the job of bringing food or other things to a person or place"
+    },
+    {
+     "word": "horn",
+     "def": "the part of a car that makes a loud sound when you press it"
+    },
+    {
+     "word": "sidewalk",
+     "def": "the part beside a street where people walk"
+    },
+    {
+     "word": "traffic",
+     "def": "the cars, buses, and other things moving along a street"
+    },
+    {
+     "word": "broom",
+     "def": "a thing with a long stick that you use to clean a floor"
+    },
+    {
+     "word": "marked",
+     "def": "shown with a sign or with lines on the ground"
+    }
+   ],
+   "read_aloud": "There was room for one line of cars going each way. A bus was coming toward us. The driver behind me had nowhere to go. When I stopped, the cars behind me had to stop too. And all I’d done was wait to see if a man was leaving.",
+   "questions": [
+    {
+     "q": "What was Linh bringing to Hoa?",
+     "choices": [
+      "A box of cups",
+      "Two bags of rice",
+      "Three boxes of bread",
+      "A hot lunch"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Linh finally leave her van to bring in the rice?",
+     "choices": [
+      "By Hoa’s door",
+      "Next to a bus",
+      "Across from the bread shop",
+      "On a side street"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happened while the driver took the hot food inside?",
+     "choices": [
+      "Six cars had to wait.",
+      "Hoa moved her car.",
+      "The two women went inside.",
+      "Linh crossed the street."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Linh want the five-minute spaces to be?",
+     "choices": [
+      "Right at the corner",
+      "In front of the tables",
+      "A little way from the corner",
+      "At the shop owner’s house"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Linh ask about at the end?",
+     "choices": [
+      "What if Hoa needs more rice?",
+      "What if the first driver stays too long?",
+      "What if a shop opens late?",
+      "What if the sign is hard to read?"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Hoa asks for rice",
+    "Linh finds a space",
+    "Four minutes for bread",
+    "Six cars wait",
+    "Five minutes at the curb",
+    "One driver stays longer"
+   ],
+   "dictation": [
+    "I had two bags of rice in the back of my van.",
+    "When I stopped, the cars behind me had to stop too.",
+    "The whole job at the bread shop took four minutes."
+   ]
+  },
+  {
+   "id": "s5-u70-c2",
+   "n": 2,
+   "title": "My Turn to Cross",
+   "pages": [
+    {
+     "text": "“Can you see past that van?” my father asked.\n“No,” I said. “Can you?”\n“If I could, I wouldn't be asking you.”\nHe smiled, but he didn't move. We were on our way to the market, and we had stopped where the white lines went across the street. The front of the van was so close to the first white line that I could have put my hand on it. I could see the market door on the other side. I could even see a woman putting green onions in a bag. What I couldn't see was the part of the street where a car might come from.\n“Let's wait,” I said.\n“For what?”\nI opened my mouth, then shut it again. If we were waiting for a car to go by, how would we know there wasn't another one behind it? If we were waiting for the van to move, we might be there a while. Its back doors were open. A man came out of the rice shop and reached in for another bag.\nMy father put his empty market bag down between his feet. He likes to carry it himself, even when we buy enough food to make it hard for him to lift. That morning I'd taken it from him once already. He'd taken it right back."
+    },
+    {
+     "text": "“Stand here a minute,” he said.\nWe changed places. From where I'd been standing, I could see a little bit through the front windows of the van. From his spot, there was just a wide white door. My father is shorter than I am, so I bent my knees a little to see what he could see.\n“Now look at the market,” he said. “How far away does it look?”\n“Close enough to call out to someone.”\n“And how long would it take you to get there?”\nI almost said five seconds. Then I thought about how my father had walked from our house that morning. When we came to a low step, he'd stopped to get his balance before going down. There was a step like that at each end of this crossing, with a whole street in between.\nWe moved to the very edge of the sidewalk. I leaned forward, but the van still filled my view. I had to put one foot in the street before I could see past it. My father put one foot down beside mine. Just then a car came into view. We both stepped back. The driver went by with both hands on the wheel and her eyes on the road. I don't think she ever saw us."
+    },
+    {
+     "text": "My father picked up his bag. “That was only one step,” he said. “I'd need quite a few more.”\nI thought about the view from the car. A moment before, the driver could see the white lines and the front of the van. Then there were two people at the edge of the street. If we had kept going, would she have had time to brake? I had no idea. From the sidewalk, I'd been thinking about how hard it was for us to see her. I'd forgotten that the same white van was in her way, too.\nThe man from the rice shop came back out. This time he had a small crate of empty bottles in his hands. He put it in the back of the van, then shut one of the doors. The driver came out behind him, rubbing one shoulder.\n“How many more?” the man asked.\n“That was the last bag,” said the driver. “I could do with a cup of tea after that.”\nI was glad to hear she was done. I was also surprised. From where we stood, it had felt like a long time. She'd been carrying heavy bags the whole time we'd been there. If I'd been doing her job, I would have been glad to stop right by the shop door, too. I looked down at my father's bag. There was nothing in it yet. Even so, he had set it down while we waited."
+    },
+    {
+     "text": "The driver shut the other door and climbed in. When she started the engine, my father picked up his bag again. He still waited for the van to go before he moved.\nWhen the van pulled away, I could see all the way to the corner. A man on a bike went past. My father watched him go, looked both ways again, and said, “Now we can go.”\nHalfway across, I heard my father's bag brush against his leg. He was taking the same short steps he'd taken all morning. I kept beside him. When we reached the other side, the woman with the green onions was still at the market door. She held it open for us.\n“I thought you'd changed your mind,” she said to my father.\n“I was thinking about it,” he said. “Then I remembered what your tomatoes taste like.”\nShe laughed and gave him a small one to try. He bit into it and caught the juice in his hand. By the time he'd picked out four to take home, I was still thinking about the distance from one side of the street to the other. With a clear view, we'd had time to cross at his speed. A minute earlier, we couldn't even tell when to start."
+    },
+    {
+     "text": "Over a cup of tea inside the market, I asked my father what he would have done if I'd stayed home.\n“Waited,” he said.\n“And if the next van came as soon as that one left?”\n“I might have gone home.”\nHe said it as if he were telling me he'd buy his tomatoes another day. Maybe he would have. But that morning he'd put on his good shirt to come to the market. He knew the woman at the door and the man who sold eggs. When I was a boy, I'd get tired of waiting for him because there was always one more person he wanted to talk to.\nI had been thinking of the crossing as a way to get to the market. To him, it was also a way to get out of the house and see people he knew. A delivery driver has good reason to save a few minutes. Still, if we have to choose where a van can stop, I'd give people a clear view at the crossing first. Someone on foot needs to be able to see the road before taking that first step."
+    },
+    {
+     "text": "While my father paid for the tomatoes, I looked through the market window. On the other side of the street, past the rice shop, there was room for a van in front of a low wall. It was farther down the block, away from the white lines. There was no shop door or gate in the wall. If a van stopped there, a person at the crossing would have a clear view of cars coming from that end of the street.\nI pointed it out when my father came to join me.\n“That's a longer walk with a bag of rice,” he said.\n“Would you make the driver do it?” I asked.\nHe looked down at the tomatoes in his bag. “I'd ask how long the walk is first.”\nOn our way home we crossed at the white lines again. Then we walked past the rice shop to the wall. My father took my arm when we passed a place where the sidewalk was broken. I could see how a wheel on a cart might get stuck there.\nAt the wall, my father leaned back and held out his bag. “Here,” he said. “Go back to the shop and see how long it takes.”"
+    },
+    {
+     "text": "I took the bag and checked the time on my phone. At my usual speed it took about half a minute to get back to the shop door. It was only four tomatoes and some green onions. With a heavy bag of rice I'd be slower, and if I had six bags I'd have to go back and forth several times. A cart could help, if the shop had one and the wheels could get past that rough part of the sidewalk.\nWhen I got back, my father held out his hand for the bag.\n“I can take it home,” I said.\n“I know,” he said. “So can I.”\nI gave it back. The walk to the shop had been easy for me. Would it still be easy for the driver when she had a full load to carry? That was a question I'd like to ask her. I could show her the wall, and she could tell me what it would take to use that spot.\nOn the way home, my father asked me to come to the market with him again the next week. I said I would. Then he told me he'd gone by himself the week before and brought home eggs without breaking a single one. He sounded proud. I was glad he wanted me along, and I wanted him to be able to go on his own, too."
+    },
+    {
+     "text": "I'd keep the space by the white lines open and give drivers a place to stop farther down. If the spot by the wall works, a driver could still get the rice to the shop, and my father could see a car coming while both his feet were on the sidewalk. A clear view would help the person in the car, too. She could see him waiting and have time to slow down.\nI keep thinking about the woman holding the market door open. She could see my father from across the street. A driver coming up beside a van might first see him when he put his foot in the road. How much time would a delivery driver really lose by stopping by the wall?"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "crossing",
+     "def": "a place where people can walk across a street"
+    },
+    {
+     "word": "balance",
+     "def": "the way you keep your body steady so you do not fall"
+    },
+    {
+     "word": "brake",
+     "def": "to slow down or stop a car or bike"
+    },
+    {
+     "word": "crate",
+     "def": "a strong box for carrying things"
+    },
+    {
+     "word": "engine",
+     "def": "the part of a car that makes it move"
+    },
+    {
+     "word": "block",
+     "def": "the part of a street between two streets that cross it"
+    },
+    {
+     "word": "load",
+     "def": "the things someone or something carries at one time"
+    }
+   ],
+   "read_aloud": "We moved to the very edge of the sidewalk. I leaned forward, but the van still filled my view. I had to put one foot in the street before I could see past it. My father put one foot down beside mine. Just then a car came into view. We both stepped back.",
+   "questions": [
+    {
+     "q": "What kept Minh and his father from seeing cars at the crossing?",
+     "choices": [
+      "A cart",
+      "A van",
+      "A low wall",
+      "An open gate"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Minh and his father do when a car came into view?",
+     "choices": [
+      "They waved.",
+      "They kept walking.",
+      "They called for help.",
+      "They stepped back."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What might Minh's father do if another van came right away?",
+     "choices": [
+      "Go home",
+      "Buy some eggs",
+      "Ask for a ride",
+      "Move the van"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Minh want delivery drivers to stop?",
+     "choices": [
+      "At the market door",
+      "Beside the white lines",
+      "By the low wall",
+      "At the next corner"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How long did it take Minh to walk from the wall to the shop door?",
+     "choices": [
+      "Five seconds",
+      "About half a minute",
+      "About five minutes",
+      "Half an hour"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Walk to the market",
+    "Van blocks their view",
+    "Car makes them step back",
+    "Cross at Dad's speed",
+    "Room by the wall",
+    "Time the walk"
+   ],
+   "dictation": [
+    "My father put his empty market bag down between his feet.",
+    "The driver went by with both hands on the wheel and her eyes on the road.",
+    "She could see my father from across the street."
+   ]
+  },
+  {
+   "id": "s5-u70-c3",
+   "n": 3,
+   "title": "The Shop Door",
+   "pages": [
+    {
+     "text": "“Where do you want these boxes?”\nThe driver stood at the back of his van with one hand on a box. My shop was still dark, but I could already see two people waiting outside. One of them held up an empty bag when she saw me.\n“Inside, by the back wall,” I said. “How many are there?”\n“Eight. Where can I leave the van?”\nI looked up and down the street. A car stood in front of my shop. The next open place was around the corner, on the next block. There was room near the crossing, but a tall van there would make it hard for people to see the road.\n“Around the corner,” I said.\nHe looked at the boxes and then at me. “Do you have a cart?”\n“I do. One of the wheels makes a noise, but it still works.”\nHe closed the back of the van and drove off. I went inside to get the cart. From the door I called to the two women, “Give me a few minutes.”\nI thought a few minutes would be enough."
+    },
+    {
+     "text": "The cart was small. We could fit two boxes on it at a time. On the first trip, I held the top box with one hand and pulled the cart with the other. The wheel made its usual little cry every time it turned. By the third trip, I was ready to cry with it.\nAt the shop, the driver set the boxes down inside the door. I carried each one to the back wall myself. If we left them at the front, people would have to walk around them as soon as I opened the door.\nOn my fourth trip, one of the women was gone. The other looked at the clock inside the shop.\n“I only need eggs,” she said. “Can I pay you now?”\nI still had my hands under a box. “Let me put this down. I'll be right with you.”\nShe waited. The woman with the empty bag came back the next morning. She told me she had bought her rice somewhere else that day. She had a bus to catch, and she could only wait so long."
+    },
+    {
+     "text": "I opened twelve minutes late that morning. Twelve minutes sounds small when you say it at the end of the day. At the start of the day, I can use those minutes to put out the eggs, cut the bread, and count the money I keep to make change. I still had all of that to do when the woman came in for her eggs.\n“How much?” she asked.\nI told her. She gave me a large bill and I had to open a drawer to look for change. There were three more people behind her by then. One man put two bags of rice on the shelf again and said he'd come back after work.\nI own a small shop, so when I stop to carry boxes, the rest of my work waits for me. A place for the van close to my door would have saved several trips around the corner. I would have had more time to get the shop ready. That morning, with the line getting longer and the bread still whole, I would have been glad to see an open place right out front."
+    },
+    {
+     "text": "Later that day, another driver brought two boxes of cooking oil. A space had opened up right outside. He was able to stop there and bring both boxes to my shop in one trip.\n“Where do these go?” he asked.\n“On the floor by the back wall, please.”\nThe boxes were heavy, so I held the door while he took one inside. He left the other on his cart. He had turned the cart across the sidewalk so he could lift the box from the side. There was a narrow space between the handle and my front wall.\nI was still holding the door when a woman came up the street. She had a cane in her right hand and a cloth bag in her left. She stopped at the cart and looked through the space by the wall. Then she took one step toward it. Her bag caught on the handle, and she had to take a step back to get it free.\nI saw her look toward the street. To go around the other end of the cart, she would have had to step off the curb."
+    },
+    {
+     "text": "“Wait there a second,” I said. “I'll move it.”\nI pulled the cart back until it was against the wall, leaving room for her to walk straight to the door. She took her time. When she reached me, she looked down at the little step into my shop. I held the door wide and let her choose where to put her feet.\nInside, she set her bag on the counter. “I was starting to think I'd have to come back tomorrow,” she said.\n“What can I get you?”\n“Two eggs and a little rice. That'll do for dinner.”\nWhile I got the eggs, I watched the driver through the window. He stood by the cart and waited for a man to pass before he took the second box inside. This time he left the cart along the wall and came in behind the man.\nThe woman took her rice and eggs and went out. I held the door for her again. She walked straight down the sidewalk. It had taken me only a few seconds to move the cart. She had nearly gone home before I noticed it was in her way."
+    },
+    {
+     "text": "That evening, I thought about where I had been standing each time a driver asked me where the boxes should go. In the morning, I was out on the street, close enough to see the boxes and far enough from the shop to know how long it would take to carry them. In the afternoon, I was inside the door with one hand on it. I could see the driver and the cart. I only saw the trouble when someone tried to walk past.\nThe next day I asked the driver with the eight boxes if he always had to come so early.\n“I can come later on some days,” he said. “How much later?”\nI looked around the shop. The first people of the day often came on their way to work. After they left, there was usually a short time when I could wash the floor or have a cup of tea before people came in for lunch.\n“Could we try ten?” I asked. “There's usually room to stop then, and I'll have time to help you.”\n“Ten works on Thursday,” he said."
+    },
+    {
+     "text": "On Thursday I put the eggs out before I opened. I cut the bread, counted the money in my drawer, and had time to talk with a woman who was making soup for her sister. By ten, the shop was quiet. I cleared a place for the boxes against the back wall and put my cart just inside the door.\nThe driver found a place to stop two doors down. He came in with the first two boxes, one on top of the other. I took them off the cart while he went back for the next two. Each time he came inside, he pulled the whole cart past the door before he stopped. I could look up from a box and see the sidewalk clear all the way to the next shop.\nA man came in for bread while we worked. I washed my hands and cut it for him. By the time he had paid, the driver had brought in the last box.\n“Same time next week?” I asked.\nHe looked at his watch. “If it's always this quick, sure.”"
+    },
+    {
+     "text": "I think shops like mine should ask for a quiet time when they have a lot coming in. Ten worked for my shop that Thursday. The shop two doors down might have a line at ten. Its owner knows when the line comes and when it goes. If we each talk to our drivers, we can choose a time when someone is free to help and there is room to bring the boxes in.\nSome drivers have many shops to visit and can only offer a few times. I can ask which of those times works best for both of us. If the next large delivery has to come when my shop is full, I can clear a place inside before it gets here. I can also tell the driver where to stop and where to bring the cart. It is easier to do that over the phone than to work it out while a customer waits at the door.\nWhen the boxes are heavy, a place close to the door saves work. I would ask for one far enough from the crossing that people can still see the street."
+    },
+    {
+     "text": "I want the sidewalk clear all day. Even when my shop is quiet, people use it to get to the market, to the bus, or to the shop next door. They may have both hands full. They may need a cane. They should be able to keep walking at their own speed.\nNow, when a driver comes, I show him where the cart can go inside. If I have to open a box before I put things away, I do it at the back. When the shop is small, it is easy to think, “I'll leave this out here for a minute.” I know what I mean by a minute. The person who meets my cart on the sidewalk has no way of knowing how long it will stay there.\nThe woman with the cane came back a few days later. I was putting a bag of rice on a low shelf when I heard her say hello. She had already made it through the door. I stood up and asked what she wanted for dinner.\n“I'm thinking soup,” she said. “What have you got?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cart",
+     "def": "Something with wheels that you push or pull to carry things."
+    },
+    {
+     "word": "shelf",
+     "def": "A flat place where you put things to keep them off the floor."
+    },
+    {
+     "word": "narrow",
+     "def": "With very little room from one side to the other."
+    },
+    {
+     "word": "cane",
+     "def": "A stick you hold to help you walk."
+    },
+    {
+     "word": "counter",
+     "def": "A high, flat place in a shop where you put things down or pay."
+    }
+   ],
+   "read_aloud": "I pulled the cart back until it was against the wall, leaving room for her to walk straight to the door. She took her time. When she reached me, she looked down at the little step into my shop. I held the door wide and let her choose where to put her feet.",
+   "questions": [
+    {
+     "q": "Why did the first driver stop on the next block?",
+     "choices": [
+      "He went to the wrong shop.",
+      "The nearby safe places were full.",
+      "His van needed gas.",
+      "The boxes were too small."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How late did Hoa open her shop that morning?",
+     "choices": [
+      "Five minutes late",
+      "Ten minutes late",
+      "Half an hour late",
+      "Twelve minutes late"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What caught on the cart handle?",
+     "choices": [
+      "The woman's bag",
+      "The woman's cane",
+      "Hoa's hand",
+      "A box of eggs"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What time did Hoa and the driver try on Thursday?",
+     "choices": [
+      "Eight",
+      "Nine",
+      "Ten",
+      "Twelve"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When does Hoa want shops to keep the sidewalk clear?",
+     "choices": [
+      "Only at lunch",
+      "All day",
+      "Only before work",
+      "Only during deliveries"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Eight heavy boxes",
+    "Trips around the corner",
+    "Shop opens late",
+    "Cart in the way",
+    "Delivery at ten",
+    "Clear sidewalk all day"
+   ],
+   "dictation": [
+    "There were three more people behind her by then.",
+    "She stopped at the cart and looked through the space by the wall.",
+    "By the time he had paid, the driver had brought in the last box."
+   ]
+  },
+  {
+   "id": "s5-u70-c4",
+   "n": 4,
+   "title": "How Long Is a Minute?",
+   "pages": [
+    {
+     "text": "“I'll be right down,” my rider said.\nI could hear him walking around his room as he spoke. Then he called to someone else. “Have you seen my keys?”\nI looked at the front door of his building. A woman came out with a little white dog. The dog stopped to smell my front wheel. Its owner said, “Come on, you had all morning.” I wondered if I should say the same thing to the man with the keys.\nMy name is An. I drive people across the city. At seven in the morning, I take a nurse home. A little later, I might take a cook to work. They both want me to be there when they come out. I want that too. I like it when the door opens just as I stop the car.\nThat morning, I had a place at the curb right in front of the building. It was just big enough for one car. I thought I would be there for a minute. So did the man upstairs, I suppose. He was still looking for his keys."
+    },
+    {
+     "text": "A car stopped beside me. The driver rolled down her window. “Are you leaving?” she asked.\n“Soon,” I said.\nShe looked at the door. “Is someone coming out?”\n“I hope so.”\nThat made her laugh, but she still needed a place to stop. She had come to pick up a woman who was already outside. I saw the woman raise her hand. The driver shook her head and went on. A bus was waiting behind her.\nI had been thinking about the man upstairs. Now I thought about the woman with her hand in the air. She had done everything right. She had come down before her car got there. She was standing where the driver could see her. And there I was, in the only place where her driver could pull in.\nOf course, I could have left as soon as the other car came. But what if my rider came out just as I drove away? He would see an empty place and think I had gone home. Or he might call and ask me to stop while I was already halfway down the block."
+    },
+    {
+     "text": "After a while, I called the man back. He had found his keys. Now he was looking for his bag.\n“I'll come around again,” I said. “Call me when you're at the front door.”\nThere are days when going around the block is easy. I turn four times, come back, and there we are. That morning, I got behind a truck at the first turn. At the next corner, a long line of cars was waiting for the light. By the time I could come back, my rider had called twice.\n“I'm here now,” he said when I finally pulled up.\n“I see you,” I said. He was standing so close to the car that I could see the little red house on his keys.\nAs he got in, he said, “I guess I should have put these by the door.”\n“I'd lose mine too if I took them out of the car,” I said.\nWe both laughed. Still, I had spent more time driving around the block than it took to drive him to work. Another trip around the block would have made him late."
+    },
+    {
+     "text": "Later that week, I had a pickup at the same building. Both places near the front door were full. I knew there was room on the side street, by a low wall. I pulled in there and called my rider, a woman named Linh.\n“Can you meet me by the low wall?” I asked.\n“The one where people sit to eat lunch?”\n“That's the one.”\n“I'll be there in a minute,” she said.\nThis time, a minute really was a minute. I saw her come around the corner with half a piece of bread in her hand. She took one last bite before she opened the door.\n“I should tell people to meet me here more often,” I said.\n“Tell me before I go downstairs next time,” she said. “There's a door on this side of the building.”\nI'd been ready to send her all the way around the corner. She knew a shorter way. Since then, when there's room on a side street, I tell people where I am and ask if they can get there easily. Sometimes they know the building better than I do."
+    },
+    {
+     "text": "Sometimes the answer is no. One morning, a man named Minh was taking his father out for lunch. I asked if they could meet me on a side street. Minh went quiet for a moment.\n“Could you come to the front door?” he said. “My father can walk that far. He's already sitting by the door so he can rest.”\n“I'll come to you,” I said. “Stay where you are until I pull in.”\nWhen I got there, his father stood up slowly and took hold of his walker. He made his way to the car one small step at a time. Minh opened the back door. I got out and asked if I could help.\n“Hold the door still for me,” his father said. “I've got the rest.”\nI held it while he turned and sat down. Then he lifted one foot into the car, and then the other. Minh showed me how to fold the walker so it would fit in the back. By the time I sat down again, his father was telling me what he was going to order for lunch."
+    },
+    {
+     "text": "Minh's father was ready when I came. He still needed time. If a sign had told me to leave after five minutes, I might have been in the middle of holding the door when my time was up. Think how it would feel to hear a driver say, “Can you go a little faster?” just as you were trying to get both feet into the car.\nI'd give drivers five minutes to get someone into a car. Five minutes is plenty for most of my stops. If the rider is still inside when the time is up, the driver should leave and come back when the rider is ready. If a rider is already getting in and needs another minute or two, let them finish. That goes for getting out as well. A person may need a moment to stand steady before taking a step.\nI'd like a sign to say that in a few plain words. And I'd put it where a driver can see it from the car. The less time we spend trying to read the sign, the more time we have to help someone."
+    },
+    {
+     "text": "I'd also like to know where I should go when those five minutes are up. Last month, I picked up a woman at a building with a small lot behind it. The woman told me I could wait there, but I had already passed the way in. From the street, all I could see was a door for people on foot. I drove past it again before I found the turn. Once I got there, there was room for six cars.\nA little sign with an arrow would have saved me two trips past the front door. I could have waited in the lot until she called. Then I could have come to the curb, where she was waiting with her bags.\nOn a street with no lot, there might be a place around the corner where drivers can wait a little longer. I'd put directions to it on the same sign that tells us how long we can stay. Then, when the short stop is full, the next driver has somewhere to go. The driver can make that turn before a bus comes up behind."
+    },
+    {
+     "text": "There's something I can do even before the city puts up a sign. I can tell a rider when I'm close, while I'm still stopped somewhere I can wait. That gives them time to put on their shoes or find the bag they left by the kitchen door. If they're still upstairs when I get there, I can give them a clear time. I can say, “I can stay here until ten after eight. If you need longer, call me when you're at the door.”\nI tried this with a man who said he was coming right down. When I told him how long I could stay, he said, “In that case, go ahead. I still have to get my son out of bed.”\n“Take your time,” I said. “I'll wait on the side street.”\nI set the timer on my phone before I went back. His son came out holding a shoe in one hand. His father pointed down at the boy's feet. “You want to put that on before you get in?” he asked.\nThe boy looked at me. “Can I do it in the car?”"
+    },
+    {
+     "text": "“Sure,” I said.\nThe other day, I went back to the building where the man had lost his keys. I saw the woman with the little white dog again. This time, she was waiting by the curb. I had just dropped someone off, and my next rider was still inside. I asked if she needed the space.\n“My sister's coming for me,” she said. “She's just down there.”\nI saw a car waiting to turn. I pulled away, and her sister took the place. In my mirror, I saw the woman open the back door and lift the dog in. By the time I came back, they were gone. My rider was outside, with his coat on and his bag in his hand.\nA place at the curb can serve a lot of people in one morning. For that to work, I need to know how long I can stay, and I need a place to go if someone else gets there first. And when I see a man coming toward my car with a walker, I want to be able to open the door and say, “Take your time,” and mean it."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rider",
+     "def": "a person who rides in a car or on a bus"
+    },
+    {
+     "word": "pickup",
+     "def": "a stop to get someone and take them with you"
+    },
+    {
+     "word": "walker",
+     "def": "a thing you hold with both hands to help you walk"
+    },
+    {
+     "word": "fold",
+     "def": "to bring the parts of something together so it takes up less room"
+    },
+    {
+     "word": "steady",
+     "def": "able to stay still without falling"
+    },
+    {
+     "word": "timer",
+     "def": "something that tells you when a set time is up"
+    }
+   ],
+   "read_aloud": "Sometimes the answer is no. One morning, a man named Minh was taking his father out for lunch. I asked if they could meet me on a side street. Minh went quiet for a moment.\n“Could you come to the front door?” he said. “My father can walk that far. He's already sitting by the door so he can rest.”",
+   "questions": [
+    {
+     "q": "What was the first rider looking for when he told An he would be right down?",
+     "choices": [
+      "His coat",
+      "His keys",
+      "His phone",
+      "His shoes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the other driver go on down the street?",
+     "choices": [
+      "Her rider went inside",
+      "She had the wrong door",
+      "Her rider called to cancel",
+      "An was in the only open place to stop"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What was easy for Linh that was hard for Minh's father?",
+     "choices": [
+      "Meeting An on a side street",
+      "Opening the car door",
+      "Finding a place to sit",
+      "Calling An by phone"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When does An think a driver should get more than five minutes?",
+     "choices": [
+      "When a rider is looking for a bag",
+      "When the driver wants to eat lunch",
+      "When a rider needs more time to finish getting in or out",
+      "When the driver is early"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does An want a sign to show besides the time limit?",
+     "choices": [
+      "Which cars can use the space",
+      "Where drivers can wait longer",
+      "When the shops open",
+      "How far away the next light is"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The missing keys",
+    "A car behind An",
+    "Around the block",
+    "Linh's side door",
+    "Time for Minh's father",
+    "Another place to wait"
+   ],
+   "dictation": [
+    "She was standing where the driver could see her.",
+    "He made his way to the car one small step at a time.",
+    "A place at the curb can serve a lot of people in one morning."
+   ]
+  },
+  {
+   "id": "s5-u70-c5",
+   "n": 5,
+   "title": "Try It on One Block",
+   "pages": [
+    {
+     "text": "I live above Hoa's food shop. From my kitchen I can hear her pull up the shop door in the morning. I can hear her call to the man who brings the rice. And when he stops in the street because there is nowhere else to go, I can hear the driver behind him lean on his horn.\nOne morning I put down my cup and went to the window. The man with the rice had one bag over his shoulder. As he went in, the driver behind him called, \"How long are you going to be?\"\n\"I can tell you when I put this down,\" the man said.\nI laughed, but only a little. It was easy for me to say that someone should do something. I was upstairs with my tea. I didn't have to carry the rice or wait behind the van. So after breakfast I went down to ask people what would make the street easier to use.\nHoa was cutting a piece of string off a box when I came in. I asked her if she wanted a place for drivers right by her door."
+    },
+    {
+     "text": "\"Some mornings I'd give you my best chair for one,\" she said. \"Then a driver leaves his cart outside my door and I spend the next ten minutes asking people to go around it. Ask me again when that happens.\"\nI asked when she had room in the shop to take big boxes. Before nine, she told me, she was too busy getting ready to open. After ten, she usually had time to count what came in and put it away. By noon, people were coming in for lunch.\n\"So if the rice came at ten thirty?\" I asked.\n\"I'd know where to put it,\" she said. \"And I'd have both hands free.\"\nOther shops might have a different quiet hour. Each shop could work out a time with the people who bring its goods. Even two shops that share a wall might need different times.\nI found Minh and his father on their way home from the market. His father had a small bag of oranges in one hand. I told them I was looking for a place where drivers could stop for a few minutes."
+    },
+    {
+     "text": "\"Come across with us first,\" his father said.\nA van stood close to the crossing. From the sidewalk all I could see past it was a slice of the street on the other side. I took one step forward. A car came by, and I went right back to where I had been.\n\"That's the step I don't like,\" his father said. \"You take it because you want to see. By then, you hope they've seen you.\"\nWe waited until the van left. Then I could see a woman on a bike coming down the street. She could see us, too. I had been thinking about where a driver could find room for a van. Now I wanted to start with how much room we needed to see.\nLater, An and I walked along the block. Near the far end, beyond the bookshop, the sidewalk was wide enough for two people to pass easily. There was a long piece of curb with no doors opening right onto it. We stood there for a while and watched. Cars came and went. A woman with a walker passed us with room to spare."
+    },
+    {
+     "text": "\"How far would you carry a bag from here?\" I asked An.\n\"To Hoa's, easy,\" he said. \"But if I'm picking someone up, I'd tell them where I am. Otherwise they'll stand out front and I'll stand here and we'll both wonder where the other one is.\"\nTwo cars could fit there with room for their doors to open. We walked back to the crossing and looked again. From there we could see well down the street before we stepped off the curb. I wanted to see what that view would be like with two vans in the spaces.\nI think we should try two short-stop spaces near the bookshop. Each space should have a sign a driver can read from the street. I would put the words FIVE MINUTES in big letters. The sign should say when the spaces can be used, too. At first, I'd use the same hours each day so people can learn them.\nFive minutes is enough for Linh to bring a bag of rice inside if Hoa is ready for her. Linh told me she once spent longer waiting for someone to find the shop key than she did carrying in the rice. A quick call before she gets there might save her a trip around the block."
+    },
+    {
+     "text": "We also need to tell drivers where to go if both spaces are full. An showed me a place a little farther away where he already waits when a rider needs time to come down. A driver could wait there until the shop or the rider is ready. Some riders need more time to get into the car. An can arrange to meet them where he has room to open the door wide and time to help them in.\nOne evening I showed my idea to the man who lives across the hall. He read it with his door half open and his dinner in one hand.\n\"What if the first driver stays for half an hour?\" he asked.\nI had written down what the sign would say. I had left out who would come when someone stayed too long. Before the test starts, I would ask the city street office who can help with that. I'd put the number to call on a note in the shops, where drivers and shop owners can find it.\nMy neighbor took another look at the paper. \"And where do the big boxes go?\""
+    },
+    {
+     "text": "\"Through the shop door, I hope,\" I said. \"But I still have to talk to the other shops about when.\"\nHe said the little shop next door got its biggest delivery just as he left for work. The driver and my neighbor sometimes met in the doorway, each waiting for the other to move. I wrote that down, too. We'd have to keep the sidewalk clear even at the quietest hour.\nA month seems long enough to give the plan a fair try. On the first day, a driver may miss a sign just because it is new. By the second week, a shop owner might know when to have the back room ready. We need to see what happens after people have had time to change what they do.\nBefore the first day, I would spend a little time by the crossing in the morning and again near lunch. I would write down how often a van blocks the view and how often someone on foot has to go into the street to get around a cart. During the test, I'd go back at those same times. I'd do some of the watching on the busiest day of the week, too."
+    },
+    {
+     "text": "I can count the times I hear a horn from my kitchen. I have to go downstairs to see why a person stops at the crossing. If I want to know how the street works, I need to spend some time on it.\nAt the end of the month, I would ask drivers to tell me about a real stop. Where did they go when both spaces were full? Could they read the signs in time to turn in? I'd ask shop owners if the new hours helped. A shop might get its boxes put away faster and still have trouble if two vans come at once.\nI'd ask people on foot to show me where they had trouble. Someone who walks home with a bag in each hand may notice a cart that I can slip past with my hands free. I would go back to Minh's father. He might say the crossing is better in the morning but hard to use at lunch. I'd want to know what was there at lunch.\nI live here, so it would be easy to ask the people I already know. I'd also talk to a few people who are just passing through. They have to make sense of the street the first time they use it."
+    },
+    {
+     "text": "I would keep the spaces only if people can still walk along the sidewalk and cross safely. If the vans still block the view, we should move the spaces farther away and check again. If we can't find a place that keeps the view clear, we should take the spaces out. I know what that would cost Hoa on a morning when three big boxes come in. I'd still make that choice.\nWhen I told Hoa, she looked out the door and said, \"You know I'll ask for those five minutes again tomorrow.\"\n\"I'd ask for them, too, if I had your boxes,\" I said.\nI carried my tea upstairs the next morning and heard a horn before I took my first drink. Then I saw Minh's father coming home with another bag from the market. He stopped at the crossing and looked both ways. There happened to be nothing in his way that morning. He could see down the street from where he stood. I want him to be able to do that when the rice comes, too."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "slice",
+     "def": "A thin piece or a small part of something."
+    },
+    {
+     "word": "spare",
+     "def": "More than you need, as in having room to spare."
+    },
+    {
+     "word": "arrange",
+     "def": "To make a plan for something to happen."
+    },
+    {
+     "word": "hall",
+     "def": "A space inside a building that you walk through to get to rooms or doors."
+    },
+    {
+     "word": "slip past",
+     "def": "To move quickly or easily by someone or something."
+    }
+   ],
+   "read_aloud": "A month seems long enough to give the plan a fair try. On the first day, a driver may miss a sign just because it is new. By the second week, a shop owner might know when to have the back room ready. We need to see what happens after people have had time to change what they do.",
+   "questions": [
+    {
+     "q": "What does Mai hear from her kitchen when a van stops in the street?",
+     "choices": [
+      "A bike bell",
+      "A shop radio",
+      "A driver's horn",
+      "A phone ringing"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Mai want to try the two spaces?",
+     "choices": [
+      "Near the bookshop",
+      "Right at the crossing",
+      "Outside her own door",
+      "Behind Hoa's shop"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When would Hoa have time to take a large delivery?",
+     "choices": [
+      "Before nine",
+      "At noon",
+      "Just before closing",
+      "At ten thirty"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Mai want to try the plan for a month?",
+     "choices": [
+      "To wait for new shops",
+      "To give people time to get used to it",
+      "To buy two vans",
+      "To find a new home"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When would Mai agree to keep the spaces?",
+     "choices": [
+      "When all drivers like them",
+      "When more rice comes in",
+      "When people can walk and cross safely",
+      "When the shops stay open later"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Horns below Mai's kitchen",
+    "A clear crossing",
+    "Two spaces with signs",
+    "Quiet hours for deliveries",
+    "One month of testing",
+    "Keep spaces if safe"
+   ],
+   "dictation": [
+    "A month seems long enough to give the plan a fair try.",
+    "He could see down the street from where he stood.",
+    "A woman with a walker passed us with room to spare."
+   ]
+  }
+ ]
+}

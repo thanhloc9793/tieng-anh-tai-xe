@@ -1,0 +1,603 @@
+{
+ "unit": 11,
+ "title": "The Bell Above the Fog",
+ "kind": "Adventure",
+ "names": [
+  "Mia",
+  "Leo",
+  "Pine Hill"
+ ],
+ "keys": [
+  "Leo's first turn",
+  "Bell washed downhill",
+  "The old path",
+  "Fog on the hill",
+  "White marks on stones",
+  "Three rings for help",
+  "Lights on the path",
+  "Picnic in town"
+ ],
+ "journal": [
+  "Write what Leo says and does when he finds the empty hook.",
+  "Write about a time you took a different road while driving for work in your city. What did you notice?",
+  "Write how Mia works out where to go after she hears the shout.",
+  "Write about a time you needed help while driving for work in your city. How did you ask for it?"
+ ],
+ "opinion": [
+  "Do you think Mia was right to ask the picnic leader for help? Why?",
+  "Do you think Leo still wanted to ring the bell after the fog came in? Why?",
+  "Do you think Mia felt better when she saw the white stones? Why?",
+  "Do you think Mia and Leo worked well together to ring the bell? Why?"
+ ],
+ "summary_prompt": "Tell the story in your own words, from the empty hook on Pine Hill to the picnic in town.",
+ "model_summary": "Leo is ready to ring the bell at the summer picnic on Pine Hill, but a storm has washed it down the hill. He and Mia take an old path with a picnic leader and find the bell in a bush. Fog rolls in, and they lose the path. Leo spots a white mark on a stone. Mia sees more marks, and they follow them back to the top. Mia holds the bell while Leo rings it three times for help. Two adults come up with lights and walk down with them. At the picnic in town, Leo asks Mia to ring the bell with him.",
+ "chapters": [
+  {
+   "id": "s5-u11-c1",
+   "n": 1,
+   "title": "The Empty Hook",
+   "pages": [
+    {
+     "text": "Leo had a piece of cake in one hand and a long piece of grass in the other. He held up the grass for Mia to see.\n“Tell me when,” he said.\nMia took another bite of her apple. “When.”\nLeo pulled the grass with both hands. His cake fell on his shoe.\n“You only need one hand,” Mia said.\n“I know. I wanted to see how loud I could make it.”\n“The grass?”\n“The bell!” He picked up his cake. “Do you think they’ll hear it all the way down here?”\n“I heard it from our house last year. I was getting my shoes on.”\n“You missed the whole picnic?”\n“Just the good parts.”\nEvery summer, the people in town ate together in the field below Pine Hill. Then anyone who still had the legs for it walked up to the bell. One child got to pull the rope, and when the bell rang, the picnic was over.\nThis year it was Leo’s turn. He had been asking how long until the walk for most of the afternoon. Now he looked down at the cake in his hand."
+    },
+    {
+     "text": "“Do you think anyone saw?”\n“Just me,” Mia said.\nMs. May stood by the gate and called for everyone who wanted to go up the hill. Leo stood so fast that he nearly stepped on Mia’s hand.\n“Go on,” Mia said. “I’ll catch up.”\nBut Leo waited for her at the gate. “You know where to stand, right? I want to be able to see you when I do it.”\n“Right next to you?”\n“A little farther back. So I can see your face.”\nThey went up behind Ms. May, with the other families close behind. In some places, water from last night’s storm still ran across the path. Mia stepped over it. Leo stepped right in it.\n“You’ll have wet feet,” she said.\n“I already have wet feet.”\nWhen the trees opened up, Mia could see the whole field below. The people who had stayed there looked small enough to fit in her hand. One of them stood up and waved. Leo waved back with both arms, even though he had no idea who it was."
+    },
+    {
+     "text": "Then he ran the last few steps to the top. Mia heard him say, “Oh,” in a very small voice.\nAt the top of Pine Hill, two posts held up a short piece of wood. A thick metal hook hung from the middle. The bell was always there, with its rope hanging low enough for a child to reach. Today there was only the hook.\nLeo stood under it and looked up. “We came all this way to ring a hook?”\nA few people laughed. Leo looked down at his wet shoes. Mia went to stand beside him.\n“Maybe someone took it down when the storm came,” she said.\n“Then why didn’t they bring it back?”\nMia had no answer for that. She looked at the ground where Leo would have stood to ring the bell. There was a fresh mark in the mud, wide and curved, like the edge of a bowl. A long line led away from it.\nMia pointed to the line in the mud. It went right past the place where the grass ended. She took one more step and looked down. The ground fell away so fast that she put out a hand and held on to the nearest tree."
+    },
+    {
+     "text": "“Leo,” she said. “I think I see it.”\n“Where?” Leo started toward her.\n“Wait. It’s steep here.”\nMia kept one hand on the tree and looked again. At the bottom of the bank, something dark lay half inside a bush. At first she could see only a little of it. Then a branch moved in the wind, and she saw the round edge of the bell. The rope lay across the leaves.\n“It’s down there,” she told Leo. “I can see the rope.”\n“How did it get all the way down there?”\n“Look where the water went.” Mia pointed to the long line. It ran down the bank in a brown strip. “I think the storm knocked it off the hook. Then the water washed it down.”\nLeo came as far as the tree and took hold of Mia’s arm. She showed him where to look. For a moment, neither of them said a word.\n“I can still ring it if we get it back,” he said at last.\nMia looked down at the mud. Even the little stones had started to move under her shoes. She stepped back onto the grass and brought Leo with her."
+    },
+    {
+     "text": "Ms. May was by the posts, talking to a man who was tall enough to touch the hook. Mia waited until the man had moved away.\n“Ms. May? We found the bell. Can you help us get it back?”\n“Show me where it is.”\nMia took her to the tree. She pointed to the bush, and Ms. May bent down a little to see past the leaves.\n“Well, there it is,” she said. “I thought we’d have to look all over the hill.”\n“Can we get it?” Leo asked.\nMs. May looked at the ground below them. A little stone broke free from the mud, hit a root, and went on down. They listened until they couldn’t hear it anymore.\n“Let’s get away from the edge first,” she said.\nThey walked back to the empty hook. Some of the families had already started down the main path. Leo looked after them.\n“Are we going home, too?” he asked.\n“Can you two walk a little farther?” Ms. May asked. “There’s an old path around the bank. I think it’ll take us right to that bush.”\nLeo looked at Mia. She held out her hand, and he took it."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "picnic",
+     "def": "a meal people eat outside, often with food they bring"
+    },
+    {
+     "word": "posts",
+     "def": "long pieces of wood or metal that stand up and hold something"
+    },
+    {
+     "word": "hook",
+     "def": "a piece of metal with a bent end that you can hang things on"
+    },
+    {
+     "word": "curved",
+     "def": "bent or round like part of a circle"
+    },
+    {
+     "word": "steep",
+     "def": "going up or down so sharply that it is hard to walk on"
+    },
+    {
+     "word": "bank",
+     "def": "a side of raised ground that goes down to a lower place"
+    },
+    {
+     "word": "strip",
+     "def": "a long, thin piece or area"
+    }
+   ],
+   "read_aloud": "Mia pointed to the line in the mud. It went right past the place where the grass ended. She took one more step and looked down. The ground fell away so fast that she put out a hand and held on to the nearest tree.",
+   "questions": [
+    {
+     "q": "Why was Leo looking forward to going up Pine Hill?",
+     "choices": [
+      "It was his first turn to ring the bell.",
+      "He wanted to eat at the top.",
+      "He had never seen the town before.",
+      "He wanted to find a new path."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the children find where the bell should have been?",
+     "choices": [
+      "A broken rope",
+      "An apple",
+      "An empty hook",
+      "A wet shoe"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mia follow to the edge?",
+     "choices": [
+      "A row of stones",
+      "A line in the mud",
+      "A rope in the grass",
+      "A trail of leaves"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Mia see the bell?",
+     "choices": [
+      "Under the gate",
+      "On the main path",
+      "Beside the picnic field",
+      "In a bush below them"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Ms. May plan to reach the bell?",
+     "choices": [
+      "By taking an old path",
+      "By sliding down the mud",
+      "By climbing down the tree",
+      "By crossing the field"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Leo’s first turn",
+    "Up Pine Hill",
+    "The empty hook",
+    "A fresh mud mark",
+    "Bell in a bush",
+    "Ms. May’s old path"
+   ],
+   "dictation": [
+    "But Leo waited for her at the gate.",
+    "A thick metal hook hung from the middle.",
+    "May bent down a little to see past the leaves."
+   ]
+  },
+  {
+   "id": "s5-u11-c2",
+   "n": 2,
+   "title": "Down the Long Way",
+   "pages": [
+    {
+     "text": "The picnic leader stood beside Mia at the top of Pine Hill. Far below them, something red showed through the leaves.\n“That’s the rope,” Mia said. “See it? The bell is just under it.”\nLeo put one foot over the edge of the bank. A little stone rolled past his shoe and dropped out of sight. He took his foot back.\n“We can get down there another way,” the picnic leader said. “I used to walk up an old path on this side of the hill. It goes all the way around the bank.”\n“How long will it take?” Leo asked.\nShe looked down at his feet. “Two minutes less if you tie your shoe now.”\nLeo sat down in the wet grass to tie it. The other families were already going down the main path. Someone called back to say there was still cake at the picnic table. Leo usually ran when he heard the word cake. This time, he got up and looked down at the red rope again.\n“Ready,” he said.\nThe old path was just wide enough for one person. The picnic leader went first, and Leo followed so close that he nearly stepped on her shoes. Every time there was a space between the trees, he stopped to look for the bell."
+    },
+    {
+     "text": "Mia stopped for a different reason. A flat stone beside the path had a white mark on it. She bent down and touched the mark with one finger. It was dry, even though the stone was wet. A few steps farther along, she saw another white mark. That stone was almost hidden under some leaves.\n“Did you see these?” she called.\n“The white marks? I’m glad they’re still here,” the picnic leader said. “Keep an eye out for the next one.”\nMia found it on the far side of a turn. By then, the path had taken them so far around the hill that she could no longer see the place where they had started.\n“Here’s a good spot to leave the path,” the picnic leader said. “Watch where I put my feet.”\nThey stepped off the path beside a tree with two thick branches that started low to the ground. As they walked away from it, Leo pushed some leaves aside and pointed.\n“There! I can see the red.”\nThe bell lay on its side in a bush. Wet leaves stuck to it, and the red rope went in and out between the branches. Leo gave the rope a little pull. Something inside the bush made a soft knock."
+    },
+    {
+     "text": "“Did I ring it?” he asked.\n“A very small ring,” Mia said. “For a very small picnic.”\nLeo smiled. “With a very big cake.”\nMia held a branch back while Leo reached for the rope. He passed it under one branch and over another until it hung free. Then the picnic leader put both hands on the bell and lifted one side.\n“Pull now,” she said.\nLeo pulled the rope. Mia let go of the branch and caught the other side of the bell with both hands. For a moment, the bush seemed to pull back. Then the last branch slipped free, and all three of them took a step back at once.\nThe picnic leader set the bell down on a patch of grass. Leo took the end of the rope and began to pick bits of leaf out of it. Mia looked up. She could still see the trees nearest them, but the ones farther away seemed to have lost their tops.\n“Look how fast the fog is coming in,” she said.\nBefore either of the others could answer, there was a loud crack behind them. Then came a rush of leaves and a heavy sound that Mia could feel through her shoes. Leo dropped the rope."
+    },
+    {
+     "text": "For a moment, all three stood still. A few drops of water fell from the leaves above them. Then everything was quiet again.\n“That sounded like a tree coming down,” the picnic leader said. “Stay close to me.”\nShe picked up the bell by its handle. Leo took Mia’s hand without looking at her. His fingers were cold, and when she held them a little tighter, he held on tighter, too.\n“We just have to get back to that tree with the two low branches,” Mia said.\nThey went back the way they had come. The picnic leader walked slowly with the bell against her leg. Mia looked for the two low branches. In the fog, she could see only a little way ahead.\nThen the picnic leader stopped. A thick trunk lay across their way. The tree lay across the ground with its roots in the air. Dirt still hung from them. Its top had come down right where Mia expected to see the path. All she could see there now was a wall of wet leaves and broken branches."
+    },
+    {
+     "text": "“Is that our tree?” Leo asked.\nMia looked along the trunk. “I can’t tell. But we came through right about here.”\nShe tried to see past the leaves. She wanted just one white mark, even a little one. She could see only the wet green leaves in front of her.\n“Let’s put the bell down for a minute,” the picnic leader said.\nLeo knelt beside it and gathered the red rope into his lap so it wouldn’t get caught again. Mia stood beside him, looking into the fog. At the top of the hill, the empty hook had seemed like such a big problem."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bush",
+     "def": "A plant with many branches that grow close to the ground."
+    },
+    {
+     "word": "branch",
+     "def": "A part of a tree or plant that grows out to the side."
+    },
+    {
+     "word": "patch",
+     "def": "A small area of something, such as grass."
+    },
+    {
+     "word": "fog",
+     "def": "A cloud close to the ground that makes it hard to see."
+    },
+    {
+     "word": "handle",
+     "def": "The part of something that you hold to pick it up or move it."
+    },
+    {
+     "word": "trunk",
+     "def": "The thick main part of a tree."
+    },
+    {
+     "word": "roots",
+     "def": "The parts of a plant that usually grow under the ground."
+    }
+   ],
+   "read_aloud": "Mia stopped for a different reason. A flat stone beside the path had a white mark on it. She bent down and touched the mark with one finger. It was dry, even though the stone was wet. A few steps farther along, she saw another white mark. That stone was almost hidden under some leaves.",
+   "questions": [
+    {
+     "q": "Why did the picnic leader take the children on the old path?",
+     "choices": [
+      "To meet the other families",
+      "To go around the steep bank",
+      "To look for Leo’s shoe",
+      "To find the picnic table"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Mia notice beside the old path?",
+     "choices": [
+      "Bits of red rope",
+      "Two stone steps",
+      "A piece of cake",
+      "White marks on stones"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did the children find the bell?",
+     "choices": [
+      "In a bush",
+      "Under a table",
+      "On the main path",
+      "Back on its hook"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Leo do to help free the bell?",
+     "choices": [
+      "He held a branch back.",
+      "He lifted the bell by its handle.",
+      "He worked the rope free and pulled it.",
+      "He pushed the bush over."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What covered the place where they had left the path?",
+     "choices": [
+      "A pile of flat stones",
+      "A fallen tree",
+      "The bell and its rope",
+      "A pool of water"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Around the steep bank",
+    "White marks on stones",
+    "Bell in a bush",
+    "Pulling the bell free",
+    "Fog on the hill",
+    "Fallen tree hides path"
+   ],
+   "dictation": [
+    "The old path was just wide enough for one person.",
+    "Mia held a branch back while Leo reached for the rope.",
+    "The tree lay across the ground with its roots in the air."
+   ]
+  },
+  {
+   "id": "s5-u11-c3",
+   "n": 3,
+   "title": "The Wrong Voice",
+   "pages": [
+    {
+     "text": "Mia could see the fallen tree, but she could no longer see where they had left the old path. Fog filled the space between the trees. The picnic leader had set the bell down by her feet. A wet leaf still hung from its rope.\n“Hello!” someone shouted.\nMia turned. The voice seemed to come from her left. She took three quick steps toward it.\n“Mia, come back,” the picnic leader said.\n“But I heard somebody.”\n“So did I. Come stand by me and see if you hear it again.”\nMia took one more look between the trees. She wanted to shout, We’re here! She wanted to hear someone answer, Good, we found you! Then she looked down. Just beyond her shoe, the ground dropped away. She couldn’t see how far it went.\nShe went back to the bell. Leo had both hands on the rope.\n“I was going to pull it if you went any farther,” he said.\n“Would I have heard it?”\n“I don’t know,” Leo said. “I might have just pulled the bell over.”"
+    },
+    {
+     "text": "They stood close together and listened. Water fell from a branch and hit a leaf on the ground. Then Mia heard it again.\n“Hello!”\nShe put out a hand to show where the sound came from. Before she could speak, the same shout came back from the other side of the hill. It was faint, but she could still hear the whole word.\n“Were there two people?” Leo asked.\n“I think the second shout was an echo,” the picnic leader said. “The sound hit the far side of the hill and came back.”\nMia looked at the place she had been walking toward. “What if the first shout came from over there the first time?”\n“It might have,” the woman said. “It’s hard to tell from here.” She cupped her hands around her mouth and called, “We’re on the hill with the bell!”\nThey waited. Mia thought she heard the word bell come back to them, but she heard no answer.\n“Can we sit for a minute?” Leo asked. “My feet are tired of standing still.”\nThey sat on the fallen tree with the bell in front of them. The wood was damp, and soon Mia could feel the wet through her shorts. She stayed where she was. It felt good to sit, even on a wet tree."
+    },
+    {
+     "text": "“Do you think they’ve put the food away?” Leo asked.\n“Maybe some of it,” Mia said.\n“I left half a piece of cake on my plate.”\n“Where?”\n“Under another plate. So Dad wouldn’t see it.”\nMia laughed. “You know he’ll lift the plate.”\n“I put his hat on top,” Leo said.\nHe swung one foot, and his heel hit a low stone. He bent down and moved a wet leaf off it. Then he touched the top of the stone with one finger.\n“Mia,” he said. “Look by my shoe.”\nThere was a white mark on the stone. Some dirt had washed across it, but she could see a straight white line under the dirt.\n“Did you see one like that before?” Leo asked.\n“Lots of them,” Mia said. “On the way down.”\nMia got up slowly. From where she stood, the white line was easy to see. She looked a little farther up the slope and saw another line on a stone between two trees. After that she could see only gray.\n“Can you see the next one?” Leo asked."
+    },
+    {
+     "text": "“Give me a second.”\nShe moved her head to the left. A branch had been in the way. Behind it, a third stone showed through the fog. Its white mark was small, no bigger than the end of her finger from where she stood.\nLeo started to get up, and Mia held out a hand. “Wait. I can almost see what’s above it.”\nThe fog moved between the trees. For a second Mia could see a flat stone with a straight edge. Just above it was another one.\n“Steps,” she said. “There are two steps up there.”\nThe picnic leader stood beside her and looked. “I see them. Let’s go as far as the first stone and look from there.”\n“Take the bell,” Leo said quickly.\nThe woman smiled. “I was just reaching for it.”\nThe picnic leader lifted the bell with both hands. Mia picked up the end of the rope so it wouldn’t catch under anyone’s shoe. Leo walked beside her, looking down until they reached the first white stone.\n“Another one there,” he said, pointing between the trees."
+    },
+    {
+     "text": "They went from stone to stone. On the last bit of wet ground, Mia put a hand on a tree to keep herself steady. Leo waited beside her. From there they could see both steps, even when the fog moved across them again. The bottom step had a little pool of rainwater on it.\n“Funny,” Leo said. “I was looking through the trees the whole way down.”\n“For the bell?”\n“Yes. I never looked at my feet till we sat down.”\nMia moved over so he could stand next to her. Above the two steps, the ground was hidden in fog. She still wanted to know who had called, but she was done trying to guess where they were.\n“Ready?” the picnic leader asked.\nMia held the rope clear of the ground. “Ready.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "faint",
+     "def": "Hard to hear or see."
+    },
+    {
+     "word": "echo",
+     "def": "A sound you hear again after it hits something and comes back."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "slope",
+     "def": "Ground that goes up or down."
+    },
+    {
+     "word": "steady",
+     "def": "Still and able to stay up without falling."
+    }
+   ],
+   "read_aloud": "He swung one foot, and his heel hit a low stone. He bent down and moved a wet leaf off it. Then he touched the top of the stone with one finger.\n“Mia,” he said. “Look by my shoe.”\nThere was a white mark on the stone.",
+   "questions": [
+    {
+     "q": "What makes Mia take three steps away from the others?",
+     "choices": [
+      "She sees the bell.",
+      "She hears someone shout.",
+      "She sees a white mark.",
+      "She hears Leo fall."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does the second shout seem to come from?",
+     "choices": [
+      "Under the tree",
+      "Beside the bell",
+      "Behind Leo",
+      "Across the hill"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How does Leo first find the low stone?",
+     "choices": [
+      "His heel hits it.",
+      "Mia points it out.",
+      "He sits on it.",
+      "The bell lands on it."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mia see above the last white mark?",
+     "choices": [
+      "A bright light",
+      "A fallen tree",
+      "Two stone steps",
+      "A picnic plate"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Mia hold up the bell rope as they walk?",
+     "choices": [
+      "To ring the bell",
+      "To keep it from catching under a shoe",
+      "To dry it in the sun",
+      "To pull Leo up the hill"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A shout nearby",
+    "Mia called back",
+    "The shout returns",
+    "Leo’s white mark",
+    "Mia spots steps",
+    "Bell carried uphill"
+   ],
+   "dictation": [
+    "Water fell from a branch and hit a leaf on the ground.",
+    "He swung one foot, and his heel hit a low stone.",
+    "The bottom step had a little pool of rainwater on it."
+   ]
+  },
+  {
+   "id": "s5-u11-c4",
+   "n": 4,
+   "title": "Three Rings",
+   "pages": [
+    {
+     "text": "Mia could see two stone steps through the trees. There might be more, but the fog was thick enough to hide the last tree she had passed.\n\"I see a way up,\" she said. \"Over here, past the white stone.\"\nLeo got up so fast that he almost put his foot in the bell.\n\"Good thing you missed,\" Mia said. \"We'd have to carry you and the bell.\"\n\"I'd carry the bell,\" he said. \"You'd only have to carry me.\"\nThe picnic leader came to look. She put one foot on the first step and leaned forward. \"There's another one above those two. Let's see where they go.\"\nShe took the bell by its handle. Mia put both hands under the rim to help lift it. Leo walked just behind them, holding the end of the rope so it wouldn't catch under anyone's shoe.\nAt the third step, the picnic leader stopped. Mia could hear her breathing hard.\n\"See anything?\" Mia asked.\n\"One more step,\" she said. \"Ask me again when we get there.\"\nThere was always one more step. Some were no higher than Mia's shoe. One was so high that she had to put the bell down and use both hands to get up. Leo passed it to her from below, with the picnic leader taking most of the weight."
+    },
+    {
+     "text": "Then the ground went flat. Mia took two more steps and saw two dark posts. Between them hung the empty hook.\n\"We're back!\" Leo said. He went right up to the hook and touched it, as if he had to make sure it was real.\nMia helped the picnic leader set the bell down. Her hands felt strange now that they were empty. She opened and closed them a few times.\nSomewhere below, a voice called, \"Hello!\"\nLeo opened his mouth, but then he looked at Mia. She knew what he was thinking. The last voice had seemed close enough to follow. It had led them the wrong way.\nThe picnic leader called back. They waited. A second voice came out of the fog, too far away for Mia to make out the words.\nLeo sat down beside the bell. \"If we can hear them, how come they can't hear us?\"\n\"They might hear us and still have trouble finding us,\" the picnic leader said. She rested a hand on one of the posts. \"But they'll know where to go if they hear the bell. In town, three rings is a signal. It means someone needs you to come to the top of Pine Hill.\""
+    },
+    {
+     "text": "Leo held up three fingers. \"Just three?\"\n\"Just three. Give each one a little time to be heard.\"\nMia looked up at the hook. On a clear day, the bell could be heard from her front steps. She had heard it from inside the house once, with the door shut and water running in the kitchen.\nThe picnic leader reached up and gave the hook a small pull. It moved in the wood.\n\"We'd better leave it there,\" she said.\nLeo looked down at the rope in his hand. \"Does the bell have to be on the hook?\"\nMia put her fingers through the handle. \"Let's see.\"\nThe picnic leader put a hand under one side of the bell. Together they lifted it. Once it was up, Mia held the handle with both hands. She could just see Leo's face over the top of it.\n\"Ready?\" he asked.\n\"Before my arms fall off,\" Mia said.\nLeo pulled the rope. There was a little knock, the sort of sound a spoon makes when you drop it on the table.\nAll three of them stood still. Mia could hear water falling from the trees. One drop landed right on her nose."
+    },
+    {
+     "text": "\"Was that one?\" Leo asked.\n\"I don't think it got past the posts,\" Mia said.\nLeo bent down. The end of the rope lay on the ground. When he moved it aside, they heard the rim scrape against a stone.\n\"Hold it higher,\" Leo said.\nMia took a breath and lifted her hands. The picnic leader moved closer so she could help. This time, when Leo took up the rope, there was room under the bell for it to move.\n\"Now?\" he asked.\nMia nodded. She was using too much breath to talk.\nLeo pulled. The bell gave a great clang. Mia felt it all the way up her arms. A bird flew out of a tree, and for a moment she could hear its wings. Then all she could hear was the bell.\nLeo looked up at her. He was still holding the rope, but he waited until the sound had almost gone. Then he pulled again.\nThe second ring rolled out over the hill. Mia tried to picture the people down there. Maybe someone had stopped in the middle of a word. Maybe a grown-up was holding up a hand so the children would be quiet enough to hear.\nHer arms began to shake. The picnic leader took more of the weight, and Mia got her feet a little farther apart.\n\"One more,\" she said.\nLeo waited one more breath. Then he pulled, and the third ring went out into the fog.\nThey set the bell down together. Leo sat next to it, close enough that his knee touched Mia's shoe. She sat down beside him, and they listened."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rim",
+     "def": "The edge around a cup, bell, or other round thing."
+    },
+    {
+     "word": "rope",
+     "def": "A long, thick piece of string used to pull or tie things."
+    },
+    {
+     "word": "signal",
+     "def": "A sound or action that sends a message."
+    },
+    {
+     "word": "knock",
+     "def": "A short sound made when one thing hits another."
+    },
+    {
+     "word": "scrape",
+     "def": "To rub against something hard and make a rough sound."
+    },
+    {
+     "word": "clang",
+     "def": "A loud sound like the sound of a big bell."
+    }
+   ],
+   "read_aloud": "Leo pulled. The bell gave a great clang. Mia felt it all the way up her arms. A bird flew out of a tree, and for a moment she could hear its wings. Then all she could hear was the bell.",
+   "questions": [
+    {
+     "q": "What do Mia and Leo see when the ground goes flat?",
+     "choices": [
+      "Two dark posts",
+      "A fallen tree",
+      "Two bright lights",
+      "A picnic table"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do three rings mean in town?",
+     "choices": [
+      "The food is ready",
+      "The storm is over",
+      "Someone needs you at the top",
+      "Everyone should go home"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why do they leave the bell off the hook?",
+     "choices": [
+      "The rope is too short",
+      "The hook moves in the wood",
+      "Leo cannot find it",
+      "Mia wants to sit down"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Leo ask Mia to do after the little knock?",
+     "choices": [
+      "Pull the rope",
+      "Call for help",
+      "Move the stone",
+      "Hold the bell higher"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Leo do between the loud rings?",
+     "choices": [
+      "He waits for the sound to fade",
+      "He sets down the bell",
+      "He calls to the people below",
+      "He walks to the posts"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Up the stone steps",
+    "Voices below the hill",
+    "What three rings mean",
+    "Only a little knock",
+    "The bell goes higher",
+    "Three rings and listening"
+   ],
+   "dictation": [
+    "Mia could see two stone steps through the trees.",
+    "Mia helped the picnic leader set the bell down.",
+    "Then he pulled, and the third ring went out into the fog."
+   ]
+  },
+  {
+   "id": "s5-u11-c5",
+   "n": 5,
+   "title": "A Late Picnic",
+   "pages": [
+    {
+     "text": "Mia held the bell high until the last sound was gone. Then she set it down between her feet. Her arms felt as if they still had the bell in them.\nFor a moment, all Mia could hear was water falling from the trees. Then a bell rang far below them. One ring, then two more. Leo put his hand on her arm. Neither of them spoke until the last sound was gone.\n“That’s an answer,” said the picnic leader. “Now we stay right here.”\n“Can I sit on it?” Leo asked.\n“On the bell?”\n“Well, I’m pretty sure it won’t roll away if I’m on it.”\nMia moved over on the big stone where she was sitting. “Come here. There’s room.”\nThey sat with their feet on either side of the bell. Water dripped from Leo’s hair onto his nose. He blew up at it and made Mia laugh.\nThen a light moved between the trees. A second light came after it. The two lights went out of sight for a moment, then came back closer together."
+    },
+    {
+     "text": "“We’re at the top!” the picnic leader called.\n“Good!” a man called back. “Because I don’t think this hill gets any higher.”\nTwo people came up the main path. Mia knew the man. He had cut the bread at the picnic. The woman with him held up a bright lantern. The man had a light in one hand and a little bell in the other.\nLeo stood up. “Was that little thing what we heard?”\n“It was,” the man said. “I was going to use it to call people in for the picnic games.”\nThe woman ran the beam of her light over all three of them. “Is everybody all right?”\n“Yes,” Mia said. “We’ve got the bell, too.”\nThe man put his little bell in his coat and bent down to pick up the big one. He lifted it a little, then set it right back down.\n“How about we each take a side?” the picnic leader said.\n“Best idea I’ve heard all day,” he said. Together they got the bell off the ground.\nThe woman went first with her light. Mia and Leo walked close behind her. The others carried the bell at the back, and now and then Mia heard their shoes slide in the mud."
+    },
+    {
+     "text": "“We found it in a bush,” Leo told the woman. “You should have seen us pull it out. And then we couldn’t find where we came in.”\n“Did you go back the way you came?” she asked.\n“We tried,” said Leo. “Tell her about the stones, Mia.”\nMia told her about the white marks she’d seen on the way down. Leo opened his mouth when she got to the part about the voice in the fog. Then he shut it again and waited.\n“I thought someone was just past the trees,” Mia said. “Then I heard the echo. We sat down, and Leo found another mark right by his shoe.”\n“I nearly put my foot on it,” Leo said.\n“That was the one that helped me see the steps,” Mia said.\nLeo looked down at his feet. “Good thing I wore my lucky shoes.” Just then he stepped right into a puddle.\nBy the time they reached town, Leo’s wet shoe made a little sound every time he took a step. He tried walking on his toes. That only made it louder."
+    },
+    {
+     "text": "The doors of the town hall were wide open. Inside, families were spreading out their food on long tables under the high roof. People moved the benches over to make room for more families. Mia could smell warm bread as soon as she got to the door.\n“Did we miss dinner?” Leo asked.\n“Dinner was waiting for you,” said a woman at the end of a table. She moved a plate of cookies close to him. “These had a harder time waiting.”\nThere were three cookies left. Leo took two and gave one to Mia.\nAt the front of the hall, the man and the picnic leader set the bell on a table. The picnic leader pulled two chairs over and asked the man to help her hold the bell between them.\n“We still need someone to ring this at the end of the picnic,” she said.\nLeo looked up so fast that a bit of cookie fell out of his mouth.\nMia and Leo ate with their legs stretched out under the table. When Leo finished his bread, he used his last piece to pick up the bits of cheese on his plate. Mia was still eating her apple when the picnic leader called his name."
+    },
+    {
+     "text": "Leo walked to the front of the hall. The two adults lifted the bell together. Its rope hung down between the chairs, just where Leo could reach it. He took hold of it, then turned around.\n“Mia,” he said. “Come pull it with me.”\nShe left her apple on her plate and went up to stand beside him. There was just enough room for her hand below his.\n“How many?” Mia asked.\n“Just one this time,” said the picnic leader.\nLeo looked at Mia. She felt him start to pull, and she pulled with him. The bell rang out so loud that a little boy put both hands over his ears. A second later he was laughing. Leo let go of the rope. Under the high roof, the sound went on for a little while longer."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "dripped",
+     "def": "fell in small drops"
+    },
+    {
+     "word": "lantern",
+     "def": "a light you can carry or hang up"
+    },
+    {
+     "word": "beam",
+     "def": "a line of light going in one direction"
+    },
+    {
+     "word": "puddle",
+     "def": "a small pool of water on the ground"
+    },
+    {
+     "word": "benches",
+     "def": "long seats with room for more than one person"
+    }
+   ],
+   "read_aloud": "For a moment, all Mia could hear was water falling from the trees. Then a bell rang far below them. One ring, then two more. Leo put his hand on her arm. Neither of them spoke until the last sound was gone.",
+   "questions": [
+    {
+     "q": "How many rings did they hear from below?",
+     "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which way did the two adults come up the hill?",
+     "choices": [
+      "Up the main path",
+      "Up the stone steps",
+      "Through the bush",
+      "Up the steep bank"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mia see after Leo found the white mark by his shoe?",
+     "choices": [
+      "A little bell",
+      "A bright light",
+      "The town hall",
+      "The steps"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did the families eat their picnic food?",
+     "choices": [
+      "On the hill",
+      "In the town hall",
+      "By the main path",
+      "Under the trees"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who pulled the rope at the end of the picnic?",
+     "choices": [
+      "The man and the woman",
+      "Leo and the man",
+      "Mia and Leo",
+      "Mia and the picnic leader"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Three rings answer",
+    "Two adults bring lights",
+    "Mia tells about stones",
+    "Leo steps in water",
+    "Dinner in town hall",
+    "Mia and Leo ring"
+   ],
+   "dictation": [
+    "They sat with their feet on either side of the bell.",
+    "She left her apple on her plate and went up to stand beside him.",
+    "He lifted it a little, then set it right back down."
+   ]
+  }
+ ]
+}

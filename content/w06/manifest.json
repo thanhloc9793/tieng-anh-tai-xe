@@ -1,0 +1,1909 @@
+{
+ "week": 6,
+ "lessons": [
+  {
+   "id": "w06-l01",
+   "week": 6,
+   "unit": 4,
+   "order": 1,
+   "title_vi": "Một ngày của tài xế Grab",
+   "approved": true,
+   "image": "content/w06/img/w06-l01.png",
+   "note_vi": "Khách nước ngoài thường tò mò về công việc hằng ngày của tài xế, như giờ bắt đầu hay giờ nghỉ. Tránh hỏi ngược lại về lương hay tuổi của khách vì họ coi đó là chuyện riêng tư.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "What time do you usually start driving?",
+     "vi": "Anh thường bắt đầu chạy xe lúc mấy giờ?"
+    },
+    {
+     "speaker": "driver",
+     "en": "I usually start around seven in the morning.",
+     "vi": "Tôi thường bắt đầu khoảng bảy giờ sáng ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "How many hours do you drive a day?",
+     "vi": "Một ngày anh chạy mấy tiếng?"
+    },
+    {
+     "speaker": "driver",
+     "en": "About eight hours. I take a break for lunch.",
+     "vi": "Khoảng tám tiếng ạ. Tôi có nghỉ ăn trưa."
+    },
+    {
+     "speaker": "passenger",
+     "en": "When is the busiest time for you?",
+     "vi": "Giờ nào là đông khách nhất với anh?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Morning and evening rush hour are the busiest.",
+     "vi": "Giờ cao điểm sáng và tối là đông nhất ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Sounds like hard work. Do you like it?",
+     "vi": "Nghe cũng vất vả nhỉ. Anh có thích công việc này không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, I like meeting people from different countries.",
+     "vi": "Có ạ, tôi thích gặp gỡ mọi người từ nhiều nước khác nhau."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w06-l01-p01",
+     "en": "I usually start around seven in the morning.",
+     "vi": "Tôi thường bắt đầu khoảng bảy giờ sáng.",
+     "ipa": {
+      "usually": "/ˈjuː.ʒu.ə.li/"
+     },
+     "image": "content/w06/img/w06-l01.png",
+     "audio": {
+      "slow": "content/w06/w06-l01/a/w06-l01-p01_slow.mp3",
+      "normal": "content/w06/w06-l01/a/w06-l01-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-p02",
+     "en": "I drive about eight hours a day.",
+     "vi": "Tôi lái xe khoảng tám tiếng một ngày.",
+     "ipa": {
+      "hours": "/ˈaʊ.ɚz/"
+     },
+     "image": "content/w06/img/w06-l01.png",
+     "audio": {
+      "slow": "content/w06/w06-l01/a/w06-l01-p02_slow.mp3",
+      "normal": "content/w06/w06-l01/a/w06-l01-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-p03",
+     "en": "I take a break for lunch at noon.",
+     "vi": "Tôi nghỉ ăn trưa lúc 12 giờ.",
+     "ipa": {
+      "break": "/breɪk/"
+     },
+     "image": "content/w06/img/w06-l01.png",
+     "audio": {
+      "slow": "content/w06/w06-l01/a/w06-l01-p03_slow.mp3",
+      "normal": "content/w06/w06-l01/a/w06-l01-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-p04",
+     "en": "Morning and evening are the busiest times.",
+     "vi": "Buổi sáng và buổi tối là giờ đông nhất.",
+     "ipa": {
+      "busiest": "/ˈbɪz.i.ɪst/"
+     },
+     "image": "content/w06/img/w06-l01.png",
+     "audio": {
+      "slow": "content/w06/w06-l01/a/w06-l01-p04_slow.mp3",
+      "normal": "content/w06/w06-l01/a/w06-l01-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-p05",
+     "en": "It's quiet in the early afternoon.",
+     "vi": "Đầu giờ chiều thì vắng khách hơn.",
+     "ipa": {
+      "quiet": "/ˈkwaɪ.ət/"
+     },
+     "image": "content/w06/img/w06-l01.png",
+     "audio": {
+      "slow": "content/w06/w06-l01/a/w06-l01-p05_slow.mp3",
+      "normal": "content/w06/w06-l01/a/w06-l01-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-p06",
+     "en": "I usually finish before nine at night.",
+     "vi": "Tôi thường nghỉ trước chín giờ tối.",
+     "ipa": {
+      "finish": "/ˈfɪn.ɪʃ/"
+     },
+     "image": "content/w06/img/w06-l01.png",
+     "audio": {
+      "slow": "content/w06/w06-l01/a/w06-l01-p06_slow.mp3",
+      "normal": "content/w06/w06-l01/a/w06-l01-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-p07",
+     "en": "I take one day off every week.",
+     "vi": "Mỗi tuần tôi nghỉ một ngày.",
+     "ipa": {},
+     "image": "content/w06/img/w06-l01.png",
+     "audio": {
+      "slow": "content/w06/w06-l01/a/w06-l01-p07_slow.mp3",
+      "normal": "content/w06/w06-l01/a/w06-l01-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-p08",
+     "en": "I like meeting people from different countries.",
+     "vi": "Tôi thích gặp gỡ mọi người từ nhiều nước khác nhau.",
+     "ipa": {
+      "countries": "/ˈkʌn.triz/"
+     },
+     "image": "content/w06/img/w06-l01.png",
+     "audio": {
+      "slow": "content/w06/w06-l01/a/w06-l01-p08_slow.mp3",
+      "normal": "content/w06/w06-l01/a/w06-l01-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-p09",
+     "en": "Today has been a busy day.",
+     "vi": "Hôm nay là một ngày khá bận.",
+     "ipa": {
+      "busy": "/ˈbɪz.i/"
+     },
+     "image": "content/w06/img/w06-l01.png",
+     "audio": {
+      "slow": "content/w06/w06-l01/a/w06-l01-p09_slow.mp3",
+      "normal": "content/w06/w06-l01/a/w06-l01-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w06-l01-r01",
+     "prompts": [
+      "What time do you usually start?",
+      "When do you start driving each day?",
+      "What time do you get on the road, mate?"
+     ],
+     "answer": "I usually start around seven in the morning.",
+     "answer_vi": "Tôi thường bắt đầu khoảng bảy giờ sáng.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l01/a/w06-l01-r01_q0.mp3",
+       "content/w06/w06-l01/a/w06-l01-r01_q1.mp3",
+       "content/w06/w06-l01/a/w06-l01-r01_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l01/a/w06-l01-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-r02",
+     "prompts": [
+      "How many hours do you drive a day?",
+      "How long do you usually work each day?",
+      "How many hours are you on the road?"
+     ],
+     "answer": "About eight hours, with a lunch break.",
+     "answer_vi": "Khoảng tám tiếng, có nghỉ ăn trưa.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l01/a/w06-l01-r02_q0.mp3",
+       "content/w06/w06-l01/a/w06-l01-r02_q1.mp3",
+       "content/w06/w06-l01/a/w06-l01-r02_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l01/a/w06-l01-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-r03",
+     "prompts": [
+      "When is the busiest time for you?",
+      "What time do you get the most rides?",
+      "When is it actually busiest here?"
+     ],
+     "answer": "Morning and evening rush hour are the busiest.",
+     "answer_vi": "Giờ cao điểm sáng và tối là đông nhất.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l01/a/w06-l01-r03_q0.mp3",
+       "content/w06/w06-l01/a/w06-l01-r03_q1.mp3",
+       "content/w06/w06-l01/a/w06-l01-r03_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l01/a/w06-l01-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l01-r04",
+     "prompts": [
+      "Do you like driving for Grab?",
+      "Do you enjoy your job?",
+      "Is driving a good job for you?"
+     ],
+     "answer": "Yes, I like meeting new people.",
+     "answer_vi": "Có ạ, tôi thích gặp gỡ nhiều người mới.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l01/a/w06-l01-r04_q0.mp3",
+       "content/w06/w06-l01/a/w06-l01-r04_q1.mp3",
+       "content/w06/w06-l01/a/w06-l01-r04_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l01/a/w06-l01-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "I usually start around seven in the morning.",
+    "examples": [
+     "I usually take a break at noon.",
+     "I usually finish around eight at night.",
+     "I usually work six days a week."
+    ],
+    "explain_vi": "Dùng \"I usually + động từ\" để kể thói quen và lịch chạy xe hằng ngày một cách tự nhiên, ngắn gọn.",
+    "repeat": "I usually start around seven in the morning."
+   },
+   "grammar": {
+    "pattern": "I usually + động từ + thời gian",
+    "explain_vi": "\"Usually\" nghĩa là \"thường xuyên\", đặt trước động từ thường để nói về lịch làm việc hằng ngày của bạn.",
+    "examples": [
+     {
+      "en": "I usually start at seven.",
+      "vi": "Tôi thường bắt đầu lúc bảy giờ.",
+      "audio": "content/w06/w06-l01/a/g0.mp3"
+     },
+     {
+      "en": "I usually rest at noon.",
+      "vi": "Tôi thường nghỉ lúc trưa.",
+      "audio": "content/w06/w06-l01/a/g1.mp3"
+     },
+     {
+      "en": "I usually finish before nine.",
+      "vi": "Tôi thường xong trước chín giờ.",
+      "audio": "content/w06/w06-l01/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "I usually drive about eight hours.",
+     "vi": "Tôi thường lái khoảng tám tiếng."
+    }
+   },
+   "chat": [
+    {
+     "id": "w06-l01-c01",
+     "from": "Hey, have you been waiting long? I'm just coming down.",
+     "vi": "Anh đợi lâu chưa? Em đang xuống ngay đây.",
+     "options": [
+      "I drive eight hours.",
+      "No problem, I'm right outside.",
+      "Morning is very busy."
+     ],
+     "answer": 1,
+     "answer_vi": "Không sao đâu, tôi đang ở ngay bên ngoài."
+    },
+    {
+     "id": "w06-l01-c02",
+     "from": "Sorry to keep you, had a busy day?",
+     "vi": "Xin lỗi để anh đợi, hôm nay anh chạy có bận không?",
+     "options": [
+      "A little busy today, but all good.",
+      "Turn left at the bridge.",
+      "The trunk is empty."
+     ],
+     "answer": 0,
+     "answer_vi": "Hôm nay hơi bận chút nhưng vẫn ổn ạ."
+    },
+    {
+     "id": "w06-l01-c03",
+     "from": "Thanks for picking me up so late!",
+     "vi": "Cảm ơn anh đã đón em muộn thế này!",
+     "options": [
+      "I take a break at noon.",
+      "It's quiet in the afternoon.",
+      "No worries, this is my last ride tonight."
+     ],
+     "answer": 2,
+     "answer_vi": "Không có gì ạ, đây là chuyến cuối tối nay của tôi."
+    }
+   ],
+   "video": "content/w06/w06-l01/video.mp4",
+   "subs": {
+    "en": "content/w06/w06-l01/subs.en.vtt",
+    "vi": "content/w06/w06-l01/subs.vi.vtt"
+   },
+   "listen": "content/w06/w06-l01/listen.mp3",
+   "dialogue_audio": [
+    "content/w06/w06-l01/a/d0.mp3",
+    "content/w06/w06-l01/a/d1.mp3",
+    "content/w06/w06-l01/a/d2.mp3",
+    "content/w06/w06-l01/a/d3.mp3",
+    "content/w06/w06-l01/a/d4.mp3",
+    "content/w06/w06-l01/a/d5.mp3",
+    "content/w06/w06-l01/a/d6.mp3",
+    "content/w06/w06-l01/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w06-l02",
+   "week": 6,
+   "unit": 4,
+   "order": 2,
+   "title_vi": "Khách thích và chưa quen điều gì ở Việt Nam",
+   "approved": true,
+   "image": "content/w06/img/w06-l02.png",
+   "note_vi": "Khách nước ngoài thường ấn tượng với đồ ăn ngon và người Việt thân thiện, nhưng hay ngợp vì xe máy đông và cách qua đường. Nghe khách kể với thái độ vui vẻ và chia sẻ mẹo qua đường sẽ giúp khách thấy gần gũi hơn.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "What do you like most about Vietnam?",
+     "vi": "Bạn thích điều gì nhất ở Việt Nam ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Definitely the food and the friendly people.",
+     "vi": "Chắc chắn là đồ ăn và mọi người rất thân thiện."
+    },
+    {
+     "speaker": "driver",
+     "en": "I'm glad you're enjoying your trip.",
+     "vi": "Tôi rất vui khi bạn thích chuyến đi này."
+    },
+    {
+     "speaker": "driver",
+     "en": "Is there anything you're not used to yet?",
+     "vi": "Có điều gì bạn vẫn chưa quen không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Haha, crossing the street with so many motorbikes!",
+     "vi": "Haha, sang đường khi có quá nhiều xe máy ấy!"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, it's surprising at first. Just walk slowly.",
+     "vi": "Đúng rồi, lúc đầu hơi ngợp. Cứ đi bộ chậm thôi ạ."
+    },
+    {
+     "speaker": "driver",
+     "en": "The motorbikes will go around you.",
+     "vi": "Xe máy sẽ tự tránh bạn."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Good tip! I'll try that next time.",
+     "vi": "Mẹo hay quá! Lần sau tôi sẽ thử."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w06-l02-p01",
+     "en": "What do you like most about Vietnam?",
+     "vi": "Bạn thích điều gì nhất ở Việt Nam?",
+     "ipa": {},
+     "image": "content/w06/img/w06-l02.png",
+     "audio": {
+      "slow": "content/w06/w06-l02/a/w06-l02-p01_slow.mp3",
+      "normal": "content/w06/w06-l02/a/w06-l02-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-p02",
+     "en": "People here are very friendly, right?",
+     "vi": "Mọi người ở đây rất thân thiện phải không?",
+     "ipa": {
+      "friendly": "/ˈfrend.li/"
+     },
+     "image": "content/w06/img/w06-l02.png",
+     "audio": {
+      "slow": "content/w06/w06-l02/a/w06-l02-p02_slow.mp3",
+      "normal": "content/w06/w06-l02/a/w06-l02-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-p03",
+     "en": "Is there anything you're not used to yet?",
+     "vi": "Có điều gì bạn vẫn chưa quen không?",
+     "ipa": {
+      "anything": "/ˈen.i.θɪŋ/"
+     },
+     "image": "content/w06/img/w06-l02.png",
+     "audio": {
+      "slow": "content/w06/w06-l02/a/w06-l02-p03_slow.mp3",
+      "normal": "content/w06/w06-l02/a/w06-l02-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-p04",
+     "en": "Yes, the motorbike traffic can be surprising.",
+     "vi": "Đúng vậy, xe máy đông có thể khiến bạn bất ngờ.",
+     "ipa": {
+      "surprising": "/sɚˈpraɪ.zɪŋ/"
+     },
+     "image": "content/w06/img/w06-l02.png",
+     "audio": {
+      "slow": "content/w06/w06-l02/a/w06-l02-p04_slow.mp3",
+      "normal": "content/w06/w06-l02/a/w06-l02-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-p05",
+     "en": "Just walk slowly when you cross the street.",
+     "vi": "Cứ đi bộ chậm khi sang đường nhé.",
+     "ipa": {
+      "slowly": "/ˈsloʊ.li/"
+     },
+     "image": "content/w06/img/w06-l02.png",
+     "audio": {
+      "slow": "content/w06/w06-l02/a/w06-l02-p05_slow.mp3",
+      "normal": "content/w06/w06-l02/a/w06-l02-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-p06",
+     "en": "The motorbikes will go around you.",
+     "vi": "Xe máy sẽ tự vòng qua tránh bạn.",
+     "ipa": {
+      "around": "/əˈraʊnd/"
+     },
+     "image": "content/w06/img/w06-l02.png",
+     "audio": {
+      "slow": "content/w06/w06-l02/a/w06-l02-p06_slow.mp3",
+      "normal": "content/w06/w06-l02/a/w06-l02-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-p07",
+     "en": "Vietnamese coffee is quite strong, isn't it?",
+     "vi": "Cà phê Việt Nam khá đậm đúng không?",
+     "ipa": {
+      "quite": "/kwaɪt/"
+     },
+     "image": "content/w06/img/w06-l02.png",
+     "audio": {
+      "slow": "content/w06/w06-l02/a/w06-l02-p07_slow.mp3",
+      "normal": "content/w06/w06-l02/a/w06-l02-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-p08",
+     "en": "The heat takes a few days to get used to.",
+     "vi": "Cái nóng cần vài ngày mới quen được.",
+     "ipa": {
+      "heat": "/hiːt/"
+     },
+     "image": "content/w06/img/w06-l02.png",
+     "audio": {
+      "slow": "content/w06/w06-l02/a/w06-l02-p08_slow.mp3",
+      "normal": "content/w06/w06-l02/a/w06-l02-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-p09",
+     "en": "I'm glad you're enjoying your trip.",
+     "vi": "Tôi mừng vì bạn đang thích chuyến đi này.",
+     "ipa": {
+      "enjoying": "/ɪnˈdʒɔɪ.ɪŋ/"
+     },
+     "image": "content/w06/img/w06-l02.png",
+     "audio": {
+      "slow": "content/w06/w06-l02/a/w06-l02-p09_slow.mp3",
+      "normal": "content/w06/w06-l02/a/w06-l02-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w06-l02-r01",
+     "prompts": [
+      "How do you even cross the street here?",
+      "How am I gonna cross the road with all these bikes?",
+      "What's the trick to crossing the street?"
+     ],
+     "answer": "Walk slowly and don't stop suddenly.",
+     "answer_vi": "Cứ đi chậm và đừng dừng lại đột ngột.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l02/a/w06-l02-r01_q0.mp3",
+       "content/w06/w06-l02/a/w06-l02-r01_q1.mp3",
+       "content/w06/w06-l02/a/w06-l02-r01_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l02/a/w06-l02-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-r02",
+     "prompts": [
+      "Are there always so many motorbikes?",
+      "Is it always this busy with scooters?",
+      "Do most people here ride motorbikes?"
+     ],
+     "answer": "Yes, motorbikes are fast and easy to park.",
+     "answer_vi": "Đúng ạ, xe máy đi nhanh và dễ đậu.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l02/a/w06-l02-r02_q0.mp3",
+       "content/w06/w06-l02/a/w06-l02-r02_q1.mp3",
+       "content/w06/w06-l02/a/w06-l02-r02_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l02/a/w06-l02-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-r03",
+     "prompts": [
+      "What do visitors usually love here?",
+      "What's the best thing about this city?",
+      "What do tourists like most in Saigon?"
+     ],
+     "answer": "Most visitors love the street food and coffee.",
+     "answer_vi": "Đa số khách thích đồ ăn đường phố và cà phê.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l02/a/w06-l02-r03_q0.mp3",
+       "content/w06/w06-l02/a/w06-l02-r03_q1.mp3",
+       "content/w06/w06-l02/a/w06-l02-r03_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l02/a/w06-l02-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l02-r04",
+     "prompts": [
+      "The coffee here is really strong, isn't it?",
+      "Whoa, is Vietnamese coffee always this strong?",
+      "Do locals drink coffee this strong?"
+     ],
+     "answer": "Yes, we like it strong with sweet milk.",
+     "answer_vi": "Đúng ạ, người Việt thích uống đậm với sữa đặc.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l02/a/w06-l02-r04_q0.mp3",
+       "content/w06/w06-l02/a/w06-l02-r04_q1.mp3",
+       "content/w06/w06-l02/a/w06-l02-r04_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l02/a/w06-l02-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "What do you like most about Vietnam?",
+    "examples": [
+     "What do you like most about this city?",
+     "What do you like most about the food?",
+     "What do you like most about your trip?"
+    ],
+    "explain_vi": "Câu mở chuyện rất thân thiện, dễ khiến khách hào hứng kể về trải nghiệm du lịch của họ.",
+    "repeat": "What do you like most about Vietnam?"
+   },
+   "grammar": {
+    "pattern": "What do you like most about + danh từ?",
+    "explain_vi": "Dùng để hỏi khách thích điều gì nhất về một nơi chốn, món ăn hay chuyến đi. \"Most\" nghĩa là \"nhất\".",
+    "examples": [
+     {
+      "en": "What do you like most about Vietnam?",
+      "vi": "Bạn thích điều gì nhất ở Việt Nam?",
+      "audio": "content/w06/w06-l02/a/g0.mp3"
+     },
+     {
+      "en": "What do you like most about Saigon?",
+      "vi": "Bạn thích điều gì nhất ở Sài Gòn?",
+      "audio": "content/w06/w06-l02/a/g1.mp3"
+     },
+     {
+      "en": "What do you like most about the food?",
+      "vi": "Bạn thích điều gì nhất về đồ ăn?",
+      "audio": "content/w06/w06-l02/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "What do you like most about the city?",
+     "vi": "Bạn thích điều gì nhất về thành phố này?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w06-l02-c01",
+     "from": "I'm across the street, kinda scared to cross with all the bikes!",
+     "vi": "Tôi ở bên kia đường, hơi ngại sang vì đông xe máy quá!",
+     "options": [
+      "Vietnamese coffee is quite strong.",
+      "I usually start around seven.",
+      "Stay there, I'll turn around to pick you up."
+     ],
+     "answer": 2,
+     "answer_vi": "Bạn đứng đó nhé, tôi sẽ quay đầu xe qua đón."
+    },
+    {
+     "id": "w06-l02-c02",
+     "from": "Love this city so far! Can we head to Ben Thanh Market?",
+     "vi": "Rất thích thành phố này! Mình đi chợ Bến Thành nhé?",
+     "options": [
+      "Sure, I'm on my way to you now.",
+      "No, I don't like motorbikes.",
+      "Please close the window."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ, tôi đang trên đường tới đón bạn."
+    },
+    {
+     "id": "w06-l02-c03",
+     "from": "Is it really hot outside right now?",
+     "vi": "Ngoài trời bây giờ có nóng lắm không?",
+     "options": [
+      "Walk slowly when you cross.",
+      "Yes, quite hot. I'll turn on the AC.",
+      "I'm glad you like the food."
+     ],
+     "answer": 1,
+     "answer_vi": "Có ạ, khá nóng. Tôi sẽ bật sẵn máy lạnh."
+    }
+   ],
+   "video": "content/w06/w06-l02/video.mp4",
+   "subs": {
+    "en": "content/w06/w06-l02/subs.en.vtt",
+    "vi": "content/w06/w06-l02/subs.vi.vtt"
+   },
+   "listen": "content/w06/w06-l02/listen.mp3",
+   "dialogue_audio": [
+    "content/w06/w06-l02/a/d0.mp3",
+    "content/w06/w06-l02/a/d1.mp3",
+    "content/w06/w06-l02/a/d2.mp3",
+    "content/w06/w06-l02/a/d3.mp3",
+    "content/w06/w06-l02/a/d4.mp3",
+    "content/w06/w06-l02/a/d5.mp3",
+    "content/w06/w06-l02/a/d6.mp3",
+    "content/w06/w06-l02/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w06-l03",
+   "week": 6,
+   "unit": 4,
+   "order": 3,
+   "title_vi": "Bóng đá, nhạc, thể thao",
+   "approved": true,
+   "image": "content/w06/img/w06-l03.png",
+   "note_vi": "Bóng đá là chủ đề dễ bắt chuyện nhất với khách châu Âu, Anh hay Nam Mỹ. Lưu ý nhỏ: người Mỹ gọi bóng đá là \"soccer\", còn người Anh và nhiều nước khác gọi là \"football\".",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Nice song! What kind of music is this?",
+     "vi": "Bài hát hay quá! Đây là thể loại nhạc gì vậy anh?"
+    },
+    {
+     "speaker": "driver",
+     "en": "It's a Vietnamese pop song. Do you like it?",
+     "vi": "Nhạc pop Việt Nam ạ. Bạn có thích không?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yeah, it's really catchy. By the way, do you watch football?",
+     "vi": "Có, nghe rất bắt tai. Nhân tiện, anh có xem bóng đá không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes! Football is super popular in Vietnam.",
+     "vi": "Có chứ! Bóng đá rất phổ biến ở Việt Nam."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Brilliant! Which team do you support?",
+     "vi": "Tuyệt vời! Anh cổ vũ đội nào?"
+    },
+    {
+     "speaker": "driver",
+     "en": "I support Liverpool and the Vietnam national team.",
+     "vi": "Tôi thích Liverpool và đội tuyển Việt Nam."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Great choice. Do you play any sports yourself?",
+     "vi": "Chọn chuẩn đấy. Còn anh có chơi môn thể thao nào không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "I like playing badminton on weekends.",
+     "vi": "Tôi thích đánh cầu lông vào cuối tuần ạ."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w06-l03-p01",
+     "en": "Do you watch football?",
+     "vi": "Bạn có xem bóng đá không?",
+     "ipa": {},
+     "image": "content/w06/img/w06-l03.png",
+     "audio": {
+      "slow": "content/w06/w06-l03/a/w06-l03-p01_slow.mp3",
+      "normal": "content/w06/w06-l03/a/w06-l03-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-p02",
+     "en": "Which team do you support?",
+     "vi": "Bạn cổ vũ cho đội nào?",
+     "ipa": {
+      "support": "/səˈpɔːrt/"
+     },
+     "image": "content/w06/img/w06-l03.png",
+     "audio": {
+      "slow": "content/w06/w06-l03/a/w06-l03-p02_slow.mp3",
+      "normal": "content/w06/w06-l03/a/w06-l03-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-p03",
+     "en": "Football is super popular in Vietnam.",
+     "vi": "Bóng đá cực kỳ phổ biến ở Việt Nam.",
+     "ipa": {
+      "popular": "/ˈpɑː.pjə.lɚ/"
+     },
+     "image": "content/w06/img/w06-l03.png",
+     "audio": {
+      "slow": "content/w06/w06-l03/a/w06-l03-p03_slow.mp3",
+      "normal": "content/w06/w06-l03/a/w06-l03-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-p04",
+     "en": "I watched the match last night.",
+     "vi": "Tối qua tôi có xem trận đấu đó.",
+     "ipa": {
+      "watched": "/wɑːtʃt/"
+     },
+     "image": "content/w06/img/w06-l03.png",
+     "audio": {
+      "slow": "content/w06/w06-l03/a/w06-l03-p04_slow.mp3",
+      "normal": "content/w06/w06-l03/a/w06-l03-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-p05",
+     "en": "What kind of music do you like?",
+     "vi": "Bạn thích thể loại nhạc nào?",
+     "ipa": {
+      "music": "/ˈmjuː.zɪk/"
+     },
+     "image": "content/w06/img/w06-l03.png",
+     "audio": {
+      "slow": "content/w06/w06-l03/a/w06-l03-p05_slow.mp3",
+      "normal": "content/w06/w06-l03/a/w06-l03-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-p06",
+     "en": "This is a Vietnamese pop song.",
+     "vi": "Đây là một bài nhạc pop Việt Nam.",
+     "ipa": {},
+     "image": "content/w06/img/w06-l03.png",
+     "audio": {
+      "slow": "content/w06/w06-l03/a/w06-l03-p06_slow.mp3",
+      "normal": "content/w06/w06-l03/a/w06-l03-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-p07",
+     "en": "I can change the music if you want.",
+     "vi": "Nếu bạn muốn tôi có thể đổi nhạc.",
+     "ipa": {
+      "change": "/tʃeɪndʒ/"
+     },
+     "image": "content/w06/img/w06-l03.png",
+     "audio": {
+      "slow": "content/w06/w06-l03/a/w06-l03-p07_slow.mp3",
+      "normal": "content/w06/w06-l03/a/w06-l03-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-p08",
+     "en": "Do you play any sports?",
+     "vi": "Bạn có chơi môn thể thao nào không?",
+     "ipa": {
+      "sports": "/spɔːrts/"
+     },
+     "image": "content/w06/img/w06-l03.png",
+     "audio": {
+      "slow": "content/w06/w06-l03/a/w06-l03-p08_slow.mp3",
+      "normal": "content/w06/w06-l03/a/w06-l03-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-p09",
+     "en": "I like playing badminton on weekends.",
+     "vi": "Tôi thích chơi cầu lông vào cuối tuần.",
+     "ipa": {
+      "badminton": "/ˈbæd.mɪn.tən/"
+     },
+     "image": "content/w06/img/w06-l03.png",
+     "audio": {
+      "slow": "content/w06/w06-l03/a/w06-l03-p09_slow.mp3",
+      "normal": "content/w06/w06-l03/a/w06-l03-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w06-l03-r01",
+     "prompts": [
+      "Which football team do you support?",
+      "Who's your favorite soccer team?",
+      "Which club do you follow, mate?"
+     ],
+     "answer": "I support Liverpool and the Vietnam team.",
+     "answer_vi": "Tôi cổ vũ Liverpool và đội tuyển Việt Nam.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l03/a/w06-l03-r01_q0.mp3",
+       "content/w06/w06-l03/a/w06-l03-r01_q1.mp3",
+       "content/w06/w06-l03/a/w06-l03-r01_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l03/a/w06-l03-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-r02",
+     "prompts": [
+      "What song is this?",
+      "What kind of music is playing?",
+      "What track is this on the radio?"
+     ],
+     "answer": "It's a popular Vietnamese pop song.",
+     "answer_vi": "Đây là một bài nhạc pop Việt Nam nổi tiếng.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l03/a/w06-l03-r02_q0.mp3",
+       "content/w06/w06-l03/a/w06-l03-r02_q1.mp3",
+       "content/w06/w06-l03/a/w06-l03-r02_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l03/a/w06-l03-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-r03",
+     "prompts": [
+      "Do people here watch the Premier League?",
+      "Is football big in Vietnam?",
+      "Are locals into soccer here?"
+     ],
+     "answer": "Yes, almost everyone loves football here.",
+     "answer_vi": "Có ạ, hầu như ai ở đây cũng mê bóng đá.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l03/a/w06-l03-r03_q0.mp3",
+       "content/w06/w06-l03/a/w06-l03-r03_q1.mp3",
+       "content/w06/w06-l03/a/w06-l03-r03_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l03/a/w06-l03-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l03-r04",
+     "prompts": [
+      "What sports do you play?",
+      "What do you play on your day off?",
+      "Which sport do you like playing?"
+     ],
+     "answer": "I like playing badminton with my friends.",
+     "answer_vi": "Tôi thích đánh cầu lông với bạn bè.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l03/a/w06-l03-r04_q0.mp3",
+       "content/w06/w06-l03/a/w06-l03-r04_q1.mp3",
+       "content/w06/w06-l03/a/w06-l03-r04_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l03/a/w06-l03-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Which team do you support?",
+    "examples": [
+     "Which sport do you like?",
+     "Which song do you want?",
+     "Which singer do you like?"
+    ],
+    "explain_vi": "\"Support\" khi nói về thể thao nghĩa là \"cổ vũ cho đội nào\". Dùng \"Which\" khi hỏi chọn trong nhiều lựa chọn.",
+    "repeat": "Which team do you support?"
+   },
+   "grammar": {
+    "pattern": "Which + danh từ + do you + động từ?",
+    "explain_vi": "Dùng \"Which\" để hỏi \"đội nào / môn nào / bài nào\" trong số nhiều lựa chọn cụ thể.",
+    "examples": [
+     {
+      "en": "Which team do you support?",
+      "vi": "Bạn cổ vũ cho đội nào?",
+      "audio": "content/w06/w06-l03/a/g0.mp3"
+     },
+     {
+      "en": "Which sport do you play?",
+      "vi": "Bạn chơi môn thể thao nào?",
+      "audio": "content/w06/w06-l03/a/g1.mp3"
+     },
+     {
+      "en": "Which song do you like?",
+      "vi": "Bạn thích bài hát nào?",
+      "audio": "content/w06/w06-l03/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Which football team do you support?",
+     "vi": "Bạn cổ vũ cho đội bóng nào?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w06-l03-c01",
+     "from": "Can we hurry a bit? Wanna catch the football match at the pub.",
+     "vi": "Mình đi nhanh chút được không? Tôi muốn kịp xem trận bóng ở quán.",
+     "options": [
+      "Sure, I'll take the fastest way.",
+      "I play badminton on weekends.",
+      "This is a pop song."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ, tôi sẽ đi đường nhanh nhất."
+    },
+    {
+     "id": "w06-l03-c02",
+     "from": "I'm wearing a red football jersey near the main gate.",
+     "vi": "Tôi mặc áo đấu bóng đá màu đỏ ở gần cổng chính nhé.",
+     "options": [
+      "Which team do you support?",
+      "I watched the match last night.",
+      "Got it, I see you now."
+     ],
+     "answer": 2,
+     "answer_vi": "Rõ rồi ạ, tôi thấy bạn rồi."
+    },
+    {
+     "id": "w06-l03-c03",
+     "from": "Do you mind if I listen to music on my headphones?",
+     "vi": "Tôi đeo tai nghe nhạc trên xe có phiền không?",
+     "options": [
+      "Yes, Vietnam loves football.",
+      "Not at all, go ahead.",
+      "It's a Vietnamese song."
+     ],
+     "answer": 1,
+     "answer_vi": "Không phiền chút nào, bạn cứ tự nhiên."
+    }
+   ],
+   "video": "content/w06/w06-l03/video.mp4",
+   "subs": {
+    "en": "content/w06/w06-l03/subs.en.vtt",
+    "vi": "content/w06/w06-l03/subs.vi.vtt"
+   },
+   "listen": "content/w06/w06-l03/listen.mp3",
+   "dialogue_audio": [
+    "content/w06/w06-l03/a/d0.mp3",
+    "content/w06/w06-l03/a/d1.mp3",
+    "content/w06/w06-l03/a/d2.mp3",
+    "content/w06/w06-l03/a/d3.mp3",
+    "content/w06/w06-l03/a/d4.mp3",
+    "content/w06/w06-l03/a/d5.mp3",
+    "content/w06/w06-l03/a/d6.mp3",
+    "content/w06/w06-l03/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w06-l04",
+   "week": 6,
+   "unit": 4,
+   "order": 4,
+   "title_vi": "Khen ngợi, cảm ơn, lịch sự",
+   "approved": true,
+   "image": "content/w06/img/w06-l04.png",
+   "note_vi": "Khi khách khen xe sạch, lái êm hay nói tiếng Anh tốt, chỉ cần cười và nói \"Thank you, that's very kind of you.\" thay vì chối quá nhiều như thói quen khiêm tốn ở Việt Nam.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Your car is really clean and smells nice!",
+     "vi": "Xe của anh sạch sẽ và thơm quá!"
+    },
+    {
+     "speaker": "driver",
+     "en": "Thank you, that's very kind of you.",
+     "vi": "Cảm ơn bạn quá khen ạ."
+    },
+    {
+     "speaker": "driver",
+     "en": "I try to keep the car clean every day.",
+     "vi": "Tôi cố gắng giữ xe sạch mỗi ngày ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "And your English is really good too.",
+     "vi": "Tiếng Anh của anh cũng giỏi lắm nữa."
+    },
+    {
+     "speaker": "driver",
+     "en": "Thank you, I'm still learning English.",
+     "vi": "Cảm ơn bạn, tôi vẫn đang học thêm tiếng Anh."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Thanks for driving so smoothly. Really appreciate it.",
+     "vi": "Cảm ơn anh lái xe êm ái nhé. Cảm ơn anh nhiều lắm."
+    },
+    {
+     "speaker": "driver",
+     "en": "My pleasure. I'm glad you're comfortable.",
+     "vi": "Rất hân hạnh ạ. Tôi mừng vì bạn thấy thoải mái."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Have a great rest of your day!",
+     "vi": "Chúc anh cả ngày hôm nay thật vui vẻ!"
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w06-l04-p01",
+     "en": "Thank you, that's very kind of you.",
+     "vi": "Cảm ơn bạn quá khen ạ.",
+     "ipa": {
+      "kind": "/kaɪnd/"
+     },
+     "image": "content/w06/img/w06-l04.png",
+     "audio": {
+      "slow": "content/w06/w06-l04/a/w06-l04-p01_slow.mp3",
+      "normal": "content/w06/w06-l04/a/w06-l04-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-p02",
+     "en": "I'm still learning English, thank you.",
+     "vi": "Tôi vẫn đang học tiếng Anh, cảm ơn bạn.",
+     "ipa": {
+      "learning": "/ˈlɝː.nɪŋ/"
+     },
+     "image": "content/w06/img/w06-l04.png",
+     "audio": {
+      "slow": "content/w06/w06-l04/a/w06-l04-p02_slow.mp3",
+      "normal": "content/w06/w06-l04/a/w06-l04-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-p03",
+     "en": "I'm glad you're comfortable.",
+     "vi": "Tôi mừng vì bạn thấy thoải mái.",
+     "ipa": {
+      "comfortable": "/ˈkʌm.fɚ.tə.bəl/"
+     },
+     "image": "content/w06/img/w06-l04.png",
+     "audio": {
+      "slow": "content/w06/w06-l04/a/w06-l04-p03_slow.mp3",
+      "normal": "content/w06/w06-l04/a/w06-l04-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-p04",
+     "en": "My pleasure, happy to help.",
+     "vi": "Rất hân hạnh, tôi rất vui được giúp.",
+     "ipa": {
+      "pleasure": "/ˈpleʒ.ɚ/"
+     },
+     "image": "content/w06/img/w06-l04.png",
+     "audio": {
+      "slow": "content/w06/w06-l04/a/w06-l04-p04_slow.mp3",
+      "normal": "content/w06/w06-l04/a/w06-l04-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-p05",
+     "en": "You're very welcome.",
+     "vi": "Không có chi ạ.",
+     "ipa": {
+      "welcome": "/ˈwel.kəm/"
+     },
+     "image": "content/w06/img/w06-l04.png",
+     "audio": {
+      "slow": "content/w06/w06-l04/a/w06-l04-p05_slow.mp3",
+      "normal": "content/w06/w06-l04/a/w06-l04-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-p06",
+     "en": "I try to keep the car clean.",
+     "vi": "Tôi cố gắng giữ xe luôn sạch sẽ.",
+     "ipa": {},
+     "image": "content/w06/img/w06-l04.png",
+     "audio": {
+      "slow": "content/w06/w06-l04/a/w06-l04-p06_slow.mp3",
+      "normal": "content/w06/w06-l04/a/w06-l04-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-p07",
+     "en": "Your Vietnamese sounds really good!",
+     "vi": "Bạn nói tiếng Việt nghe hay lắm!",
+     "ipa": {
+      "sounds": "/saʊndz/"
+     },
+     "image": "content/w06/img/w06-l04.png",
+     "audio": {
+      "slow": "content/w06/w06-l04/a/w06-l04-p07_slow.mp3",
+      "normal": "content/w06/w06-l04/a/w06-l04-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-p08",
+     "en": "Thank you for your patience.",
+     "vi": "Cảm ơn bạn đã kiên nhẫn.",
+     "ipa": {
+      "patience": "/ˈpeɪ.ʃəns/"
+     },
+     "image": "content/w06/img/w06-l04.png",
+     "audio": {
+      "slow": "content/w06/w06-l04/a/w06-l04-p08_slow.mp3",
+      "normal": "content/w06/w06-l04/a/w06-l04-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-p09",
+     "en": "Have a wonderful time in Vietnam.",
+     "vi": "Chúc bạn có thời gian tuyệt vời ở Việt Nam.",
+     "ipa": {
+      "wonderful": "/ˈwʌn.dɚ.fəl/"
+     },
+     "image": "content/w06/img/w06-l04.png",
+     "audio": {
+      "slow": "content/w06/w06-l04/a/w06-l04-p09_slow.mp3",
+      "normal": "content/w06/w06-l04/a/w06-l04-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w06-l04-r01",
+     "prompts": [
+      "Your English is really good!",
+      "You speak English very well.",
+      "Hey, your English is awesome!"
+     ],
+     "answer": "Thank you, I'm still learning.",
+     "answer_vi": "Cảm ơn bạn, tôi vẫn đang học thêm.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l04/a/w06-l04-r01_q0.mp3",
+       "content/w06/w06-l04/a/w06-l04-r01_q1.mp3",
+       "content/w06/w06-l04/a/w06-l04-r01_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l04/a/w06-l04-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-r02",
+     "prompts": [
+      "Your car is super clean and tidy.",
+      "Lovely car, smells really fresh!",
+      "This is the cleanest Grab I've been in."
+     ],
+     "answer": "Thank you, I clean it every morning.",
+     "answer_vi": "Cảm ơn bạn, sáng nào tôi cũng dọn xe.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l04/a/w06-l04-r02_q0.mp3",
+       "content/w06/w06-l04/a/w06-l04-r02_q1.mp3",
+       "content/w06/w06-l04/a/w06-l04-r02_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l04/a/w06-l04-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-r03",
+     "prompts": [
+      "Thanks so much for waiting, mate.",
+      "Cheers for helping with my bags!",
+      "Thank you so much for your help."
+     ],
+     "answer": "My pleasure, happy to help.",
+     "answer_vi": "Rất hân hạnh, tôi rất vui được giúp.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l04/a/w06-l04-r03_q0.mp3",
+       "content/w06/w06-l04/a/w06-l04-r03_q1.mp3",
+       "content/w06/w06-l04/a/w06-l04-r03_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l04/a/w06-l04-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l04-r04",
+     "prompts": [
+      "You're a very smooth driver.",
+      "Thanks for driving so safely.",
+      "That was a really comfortable ride."
+     ],
+     "answer": "Thank you, I'm glad you're comfortable.",
+     "answer_vi": "Cảm ơn bạn, tôi mừng vì bạn thấy thoải mái.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l04/a/w06-l04-r04_q0.mp3",
+       "content/w06/w06-l04/a/w06-l04-r04_q1.mp3",
+       "content/w06/w06-l04/a/w06-l04-r04_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l04/a/w06-l04-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Thank you, that's very kind of you.",
+    "examples": [
+     "Thank you, I'm still learning.",
+     "Thank you, I'm glad you like it.",
+     "You're welcome, happy to help."
+    ],
+    "explain_vi": "Khi được khách khen, đáp lại bằng \"Thank you, that's very kind of you.\" nghe rất lịch sự và tự nhiên.",
+    "repeat": "Thank you, that's very kind of you."
+   },
+   "grammar": {
+    "pattern": "Thank you for + danh từ / động từ-ing",
+    "explain_vi": "Dùng để cảm ơn khách về một việc cụ thể. Sau \"for\" là danh từ (your patience) hoặc động từ thêm -ing (waiting).",
+    "examples": [
+     {
+      "en": "Thank you for waiting.",
+      "vi": "Cảm ơn bạn đã đợi.",
+      "audio": "content/w06/w06-l04/a/g0.mp3"
+     },
+     {
+      "en": "Thank you for your patience.",
+      "vi": "Cảm ơn bạn đã kiên nhẫn.",
+      "audio": "content/w06/w06-l04/a/g1.mp3"
+     },
+     {
+      "en": "Thank you for riding with me.",
+      "vi": "Cảm ơn bạn đã đi xe cùng tôi.",
+      "audio": "content/w06/w06-l04/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Thank you for your kind words.",
+     "vi": "Cảm ơn những lời khen của bạn."
+    }
+   },
+   "chat": [
+    {
+     "id": "w06-l04-c01",
+     "from": "Thank you for coming so quickly!",
+     "vi": "Cảm ơn anh đã tới nhanh như vậy!",
+     "options": [
+      "I'm still learning English.",
+      "You're very welcome. I'm at the lobby.",
+      "The car is clean."
+     ],
+     "answer": 1,
+     "answer_vi": "Không có chi ạ. Tôi đang ở trước sảnh."
+    },
+    {
+     "id": "w06-l04-c02",
+     "from": "Sorry, I'll be two minutes late.",
+     "vi": "Xin lỗi, tôi sẽ xuống trễ khoảng hai phút.",
+     "options": [
+      "No problem, take your time.",
+      "Your Vietnamese sounds good.",
+      "Have a wonderful time."
+     ],
+     "answer": 0,
+     "answer_vi": "Không sao đâu, bạn cứ thong thả."
+    },
+    {
+     "id": "w06-l04-c03",
+     "from": "Thanks for the lovely ride, left you a tip on the app!",
+     "vi": "Cảm ơn anh vì chuyến đi dễ chịu, tôi có gửi tiền tip trên app nhé!",
+     "options": [
+      "I clean it every morning.",
+      "Turn right at the corner.",
+      "Thank you so much, that's very kind of you."
+     ],
+     "answer": 2,
+     "answer_vi": "Cảm ơn bạn rất nhiều, bạn thật chu đáo ạ."
+    }
+   ],
+   "video": "content/w06/w06-l04/video.mp4",
+   "subs": {
+    "en": "content/w06/w06-l04/subs.en.vtt",
+    "vi": "content/w06/w06-l04/subs.vi.vtt"
+   },
+   "listen": "content/w06/w06-l04/listen.mp3",
+   "dialogue_audio": [
+    "content/w06/w06-l04/a/d0.mp3",
+    "content/w06/w06-l04/a/d1.mp3",
+    "content/w06/w06-l04/a/d2.mp3",
+    "content/w06/w06-l04/a/d3.mp3",
+    "content/w06/w06-l04/a/d4.mp3",
+    "content/w06/w06-l04/a/d5.mp3",
+    "content/w06/w06-l04/a/d6.mp3",
+    "content/w06/w06-l04/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w06-l05",
+   "week": 6,
+   "unit": 4,
+   "order": 5,
+   "title_vi": "Khách mệt hoặc muốn yên tĩnh",
+   "approved": true,
+   "image": "content/w06/img/w06-l05.png",
+   "note_vi": "Nếu khách đeo tai nghe, nhìn điện thoại, trả lời ngắn hoặc mới xuống máy bay, họ thường muốn nghỉ ngơi. Hỏi nhẹ một câu về nhạc hay máy lạnh rồi giữ yên lặng là cách phục vụ chuyên nghiệp nhất.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Welcome! Did you have a long flight?",
+     "vi": "Chào bạn! Bạn vừa có chuyến bay dài phải không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yes, twelve hours. I'm really tired.",
+     "vi": "Vâng, mười hai tiếng. Tôi mệt lắm rồi."
+    },
+    {
+     "speaker": "driver",
+     "en": "I'll turn off the music so you can rest.",
+     "vi": "Tôi sẽ tắt nhạc để bạn nghỉ ngơi nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Thank you, that would be great.",
+     "vi": "Cảm ơn anh, thế thì tốt quá."
+    },
+    {
+     "speaker": "driver",
+     "en": "Is the air conditioning okay for you?",
+     "vi": "Máy lạnh như vậy bạn thấy ổn không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yes, it's perfect.",
+     "vi": "Vâng, vừa vặn rồi."
+    },
+    {
+     "speaker": "driver",
+     "en": "Feel free to nap. I'll wake you when we arrive.",
+     "vi": "Bạn cứ chợp mắt đi nhé. Đến nơi tôi sẽ gọi bạn."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Thanks so much, really appreciate it.",
+     "vi": "Cảm ơn anh nhiều lắm."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w06-l05-p01",
+     "en": "Did you have a long flight?",
+     "vi": "Bạn vừa có một chuyến bay dài phải không?",
+     "ipa": {
+      "flight": "/flaɪt/"
+     },
+     "image": "content/w06/img/w06-l05.png",
+     "audio": {
+      "slow": "content/w06/w06-l05/a/w06-l05-p01_slow.mp3",
+      "normal": "content/w06/w06-l05/a/w06-l05-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-p02",
+     "en": "Had a long day? Feel free to rest.",
+     "vi": "Hôm nay bạn vất vả rồi nhỉ? Cứ nghỉ ngơi nhé.",
+     "ipa": {},
+     "image": "content/w06/img/w06-l05.png",
+     "audio": {
+      "slow": "content/w06/w06-l05/a/w06-l05-p02_slow.mp3",
+      "normal": "content/w06/w06-l05/a/w06-l05-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-p03",
+     "en": "I'll turn off the music for you.",
+     "vi": "Tôi sẽ tắt nhạc cho bạn nhé.",
+     "ipa": {},
+     "image": "content/w06/img/w06-l05.png",
+     "audio": {
+      "slow": "content/w06/w06-l05/a/w06-l05-p03_slow.mp3",
+      "normal": "content/w06/w06-l05/a/w06-l05-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-p04",
+     "en": "Let me know if you need anything.",
+     "vi": "Cần gì thì cứ báo tôi nhé.",
+     "ipa": {},
+     "image": "content/w06/img/w06-l05.png",
+     "audio": {
+      "slow": "content/w06/w06-l05/a/w06-l05-p04_slow.mp3",
+      "normal": "content/w06/w06-l05/a/w06-l05-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-p05",
+     "en": "Feel free to take a nap.",
+     "vi": "Bạn cứ tự nhiên chợp mắt nhé.",
+     "ipa": {
+      "nap": "/næp/"
+     },
+     "image": "content/w06/img/w06-l05.png",
+     "audio": {
+      "slow": "content/w06/w06-l05/a/w06-l05-p05_slow.mp3",
+      "normal": "content/w06/w06-l05/a/w06-l05-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-p06",
+     "en": "I'll wake you up when we arrive.",
+     "vi": "Đến nơi tôi sẽ gọi bạn dậy.",
+     "ipa": {
+      "arrive": "/əˈraɪv/"
+     },
+     "image": "content/w06/img/w06-l05.png",
+     "audio": {
+      "slow": "content/w06/w06-l05/a/w06-l05-p06_slow.mp3",
+      "normal": "content/w06/w06-l05/a/w06-l05-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-p07",
+     "en": "Is the air conditioning okay for you?",
+     "vi": "Máy lạnh như vậy bạn thấy ổn không?",
+     "ipa": {
+      "conditioning": "/kənˈdɪʃ.ən.ɪŋ/"
+     },
+     "image": "content/w06/img/w06-l05.png",
+     "audio": {
+      "slow": "content/w06/w06-l05/a/w06-l05-p07_slow.mp3",
+      "normal": "content/w06/w06-l05/a/w06-l05-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-p08",
+     "en": "I'll drive smoothly so you can rest.",
+     "vi": "Tôi sẽ chạy êm để bạn nghỉ ngơi.",
+     "ipa": {
+      "smoothly": "/ˈsmuːð.li/"
+     },
+     "image": "content/w06/img/w06-l05.png",
+     "audio": {
+      "slow": "content/w06/w06-l05/a/w06-l05-p08_slow.mp3",
+      "normal": "content/w06/w06-l05/a/w06-l05-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-p09",
+     "en": "Sorry to wake you, we're here.",
+     "vi": "Xin lỗi đã gọi bạn dậy, mình tới nơi rồi ạ.",
+     "ipa": {},
+     "image": "content/w06/img/w06-l05.png",
+     "audio": {
+      "slow": "content/w06/w06-l05/a/w06-l05-p09_slow.mp3",
+      "normal": "content/w06/w06-l05/a/w06-l05-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w06-l05-r01",
+     "prompts": [
+      "Do you mind turning off the music? I have a headache.",
+      "Could we have it quiet, please?",
+      "Sorry mate, can you switch the radio off?"
+     ],
+     "answer": "No problem, I'll turn the music off now.",
+     "answer_vi": "Không sao đâu ạ, tôi tắt nhạc ngay đây.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l05/a/w06-l05-r01_q0.mp3",
+       "content/w06/w06-l05/a/w06-l05-r01_q1.mp3",
+       "content/w06/w06-l05/a/w06-l05-r01_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l05/a/w06-l05-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-r02",
+     "prompts": [
+      "I need to take a quick work call, is that okay?",
+      "Gonna hop on a call for a few minutes, mind if it's quiet?",
+      "Excuse me, can I take an important call?"
+     ],
+     "answer": "No problem. I'll keep it quiet.",
+     "answer_vi": "Không sao đâu. Tôi sẽ giữ yên lặng.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l05/a/w06-l05-r02_q0.mp3",
+       "content/w06/w06-l05/a/w06-l05-r02_q1.mp3",
+       "content/w06/w06-l05/a/w06-l05-r02_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l05/a/w06-l05-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-r03",
+     "prompts": [
+      "I'm exhausted, I might fall asleep.",
+      "Just got off a long flight, I'm gonna close my eyes.",
+      "So tired today, mind if I nap?"
+     ],
+     "answer": "Feel free to rest. I'll wake you when we arrive.",
+     "answer_vi": "Bạn cứ nghỉ đi nhé. Đến nơi tôi sẽ gọi bạn.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l05/a/w06-l05-r03_q0.mp3",
+       "content/w06/w06-l05/a/w06-l05-r03_q1.mp3",
+       "content/w06/w06-l05/a/w06-l05-r03_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l05/a/w06-l05-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w06-l05-r04",
+     "prompts": [
+      "How much longer until the hotel?",
+      "How many minutes left?",
+      "How far are we from the hotel?"
+     ],
+     "answer": "About ten more minutes. Please rest.",
+     "answer_vi": "Khoảng mười phút nữa ạ. Bạn cứ nghỉ đi.",
+     "audio": {
+      "prompts": [
+       "content/w06/w06-l05/a/w06-l05-r04_q0.mp3",
+       "content/w06/w06-l05/a/w06-l05-r04_q1.mp3",
+       "content/w06/w06-l05/a/w06-l05-r04_q2.mp3"
+      ],
+      "answer": "content/w06/w06-l05/a/w06-l05-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Let me know if you need anything.",
+    "examples": [
+     "Let me know if it's too cold.",
+     "Let me know if you want to stop.",
+     "Let me know if the music is too loud."
+    ],
+    "explain_vi": "Câu ngắn, lịch sự để khách biết bạn luôn sẵn sàng hỗ trợ, rồi bạn có thể giữ im lặng cho khách nghỉ ngơi.",
+    "repeat": "Let me know if you need anything."
+   },
+   "grammar": {
+    "pattern": "Let me know if + mệnh đề",
+    "explain_vi": "Nghĩa là \"hãy báo tôi biết nếu...\". Rất lịch sự để đề nghị giúp đỡ mà không làm phiền khách.",
+    "examples": [
+     {
+      "en": "Let me know if you need anything.",
+      "vi": "Cần gì thì cứ báo tôi nhé.",
+      "audio": "content/w06/w06-l05/a/g0.mp3"
+     },
+     {
+      "en": "Let me know if it's too cold.",
+      "vi": "Nếu lạnh quá thì báo tôi nhé.",
+      "audio": "content/w06/w06-l05/a/g1.mp3"
+     },
+     {
+      "en": "Let me know if you want to stop.",
+      "vi": "Nếu muốn dừng thì báo tôi nhé.",
+      "audio": "content/w06/w06-l05/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Let me know if the music is loud.",
+     "vi": "Nếu nhạc to quá thì báo tôi nhé."
+    }
+   },
+   "chat": [
+    {
+     "id": "w06-l05-c01",
+     "from": "Just landed and super tired, I'm waiting at column 5.",
+     "vi": "Mới hạ cánh và mệt quá, tôi đang đợi ở cột số 5.",
+     "options": [
+      "What sports do you play?",
+      "Walk slowly across the street.",
+      "I'm heading to column 5 now. You can rest in the car."
+     ],
+     "answer": 2,
+     "answer_vi": "Tôi đang chạy tới cột số 5 ngay. Lên xe bạn cứ nghỉ ngơi nhé."
+    },
+    {
+     "id": "w06-l05-c02",
+     "from": "I'll be on a work call during the ride, hope that's fine.",
+     "vi": "Tôi sẽ có cuộc gọi công việc trên xe, hy vọng không phiền.",
+     "options": [
+      "No problem, I'll turn off the music.",
+      "Which team do you support?",
+      "Vietnamese coffee is quite strong."
+     ],
+     "answer": 0,
+     "answer_vi": "Không sao đâu ạ, tôi sẽ tắt nhạc."
+    },
+    {
+     "id": "w06-l05-c03",
+     "from": "Could you turn the AC up a bit before I get in?",
+     "vi": "Anh bật máy lạnh mát lên chút trước khi tôi lên xe được không?",
+     "options": [
+      "Sorry to wake you, we're here.",
+      "Sure, the car will be cool for you.",
+      "Did you have a long flight?"
+     ],
+     "answer": 1,
+     "answer_vi": "Được ạ, xe sẽ mát sẵn cho bạn."
+    }
+   ],
+   "video": "content/w06/w06-l05/video.mp4",
+   "subs": {
+    "en": "content/w06/w06-l05/subs.en.vtt",
+    "vi": "content/w06/w06-l05/subs.vi.vtt"
+   },
+   "listen": "content/w06/w06-l05/listen.mp3",
+   "dialogue_audio": [
+    "content/w06/w06-l05/a/d0.mp3",
+    "content/w06/w06-l05/a/d1.mp3",
+    "content/w06/w06-l05/a/d2.mp3",
+    "content/w06/w06-l05/a/d3.mp3",
+    "content/w06/w06-l05/a/d4.mp3",
+    "content/w06/w06-l05/a/d5.mp3",
+    "content/w06/w06-l05/a/d6.mp3",
+    "content/w06/w06-l05/a/d7.mp3"
+   ]
+  }
+ ],
+ "files": [
+  "content/w06/img/w06-l01.png",
+  "content/w06/img/w06-l02.png",
+  "content/w06/img/w06-l03.png",
+  "content/w06/img/w06-l04.png",
+  "content/w06/img/w06-l05.png",
+  "content/w06/w06-l01/a/d0.mp3",
+  "content/w06/w06-l01/a/d1.mp3",
+  "content/w06/w06-l01/a/d2.mp3",
+  "content/w06/w06-l01/a/d3.mp3",
+  "content/w06/w06-l01/a/d4.mp3",
+  "content/w06/w06-l01/a/d5.mp3",
+  "content/w06/w06-l01/a/d6.mp3",
+  "content/w06/w06-l01/a/d7.mp3",
+  "content/w06/w06-l01/a/g0.mp3",
+  "content/w06/w06-l01/a/g1.mp3",
+  "content/w06/w06-l01/a/g2.mp3",
+  "content/w06/w06-l01/a/w06-l01-p01_normal.mp3",
+  "content/w06/w06-l01/a/w06-l01-p01_slow.mp3",
+  "content/w06/w06-l01/a/w06-l01-p02_normal.mp3",
+  "content/w06/w06-l01/a/w06-l01-p02_slow.mp3",
+  "content/w06/w06-l01/a/w06-l01-p03_normal.mp3",
+  "content/w06/w06-l01/a/w06-l01-p03_slow.mp3",
+  "content/w06/w06-l01/a/w06-l01-p04_normal.mp3",
+  "content/w06/w06-l01/a/w06-l01-p04_slow.mp3",
+  "content/w06/w06-l01/a/w06-l01-p05_normal.mp3",
+  "content/w06/w06-l01/a/w06-l01-p05_slow.mp3",
+  "content/w06/w06-l01/a/w06-l01-p06_normal.mp3",
+  "content/w06/w06-l01/a/w06-l01-p06_slow.mp3",
+  "content/w06/w06-l01/a/w06-l01-p07_normal.mp3",
+  "content/w06/w06-l01/a/w06-l01-p07_slow.mp3",
+  "content/w06/w06-l01/a/w06-l01-p08_normal.mp3",
+  "content/w06/w06-l01/a/w06-l01-p08_slow.mp3",
+  "content/w06/w06-l01/a/w06-l01-p09_normal.mp3",
+  "content/w06/w06-l01/a/w06-l01-p09_slow.mp3",
+  "content/w06/w06-l01/a/w06-l01-r01_a.mp3",
+  "content/w06/w06-l01/a/w06-l01-r01_q0.mp3",
+  "content/w06/w06-l01/a/w06-l01-r01_q1.mp3",
+  "content/w06/w06-l01/a/w06-l01-r01_q2.mp3",
+  "content/w06/w06-l01/a/w06-l01-r02_a.mp3",
+  "content/w06/w06-l01/a/w06-l01-r02_q0.mp3",
+  "content/w06/w06-l01/a/w06-l01-r02_q1.mp3",
+  "content/w06/w06-l01/a/w06-l01-r02_q2.mp3",
+  "content/w06/w06-l01/a/w06-l01-r03_a.mp3",
+  "content/w06/w06-l01/a/w06-l01-r03_q0.mp3",
+  "content/w06/w06-l01/a/w06-l01-r03_q1.mp3",
+  "content/w06/w06-l01/a/w06-l01-r03_q2.mp3",
+  "content/w06/w06-l01/a/w06-l01-r04_a.mp3",
+  "content/w06/w06-l01/a/w06-l01-r04_q0.mp3",
+  "content/w06/w06-l01/a/w06-l01-r04_q1.mp3",
+  "content/w06/w06-l01/a/w06-l01-r04_q2.mp3",
+  "content/w06/w06-l01/listen.mp3",
+  "content/w06/w06-l01/subs.en.vtt",
+  "content/w06/w06-l01/subs.vi.vtt",
+  "content/w06/w06-l01/video.mp4",
+  "content/w06/w06-l02/a/d0.mp3",
+  "content/w06/w06-l02/a/d1.mp3",
+  "content/w06/w06-l02/a/d2.mp3",
+  "content/w06/w06-l02/a/d3.mp3",
+  "content/w06/w06-l02/a/d4.mp3",
+  "content/w06/w06-l02/a/d5.mp3",
+  "content/w06/w06-l02/a/d6.mp3",
+  "content/w06/w06-l02/a/d7.mp3",
+  "content/w06/w06-l02/a/g0.mp3",
+  "content/w06/w06-l02/a/g1.mp3",
+  "content/w06/w06-l02/a/g2.mp3",
+  "content/w06/w06-l02/a/w06-l02-p01_normal.mp3",
+  "content/w06/w06-l02/a/w06-l02-p01_slow.mp3",
+  "content/w06/w06-l02/a/w06-l02-p02_normal.mp3",
+  "content/w06/w06-l02/a/w06-l02-p02_slow.mp3",
+  "content/w06/w06-l02/a/w06-l02-p03_normal.mp3",
+  "content/w06/w06-l02/a/w06-l02-p03_slow.mp3",
+  "content/w06/w06-l02/a/w06-l02-p04_normal.mp3",
+  "content/w06/w06-l02/a/w06-l02-p04_slow.mp3",
+  "content/w06/w06-l02/a/w06-l02-p05_normal.mp3",
+  "content/w06/w06-l02/a/w06-l02-p05_slow.mp3",
+  "content/w06/w06-l02/a/w06-l02-p06_normal.mp3",
+  "content/w06/w06-l02/a/w06-l02-p06_slow.mp3",
+  "content/w06/w06-l02/a/w06-l02-p07_normal.mp3",
+  "content/w06/w06-l02/a/w06-l02-p07_slow.mp3",
+  "content/w06/w06-l02/a/w06-l02-p08_normal.mp3",
+  "content/w06/w06-l02/a/w06-l02-p08_slow.mp3",
+  "content/w06/w06-l02/a/w06-l02-p09_normal.mp3",
+  "content/w06/w06-l02/a/w06-l02-p09_slow.mp3",
+  "content/w06/w06-l02/a/w06-l02-r01_a.mp3",
+  "content/w06/w06-l02/a/w06-l02-r01_q0.mp3",
+  "content/w06/w06-l02/a/w06-l02-r01_q1.mp3",
+  "content/w06/w06-l02/a/w06-l02-r01_q2.mp3",
+  "content/w06/w06-l02/a/w06-l02-r02_a.mp3",
+  "content/w06/w06-l02/a/w06-l02-r02_q0.mp3",
+  "content/w06/w06-l02/a/w06-l02-r02_q1.mp3",
+  "content/w06/w06-l02/a/w06-l02-r02_q2.mp3",
+  "content/w06/w06-l02/a/w06-l02-r03_a.mp3",
+  "content/w06/w06-l02/a/w06-l02-r03_q0.mp3",
+  "content/w06/w06-l02/a/w06-l02-r03_q1.mp3",
+  "content/w06/w06-l02/a/w06-l02-r03_q2.mp3",
+  "content/w06/w06-l02/a/w06-l02-r04_a.mp3",
+  "content/w06/w06-l02/a/w06-l02-r04_q0.mp3",
+  "content/w06/w06-l02/a/w06-l02-r04_q1.mp3",
+  "content/w06/w06-l02/a/w06-l02-r04_q2.mp3",
+  "content/w06/w06-l02/listen.mp3",
+  "content/w06/w06-l02/subs.en.vtt",
+  "content/w06/w06-l02/subs.vi.vtt",
+  "content/w06/w06-l02/video.mp4",
+  "content/w06/w06-l03/a/d0.mp3",
+  "content/w06/w06-l03/a/d1.mp3",
+  "content/w06/w06-l03/a/d2.mp3",
+  "content/w06/w06-l03/a/d3.mp3",
+  "content/w06/w06-l03/a/d4.mp3",
+  "content/w06/w06-l03/a/d5.mp3",
+  "content/w06/w06-l03/a/d6.mp3",
+  "content/w06/w06-l03/a/d7.mp3",
+  "content/w06/w06-l03/a/g0.mp3",
+  "content/w06/w06-l03/a/g1.mp3",
+  "content/w06/w06-l03/a/g2.mp3",
+  "content/w06/w06-l03/a/w06-l03-p01_normal.mp3",
+  "content/w06/w06-l03/a/w06-l03-p01_slow.mp3",
+  "content/w06/w06-l03/a/w06-l03-p02_normal.mp3",
+  "content/w06/w06-l03/a/w06-l03-p02_slow.mp3",
+  "content/w06/w06-l03/a/w06-l03-p03_normal.mp3",
+  "content/w06/w06-l03/a/w06-l03-p03_slow.mp3",
+  "content/w06/w06-l03/a/w06-l03-p04_normal.mp3",
+  "content/w06/w06-l03/a/w06-l03-p04_slow.mp3",
+  "content/w06/w06-l03/a/w06-l03-p05_normal.mp3",
+  "content/w06/w06-l03/a/w06-l03-p05_slow.mp3",
+  "content/w06/w06-l03/a/w06-l03-p06_normal.mp3",
+  "content/w06/w06-l03/a/w06-l03-p06_slow.mp3",
+  "content/w06/w06-l03/a/w06-l03-p07_normal.mp3",
+  "content/w06/w06-l03/a/w06-l03-p07_slow.mp3",
+  "content/w06/w06-l03/a/w06-l03-p08_normal.mp3",
+  "content/w06/w06-l03/a/w06-l03-p08_slow.mp3",
+  "content/w06/w06-l03/a/w06-l03-p09_normal.mp3",
+  "content/w06/w06-l03/a/w06-l03-p09_slow.mp3",
+  "content/w06/w06-l03/a/w06-l03-r01_a.mp3",
+  "content/w06/w06-l03/a/w06-l03-r01_q0.mp3",
+  "content/w06/w06-l03/a/w06-l03-r01_q1.mp3",
+  "content/w06/w06-l03/a/w06-l03-r01_q2.mp3",
+  "content/w06/w06-l03/a/w06-l03-r02_a.mp3",
+  "content/w06/w06-l03/a/w06-l03-r02_q0.mp3",
+  "content/w06/w06-l03/a/w06-l03-r02_q1.mp3",
+  "content/w06/w06-l03/a/w06-l03-r02_q2.mp3",
+  "content/w06/w06-l03/a/w06-l03-r03_a.mp3",
+  "content/w06/w06-l03/a/w06-l03-r03_q0.mp3",
+  "content/w06/w06-l03/a/w06-l03-r03_q1.mp3",
+  "content/w06/w06-l03/a/w06-l03-r03_q2.mp3",
+  "content/w06/w06-l03/a/w06-l03-r04_a.mp3",
+  "content/w06/w06-l03/a/w06-l03-r04_q0.mp3",
+  "content/w06/w06-l03/a/w06-l03-r04_q1.mp3",
+  "content/w06/w06-l03/a/w06-l03-r04_q2.mp3",
+  "content/w06/w06-l03/listen.mp3",
+  "content/w06/w06-l03/subs.en.vtt",
+  "content/w06/w06-l03/subs.vi.vtt",
+  "content/w06/w06-l03/video.mp4",
+  "content/w06/w06-l04/a/d0.mp3",
+  "content/w06/w06-l04/a/d1.mp3",
+  "content/w06/w06-l04/a/d2.mp3",
+  "content/w06/w06-l04/a/d3.mp3",
+  "content/w06/w06-l04/a/d4.mp3",
+  "content/w06/w06-l04/a/d5.mp3",
+  "content/w06/w06-l04/a/d6.mp3",
+  "content/w06/w06-l04/a/d7.mp3",
+  "content/w06/w06-l04/a/g0.mp3",
+  "content/w06/w06-l04/a/g1.mp3",
+  "content/w06/w06-l04/a/g2.mp3",
+  "content/w06/w06-l04/a/w06-l04-p01_normal.mp3",
+  "content/w06/w06-l04/a/w06-l04-p01_slow.mp3",
+  "content/w06/w06-l04/a/w06-l04-p02_normal.mp3",
+  "content/w06/w06-l04/a/w06-l04-p02_slow.mp3",
+  "content/w06/w06-l04/a/w06-l04-p03_normal.mp3",
+  "content/w06/w06-l04/a/w06-l04-p03_slow.mp3",
+  "content/w06/w06-l04/a/w06-l04-p04_normal.mp3",
+  "content/w06/w06-l04/a/w06-l04-p04_slow.mp3",
+  "content/w06/w06-l04/a/w06-l04-p05_normal.mp3",
+  "content/w06/w06-l04/a/w06-l04-p05_slow.mp3",
+  "content/w06/w06-l04/a/w06-l04-p06_normal.mp3",
+  "content/w06/w06-l04/a/w06-l04-p06_slow.mp3",
+  "content/w06/w06-l04/a/w06-l04-p07_normal.mp3",
+  "content/w06/w06-l04/a/w06-l04-p07_slow.mp3",
+  "content/w06/w06-l04/a/w06-l04-p08_normal.mp3",
+  "content/w06/w06-l04/a/w06-l04-p08_slow.mp3",
+  "content/w06/w06-l04/a/w06-l04-p09_normal.mp3",
+  "content/w06/w06-l04/a/w06-l04-p09_slow.mp3",
+  "content/w06/w06-l04/a/w06-l04-r01_a.mp3",
+  "content/w06/w06-l04/a/w06-l04-r01_q0.mp3",
+  "content/w06/w06-l04/a/w06-l04-r01_q1.mp3",
+  "content/w06/w06-l04/a/w06-l04-r01_q2.mp3",
+  "content/w06/w06-l04/a/w06-l04-r02_a.mp3",
+  "content/w06/w06-l04/a/w06-l04-r02_q0.mp3",
+  "content/w06/w06-l04/a/w06-l04-r02_q1.mp3",
+  "content/w06/w06-l04/a/w06-l04-r02_q2.mp3",
+  "content/w06/w06-l04/a/w06-l04-r03_a.mp3",
+  "content/w06/w06-l04/a/w06-l04-r03_q0.mp3",
+  "content/w06/w06-l04/a/w06-l04-r03_q1.mp3",
+  "content/w06/w06-l04/a/w06-l04-r03_q2.mp3",
+  "content/w06/w06-l04/a/w06-l04-r04_a.mp3",
+  "content/w06/w06-l04/a/w06-l04-r04_q0.mp3",
+  "content/w06/w06-l04/a/w06-l04-r04_q1.mp3",
+  "content/w06/w06-l04/a/w06-l04-r04_q2.mp3",
+  "content/w06/w06-l04/listen.mp3",
+  "content/w06/w06-l04/subs.en.vtt",
+  "content/w06/w06-l04/subs.vi.vtt",
+  "content/w06/w06-l04/video.mp4",
+  "content/w06/w06-l05/a/d0.mp3",
+  "content/w06/w06-l05/a/d1.mp3",
+  "content/w06/w06-l05/a/d2.mp3",
+  "content/w06/w06-l05/a/d3.mp3",
+  "content/w06/w06-l05/a/d4.mp3",
+  "content/w06/w06-l05/a/d5.mp3",
+  "content/w06/w06-l05/a/d6.mp3",
+  "content/w06/w06-l05/a/d7.mp3",
+  "content/w06/w06-l05/a/g0.mp3",
+  "content/w06/w06-l05/a/g1.mp3",
+  "content/w06/w06-l05/a/g2.mp3",
+  "content/w06/w06-l05/a/w06-l05-p01_normal.mp3",
+  "content/w06/w06-l05/a/w06-l05-p01_slow.mp3",
+  "content/w06/w06-l05/a/w06-l05-p02_normal.mp3",
+  "content/w06/w06-l05/a/w06-l05-p02_slow.mp3",
+  "content/w06/w06-l05/a/w06-l05-p03_normal.mp3",
+  "content/w06/w06-l05/a/w06-l05-p03_slow.mp3",
+  "content/w06/w06-l05/a/w06-l05-p04_normal.mp3",
+  "content/w06/w06-l05/a/w06-l05-p04_slow.mp3",
+  "content/w06/w06-l05/a/w06-l05-p05_normal.mp3",
+  "content/w06/w06-l05/a/w06-l05-p05_slow.mp3",
+  "content/w06/w06-l05/a/w06-l05-p06_normal.mp3",
+  "content/w06/w06-l05/a/w06-l05-p06_slow.mp3",
+  "content/w06/w06-l05/a/w06-l05-p07_normal.mp3",
+  "content/w06/w06-l05/a/w06-l05-p07_slow.mp3",
+  "content/w06/w06-l05/a/w06-l05-p08_normal.mp3",
+  "content/w06/w06-l05/a/w06-l05-p08_slow.mp3",
+  "content/w06/w06-l05/a/w06-l05-p09_normal.mp3",
+  "content/w06/w06-l05/a/w06-l05-p09_slow.mp3",
+  "content/w06/w06-l05/a/w06-l05-r01_a.mp3",
+  "content/w06/w06-l05/a/w06-l05-r01_q0.mp3",
+  "content/w06/w06-l05/a/w06-l05-r01_q1.mp3",
+  "content/w06/w06-l05/a/w06-l05-r01_q2.mp3",
+  "content/w06/w06-l05/a/w06-l05-r02_a.mp3",
+  "content/w06/w06-l05/a/w06-l05-r02_q0.mp3",
+  "content/w06/w06-l05/a/w06-l05-r02_q1.mp3",
+  "content/w06/w06-l05/a/w06-l05-r02_q2.mp3",
+  "content/w06/w06-l05/a/w06-l05-r03_a.mp3",
+  "content/w06/w06-l05/a/w06-l05-r03_q0.mp3",
+  "content/w06/w06-l05/a/w06-l05-r03_q1.mp3",
+  "content/w06/w06-l05/a/w06-l05-r03_q2.mp3",
+  "content/w06/w06-l05/a/w06-l05-r04_a.mp3",
+  "content/w06/w06-l05/a/w06-l05-r04_q0.mp3",
+  "content/w06/w06-l05/a/w06-l05-r04_q1.mp3",
+  "content/w06/w06-l05/a/w06-l05-r04_q2.mp3",
+  "content/w06/w06-l05/listen.mp3",
+  "content/w06/w06-l05/subs.en.vtt",
+  "content/w06/w06-l05/subs.vi.vtt",
+  "content/w06/w06-l05/video.mp4"
+ ]
+}

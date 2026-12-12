@@ -1,0 +1,222 @@
+{
+ "bands": [
+  {
+   "from": 1700,
+   "to": 2100,
+   "mix": {
+    "family_show": 0.4,
+    "podcast": 0.25,
+    "documentary": 0.35
+   }
+  },
+  {
+   "from": 2100,
+   "to": 2500,
+   "mix": {
+    "family_show": 0.2,
+    "podcast": 0.4,
+    "documentary": 0.4
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "fam5-001",
+   "title": "America's Test Kitchen",
+   "url": "https://www.youtube.com/@AmericasTestKitchen",
+   "kind": "family_show",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Nấu ăn kiểu Mỹ, nói rõ từng bước. Chọn tập dài."
+  },
+  {
+   "id": "fam5-002",
+   "title": "This Old House",
+   "url": "https://www.youtube.com/@thisoldhouse",
+   "kind": "family_show",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Sửa nhà, làm mộc. Nhiều từ đời sống, nói chậm."
+  },
+  {
+   "id": "fam5-003",
+   "title": "Bob Ross: The Joy of Painting",
+   "url": "https://www.youtube.com/@bobross_thejoyofpainting",
+   "kind": "family_show",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Vẽ tranh, giọng chậm và rất rõ. Hợp khi mệt."
+  },
+  {
+   "id": "fam5-004",
+   "title": "Jet Lag: The Game",
+   "url": "https://www.youtube.com/@jetlagthegame",
+   "kind": "family_show",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Trò chơi du lịch, nói nhanh và tự nhiên. Dành cho dải giờ sau."
+  },
+  {
+   "id": "fam5-005",
+   "title": "Good Mythical Morning",
+   "url": "https://www.youtube.com/@GoodMythicalMorning",
+   "kind": "family_show",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Chương trình vui hằng ngày, nhiều thành ngữ."
+  },
+  {
+   "id": "fam5-006",
+   "title": "Adam Savage's Tested",
+   "url": "https://www.youtube.com/@tested",
+   "kind": "family_show",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Làm đồ thủ công, giải thích từng bước."
+  },
+  {
+   "id": "pod5-001",
+   "title": "Lex Fridman Podcast",
+   "url": "https://www.youtube.com/@lexfridman",
+   "kind": "podcast",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Phỏng vấn dài, nói chậm. Chọn khách nói giọng Mỹ."
+  },
+  {
+   "id": "pod5-002",
+   "title": "Huberman Lab",
+   "url": "https://www.youtube.com/@hubermanlab",
+   "kind": "podcast",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Sức khỏe và khoa học, giải thích có thứ tự."
+  },
+  {
+   "id": "pod5-003",
+   "title": "Rich Roll Podcast",
+   "url": "https://www.youtube.com/@richroll",
+   "kind": "podcast",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Trò chuyện về sức khỏe và cuộc sống, giọng ấm."
+  },
+  {
+   "id": "pod5-004",
+   "title": "The Tim Ferriss Show",
+   "url": "https://www.youtube.com/@timferriss",
+   "kind": "podcast",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Phỏng vấn về công việc, thói quen, sách."
+  },
+  {
+   "id": "pod5-005",
+   "title": "Colin and Samir",
+   "url": "https://www.youtube.com/@ColinandSamir",
+   "kind": "podcast",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Trò chuyện về video và sáng tạo, tiếng Mỹ hiện đại."
+  },
+  {
+   "id": "pod5-006",
+   "title": "The Ezra Klein Show",
+   "url": "https://www.youtube.com/@EzraKleinShow",
+   "kind": "podcast",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Phỏng vấn về xã hội, nói rõ. Dành cho dải giờ sau."
+  },
+  {
+   "id": "doc5-001",
+   "title": "FRONTLINE PBS",
+   "url": "https://www.youtube.com/@frontline",
+   "kind": "documentary",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Phóng sự điều tra dài, giọng đọc chuẩn."
+  },
+  {
+   "id": "doc5-002",
+   "title": "NOVA PBS",
+   "url": "https://www.youtube.com/@novapbs",
+   "kind": "documentary",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Phim khoa học và thiên nhiên, lời dẫn rõ."
+  },
+  {
+   "id": "doc5-003",
+   "title": "Veritasium",
+   "url": "https://www.youtube.com/@veritasium",
+   "kind": "documentary",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Khoa học giải thích bằng thí nghiệm."
+  },
+  {
+   "id": "doc5-004",
+   "title": "Wendover Productions",
+   "url": "https://www.youtube.com/@Wendoverproductions",
+   "kind": "documentary",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Kinh tế, giao thông, địa lý. Có nhiều video về xe cộ."
+  },
+  {
+   "id": "doc5-005",
+   "title": "Johnny Harris",
+   "url": "https://www.youtube.com/@johnnyharris",
+   "kind": "documentary",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Lịch sử và thời sự, kể chuyện cuốn hút."
+  },
+  {
+   "id": "doc5-006",
+   "title": "RealLifeLore",
+   "url": "https://www.youtube.com/@RealLifeLore",
+   "kind": "documentary",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 16.0,
+   "reserved_for_test": false,
+   "note_vi": "Địa lý và lịch sử, lời dẫn đều."
+  }
+ ]
+}

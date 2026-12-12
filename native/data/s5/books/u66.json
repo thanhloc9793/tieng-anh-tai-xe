@@ -1,0 +1,685 @@
+{
+ "unit": 66,
+ "title": "Just Five Minutes",
+ "kind": "Opinion essays",
+ "names": [
+  "Mai",
+  "Linh",
+  "An",
+  "Huy",
+  "Lan"
+ ],
+ "keys": [
+  "Safe pickup spots",
+  "Less blocked traffic",
+  "Morning shop deliveries",
+  "Clear street crossings",
+  "Nearby side streets",
+  "Drivers staying too long",
+  "Checking the rules",
+  "A one-month test"
+ ],
+ "journal": [
+  "Why does Mai go around the block? What would help her?",
+  "Think of a delivery you saw while driving for work in your city. Where did the driver stop, and what happened?",
+  "What could An see from the crossing? What did the van hide?",
+  "Think of a place in your city where you stop briefly for work. What rule would make it easier to share?"
+ ],
+ "opinion": [
+  "Do you think busy streets should have special spaces for picking people up? Why?",
+  "Do you think shops should get first use of some spaces in the morning? Why?",
+  "Do you think drivers should stop on a side street if the main street is narrow? Why?",
+  "Do you think a city should add short-stop spaces only if it can check how people use them? Why?"
+ ],
+ "summary_prompt": "Summarize the five views on short stops and explain what Lan wants the city to try.",
+ "model_summary": "Should busy streets have places where drivers can stop for a few minutes? Mai says yes. She drives for work and sometimes has to go around the block while a rider waits. A safe place to pull over could help her pick someone up without blocking traffic. Linh wants a space for morning deliveries. She thinks several shops could share it if they agree on when to use it. An worries about people trying to cross the street. A stopped van once hid a moving motorbike from him. He would put short-stop spaces on side streets. Huy worries that some drivers will stay too long. He thinks the city should open only as many spaces as its workers can check. Lan wants to try a few spaces on one block for a month. She would keep them away from crossings and save them for deliveries in the morning. The city could ask people what changed and count how often traffic is blocked before deciding what to do next.",
+ "chapters": [
+  {
+   "id": "s5-u66-c1",
+   "n": 1,
+   "title": "Where Can I Stop?",
+   "pages": [
+    {
+     "text": "The woman on the phone said, \"I'm right here.\"\n\"I can see you,\" I said.\nShe stood outside a tall building with a bag at her feet. She had one hand up. I had one hand on the wheel and the other near the button that would end the call. The phone was already on its stand. I looked ahead. A bus was coming up behind me, and there was a line of cars behind the bus.\nThere was room for my car to move down the street. There was no room for my car to stop.\n\"I'll have to go around,\" I said.\n\"But you're right here,\" she said.\nShe was right. If we had both been on foot, I could have reached her in a few steps. Instead, I drove past her. At the next light, I could still see her in my mirror. She put her hand down and looked at her phone.\nMy name is Mai, and I drive for work. Some days the hardest part of my job is finding a place to stop.\nGoing around the block sounds easy. Turn four times and there you are. That morning, I waited at two red lights. Then a truck stopped in front of me while someone carried a box into a shop. By the time I got back to the tall building, the woman had picked up her bag. She looked as if she was about to leave."
+    },
+    {
+     "text": "This time, a car pulled away from the curb just ahead of me. I took its place. The woman got in and set her bag on the floor.\n\"I thought you had another ride,\" she said.\n\"I thought you were going home,\" I said.\n\"I was thinking about it.\"\nWe both laughed a little. Then she called her sister to say she would be late. I drove away and saw another woman step out of the same building. She looked down at her phone, then up at the cars. I knew that look. Someone was coming for her, too. I wondered where that driver would stop now that the space I had just left was already full again.\nI think some busy streets should have a few places where a driver can stop for up to five minutes. Put a line around each space and a big sign beside it. Leave enough room for a car to pull over all the way. The rest of the traffic can keep moving while someone gets in or out.\nI can hear my brother asking, \"Five minutes? How long does it take to open a door?\""
+    },
+    {
+     "text": "On a good day, he's right. I stop, someone opens the door, and we go. On other days, a man has to fit two bags into the back of my car. Or a woman takes a little time to get her father into his seat. I would like those people to be able to take a breath while they do it. I would like to be able to help with a bag without hearing a bus behind me.\nMost of my pickups would take less than a minute in a space like that. Once my rider is in and the door is shut, I want to get going, too.\nAt the end of that morning, I told my friend Linh about the woman with the bag. We were having lunch near her shop. Linh could see the street from her seat, and she pointed with her spoon.\n\"Why didn't you ask her to walk over to the next street? There's often room there.\"\n\"That might have worked for her,\" I said. \"I do ask sometimes.\"\nI told Linh about a rider I'd picked up a few weeks earlier. On the phone, he had sounded fine with walking to the corner. When I got there, I saw him sitting on a low wall. He held a cane across his knees. He lifted one hand when he saw me."
+    },
+    {
+     "text": "\"Give me a second,\" he said. \"I've already had a bit of a walk.\"\nI looked back toward the building where he had started. I could see the front door from my seat. I had asked him to walk a short way, and he had had to sit down before he could finish it. I stayed where I was while he got to his feet.\nI still ask people to meet me on a quieter street when there's a good place to stop there. Often they say yes. They like getting away from the noise, and I like being able to find them. But I try to say how far it is and ask if they can get there. It gives them a chance to tell me what they need.\nA short walk feels different when your knee hurts or you have a child asleep in your arms. Think about the way from a building door to the next street. You may have to pass a shop with a long line outside. You may have to step around bags on the sidewalk. You may have to cross a road and wait for the light. All of that can be part of what a driver calls \"just around the corner.\""
+    },
+    {
+     "text": "I would put some of the spaces close to doors that a lot of riders use. When there's only room for one space on a block, I'd like the city to look first at who needs it and how far those people can walk.\nThere's a corner near Linh's shop where a car could fit. People already stop there. I used to think it would be a good place to mark a space. Then one day I watched Linh try to cross while a van was stopped there. She took a step, stopped, and bent forward to look past it. From my side of the street, I could see a bike coming. From where she stood, the van was in the way.\nWhen she reached me, she said, \"Did you see that? I could hear him before I could see him.\"\nI want a space far enough from a crossing that someone on foot can see what's coming. I want riders to have a way to get from the sidewalk to the car without stepping into the path of bikes. On some blocks, there may be room to do both. On a street that's too narrow, I'd look for a place close by. Putting up a sign takes a day, but people will have to live with where we put it every day."
+    },
+    {
+     "text": "Linh had another question for me. \"What if I stop there to run into a shop?\"\n\"How long will you be?\" I asked.\n\"I always think I'll be quick. Then I see someone I know.\"\nI know how easy that is. You go in for one thing. You reach the front of the line, and the person you came to see is in the back. You wait. Outside, the next driver comes along and has to keep going. By the time you get back to your car, that driver may be on the other side of the block, waiting at a light.\nI'd start with spaces for picking people up and dropping them off in the busiest parts of the day. If my rider texts me to say she's still upstairs, I can wait somewhere else until she's ready. I would want the sign to make the rule clear. Someone should be able to read it while looking for a place to stop. A few plain words and a large number five would tell me what I need to know."
+    },
+    {
+     "text": "People who drive to work and leave their cars on the street might ask where the new spaces would come from. That's a fair question. A block may already be full by the time the shops open. If the city takes away a place where someone can leave a car all day, that person has to find another place. I would start with one space on a block where drivers often stop in the street anyway. Then I'd watch what happens there.\nOne morning, you might see someone leave a car in that space for hours. Another morning, you might see ten people get into ten different cars while buses go by. I'd want to spend enough time there to see how the space is really used. I'd also ask the people who work on the block what they see from their doors. They know which times of day are busy. They may even know where drivers could stop if the first space is full. I see a street for a minute or two most days. They see it for hours."
+    },
+    {
+     "text": "I keep thinking about the moment when the woman put her hand down. From where she stood, it must have looked as if I had changed my mind about taking her. From where I sat, I could see how a stop right there would leave a bus with nowhere to go. We each had a good view of half the problem.\nWhat would that morning have been like with a space a few doors down? I could have said, \"See the big five on the sign? I'll meet you there.\" She could have picked up her bag and watched me pull in. If she'd needed help, I could have got out and walked over to her. We might have had time to say good morning before she called her sister.\nI earn my money by driving. When I stop, it's usually because someone is waiting to get in or ready to get out. That little bit of time at the side of the road is part of every ride. On the busiest streets, I think it's worth making room for it."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "curb",
+     "def": "The raised edge between the street and the place where people walk."
+    },
+    {
+     "word": "traffic",
+     "def": "The cars, buses, bikes, and trucks going along a street."
+    },
+    {
+     "word": "pickups",
+     "def": "Stops where a driver meets people who are going to ride."
+    },
+    {
+     "word": "cane",
+     "def": "A stick that helps someone walk."
+    },
+    {
+     "word": "sidewalk",
+     "def": "A path for people to walk on beside a street."
+    },
+    {
+     "word": "crossing",
+     "def": "A place where people can walk from one side of a road to the other."
+    }
+   ],
+   "read_aloud": "I think some busy streets should have a few places where a driver can stop for up to five minutes. Put a line around each space and a big sign beside it. Leave enough room for a car to pull over all the way. The rest of the traffic can keep moving while someone gets in or out.",
+   "questions": [
+    {
+     "q": "Why did Mai drive past the woman the first time?",
+     "choices": [
+      "She missed the turn.",
+      "She had nowhere safe to stop.",
+      "She had the wrong address.",
+      "She was waiting for a call."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What made it possible for Mai to stop when she came back?",
+     "choices": [
+      "The woman moved to a side street.",
+      "The bus driver waved her over.",
+      "The light turned green.",
+      "A car pulled away from the curb."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the man with the cane do after walking part of the way?",
+     "choices": [
+      "He sat down on a low wall.",
+      "He went back inside.",
+      "He called another driver.",
+      "He asked Linh for help."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Mai want the spaces away from crossings?",
+     "choices": [
+      "So drivers can read their phones.",
+      "So shops have room for boxes.",
+      "So people on foot can see what's coming.",
+      "So riders can see the shop doors."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where would Mai try the first space?",
+     "choices": [
+      "On a block that is usually empty.",
+      "On a block where drivers often stop in the street.",
+      "Right at the corner near Linh's shop.",
+      "Outside every busy building."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Woman outside the building",
+    "Another trip around",
+    "Five minutes to stop",
+    "Rider with a cane",
+    "Clear view at crossings",
+    "Start with one space"
+   ],
+   "dictation": [
+    "There was no room for my car to stop.",
+    "I would put some of the spaces close to doors that a lot of riders use.",
+    "I'd also ask the people who work on the block what they see from their doors."
+   ]
+  },
+  {
+   "id": "s5-u66-c2",
+   "n": 2,
+   "title": "The Boxes Have to Go Somewhere",
+   "pages": [
+    {
+     "text": "At eight in the morning, my shop smelled like tea. I had opened a new bag so a customer could smell it before she bought some. She held the bag close and took a deep breath.\n\"That's the one,\" she said. \"My sister drinks it with milk. I tell her she's doing it wrong, but she makes me a cup anyway.\"\nI was writing the price on her receipt when a van stopped outside. The driver opened the back and put one hand on a box. Then he looked through the open door of my shop.\n\"Can you take these now?\" he asked.\nI looked at the money in my customer's hand. I looked at the four boxes behind the driver. A car behind the van gave a short beep. The driver lifted his free hand, asking for a little time.\n\"How many?\" I called, though I could see four.\n\"Six,\" he said. \"Two more in the back.\"\nI had been waiting for those boxes since the day before. The boxes had to go somewhere, and so did the van."
+    },
+    {
+     "text": "My customer set her money on the counter. \"Go ahead, Linh,\" she said. \"I'm here all morning if you keep letting me smell things.\"\nI laughed, but I could see her looking at the clock. She had told me she needed to be at work by half past eight. I could leave her there while I took the boxes, or I could finish with her and make the driver wait in the street. Neither felt like a good way to treat someone.\n\"Give me a minute to finish here,\" I told the driver.\nHe looked back at the car. It had room to get past if nothing came the other way. Just then a bus came the other way.\n\"I'll come around again,\" he said. He shut the back of the van and got in.\nBy the time I gave my customer her change, the van was gone. She put her tea in her bag and hurried out. I stood in the door hoping to see the van come back. For a while, all I saw was the bus moving away."
+    },
+    {
+     "text": "The driver came back twelve minutes later. He had found a place to stop near the end of the block. He carried two boxes at a time because he didn't like leaving the van open while he was away from it. On his second trip, he came in with one box held high against his chest.\n\"What's in this one?\" he asked.\n\"Rice.\"\n\"I was hoping you'd say tea.\"\nI held the door for him. We set the rice down beside a shelf that had been empty since yesterday. He still had two boxes to bring in and seven more shops to visit before lunch.\nPeople see a van stop and think only about the person who is waiting behind it. I think about that person too. I also think about the driver, who has a whole morning of doors to find and boxes to carry. I want one marked place on our block where a driver can stop and unload in the morning. If I can tell a driver where to go, he can spend his time bringing in the boxes instead of going around the block."
+    },
+    {
+     "text": "Three of us on the block get boxes most mornings. My shop is between a place that sells hot bread and a shop that fixes shoes. We already talk about who can leave a key with whom or who has change for a big bill. I went next door to see if we could talk about where our drivers stop.\nThe woman at the bread shop was taking a pan out of the oven. I waited until she set it down.\n\"What time do you get your flour?\" I asked.\n\"Before eight,\" she said. \"Or I start looking out the window every time I hear a van. Why?\"\nI told her what had happened with the tea and the rice. Then I asked if she would share a place for drivers to unload.\n\"You mean we would each get a place?\" she asked.\nI showed her the part of the street I had in mind. There was room for one van there, close enough for all three of us to carry boxes to our doors. One place could do the work of three if we took turns."
+    },
+    {
+     "text": "When the man from the shoe shop came over, he brought a piece of paper and a pen. We stood around the bread shop counter and drew up a schedule for the morning. The bread shop could go first because the flour usually came early. I could ask for my delivery around eight. The shoe shop could take the next turn. The man said his boxes usually came later anyway.\n\"Will your driver really come at the time you ask?\" he said.\n\"Some days,\" I said.\nHe laughed. \"Mine once called to say he was at my door. He was at a shoe shop two streets away.\"\nWe left room between our turns. If I asked my driver to come around eight, I could say I would be ready any time from eight to eight fifteen. I could keep the space by the door clear and have a place inside for the boxes. If a customer was paying when the driver came, I would have time to finish. The van could wait in the marked space for that minute, and other people could still get down the street."
+    },
+    {
+     "text": "The woman from the bread shop put her finger on the paper. \"Say my flour comes late,\" she said. \"Your rice comes right behind it. What do we do with two vans?\"\nI wanted to say we would just be quick. But six boxes of tea and rice take a few minutes even when I am ready. And the bread shop sometimes gets ten bags of flour. The driver can't stop halfway through and leave the rest out in the street.\nIf both drivers come at once, I'd let the one already in the space finish. The other driver could take an open place on the side street if there was one. From there, the driver could call the shop. We could come out to help or say how long the wait might be. If the driver had another stop close by, it might make sense to do that one first and come back.\nThe hard part would be when both drivers had to be somewhere else soon. I know what it feels like to look at the clock and think everyone else's minute is coming out of your morning."
+    },
+    {
+     "text": "I asked my driver about this the next time he brought rice. He set a box just inside my door and rubbed his hands on his pants.\n\"Would you call me if the space was full?\" I asked.\n\"If I had a place to stop and make the call,\" he said. \"What I hate is getting there and having to decide in the middle of the street. Everybody behind me wants me to move. The person in the shop wants me to stay. I can't do both.\"\nI had been thinking I could help once I saw his van. By then he might already have a line of cars behind him. I asked if he could call before he turned onto our street. He said he could often call from his last stop, while he was still standing beside the van.\nIf I could see that the space was full, I could tell him then. He could decide where to go while he still had time to think. And I could tell him when I had three customers in the shop and needed an extra minute."
+    },
+    {
+     "text": "I would ask the shops to stick to their turns when they can. But if my driver comes early and the bread shop's driver is due any minute, I would ask mine to wait or come back. The woman at the bread shop needs that flour to make what she sells. She should be able to tell her driver when there will be room and expect us to keep our word.\nI would also make sure the place was far enough from the crossing. From my door, I often see people come out of the bread shop and walk straight to the corner with a warm bag in their hands. A big van can hide a lot of road from someone about to cross. The driver may only be there for a few minutes, but the person with the bread may need to cross in those very minutes.\nI'd put the space a little farther down the block. I would have to carry my rice a few more steps. I can live with that, especially if I know where to go to meet the driver."
+    },
+    {
+     "text": "The customer who bought the tea came in again a few days later. She told me her sister had made her a cup with milk.\n\"Well?\" I asked.\n\"I had two cups,\" she said. \"Don't tell her I told you.\"\nWhile we talked, the bread shop's van went by. The driver slowed down in front of the shop, looked for a place, and kept going. I could see the woman from the bread shop watching from her door. She had already come out to help.\nThat's the morning I want to make a little easier. With one place to unload and an idea of when it's free, a driver can pull in, bring the boxes to the door, and go on to the next shop. The rest of us have to do our part and keep the place free when our turn is over. A place to stop is only useful if the next driver can use it.\nI would still have an empty shelf now and then. I would still have to ask someone to give me a minute. But at least a driver could give me that minute without asking everyone in the street to give it to him too."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "receipt",
+     "def": "A piece of paper that shows what you paid for."
+    },
+    {
+     "word": "van",
+     "def": "A large car with room to carry people or things."
+    },
+    {
+     "word": "counter",
+     "def": "A high table in a shop where you pay or get things."
+    },
+    {
+     "word": "shelf",
+     "def": "A flat place on a wall or in a piece of furniture where you put things."
+    },
+    {
+     "word": "marked",
+     "def": "Shown with a sign, a line, or some paint."
+    },
+    {
+     "word": "unload",
+     "def": "Take things out of a car, truck, or other place that carries them."
+    },
+    {
+     "word": "flour",
+     "def": "A soft white or brown food that you mix with water to make bread."
+    },
+    {
+     "word": "schedule",
+     "def": "A plan that shows when things should happen."
+    },
+    {
+     "word": "delivery",
+     "def": "The act of bringing things to a person or a place."
+    },
+    {
+     "word": "beep",
+     "def": "A short sound made by a car to get attention."
+    }
+   ],
+   "read_aloud": "I had been thinking I could help once I saw his van. By then he might already have a line of cars behind him. I asked if he could call before he turned onto our street. He said he could often call from his last stop, while he was still standing beside the van.",
+   "questions": [
+    {
+     "q": "What was Linh doing when the driver first asked her to take the boxes?",
+     "choices": [
+      "Opening the shop",
+      "Writing the price on a receipt",
+      "Filling an empty shelf",
+      "Calling the bread shop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the driver go around the block?",
+     "choices": [
+      "He had forgotten two boxes.",
+      "He needed to buy some tea.",
+      "He had gone to the wrong shop.",
+      "His van was in the way."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How would the three shops share one place to unload?",
+     "choices": [
+      "They would take turns.",
+      "They would put boxes outside.",
+      "They would use one van.",
+      "They would close at the same time."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What would Linh do if two drivers arrived at once?",
+     "choices": [
+      "Give the space to the bigger van",
+      "Ask both drivers to leave",
+      "Let the driver in the space finish",
+      "Ask both to unload in the street"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why would Linh put the space farther from the crossing?",
+     "choices": [
+      "So the rice is easier to carry",
+      "So people can see the road",
+      "So the bread shop can open earlier",
+      "So drivers can get there faster"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A customer is paying",
+    "The driver goes around",
+    "One shared space",
+    "Shops take turns",
+    "Two vans arrive together",
+    "Keep the crossing clear"
+   ],
+   "dictation": [
+    "The boxes had to go somewhere, and so did the van.",
+    "One place could do the work of three if we took turns.",
+    "A place to stop is only useful if the next driver can use it."
+   ]
+  },
+  {
+   "id": "s5-u66-c3",
+   "n": 3,
+   "title": "Let Me See the Road",
+   "pages": [
+    {
+     "text": "My name is An. I walk to work most days, and I know where I like to cross. There is a place near a small food shop where I can usually see a long way in both directions. On a good morning, I check the road and walk across before the woman at the shop has time to finish saying hello.\nOne morning, a white van was standing right next to the crossing. Its lights were on, and the man inside was looking at his phone. I stopped beside the front of the van. I could see the man in the van, but I could not see the road.\nThe other side of the street was only a few steps away. I could see a woman over there putting a bag of food into her basket. I remember thinking how easy it would be to take those few steps. Then I put one foot out past the front of the van and heard something coming from my left.\nI pulled my foot back. A motorbike went past the van, close enough for me to see a scratch on the rider's blue helmet. By the time I saw the rider's face, he was already going by. He gave me one quick glance and looked back at the road."
+    },
+    {
+     "text": "The man in the van put down his phone and opened his window.\n\"I'll be gone in a minute,\" he said.\n\"I need to cross now,\" I said.\nHe looked toward the shop. \"I'm just waiting for my brother. He went in to get our lunch.\"\nHe spoke in a friendly voice. I think he wanted me to know that he had a reason to be there. I pointed to the front of the van.\n\"I couldn't see that motorbike until it was right here,\" I said.\nHe looked down at the place where I was standing. Then he looked in the small mirror by his window. From his seat, he could see the road behind him. From where I stood, all I could see in that direction was the side of his van.\nThe driver's brother came out with two bags a little later. As soon as the van pulled away, I could see all the way to the next corner. I waited for a woman on a motorbike to go past. She saw me waiting and had room to go by. Then I crossed."
+    },
+    {
+     "text": "The road was the same width as before. The crossing was in the same place. What changed was that I could see enough of the road to decide when to go. The woman on the motorbike could see me while she was still far away. We both had time to look and act.\nThat is what I want people to think about when they talk about places for drivers to stop. If you stand at a crossing and a van is in the way, you have to move out to see what is coming. You may have to put your foot where a wheel could be a moment later. A driver looking for a place to stop may never have stood there and tried it.\nA short stop can be a long time when you are waiting to cross. A minute sounds small if you are sitting in a van and looking at a shop door. At the side of the road, I had no way to tell when that minute would end. The shop might have been busy. The driver's brother might still have been waiting for his food."
+    },
+    {
+     "text": "I had time to stand there that morning. I was going to work, but nobody was waiting for me at the door. Even so, when I saw a little space between the van and the next motorbike, I wanted to take it. I had already started to move before I knew what was coming.\nThink about making that choice with two bags in your hands. Or think about standing there with a child who sees the shop on the other side and wants to go. You can hold the child's hand. You still need to see the road before either of you takes a step.\nA few days later I told a friend about the van. We were eating lunch together, and she had just come back from taking her mother to see a doctor.\n\"Sometimes I need to stop right by the door,\" she said. \"My mother can walk a little. If it's a bad day, I want to be close enough to give her my arm.\"\nI asked her what she did that morning.\n\"I went around the block twice,\" she said. \"Then a car left, and I got a place. By then my mother had come outside to look for me. She thought I'd forgotten her.\""
+    },
+    {
+     "text": "I could hear how tired my friend was. Her mother needs someone beside her to keep steady on a bad day. If I say that a short walk is easy, my friend can tell me exactly who it is easy for. It is easy for me, with my hands free and my own feet feeling fine. I want both of us to be able to use that street.\nI would put the new spaces on side streets with more room. There is one behind the food shop that I use sometimes when I go home. It has a long wall with no doors in it. If you stop halfway along that wall, there is still room for people to walk past you and for a car to go by. You are also far enough from the corner that people can see around it.\nFrom there it takes me about two minutes to walk to the food shop. If I were picking up lunch, I would be happy to do that. The man in the van could have waited there while his brother got the bags. His brother would have had a little farther to carry them. I would have been able to cross when I got to the crossing."
+    },
+    {
+     "text": "I would start with a place like that. Before the city paints a space, someone should stand where people cross and see what the road looks like with a van in that space. I would ask that person to check the view from both sides.\nI would also walk from the space to the doors people use. On one side street near my home, you can park a car and still leave plenty of room in the road. But there is a step at the end of the sidewalk. I can step down without thinking about it. Someone who has trouble walking might need to go the other way and come around the whole block.\nMy friend and I talked about that after lunch. I asked what would help her mother if they had to use a place on a side street.\n\"Somewhere to sit by the door while she waits for me,\" she said. \"And I need to be able to get to her easily once I've stopped.\"\nThat gave me a better idea of what to look for. A space may look close when you see it from a car window. I would walk the whole way, see where a person has to cross, and ask someone who makes that trip often how it feels."
+    },
+    {
+     "text": "I know people who work in shops have reasons to want a space out front. Last month I helped my sister carry boxes into the place where she works. I took the first box and told her I could get the rest.\n\"Try that one before you say that,\" she said.\nI picked it up and set it right back down. It was full of books. We carried it together, and by the time we got to the door I was glad we had only one box that heavy.\nIf the city puts a place to unload around the corner, somebody has to carry those books farther. I know who would do it at my sister's shop. On most mornings it would be her. I would ask her and the other shop workers which side street is easiest to reach with a cart. I would also ask where the cart can go without making people step into the road. They move boxes every week. They know things I could miss in one walk."
+    },
+    {
+     "text": "There are wide streets where a short stop can work well. If there is room well away from a crossing, I can see why a shop or a driver would want to use it. On the narrow street by the food shop, the best place for me to cross is also the place where drivers want to stop. It is right by the door. If the city gives that bit of road to drivers, I think people will still try to cross there. I might do it myself if I were in a hurry.\nSomeone could say, \"Why don't you cross at the next corner?\"\nI've done that. I have to pass the shop, walk down to the corner, cross, and walk back on the other side. Some days the next corner has another van at it. I would rather have one crossing I can count on every morning. Then I know where to go, and the people driving down the street know where to look for me.\nThe other morning I saw a man come out of the food shop with two cups in his hands. He walked past me and turned the corner. A woman was waiting for him in a car on the side street. He handed her a cup through the open window, went around to the other door, and got in. The whole thing took about as long as it took me to wait for a clear road and cross."
+    },
+    {
+     "text": "I thought about the brother with the lunch bags. If there had been a place for his van on that side street, perhaps he would have used it. He could still have picked up his brother and gone on with his day.\nWhen there is only a little room on a busy street, I would give the space by the crossing to people on foot. I would help drivers find a place a little farther away. On my way to work, I want to stand at the crossing, look both ways, and see enough of the road to know when I can go."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "motorbike",
+     "def": "A small vehicle with two wheels and a motor that you sit on to ride."
+    },
+    {
+     "word": "scratch",
+     "def": "A thin mark made when something hard moves across a surface."
+    },
+    {
+     "word": "rider",
+     "def": "A person who rides on something, such as a bike."
+    },
+    {
+     "word": "helmet",
+     "def": "A hard cover you wear to keep your head safe."
+    },
+    {
+     "word": "glance",
+     "def": "A quick look."
+    },
+    {
+     "word": "steady",
+     "def": "Able to stand or move without falling."
+    },
+    {
+     "word": "cart",
+     "def": "A thing with wheels that you push or pull to carry things."
+    },
+    {
+     "word": "narrow",
+     "def": "With only a little space from one side to the other."
+    }
+   ],
+   "read_aloud": "The road was the same width as before. The crossing was in the same place. What changed was that I could see enough of the road to decide when to go. The woman on the motorbike could see me while she was still far away. We both had time to look and act.",
+   "questions": [
+    {
+     "q": "Why did An pull his foot back?",
+     "choices": [
+      "He dropped his bag.",
+      "The van began to move.",
+      "He heard a motorbike coming.",
+      "His friend called him."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why was the van driver waiting by the shop?",
+     "choices": [
+      "His brother was getting lunch.",
+      "He was looking for his phone.",
+      "He had boxes to carry.",
+      "He was waiting for An."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does An's friend sometimes need to stop by a door?",
+     "choices": [
+      "She has two hot drinks.",
+      "She needs to open her shop.",
+      "She has books to carry.",
+      "Her mother needs help walking."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where would An put new spaces for short stops?",
+     "choices": [
+      "Right beside crossings",
+      "On side streets with more room",
+      "On the sidewalk",
+      "At the busiest corners"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does An want most at his usual crossing?",
+     "choices": [
+      "A place to sit",
+      "A place for food bags",
+      "A clear view of the road",
+      "A shorter walk to the shop"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Van hides motorbike",
+    "An needs to cross",
+    "Friend helps her mother",
+    "Stops on side streets",
+    "Sister carries heavy books",
+    "Clear view at crossings"
+   ],
+   "dictation": [
+    "I could see the man in the van, but I could not see the road.",
+    "A short stop can be a long time when you are waiting to cross.",
+    "I would put the new spaces on side streets with more room."
+   ]
+  },
+  {
+   "id": "s5-u66-c4",
+   "n": 4,
+   "title": "When Five Minutes Turns Into Twenty",
+   "pages": [
+    {
+     "text": "The man left his car in the only five-minute space on the block. As he shut the door, he saw me looking at the clock on my phone.\n\"I'll be right back,\" he said.\n\"How long is right back?\" I asked.\n\"Oh, five minutes. I just need some bread.\"\nHe went into the shop, and I put my phone away. My name is Huy, and I work for the city. That morning, my job was to see how people used that one space. So I stood outside the shop and watched.\nFive minutes passed. Then ten. A woman drove up, saw the car, and kept going. A man in a van slowed down. He looked at the space, looked at the line behind him, and drove on too.\nTwenty minutes after he left his car, the man came out with a bag of bread. He had stopped to talk with someone he knew. He looked down the street and said, \"See? It's still here.\"\nI thought about the two drivers who had gone by. I wondered what they would have said to him."
+    },
+    {
+     "text": "I went back to the same block after lunch. The bread shop was quiet by then, but the space was full again. This time, the driver had gone into a shop to get her phone fixed. She came out once to get something from her car, then went back inside.\nA driver pulled up beside her car to let someone out. The person in the back seat opened the door, got one foot on the ground, and reached back for a bag. By the time the door shut, four cars were waiting behind them.\nOn my way back to the office, I bought some bread. The woman who sold it to me asked how my day was going.\n\"I spent most of it looking at two cars,\" I said.\n\"Only two?\" she said. \"That sounds like a slow day.\"\nFor me, it was. For the people who needed that space, it was a different kind of day. They had to find somewhere else to stop. The space was there to make their day easier, but they hardly got a chance to use it."
+    },
+    {
+     "text": "I understand why people want more places to stop. A driver might need a safe place to help someone out of the car. A shop might need a place for a driver to leave six boxes. When those people have somewhere to go, the rest of us can get down the street without waiting behind them.\nBut I would open only as many spaces as city workers can check. If we can check two spaces well, I would start with two. I would put them where people often need to stop and where a stopped car leaves people a clear view of the road.\nMy friend Lan asked me about this over lunch. \"What if six shops ask for a space?\" she said.\n\"I'd ask what time they need it,\" I said. \"Two shops might be able to share one.\"\n\"And if they both need it at nine?\"\nThat was a good question. I'd go see what happens at nine. A shop may get boxes every day, while the shop next door may only need the space on Fridays. I'd want to know that before making a promise to either shop."
+    },
+    {
+     "text": "The first thing I would pay for is a clear sign. On the block I watched, the sign was easy to miss from a car. I could read it from the sidewalk because I had time to stop and look up. A driver had to read it while watching the road.\nI'd put the five-minute limit in big letters. If the space is only for quick stops at certain times, I'd put those times right under it. Then I'd ask a few people to drive past the sign and tell me what it says. I once helped put up a sign that made perfect sense to everyone in our office. We had been looking at it on paper for two weeks.\nThe sign should also make it clear when the five minutes begin. To me, they begin when the car stops. A driver once told me his five minutes began after he found the right shop. I could see how he'd talked himself into that. He'd been trying to get a few things done before work, and finding the shop had already taken half his time."
+    },
+    {
+     "text": "For the first week, I would give a warning to drivers who stay too long. A worker could speak to the driver or leave a short note on the car. The note could say when the worker first saw the car and when the worker came back. That would give the driver a chance to see how much time had passed.\nSome people will leave as soon as a worker asks. They may have lost track of time or missed the sign. A warning can help them get it right the next time. It also gives the city a chance to hear what people find hard about the rule.\nSay three drivers tell us they thought the rule ended at noon. I'd go back and look at the sign. Maybe a tree has grown over the part that shows the hours. I'd rather cut back a few branches than keep sending a worker out to have the same talk. A few minutes spent listening to a driver could save the city time and make the space easier for everyone to use."
+    },
+    {
+     "text": "After the first week, I would let workers give a fine when they can show that a car stayed too long. If a worker saw a car at nine and again at nine ten, I would want to know where the car was both times. A driver might have left and come back. It takes care to enforce a rule fairly.\nOne of the people I work with asked, \"Are you going to stand there for five minutes every time you see a car?\"\n\"If I do that,\" I said, \"who's going to check the next street?\"\nWe talked about watching the space at the busiest times. Outside the bread shop, that might mean coming early in the morning and spending enough time to see several cars come and go. Near a shop that gets its boxes after lunch, a worker might do better to come at two. Even then, each check takes time. A worker has to watch, write down what happened, and answer when a driver asks why they have to pay. All of that time belongs in the city's budget."
+    },
+    {
+     "text": "I would also ask the workers who use the street what they see. The woman at the bread shop told me the same gray car used to sit out front most mornings. She knew it because she'd see it when she opened the shop and again when she went out for lunch.\nA complaint like hers would help me decide when to send someone to look. I'd want a city worker to see how things go on a few different days. One long stop can make a morning hard. A car that stays for hours every day can make the space almost useless.\nI would ask people on foot what happens when the space is full. If drivers keep stopping near the crossing, someone walking to work may see the trouble before I do. I would also ask whether people ever see the space sitting empty while drivers stop in the road. That might tell us we put it too far from the places where people need it. What people see on an ordinary day matters as much to me as what I can see in one visit."
+    },
+    {
+     "text": "Time is the part I think about most. A sign costs money once, and from time to time someone has to fix it. The people who check the space need time every week. Those same people may already spend their mornings checking that cars aren't left where they block a crossing. I'd want to know what work would have to wait if I asked them to check five new spaces.\nI'd give the first few spaces a month and see how often they help. If people come and go all morning and fewer cars stop in the road, I can see a good reason to keep paying for the checks. If the space is usually empty, we could move it to a place where more people need it.\nWhat if it really is full all day? I'd find out who is using it. Ten drivers who each stay five minutes can get a lot done in one hour. One driver who stays the whole hour leaves everyone else looking for a place to stop. Both can look the same if you only walk past once."
+    },
+    {
+     "text": "A few days after I watched the man buy his bread, I saw him in the shop again. He smiled when he saw me.\n\"Are you still counting my minutes?\" he said.\n\"Where did you leave your car?\" I asked.\n\"Around the corner. I'm having coffee with a friend this time. I know how long that takes.\"\nWe laughed. He had time for his friend, and when I left the shop, I saw a woman pull into the five-minute space. She helped a man out of the back seat and waited while he got both feet on the sidewalk. Then she shut his door, got back in, and drove off. A minute later, a van pulled in.\nThat's what I want a short-stop space to do. I'd begin with a few spaces, give people a sign they can read, and set aside enough time for workers to check them. Then I'd see how many people get to use each one. On a busy street, a few minutes can be worth a lot, especially if there are still a few left for the next person."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "limit",
+     "def": "The most that is allowed."
+    },
+    {
+     "word": "warning",
+     "def": "Something that tells you to be careful or change what you are doing."
+    },
+    {
+     "word": "fine",
+     "def": "Money you have to pay because you broke a rule."
+    },
+    {
+     "word": "enforce",
+     "def": "Make sure people follow a rule."
+    },
+    {
+     "word": "budget",
+     "def": "A plan for how to use the money you have."
+    },
+    {
+     "word": "complaint",
+     "def": "Something you say or write to show you are unhappy."
+    }
+   ],
+   "read_aloud": "Some people will leave as soon as a worker asks. They may have lost track of time or missed the sign. A warning can help them get it right the next time. It also gives the city a chance to hear what people find hard about the rule.",
+   "questions": [
+    {
+     "q": "How long did the man who bought bread leave his car in the space?",
+     "choices": [
+      "Five minutes",
+      "Ten minutes",
+      "Twenty minutes",
+      "One hour"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many short-stop spaces does Huy think the city should open?",
+     "choices": [
+      "As many as workers can check",
+      "One for each shop",
+      "One on every block",
+      "As many as drivers ask for"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What would Huy give drivers who stay too long during the first week?",
+     "choices": [
+      "A fine",
+      "A new place to park",
+      "A list of shops",
+      "A warning"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why might Huy ask a worker to check a space at two in the afternoon?",
+     "choices": [
+      "The bread shop opens then",
+      "A nearby shop gets boxes after lunch",
+      "The five-minute rule ends then",
+      "The street is empty then"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the man park around the corner the next time Huy sees him?",
+     "choices": [
+      "He has boxes to carry",
+      "The bread shop is closed",
+      "He plans to stay for coffee",
+      "A worker tells him to move"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Twenty minutes for bread",
+    "Other drivers pass by",
+    "Only spaces workers can check",
+    "Signs drivers can read",
+    "Warnings in week one",
+    "Paying for workers’ time"
+   ],
+   "dictation": [
+    "I went back to the same block after lunch.",
+    "A warning can help them get it right the next time.",
+    "Ten drivers who each stay five minutes can get a lot done in one hour."
+   ]
+  },
+  {
+   "id": "s5-u66-c5",
+   "n": 5,
+   "title": "Try It on One Block",
+   "pages": [
+    {
+     "text": "Last Saturday, I went to buy eggs. As I came out of the shop, a woman in a car rolled down her window. Her father stood beside me with a bag in each hand.\n\"Dad, can you meet me at the corner?\" she called.\nHe looked down the street. \"Which corner?\"\nBefore she could answer, the driver behind her called out, \"Can we move, please?\"\nThe woman drove on. Her father stayed where he was. He put both bags down and watched her car go.\nI keep thinking about those few seconds. The man needed a little time to get into the car. The woman needed a place to wait for him. The driver behind her needed to get past. I would have wanted the same thing in any of their places.\nI’m Lan, and I think a busy street can make room for quick stops if we choose the right spot. I’d like our city to try it on one block for one month. We can watch what happens and decide what to do next.\nI’d start on the block where I buy eggs. There are several small shops close together, and people often stop there to pick someone up. There is also a crossing at each end of the block. I would put two short-stop spaces near the middle, where a stopped car would leave people at both crossings with a clear view."
+    },
+    {
+     "text": "I asked An to walk the block with me. At one crossing, we stood behind a van and looked down the street. I could see the other side of the road. I could hardly see what was coming toward us.\n\"Now you know why I wait here so long,\" An said.\nHe was right. I had been looking at the empty space across the road. What I needed to see was the part of the road the van was hiding.\nBefore the trial begins, I want a city worker to stand at both crossings with a car in each of the new spaces. If either car hides part of the road, we should look for a better spot.\nThe first people to use the spaces each day would be drivers bringing things to the shops. On this block, most of those drivers come between seven and ten in the morning. I would reserve both spaces for them during those hours. After ten, any driver could use either space for up to five minutes.\n\"What if my boxes come at ten past ten?\" Linh asked me."
+    },
+    {
+     "text": "\"Your driver can still stop there,\" I said. \"He’ll have five minutes, just like everybody else.\"\n\"Then I’d better keep my phone where I can hear it,\" she said. \"Last week it rang three times under a pile of paper.\"\nI’d ask the shop workers to agree on how to help when a driver is coming. A driver could call before turning onto the street, and a worker could meet the driver outside. That could save enough time for the next shop to use the same space. I’d also ask the shop workers whether seven to ten fits the hours when their boxes really come. They’re the ones who see the trucks every day.\nI’d like a sign at each space that a driver can read from the car. It would show the morning hours, who can stop during those hours, and the five-minute rule for the rest of the day. The city could put a small picture of a box beside the morning hours. Linh says she can read a sign while she’s standing on the sidewalk, but she has much less time when someone is waiting behind her."
+    },
+    {
+     "text": "I told Mai that I would try the five-minute rule. She thought about it for a moment.\n\"Five minutes is plenty when the person is already there,\" she said. \"Sometimes they call from upstairs and tell me they’re outside.\"\n\"What do you say to that?\"\n\"I ask what they can see. If they say ‘my front door,’ I know I’m going around again.\"\nI laughed. Then I asked her about riders who need help getting into the car. She said five minutes usually gives her time to help, as long as she and the rider can find each other. A clear sign could give them a place to meet.\nHuy asked me who would go down to the block and look at the spaces. I said I hoped the city could send someone. He asked how often. I hadn’t thought that far ahead.\nHe told me about the driver who said, \"I’ll be right back,\" and came back twenty minutes later. A city worker could walk by once, see the car, and have no idea how long it had been there."
+    },
+    {
+     "text": "We talked about having a worker stay on the block for half an hour at a time. The worker could write down when each car came and when it left. I’d ask the worker to explain the rule when a driver stays too long. I’d also want to know what happens when the same driver comes back the next day. Does the driver leave sooner? Does another person get a turn?\nI want to know how much time the city spends checking the spaces. If two spaces take more time than workers can give each week, that’s something we need to know before we open any more.\nI’d start counting a week before the spaces open. A city worker could stand with a clipboard where the whole block is easy to see. Every time a stopped vehicle makes someone wait or go around it, the worker would make one mark. A car might hold up three drivers before it moves. I’d still count that as one stop and write a short note about what happened."
+    },
+    {
+     "text": "After the spaces open, city workers can make the same tally. I’d ask them to watch on the same days of the week and at the same times as before. They could watch once while the shops are getting boxes and again later, when more people are coming home from work.\nOne quiet morning would tell us very little. Perhaps one shop was closed, or perhaps a truck came early. After a few weeks, we might see a pattern. If drivers keep holding up traffic around six, I’d go there at six and watch. There might be an open space that people can’t see from the end of the block.\nThe numbers would help me, but I’d want to hear from people who use the street. I’d ask a driver, \"Where did you stop before?\" I’d ask a shop worker, \"What happened the last time your boxes came?\" And I’d ask people on foot whether they can see the road when they cross and whether cars ever get in their way."
+    },
+    {
+     "text": "I’d go out at different times to ask those questions. The woman buying bread at seven in the morning may see something the man coming home at six never sees. I’d also talk to people who walk slowly or carry heavy bags. I often walk past the egg shop with my hands empty. What feels like a short walk to me might feel quite different with a bag in each hand.\nI’d want to hear from the people on the next street, too. If they tell us trucks have started stopping in front of their homes, I’d ask when that happens. Then a worker could go there and see what the drivers do.\nAt the end of the month, I’d ask the city to meet with people from the block. I’d put the counts on one sheet of paper so everyone could see them. I’d also give people time to tell us what happened on the days they were there.\nIf fewer vehicles hold up traffic and people can still see clearly at both crossings, I’d be glad to keep the spaces. I’d want to hear that they helped the shop workers in the morning and gave drivers a place to meet people later in the day. If one space helps and the other keeps causing trouble, we could keep one and look for a better place for the second."
+    },
+    {
+     "text": "We might also learn that we picked the wrong block. If people have a harder time crossing, I’d ask the city to move the spaces to a better spot or take them away. I’d do the same if drivers still stop in the road and the spaces sit empty. The whole point of trying it for a month is that we get to make that choice after we’ve seen what happens.\nI saw the man with the egg bags again a few days later. This time he was alone, and he had stopped to rest outside the shop. I asked him if he and his daughter had found each other that Saturday.\n\"Oh, yes,\" he said. \"She went around twice. I put the eggs down after the first time. My hands were getting tired.\"\nI told him about the place I had in mind, about halfway down the block. He looked toward it. \"Could I wait right there? If she can see me, she won’t have to call.\"\n\"That’s what I’d try,\" I said."
+    },
+    {
+     "text": "Then he pointed to the other side of the street. \"Some days she comes from that way. I’d have to cross first.\"\nI had spent a lot of time thinking about where his daughter could stop. He was thinking about how he would get to her car. I’d like to see both of them try it. At the end of the month, I’d ask him how the walk was and ask her how many times she went around."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "trial",
+     "def": "a test to see how well something works"
+    },
+    {
+     "word": "reserve",
+     "def": "keep something for a person or a special use"
+    },
+    {
+     "word": "clipboard",
+     "def": "a hard board that holds paper so you can write while standing"
+    },
+    {
+     "word": "tally",
+     "def": "a count you make by writing one mark each time something happens"
+    },
+    {
+     "word": "pattern",
+     "def": "something that happens in the same way again and again"
+    }
+   ],
+   "read_aloud": "I keep thinking about those few seconds. The man needed a little time to get into the car. The woman needed a place to wait for him. The driver behind her needed to get past. I would have wanted the same thing in any of their places.",
+   "questions": [
+    {
+     "q": "How long does Lan want to test the spaces?",
+     "choices": [
+      "Five minutes",
+      "One week",
+      "One month",
+      "One year"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where on the block would Lan put the spaces?",
+     "choices": [
+      "Near the middle",
+      "At the first crossing",
+      "At the last crossing",
+      "Across from the block"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who would use the spaces from seven to ten in the morning?",
+     "choices": [
+      "People buying eggs",
+      "People going home",
+      "City workers",
+      "Drivers bringing things to shops"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What would workers count before and during the test?",
+     "choices": [
+      "How many shops open",
+      "How often stopped vehicles hold up traffic",
+      "How many boxes come",
+      "How many signs drivers read"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What might Lan ask the city to do if the spaces make crossing harder?",
+     "choices": [
+      "Open more spaces",
+      "Give drivers more time",
+      "Move or remove the spaces",
+      "Close the shops early"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "One block, one month",
+    "Clear views at crossings",
+    "Morning stops for shops",
+    "Five minutes after ten",
+    "Ask people, count stops",
+    "Keep, move, or remove"
+   ],
+   "dictation": [
+    "The man needed a little time to get into the car.",
+    "After ten, any driver could use either space for up to five minutes.",
+    "The city could put a small picture of a box beside the morning hours."
+   ]
+  }
+ ]
+}

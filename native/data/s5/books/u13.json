@@ -1,0 +1,609 @@
+{
+ "unit": 13,
+ "title": "The Bus to Everywhere",
+ "kind": "School story",
+ "names": [
+  "Mia",
+  "Ben"
+ ],
+ "keys": [
+  "A cardboard town",
+  "Bus on a string",
+  "Ben breaks the bridge",
+  "Ben tells Mia",
+  "A shorter bus route",
+  "A girl folds a boat",
+  "Visitors add stops",
+  "Friends fix the bridge"
+ ],
+ "journal": [
+  "What would you add to Mia and Ben's town? Write about where you would put it.",
+  "Think of a time you had to change your route while driving for work in your city. What happened, and which way did you go?",
+  "Write what you would say to Ben if you were Mia and he had just told you about the bridge.",
+  "Think of a place in your city where you often stop while driving for work. What makes it a good place to stop?"
+ ],
+ "opinion": [
+  "Do you think a moving bus makes the cardboard town more fun to visit? Why?",
+  "Do you think Ben should have asked Mia to help move the town? Why?",
+  "Do you think Mia was right to take a few minutes before talking to Ben? Why?",
+  "Do you think Mia and Ben should let visitors add anything they want to the town? Why?"
+ ],
+ "summary_prompt": "Summarize the whole book in your own words, from the first bus ride to the last.",
+ "model_summary": "Mia and Ben build a cardboard town for the school fair. They use a string to pull a little bus through it. Ben tries to move the town alone and breaks the bridge. At first, he only says it fell. When he tells Mia the whole story, she takes a few minutes to think. Then they make a shorter bus route together. At the fair, a girl folds a paper boat so people can cross the river. Other visitors add new bus stops. After the fair, Mia and Ben fix the bridge and keep the boat. They give the bus one last ride past all the new stops.",
+ "chapters": [
+  {
+   "id": "s5-u13-c1",
+   "n": 1,
+   "title": "A Town on Two Tables",
+   "pages": [
+    {
+     "text": "On Thursday, Mia brought six empty boxes to school. By lunch, five of them were houses. The last one was still a box because Ben had put it on his head.\n“Can you see out of there?” Mia asked.\n“No. Is this where we live now?”\n“It’s where you live. I get the blue house.”\nBen took the box off and looked at the town. It was spread across two tables they had pushed together. A wide piece of blue paper ran down the middle. Mia had made a road out of black paper, but the road stopped at the river.\nThe school fair was the next day. Their teacher had said people could walk around and try things at each table. Mia wanted the people who came to their table to have something to do.\nShe picked up a little yellow box and set it on the road. She had drawn a driver in the front window. He had one hand in the air.\n“A bus?” Ben asked.\n“Right. And I want it to go past every house.”"
+    },
+    {
+     "text": "Ben looked at the river. “Can your driver swim?”\nMia put the bus down beside the river. “I don't think so. He looks worried enough already.”\nBen turned the box from his head over and looked inside. Then he cut off the lid and laid it across the blue paper. It was long enough to reach both sides of the river.\n“You made a bridge,” Mia said.\n“I made the top of a bridge. It's going to need feet.”\nHe folded two short pieces of cardboard and put one under each end. Mia pushed the bus up onto the bridge. At the top, one of the feet fell over. The bus went down on its side.\n“Good thing we tried that with no one on it,” Ben said.\nMia held the bridge while Ben put tape on the feet. Then he cut two more pieces for the sides.\nOne side came out a little crooked. Ben looked at it for a moment, then turned it around so the crooked end was close to him.\n“I like it that way,” he said. “Now I can tell which side I made first.”"
+    },
+    {
+     "text": "Mia pushed the bus along the road with one finger. Her hand was bigger than two of the houses. When she leaned over the town, her sleeve knocked the blue house down.\n“What if we pull it with a string?” she said.\nBen held the bus while Mia taped one end of a long string to the front of it. Then Ben stood at the far end of the tables and gave the string a little pull. The bus moved. He pulled again, and it went right through the front yard of a red house.\n“Sorry about your flowers,” he told the house.\nMia came over to stand next to him. From there she could see the whole road. It went straight over the river, but it turned near the red house.\nShe moved the red house closer to the road. Then she moved its yard to the other side of the house. Soon the road was straight from one end of town to the other. Every front door faced it.\n“Now even the people in the little house can see it coming,” Mia said."
+    },
+    {
+     "text": "Before they could try the whole trip, Ben went to get his lunch. He put his sandwich on its open bag at the end of the road. Then he walked around the table, holding the loose end of the string.\nMia bent down until her eyes were level with the bus. From there, the bridge looked much bigger. She could see a little piece of blue paper under it.\n“Ready back there?” Ben asked.\n“Wait. There's someone in the road.” Mia picked up a small paper dog she had made and set it by the blue house. “Now we're ready.”\nBen pulled. The bus went past the first house, then the next. It went a little slower up the bridge. At the top, Ben stopped pulling.\n“Why did we stop?” Mia asked.\n“So they can look at the river.”\nMia gave the people on the bus a moment to look. Then she moved along the side of the table as Ben pulled again. The bus came down from the bridge and passed the red house. It missed the yard by the width of Mia's finger."
+    },
+    {
+     "text": "The bus passed the last house. Ben took one more step back. Then he saw where the road ended.\n“Next stop, my lunch!”\nThe bus was still moving. Mia reached across the table and caught it just before it hit the sandwich. For a second, neither of them said a word. Then Ben laughed so hard he had to put the string down.\nMia held up the bus. “Anybody getting off here?”\n“Just me,” Ben said. He picked up his sandwich. A crumb fell beside the bus, and Mia brushed it off the road.\nShe put the bus back by the first house. Ben put his lunch bag on a chair this time. Then he came back to the table and held out the end of the string to her.\n“Your turn to drive,” he said.\nMia pulled slowly, the way Ben had. When the bus got to the top of the bridge, she stopped. Ben bent down to look at the river with her. They stayed there until someone at the next table asked if they could have a turn."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "fair",
+     "def": "An event where people come to see or try things."
+    },
+    {
+     "word": "bridge",
+     "def": "Something built over water or a road so people can cross."
+    },
+    {
+     "word": "lid",
+     "def": "The top that covers a box or other thing you can open."
+    },
+    {
+     "word": "cardboard",
+     "def": "Thick, hard paper that boxes are often made from."
+    },
+    {
+     "word": "tape",
+     "def": "A thin piece of material with one side that sticks to things."
+    },
+    {
+     "word": "crooked",
+     "def": "Bent or turned a little to one side."
+    },
+    {
+     "word": "sleeve",
+     "def": "The part of a shirt or coat that covers your arm."
+    },
+    {
+     "word": "crumb",
+     "def": "A very small piece of bread, cake, or other food."
+    }
+   ],
+   "read_aloud": "Ben pulled. The bus went past the first house, then the next. It went a little slower up the bridge. At the top, Ben stopped pulling.\n“Why did we stop?” Mia asked.\n“So they can look at the river.”\nMia gave the people on the bus a moment to look.",
+   "questions": [
+    {
+     "q": "Why are Mia and Ben building a town?",
+     "choices": [
+      "For a class play",
+      "For the school fair",
+      "For a birthday party",
+      "For a bus driver"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Ben use for the top of the bridge?",
+     "choices": [
+      "A lunch bag",
+      "A piece of string",
+      "A paper road",
+      "The lid of a box"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mia want the bus to pass?",
+     "choices": [
+      "Every house",
+      "Only the blue house",
+      "Only the big houses",
+      "Every table at the fair"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Ben stop the bus at the top of the bridge?",
+     "choices": [
+      "The string breaks.",
+      "A dog is in the way.",
+      "The people can see the river.",
+      "Mia asks for a turn."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mia catch the bus just before it hits?",
+     "choices": [
+      "The blue house",
+      "Ben's sandwich",
+      "The paper dog",
+      "A chair"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A town for the fair",
+    "Ben builds a bridge",
+    "Mia adds a string",
+    "Every door faces the road",
+    "The bus crosses the river",
+    "Mia saves Ben's lunch"
+   ],
+   "dictation": [
+    "A wide piece of blue paper ran down the middle.",
+    "Mia gave the people on the bus a moment to look.",
+    "He pulled again, and it went right through the front yard of a red house."
+   ]
+  },
+  {
+   "id": "s5-u13-c2",
+   "n": 2,
+   "title": "The Broken Bridge",
+   "pages": [
+    {
+     "text": "At lunch, the cardboard town was still on two tables at the back of the classroom. In less than an hour, the school fair would open in the gym. Mia had gone to get the sign she had made for their table, and Ben was saving her a seat. He put his lunch bag on one chair and his hand on the other.\nMia came back with the sign under her arm. It said THE BUS TO EVERYWHERE in big red letters.\n“Do you think EVERYWHERE is too big?” she asked.\nBen held up his hands as if he were trying to fit the word between them. “I think it could use one more E.”\nMia laughed and set the sign against the wall. “I left my lunch in my bag. Wait for me?”\n“Sure.”\n“Then we can eat fast and take the town down together.”\nBen looked at the clock. Last time they had worked through lunch, Mia had only had time for half her sandwich. Her apple was still in her bag at the end of the day. He looked at the town. If he took it down now, they could eat all of lunch together."
+    },
+    {
+     "text": "Ben put the bus in his pocket so it would be safe. He lifted one end of the town and slid it toward him. The two big pieces of cardboard bent a little where they joined. He could feel the far end getting heavy, so he took a quick step toward it.\nHis shoe caught the leg of a chair.\nOne end of the town slipped out of his hands. It hit the floor, and the little bridge folded in the middle. A yellow house slid right into the blue paper river.\nBen stood there with one end of the town still in his hands. He had made the bridge from a cereal box. The brown side faced up, but if you looked under it, you could see a picture of a bowl and a spoon. Now he could see the spoon from the top.\nHe set the town back on the tables. The bridge hung down into the river. He tried to lift it with one finger, but the two sides came apart. From the hall, he heard Mia say, “See you at the fair!”"
+    },
+    {
+     "text": "Ben put the yellow house back in its yard.\nMia came in with her lunch bag open. “I found my apple from yesterday,” she said. “Want half?”\nThen she saw the bridge.\n“What happened?”\n“It fell,” Ben said.\nHe could have said the rest right then. He still had his hand on the yellow house. All he had to do was tell her why he had picked up the town. Instead, he took his hand away and put it in his pocket. The bus was there, with one paper wheel bent back against his thumb.\nMia set her lunch down. She leaned over the river and held the two pieces of the bridge together. When she let go, one piece flopped back into the water.\n“Can we tape it?” Ben asked.\n“Hold this side up.”\nBen held his side while Mia put a piece of tape across the top. For a moment, the bridge looked almost the way it had that morning. Then Ben took his hand away. The tape peeled off, and his side dropped again.\nMia rubbed the tape flat with her finger. It lifted as soon as she stopped. Down the hall, someone called, “Fair tables are ready!”"
+    },
+    {
+     "text": "Ben pulled the bus out of his pocket. He pushed the paper wheel flat with his thumb and held the bus out to Mia.\nShe took it and set it on the road. The front of the bus pointed right at the bridge.\n“We could stop it here,” Ben said. He put his finger on the road just before the water.\nMia looked at his finger. “Then what?”\nBen looked across the river. On the other side was the little white house where Mia had drawn a dog in the front window. That morning she had made him run the bus past it twice because the dog had missed it the first time.\nMia picked up the bus again. She turned it over and pulled the string out of the small loop underneath. She kept pulling until the whole string slid free of the town. Then she wound it around two fingers and set it beside her lunch bag.\n“We can show the town without the bus,” she said.\nShe put the bus down by the school, with its front toward the wall. Ben could only see the back of it from his chair."
+    },
+    {
+     "text": "Mia sat down and took out the apple. She turned it in her hands until she found a good side to bite. Ben opened his sandwich. He had been saving a joke about the bus stopping for lunch again, but now he couldn't think of a way to say it.\nFor a while, all he could hear was Mia eating her apple and kids walking past the door. A boy went by with a paper hat so tall that he had to hold it on with both hands. Mia watched him go. Then she looked back at the town.\n“Come on,” she said. “I'll get one end. You get the other.”\nBen put the bus back in his pocket. Mia picked up the end by the school, and Ben took the end by the yellow house. They lifted the town together. This time the middle stayed flat. The two ends of the bridge still hung into the river.\nAt the door, Mia waited for Ben to step around the chair. He looked at the chair leg, then at her. He opened his mouth, but Mia was already walking, so he took a step to keep up."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cereal",
+     "def": "A food that people often eat with milk in the morning."
+    },
+    {
+     "word": "slid",
+     "def": "Moved smoothly over the top of something."
+    },
+    {
+     "word": "flopped",
+     "def": "Fell down in a loose, heavy way."
+    },
+    {
+     "word": "peeled",
+     "def": "Came away from a place where it was stuck."
+    },
+    {
+     "word": "loop",
+     "def": "A little circle made from a line or a string."
+    },
+    {
+     "word": "wound",
+     "def": "Put something like string around and around an object."
+    }
+   ],
+   "read_aloud": "Mia picked up the bus again. She turned it over and pulled the string out of the small loop underneath. She kept pulling until the whole string slid free of the town. Then she wound it around two fingers and set it beside her lunch bag.\n“We can show the town without the bus,” she said.",
+   "questions": [
+    {
+     "q": "Why did Ben try to move the town by himself?",
+     "choices": [
+      "He wanted to fix the bridge.",
+      "He wanted more time to eat with Mia.",
+      "He wanted to use both tables.",
+      "He wanted to find his lunch."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened just before one end of the town slipped?",
+     "choices": [
+      "Mia opened the door.",
+      "A house fell into the river.",
+      "The bus hit the bridge.",
+      "Ben's shoe caught a chair leg."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Ben leave out when he told Mia what happened?",
+     "choices": [
+      "He had tried to move the town.",
+      "The bridge was made from a box.",
+      "Mia had left her apple in her bag.",
+      "The fair tables were ready."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the tape fail to hold the bridge together?",
+     "choices": [
+      "Ben cut it in half.",
+      "Mia put it on the bus.",
+      "It came off the bridge.",
+      "It fell into the river first."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mia decide to show at the fair?",
+     "choices": [
+      "Only the bus",
+      "The town without the bus",
+      "Only the bridge",
+      "The town on two chairs"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lunch with Mia",
+    "Ben moves the town",
+    "The bridge breaks",
+    "Ben leaves something out",
+    "Mia removes the string",
+    "They lift it together"
+   ],
+   "dictation": [
+    "A yellow house slid right into the blue paper river.",
+    "The front of the bus pointed right at the bridge.",
+    "At the door, Mia waited for Ben to step around the chair."
+   ]
+  },
+  {
+   "id": "s5-u13-c3",
+   "n": 3,
+   "title": "A Road That Goes Nowhere",
+   "pages": [
+    {
+     "text": "Mia picked up the bridge by its good end. The other end hung down. When she tried to set it across the river, one little flap of cardboard dropped right into the blue paper water.\nShe took the bridge out again. There was a row of tall houses at the back of the town. If she put the bridge behind them, no one at the fair would see it. She turned it on its side and pushed it in.\nA white end stuck out past the last house. It looked like someone had put a bed out in the street.\nMia moved the last house a little to the left.\nNow the house stood in the river.\nShe put it back.\nAcross the table, Ben held the bus in both hands. He had been holding it ever since Mia took the string out.\n“You can put that down,” she said.\n“Where?”\n“Anywhere. It’s a bus.”\nBen set it on the table, just outside the town. Then he put his hands flat beside it.\n“Mia,” he said. “I have to tell you something.”"
+    },
+    {
+     "text": "Mia kept her eyes on the house by the river. Its front door was a little blue square. She pressed it down with her finger.\n“I moved the town,” Ben said. “Before you came back. I thought if I got it over here, we’d have time to eat lunch together.”\n“You moved both ends by yourself?”\n“I tried. I got one end up, and then the other end slipped. I heard the bridge break.”\nMia took her finger off the door. “You said it fell.”\nBen looked down at his hands. “I knew what you thought I meant. I let you think it.”\n“You could have told me when I asked.”\n“I know.” He moved one hand toward the town, then put it back. “I’m sorry, Mia.”\nFrom the hall came the sound of chairs being pulled across the floor. People were getting ready for the fair.\n“I’m glad you told me,” Mia said. “I still need a few minutes before I want to talk.”\n“Okay.” Ben pulled out a chair and sat down. For a while, all Mia could hear from his side of the table was the sound of his feet under the chair. Then even his feet went quiet."
+    },
+    {
+     "text": "Mia walked to the end of the table where the river began. From there she could see all the little back yards she had drawn. In one yard, she had made a dog with a tail as big as its head. Ben had said the dog looked like it could sweep the whole street with that tail. She had tried to draw the next dog smaller. It came out looking like a mouse.\nShe took the broken bridge out from behind the houses. This time she set it down beside the bus, where both of them could see it.\nThen she picked up the string. She held one end by the school and pulled the other end straight. It went right through a house.\n“Ben?”\nHe looked up.\n“Will you help me make a new bus route? One that stays on this side of the river?”\nBen stood up. “I can move that house out of the way.”\nMia looked at the house with the dog in its yard. “Let’s see if we can go around it first.”\nBen held the string while Mia turned the bus at the corner by the school. It wobbled and bumped into a front step."
+    },
+    {
+     "text": "“That was my foot,” Ben said in a little voice, as if someone lived in the house.\nMia moved the string away from the step. “Please keep your feet behind the curb, sir.”\n“I was behind it. Your bus came right up to my door.”\nMia laughed. Ben smiled down at the bus.\nThey tried a wide turn. The string went around the house with the dog, past the school, and down the long road beside the river. Ben held it tight while Mia used a red marker to draw a line just under it. Now they could see where the bus should go even when the string was loose.\nAt the far end of the road, Mia made a red square. “We can stop here.”\nBen stood at that end and took the string. Mia set the bus by the school. This time it made the turn without hitting a thing.\n“Made it,” Ben said when the bus got to the red square.\nIt was the first full trip since the bridge broke.\n“Do it again,” Mia said. “I want to watch from here.”"
+    },
+    {
+     "text": "She bent down until her eyes were even with the roof of the house with the dog. Ben brought the bus back to the school. Then he pulled the string slowly.\nFrom down there, the bus looked almost big enough to ride in. It went past the dog’s yard and three houses with yellow doors. It went past two more houses where Mia had drawn people in the windows. It went past every one of them without stopping.\nBen let go of the string. His eyes went back up the road to the school.\n“We only gave it one stop,” he said.\nMia looked at the red square. There was a strip of grass beside it and the end of the table just beyond that. Then she looked across the river. There were more houses over there, with a road that still led right to the place where the bridge had been.\nOut in the hall, someone called, “You can come in now!”\nBen reached for the bus to take it back to the school. Mia kept looking at the other side of the river."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "flap",
+     "def": "A flat piece held on at one side that can move up or down."
+    },
+    {
+     "word": "route",
+     "def": "The way you go from one place to another."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved from side to side as if about to fall."
+    },
+    {
+     "word": "curb",
+     "def": "The low step between a street and the place where people walk."
+    },
+    {
+     "word": "marker",
+     "def": "A pen that makes a thick line."
+    }
+   ],
+   "read_aloud": "From down there, the bus looked almost big enough to ride in. It went past the dog’s yard and three houses with yellow doors. It went past two more houses where Mia had drawn people in the windows. It went past every one of them without stopping.",
+   "questions": [
+    {
+     "q": "Where does Mia first try to hide the broken bridge?",
+     "choices": [
+      "Under the school",
+      "Behind the tall houses",
+      "In the river",
+      "Under Ben’s chair"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Ben try to move the town by himself?",
+     "choices": [
+      "He wanted to fix the river.",
+      "He wanted to find the bus.",
+      "He wanted to use another table.",
+      "He wanted time to eat with Mia."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mia ask for after Ben tells her what happened?",
+     "choices": [
+      "A few minutes before talking",
+      "A new house by the river",
+      "A little help with lunch",
+      "A ride on the bus"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does the new bus route go?",
+     "choices": [
+      "Across the river twice",
+      "Through the dog’s yard",
+      "Along one side of the river",
+      "Around the edge of both tables"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do Mia and Ben see on the second trip?",
+     "choices": [
+      "The bus breaks a front step.",
+      "The bus passes many houses without stopping.",
+      "The bus gets stuck at the school.",
+      "The bus turns at every house."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Hide the broken bridge",
+    "Ben tells what happened",
+    "Mia needs a minute",
+    "Stay on one side",
+    "Make one red stop",
+    "Pass houses without stopping"
+   ],
+   "dictation": [
+    "A white end stuck out past the last house.",
+    "She held one end by the school and pulled the other end straight.",
+    "It went past every one of them without stopping."
+   ]
+  },
+  {
+   "id": "s5-u13-c4",
+   "n": 4,
+   "title": "Where Would You Stop?",
+   "pages": [
+    {
+     "text": "At the school fair, Mia could hear music from the other end of the room. Every time the song ended, she could hear Ben again.\n“Here comes the bus! Next stop, the big yellow house!”\nHe pulled the string, and the bus went around the corner. It went so fast that Mia had to put out a hand to stop it.\n“People have to get off,” she said.\nBen waited a second. “Did everybody get off?”\nA little girl stood on her toes at the end of the table. She had been watching the bus go around and around without saying a word. Now she pointed across the blue paper river to a house with a red door.\n“What if I live there?” she asked.\nMia looked at the house. She had put it there because she liked the way the red door looked by the water. From where the girl stood, it was the first house you saw.\n“The bus can take you this far,” Mia said. She put one finger on the road by the river.\nThe girl leaned over the table. “But then how do I get home?”"
+    },
+    {
+     "text": "Mia looked down at the blue paper. There was just enough room between the road and the water for her finger. She moved it back and forth, trying to see where the girl could go.\n“Do you have any paper?” the girl asked.\nMia found a scrap under the table and gave it to her. The girl folded the paper in half. Then she turned it around and folded it again. Mia wanted to ask what she was making, but the girl was looking so hard at her work that Mia waited.\nAt last the girl put a little white boat on the river.\n“My brother showed me,” she said. “His can go in the bath, but they get wet and fall over.”\n“This river should be fine, then,” said Mia.\nThe girl pushed the boat across the river with one finger. It went right past a blue house and came to a stop in front of the red door.\n“There,” she said. “Now I can get home.”\nBen brought the bus back around. “Wait. I think I went past your stop.”"
+    },
+    {
+     "text": "Mia made a small sign and stood it by the road. On one side she wrote BUS. On the other side she wrote BOAT.\n“Which way should it face?” she asked.\nThe girl turned the sign so that BUS faced the road and BOAT faced the water. Then she tore off two little bits of paper and put them inside the bus.\n“That's me and my brother,” she said. “Can you take us home?”\nBen pulled the string slowly this time. When the bus got to the sign, he let go. The girl picked up both passengers and put them in the boat. Across they went. She left the two bits of paper by the red door.\nTwo boys came over just in time to see the boat cross. One of them asked if he could have a ride, too.\nBen looked under the table and found some more paper. He put it out where everyone could reach it.\n“Where would you stop?” he asked the boys. “You can make a place if you want.”\nOne boy picked up a piece of green paper. “Can I make a park?”"
+    },
+    {
+     "text": "The boy made a park so small that he could cover it with his hand. It had one tree and enough room under it for two people to sit. His friend drew a dog next to the tree. Mia put a bus stop by the park, and Ben took the bus around again.\nA girl who had been waiting behind the boys stepped up to the table. “I'd stop at a bakery,” she said. “My dad and I go to one on Saturdays.”\n“What do you get?” asked Ben.\n“Bread. I carry it home while it's still warm.”\nShe drew a door and a big front window on a small box. In the window she drew a round loaf of bread. It took up almost all the space.\n“That bread is as big as a pillow,” said Ben.\nThe girl looked at her window. “Good. We always run out at my house.”\nShe set the box down next to the road. Mia started to put the new stop by the window, but the girl moved it over a little.\n“People need room to get out with their bread,” she said."
+    },
+    {
+     "text": "By the time the music started again, the bus had three new places to stop. Mia took the string and looked up. There were enough people around the table now that she had to stand on her toes to see the girl who had made the boat.\n“Are you coming with us?” Mia asked her.\nThe girl picked up one of the little bits of paper by the red door. “My brother's staying home. I'm going to get bread.”\nBen waited at the boat stop while she brought her paper passenger across the river. Then Mia drove the bus to the park. The boy with the green paper had his dog wait under the tree.\n“Is the dog coming?” Ben asked.\n“He's waiting for me,” the boy said. “I'm getting him some bread, too.”\nAt the bakery, Mia stopped with the bus door right by the front door. The girl with the paper passenger looked in through the window.\n“How are we going to get that loaf on the bus?” she asked.\nBen bent down to look through the window with her. “We could eat half of it here.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "scrap",
+     "def": "a small piece left over from something"
+    },
+    {
+     "word": "folded",
+     "def": "bent one part over another"
+    },
+    {
+     "word": "passenger",
+     "def": "someone who rides in a bus, car, or boat"
+    },
+    {
+     "word": "bakery",
+     "def": "a place that makes and sells bread and cakes"
+    },
+    {
+     "word": "loaf",
+     "def": "one whole piece of bread before you cut it"
+    },
+    {
+     "word": "pillow",
+     "def": "a soft thing you put your head on in bed"
+    }
+   ],
+   "read_aloud": "The girl pushed the boat across the river with one finger. It went right past a blue house and came to a stop in front of the red door.\n“There,” she said. “Now I can get home.”\nBen brought the bus back around. “Wait. I think I went past your stop.”",
+   "questions": [
+    {
+     "q": "Where is the house with the red door?",
+     "choices": [
+      "Beside the park",
+      "Across the river",
+      "Behind the bakery",
+      "Under the table"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the little girl make from the paper Mia gives her?",
+     "choices": [
+      "A sign",
+      "A dog",
+      "A house",
+      "A boat"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Ben put out for the other visitors?",
+     "choices": [
+      "More paper",
+      "Toy buses",
+      "Bread",
+      "Blue boxes"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the girl move the stop outside the bakery?",
+     "choices": [
+      "To put it under a tree",
+      "To bring it closer to the boat",
+      "To leave room for people with bread",
+      "To make it easy to see the dog"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Ben say they could do with the big loaf?",
+     "choices": [
+      "Take it to the park",
+      "Eat half of it there",
+      "Carry it on the boat",
+      "Give it all to the dog"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "House across the river",
+    "Girl makes a boat",
+    "Bus meets the boat",
+    "Ben puts out paper",
+    "Tiny park with a dog",
+    "Bread as big as pillows"
+   ],
+   "dictation": [
+    "He pulled the string, and the bus went around the corner.",
+    "The girl pushed the boat across the river with one finger.",
+    "She drew a door and a big front window on a small box."
+   ]
+  },
+  {
+   "id": "s5-u13-c5",
+   "n": 5,
+   "title": "One Last Ride",
+   "pages": [
+    {
+     "text": "When the school fair ended, Mia found Ben under one of the tables. All she could see were his shoes.\n“What are you doing down there?” she asked.\n“Looking for the park.”\n“The park is up here.”\n“Most of it is.” Ben came out with a little paper bench in his hand. “Now people have somewhere to sit.”\nMia put the bench back under the paper tree. Near the river, the little boat was right where the girl had left it. A boy had drawn three ducks beside it. One of the ducks was almost as big as the boat.\n“We have to take all of this back to our room,” Mia said.\nBen put his hands under one end of the town, then looked up at her. “Tell me when you're ready.”\n“Wait. The boat might fall off.”\nBen took his hands away. Mia put the boat and the bench inside the little bus. Then she put the bus in her pocket.\n“Ready now?” Ben asked.\nMia took the other end. “Ready. Let's go as slow as the ducks.”"
+    },
+    {
+     "text": "They walked past the big doors and down the hall. When they came to a corner, Mia could see her end of the town, but she couldn't see Ben's.\n“Stop a second,” she said. “How's your end?”\n“I'm fine. But the blue house is trying to leave.”\nMia looked over the river. The blue house had slid right up to the edge. Its front door was open, as if someone inside wanted to see how far down it was.\n“Put it down?” Ben asked.\n“On three.”\nThey set the town on the floor and pushed the blue house back. There was a blue smudge where it had been. Mia touched it with one finger. The paint was still damp.\n“We can make that a little pool,” she said.\n“For the big duck?”\n“If it can fit.”\nThis time, Mia kept an eye on the blue house as they walked. At the classroom door, Ben held his end steady while Mia pushed the door open with her foot.\nThey put the town down on the table by the window. Every house was still there."
+    },
+    {
+     "text": "Mia took the bus out of her pocket. The bench came out first, then the little boat. She put them back where they belonged. Ben reached behind a row of houses and took out the two pieces of the bridge.\n“Do you think we can fix it?” he asked.\nMia held the pieces together. There was a space in the middle where the cardboard had bent. She pressed it flat with her thumb, but it came right back up.\n“Can you hold this part down?” she asked. “I'll get a piece to go under it.”\nShe cut a small piece from an empty box. Ben held the two ends together while she put the piece under them and taped it in place. Then they set the bridge across the river.\nBen put the bus on it and let go. Nothing moved.\nMia gave the bus a little push. It went all the way across.\n“Should the boat stay here too?” Ben asked.\n“Of course. The girl who made it might come back on Monday.”\nBen looked down at the boat. “Then we'd better give it a place to tie up.”"
+    },
+    {
+     "text": "Ben made a dock out of two short pieces of cardboard. Mia set it next to the boat and moved the stop sign a little closer. Now the people on the bus could get off and walk right to the water.\n“Can we have a stop by the bridge too?” Ben asked. “My dad always stops on the bridge near our house. He likes to see what's in the river.”\nMia made a new sign and set it by the bridge. “Here he can look for that big duck.”\nThey put the string back on the bus. Mia gave it a soft tug. The bus came right up to her hand.\nOut in the hall, someone called that it was time to go home. Ben looked at the door and then back at the town.\n“One more ride?” he said.\nMia looked at all the little signs. Some leaned over. One had been made by a girl who put a sun on the back so people on both sides would have something to look at.\n“Yes,” Mia said. “And let's give people time to get off.”"
+    },
+    {
+     "text": "Ben waited at the end of the table while Mia pulled the bus past the first row of houses. At the boat stop, she let go of the string. Ben moved the boat across the river with one finger.\n“Anyone for the other side?” he called.\n“One duck,” said Mia. “It'll need two seats.”\nThen she pulled the bus over the bridge. Its front end went up a little and came down with a tap on the other side. She stopped by the new sign. Ben bent down to see the river the way his dad might see it.\nAt the park, they waited for someone to get up from the bench. They stopped at the blue house too. A boy at the fair had made a sign for it because it looked like his grandma's house. Now his grandma had a pool right by her front door.\nMia pulled the bus up to the bakery. In the window was a picture of a loaf of bread as big as a bed. Ben put one finger on the paper door and opened it.\n“I'll take two pillows, please,” Mia said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bench",
+     "def": "A long seat with room for two or more people."
+    },
+    {
+     "word": "smudge",
+     "def": "A messy mark made when something like paint gets rubbed."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "steady",
+     "def": "Held still so it does not move or shake."
+    },
+    {
+     "word": "dock",
+     "def": "A place at the side of the water where a boat can stop."
+    },
+    {
+     "word": "tug",
+     "def": "A quick pull."
+    }
+   ],
+   "read_aloud": "Ben waited at the end of the table while Mia pulled the bus past the first row of houses. At the boat stop, she let go of the string. Ben moved the boat across the river with one finger.\n“Anyone for the other side?” he called.\n“One duck,” said Mia. “It'll need two seats.”",
+   "questions": [
+    {
+     "q": "What does Ben find under a table?",
+     "choices": [
+      "A duck",
+      "A paper bench",
+      "A piece of bread",
+      "A bus stop sign"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why do Mia and Ben set the town down in the hall?",
+     "choices": [
+      "They drop the bus.",
+      "They want to eat.",
+      "They find another boat.",
+      "A house is near the edge."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mia put under the broken parts of the bridge?",
+     "choices": [
+      "A piece from a box",
+      "A piece of string",
+      "A paper duck",
+      "A little bench"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Mia want to keep the boat?",
+     "choices": [
+      "Ben wants to take it home.",
+      "The bus cannot cross the bridge.",
+      "The girl who made it might come back.",
+      "The boat can hold the blue house."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Mia ask for two pillows?",
+     "choices": [
+      "At the park",
+      "At the bakery",
+      "At the blue house",
+      "At the boat stop"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Carry the town together",
+    "Save the blue house",
+    "Fix the bridge",
+    "Keep the little boat",
+    "Stop at every sign",
+    "Ask for two pillows"
+   ],
+   "dictation": [
+    "They set the town on the floor and pushed the blue house back.",
+    "Then they set the bridge across the river.",
+    "Mia pulled the bus up to the bakery."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,663 @@
+{
+ "unit": 78,
+ "title": "Should the City Give Drivers Free Places to Take a Break?",
+ "kind": "Opinion essays",
+ "names": [
+  "Lan",
+  "Minh",
+  "Huy",
+  "Mai"
+ ],
+ "keys": [
+  "A safe place to rest",
+  "Free breaks for drivers",
+  "Many needs on streets",
+  "Space after market hours",
+  "Twenty minutes per driver",
+  "Water and a bathroom",
+  "Pay for cleaning",
+  "Two stops to try"
+ ],
+ "journal": [
+  "Why does Lan want a free place to stop? Use one detail from her day.",
+  "Write about a time you needed to stop during a work trip in your city. Where did you go?",
+  "How would Huy give more drivers a turn at the market lot?",
+  "Where do you get water or use a bathroom when you drive for work? What would make it easier?"
+ ],
+ "opinion": [
+  "Do you think a free place to rest would help tired drivers? Why?",
+  "Do you think work drivers should get their own spaces on busy streets? Why?",
+  "Do you think twenty minutes is long enough for a break? Why?",
+  "Do you think the city should pay to keep a bathroom open late for drivers? Why?"
+ ],
+ "summary_prompt": "Sum up what each writer thinks about free rest stops for drivers and explain how the last writer would try the idea.",
+ "model_summary": "Should the city give people who drive for work a free place to take a break? Lan says yes. One hot day, she was so tired that she missed a turn she knew well. She wants a safe place with shade where she can sit without buying anything. Minh worries about taking space away from other people. On his street, a woman needed the last open space to help her father get home, but a driver was already resting there. Huy looks for places that have room at certain times. He would open part of a market lot after lunch and give each driver twenty minutes. Mai says drivers also need water and a bathroom. She wants the city to pay someone to keep the place clean and open. The last writer would try two stops for a month. The city could see who comes, how long people wait, and how much the stops cost. It could also ask drivers and neighbors what worked. Then it could decide where to open more stops or whether to move one.",
+ "chapters": [
+  {
+   "id": "s5-u78-c1",
+   "n": 1,
+   "title": "Ten Minutes to Rest",
+   "pages": [
+    {
+     "text": "One hot afternoon, I missed a turn I had made a hundred times. I was taking a box to a woman who lived over a small shop. I knew her street so well that I usually began to slow down before I saw the corner. That day, I saw the corner and drove right past it.\nFrom the seat next to me, my phone said, \"Turn right.\"\n\"I know,\" I said. Then I looked in the mirror and saw the street behind me.\nI went around the block. Before I came back to the corner, I passed a small park. There were two men sitting under a tree. One had his eyes closed. The other was eating an orange. I could almost feel how good it would be to sit there with them.\nThere was no place to leave my car by the park. I kept going and took the box to the woman. As I came down the steps from her door, I stopped halfway. I held the rail and said to myself, \"I need to sit still for ten minutes.\""
+    },
+    {
+     "text": "I drive for work. On some days, I take food to people. On other days, I carry boxes from one side of the city to the other. I like seeing the same streets at different hours. In the morning, a man washes the front steps of his shop. When I pass again at noon, someone is sitting on those steps eating lunch.\nThat afternoon, I had been driving since breakfast. I had eaten half a piece of bread while I waited for a woman to open her door. The other half was still in a bag on the floor of my car. I had been telling myself I would stop after the next delivery. Every time I finished one, there was another address on my phone.\nAfter I missed the turn, my phone showed me a new route. It could tell me how to get back to the shop. It had no way of knowing why I had gone past the shop in the first place. I knew. I had spent the whole day thinking about where I needed to go next."
+    },
+    {
+     "text": "I walked back to my car and called my friend Mai. She drives for work, too. I told her about the turn and asked where she went when she needed a break.\n\"Where are you?\" she asked.\nI told her.\n\"There's a place that sells cold drinks two blocks from you,\" she said. \"They have chairs inside.\"\n\"I've got water right here,\" I said.\n\"I know. You asked where I sit. That's where I sit.\"\nShe was right. I had asked her for a place to sit, and she had found me one. I thanked her and walked over. There was only one other person inside, a man at a table near the door. I bought a cold drink and sat down. A fan blew air across my face. I had been holding my shoulders up near my ears. I let them drop.\nThe drink was good. I was glad the shop was there. I could have stayed longer, but I looked at the time after ten minutes and found that I was ready to go back to work.\nLater that day, I looked at the money I had made and the money I had spent. I do that most nights at my kitchen table. I wrote down what I had paid for gas. Then I wrote down what I had paid for the drink."
+    },
+    {
+     "text": "Why should a driver have to buy a drink just to sit down? I could pay for one that day. If I bought one every time I needed a chair, I would start to think twice about taking a break. I know because I already do that with lunch. Sometimes I look at the price on a wall and tell myself I can wait until I get home.\nThe woman at the drink shop had to pay for the room and the lights. I was happy to pay her for the drink she made me. I also think a driver should have somewhere to go with a bottle of water from home. The city could give people who drive for work a free place to take a break. Even one place on a road we use every day would help.\nWhen I told my friend Minh what I wanted, he looked at me over his bowl of rice.\n\"Lan, you have a seat in your car,\" he said. \"I know it's there. I've seen you sit in it.\"\nI laughed. \"I spend all day in that seat. Would you take your lunch break at your desk every day if you had a choice?\""
+    },
+    {
+     "text": "He put down his spoon. \"I'd go outside if I could.\"\n\"So would I,\" I said.\nSome drivers do rest in their cars. On a cool day, I do it myself. I turn off the engine, open the window, and finish my bread. On a hot day, I want to get out and stand up. My legs feel better when I walk a little. And when I sit down again, I want to look at something other than the back of the car in front of me.\nMinh took another bite of rice. \"I'd want a tree,\" he said.\n\"Me too,\" I said. \"I know a good one, if we can find a place to leave the car.\"\nThe place to leave the car matters as much as the tree. Near my home, a woman sells fruit from a shop on the corner. People stop at the curb to buy enough fruit for the week. I see them carry heavy bags out to their cars. If I left my car there for a break, someone might have to carry those bags a long way. I would feel the same way if I came home with two heavy bags and found that the space by my door was full."
+    },
+    {
+     "text": "There is a wide road near the other end of my route. I pass a low building with a few trees beside it. When I go by after lunch, I see open spaces near the trees. I would ask the people in the building when they need those spaces. Maybe they fill up at a time when I never drive past. If the spaces are usually open for part of the day, I think the city should see if drivers could use a few of them then.\nHow long would people stay? I thought about that one day while I waited for a man to come down for his food. He had told me he would be there in a minute. When he came out, the food had been on the seat beside me long enough for the bag to leave a wet mark. A minute can mean different things to different people.\nIf I were using a rest stop and saw another driver waiting, I'd want that person to have a turn. A sign could tell me how long I could stay. I would read it when I got out of the car. Then I could put my phone in my bag and have a little time to myself before I looked at it again."
+    },
+    {
+     "text": "I'd like a seat wide enough for two. The other driver might want to talk about work, or we might both have had enough talk for one afternoon. I think I would like to sit next to someone who knew why I was there, even if all we said to each other was hello.\nA few days after I missed that turn, I went back to the same street with another box. The woman opened her door before I could knock.\n\"You found me again,\" she said.\n\"I nearly didn't last time,\" I told her.\nShe looked past me at the street. \"People miss the corner all the time.\"\n\"I've been coming here for two years.\"\n\"Well,\" she said, taking the box, \"then I guess it was your turn.\"\nThat made me laugh. I was already feeling better that day. I had stopped for lunch and eaten the whole thing while I sat down. When I left her street, I saw a boy on a bike waiting to cross. I had time to see him look one way, then the other. I waited until he reached the far side before I went on."
+    },
+    {
+     "text": "I want the city to think about that part of a break, too. When I get back in the car after a rest, I'm better able to watch the road. Everyone who uses the street has a reason to want drivers to get that chance.\nI still buy a cold drink now and then. Some days I have enough time to sit in the shop and watch people go by. Other days I have ten minutes and my own water. On those days, all I want is a place close enough that I can spend those minutes resting.\nThe next time you see a car pull up and someone get out with a bag of food or a box, think about where that person will go after they leave. They might be on their way to another door. They might be wondering if they have time to sit down before they go there. If you drive for work, you may already know which part of town you would pick for a rest stop. I keep looking at those trees by the low building.\nPicture a small place with shade. A tired driver can pull in safely, turn off the car, and walk a few steps to a bench. There is room to set down a bottle of water. The driver sits, takes a drink, and lets ten minutes go by."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "delivery",
+     "def": "Taking food, a box, or something else to the person waiting for it."
+    },
+    {
+     "word": "route",
+     "def": "The roads you take to get from one place to another."
+    },
+    {
+     "word": "fan",
+     "def": "A thing that moves air to help you feel cool."
+    },
+    {
+     "word": "engine",
+     "def": "The part of a car that makes it go."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between a street and the place people walk."
+    },
+    {
+     "word": "rail",
+     "def": "A long bar you can hold as you go up or down steps."
+    },
+    {
+     "word": "shade",
+     "def": "A place where a tree or something else keeps the sun off you."
+    },
+    {
+     "word": "bench",
+     "def": "A long seat where two or more people can sit."
+    }
+   ],
+   "read_aloud": "Picture a small place with shade. A tired driver can pull in safely, turn off the car, and walk a few steps to a bench. There is room to set down a bottle of water. The driver sits, takes a drink, and lets ten minutes go by.",
+   "questions": [
+    {
+     "q": "What did Lan do on the hot afternoon?",
+     "choices": [
+      "She missed a turn she knew.",
+      "She left a box at home.",
+      "She lost her phone.",
+      "She forgot to buy gas."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Mai tell Lan she could sit?",
+     "choices": [
+      "At the park",
+      "At Minh's desk",
+      "In a drink shop",
+      "On the woman's steps"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Lan want a free place to rest?",
+     "choices": [
+      "She wants to eat with Minh.",
+      "She wants to sit without buying a drink.",
+      "She wants to sell food.",
+      "She wants to stay all afternoon."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Minh say he would want at a place to rest?",
+     "choices": [
+      "A fan",
+      "A bowl of rice",
+      "A shop",
+      "A tree"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What would Lan ask the people in the low building?",
+     "choices": [
+      "When they need the open spaces",
+      "How much the fruit costs",
+      "What they eat for lunch",
+      "Where the boy lives"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "A missed turn",
+    "Ten minutes of rest",
+    "A chair costs money",
+    "A free city stop",
+    "Room for other people",
+    "A seat in shade"
+   ],
+   "dictation": [
+    "One hot afternoon, I missed a turn I had made a hundred times.",
+    "The place to leave the car matters as much as the tree.",
+    "There is room to set down a bottle of water."
+   ]
+  },
+  {
+   "id": "s5-u78-c2",
+   "n": 2,
+   "title": "One Space, Many Needs",
+   "pages": [
+    {
+     "text": "My name is Minh. From my front window, I can see six places to park on our side of the street. At seven in the morning, I can usually see the white lines around all six. By five in the afternoon, I can hardly see a single line. If a car pulls away, another one often takes its place before the first car reaches the corner.\nI thought about those six spaces when Lan asked why a driver should have to buy a drink just to sit down. I know how it feels to pay for something you don't want because you need a place to sit. I also know what it's like to come home and see two cars waiting for the same space. Both things can happen on one street in the same hour.\nOne afternoon, I was coming home with a bag of rice. I set it down by the front door of my building to look for my key. Just then, a small white car pulled into the last open space. The man inside put his head back and closed his eyes."
+    },
+    {
+     "text": "Before I found my key, another car stopped beside the white one. A woman rolled down her window. Her father was in the front seat with a cane across his knees. I'd seen them come home together before. Some days he walked up to the door on his own. Some days she held his arm all the way.\nThe woman leaned a little closer to her open window. \"Can you give us two minutes?\" she asked.\nThe man opened his eyes. \"I just got here.\"\n\"I know,\" she said. \"My dad lives here. I need to get him inside.\"\nThe man took both hands off the wheel. \"I've been driving since six. I told myself I'd stop at the next place I found. This is it.\"\nShe looked down the street. I looked with her, even though I'd just walked past every space. I hoped someone might come out of a door with keys in their hand. A man did come out of the little store, but he had bread under his arm and walked straight past all the cars. Then a car behind the woman sounded its horn."
+    },
+    {
+     "text": "The woman went around the block. The driver stayed where he was. I picked up my rice, took it inside, and came back out. I knew how long it could take to go around that block at this time of day. The light at the corner could turn red twice before you got through.\nWhen the woman came back, she stopped as close to the side of the street as she could. One car squeezed past her. The next one had to wait. She got out and went around to open her father's door.\n\"I've got it,\" he told her. Then he put one foot on the ground and wobbled. She held his arm while he got his other foot out.\nI went down the steps to hold the front door. By the time they reached me, there were three cars waiting. The woman looked back at them. Her father looked down at the first step.\n\"Take your time, Dad,\" she said. I could hear how hard she was trying to say it slowly. She took the steps with him, one at a time."
+    },
+    {
+     "text": "The man in the white car was still there when the woman came back out. She got into her car and drove off to look for a space. By the time she came back on foot, the white car was gone. I saw her stop at the bottom of the steps to catch her breath.\n\"How far did you have to go?\" I asked.\n\"Past the school,\" she said. \"Dad would have tried to walk it if I'd let him. He gets dizzy just getting out of the car some days.\"\nA few days later, I saw the man from the white car again. He was coming out of the store with a bottle of water. I asked him if he drove around here every day.\n\"Most days,\" he said. \"That afternoon I had four more boxes to drop off. I left them in the back and set my phone for ten minutes. When it went off, I could think again. I even remembered which door I was going to next.\"\nI could see why he had stayed. I could also see why the woman had asked him to move."
+    },
+    {
+     "text": "What would happen if the city put up a sign by my building and held one of those six spaces for people who drive for work? Suppose the driver in the white car came back the next day and saw the sign. He could pull in, close his eyes, and know that he was allowed to stay. I can see how good that would feel after a long morning on the road.\nThen suppose the same woman came by with her father while the space was empty. She could see the white lines and see that her father had only a few steps to go. If the space was reserved for people on a break from driving for work, she would have to go on looking. She might have to drive around the block while a space right by her father's door sat empty.\nI think the city should keep our busy street spaces open to everyone. A person coming home needs a place to stop, too. On our street, a few steps can make a big difference."
+    },
+    {
+     "text": "Of course, when a space is open to everyone, someone can still get there a moment before you do. That's exactly what happened outside my building. The tired driver got there first, and it was fair for him to use the space. The woman had a good reason to ask him for help. He had a good reason to stay. I keep thinking about how little time each of them wanted and how hard it was to find even that much time for both.\nThere's a man upstairs who sometimes brings his mother a hot meal after work. He calls her from the car when he gets here. Once I heard him say, \"Put a plate out, Mom. I'll be up as soon as I find a place.\"\nI've also watched a worker carry a long box from the far end of the block. He had to set it down twice to rest his hands. Those trips look small from my window. I'm usually sitting down when I see them. Down on the street, a long box feels heavier with every step."
+    },
+    {
+     "text": "A friend who lives on the next street asked me, \"What if only one space had a sign? You'd still have five.\"\nI said, \"Come by at five and tell me which one you'd pick.\"\nShe did come by, a few days later. We stood by the door and watched a car pull out of the space nearest the steps. A woman with two bags took it. A little later, she drove away, and a man stopped there to carry a chair into the building next door. He came back for a second chair, shut the back of his car, and left. Soon another car was there.\nMy friend said, \"That space gets a lot of use.\"\nWe had watched three people use it in less than half an hour. I thought about giving some drivers a permit to use it for breaks. A permit could tell a driver where to go, which would save time on a busy day. Here, it would also mean turning away some of the people my friend and I had just seen."
+    },
+    {
+     "text": "I still want the driver in the white car to get his ten minutes. I wonder how much rest he got with a car beside him and a horn going off. When I sit in a car on our street, I look up every time someone slows down beside me. I think they might be waiting for me to leave. I'd find it hard to close my eyes there, even if a sign said I could stay.\nI would look for a place off the busy street where several cars could stop. It would have to be close to the roads drivers already use. If you have ten minutes and spend five of them getting there, you'll spend the other five getting back. I'd ask drivers where they are when they start to feel tired. Some might name the same few streets. Then the city could look nearby for a place with room.\nI'd also ask what makes it easy to rest there. To me, it sounds good to turn off the engine and hear very little for a while."
+    },
+    {
+     "text": "The other evening I took my trash down just as a car pulled away from the space by the steps. The woman and her father were coming home again. This time she got the space. He opened his own door and sat for a moment with both feet on the ground. She stood by him with her hands in her pockets. There was room for cars to go by, and he could get up when he felt ready.\n\"Good spot today,\" he said when he saw me.\n\"Right by the door,\" I said.\nI took the trash around the side of the building. By the time I came back, the woman was on her way out to move the car. She knew someone else would be looking for that space soon.\nI'd keep that space open to whoever comes along, including a driver who needs to sit for ten minutes. And if the city wants to give that driver a place he can count on, I'd find a spot where he can close his eyes and leave them closed until his phone goes off."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cane",
+     "def": "A stick you hold to help you walk."
+    },
+    {
+     "word": "squeezed",
+     "def": "Moved through a space that was almost too small."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved from side to side and almost fell."
+    },
+    {
+     "word": "dizzy",
+     "def": "Feeling as if you or the room is going around."
+    },
+    {
+     "word": "reserved",
+     "def": "Kept for a person or group to use."
+    },
+    {
+     "word": "permit",
+     "def": "A paper or card that shows you are allowed to do something."
+    }
+   ],
+   "read_aloud": "There's a man upstairs who sometimes brings his mother a hot meal after work. He calls her from the car when he gets here. Once I heard him say, \"Put a plate out, Mom. I'll be up as soon as I find a place.\"",
+   "questions": [
+    {
+     "q": "Who takes the last open space?",
+     "choices": [
+      "A store worker",
+      "A tired driver",
+      "The woman",
+      "Minh"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the woman ask for two minutes?",
+     "choices": [
+      "She wants to buy bread.",
+      "She needs to call home.",
+      "She wants to rest.",
+      "She wants to help her father inside."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Minh hold open for the woman and her father?",
+     "choices": [
+      "The front door",
+      "The car door",
+      "The store door",
+      "A window"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Minh want the city to do with busy street spaces?",
+     "choices": [
+      "Save them for drivers on breaks",
+      "Close them at five",
+      "Keep them open to everyone",
+      "Give them to people who live there"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where would Minh look for a place for drivers to rest?",
+     "choices": [
+      "Off the busy street, near roads drivers use",
+      "Far from the roads drivers use",
+      "On the corner by his building",
+      "In the space by his front door"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Last open space",
+    "A father coming home",
+    "Ten minutes to rest",
+    "Cars wait behind them",
+    "Street spaces for everyone",
+    "A quiet place nearby"
+   ],
+   "dictation": [
+    "I picked up my rice, took it inside, and came back out.",
+    "The man in the white car was still there when the woman came back out.",
+    "It would have to be close to the roads drivers already use."
+   ]
+  },
+  {
+   "id": "s5-u78-c3",
+   "n": 3,
+   "title": "Free for Twenty Minutes",
+   "pages": [
+    {
+     "text": "My name is Huy. I drive for work, and I often stop at the market to buy lunch. One day, I ate in my car because I wanted a few minutes to myself. I put my lunch on the seat beside me and looked out across the parking lot. There was an empty space in front of me, another behind me, and a whole row of them by the back wall.\nI knew what the same lot looked like at dawn. I had been there that early the week before. I had gone to pick up two boxes for a shop owner, and I had to drive around the lot twice before I found a place to leave my car. Now it was just after lunch, and a man pushing a cart across the lot could walk in a straight line almost all the way to the far side.\nI thought about all the times I'd wanted to stop but couldn't find a free place. There was room here. The question was when we could use it.\nI came back early the next morning to see how people used the lot. A woman opened the back of her car and took out six bags of green leaves. A man carried a box of eggs with both hands. Someone called, \"Can you hold the door?\" and the woman with the leaves put one bag down to help."
+    },
+    {
+     "text": "I stood by my car until someone pulled out. Before I could even open my door, another driver had taken the space. It made sense. He had come to work and had things to carry inside. I could wait a few more minutes.\nThe market needs those spaces in the morning. I would leave them open for market workers and shoppers during the morning rush. On most days, the market has room to spare after lunch. That's when I think the city should make a few spaces free for short breaks. A driver could sit for a while, drink some water, and go back to work.\nThat afternoon, I told another driver about the idea. We were standing outside the market, eating oranges we had bought inside. I pointed to the back wall and said, \"What if we could take a break over there for free?\"\nHe looked at the empty spaces. \"I'd leave my car there all afternoon,\" he said. \"I have work in two shops near here. Then I could just walk from one to the other.\"\n\"You'd be gone for hours,\" I said."
+    },
+    {
+     "text": "\"Well, if it's free, why would I move?\"\nI had to think about that. If someone gave me a free place near two shops where I had work, I might leave my car there too. It would save me time. But I had been thinking about the person who would come after me. If I left my car there for three hours, that person might drive in, see my empty seat, and have to drive right back out. I finished my orange and said, \"How about twenty minutes?\"\nMy friend turned to look at me. \"What can you do in twenty minutes?\"\n\"Eat an orange,\" I said.\nHe laughed. \"You just did that standing up.\"\nHe was right, but I had been on my feet for part of the day and in the car for the rest of it. When I took a break, I wanted to sit somewhere without watching the road. I wanted time to eat slowly enough to taste my food. Sometimes I just wanted to close my eyes and hear someone else's car drive away.\nTwenty minutes is enough time for me to eat, drink some water, and sit quietly before I drive again. Then I can pull out and let someone else have the space. In one hour, three drivers could use the same spot, and each one could have a real break."
+    },
+    {
+     "text": "My friend thought about it. \"I'd still have to find a place for my car while I work.\"\n\"So would I,\" I said. \"I'd come here when I wanted to sit down.\"\nI would start with just a few marked spaces by the back wall. Then someone who came to buy dinner could still use the rest of the lot. I would put a sign where a driver could read it from the car. It could say, \"Free rest stop. Twenty minutes.\" Below that, I would put the hours in big numbers. If I had to get out of my car to read the sign, I might already be in somebody's way.\nThe twenty-minute limit should be the same for every driver who uses those spaces. If I pull in at two ten, I should be ready to go at two thirty. I could set the time on my phone when I stop. When it rings, I'd put away my lunch and pull out.\nI'd like to be able to take the whole break without buying anything. Some days I bring rice and an egg from home. On those days, all I need from the city is a place to stop."
+    },
+    {
+     "text": "The hours on the sign matter as much as the twenty minutes. I would open the free stops after the morning rush and close them before the lot fills again. At this market, I would start just after lunch. Later in the day, people come for fish or vegetables on their way home. I once stopped for a bag of rice then and had to wait for a space near the door. By the time I walked in, the woman who sold the rice was already putting things away.\nI asked her when people usually came for dinner food. She gave me a time, then added, \"On Fridays they come early. I have to get everything out before they get here.\"\nI'd ask more workers what they see before choosing the hours. They spend more time in the lot than I do. They can tell the city when a few empty spaces will probably stay empty and when those same spaces will be full in ten minutes.\nSuppose the free stops close at four. If I get there at three fifty-five, I can see from the sign that I have only five minutes. I might use those minutes to finish my water. If I want time to eat my lunch, I'd have to find another place. At four, a shopper should be able to pull into the space I just left."
+    },
+    {
+     "text": "I know how easy it is to want another five minutes. One afternoon, I called home from my car and said, \"I have a minute. How was your day?\" My sister had a story about a bowl of soup and a cat. By the time she got to the part about the cat, ten minutes had gone by.\nI'd set my phone to ring a little early if I needed time to finish a call or put my things away. Then the person waiting for a turn could see me getting ready to leave. It feels different to wait when you know a space is about to open.\nWhen I stood by the back wall again, I watched the man with the cart come out of the market. This time he had a stack of empty boxes. He went past the first row of cars and took the wide path along the wall. I could see why he used it. He could push the cart all the way across without making a sharp turn.\n\"Do you come this way every day?\" I asked him."
+    },
+    {
+     "text": "\"Every day I have boxes,\" he said. \"So, yes.\"\nI moved a few steps to let him through. From where I stood then, I could see three empty spaces a little farther down, away from his path. They were just as good for a break. I would ask the market workers to help choose the spaces. A place can look empty from inside a car, and a person on foot can show you how people use it. We could leave the path open and still find room for drivers to rest.\nI also think the city should pick spaces that are easy to drive into and out of. Once I tried to take a break on a busy street. Cars kept coming up behind me as I tried to get into the space. When I finally stopped, I could hear a bus right beside my window. I drank my water, but my hands still felt tight from holding the wheel.\nIn the market lot that afternoon, I could turn in slowly. I could see people walking ahead of me. I had time to wait while a woman and her little boy crossed in front of my car with a bag of bread. The boy dropped a piece of bread, picked it up, and opened the bag to put it back. His mother held out her hand, and he gave it to her instead."
+    },
+    {
+     "text": "That was the kind of place where I could sit for a few minutes and feel ready for the next part of my day.\nMy friend asked me later if I'd thought any more about the market. I told him about the man with the boxes and the woman who sold rice. We looked across the lot again. By then it was late in the day. Three cars pulled in while we stood there, and a woman got out of one of them with a shopping bag folded under her arm.\n\"I guess I'd have to come earlier,\" he said.\n\"After lunch would be good,\" I said. \"Bring an orange.\"\nI'd like the city to give drivers a few free spaces when the market has room. The workers can tell us when those hours are, and a clear sign can tell us when to go. If I drive in and someone is already resting, I can wait a few minutes for a turn. Then I can sit and finish my orange without looking for a store where I have to buy something. When my twenty minutes are up, I can leave the space free for the next driver."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "dawn",
+     "def": "The time when it first gets light in the morning."
+    },
+    {
+     "word": "rush",
+     "def": "A busy time when many people come or go at once."
+    },
+    {
+     "word": "spare",
+     "def": "Extra and free to use."
+    },
+    {
+     "word": "limit",
+     "def": "The most you can have or use."
+    },
+    {
+     "word": "marked",
+     "def": "Shown with a line or a sign."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things set one on top of another."
+    }
+   ],
+   "read_aloud": "Twenty minutes is enough time for me to eat, drink some water, and sit quietly before I drive again. Then I can pull out and let someone else have the space. In one hour, three drivers could use the same spot, and each one could have a real break.",
+   "questions": [
+    {
+     "q": "What does Huy see in the market lot just after lunch?",
+     "choices": [
+      "A full lot",
+      "Many empty spaces",
+      "Six bags of leaves",
+      "A bus by the wall"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Huy's friend say he would leave his car there all afternoon?",
+     "choices": [
+      "He wants to sleep.",
+      "He sells rice there.",
+      "He wants to wash his car.",
+      "He works in two shops nearby."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Huy suggest a twenty-minute limit?",
+     "choices": [
+      "So other drivers get a turn",
+      "So shoppers can buy more",
+      "So workers can go home",
+      "So the market can open early"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Huy learn from the woman who sells rice?",
+     "choices": [
+      "She drives for work.",
+      "She moves boxes at dawn.",
+      "Dinner shoppers come early on Fridays.",
+      "The back wall needs a sign."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why would Huy leave the wide path by the wall open?",
+     "choices": [
+      "Children eat lunch there.",
+      "A worker takes his cart that way.",
+      "Buses turn around there.",
+      "A shop sells bread there."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Full lot at dawn",
+    "Empty spaces after lunch",
+    "Friend would stay all afternoon",
+    "Twenty minutes per driver",
+    "Close before dinner shoppers",
+    "Keep the path open"
+   ],
+   "dictation": [
+    "The market needs those spaces in the morning.",
+    "Below that, I would put the hours in big numbers.",
+    "I could see people walking ahead of me."
+   ]
+  },
+  {
+   "id": "s5-u78-c4",
+   "n": 4,
+   "title": "I Need a Bathroom, Too",
+   "pages": [
+    {
+     "text": "My name is Mai, and I drive for work. One afternoon, I pulled into a space under a tree and turned off the engine. I had twelve minutes before I had to leave for my next stop. I took the top off my water bottle. Then I put it right back on. I needed a bathroom, and I had no idea where to find one.\nAcross the street, a man was sweeping the floor of a small shop. I could see a light on at the back. I went in and waited until he looked up.\n“Are you looking for something?” he asked.\n“A bathroom,” I said. “I've been driving all afternoon. Is there one I can use?”\nHe looked down at the floor he had just cleaned. For a second, I thought he was going to say no. Then he took a key from his pocket. He walked me to the back of the shop and showed me which door to open.\n“Thank you,” I said. “I was starting to think I'd have to drive home.”\n“You're welcome, but please leave it clean,” he said."
+    },
+    {
+     "text": "Inside, there was a bar of soap by the sink and a clean towel on a rail. I washed my hands. Some water ran over the side of the sink, so I took a bit of paper and wiped it up. On my way out, I tried to give the man his key. He was helping a woman count the money in her hand. I waited by the door until he was free.\n“Did you find everything?” he asked.\n“Yes, thanks.” I held out the key. “Do many people come in and ask?”\n“Two today,” he said, taking it. “Three if I count you.”\nBack in the car, I drank half the bottle. I still had three minutes before I had to go. I leaned back and let my hands rest in my lap. My car was in the same place it had been when I first sat down. The tree was still there. But now I could close my eyes and enjoy the shade.\nWhen people talk about places for drivers to rest, they often start by counting parking spaces. I understand that. On some streets, it takes so long to find a space that the whole break is gone by the time you turn off the engine. But when I look at a place where I might stop, I also look for a door I can open."
+    },
+    {
+     "text": "A friend who drives for work once showed me a lot where he liked to stop. It had plenty of room and a tree at one end.\n“It's quiet here after lunch,” he said. “Some days I even eat in the car.”\n“Where do you go to the bathroom?” I asked.\nHe pointed down the road. “There's a place about ten minutes that way. If I need to go, I stop there first.”\nHe could make that work when he had time between jobs. I thought about the days when ten minutes was all I had. If the city has money to open a few places, I'd put it into places that already have water and a bathroom.\nA bathroom can be there and still be hard to use. The door may be locked. The soap may be gone. One evening I found a bathroom with a broken latch. I had to hold the door shut with my foot. When someone tried to open it, I called out so loudly that a man in the hall asked if I was all right."
+    },
+    {
+     "text": "So I'd ask three questions before the city puts up a sign. Who will clean the rooms? Who will pay for the water? Who will keep the doors open late?\nI think the city should answer those questions with the people who work there. They know how often they have to refill the soap. They know which door is hard to lock and how long it takes to mop the floor. If more people start coming in every day, there will be more work. I'd like the city to pay for the water and supplies and give workers paid time to do that extra work. Then drivers can use the bathroom for free, and the people who look after it get paid.\nThink about the end of a long day. A worker has swept the floor and is ready to go home. Then three drivers come in, one after the other. By the time the last one leaves, the floor is wet again. Who pays that worker for the time it takes to clean up?\nI can do my part. I can wipe up water if I spill it. I can put paper in the bin. I can let someone know if the door won't close. If I come in with wet shoes, though, there will still be wet marks on the floor. A room that gets used all day needs someone to look after it every day."
+    },
+    {
+     "text": "That's why I'd ask a worker about the job before asking how many drivers the place can take. I'd want to know how much time the worker already spends on the room during a shift. If the city plans to send more people there, I'd ask how much more time the worker needs. The city can put that time in the plan from the start.\nI'd also ask drivers when they need a place to stop. A driver who starts early may want a break just after lunch. On days when I start late, I still have work to do after dark. I once walked up to a door with a bathroom sign on it and found it locked. A woman coming out of the next door saw me pull on the handle.\n“That one closes at six,” she said.\n“Is there another one near here?” I asked.\nShe thought for a moment. “I live around the corner, and I can't think of one.”\nIf a place already stays open in the evening, I'd look there first. I'd ask whoever runs it what it would take to let drivers use the bathroom during those hours. And I'd put those hours on the sign by the parking spaces. I want to be able to read the sign from my car. If the door closes at six and I get there at five to six, I can go straight in before I sit down to eat."
+    },
+    {
+     "text": "I told a friend I would be happy with fewer free stops if each one had a bathroom. He didn't agree at first.\n“What if I'm just tired?” he said. “I'd take a space under a tree. I don't need a bathroom every time I stop.”\n“Neither do I,” I said. “But I don't always know what I'll need when I start the day.”\nOne morning I set out with a full bottle of water and a cup of coffee. It was cool when I left home. By noon the car was hot, and I'd finished both drinks. I had time for one stop before my next job. I wanted to wash my face, use the bathroom, and sit for a few minutes. If I'd had to park twice, I would have spent most of my break driving from one place to the other.\nMy friend still likes his tree. So do I. If the city finds a place with a tree and an open bathroom a short walk away, I'd be glad to spend my break there."
+    },
+    {
+     "text": "Of course, a place with a bathroom needs room for cars, too. I wouldn't take the last two spaces on a busy street and tell tired drivers to wait for one of them. I'd look at places where people already come and go during the day. If the lot has open spaces and the bathroom is close by, the city could ask about using a few of those spaces during the quiet hours.\nI'd walk from the car to the bathroom before choosing a place. How far is it? Is there a light by the door at night? Can I tell which door to use? I once spent part of a break walking around a building because I'd parked on the wrong side. When you're getting out of the car for ten minutes, even a little thing like that can matter.\nI'd also want a number on the sign that I could call if the door was locked during open hours. That way, the next driver might find the door open because someone knew to go and check it.\nI still stop at that little shop sometimes. One day I went in for a bottle of water. The owner looked up from a box he was opening."
+    },
+    {
+     "text": "“Bathroom?” he asked.\n“Just water today,” I said.\nHe laughed. “Well, you know where it is.”\nI was glad he remembered me. I also remembered how long I'd stood with his key in my hand while he helped someone else. He had a shop to run. On another day, with people waiting to pay and boxes to open, he might have had to send me somewhere else.\nIf the city has enough money for several parking spaces on their own or a few places with water and working bathrooms, I'd choose the few places. I'd pay for the time it takes to clean the rooms and keep them open at the hours on the sign. Then, on a hot afternoon, I could pull in with ten minutes to myself. I'd walk through an open door, wash my hands, and come back to the car. I'd take a long drink of water and sit for a while before I turned the key."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "latch",
+     "def": "A small part that holds a door shut."
+    },
+    {
+     "word": "refill",
+     "def": "To fill something again after some or all of it is used."
+    },
+    {
+     "word": "mop",
+     "def": "To wash a floor with a wet cloth on a long stick."
+    },
+    {
+     "word": "supplies",
+     "def": "Things you need to do a job, such as soap and paper."
+    },
+    {
+     "word": "shift",
+     "def": "The hours a person is set to work that day."
+    },
+    {
+     "word": "bin",
+     "def": "A box or other place to put things you want to throw away."
+    }
+   ],
+   "read_aloud": "Think about the end of a long day. A worker has swept the floor and is ready to go home. Then three drivers come in, one after the other. By the time the last one leaves, the floor is wet again. Who pays that worker for the time it takes to clean up?",
+   "questions": [
+    {
+     "q": "Why did Mai put the top back on her water bottle at first?",
+     "choices": [
+      "The water was too warm.",
+      "She needed to find a bathroom.",
+      "She had finished the water.",
+      "She had to go home."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the shop owner ask Mai to do?",
+     "choices": [
+      "Buy some water.",
+      "Wait until six.",
+      "Sweep the shop floor.",
+      "Leave the bathroom clean."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Which places would Mai spend city money on first?",
+     "choices": [
+      "Places with water and a bathroom.",
+      "Places with the tallest trees.",
+      "Places on the busiest streets.",
+      "Places far from shops."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mai want workers to get for the extra cleaning?",
+     "choices": [
+      "A free ride home.",
+      "A place to park.",
+      "Paid time to do it.",
+      "A longer lunch break."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Mai want the bathroom hours on the sign?",
+     "choices": [
+      "So workers know when to eat.",
+      "So drivers can tell when the door is open.",
+      "So drivers can count the spaces.",
+      "So shops can sell more water."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Twelve minutes to rest",
+    "Shop owner lends key",
+    "Water and a bathroom",
+    "Pay for extra cleaning",
+    "Post the bathroom hours",
+    "Open fewer free stops"
+   ],
+   "dictation": [
+    "I still had three minutes before I had to go.",
+    "They know how often they have to refill the soap.",
+    "I'd walk from the car to the bathroom before choosing a place."
+   ]
+  },
+  {
+   "id": "s5-u78-c5",
+   "n": 5,
+   "title": "Try Two Places First",
+   "pages": [
+    {
+     "text": "One evening, I was riding home with Lan when she pulled into a gas station. She turned off the engine and put both hands in her lap. I took off my seat belt.\n“Do you want me to get you something?” I asked.\n“No,” she said. “I want to do nothing for a little while.”\nSo we sat there. A man came out with a bag of ice. A woman got back in her car and drove off. After a few minutes, Lan sat up and said, “Okay. I can go home now.”\nI thought about what she had said. She had asked for so little. All she wanted was a safe place to stop for a few minutes. She was ready to drive again after a short rest.\nI want the city to give drivers like Lan a free place to take a break. But I would start with two places and give them one month. I call that a trial. A month would give us time to see what happens when people fit these stops into their workdays."
+    },
+    {
+     "text": "For the first stop, I would ask the people who run the market if we could use part of their parking lot. Huy says there is plenty of room there after lunch. I went to see for myself. On my way in, I had to wait for a man to push a cart past my car. Once he was through, I could see a whole row of open spaces along the back wall.\n“What about those?” I asked a woman who was carrying empty boxes out to the lot.\n“You can have your pick right now,” she said. “Come back early tomorrow and see what you get.”\nThat's why I would open the stop after lunch and close it before the lot gets busy again. I'd start with just three spaces and put up a sign with the hours and a twenty-minute limit. Before we choose the spaces, I'd walk through the lot with someone who works there. The woman with the boxes might know a good spot where drivers could sit in the shade without getting in anyone's way."
+    },
+    {
+     "text": "The second stop should be somewhere with a bathroom that stays open after dark. Mai made me think about that. She once finished a late delivery and found that the place she usually stopped had already closed. She still had two more hours of work ahead of her.\n“Couldn't you just go home for a minute?” I asked her.\n“Home was half an hour away,” she said. “I thought about it, though.”\nI would look for a place that already has a bathroom and a few open parking spaces at night. Before we put up a sign, I'd go there after dark and walk from the spaces to the door. I'd see if there was enough light to find my way. Then I'd ask the people who work there how many more visitors they could take. If someone has to stay late to clean, that extra time belongs in the budget. I'd also ask what happens when the bathroom door gets locked early. A driver ought to know where to check before making the trip.\nMinh asked what I would do if all three spaces were full. I said a driver might wait a minute or two. He looked at me and asked, “Where?”"
+    },
+    {
+     "text": "I had been thinking about the open spaces at the market. Minh was thinking about the street outside his building. A woman once needed the last space there to help her father get home. A driver had taken it for a rest. I could see what Minh was getting at. If we put a stop on a street like his, a driver waiting for a space could get in the way of someone who lives there.\nAt both stops, I'd ask a city worker to watch for a little while at different times of day. When the spaces fill up, does the next driver park somewhere safe and wait? Does she drive away? Does she stop in the street? That last one would make me look at the spot again right away. I'd want the people who live nearby to have a number they could call if a car kept them from getting home.\nI would ask a few drivers how they found the stop and when they liked to use it. The city could make a short survey with two or three questions. I'd leave room for people to tell us something we hadn't thought to ask."
+    },
+    {
+     "text": "One afternoon, I told a driver about the market lot. He asked me where it was. When I told him, he shook his head.\n“I know the place,” he said. “I'm never over there in the afternoon.”\n“Where are you then?”\n“Most days I'm on the other side of the river. By the time I get to the market, I'm ready for dinner.”\nI had been so pleased to find open spaces that I had forgotten to ask who would be close enough to use them. So I'd talk to drivers on both sides of the river, even if they never came to either stop. Some could tell us where they already take breaks. Others might tell us where they wish they could stop when they still have a long way to go.\nI'd also keep a tally of how many drivers use each stop. A city worker could visit at a few different times each week and make a mark every time a driver pulled into one of the spaces. On the same sheet, the worker could count how many people had to wait and write down how long they waited. I'd check on a Saturday, too. A market can feel like a different place on a Saturday."
+    },
+    {
+     "text": "I'd put the hours beside the numbers when we look at them. Say we count ten drivers at the market during two hours after lunch. At the other stop, we count six drivers in half an hour after dark. On paper, ten looks better than six. But if I were the one out driving at night, I'd want to know whether all six came at once. Some of those drivers might have had to wait for most of the break they had time to take. I'd ask a few what they did while they waited. One might say, “I gave up and went back to work.”\nThe city should write down what each place costs. At the market, we might pay for a sign and for a worker to pick up trash. At the stop with a bathroom, there will be water and soap to pay for. There may be extra hours of work there, too. I'd ask the people who do the work to tell us how much time it takes.\nI can imagine someone saying, “My sister would help. She'd do it for free.” A volunteer could tell drivers where to park on the first day. That would be kind. But the bathroom still needs to be clean on a rainy night three weeks later. I'd set aside money to pay someone for that work before we open the doors."
+    },
+    {
+     "text": "I'd ask the city to share the cost of each stop at the end of the month. If one costs more, I'd want to know what we got for the money. I might be happy to pay more for the one with a bathroom if drivers use it every night and the people who work there say they can keep it open.\nAt the end of the month, I'd bring the numbers to a room where drivers, neighbors, and workers could talk. I'd also take calls from people who have to work that evening. The person who cleans the bathroom may have something to say, even if she can't come. A neighbor might have a complaint about car doors closing late at night. I'd ask when she hears them and see if we could move the spaces farther from her window.\nI'd expect to get some good news, too. A driver might say, “I used to eat my dinner with one hand on the wheel. Now I stop and eat it while it's hot.” I'd like to hear whether the stop helped him finish his night feeling better."
+    },
+    {
+     "text": "If the market spaces sit empty, I'd ask drivers why. Maybe the sign is hard to see. But if most drivers are working too far away to get there for a short break, I'd try a place closer to the roads they usually drive on. Then I'd go see how that place works on a real workday.\nAfter a month, we might find that both stops work well. We might decide to keep the night stop just as it is and move the one at the market. If drivers use both places and the people who live and work nearby say things are going well, I'd ask the city to open another stop in a part of town that could use one.\nI told Lan what I had in mind. She wanted to know if she could sit down outside the car at the market. I looked back at my notes. I had written down the hours, the spaces, and the sign. I had even written down where I'd stand to count cars. A seat had slipped my mind.\n“Even somewhere to put my feet up for a minute,” she said. “That would be nice.”\nI wrote that down, too. I'd like the city to find room for a bench near the cars. On the next hot afternoon, I hope Lan can park, sit in the shade, and take her time finishing the lunch she packed that morning."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "trial",
+     "def": "a short time when you try something to see how well it works"
+    },
+    {
+     "word": "budget",
+     "def": "a plan for how to spend the money you have"
+    },
+    {
+     "word": "survey",
+     "def": "a set of questions you ask people to learn what they think or do"
+    },
+    {
+     "word": "tally",
+     "def": "a count that you add to as things happen"
+    },
+    {
+     "word": "volunteer",
+     "def": "a person who chooses to help without being paid"
+    },
+    {
+     "word": "complaint",
+     "def": "something you say or write about a problem you want fixed"
+    }
+   ],
+   "read_aloud": "I thought about what she had said. She had asked for so little. All she wanted was a safe place to stop for a few minutes. She was ready to drive again after a short rest.\nI want the city to give drivers like Lan a free place to take a break.",
+   "questions": [
+    {
+     "q": "How long does the writer want to try the two stops?",
+     "choices": [
+      "One week",
+      "Two weeks",
+      "One month",
+      "One year"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why would the market stop open after lunch?",
+     "choices": [
+      "More spaces are open then.",
+      "The bathroom opens then.",
+      "Drivers start work then.",
+      "The market closes for the day."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the writer want at the second stop?",
+     "choices": [
+      "A place to buy dinner",
+      "A room to sleep in",
+      "A store with cheap gas",
+      "A bathroom open after dark"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the writer want to learn when the spaces fill up?",
+     "choices": [
+      "What drivers are carrying",
+      "How long drivers wait",
+      "How much gas drivers buy",
+      "What drivers eat for lunch"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What would the writer do if the market stop is too far from where drivers work?",
+     "choices": [
+      "Keep it open all night",
+      "Give drivers more time there",
+      "Try a spot near their usual roads",
+      "Add more spaces at the market"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Two stops, one month",
+    "Market spaces after lunch",
+    "Bathroom open after dark",
+    "Drivers, neighbors, and workers",
+    "Use, waits, and costs",
+    "Closer to usual roads"
+   ],
+   "dictation": [
+    "She was ready to drive again after a short rest.",
+    "The city should write down what each place costs.",
+    "If the market spaces sit empty, I'd ask drivers why."
+   ]
+  }
+ ]
+}

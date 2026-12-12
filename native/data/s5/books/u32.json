@@ -1,0 +1,649 @@
+{
+ "unit": 32,
+ "title": "The Trees We Drive Past",
+ "kind": "Nature book",
+ "names": [],
+ "keys": [
+  "Shade cools streets",
+  "Leaves release water",
+  "Leaves catch rain",
+  "Soil takes in water",
+  "Animals find food",
+  "Roots need room",
+  "Room above and below",
+  "Young trees need care"
+ ],
+ "journal": [
+  "How did the shade move across the street?",
+  "Think of a rainy day when you drove for work. Where did water collect, and how did you get past it?",
+  "Pick one animal from the chapter. What did it find in the tree?",
+  "Think of a sidewalk you pass while driving for work. What makes it easy or hard for people to walk there?"
+ ],
+ "opinion": [
+  "Do you think every busy street should have a shady place to stop? Why?",
+  "Do you think it's worth leaving more open ground beside roads so rain can soak in? Why?",
+  "Do you think a street feels better when you can hear birds in the trees? Why?",
+  "Do you think a city should change a sidewalk to save a big tree? Why?"
+ ],
+ "summary_prompt": "In your own words, tell what street trees do for a city and what they need to grow there.",
+ "model_summary": "Street trees make city life cooler. Their leaves block sunlight and let water out into the air, which can help cool the street. When it rains, some drops land on leaves and fall later. Water can soak into loose soil, while water on the road often runs into a drain. A tree is also a busy place for animals. Birds look for insects, and small animals can hide in holes or between branches. Under the street, roots spread out to find water and air. If roots have too little room, they may push up the sidewalk. A good place for a tree has space below the ground and room above it. A young tree also needs water during dry weather so it can grow big enough to give people shade.",
+ "chapters": [
+  {
+   "id": "s5-u32-c1",
+   "n": 1,
+   "title": "One Street, Two Kinds of Heat",
+   "pages": [
+    {
+     "text": "At noon, we stop at the corner and wait for the light to change. There isn't a tree on this side of the street. The sun is on the back of my neck. I put up one hand to block it, but that just makes my hand hot.\nMy friend looks across the street. A wide tree stands near the other corner. Its branches reach over the sidewalk, and there is a dark patch under them.\n“Let's wait over there next time,” she says.\nThe light changes. We cross the street and take a few more steps. The moment we step into the shade, the back of my neck feels better. I put my hand down.\n“Is the air really that much cooler here?” my friend asks.\nI hold one hand out in the sun and keep the other under the tree. The hand in the sun feels warmer. I switch hands. Now the other hand feels warmer. The two hands are close enough to touch. The air can move easily between them. So why do they feel so different?"
+    },
+    {
+     "text": "The sun sends out light. Some of that light reaches your skin and warms it. You can feel it even on a day when the air is cool. When you step under a tree, most of the sun's rays hit the leaves instead of your skin. That's why the change can feel so fast.\nMy friend looks up. “Most of them?”\nShe points to a bright spot on my arm. There is a little space between two leaves above us. A bit of sunlight comes through. When the wind moves a branch, the bright spot jumps to my shirt and then falls at my feet.\nThe tree has many layers of leaves. A ray of sunlight might get past the first leaf and hit another one below it. The more leaves there are above us, the fewer bright spots we see on the ground.\nA few steps away, the street gets the full sun. A car goes by, and for a moment its shadow runs over the road. Then the car is gone. Our tree keeps making shade in the same place while we stand there."
+    },
+    {
+     "text": "My friend takes a drink of water and sets her bottle down by her foot. Half of her shoe is in the sun. She moves it back under the tree.\n“Even the ground looks hot over there,” she says.\nThe dark road takes in energy from the sun. As it warms up, it gives off heat and warms the air just above it. Stand next to a hot road and you may feel heat coming from below as well as sunlight coming from above. The road can even stay warm for a while after the sun goes down.\nThe pavement under the tree has had less time in the sun. It can stay cooler for much of the day, so it gives off less heat. That's one reason it can feel better to walk along a street with big trees.\nI look down the block. There are a few more trees, but there are long spaces between them. A woman with a bag walks past us. Before she reaches the next tree, she lifts the bag over her head.\nWe stop for a drink. A little water runs down the side of my bottle and onto my hand. I leave it there. A minute later, my hand is dry again."
+    },
+    {
+     "text": "“Where'd the water go?” I ask.\n“Into the air,” my friend says. “My wet shirt dries the same way.”\nWater can turn into a gas called water vapor. It mixes with the air, and we can't see it. For that change to happen, the water needs heat. Some of the heat comes from my skin, so my wet hand can feel cooler as it dries.\nSomething like that happens in the tree above us. Its roots take in water from the ground. Some of that water moves up the trunk and into the leaves. It can leave the leaves through tiny holes. The tree cools as water leaves, and this can help cool the air around it, too.\nJust how much the air cools depends in part on how much water the tree has. On a very dry day, a tree may let less water out of its leaves. We can still stand in its shade.\nBefore we go, my friend puts the tip of her shoe right where the shade ends. It's next to a thin line in the sidewalk."
+    },
+    {
+     "text": "“See that line?” she says. “Let's look for it on our way back.”\nWe come back a few hours later. The line is easy to find. Now it's in the sun. So is the spot where we stood to drink our water. We look for the edge of the shade and find it much farther out. The tree's shadow lies across the road. The top of it has almost reached the other sidewalk.\nMy friend points up the street. The sun is lower now. At noon it was high above us. As the sun changes its place in the sky, the light hits the tree from a different side. The shade stretches away from the sun. Think of your own shadow. When the sun is high, it may be so short that it hardly reaches past your feet. When the sun is low, it can stretch well ahead of you.\nWe wait at the same corner where we crossed at noon. I can still feel the sun on my neck, so I step back. My friend takes two steps along the sidewalk and finds a spot just inside the top of the tree's shadow."
+    },
+    {
+     "text": "“Room for one more,” she says.\nI stand beside her. A driver stops for the light with the front of his car in the shade and the back of it in the sun. A few hours ago, there was no shade here at all.\nFrom this side of the street I can see the whole tree. At noon, it kept the sun off our skin and off part of the pavement. All day, while it had water to give, some of that water went into the air through its leaves. Now the tree is keeping the sun off a different piece of the street.\nThe light changes. We cross and pass the place where we stood at noon. I put out one hand as we go by. This time, the sun falls right across my fingers."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shade",
+     "def": "A place where something blocks the light from the sun."
+    },
+    {
+     "word": "patch",
+     "def": "A small area that looks or feels different from the area around it."
+    },
+    {
+     "word": "ray",
+     "def": "A thin line of light."
+    },
+    {
+     "word": "pavement",
+     "def": "The hard top of a road or a path."
+    },
+    {
+     "word": "water vapor",
+     "def": "Water in the air as a gas that you cannot see."
+    },
+    {
+     "word": "roots",
+     "def": "The parts of a plant that usually grow under the ground and take in water."
+    },
+    {
+     "word": "trunk",
+     "def": "The main part of a tree that goes up from the ground and holds its branches."
+    }
+   ],
+   "read_aloud": "The sun sends out light. Some of that light reaches your skin and warms it. You can feel it even on a day when the air is cool. When you step under a tree, most of the sun's rays hit the leaves instead of your skin. That's why the change can feel so fast.",
+   "questions": [
+    {
+     "q": "Why does the writer's neck feel cooler right away under the tree?",
+     "choices": [
+      "The leaves block most of the sunlight.",
+      "The tree drops water on it.",
+      "The cars stop moving.",
+      "The wind moves the writer's hair."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why can the road feel warm after the sun goes down?",
+     "choices": [
+      "Its water turns into ice.",
+      "Its shadow gets longer.",
+      "It still has heat from the sun.",
+      "The leaves drop onto it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does some of the water go after it reaches the leaves?",
+     "choices": [
+      "It goes straight down to the roots.",
+      "It goes into the air as a gas.",
+      "It stays inside the trunk.",
+      "It runs across the road."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do the friends see when they come back to the line in the sidewalk?",
+     "choices": [
+      "It's wet now.",
+      "A car is on it.",
+      "Leaves cover it.",
+      "It's in the sun."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does the tree's shade reach a different part of the street later?",
+     "choices": [
+      "The tree grows taller.",
+      "The wind moves the whole tree.",
+      "The sun is in a different place in the sky.",
+      "The road gets hotter."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Two hands feel different",
+    "Leaves block sunlight",
+    "The road holds heat",
+    "Water leaves the tree",
+    "The sun gets lower",
+    "Shade reaches across"
+   ],
+   "dictation": [
+    "The pavement under the tree has had less time in the sun.",
+    "The top of it has almost reached the other sidewalk.",
+    "The two hands are close enough to touch."
+   ]
+  },
+  {
+   "id": "s5-u32-c2",
+   "n": 2,
+   "title": "Where the Rain Goes",
+   "pages": [
+    {
+     "text": "The rain starts while we wait for the light to change. One drop lands on my hand. A second hits my nose. Then the whole street seems to go white with rain.\n“Back here!” my friend calls.\nWe step back under the roof of a closed shop. Across the street, a tree shakes in the wind. The road shines under it. A car goes by, and water shoots out from under its wheels.\n“My feet were dry a minute ago,” my friend says.\nWe look down. Water is already running along the edge of the road, right past the place where we stood. It came from somewhere, and it is going somewhere. But from here, all we can see is a great deal of water.\nSo let's follow just two drops. Picture them falling side by side. One lands in the middle of the road. The other lands on a leaf. They fall at the same time, only a few feet apart. By the time the rain stops, they may be in very different places.\nLet's go with the drop that hits the road. It lands with a little splash. Some of it jumps back into the air for a moment. Then it comes down and joins the water already on the road."
+    },
+    {
+     "text": "The middle of this road is a little higher than its sides. That is hard to see on a dry day. In the rain, the water shows us which way is down. It moves toward the curb, the low wall between the road and the sidewalk. There it turns and runs along the street.\n“Look at that leaf go,” my friend says.\nA brown leaf spins past us. It rides the water all the way to a drain at the corner. There are long, thin openings in the metal over the drain. The leaf stops against the metal, but the water slips through. Under the street, a pipe carries the water away.\nA little while ago, our drop was falling from the sky. Now it could be moving under our feet. We can hear water going down even from where we stand.\nNow go back to the drop that lands on the leaf. It sits there like a little ball of glass. Another drop hits the same leaf and joins it. The water gets heavy enough to slide to the tip. There it hangs for a moment before it falls."
+    },
+    {
+     "text": "A tree can hold some rain on its leaves and branches. That gives a little of the water a longer trip to the ground. Some of it runs down the trunk, too. Some falls from a high leaf and hits another leaf on the way down.\n“Is it still raining under the tree?” my friend asks.\n“Let's wait here and see.”\nThe rain slows. We can see the windows across the street again. Soon there are no new rings in the puddle in the middle of the road. But under the tree, drops still hit the ground. A bird lands on a branch, and down comes a little shower all at once.\nOur drop could be one of those late drops. Say it falls just inside the low strip of ground where the tree grows. What happens next depends on what it lands on.\nThe light changes, and we cross when the cars stop. Near the tree, there is a place where we can see the ground between the plants. The soil there has little bits of old leaves in it. I touch the edge of it with one finger. A bit of it breaks apart easily."
+    },
+    {
+     "text": "There are tiny spaces between the pieces of loose soil. Water can move down into those spaces. We say it can soak into the ground. Our drop may pass out of sight that way. Some of that water can stay in the soil, where the tree's roots can take it in later.\nMy friend points to a little pool by the sidewalk. “Why didn't that water go in?”\nPeople often step there when they get out of cars. The ground is hard and smooth where all those feet have pushed it down. Water can go into ground like that more slowly. And if there is already a lot of water in the soil, even loose soil can take in more only so fast. For a while, some of the rain has to sit on top.\nWe walk back toward the corner, looking for signs of where the water went. A line of wet leaves runs along the curb. A few are stuck to the metal over the drain. The road is still wet, but the fast little stream beside it is gone."
+    },
+    {
+     "text": "At the tree, we saw wet soil and very little water standing on top in the loose spot. Here at the corner, the road dips a little. Water still covers part of it. We watch a car go around the deep part.\n“There are trees all along this street,” my friend says. “How come it still floods?”\nThink of how much ground here is covered by the road, the sidewalk, and the roofs of buildings. Water can run off all those hard places at once. The trees may hold back some of it, and some can go into the soil. But in a hard rain, water can reach a low spot faster than the drain can carry it away. Wet leaves over the openings can slow it down even more. When water covers a place that's usually dry, like that part of the road, that's a flood.\nWe stay by the corner a little longer. The water in the low spot pulls back from a white line on the road. Now we can see the whole line. The drain is still taking in water, even though the sky above us has cleared."
+    },
+    {
+     "text": "“Do you think our other drop is still under the tree?” my friend asks.\n“It could be. We just can't see it from here.”\nWe look back at the tree. There is one bright drop left at the end of a leaf. As we watch, it falls into the space between two small plants. The ground goes a little darker where it lands. There is no little stream running away from that spot.\nThe next time it rains on your street, you can look for these same signs from a dry place. Look at the water beside the curb first. Then look under a tree after the rain lets up. You might see water still falling in one place while it is already going down a drain in another. The same rain can be near the end of one trip and just starting another."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "splash",
+     "def": "The sound or movement water makes when something hits it."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between a road and a sidewalk."
+    },
+    {
+     "word": "drain",
+     "def": "An opening that lets water run away."
+    },
+    {
+     "word": "pipe",
+     "def": "A long, round thing that water can run through."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "soil",
+     "def": "The earth that plants grow in."
+    },
+    {
+     "word": "loose",
+     "def": "Easy to move or break apart because the pieces are held together lightly."
+    },
+    {
+     "word": "soak",
+     "def": "To go into something and make it wet."
+    },
+    {
+     "word": "flood",
+     "def": "Water that covers a place that is usually dry."
+    }
+   ],
+   "read_aloud": "We look back at the tree. There is one bright drop left at the end of a leaf. As we watch, it falls into the space between two small plants. The ground goes a little darker where it lands. There is no little stream running away from that spot.",
+   "questions": [
+    {
+     "q": "Why does water move from the middle of the road toward its sides?",
+     "choices": [
+      "The middle is higher.",
+      "The sides are warmer.",
+      "The middle is soft.",
+      "The sides are dry."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do drops still fall under the tree after the rain stops?",
+     "choices": [
+      "Cars send water up.",
+      "The drain sends water back.",
+      "Water is still on the tree.",
+      "The wind brings new rain."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What helps water move down into loose soil?",
+     "choices": [
+      "The metal over the drain",
+      "Spaces between pieces of soil",
+      "The weight of passing cars",
+      "Wet leaves at the curb"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How can the street flood even when it has trees?",
+     "choices": [
+      "Tree leaves stop all the rain.",
+      "Water always runs uphill.",
+      "Loose soil sends water to the road.",
+      "Water reaches a low spot too fast."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What shows that the water at the corner is going down?",
+     "choices": [
+      "A white line comes back into view.",
+      "A bird lands on a branch.",
+      "A leaf spins past the shop.",
+      "A drop hangs from a leaf."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Two drops fall",
+    "Water reaches the drain",
+    "A leaf holds water",
+    "Loose soil takes water",
+    "Water covers the road",
+    "The white line returns"
+   ],
+   "dictation": [
+    "The middle of this road is a little higher than its sides.",
+    "The water gets heavy enough to slide to the tip.",
+    "The ground goes a little darker where it lands."
+   ]
+  },
+  {
+   "id": "s5-u32-c3",
+   "n": 3,
+   "title": "Who's Up There?",
+   "pages": [
+    {
+     "text": "The rain has stopped, but water is still falling from the tree. A drop lands on your hand. Another hits the back of your neck, and you take a quick step to the side. We were on our way home. Now we stop under the tree and listen.\nFor a few seconds, all we hear is water. Drops hit the road, the leaves, and the top of a parked car. Then there is a soft sound above us, as if someone has just turned a page.\n\"Did you hear that?\"\n\"Yeah. Look, that branch just moved.\"\nWe look up. The leaves at the end of the branch are still moving a little. Then they stop. If we had looked up a second later, we might have missed it. We keep our eyes on the same spot.\nA small bird comes out from behind a leaf. It takes two quick steps along the branch and stops with its head to one side. Then it puts its head under a leaf. From down here, we can see its feet and the end of its tail. We want to see what it found."
+    },
+    {
+     "text": "The bird pulls its head back. For a moment, we see something small and dark in its mouth. The bird opens and closes its mouth, and the little dark thing is gone. Then it moves on to the next group of leaves.\n\"It's having lunch,\" you say.\nWe stay where we are and watch it hunt for insects. It looks under one leaf, then under another. From the sidewalk, the leaves all seem to sit close together. A bird can move between them and look at them from both sides. It can reach places we can only see when the wind moves the leaves.\nWe try looking at a low branch from the bird's point of view. From above, all we see is a wet green leaf. Then we bend our heads and look at the same leaf from below. A little gray insect is sitting close to the middle. It stays there even when a drop falls from the end of the leaf.\nAbove us, the bird flies across the street. A moment later, we hear a short call from the next tree."
+    },
+    {
+     "text": "When we look down again, you put a hand out to stop me. There is an ant on the trunk, right where I was about to put my hand. It walks up a little, turns to the left, and goes out of sight. Then another ant comes up from near the ground and takes almost the same path.\nWe move a little closer. The outside of the trunk is called bark. Up close, we can see that the bark has high places and low places. An ant can walk into a crack in the bark and disappear from our view. A second later, it comes out higher up, still on its way.\n\"How do they know where to go?\" you ask.\nSome ants leave a smell along the paths they take. Other ants can pick up that smell and follow it. A path like this can lead them to food and help them find their way back. We watch three more ants pass the same dark spot on the bark. One is going down while the other two are going up. For a second, they all meet."
+    },
+    {
+     "text": "A little higher up, where two branches meet, there is a line with drops of water on it. When we take a step to the left, we see a second line. Then the light changes, and we can see a whole spider web.\n\"I was looking right at that a minute ago,\" you say.\nThe web is so thin that it is easy to miss. The rain has left drops on it, and the drops help us see where the lines go. Some run across the open space between the branches. Others reach all the way to a leaf. The tree gives the spider places to hold its web up.\nWe look for the spider. At first all we see are the drops. Then we find it at the edge of the web, near a leaf. It is so still that it looks like a bit of the leaf itself.\nA web like this can catch small flying insects. One may fly into a line and get stuck. As it moves, the lines move too. The spider can feel that movement through its feet."
+    },
+    {
+     "text": "On the other side of the tree, the bark is darker. We find a small round hole about as high as your shoulder. We can see the front of it, but the space inside is too dark to see very far. A little beetle would have plenty of room to get in there.\n\"Is anything in it now?\" you ask.\nWe watch the hole for a while. A drop of water runs down the trunk and goes past it. No animal comes out while we are there. If something is inside, it could be sitting very still, like the insect we saw under the leaf.\nHigher up, there is a much bigger hole. Some birds can build a nest inside a hole in a tree. The sides keep the nest out of sight, and the top can keep some of the rain out. Other birds build their nests where branches meet. When the leaves are thick, a nest can be hard to see from the ground.\nWe try to look into the bigger hole, but from where we stand, we can only see its lower edge."
+    },
+    {
+     "text": "Before we go, we walk around the tree one more time. On the side that faces the road, a low branch has no leaves on it. We can see every place it bends. Above it, the green branches cross each other. We find a space between two of them where we can see a bit of sky.\nThen the leaves move. We stop in the middle of a step and look up again. This time, several branches move together. We feel a little wind on our faces. The leaves settle, and a last drop lands on your shoe.\n\"I think I've had enough rain,\" you say.\nWe start for home. From across the street, the web and the little hole are too far away to see. We can still see the branch where the bird first appeared. A car goes by, close to the tree, and in a second it is already at the corner. We've gone past that tree in a car plenty of times ourselves. Today, we stood there long enough to watch an ant go up the trunk. Now we know just where to look for the next one."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "branch",
+     "def": "A part of a tree that grows out from the trunk or from another part of the tree."
+    },
+    {
+     "word": "insect",
+     "def": "A small animal with six legs, such as an ant or a fly."
+    },
+    {
+     "word": "bark",
+     "def": "The hard outside part of a tree."
+    },
+    {
+     "word": "crack",
+     "def": "A thin opening where something has partly broken."
+    },
+    {
+     "word": "spider",
+     "def": "A small animal with eight legs. Many make webs to catch food."
+    },
+    {
+     "word": "web",
+     "def": "A set of thin lines that a spider makes and joins together."
+    },
+    {
+     "word": "beetle",
+     "def": "A small animal with six legs and a hard cover over its wings."
+    },
+    {
+     "word": "nest",
+     "def": "A place a bird makes to hold its eggs and care for its young."
+    }
+   ],
+   "read_aloud": "We move a little closer. The outside of the trunk is called bark. Up close, we can see that the bark has high places and low places. An ant can walk into a crack in the bark and disappear from our view. A second later, it comes out higher up, still on its way.",
+   "questions": [
+    {
+     "q": "What do we see after we hear the soft sound?",
+     "choices": [
+      "An ant on a hand",
+      "A branch moving",
+      "A spider falling",
+      "A car stopping"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where do we find the little gray insect?",
+     "choices": [
+      "On a car",
+      "In a round hole",
+      "At the edge of the web",
+      "Under a leaf"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How can some ants follow the same path?",
+     "choices": [
+      "They follow a smell",
+      "They follow drops of water",
+      "They follow a bird",
+      "They look for a light"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What makes the web easier for us to see?",
+     "choices": [
+      "A bird's tail",
+      "A dark leaf",
+      "Drops of water",
+      "A crack in the bark"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What might a bird build inside a hole in a tree?",
+     "choices": [
+      "A web",
+      "A nest",
+      "A leaf",
+      "A path"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Listen after the rain",
+    "A bird hunts",
+    "Ants follow a smell",
+    "Drops on a web",
+    "Hiding places in bark",
+    "One last look"
+   ],
+   "dictation": [
+    "A small bird comes out from behind a leaf.",
+    "The tree gives the spider places to hold its web up.",
+    "On the other side of the tree, the bark is darker."
+   ]
+  },
+  {
+   "id": "s5-u32-c4",
+   "n": 4,
+   "title": "The Trouble Under the Sidewalk",
+   "pages": [
+    {
+     "text": "My friend and I are walking home when the front of my shoe hits something hard. I catch myself and look down. One piece of the sidewalk sits higher than the next. The edge is about as high as two fingers laid flat, one on top of the other.\n\"I look up when we pass this tree,\" my friend says. \"Guess I should look down, too.\"\nWe step onto the grass to let a woman pass. She is pushing a little boy in a chair with small wheels in front. When the wheels hit the high edge, the chair stops. She tips it back a little, lifts the front wheels over the edge, and keeps going.\nBeside the walk stands the tree we were looking at. A thick root comes out from the bottom of its trunk. We follow it with our eyes until it goes into the ground. A little farther along the same line, the sidewalk rises.\n\"Do you think that's where the root went?\" my friend asks.\nFrom where we stand, it looks like a good guess."
+    },
+    {
+     "text": "We go around to the other side of the tree. Here, a root runs along the top of the ground for about as far as I can reach. It gets smaller as it goes, then slips under the grass. If we could see through the soil, we might find roots going much farther out, even past the ends of the branches above us.\nMany tree roots grow in the top part of the soil. That is where they can often get both water and air. After rain, water fills some of the tiny spaces between bits of soil. Air fills many of the spaces that the water leaves open.\n\"Air down there?\" my friend says. She puts her shoe flat on the ground, as if she could feel the little spaces through it.\nThink of a wet cloth. When you lift it out of a bowl, some water runs out. The cloth still feels wet, but air can get into it again. In much the same way, soil can hold water for a tree and still have room for air. Roots need both to stay alive and grow."
+    },
+    {
+     "text": "At the next tree, there is hardly any grass. People have worn a short path across the dirt from the street to the sidewalk. I press the ground with my heel. It feels much harder here than it did beside the first tree.\nWhen feet press on the same ground day after day, they can push the bits of soil close together. That leaves fewer spaces for air and makes it harder for water to get in. Roots often grow better where the soil is easier to move through. A small root may grow into a space just under the sidewalk, where there is enough air and water for it to keep growing.\n\"But that little root couldn't lift a whole piece of sidewalk,\" my friend says.\n\"Give it a few years,\" I say.\nA root grows longer at its tip. As the tree gets bigger, some of its older roots grow thicker, too. If a root gets thicker right under a piece of concrete, it can slowly push that piece up. The high edge that caught my shoe may have taken years to rise."
+    },
+    {
+     "text": "A few houses down, two workers are fixing another raised part of the sidewalk. We stop well back and watch them lift a broken piece of concrete. Under it, a root as thick as my wrist lies close to the top of the soil. We can see a flat mark on the bottom of the concrete where it rested against the root.\nMy friend points. \"So what do you do with that?\"\nOne of the workers takes off her gloves. \"Here, we've got room to take the walk around it. See those marks in the grass? That's where the new edge will go.\"\nThe marks make a small curve away from the tree. The worker shows us with her hands how wide the path will be. When it is done, two people will still have room to pass each other. The new walk will meet the old one at the same level, so there will be no little step at either end.\nSome big roots help hold a tree up when the wind blows. Cutting one can make the tree less steady. Here, a small change in the path gives the root room to stay."
+    },
+    {
+     "text": "On the next block, my friend stops between two trees and stretches her arms out. The grass between the sidewalk and the road is wider than she can reach. The trees share one long strip of soil, with open ground between their trunks. Rain can fall there, and roots can spread from one end of the strip toward the other.\n\"I'd give every tree this much room,\" she says.\nThen we reach the corner. The buildings come so close to the street that there is only room for the sidewalk and a few small trees. Even there, builders can make room for roots when they put in a new walk. In some places, they build part of the sidewalk like a low bridge. It rests on strong supports, with room for soil between them.\n\"So we'd be walking right over the roots?\"\n\"And the soil would have room for air,\" I say.\nThe supports hold up the sidewalk and carry the weight of the people who use it. The soil below can stay loose enough for roots to grow through it."
+    },
+    {
+     "text": "We cross the street and head home on the other side. From here we can see the whole first tree. Its wide top reaches over the sidewalk, and its shade falls where the woman had to lift the little boy's wheels. I look at the ground again. From across the street, that high edge is hard to see.\n\"I used to think the tree started right there,\" my friend says. She points to the place where the trunk meets the grass. Then she moves her finger along the walk. \"Now I'm trying to guess how far it goes.\"\nWe can see the trunk and the branches. Most of the tree below ground is a secret from where we stand, but we have a few clues. There's the root we saw slip under the grass, and there's the place where the sidewalk rose. Then there's the root the workers showed us, right under a piece of the walk.\nFarther down the street, a man rolls a cart under another tree. The little wheels go straight through the shade without a bump."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sidewalk",
+     "def": "A path for people to walk on beside a road."
+    },
+    {
+     "word": "concrete",
+     "def": "A hard material used to make roads, walls, and walks."
+    },
+    {
+     "word": "wrist",
+     "def": "The part of your body where your hand joins your arm."
+    },
+    {
+     "word": "curve",
+     "def": "A line or path that bends."
+    },
+    {
+     "word": "steady",
+     "def": "Able to stay in place without shaking or falling."
+    },
+    {
+     "word": "strip",
+     "def": "A long, narrow piece of something."
+    },
+    {
+     "word": "supports",
+     "def": "Parts that hold something up."
+    }
+   ],
+   "read_aloud": "Many tree roots grow in the top part of the soil. That is where they can often get both water and air. After rain, water fills some of the tiny spaces between bits of soil. Air fills many of the spaces that the water leaves open.",
+   "questions": [
+    {
+     "q": "What does the narrator's shoe hit?",
+     "choices": [
+      "A tree trunk",
+      "A high sidewalk edge",
+      "A cart wheel",
+      "A worker's bag"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What fills many of the tiny spaces that water leaves open in the soil?",
+     "choices": [
+      "Grass",
+      "Leaves",
+      "Little stones",
+      "Air"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How can an older root raise a piece of sidewalk?",
+     "choices": [
+      "It grows thicker under it.",
+      "It drops leaves on it.",
+      "It pulls the tree down.",
+      "It dries in the sun."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How will the workers fix the path by the big root?",
+     "choices": [
+      "They'll make it narrower.",
+      "They'll add a step.",
+      "They'll curve it away from the tree.",
+      "They'll cut the root."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What holds up a sidewalk built like a low bridge?",
+     "choices": [
+      "The tree's branches",
+      "Strong supports",
+      "A strip of grass",
+      "The roots below it"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A raised sidewalk edge",
+    "Roots near the surface",
+    "Water and air",
+    "Older roots grow thicker",
+    "A path curves away",
+    "Room under the walk"
+   ],
+   "dictation": [
+    "Many tree roots grow in the top part of the soil.",
+    "Some big roots help hold a tree up when the wind blows.",
+    "My friend and I are walking home when the front of my shoe hits something hard."
+   ]
+  },
+  {
+   "id": "s5-u32-c5",
+   "n": 5,
+   "title": "A Good Place to Grow",
+   "pages": [
+    {
+     "text": "On our last walk, my friend and I stop at a red light. The sun is right above us. A woman with two bags of food sets them down and lifts one hand to keep the sun out of her eyes. A man takes half a step into the shade of a street sign. Only his face fits.\n\"I know where I'd put a tree,\" my friend says.\n\"Right where he's standing?\"\n\"Close enough to give him a little more shade than that.\"\nThe signal changes, and we cross with the others. On the far side, we turn to look back. There is room for people to wait at that corner. A tree would need room of its own, even on days when almost no one walks by.\nWe decide to look for a place a tree could live for years. We come back across when the light changes again and walk a few steps away from the corner. From here we can still see the people waiting. The next person to stop at the light holds a piece of paper over his head."
+    },
+    {
+     "text": "We find a square of soil beside the sidewalk. A few small plants grow in it. My friend puts both feet inside the square, and his shoes take up most of the space.\n\"A little tree would fit here,\" he says.\nI look at the sidewalk and think of the place we saw on our last walk, where a tree had lifted a piece of concrete. \"How long would it fit?\"\nMy friend steps out of the square. We look at the ground around it. There is a road on one side and a wide path to a door on the other. We can see only a little of the soil here. There might be more good soil under the sidewalk, so someone would need to check.\nA young tree can fit into a small hole on the day it goes in. As it grows, its roots spread out. They need places where water and air can reach them. Farther along the street, we see a long strip of grass with open ground all the way to the next tree. We walk over to take a closer look."
+    },
+    {
+     "text": "My friend walks along the grass, taking big steps to see how long the open strip is. When he gets to the end, he turns and gives me a big smile. Then I point up.\n\"Oh,\" he says. \"The wires.\"\nThey run above the grass from one tall pole to the next. We follow them with our eyes. Down the street, the top of a tree has been cut back to leave space around them.\nAt a nursery, a place that grows trees for people to plant, two young trees can look much the same size. One may stay low enough to grow under the wires. The other may grow as tall as a house. For a tree that will grow tall, it helps to find a place with open sky above it.\nI walk back toward the corner and look up again. From where we stood at the red light, I was thinking about what I wanted over my head: a wide roof of leaves. Now I try to see where that roof would go if the tree had thirty years to grow."
+    },
+    {
+     "text": "On the other side of the corner, we find another open strip. It's a little farther from the crossing, and the wires go down a different street. We stand where a trunk might go. From here we can see cars coming in both directions. We take a few steps back and check that people would still have room to walk past us.\nA driver turning the corner needs to see people who are about to cross. A person waiting to cross needs to see the cars. The people who care for the street would check those views before putting a tree here. They would also check for pipes under the ground, where we can't see them.\n\"Think the shade would reach the corner?\" my friend asks.\n\"Maybe in the afternoon,\" I say.\nAcross the road, the shadow of a large tree has already reached a place that was in full sun earlier. We watch it for a moment. We could come back at a different time and see where it falls. My friend walks to the corner and holds up his bag as if he's waiting with the woman we saw."
+    },
+    {
+     "text": "On the way home, we pass a young tree in front of a small building. A woman comes out with a bucket of water. She sets it down beside the tree and shakes out her hand.\n\"That gets heavy halfway down the steps,\" she says.\n\"Do you carry it out here every day?\" I ask.\n\"I check the ground first. It's been a long dry spell, and it felt dry when I checked this morning.\"\nThe tree went in this spring, she tells us. Its roots are still close to the place where it was planted. In time they will reach out into more soil, where they may be able to find more water. For now, the tree can use some help when the rain stays away.\nShe tips the bucket just a little. The tree is on a slight slope, and a thin line of water starts to run downhill. She stops and lets the water sink in. Then she pours a little more. The soil grows dark around the base of the tree. She waits until the last of the water has soaked in before she picks up the bucket."
+    },
+    {
+     "text": "My friend holds his hand above the ground where the woman poured. \"Still looks damp,\" he says.\n\"It does,\" she says. \"I'll feel the soil again before I bring more.\"\nA few leaves move in the wind. The whole tree makes about as much shade as an open book. My friend puts one shoe in it and looks down. The toe is in the sun.\n\"Give it time,\" the woman says. She lifts the empty bucket and takes it up the steps.\nWe head back the way we came. At the crossing, the street sign still makes a narrow line of shade. I think about someone standing here years from now, coming home with two bags of food. If a tree takes hold nearby, one day that person might set down the bags in the shade and look up while the light is red. Maybe there will be a bird moving among the leaves.\nThe light changes. We cross and go our separate ways. When I reach the next big tree, I slow down for a few steps under it. I can feel the sun come off my face."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "signal",
+     "def": "A light or sign that tells people when to stop or go."
+    },
+    {
+     "word": "wires",
+     "def": "Long, thin lines of metal that can carry power."
+    },
+    {
+     "word": "nursery",
+     "def": "A place that grows young trees and other plants for people to plant."
+    },
+    {
+     "word": "bucket",
+     "def": "An open pot with a handle for carrying water or other things."
+    },
+    {
+     "word": "dry spell",
+     "def": "A time when little or no rain falls."
+    },
+    {
+     "word": "slope",
+     "def": "Ground that goes up or down."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    }
+   ],
+   "read_aloud": "She tips the bucket just a little. The tree is on a slight slope, and a thin line of water starts to run downhill. She stops and lets the water sink in. Then she pours a little more. The soil grows dark around the base of the tree. She waits until the last of the water has soaked in before she picks up the bucket.",
+   "questions": [
+    {
+     "q": "Why do the friends want a tree near the crossing?",
+     "choices": [
+      "To mark a door",
+      "To shade people waiting",
+      "To slow the wind",
+      "To hide the street sign"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What tells the friends that a tall tree could have trouble in the long grass strip?",
+     "choices": [
+      "A red light",
+      "A narrow door",
+      "A dry week",
+      "Wires overhead"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why do the friends look for more room in the soil?",
+     "choices": [
+      "The roots will spread.",
+      "The leaves will fall.",
+      "The road needs shade.",
+      "The birds need food."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the woman stop between pours?",
+     "choices": [
+      "To rest her hand",
+      "To move the bucket",
+      "To let the water sink in",
+      "To look at the leaves"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does the woman decide when to water the young tree?",
+     "choices": [
+      "She counts the leaves.",
+      "She feels the soil.",
+      "She looks at the street.",
+      "She measures the shade."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A hot street corner",
+    "Room for roots",
+    "Wires above the grass",
+    "A clear view of cars",
+    "Water for a young tree",
+    "Shade for someone later"
+   ],
+   "dictation": [
+    "A young tree can fit into a small hole on the day it goes in.",
+    "From here we can see cars coming in both directions.",
+    "The soil grows dark around the base of the tree."
+   ]
+  }
+ ]
+}

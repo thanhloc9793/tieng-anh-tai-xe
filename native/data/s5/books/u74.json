@@ -1,0 +1,663 @@
+{
+ "unit": 74,
+ "title": "Should Our City Put More Seats on Its Streets?",
+ "kind": "Opinion essays",
+ "names": [
+  "Lan",
+  "Minh",
+  "Hoa",
+  "Nam"
+ ],
+ "keys": [
+  "A place to rest",
+  "Going out alone",
+  "Room for drivers",
+  "Waiting for a ride",
+  "Keeping doors clear",
+  "Shade at noon",
+  "Two seats first",
+  "Watching who sits"
+ ],
+ "journal": [
+  "Why does a seat matter to Lan's father? Write about one moment in his walk home.",
+  "Think of a busy street where you pick up passengers or make deliveries. What makes it easy or hard to pull over there?",
+  "Where would you put a seat near Hoa's shop? Explain how people could sit there and still leave room for others.",
+  "Think of a place where you wait during your workday. What do you do there when it is hot or raining?"
+ ],
+ "opinion": [
+  "Do you think more street seats would help people go out on their own? Why?",
+  "If there is room for a seat or a place to pick up passengers, which would you choose? Why?",
+  "Do you think people who work on a street should help decide where the seats go? Why?",
+  "Would you spend city money on shade or seats first? Why?"
+ ],
+ "summary_prompt": "Sum up the whole unit by explaining why people want different things from the street and what Lan wants the city to try.",
+ "model_summary": "The five essays ask if the city should put more seats on its streets. Lan says yes. Her father needs to stop twice on his way home from the market. A place to rest could help him go out on his own. Minh drives for work and wants to keep the few places where he can pull over. He knows how hard it can be for a passenger with heavy bags to walk to his car.\nHoa wants a seat near her shop because people often ask to use her chair. She and her neighbor look for a spot where a seat would leave room for people to pass and open their doors. Nam thinks the city should pay for shade first. At noon, he sees people stand in the shade while a seat in the sun stays empty.\nLan suggests trying two seats in shady spots with room to walk. She wants to keep the places where drivers pick people up. Then the city can see who sits down and ask people nearby what they think.",
+ "chapters": [
+  {
+   "id": "s5-u74-c1",
+   "n": 1,
+   "title": "A Place to Rest",
+   "pages": [
+    {
+     "text": "Last Sunday, my father and I went to the market for eggs, fish, and a bag of rice. He picked the fish himself. At the next stall, he bought two oranges we did not need. He held one up to my nose.\n“Smell that, Lan,” he said. “We need these.”\nOn the way home, just past the market gate, he stopped. He put his hand on the rail outside a closed shop. I thought he was looking at something in the window, so I looked too. There was a blue shirt in the window, but his eyes were on the ground.\n“You all right, Dad?”\n“Yes. Give me a minute.”\nI held out my hand for his bag. He gave it to me, and we stood there while people came out of the market behind us. One woman had a hot lunch in a bag. I could smell it as she went by. My father was still holding the rail when she got to the end of the street.\nOur home was only two streets away. I had never thought of that as a long walk."
+    },
+    {
+     "text": "We started walking again. At the next corner, my father stopped for the second time. There was no rail there. He stood with his feet apart and put one hand against the wall.\n“Go on. I'll catch up.”\n“I can wait,” I said.\n“I know you can. But you've got fish in that bag.”\n“The fish can wait too.”\nHe laughed at that. Then he looked down at the low step by the wall. It was just big enough to sit on, but it was right in front of a door. Someone could open it at any time. Even if the door stayed shut, I wasn't sure how well Dad could get back up from so low down.\nSo we stood there. I could hear someone washing dishes on the other side of the wall. My father looked into the bag I was holding and asked me what we should do with the fish. We talked about lunch until he was ready to walk again. By then, I had looked up and down the street twice for a seat.\nAt home, Dad took off his shoes and sat down. I put the fish away and asked him how he got home from the market when I wasn't there."
+    },
+    {
+     "text": "“Same way,” he said. “A little slower, maybe.”\n“Do you always stop at that shop?”\n“When it's closed. When it's open, people need to get in.”\nHe told me that some mornings he went to a smaller store near our home. It sold eggs and rice, and the walk was easier. I asked if he liked that store better.\n“For rice, it's fine,” he said. “But the woman at the market knows which fish I like. If I'm late, she puts one by for me.”\nI'd seen her do it that morning. She had reached down, pulled out a fish, and said, “I thought you'd be here by now.” Dad had told her that Sundays were for sleeping late. She had asked him why he was there before eight.\nI had thought my father went to the market to buy food. He also went because he knew the people there.\nI think our city should put more public seats on busy streets. By a public seat, I mean a place anyone can sit, even if they have nothing to buy. I'd put one somewhere between the market gate and our corner. My father could set down his bag, rest his legs, and get up when he felt steady again."
+    },
+    {
+     "text": "There are chairs outside a place that sells drinks on that street. I sometimes sit there with a cup of tea. Once, when I was waiting for a friend, I sat down before I bought anything. A man came out with a cloth in one hand and asked, “What can I get you?”\nI said I was just waiting. He said, “All right,” and went back inside. He was kind about it, but I felt I had to buy something if I stayed. That makes sense. He puts out those chairs for the people who come to his shop. On a city seat, my father could sit with his bag of fish and never have to explain why he was there.\nWhen I told Dad where I'd like a seat, he said, “Good. Now where are you going to put the next one?”\n“The next one?” I asked.\n“Near the park,” he said. “I like to go there after lunch.”\nI had been thinking about how to make the trip home easier. Dad was already thinking about where else he might go. He likes to walk through the park and see who's playing games at the tables. Sometimes he stays to watch. Sometimes he takes the long way home to see what people are growing outside their houses."
+    },
+    {
+     "text": "A seat can change where you decide to go. If you know there is a place to rest on the way, you might go to the market instead of the little store. You might walk to the park after lunch. You might go out at a time that suits you.\nI like going to the market with Dad. We always come home with a little more than we went out for. I also like the idea of him waking up on a Tuesday, wanting two oranges, and going to get them.\nA few days after our market trip, I went back to the corner. I wanted to see where people stopped. I stood by the wall for a while with a cold drink in my hand.\nA man with a little girl stopped near me. She had a stone in her shoe. He held her hand while she stood on one foot and tried to get the shoe off.\n“Can I sit down?” she asked.\n“Here, give me your foot,” he said. He got down low and took the shoe off for her. Then he shook it over the curb. The stone was so small I could hardly see it."
+    },
+    {
+     "text": "A few minutes later, a woman carrying two full bags put them down by the wall. She opened and closed her hands a few times before she picked them up again. I knew just how that felt. The rice bag had left a red line on my hand on Sunday, and I'd been glad to put it down at home.\nI could picture a bench there with a bag at one end and a small shoe at the other.\nThe spot in front of the door was too narrow for a bench. Farther along, the walk got wider near the end of the wall. I stood there and watched two people walk past each other. One had a big bag at her side. Both had room to keep going. There was room by the wall for someone to sit with their feet on the ground.\nWhen I told Dad about the spot, he asked, “How high would the seat be?”\n“About as high as your chair at home,” I said.\n“That's good. And give me something to push on when I get up.”"
+    },
+    {
+     "text": "I watched him get out of his chair that evening. He put both feet on the floor, moved forward a little, and pushed down with his hands. I do it all in one quick move, so I'd never paid much attention to how he did it. If the city buys seats, it should pick ones with arms people can hold. The seat should make it easy to get up and walk on.\nMy father and I help each other all the time. I carry the rice, and he tells me when I've left it on the stove too long. If he wants my arm on the walk home, I'm happy to give it to him. On Sunday, though, I'd heard “Go on” and thought he was just being kind to me. Later I asked why he had said it.\n“Well, you kept looking at me,” he said. “I felt like I had to be ready to go.”\nI remembered standing by that wall with a bag in each hand, watching his face to see if he felt better. I'd meant to be patient. From where Dad stood, there was still someone waiting for him to move."
+    },
+    {
+     "text": "That made me think about what it feels like to sit on a street. You can watch a dog go by or look at the sky. The people who pass don't have to wonder if you need a hand. You can take the time you need and get up when you're ready.\nThe next Sunday, my father and I stopped at the wide part of the walk on our way home. I showed him where I thought the bench could go. He looked back toward the market gate, then ahead to the corner.\n“I could get this far,” he said.\nHe still had his bag. He set it on the ground and stood with me a little longer. Across the street, a man was opening his shop. He put a pot of flowers outside, moved it a few inches, and went back in. Dad said he liked to see what people did at that hour, while the street was just waking up.\nI'd like our city to add seats on streets like this one. Put them along the walks people already take to shops, parks, and markets, close enough that a person who gets tired can reach the next one. Leave room for people to pass and for doors to open. I'd start with the spot Dad and I looked at. On his next trip to the market, he could buy his fish, stop to rest, and decide for himself when to head home."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stall",
+     "def": "A small place where someone sells things at a market."
+    },
+    {
+     "word": "rail",
+     "def": "A long bar you can hold to help you stand or walk."
+    },
+    {
+     "word": "public",
+     "def": "Open for anyone to use."
+    },
+    {
+     "word": "steady",
+     "def": "Able to stand or move without feeling like you might fall."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the road and the place where people walk."
+    },
+    {
+     "word": "bench",
+     "def": "A long seat that usually has room for more than one person."
+    },
+    {
+     "word": "patient",
+     "def": "Able to wait without getting upset."
+    }
+   ],
+   "read_aloud": "A seat can change where you decide to go. If you know there is a place to rest on the way, you might go to the market instead of the little store. You might walk to the park after lunch. You might go out at a time that suits you.",
+   "questions": [
+    {
+     "q": "How many times did Dad stop on the first walk home?",
+     "choices": [
+      "Once",
+      "Three times",
+      "Twice",
+      "Four times"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Dad like buying fish at the market?",
+     "choices": [
+      "The seller knows what he likes.",
+      "The fish costs less there.",
+      "He can sit by the gate.",
+      "It opens late on Sundays."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Lan want a seat anyone could use?",
+     "choices": [
+      "To sell more tea",
+      "To hold the shop door open",
+      "To make the street look wider",
+      "To let people rest without buying anything"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Dad want to push on when he gets up?",
+     "choices": [
+      "A shop door",
+      "The arms of the seat",
+      "His bag of rice",
+      "A low step"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What choice does Lan want more seats to give people?",
+     "choices": [
+      "What the market sells",
+      "When shops open",
+      "Where and when they go out",
+      "Who works at the park"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Sunday market trip",
+    "Dad stops twice",
+    "His favorite fish seller",
+    "Seats anyone can use",
+    "A wide spot",
+    "Dad chooses when to go"
+   ],
+   "dictation": [
+    "He also went because he knew the people there.",
+    "The seat should make it easy to get up and walk on.",
+    "I stood there and watched two people walk past each other."
+   ]
+  },
+  {
+   "id": "s5-u74-c2",
+   "n": 2,
+   "title": "Where Will I Stop?",
+   "pages": [
+    {
+     "text": "I drive people around the city for work. When I tell someone I live on a busy street, they usually ask how I sleep. I sleep fine. What I have trouble with is stopping. There are only two places on my block where I can pull over and let someone into the car without making everyone behind me stop too. On a good day, one of those places is free when I need it.\nLast week my sister came over for dinner. As we carried the bowls to the table, she told me the city should put a bench near the food shops on my street.\n“Where would you put it?” I asked.\n“By the corner,” she said. “There's a big open space there.”\nI knew the space she meant. If you walk past it in the middle of the day, it can look as if nobody needs it. From my car, I see something else. I see a place I may need for less than a minute, and I know what can happen when that minute goes wrong.\nOne wet morning, I went to pick up a woman outside a food shop. She had told me on the phone that she would be by the door. When I got there, a delivery truck was already in the space in front of the shop. I went past her and pulled over at the other end of the block."
+    },
+    {
+     "text": "My phone rang as soon as I stopped. “Can you come a little closer?” she asked.\nI looked back. Now I could see why she had called. She had two big bags at her feet and a third in her arms. The bag in her arms was made of paper. She had one hand under it to keep the bottom from giving way.\n“I can come back around,” I said. “Is there anywhere for me to stop now?”\nThere was a little wait while she looked. “He’s still taking boxes out,” she said.\nI could have stopped right beside the truck. Then every car behind me would have had to wait while we put three bags in the trunk and she got in.\nI told her to stay by the door. The shop owner let her leave the two big bags inside while she brought me the paper one. I was still in the car when I saw her coming, so I got out and opened the trunk. She held the bag out to me with both hands.\n“Eggs,” she said."
+    },
+    {
+     "text": "“How many?”\n“Fewer if you hold it like that.”\nShe was right. I put my other hand under the bag. Then I went back for the other two while she got into the car. By the time I came back, there was water on the seat from her coat. She saw me look at it and began to say she was sorry. I told her my coat was just as wet.\nOn the way to her house she told me the eggs were for her son's birthday cake. I remembered that later. She had called me so she could get home with the things she needed. We had turned the short trip from the shop door to the car into the hardest part of her morning.\nThe space at the corner is the one my sister liked. The street goes down a short slope there. By the corner, the road is a little wider, so a car can stand to one side while other people drive past. There is also room for a passenger to open the door and set a foot down without having to step into the road."
+    },
+    {
+     "text": "I asked my sister to walk over with me after dinner. A man was waiting by the shop door as we came up the street. A car pulled in, and he walked over to it. Before he got in, he handed a white bag through the open window. The woman at the wheel held it in her lap while he closed the door. Then they drove off.\n“Did you know them?” my sister asked.\n“No,” I said. “I just wanted you to see where he put his feet.”\nWe walked past the space a few steps later. It was empty again. If we had left the house a minute later, we would have missed the whole thing.\nThere are people I pick up who would be glad to have a seat. One man I drive home from the clinic often comes out before I get there. He likes to be early. He says he spent too many years running to catch buses, and now he leaves himself time to watch one go by. One day I told him he could wait inside until I called."
+    },
+    {
+     "text": "“I've been inside all morning,” he said. “I came out to feel the air.”\nHe was standing against the wall. I could see him move his weight from one foot to the other as I drove up. It took me another minute to get past a car that was turning. All that time he could see me, and I could see him. After he got in, he bent down and rubbed one knee.\nI'd like him to have a seat while he waits. I'd also like to be able to stop next to him. On days when his knee hurts, the walk from where he waits to where I stop matters.\nMy sister asked me why we couldn't have both things at the corner. We went back the next morning to look in the light. She stood with her back to the wall and held her hands out to show me how far a bench might come. I stood in front of her, about where someone's feet would be if they sat down.\nWe had been there for only a few seconds when a woman came along with a small child asleep in her arms. I moved toward the road to make room. A car had just pulled in, and I had to step back to let the passenger open the door. My sister moved too. The woman went between us without waking the child."
+    },
+    {
+     "text": "My sister looked down at the place where I had been standing. “All right,” she said. “I'd want more room than that.”\nThere might be room for a seat farther from the corner. We had both picked that first spot because it was close to the shops. That was also what made it a good place to pick people up.\nSome people leave their cars by the corner while they go into a shop. Once I waited behind a car there until a man came out with a cup in his hand. He saw me looking and held up one finger. He had to go back for something. When he came out the second time, I had already gone around the block.\nI don't want the city to keep that space so someone can leave a car there while they buy a drink. I'd like a sign that tells drivers they can stop there to let people in or out. If I'm early, I can wait on a side street and come back when my passenger calls. I can also ask someone with a delivery to tell the shop when they'll come. The shop can be ready to take the boxes in."
+    },
+    {
+     "text": "Some days two people will need the space at once. That's what happened on the wet morning with the eggs. I think keeping both spaces gives us a better chance of finding one free when a passenger needs it.\nOn Sunday my sister and I went to buy bread. On our way home we saw a woman come out of a shop, put her bag on the ground, and sit on a low step. A man opened the door behind her. She stood up right away and picked up her bag, but he told her she could stay. He only wanted to bring out a little chair for her.\nWe went home with warm bread and talked about that chair. I was glad the man had brought it out. My sister wondered how many people walked past the step every day and wished they could sit down for a moment. We had never seen anyone sit there before. Then again, we had never stopped to look.\nIf the city comes to look at my street, I'd like someone to spend part of a morning outside the shops. They could see where people stop to rest and where they get into cars. They might even see the same person do both. I'd like them to pay attention to how far that person has to walk between the two places."
+    },
+    {
+     "text": "I'd keep the two places where drivers can pull over on my street. I'd start with that promise when we talk about adding seats. Then we can look for a place near the shops where someone can sit and still see their ride coming. My sister and I have our eyes on a wider part of the walk a few doors down. The next time we go for bread, I want to see how long it takes to get there from the corner with a full bag in each hand.\nI think of the man from the clinic when I walk down that street. After he gets in the car, he likes to sit for a moment with the window open before we leave. Sometimes he's in the middle of telling me about a bird he saw or a song he heard on the radio. I let him finish. Then I check the road and pull out. The whole stop takes about a minute. I want him to have a place to sit before I get there, and I want to be able to pull up close when he's ready to go home."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "block",
+     "def": "The part of a street between two streets that cross it."
+    },
+    {
+     "word": "delivery",
+     "def": "The act of bringing things that people have asked for."
+    },
+    {
+     "word": "trunk",
+     "def": "The part of a car, usually at the back, where you put bags."
+    },
+    {
+     "word": "slope",
+     "def": "Ground that goes up or down."
+    },
+    {
+     "word": "passenger",
+     "def": "A person who rides in a car, bus, or train."
+    },
+    {
+     "word": "clinic",
+     "def": "A place where people go to see a doctor."
+    }
+   ],
+   "read_aloud": "If the city comes to look at my street, I'd like someone to spend part of a morning outside the shops. They could see where people stop to rest and where they get into cars. They might even see the same person do both. I'd like them to pay attention to how far that person has to walk between the two places.",
+   "questions": [
+    {
+     "q": "Why did Minh stop at the other end of the block?",
+     "choices": [
+      "The shop was closed.",
+      "A truck was in the space.",
+      "The woman had gone home.",
+      "He needed to buy bread."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was in the woman's paper bag?",
+     "choices": [
+      "Bowls",
+      "Bread",
+      "A coat",
+      "Eggs"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did the man from the clinic want to wait outside?",
+     "choices": [
+      "He wanted to feel the air.",
+      "He wanted to catch a bus.",
+      "He wanted to call his son.",
+      "He wanted to visit a shop."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What made Minh's sister think the bench needed more room?",
+     "choices": [
+      "A bag fell on the ground.",
+      "A shop owner brought out a chair.",
+      "They had to move to let a woman pass.",
+      "Water ran down the street."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Minh want the city to do on his street?",
+     "choices": [
+      "Put a seat in each stopping space.",
+      "Keep both places for picking people up.",
+      "Move the food shops.",
+      "Let drivers leave their cars all day."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Two places to stop",
+    "A truck outside",
+    "Three bags in rain",
+    "Waiting outside the clinic",
+    "Room by the corner",
+    "A seat near shops"
+   ],
+   "dictation": [
+    "I told her to stay by the door.",
+    "The street goes down a short slope there.",
+    "Some people leave their cars by the corner while they go into a shop."
+   ]
+  },
+  {
+   "id": "s5-u74-c3",
+   "n": 3,
+   "title": "Outside My Shop",
+   "pages": [
+    {
+     "text": "I have one chair in my shop. It is a blue folding chair, and I keep it behind the table where I take people's money. I sit there to eat lunch when the shop is quiet. On some days, I get all the way to the end of my lunch before anyone asks to use it.\nOne morning, a woman came to the door with a bag of rice in one hand and a cane in the other. She looked past me at the chair.\n“Could I sit for a minute?” she asked. “My son is coming to get me.”\nI brought the chair out. She sat down and put the rice between her feet. A few minutes later, her son came around the corner, looking into every shop.\n“There you are,” he said.\n“Where did you think I'd gone?” she asked.\n“Home. You said you could walk.”\n“I can,” she said. “I can also sit.”\nShe made me laugh. After they left, I stood in the doorway with the chair in my hands. I could think of three other people who had asked for it that week."
+    },
+    {
+     "text": "I am happy to lend my chair. But after I close the shop, the chair goes home with me. I use it when my sister comes over for dinner. And when someone needs it during the day, they have to ask me first. Some people will stand there with tired legs for ten minutes before they ask.\nThat Friday, I was pulling the chair outside for a man who works down the street. My neighbor Huy was standing by his shop next to mine. He fixes shoes, and his front door opens out over the sidewalk. He held it with his foot and watched me set the chair down.\n“The city should put a seat right here,” I told him.\n“I'd like a seat too, but I still need to open my door.”\nI looked at the space between our shops. From inside my shop, it had always looked wide enough. Huy came out and let the door swing all the way open. It touched the back of the chair.\n“Well,” I said, picking it up again. “That answers one question.”"
+    },
+    {
+     "text": "Huy used to bring his lunch out to the front of his shop. I knew because he often brought a second orange and left it on my table. He said he still liked to eat outside, but now he stood while he ate. He had given his old chair to his daughter when she moved into her first room of her own.\n“Would you sit out here if there was a bench?” I asked.\n“Sure,” he said. “But if it was right in front of my door, I'd have to ask people to get up every time I opened it. Imagine being halfway through your lunch and hearing that.”\nI had been so busy thinking about giving people a place to sit that I had forgotten to think about the people who would have to walk past it. I wanted a seat near enough for my customers to use. Huy wanted one near enough for him to use, too. We could both get what we wanted if we were willing to look a little farther than the space between our shops."
+    },
+    {
+     "text": "Later that afternoon, when the street was a little quieter, Huy and I took a walk. I brought the blue chair. We stopped first at a long wall. There was no door in it, and I thought we had found our place.\nI set the chair against the wall. Huy sat down and stretched his legs out. Just then, a woman came along with a little boy. He was holding her hand and taking big steps to keep up. When they reached us, she let go of his hand so they could pass one at a time. The boy reached for her hand again as soon as he was past Huy's feet.\n“Try it with your feet under the chair,” I said.\nHuy gave me a look. “Would you want to sit like that?”\nI took his place. My knees felt fine for about five seconds. Then I put my feet right back where his had been.\nA person needs room to sit with both feet on the ground. And two people should be able to walk past a seat side by side."
+    },
+    {
+     "text": "A few doors down, we came to a place where the sidewalk was wider. The wall there was set back from the street. On most mornings, a fruit seller named Mai stood at the corner with her cart. She was putting away her things when we got there.\n“What about here?” I asked. “We could put a bench against that wall.”\nMai looked at the wall. Then she took hold of her cart and pushed it past us. She turned it around and brought it back. One wheel made a thin line in the dust, almost all the way to the wall.\n“That's how I get home,” she said. “The cart won't turn if you put anything there.”\nI had passed her cart a hundred times. I knew what fruit she sold and what she charged for six oranges. I had never watched her leave. If we had come by half an hour later, I would have pointed to that empty space and told Huy that nobody used it.\nMai put both hands on the handle of her cart and looked up the street."
+    },
+    {
+     "text": "“Have you tried the wall by the water shop?” she asked. “My sister waits there when she comes to walk home with me.”\nIt was only a short walk from my shop. I knew the spot, but I had never stopped there. From across the street, it looked like part of the front of the water shop. When we got closer, I saw that the shop door was off to one side. Between the wall and the street, there was room to walk even with the chair out.\nI sat down. Huy walked past me carrying his bag. Then we changed places. I held my arms out a little, as if I were carrying two bags of food. There was still space.\n“I could eat an orange here,” he said.\nA woman with a bag stopped to watch us. “Are you selling that chair?”\n“No,” I said. “Would you like to try it?”\nShe sat, put the bag at her feet, and stayed long enough to tell us she had been on her feet since six.\nI like that spot by the water shop, but by then I knew how little one walk could tell me. I had seen the place late in the day. What happened when the water shop opened in the morning? Did a truck stop there with heavy bottles? Did people use that part of the sidewalk when it rained?"
+    },
+    {
+     "text": "The next morning I went back. A man was lifting large bottles from a truck and taking them through the shop door. He crossed the sidewalk over and over. When he was done, I asked him if a seat by the wall would leave him enough room.\n“Show me where,” he said.\nI pointed to the middle of the wall. He picked up an empty bottle and walked from the street to the door again.\n“Here would be fine,” he said, touching the far end of the wall. “When I'm carrying two full ones, I come through where you're standing.”\nIt was a small move, just a few steps along the wall. I would never have thought to make it if I had only come back after his work was done.\nI would like the city to talk to the people who use our street before it puts in a seat. The people who work here can show where their doors open and how they bring things in. The people who walk here can say where they get tired and where they would stop. A person who walks slowly may know something about the street that I miss as I hurry to open my shop."
+    },
+    {
+     "text": "It would help to show people the exact spot. Someone could draw a line in chalk where the front of the seat would be. Then people could stand there, sit in a chair, or walk past with their bags. A good spot on paper can feel quite different when you're the one trying to get through.\nI'd also ask the woman with the rice. If she had to walk past my shop and back again to meet her son, would she use a seat by the water shop? She might tell us she'd rather wait by my door. Her answer would help us understand where a seat would do her some good.\nOn Monday, the woman with the cane came back. This time she had a small bag of eggs. I brought out the blue chair before she asked.\n“You remember me,” she said.\n“I remember the bag of rice,” I said. “How far did you carry it?”\n“From the next street. I could carry it right home when I was younger.” She sat down and looked at her eggs. “These are a better idea.”"
+    },
+    {
+     "text": "I asked her about the place by the water shop. She turned her head to see how far away it was. Then she said it would work if she could tell her son where to look for her. He knew my shop because he had been there before. After a little thought, she said, “I could tell him to look for me at the seat.”\nI liked hearing her say that. I still want a public seat near my shop. I hope the city will come and take a walk with us before it chooses the spot. I'd like to be able to point down the street and tell someone, “Yes, there's a place you can sit.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "folding",
+     "def": "Made so its parts can come together and take up less room."
+    },
+    {
+     "word": "cane",
+     "def": "A stick that helps a person walk."
+    },
+    {
+     "word": "doorway",
+     "def": "The opening you walk through to go in or out."
+    },
+    {
+     "word": "sidewalk",
+     "def": "The part beside a street where people walk."
+    },
+    {
+     "word": "cart",
+     "def": "Something with wheels that you push or pull to carry things."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick you can use to draw lines on the ground."
+    }
+   ],
+   "read_aloud": "I set the chair against the wall. Huy sat down and stretched his legs out. Just then, a woman came along with a little boy. He was holding her hand and taking big steps to keep up. When they reached us, she let go of his hand so they could pass one at a time.",
+   "questions": [
+    {
+     "q": "Why did the woman with the rice ask to sit?",
+     "choices": [
+      "She wanted to eat lunch.",
+      "She was waiting for her son.",
+      "She wanted to buy a chair.",
+      "She was waiting for eggs."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened when Huy opened his door all the way?",
+     "choices": [
+      "His lunch fell.",
+      "A wheel got stuck.",
+      "A boy came in.",
+      "The door touched the chair."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mai need the space by the wall?",
+     "choices": [
+      "To turn her cart.",
+      "To eat her lunch.",
+      "To close her door.",
+      "To set down bottles."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did the man with the bottles say a seat would fit?",
+     "choices": [
+      "By the shop door.",
+      "In the middle of the wall.",
+      "At the far end of the wall.",
+      "Next to the truck."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Hoa want the city to do before choosing a spot?",
+     "choices": [
+      "Buy chairs for every shop.",
+      "Talk to people who use the street.",
+      "Ask shops to close early.",
+      "Move the fruit cart."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Hoa lends her chair",
+    "Huy needs his door",
+    "The sidewalk is narrow",
+    "Mai turns her cart",
+    "The water shop wall",
+    "Ask people who walk here"
+   ],
+   "dictation": [
+    "She sat down and put the rice between her feet.",
+    "I still want a public seat near my shop.",
+    "I knew the spot, but I had never stopped there."
+   ]
+  },
+  {
+   "id": "s5-u74-c4",
+   "n": 4,
+   "title": "A Seat or a Tree?",
+   "pages": [
+    {
+     "text": "Last July, I went out at noon to get a new key made. The man who could make it was at lunch. A woman at the shop next door told me he would be back in twenty minutes.\nThere was a bench a few steps away. I had passed it on my way to work that morning and thought it looked like a good place to sit. Now the whole bench was in the sun. I put my hand on it, then took my hand away.\nAcross the street, four people stood in the shade of a wall. One man held a bag of food between his feet. A woman in work shoes leaned back against the wall. There was just enough room for me at the end, so I crossed over and stood with them.\nFor the next twenty minutes, people came and went. Some stayed as long as I did. I kept looking at that empty bench. We had a place to sit right there, and every one of us had chosen to stand.\nTwo days later, I saw Lan coming out of a shop on that same street. She had a bag in each hand. I told her I had heard she wanted the city to put out more seats."
+    },
+    {
+     "text": "“I do,” she said. “Want to take one of these bags while we talk?”\nI took the heavier one. It had a bottle of cooking oil in it. We walked to the bench, and I asked her, “Where would you sit at noon?”\nShe looked at the seat and then across the street. “Over there by the wall, if there was a seat.”\n“And if there wasn't?”\n“I'd stand over there. My father might sit here anyway. If his legs hurt, he needs to sit.”\nI had thought the empty seat told me all I needed to know. Lan made me think about what would happen if a person had to choose between the heat and the pain in his legs. Her father could use a seat. I wanted him to have one in a place where he could stay long enough to feel better.\nI went back to the bench on Saturday morning. This time, a man was sitting at one end, eating bread from a paper bag. His bike stood beside him. He moved the bag onto his knees so I could sit down."
+    },
+    {
+     "text": "“Do you come here often?” I asked.\n“Most mornings,” he said. “I eat here before I open my shop. If I eat at the shop, someone always knocks on the door.”\nThe bench was cool in the morning. By noon, the sun had moved past the roof across the street. Then it fell right across the seat. I had seen the empty bench at the hottest time of the day and thought it was always like that. The man with the bread knew a different bench. He had been eating there for months.\nIf the city sent someone to look at that seat at eight in the morning, they might say it was in just the right place. If they came four hours later, they might want to move it. I would ask them to come at both times.\nI also went back late in the day, when people were coming home from work. By then, the wall across the street had lost most of its shade. The bench was still warm, but a woman sat there with a bag of rice at her feet. Every time a bus went past, she looked up."
+    },
+    {
+     "text": "“Waiting for a ride?” I asked.\n“For my sister,” she said. “She can pull over here. If I go down to the corner, she has to go all the way around again.”\nThere was a big tree farther down the street. I could have told her it was cooler there. But she had already told me why she needed to be right here. She could see her sister coming, and her sister could stop close to the rice.\nI had gone back to see where the shade fell. That woman gave me something else to look for. Before we choose where a seat should go, we should find out where people need to stop and what they are waiting for. Sometimes ten steps can make a real difference.\nIf the city has money for either a new seat or a tree on this street, I would pay for shade first. People have to wait here even on days when the sun makes the whole street feel hot. Shade gives them a place to stand while they wait. It helps the people who are just walking through, too. On my way home with a bag of food, I take the side of the street with trees. I'll even cross twice to stay on that side."
+    },
+    {
+     "text": "A tree does take time to grow. A young tree may give enough shade for a cat and very little for the rest of us. It also needs room for its roots and someone to water it. If the pavement goes right up to the wall, there may be nowhere to put one.\nWhere a tree can grow, I would plant it now so it can help in years to come. Where people already wait in strong sunlight every day, I would look for a way to give them shade this summer.\nOne place I would start is the bus stop near the end of our street. There is a sign with the bus number on it and plenty of room to stand. In the middle of the day, people leave the sign and wait by a shop with a wide roof. The shop is far enough away that they have to hurry back when they see the bus.\nOne afternoon, a man raised his hand as the bus went by. The driver kept going. The man stood there with his hand still up for a second. Then he looked at his phone to see when the next bus would come."
+    },
+    {
+     "text": "I would put a simple shelter right at that stop. A roof over part of the waiting area could keep the sun off several people at once. There would still have to be room to walk by and to get on the bus. A seat under the roof would be welcome, especially on days when the bus is late. If the money would pay for only one thing this year, I would start with the roof.\nLan and I walked down the street again the next week. Near the wall, she stopped and put a hand out to show me where a seat might go. There was room to pass it, even with a shopping cart. I looked up. The wall was already giving us shade, and it was nearly noon.\n“This would cost less than a roof,” she said.\n“Probably,” I said. “Let's come back after work.”\nWe did. By then the sun reached all the way to the foot of the wall. A woman from a nearby shop was outside with a cup of water. We asked her when people stood there."
+    },
+    {
+     "text": "“Mostly at lunch,” she said. “Some of us bring food from home. It's good to get out of the shop for a few minutes.”\nLan looked at me. “Lunch is a good time to have a seat.”\nShe was right about that spot. A seat could go there and get used right away. I would still spend the first money for the bus stop on shade. The two places needed different things.\nI would like someone from the city to take a walk with the people who use the street. I would ask them to go once in the morning, once at noon, and once when people are going home. They could stop where people stop and ask a few simple questions. How long have you been here? What are you waiting for? Where do you go when it gets hot?\nI would also ask the people who keep walking. A man who always goes home for lunch may say he would eat outside if he had a cool place to sit. A woman who walks an extra street to get to the bus might show us the trees that make her walk easier. The people we see standing by the wall can tell us a lot. The people who stay away from the street may have something to tell us, too."
+    },
+    {
+     "text": "And I would ask Lan to bring her father along if he felt like coming. I want to know where he would stop on his own walk home.\nIf I had to give the city my answer today, I would say yes to a few more seats where people already have shade and need to stop. I would put most of the money into making hot places cooler first. On our street, that means giving people shade where they get on the bus and finding room for trees where we can. By the wall, a seat could help the people who eat lunch there. Near the place where the woman waited for her sister, I would see if we could bring shade closer to the spot where her sister can pull over.\nI still pass the bench on my way to work. Some mornings the man with the bread is there. Last week he called out, “You're early today.” I sat down with him for a minute. He had time before he opened his shop, and I had time before work. By noon, we would both be gone and someone else would need a place to stop. I would like the city to think about that person, too."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "noon",
+     "def": "Twelve o'clock in the middle of the day."
+    },
+    {
+     "word": "shade",
+     "def": "A place where something keeps the sun off you."
+    },
+    {
+     "word": "roots",
+     "def": "The parts of a plant that grow down into the ground and take in water."
+    },
+    {
+     "word": "pavement",
+     "def": "A hard surface that people walk or drive on."
+    },
+    {
+     "word": "sunlight",
+     "def": "Light from the sun."
+    },
+    {
+     "word": "shelter",
+     "def": "A place with a roof where people can stay out of the sun or rain."
+    }
+   ],
+   "read_aloud": "There was a big tree farther down the street. I could have told her it was cooler there. But she had already told me why she needed to be right here. She could see her sister coming, and her sister could stop close to the rice.",
+   "questions": [
+    {
+     "q": "Why did Nam cross the street while he waited to get a key made?",
+     "choices": [
+      "To catch a bus",
+      "To stand in the shade",
+      "To buy some bread",
+      "To meet Lan"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Lan say her father might do if his legs hurt?",
+     "choices": [
+      "Ask for a ride",
+      "Walk to the corner",
+      "Stand by the wall",
+      "Sit in the sun"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does the man eat his bread on the bench in the morning?",
+     "choices": [
+      "He can eat without people knocking.",
+      "He is waiting for his sister.",
+      "He has left his key at home.",
+      "He wants to watch for the bus."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What would Nam pay for first at the bus stop?",
+     "choices": [
+      "A wider seat",
+      "A new sign",
+      "A roof for shade",
+      "A bigger bus"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Nam want city workers to visit the street at different times?",
+     "choices": [
+      "To see how shade and waiting spots change",
+      "To find out when the key shop opens",
+      "To count how many buses go by",
+      "To see when shops get their food"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Empty seat at noon",
+    "Lan's father needs rest",
+    "Breakfast on the bench",
+    "Waiting for a ride",
+    "Shade at the bus stop",
+    "Visits at different times"
+   ],
+   "dictation": [
+    "There was a bench a few steps away.",
+    "The man with the bread knew a different bench.",
+    "Shade gives them a place to stand while they wait."
+   ]
+  },
+  {
+   "id": "s5-u74-c5",
+   "n": 5,
+   "title": "Try Two Seats First",
+   "pages": [
+    {
+     "text": "On Saturday, my father and I walked home from the market with a bag of oranges. At the corner, he put the bag down and looked at a dog across the street. The dog had one foot in a bowl of water.\n“That dog has the right idea,” Dad said.\n“You want a bowl of water?”\n“I want to put my feet up.”\nHe laughed, but he left the bag on the ground for a little longer. I waited with him. Once we got home, he took two oranges out of the bag and gave me the bigger one.\nI still want our city to put more seats on its streets. I think of my father when I say that. I also think of the people who have to get through the same bit of street with bags, boxes, or a car. After reading what Minh, Hoa, and Nam wrote, I took another walk with a question in mind. If the city gave us just two seats to start with, where would I ask it to put them?\nI began at the place where Minh often picks people up. A woman came out of a shop with a bag in each hand. A car pulled over, and she put both bags down before she opened the door. Then she put the bags in, one at a time. A boy inside reached over to help her. In less than a minute, they were gone."
+    },
+    {
+     "text": "I had walked past that space many times and seen it empty. It was easy to think of it as free space. Watching the woman, I saw what an empty space can do. It gives a driver somewhere to pull over and gives a passenger time to get in. A minute later, the next person can use it.\nMinh asked me to think about the walk between the shop and the car. With two heavy bags, even a few more steps can matter. I would keep the places where drivers pick people up. A seat farther along the sidewalk could still help someone who gets there early, as long as they can see their ride coming.\nI went into Hoa’s shop and found her chair beside the door. While we talked, a man came in to buy a drink. He set his bag on the chair while he looked for his money. When he left, Hoa picked up the chair and carried it out to a woman who was waiting for her son.\n“See how far that chair gets in one morning?” Hoa said."
+    },
+    {
+     "text": "Next door, her neighbor was bringing a box inside. He held the door open with one foot. I stood back to give him room. When he came out again, I asked him to show me where he thought a seat could go.\nHe took me a little way down the street. There was a wide spot beside a wall, with a good view of the road. Hoa often stood there to talk with people. Her neighbor sometimes left boxes there for a few minutes while he opened his door. I could see why both of them had something to say about the spot. I asked when they used it, and we agreed to look at it again later in the day.\nNam’s question stayed with me. Where would I sit at noon? I went back to the wall when the shops were getting ready for lunch. The wide spot looked just as good from across the street. Then I stood there for a minute. The sun was on my face the whole time. I crossed back to the other side, where a tree kept a little patch of sidewalk cool."
+    },
+    {
+     "text": "I had been ready to say yes to the spot by the wall. I had seen it in the morning, when I do most of my walking. My father sometimes goes to the market later because he likes to see who is still there. Other people go out when they have a break from work. They get the same street at a different hour.\nI would look for two places with shade at the times people are likely to sit. I would go back in the morning and near lunch, and I would take another look late in the day. It costs very little to stand in a place twice.\nMy first choice would be under the tree near the market. The sidewalk gets wider there, and there is room well back from the curb. I walked past the tree with Dad on our next trip. Two people came toward us, walking side by side. We had room to pass. I asked Dad to stand where the seat might go and put his market bag at his feet. Then I walked past him again."
+    },
+    {
+     "text": "“Now sit down,” I said.\n“On what?” he said.\nHe had me there. We could guess how much room a seat would take up. Someone from the city could come with a real seat and see how much space it leaves. I would ask them to leave a wide gap for people going by, with room for a person in a wheelchair or someone pushing a cart. There should be room for a bag at the sitter’s feet, too. A seat by the market will soon have bags around it. That is part of how people will use it.\nFor the second seat, I would look near the clinic. The people I saw there that week often seemed to be waiting for someone. One woman came out, talked on her phone, and went back in. A few minutes later she came out again and looked up and down the street. I knew that little walk. I had done it myself while waiting for my brother to pick me up.\nThere is shade beside the clinic wall for much of the afternoon. I would ask the people who work there where a seat could fit. They know where people come out, where drivers stop, and what happens when several people leave at once. I would also talk to the people who clean the sidewalk and bring things into the building. They may use the space early in the morning, before I ever see it."
+    },
+    {
+     "text": "One seat would be on a route people take with their shopping. The other would be near a place where people wait for a ride. The city could learn something different from each one.\nI would give the two seats a trial of a few weeks. On some days, a person from the city could stop by for twenty minutes in the morning. On other days, they could come at lunch or after work. They could keep a tally of how many people sit, see where people put their bags, and watch what happens when the sidewalk gets busy. They could also see who uses the seats. A person might stop halfway home, or a shop worker might come out to eat lunch.\nI would ask a few people what brought them there. A man who sits for two minutes might tell you he can now walk all the way to the market. A woman who sits for twenty might tell you she is waiting for her sister. From across the street, all you see is two people sitting down."
+    },
+    {
+     "text": "I would ask people going by how they find the space, too. Someone who walks past every day may have a good idea about where a seat could fit better.\nAt the end of the trial, I would like the city to come back and talk with the people nearby. Hoa could say whether people still ask for her chair. Her neighbor could say what happens when he brings in his boxes. Minh could tell us whether he has the space he needs to pick people up. And Nam would probably want to know who was out there at noon.\nIf a seat makes it hard to get through, the city could move it a little and see what changes. If it stays empty, I would ask people when they pass by and where they already stop. The answer might be as simple as a tree a little farther down the street. Some answers will take more time. I would keep watching a seat after a move, since even a small change can make it easier for one person to sit and harder for another to pass."
+    },
+    {
+     "text": "Then the city could decide where to spend money on more seats. By then it would have a few weeks of ordinary days to think about.\nMy father and I went past the market tree again on Sunday. This time we were on our way out. I asked him if he would use a seat there.\n“On the way back,” he said. “I haven’t bought anything yet.”\n“What if you went on your own?”\nHe looked down the street. “I might go a little farther. I haven’t been to the fish shop in a while.”\nI had been thinking about getting him home with his oranges. He was thinking about fish. That is one reason I care about where we put the seats. A place to rest can give someone a choice about where to go next. My father may use it to get home, or he may use it to get a little farther from home and see what is for sale.\nI would ask the city to start with two seats in shady places, with room to walk and space for cars to pick people up. Give people a few weeks to use them. Then come back and ask how their walks have changed."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "patch",
+     "def": "A small area that is different from the area around it."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the road and the place where people walk."
+    },
+    {
+     "word": "gap",
+     "def": "An open space between two things."
+    },
+    {
+     "word": "wheelchair",
+     "def": "A chair with wheels for someone who has trouble walking."
+    },
+    {
+     "word": "route",
+     "def": "The way you go from one place to another."
+    },
+    {
+     "word": "trial",
+     "def": "A short period when you try something to see how well it works."
+    },
+    {
+     "word": "tally",
+     "def": "A count you keep as things happen."
+    }
+   ],
+   "read_aloud": "He looked down the street. “I might go a little farther. I haven’t been to the fish shop in a while.”\nI had been thinking about getting him home with his oranges. He was thinking about fish. That is one reason I care about where we put the seats. A place to rest can give someone a choice about where to go next.",
+   "questions": [
+    {
+     "q": "Why does Lan want to keep the places where drivers pull over?",
+     "choices": [
+      "Shops can put chairs there.",
+      "People can get into cars nearby.",
+      "The spaces are cool at noon.",
+      "People can sell oranges there."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Lan find when she goes back to the wide spot near lunch?",
+     "choices": [
+      "Hoa has put a chair there.",
+      "The neighbor has closed his door.",
+      "A driver is waiting there.",
+      "The sun shines on the spot."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where would Lan look for a place for the second seat?",
+     "choices": [
+      "Near the clinic",
+      "Inside the market",
+      "At the fish shop",
+      "Outside her own home"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Lan want the city to do before buying more seats?",
+     "choices": [
+      "Buy a seat for every shop",
+      "Ask drivers to stop farther away",
+      "Watch how people use the two seats",
+      "Count the bags at the market"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where might Lan’s father go if he can rest along the way?",
+     "choices": [
+      "The clinic",
+      "The fish shop",
+      "Hoa’s shop",
+      "Minh’s home"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Dad’s walk home",
+    "Places for car pickups",
+    "Shade at busy times",
+    "Room to walk past",
+    "Watch and ask people",
+    "Dad’s fish shop trip"
+   ],
+   "dictation": [
+    "On Saturday, my father and I walked home from the market with a bag of oranges.",
+    "I would give the two seats a trial of a few weeks.",
+    "A place to rest can give someone a choice about where to go next."
+   ]
+  }
+ ]
+}

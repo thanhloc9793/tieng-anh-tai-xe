@@ -1,0 +1,615 @@
+{
+ "unit": 2,
+ "title": "Where Did the Bridge Go?",
+ "kind": "Mystery",
+ "names": [
+  "Mia",
+  "Ben",
+  "Rose"
+ ],
+ "keys": [
+  "Mia and Rose",
+  "The missing wooden bridge",
+  "A red thread",
+  "Water from the ceiling",
+  "One wavy wheel mark",
+  "A torn red towel",
+  "Rose fixes the bridge",
+  "A tiny bus crosses"
+ ],
+ "journal": [
+  "What does Mia find beside the empty spot? What would you look for next?",
+  "Write about a time rain changed where you drove or stopped for work.",
+  "How do the wheel marks help Mia and Ben? Where would you look after the trail ends?",
+  "Think of a street corner you often pass while driving for work. What small detail tells you where you are?"
+ ],
+ "opinion": [
+  "Do you think Ben is right about why the bridge is gone? Why?",
+  "Do you think Mia was right to go after the man with the box? Why?",
+  "Do you think the wavy line is the best clue so far? Why?",
+  "Do you think Mia should call out to Rose before going in? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from the missing bridge to what happens when it comes back.",
+ "model_summary": "Mia and her grandmother, Rose, build a little bridge for a model of their town. On the day people come to see it, the bridge is gone. Mia finds a red thread and sees water dripping where the bridge stood. She and Ben follow a wavy wheel mark to the back door. Across the yard, they find Rose's cart and a torn red towel. Rose used them to carry the bridge away from the water. After she fixes a loose board, they put the bridge back just in time for the first visitor.",
+ "chapters": [
+  {
+   "id": "s5-u2-c1",
+   "n": 1,
+   "title": "A River With No Bridge",
+   "pages": [
+    {
+     "text": "Mia pushed open the town hall door with her shoulder. She had a box of tiny trees in one hand and two paper bags in the other. One bag held her lunch. The other held the houses that kept falling over on the way to school.\n“Please let those be the houses,” she said as she heard something go bump inside a bag.\nThe big clock in the hall said ten. The first visitors would come at eleven. That gave her a whole hour to put out the trees, stand up the houses, and see if the tiny blue bus could make it all the way across the bridge.\nHer grandmother, Rose, had said the bus was too wide. Mia had measured it with her finger and said it would fit. Then Rose had held up her own finger, which was quite a bit wider, and they had both laughed.\nMia set the bags down beside the model of the town. She took the bus from her coat pocket and set it on the road by the river.\nThe road went past the school and turned at the store. Mia rolled the bus around the turn. Then she stopped so fast that the bus fell on its side."
+    },
+    {
+     "text": "The road ended at the water.\nMia stared at the river. It was only blue paint, but without the bridge it looked much wider. On the far side, the road picked up again, as if nothing had happened. She set the bus on its wheels and left it there by the water.\nShe and Rose had built the bridge at Rose’s kitchen table. Mia had held each piece of wood while Rose put it in place. They had used sandpaper to make the top smooth, then put a little rail on each side. Rose had made the rails from two sticks Mia found under a tree.\nYesterday, they had carried the bridge to the hall in a shoe box. Mia could still hear the little tap it made when Rose set it down across the river.\nShe looked under the table. The shoe box was there. She pulled it out and lifted the lid.\nInside was one brown leaf.\n“What are you doing down there?”\nMia looked up. Ben was standing at the end of the table with a roll of tape around his wrist."
+    },
+    {
+     "text": "“Looking for our bridge.”\n“Did it fall?”\n“I hoped it did.” Mia looked down at the leaf in the box. “It would be easy to find if it fell.”\nBen got down on his hands and knees. He checked under the next table and behind the chairs along the wall. Mia stood up in time to see him reach under a chair and pull out a sock.\n“Please tell me you made this, too,” he said.\n“Put that back.”\nHe did. Then he came over and looked at the river. “Maybe somebody thought it was a toy.”\nMia wanted to say that no one would take a bridge right out of a town. But Ben was looking at the bus, and she could see what he meant. The bus was a toy. If you picked up the bridge and held it in your hand, it might look like one, too.\n“We could make another one,” Ben said. He took the tape off his wrist. “How much time do we have?”\nMia looked up at the clock. The long hand had hardly moved. She wished that made her feel better."
+    },
+    {
+     "text": "“You should have seen Rose make those little rails,” she said. “She broke one and went all the way back to the tree with me to find a stick just like it.”\nBen set the tape down. “Okay. Where did you last see it?”\n“Right here. We left it on the model when we went home.” Mia pointed to the place where the road met the river. “Rose wanted to see if it sat flat. I got down low to look while she pressed on one end.”\nMia bent down the way she had the day before. At that height, the school looked almost big enough to walk into. She moved her head a little so she could see past it.\nSomething red caught her eye. It was just below the road, on the side of the wooden board that held the town.\n“Do you see that?” Mia asked.\nBen bent down beside her. “The nail?”\n“Right next to it. That red bit.”\nA little piece of red thread was caught under the head of the nail. Mia took hold of the loose end and pulled. For a second she thought it would break. Then it came free and lay across the tip of her finger."
+    },
+    {
+     "text": "“Was that there yesterday?” Ben asked.\nMia shook her head. “I looked right at that nail. I told Rose it might catch on something.”\nShe held her finger close to the empty place over the river. Nothing in that part of the model was red. The bridge was plain wood, and the only red house was still in her bag.\nBen put his mouth close to her hand. Mia pulled it away.\n“I was only going to see if it would move,” he said.\n“It will if you blow on it.” She laid the thread in the shoe box and put the lid back on. “Come on. Let’s find out who’s been in here this morning.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "model",
+     "def": "A small copy of a place or thing."
+    },
+    {
+     "word": "stared",
+     "def": "Looked at something for a long time."
+    },
+    {
+     "word": "sandpaper",
+     "def": "Rough paper you rub on wood to make it smooth."
+    },
+    {
+     "word": "rail",
+     "def": "A long piece along the side of a bridge that helps keep people from falling."
+    },
+    {
+     "word": "lid",
+     "def": "The top piece that closes a box."
+    },
+    {
+     "word": "wrist",
+     "def": "The part where your hand joins your arm."
+    },
+    {
+     "word": "nail",
+     "def": "A small, sharp piece of metal that can hold pieces of wood together."
+    },
+    {
+     "word": "thread",
+     "def": "A very thin string used to make or fix clothes."
+    }
+   ],
+   "read_aloud": "Mia stared at the river. It was only blue paint, but without the bridge it looked much wider. On the far side, the road picked up again, as if nothing had happened. She set the bus on its wheels and left it there by the water.",
+   "questions": [
+    {
+     "q": "When will the first visitors arrive?",
+     "choices": [
+      "At nine",
+      "At ten",
+      "At eleven",
+      "At twelve"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who helped Mia build the bridge?",
+     "choices": [
+      "Rose",
+      "Ben",
+      "Her teacher",
+      "Her mother"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mia find inside the shoe box?",
+     "choices": [
+      "A sock",
+      "A tiny tree",
+      "A roll of tape",
+      "A brown leaf"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Ben think someone may have thought the bridge was?",
+     "choices": [
+      "A chair",
+      "A toy",
+      "A box",
+      "A house"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Mia find the red thread?",
+     "choices": [
+      "On the bus",
+      "Inside a bag",
+      "Under the head of a nail",
+      "On a chair"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "One hour before visitors",
+    "Mia rolls the bus",
+    "The bridge is gone",
+    "Ben looks under chairs",
+    "Maybe it looked like a toy",
+    "Red thread on a nail"
+   ],
+   "dictation": [
+    "Mia set the bags down beside the model of the town.",
+    "A little piece of red thread was caught under the head of the nail.",
+    "Mia looked down at the leaf in the box."
+   ]
+  },
+  {
+   "id": "s5-u2-c2",
+   "n": 2,
+   "title": "The Wrong Red Thread",
+   "pages": [
+    {
+     "text": "Mia held the little piece of red thread in her open hand. It was so short that if she closed her fingers, she couldn't feel it at all. She leaned over the table again. There was the blue river she and Grandma Rose had painted. There were the two roads that were supposed to meet at the bridge. Now they just stopped.\nThe front door of the town hall opened. A man in a red sweater stepped out with a long box in his arms. When he turned to pull the door shut with his foot, Mia saw that the box was just about as long as the missing bridge.\n\"Ben,\" she said. \"Look at his sweater. It's the same red.\"\nBen turned just in time to see the door close.\n\"I didn't see it,\" he said.\n\"Come on, then!\"\nMia closed her hand around the thread and ran. The man was already at the bottom of the steps. He turned toward the side of the building, where Mia couldn't see him anymore.\n\"Wait!\" Mia called.\nThe man stopped just past the corner. Mia ran down the steps and nearly went past him. He had set one end of the box on a low wall and was holding up the other end with both hands."
+    },
+    {
+     "text": "\"Could you help me with the door?\" he asked. \"I got all the way out here before I remembered it opens toward me.\"\nThere was a side door right behind him. Ben caught up and pulled it open. The man carried the box inside and set it down on a chair.\n\"Thanks,\" he said. \"Now, did you want me for something?\"\nMia looked at the box. It would have been much easier if it had been open and she could just look in. Now she had to ask, and all at once she wasn't sure how to do it.\n\"We made a bridge,\" she said at last. \"A little wooden one. It was on the big table. Did you see it in there?\"\nThe man looked back at the box. \"Is that why you ran out after me?\"\nMia nodded. \"Ours would fit in there.\"\n\"Well, have a look,\" the man said.\nHe lifted the lid. Inside were rows of little paper flags on sticks. There were blue ones, yellow ones, and even red ones. When he picked up a blue one, the paper made a soft sound against the others."
+    },
+    {
+     "text": "\"They're for the children who come to see the town,\" he said. \"Would you like one?\"\nMia shook her head. The man leaned over the box to put the blue flag back. His sleeve brushed against her hand. The cloth was as smooth as a T-shirt. She looked closely at it and then opened her hand. The little red thread was soft, with tiny hairs that stuck out in every direction. The man's sweater had no little hairs like that, even where the cloth came together at the end of his sleeve.\n\"Find something?\" Ben asked.\n\"Yes,\" Mia said, and the man looked up.\nShe held out her hand so Ben could see. \"I found out I had the wrong red.\"\nThe man offered them a flag again before they left. This time Mia took a blue one. She held it by the stick as she and Ben went back to the big room.\n\"Grandma Rose made me hold the bridge while she put the last board on,\" Mia said. \"My arms got tired, and she said I could put it down. Then I didn't want to. I wanted to be the one who set it over the river.\""
+    },
+    {
+     "text": "\"Did you get to?\" Ben asked.\n\"Yes. And I put a little bus on it to see if it would fit. It did, with just a bit of room on each side.\"\nWhen they reached the table, Mia put the flag down beside the little bus. It was still on the road where she had left it. She set the red thread beside the flag so she could use both hands. Then she moved the bus up to the end of the road with one finger. She stopped it just before its front wheels went over the edge.\n\"That's as far as you go,\" she told it.\nMia was about to pull the bus back when a drop of water landed on the back of her hand. She looked across the table at Ben. Both of his hands were flat on the table.\n\"Did you feel that?\" she asked.\n\"Feel what?\"\nAnother drop hit the table. It landed so close to the red thread that Mia picked the thread up again. Then she looked up. There was a dark mark on the ceiling. As she watched, a drop grew in the middle of it. The drop hung there for a second before it fell. This one landed right on the blue river.\nMia took the bus off the road. She bent down until her eyes were level with the table. If the bridge had been there now, the drop would have landed right in the middle of it.\n\"Ben,\" she said, still looking at the place where the bridge belonged. \"How long do you think that's been dripping?\"\nBen looked up too. Before he could answer, another drop fell."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sweater",
+     "def": "a warm piece of clothing you wear over your chest and arms"
+    },
+    {
+     "word": "flags",
+     "def": "pieces of cloth or paper with colors or pictures, often held up on sticks"
+    },
+    {
+     "word": "sleeve",
+     "def": "the part of a shirt or coat that covers your arm"
+    },
+    {
+     "word": "ceiling",
+     "def": "the top part of the inside of a room"
+    },
+    {
+     "word": "dripping",
+     "def": "falling one drop at a time"
+    }
+   ],
+   "read_aloud": "Another drop hit the table. It landed so close to the red thread that Mia picked the thread up again. Then she looked up. There was a dark mark on the ceiling. As she watched, a drop grew in the middle of it. The drop hung there for a second before it fell. This one landed right on the blue river.",
+   "questions": [
+    {
+     "q": "Why did Mia run after the man?",
+     "choices": [
+      "He called her name.",
+      "His sweater matched the thread, and his box could hold the bridge.",
+      "He dropped the little bus.",
+      "He had a piece of red thread in his hand."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was inside the long box?",
+     "choices": [
+      "Wooden boards",
+      "Little buses",
+      "Blue paint",
+      "Paper flags"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did the man's sleeve feel?",
+     "choices": [
+      "Smooth like a T-shirt",
+      "Rough like wood",
+      "Wet like a towel",
+      "Sticky like paint"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mia move to the end of the little road?",
+     "choices": [
+      "The flag",
+      "The box",
+      "The bus",
+      "The thread"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where was the water coming from?",
+     "choices": [
+      "The front door",
+      "The ceiling",
+      "Under the table",
+      "The man's box"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Man in red",
+    "Long box",
+    "Paper flags inside",
+    "Smooth sweater",
+    "Water on Mia's hand",
+    "Drops above the river"
+   ],
+   "dictation": [
+    "The man was already at the bottom of the steps.",
+    "Inside were rows of little paper flags on sticks.",
+    "This one landed right on the blue river."
+   ]
+  },
+  {
+   "id": "s5-u2-c3",
+   "n": 3,
+   "title": "The Wavy Line",
+   "pages": [
+    {
+     "text": "Another drop fell from the ceiling. It hit the little river right where the bridge should have been.\n\"We need to move the town,\" Mia said.\nBen put both hands under one end of the model. \"That's a big job for two people.\"\n\"Good thing it's a small town.\"\nMia held the other end. They lifted the model just high enough to move it. A little white house began to slide. Mia caught it with her chin and held very still.\n\"Left,\" she said. It was hard to talk with a house under her chin.\n\"My left or your left?\"\n\"Away from the rain, Ben.\"\nThey set the model down at the dry end of the table. Mia put the white house back beside the road. Now all the houses were safe, but there was still no way to get from one side of the river to the other.\nBen went to get a cup for the water. Mia bent down to see if any of the little people had fallen off. That was when she saw the two lines on the floor."
+    },
+    {
+     "text": "The floor under the table was dusty. Mia could see the places where her shoes had left marks. The two lines were much thinner than her shoe marks, and they ran along the floor together.\nOne line went straight. The other went from side to side. It came close to the first line, then moved away again. Mia held her finger just above it and followed each turn.\nBen came back with a cup. He set it where the water was falling. A drop hit the bottom with a little tap.\n\"Come down here,\" Mia said. \"And watch where you put your feet.\"\nBen got down beside her. For a moment, neither of them said anything. The cup went tap again.\n\"Two wheels,\" he said at last.\n\"One of them couldn't go straight. Look at this wavy line.\"\nBen moved his head to see farther under the table. Then he looked up at Mia. \"That looks like Rose's cart.\"\nMia had been looking for a person with a long box. She hadn't thought about someone rolling the bridge away.\n\"Why Grandma's cart?\" Mia asked."
+    },
+    {
+     "text": "\"I helped her bring some books in on it last week,\" Ben said. \"She let me push. One of the wheels kept shaking. I thought I was doing something wrong.\"\n\"What did Grandma say?\"\n\"She told me to slow down or the books would learn to fly.\"\nMia laughed. She could hear Rose saying that. She could even see her walking beside the cart with one hand on the books, just in case.\nMia looked from the wheel marks to the wet spot on the table. She had spent so much time looking at the little piece of red thread that she hadn't stopped to think about the water. If Rose had seen it falling, she would have done something. Rose never waited for a small problem to get big.\n\"Maybe she came for the bridge,\" Mia said.\n\"Then why didn't she tell you?\"\nMia thought about that for a second. \"Maybe she thought she'd be back by now.\"\nBen stood up. \"Let's see where the cart went.\"\nMia looked down at the lines again. At last, she had something she could follow."
+    },
+    {
+     "text": "The lines were easy to see near the table. Farther away, where more people had walked, Mia could see only bits of them. She went slowly, with her eyes on the floor.\nAt the end of a row of chairs, the straight line went under one of the legs. Mia stopped.\n\"Here,\" Ben called from the other side of the row.\n\"How do you know those are the same marks?\" Mia asked.\n\"This one still has its wiggle.\"\nMia went around the chairs. Sure enough, one line went from side to side just as it had under the table. Now the two lines went right past the last chair and into the short hall at the back of the building.\nIt was darker there. Ben held his hand against the wall as they walked. Mia kept her eyes on the wavy line. Each time it grew hard to see, she looked a little farther ahead until she found it again.\nThen Ben stopped so fast that Mia almost walked into him.\n\"It's the back door,\" he said.\nBoth wheel marks went right up to it."
+    },
+    {
+     "text": "Mia pushed the back door open. Cool air came in, and she could hear rain hitting the ground. She leaned out as far as she could with both feet still inside.\nJust outside the door, there was a wide puddle. Mia waited for the water to go still so she could look through it. But every time one drop hit the puddle, another hit beside it.\n\"Can you see the lines?\" Ben asked.\nMia looked to the left, then to the right. There was a little dirt along the wall, but it had all turned to mud. There wasn't a wheel mark anywhere she could see. The rain had washed the trail away.\n\"We got all the way to the door,\" Ben said. He sounded as if he wanted the floor to give them just one more line.\nBehind them, another drop hit the cup. From here, the sound was so small Mia could hardly hear it.\nShe looked down at the place where the wavy line ended. The cart had kept going. She wished she could have heard that shaky wheel roll away."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wavy",
+     "def": "Going from side to side in soft turns."
+    },
+    {
+     "word": "dusty",
+     "def": "Covered with a thin layer of dry dirt."
+    },
+    {
+     "word": "wheel",
+     "def": "A round part that turns so something can roll."
+    },
+    {
+     "word": "cart",
+     "def": "Something with wheels that you push or pull to carry things."
+    },
+    {
+     "word": "wiggle",
+     "def": "A small move from side to side."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "trail",
+     "def": "A line of marks you can follow."
+    }
+   ],
+   "read_aloud": "The floor under the table was dusty. Mia could see the places where her shoes had left marks. The two lines were much thinner than her shoe marks, and they ran along the floor together.\nOne line went straight. The other went from side to side. It came close to the first line, then moved away again.",
+   "questions": [
+    {
+     "q": "Why do Mia and Ben move the model?",
+     "choices": [
+      "To make room for chairs",
+      "To keep it dry",
+      "To find a cup",
+      "To show it to Rose"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is different about the two wheel marks?",
+     "choices": [
+      "One is much darker",
+      "One is much wider",
+      "One is much shorter",
+      "One goes from side to side"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How does Ben know about the shaky wheel?",
+     "choices": [
+      "He pushed the cart last week",
+      "He saw Rose fix it",
+      "Mia told him about it",
+      "He heard it outside"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where do the wheel marks lead?",
+     "choices": [
+      "To the front steps",
+      "To a room full of books",
+      "To the back door",
+      "To the big table"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why can't Mia follow the marks outside?",
+     "choices": [
+      "The door is locked",
+      "The rain washed them away",
+      "The chairs hide them",
+      "It is too dark"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Move the model",
+    "Two wheel marks",
+    "One wavy line",
+    "Rose’s shaky wheel",
+    "Follow the marks",
+    "Rain washes them away"
+   ],
+   "dictation": [
+    "They lifted the model just high enough to move it.",
+    "It came close to the first line, then moved away again.",
+    "There wasn't a wheel mark anywhere she could see."
+   ]
+  },
+  {
+   "id": "s5-u2-c4",
+   "n": 4,
+   "title": "Across the Yard",
+   "pages": [
+    {
+     "text": "At the back door, the two lines in the dust came to an end. Beyond them was a wide, wet yard. Mia could see where the water ran under the gate, but she couldn't see a single wheel mark.\nBen leaned out. A drop from the roof hit him right on the nose.\n\"Well,\" he said, wiping it off, \"if I were a cart, I wouldn't want to go out there.\"\nMia almost laughed. Then she looked back at the hall. From here she could see the blue paper river on the table. The road ran right up to the water and stopped. She and Rose had made sure the ends of the bridge fit the road just right. They had moved it a little to the left, then a little to the right, until Rose had said, \"There. Now the people on both sides can come over for dinner.\"\nMia wanted the first visitors to see that little road go somewhere.\nShe turned back to the yard. Across it, something red moved in the wind.\n\"What's that?\" Mia asked."
+    },
+    {
+     "text": "Ben came up beside her. \"A towel, I think.\"\nIt hung from a hook beside a door on the far side of the yard. Mia knew that door. Rose had a room there where she fixed things. People brought her chairs that shook and boxes that wouldn't close. Sometimes Mia sat with her while she worked. Rose always found something for her to do, even if it was just holding a board with both hands.\nMia opened her hand. The little red thread was still there. She had held it so long that it had left a line on her skin.\n\"I know,\" said Ben. \"The last red thing we saw turned out to be a sweater.\"\n\"And the last box had flags in it,\" said Mia. \"But the marks led to this door. Where would Rose go if she came this way?\"\nBen looked across the yard again. \"There. That's where she keeps her tools.\"\nMia closed her hand over the thread. \"Come on. Let's see if her cart is there, too.\"\nMia took three quick steps and jumped over the first puddle. She landed with one foot in the next one. There was a cold splash, and water ran into her shoe."
+    },
+    {
+     "text": "\"That was a good jump,\" Ben called.\n\"The first half was,\" Mia called back.\nThey ran the rest of the way side by side. Ben got to the far wall first and put out his hand to stop himself. Mia stopped beside him. Above them, the roof stuck out far enough to keep off most of the rain.\nRose's cart stood right by the door. One of its wheels was turned a little to the side. Ben gave the handle a small push. The cart went forward, and that wheel went left, then right.\n\"Just like the line in the hall,\" he said.\nMia bent down. The bottom of the cart was wet. It was empty except for a little scrap of wood. She picked it up, then set it back. Rose carried small pieces of wood around all the time. This one could have come from any of the things she fixed.\nThen Ben pointed up. \"Look at the towel.\"\nOne corner of the towel was torn. A few loose threads hung down where the cloth had come apart. Mia reached up to hold the corner still. Ben held out his hand so she could put the little red thread in it."
+    },
+    {
+     "text": "\"Bring it closer,\" she said.\nHe lifted his hand until the thread was right next to the torn corner. The reds looked the same. When Mia looked closer, she could see a bit of white in both, too.\n\"See that?\" she said. \"Right there.\"\nBen moved his hand a little so the light fell on it. \"I see it. Do you think the towel caught on the nail?\"\nMia pictured the nail by the empty spot on the table. She could almost see the towel pulling tight as someone lifted it away.\n\"Maybe,\" she said. \"But why would Rose need a towel at our table?\"\nBen looked up at the water coming off the roof. Mia thought about the drop that had landed on her hand in the hall. It had fallen right where the bridge should have been.\nShe let go of the corner. \"Oh,\" she said.\nFor a moment Mia just stood there. She remembered how Rose had carried the bridge to the hall that morning, with both hands under it. Mia had offered to take one end, but Rose had asked her to get the door. They had stopped at that door while Mia worked out how to pull it open without bumping the bridge."
+    },
+    {
+     "text": "Ben held out the thread. Mia took it back and slipped it into her pocket.\n\"Should we knock?\" he asked.\nMia stepped into the doorway. The door was open just a little. She lifted her hand, but before she could touch it, she heard a short tap from inside. After a moment came another. She knew that sound from all the times she had sat in the room with Rose. Usually there would be a third tap, but this time there was a long wait.\nMia turned to Ben. He had heard it, too. He leaned closer to the door, and so did she.\nThen Rose said, \"Hold that end steady for me, will you?\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "splash",
+     "def": "the sound or movement of water when something hits it"
+    },
+    {
+     "word": "scrap",
+     "def": "a small piece left over from something bigger"
+    },
+    {
+     "word": "torn",
+     "def": "pulled apart or split open"
+    },
+    {
+     "word": "loose",
+     "def": "free to move because it is not held tight"
+    },
+    {
+     "word": "doorway",
+     "def": "the opening you walk through at a door"
+    },
+    {
+     "word": "steady",
+     "def": "still, without moving or shaking"
+    }
+   ],
+   "read_aloud": "Rose's cart stood right by the door. One of its wheels was turned a little to the side. Ben gave the handle a small push. The cart went forward, and that wheel went left, then right.\n\"Just like the line in the hall,\" he said.",
+   "questions": [
+    {
+     "q": "What did Mia see moving in the wind across the yard?",
+     "choices": [
+      "A paper flag",
+      "A red towel",
+      "A tree branch",
+      "A red sweater"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Rose use the room across the yard for?",
+     "choices": [
+      "Reading books",
+      "Making dinner",
+      "Growing plants",
+      "Fixing things"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happened when Ben pushed the cart?",
+     "choices": [
+      "One wheel moved side to side",
+      "A wheel fell off",
+      "The cart hit the door",
+      "Water fell out"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mia see in both the thread and the torn corner?",
+     "choices": [
+      "A drop of water",
+      "A piece of wood",
+      "A bit of white",
+      "A tiny nail"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mia hear Rose ask someone to do?",
+     "choices": [
+      "Open the door",
+      "Hold one end still",
+      "Bring her the cart",
+      "Move the table"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A towel across the yard",
+    "A wet shoe",
+    "Rose's cart by the door",
+    "Threads that match",
+    "Water over the bridge spot",
+    "Rose's voice inside"
+   ],
+   "dictation": [
+    "Across it, something red moved in the wind.",
+    "It hung from a hook beside a door on the far side of the yard.",
+    "A few loose threads hung down where the cloth had come apart."
+   ]
+  },
+  {
+   "id": "s5-u2-c5",
+   "n": 5,
+   "title": "The Bridge Goes Home",
+   "pages": [
+    {
+     "text": "Mia pushed the door open. Rose was at her workbench with the woman who lived next door. The woman held one end of the little wooden bridge. Rose had her thumb on a board that stuck up.\n“You found it!” Mia cried.\nRose looked up. “You mean you found it. I knew where it was.”\n“Did you know we were looking for it?”\nRose took her hand off the board. One end came up again. “Oh, Mia. I thought I'd be back before you got to the hall.”\nMia went over to the workbench. In the town model, she could put two fingers under the bridge and touch the blue river. Here, with nothing but a big brown table under it, the bridge looked very small.\n“Is that the board we put in last?” she asked.\n“It is.” Rose pushed it down again. “I saw it come up when I set the bridge down here. A little glue should hold it.”\nBen took a step closer. “How did it get all the way out here?”\n“I went into the hall to see if you needed help,” Rose said. “You weren't there yet. Then I heard a little tap. I put my hand on the bridge, and the wood was wet.”"
+    },
+    {
+     "text": "“One drop landed right on my hand,” Mia said.\n“I knew more would come down. I wrapped the bridge in that old red towel and put it on my cart. By the time I got here, one side of the towel was soaked.”\nMia looked back at the towel by the door. “Did it get caught on something?”\n“It did. I felt a pull as I lifted the bridge. I thought I'd caught the towel on the edge of the table.”\n“It was the nail,” Mia said. “There was a scrap of red thread on it. I thought it came from a sweater. I even ran after a man with a long box.”\n“What was in the box?” asked Rose.\n“Paper flags.”\n“Did you tell him why you wanted to see inside?”\nMia shook her head. “He probably thinks I really like flags.”\n“Then we found two lines on the floor,” Mia said. She drew a straight line in the air with one finger. With the other, she drew a line that went from side to side.\n“I knew that wheel,” Ben said. “It makes the whole cart shake when it gets going.”"
+    },
+    {
+     "text": "“The lines got us as far as the back door,” Mia said. “The rain had washed away the marks outside. Then I saw the red towel across the yard.”\nRose looked out at the cart. “I've been meaning to fix that wheel.”\n“Could you leave it for one more day?” Ben asked. “We might need to find you again.”\nRose laughed. She took a clamp from her toolbox and put it over the board to hold it down while the glue set. Mia bent close to look. The board lay even with the others now.\n“When the bridge was gone, I kept thinking about the empty spot,” Mia said.\nRose pulled up a chair for her. “Next time I move something of yours, I'll leave you a note right in that spot.”\nThey waited a few minutes for the glue to set. Then Rose took the clamp off. Mia ran her finger over the board. It stayed down.\nFrom across the yard came the sound of a door closing.\n“That might be someone coming to open the hall,” Ben said."
+    },
+    {
+     "text": "“I'll carry it,” Mia said, and slid her hands under the bridge.\nRose opened the door. The rain had slowed to a few drops. Mia took small steps across the yard. Ben went ahead to hold the back door open for her.\nInside the hall, a drop of water hit the floor where the table had been. A bowl was catching the drops now. Ben had moved the model close to the front doors. From there, Mia could see people waiting on the steps outside.\nShe lowered the bridge into the empty spot. One end sat a little crooked, so she moved it until both ends met the road. Ben set the tiny yellow bus beside the little school.\nAt the front of the hall, Rose turned the key. Mia heard the doors open behind her.\nThe first visitor was a little boy in shoes with wet toes. He walked along the table with his hands behind his back. He stopped when he saw the yellow bus.\n“Can I move it?” he asked.\nMia looked at Rose, who gave her a small nod."
+    },
+    {
+     "text": "“Sure,” Mia said. “Where's it going?”\nThe boy thought about it. “Home. School's over.”\nHe rolled the bus past the school and down the gray road. At the river, he stopped. Mia could see one little wheel resting on the board Rose had fixed.\n“Is the bridge open?” he asked.\n“It just opened,” Mia said.\nHe pushed the bus across. It made a soft sound on the wood. On the other side, he parked it by a house and called to someone behind him.\n“Look! I found our house!”\nBy then, more people had come in. Mia moved over to make room for them. She could still see the yellow bus between two visitors. Its trip was over, but the boy was already showing someone else how to get across the river."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "workbench",
+     "def": "A strong table where you make or fix things."
+    },
+    {
+     "word": "thumb",
+     "def": "The short, thick part of your hand that can touch each finger."
+    },
+    {
+     "word": "wrapped",
+     "def": "Put paper or cloth around something to cover it."
+    },
+    {
+     "word": "soaked",
+     "def": "Very wet all the way through."
+    },
+    {
+     "word": "clamp",
+     "def": "A tool that holds something in place."
+    },
+    {
+     "word": "toolbox",
+     "def": "A box for keeping tools."
+    },
+    {
+     "word": "crooked",
+     "def": "Turned to one side when it should be straight."
+    }
+   ],
+   "read_aloud": "The first visitor was a little boy in shoes with wet toes. He walked along the table with his hands behind his back. He stopped when he saw the yellow bus.\n“Can I move it?” he asked.\nMia looked at Rose, who gave her a small nod.\n“Sure,” Mia said. “Where's it going?”",
+   "questions": [
+    {
+     "q": "What was Rose fixing on the bridge?",
+     "choices": [
+      "A wheel",
+      "A loose board",
+      "A little flag",
+      "A piece of road"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Rose move the bridge?",
+     "choices": [
+      "She wanted to paint it.",
+      "She needed more room.",
+      "She wanted to hide it.",
+      "Water was falling on it."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What left a line that went from side to side?",
+     "choices": [
+      "A wheel on Rose's cart",
+      "The wet red towel",
+      "A boy's wet shoes",
+      "The little yellow bus"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Rose say she would leave next time?",
+     "choices": [
+      "A piece of wood",
+      "A red towel",
+      "A note",
+      "A paper flag"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where did the first visitor say the bus was going?",
+     "choices": [
+      "To school",
+      "Home",
+      "To the town hall",
+      "To Rose's workroom"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The loose board",
+    "Water on the bridge",
+    "The red towel",
+    "The shaking wheel",
+    "The bridge goes back",
+    "The bus crosses"
+   ],
+   "dictation": [
+    "She drew a straight line in the air with one finger.",
+    "He rolled the bus past the school and down the gray road.",
+    "The board lay even with the others now."
+   ]
+  }
+ ]
+}

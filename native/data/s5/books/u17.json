@@ -1,0 +1,627 @@
+{
+ "unit": 17,
+ "title": "The Boat Behind the Wall",
+ "kind": "Mystery",
+ "names": [
+  "Nora",
+  "Ben",
+  "Mr. Reed"
+ ],
+ "keys": [
+  "Missing wooden boat",
+  "Lines in the dust",
+  "Bell behind the wall",
+  "String on back door",
+  "Old photo shows door",
+  "Boat on hidden cart",
+  "Ben opened the door",
+  "Bell opens the fair"
+ ],
+ "journal": [
+  "What would you look at first if you were standing by the empty shelf?",
+  "Think of a sound you hear while driving for work in your city. What does it tell you?",
+  "Which detail in the old photo helps Nora most? Explain how she uses it.",
+  "Write about a time you found the cause of a small problem while driving for work."
+ ],
+ "opinion": [
+  "Do you think Ben was right to guess that someone took the boat? Why?",
+  "Do you think it was a good idea to open the back door again? Why?",
+  "Do you think Nora and Ben could have found the door without the old photo? Why?",
+  "Do you think Ben should feel bad about moving the boat? Why?"
+ ],
+ "summary_prompt": "Retell the whole mystery from the empty shelf to the opening of the fair.",
+ "model_summary": "Nora and Ben help get ready for the summer fair, but the wooden boat with the bell is missing. They find two lines in the dust and hear a bell behind the wall. When Ben opens the back door, a string pulls tight and the bell rings again. An old photo helps them find a little door behind the shelf. Inside, the boat sits on a cart. Mr. Reed put it there while he cleaned the shelf. When Ben opened the back door that morning, the string pulled the cart under the little door. The cousins bring out the boat, fix its loose bell, and ring it to open the fair.",
+ "chapters": [
+  {
+   "id": "s5-u17-c1",
+   "n": 1,
+   "title": "An Empty Shelf",
+   "pages": [
+    {
+     "text": "Nora heard Ben before she saw him.\n“Go around!” he called. “I can't see over this thing.”\nA big box came out of the back door of the riverside hall. Then came Ben's head.\n“I thought you were taking things in,” Nora said.\n“I am. I put this one down in front of the door. Then I went back out for the next one, and now I can't get in.”\nNora took one end of the box. Together they got it through the door and set it down by a table.\n“What's in it?” she asked.\n“Six little boxes,” Ben said. “I looked.”\nNora laughed. She'd come to help her cousin get the hall ready for the summer fair. They had all morning to put paper stars on the walls and set out the games.\n“Come on,” she said. “I want to show you the boat first.”\n“The one with the bell?”\nNora nodded. Last summer, she'd had to stand on her toes to see it over all the heads. Today she could get as close as she liked.\nThe boat had its own low shelf at the far end of the hall. It was made of wood and small enough to hold in two hands. It had a little brass bell at the front. When that bell rang, the summer fair began."
+    },
+    {
+     "text": "“My mom says you can hear it down by the river,” Ben said.\n“You can,” said Nora. “That's where I was last year. I ran all the way up here when I heard it.”\nShe went around the last table and stopped. The shelf was empty.\n“Maybe it's already out by the front door,” Ben said.\nJust then Mr. Reed came in with a roll of blue ribbon under one arm. He looked after the hall and knew where everything went. He even knew which window you had to lift a little before it would shut.\n“Have you two seen the boat?” he asked.\n“We came over here to see it,” Nora said.\nMr. Reed put the ribbon down. “It was here this morning. I was going to ask one of you to ring the bell this year.”\n“One of us?” Ben said.\nMr. Reed looked along the wall, then under the nearest table. “First we have to find it,” he said. “Could you two look around in here? I'll check the other rooms.”\nBen went straight to the big box by the table. He took out the six little boxes and opened each one. There were paper cups in one, balls for a game in another, and five long pieces of cloth in the biggest one."
+    },
+    {
+     "text": "“It could fit in this one,” Ben said. He held up the box with the cloth in it.\n“Did you look under the cloth?” Nora asked.\nBen put his hand in and felt all the way to the bottom. Then he turned the box over, and the cloth fell out on his shoes.\n“Well,” he said, “it's had every chance to fall out.”\nNora helped him fold the cloth and put it back. She looked under the other tables and behind a pile of chairs. She even looked inside a paper bag. It held half a sandwich.\n“Maybe someone took it home,” Ben said. “People have been in and out all morning.”\n“With the bell on it?” Nora asked.\n“You could hold the bell still with your finger.” Ben put a finger into his empty hand to show her. “See? Easy.”\nNora went back to the shelf. On top, she could see a bit of blue paint that had come off the boat. She bent down to see if any more had fallen on the floor. That was when she saw the lines."
+    },
+    {
+     "text": "“Ben,” she said. “Come and look at this.”\nHe came over and stood so close that his shoe was almost on one of them.\n“Wait. Put your foot back.”\nBen took a step back. Nora pointed to two thin lines in the dust under the empty shelf. The lines went straight to the wall.\n“Think those were there before?” Ben asked.\n“I don't know,” Nora said. She put one finger down beside a line. The dust stuck to her finger, but the line itself was clean.\nBen got down on his knees beside her. “If you took a boat home, you'd go that way.” He pointed back between the tables. “You wouldn't walk into a wall.”\nNora followed one of the lines with her eyes. At the wall, it slipped into a dark gap just above the floor. She moved her head to one side to see better, but all she could see was dark.\n“Can you see where it ends?” Ben asked.\n“No. Come down here. You can see the gap if you get low enough.”\nBen put both hands on the floor. As they leaned closer, Nora heard a sound she'd been waiting a whole year to hear.\nA bell rang once behind the wall.\nNora sat up so fast she nearly hit her head on the shelf. Ben stayed right where he was, with his mouth a little open.\n“Was that it?” he asked.\nNora put her ear close to the wall. She could hear someone moving a chair in the next room. She waited for the bell to ring again."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "riverside",
+     "def": "right beside a river"
+    },
+    {
+     "word": "hall",
+     "def": "a big room or building where people get together"
+    },
+    {
+     "word": "cousin",
+     "def": "the child of your mother's or father's brother or sister"
+    },
+    {
+     "word": "fair",
+     "def": "a time when people come together for games, food, and fun"
+    },
+    {
+     "word": "shelf",
+     "def": "a flat piece of wood or other hard material that holds things"
+    },
+    {
+     "word": "brass",
+     "def": "a hard yellow metal"
+    },
+    {
+     "word": "ribbon",
+     "def": "a long, narrow piece of cloth used to tie things or make them look pretty"
+    },
+    {
+     "word": "cloth",
+     "def": "what clothes and many bags are made of"
+    },
+    {
+     "word": "dust",
+     "def": "very small bits of dirt that sit on things"
+    },
+    {
+     "word": "gap",
+     "def": "a small open space between two things"
+    },
+    {
+     "word": "leaned",
+     "def": "moved the top part of the body closer to something"
+    }
+   ],
+   "read_aloud": "Ben put both hands on the floor. As they leaned closer, Nora heard a sound she'd been waiting a whole year to hear.\nA bell rang once behind the wall.\nNora sat up so fast she nearly hit her head on the shelf. Ben stayed right where he was, with his mouth a little open.",
+   "questions": [
+    {
+     "q": "Why did Nora come to the hall?",
+     "choices": [
+      "To look for a sandwich",
+      "To get the fair ready",
+      "To play by the river",
+      "To bring a boat"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens when the boat's bell rings at the fair?",
+     "choices": [
+      "The games end",
+      "The doors close",
+      "The boats leave",
+      "The fair begins"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where does Mr. Reed go to look for the boat?",
+     "choices": [
+      "To the other rooms",
+      "Down to the river",
+      "Under the shelf",
+      "Out the back door"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Ben think might have happened to the boat?",
+     "choices": [
+      "It fell in the river",
+      "It broke in two",
+      "Someone took it home",
+      "Mr. Reed gave it away"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nora find under the empty shelf?",
+     "choices": [
+      "A small bell",
+      "Two lines in the dust",
+      "A blue ribbon",
+      "A piece of cloth"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Getting the fair ready",
+    "The empty shelf",
+    "Mr. Reed asks for help",
+    "Ben thinks someone took it",
+    "Two lines in dust",
+    "A bell behind the wall"
+   ],
+   "dictation": [
+    "The boat had its own low shelf at the far end of the hall.",
+    "Just then Mr. Reed came in with a roll of blue ribbon under one arm.",
+    "She waited for the bell to ring again."
+   ]
+  },
+  {
+   "id": "s5-u17-c2",
+   "n": 2,
+   "title": "The Pull at the Door",
+   "pages": [
+    {
+     "text": "The sound of the bell died away. Nora kept her ear close to the wall.\n“Do it again,” Ben said.\n“I didn't do it.”\n“I know. I was talking to the wall.”\nNora looked at him. “Well, maybe it didn't hear you.”\nBen put both hands on the wall and pushed. Nora watched the shelf. She thought it might shake, or the dust might fall. For a second, nothing happened. Then a broom fell from its place beside the shelf and hit Ben on the foot.\n“Ow!” He took a step back. One of the broom's bristles stuck out across his shoe. He bent down and picked it up.\n“So much for that,” he said.\n“Here. Give it to me.” Nora set the broom against the other wall, well away from the two thin lines in the dust. She bent low to look at them again. Both lines went right up to the wall and stopped. She put one finger at the end of a line. The wall felt cold, even though the room was warm.\nBen stood beside her and looked down. “What if we go around it?”"
+    },
+    {
+     "text": "“How?”\n“Outside. I can walk along the back of the hall and see where this wall ends.” He pointed toward the back door. “You stay here. If you hear the bell again, call me.”\nNora sat down by the shelf. From there, she could see Ben at the end of the room. He lifted the latch, but the door held fast.\n“Come on,” he said to it. Then he gave it a hard pull.\nThe door flew open. At the same time, the bell rang right beside Nora. She jumped and hit her arm on the shelf.\n“Ben!”\nHe already had one foot outside. He brought it back in. “You heard it too?”\n“Yes. It was right here.” She put her hand flat against the wall.\nBen still had his hand on the door. “Should I come over?”\n“Wait. Hold it there a second.”\nHe held the door while Nora listened. She could hear people talking outside and the sound of his shoe on the floor. The bell was quiet.\n“Maybe somebody's out there,” Ben said. He put his head through the open door and looked both ways. “Nobody on this side. Just grass and some boxes.”"
+    },
+    {
+     "text": "“Come look at this first,” Nora said. “But close the door so we can try it again.”\nBen let the door go most of the way by itself. It hit the frame with a bang. Then he came back to the shelf.\n“Did you hear it?” he asked.\n“All I could hear was the door.”\n“Right,” he said. “I'll go slower this time.”\nNora got down on her knees. From there she could see where the floor met the wall, all the way from the shelf to the back door. A narrow line of light shone under the door. Then Ben pulled it open a little, and a bright patch of sun fell across the floor.\n“Now?” Ben said.\n“Keep going.”\nThe door opened another inch. One hinge made a small sound, like a mouse. Nora started to smile. Then she saw something move at the bottom of the wall.\n“Stop there!” Nora said.\nBen stopped with the door halfway open. “What did you see?”\n“I'm trying to see it again. Can you open it just a tiny bit more?”"
+    },
+    {
+     "text": "This time Nora knew where to look. A bit of brown string rose from the floor. It had been lying in the shadow at the bottom of the wall. As Ben opened the door a little more, the string pulled tight. A tiny knot in it moved past the end of one floorboard.\n“There's string down here,” Nora said. “Can you see it from there?”\nBen bent over, still holding the door. “Oh. I thought that was part of the floor.”\nNora moved closer to the shelf. The string went right along the bottom of the wall until it reached one of the lines in the dust. There it went out of sight. She could put her finger on the string, but she couldn't get a finger under it.\n“Should I open it all the way?” Ben asked.\n“Wait. I want to hear what it does from here.”\nNora sat back on her heels and put both hands in her lap. Ben opened the door a little farther. The string moved, and Nora heard it scrape against the wall. Then Ben stopped. This time there was no ring."
+    },
+    {
+     "text": "“So what happens if we close it?” Ben asked.\n“Do it now,” Nora said. “Slow as you can.”\nBen brought the door back toward him. The bit of string dropped to the floor. From behind the wall came a low sound. At first Nora thought it was the door again, but the sound went on after Ben stopped moving. Something was rolling. It rolled for about as long as it took her to take one breath. Then it stopped with a little knock.\nBen looked over at her. “Was that the bell?”\n“No. It sounded like when you roll a toy car under the bed and it hits the wall.”\n“Only our wall is right here.”\nNora put her hand over the place where the string went out of sight. “Ben,” she said, “what's on the other side?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "broom",
+     "def": "A brush with a long handle for cleaning the floor."
+    },
+    {
+     "word": "bristles",
+     "def": "The short, stiff hairs on a brush."
+    },
+    {
+     "word": "latch",
+     "def": "A small piece that holds a door shut."
+    },
+    {
+     "word": "hinge",
+     "def": "The part that joins a door to its frame and lets it swing."
+    },
+    {
+     "word": "knot",
+     "def": "A place where a string or rope has been tied."
+    },
+    {
+     "word": "floorboard",
+     "def": "One of the long pieces of wood that make up a floor."
+    },
+    {
+     "word": "scrape",
+     "def": "To rub against something and make a rough sound."
+    }
+   ],
+   "read_aloud": "This time Nora knew where to look. A bit of brown string rose from the floor. It had been lying in the shadow at the bottom of the wall. As Ben opened the door a little more, the string pulled tight. A tiny knot in it moved past the end of one floorboard.",
+   "questions": [
+    {
+     "q": "What fell when Ben pushed on the wall?",
+     "choices": [
+      "The boat",
+      "A broom",
+      "A box",
+      "The shelf"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Ben want to go outside?",
+     "choices": [
+      "To find Mr. Reed",
+      "To carry in a box",
+      "To look for a toy car",
+      "To see where the wall ended"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Nora hear when Ben first pulled the back door open?",
+     "choices": [
+      "A bell",
+      "A toy car",
+      "A mouse",
+      "A knock"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened to the string as Ben opened the door slowly?",
+     "choices": [
+      "It broke",
+      "It fell to the floor",
+      "It pulled tight",
+      "It came out in Ben's hand"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Nora hear when Ben closed the door slowly?",
+     "choices": [
+      "People talking",
+      "Something rolling",
+      "The broom falling",
+      "The bell ringing"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Ben pushes the wall",
+    "Broom hits his foot",
+    "Door opens, bell rings",
+    "Ben opens it slowly",
+    "Brown string pulls tight",
+    "Something rolls behind wall"
+   ],
+   "dictation": [
+    "Both lines went right up to the wall and stopped.",
+    "Ben let the door go most of the way by itself.",
+    "The bit of string dropped to the floor."
+   ]
+  },
+  {
+   "id": "s5-u17-c3",
+   "n": 3,
+   "title": "Three Bent Nails",
+   "pages": [
+    {
+     "text": "Nora put her ear close to the wall. The rolling sound had stopped. She could hear Ben breathing beside her and someone walking across the hall.\n“Did you hear it that time?” she asked.\n“Hear what?” said Mr. Reed.\nBen jumped. “I wish you'd make a little more noise when you walk.”\n“I can try,” Mr. Reed said. He took two loud steps toward them. Ben laughed.\nMr. Reed held out an old photo. It showed the corner where they were standing, but the shelf wasn't there. A boy sat on the floor with his back against the wall. Beside him was a low wooden door.\n“I thought this might help us see where your string goes,” Mr. Reed said. “I found it in a box with some old pictures of the fair.”\nNora held the photo next to the shelf. There was a dark mark on the floor in the picture. She looked down. The same mark was right by her foot.\n“That little door would be right here,” she said.\nBen ran his hand along the wall above the shelf. “Then where did it go?”"
+    },
+    {
+     "text": "Nora sat down where the boy in the photo had been. From there, she could see the wall under the shelf. It looked flat until she moved her head a little. Then the light from the window fell across three small bumps in the paint.\nShe looked at the photo again. Three bent nails stuck out of the wall above the little door. Two were close together, but the third was a little higher up. Nora put one finger on the high nail in the picture. Then she reached under the shelf and put another finger on the high bump.\n“Look, Ben. Same places.”\nBen got down beside her and touched one of the bumps. “I think I can feel the end of a nail.”\n“They must have painted right over them,” said Nora. She moved her hand down the wall. Near the floor, her finger caught on a thin line in the paint. It went straight up behind the shelf.\n“Would a wall have a line like that?” she asked.\nMr. Reed got down on one knee to look. “A door would.”"
+    },
+    {
+     "text": "Mr. Reed took one end of the shelf, and Ben took the other. Nora watched the bit of string near the bottom of the wall.\n“Ready?” said Mr. Reed.\nThey pulled the shelf out a little. Ben stopped to move his foot. Then they slid the shelf to one side. A small cloud of dust rose from the floor, and Nora had to turn her head to keep from coughing right in Ben's face.\nWhen she looked back, she could see the whole door. It was the same color as the wall, and even the little round handle had paint on it. Under it was a gap about as high as Nora's hand was wide.\n“Here are those lines again,” Ben said.\nNora got down on her hands and knees. Where the dust was thick, she could see two thin tracks. Each was about as wide as her little finger. The tracks ran across the floor and under the door. The string went through the same gap, close to one side.\nBen put his cheek against the floor and tried to look in. “I can't see a thing.”"
+    },
+    {
+     "text": "Nora took hold of the little handle. It felt rough where a bit of paint had come off. She gave it a pull, and the door opened as far as her thumb. Then it stuck.\n“Wait a second,” Ben said. He reached toward the shelf, then looked over at Mr. Reed. “What did you do with the flashlight that was here this morning?”\nMr. Reed took it out of his back pocket. “I'd have looked on the shelf, too,” he said, and gave it to Ben.\nNora pulled again. This time the door moved another inch before the top caught. She could hold it open with two fingers, but it closed a little as soon as she let go.\n“Can you get the light in there?” she asked.\nBen held the flashlight close to the opening. A bright spot ran along the floor inside. It went over a bit of string, then over a round wooden wheel.\n“Go back,” Nora said.\nBen moved the light back to the wheel. There was another wheel beside it, and a flat board across the top."
+    },
+    {
+     "text": "“It's a cart,” he said. “Look what's on it.”\nNora bent her head until it was right next to Ben's. At first all she saw was a thin piece of wood with a point at one end. Then Ben lifted the light a little, and she saw the small bell.\n“That's our boat,” she said.\nBen let out a breath. “I was starting to think we'd have to make a new one.”\n“Before the fair?”\n“I didn't say it would be a good one.”\nMr. Reed sat on the floor beside them. Ben handed him the flashlight so he could see for himself. He looked through the opening for a long time. Then he moved the light down to the wheels. They sat right in the two thin tracks.\nNora reached for the boat, but she could only get two fingers past the edge of the door.\n“Hold on,” said Ben. “Somebody might open the back door again.”\nNora pulled her hand out. She could see the string lying on the floor beside the cart. She remembered how tight it had pulled when Ben opened the back door.\n“Mr. Reed,” she asked, “what was that cart doing here in the first place?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bent",
+     "def": "no longer straight"
+    },
+    {
+     "word": "nails",
+     "def": "small metal pins that hold pieces of wood together"
+    },
+    {
+     "word": "bumps",
+     "def": "small parts that stick out from a flat place"
+    },
+    {
+     "word": "tracks",
+     "def": "lines left on the ground by something that moved"
+    },
+    {
+     "word": "flashlight",
+     "def": "a small light you can carry in your hand"
+    },
+    {
+     "word": "cart",
+     "def": "a low thing with wheels used to carry things"
+    }
+   ],
+   "read_aloud": "She looked at the photo again. Three bent nails stuck out of the wall above the little door. Two were close together, but the third was a little higher up. Nora put one finger on the high nail in the picture. Then she reached under the shelf and put another finger on the high bump.",
+   "questions": [
+    {
+     "q": "Why did Mr. Reed bring the old photo?",
+     "choices": [
+      "To find the boy",
+      "To show off the boat",
+      "To help them follow the string",
+      "To get ready for the fair"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What matched the three bent nails in the photo?",
+     "choices": [
+      "Three bumps under the paint",
+      "Three marks on the shelf",
+      "Three holes in the floor",
+      "Three spots on the handle"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Nora see running under the little door?",
+     "choices": [
+      "Two wheels",
+      "A long board",
+      "A piece of paint",
+      "Two tracks and a string"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Ben need a flashlight?",
+     "choices": [
+      "To look behind the shelf",
+      "To see through the small opening",
+      "To check the back door",
+      "To find the old photo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where was the missing boat?",
+     "choices": [
+      "On a cart",
+      "Under the shelf",
+      "Beside the back door",
+      "In Mr. Reed's box"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Mr. Reed's old photo",
+    "Three bent nails",
+    "Bumps under the paint",
+    "Shelf moved aside",
+    "Tracks under the door",
+    "Boat on a cart"
+   ],
+   "dictation": [
+    "The same mark was right by her foot.",
+    "The tracks ran across the floor and under the door.",
+    "She could see the string lying on the floor beside the cart."
+   ]
+  },
+  {
+   "id": "s5-u17-c4",
+   "n": 4,
+   "title": "Who Moved the Boat?",
+   "pages": [
+    {
+     "text": "The little boat was close enough for Ben to touch. He lay on his side and put one arm through the door. Just as his fingers reached the boat, the cart rolled away from him.\n“I think it knows we're here,” he said.\n“Or someone opened the back door again,” said Nora.\nA voice came from across the hall. “That was me,” said Mr. Reed. “I went out to get this.” He held up a screwdriver.\nBen sat up and rubbed his arm. “Why doesn't this little door open all the way?”\nMr. Reed got down beside him. “See that screw at the top? It's sticking out. The door hits it when you try to open it.”\nHe turned the screw a little until its top was flat against the wood. Then he pulled the door toward him. It swung right open.\nNora took the flashlight from Ben and set it on the floor. Now they could see the whole boat and all four little wheels. A white string ran from the front of the cart into a hole in the wall."
+    },
+    {
+     "text": "Nora moved the light closer. The string went through a hole just big enough for it. On the other side of the wall, she found it again near the floor. She walked beside it all the way to the back door, where a loop of string went around a hook near the bottom.\n“Ben, stay where you can see the boat,” she called. “I'm going to open the door a little.”\nShe pushed it with one hand and held a finger lightly against the string. At first the string hung down. Then it pulled straight, and she felt a small tug.\n“The cart moved!” Ben called.\nNora stopped pushing. “Is there room for it to go any farther?”\nBen put his head down close to the floor. “Yes. The tracks go a little way past it.”\nNora slowly let the back door close. She heard the wheels rolling before Ben called out again.\n“It's coming back!”\n“Can you reach it?”\nHe tried. “Almost. If my arms were a little longer, we'd be done by now.”\nMr. Reed was still sitting by the little door. He looked at the cart for a long moment. Then he put both hands on his knees."
+    },
+    {
+     "text": "“Well,” he said. “I know who put the boat on there.”\n“Who?” asked Ben.\n“I did. That cart was right here beside the shelf this morning. I put the boat on it while I wiped the shelf. Then somebody called me over to the front table.”\n“Did you open the back door after that?” asked Nora.\nMr. Reed shook his head. “I went straight to the table. There were papers everywhere. By the time I'd picked them up, you two were here.”\nBen opened his mouth, then shut it. He looked toward the back door.\n“What?” Nora asked.\n“The box,” he said. “The big one that's under the table. I brought it in through the back door. I had to push the door wide open with my foot.”\nNora could picture it. Ben had come in holding the box so high that all she could see of him was his hair. He hadn't even seen the chair he'd walked into.\nNora closed the little door again and got down on her hands and knees. There was more room under it than she had thought. She held her hand by the gap while Ben shone the flashlight through. Even the top of the boat could fit under the door."
+    },
+    {
+     "text": "“But look a little farther in,” Nora said. “See that low board? It's right over the tracks.”\nBen moved the light. “The top of the bell is almost touching it.”\nNora opened the little door so they could watch. Then she went back to the big door and pushed it wider this time. The string pulled the cart along the tracks. Just as the boat went under the low board, its bell hit the wood and rang.\n“That was it,” Ben said. “That's the sound we heard behind the wall.”\nNora let the back door come toward her. When the string hung loose, the cart rolled part of the way back down the little slope. It stopped just short of the little door.\n“That's the other sound,” she said. “The one we heard when we closed the door.”\nBen sat back on his feet. “I was looking for someone who took it,” he said, “and all I did was open a door.”\n“A door you had to open,” said Mr. Reed. “And I was the one who left the boat on wheels.”"
+    },
+    {
+     "text": "Nora went over to the empty shelf. She could still see the two thin lines in the dust where the cart had rolled away. She put a finger at the start of one line and followed it to the wall.\n“I wonder how many times that boat would have rung today,” she said, “with people going in and out for the fair.”\n“Every time somebody came in with a box,” said Ben. “Everybody would think the fair had started.”\nHe started to laugh, but stopped when a wheel gave a little rattle behind him. Across the room, the back door had moved in the wind. Nora caught it before it could pull the string tight again.\n“Hold it right there,” said Ben. He got down on the floor by the little door. “I have an idea for getting our boat back.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "screwdriver",
+     "def": "A tool you use to turn a screw."
+    },
+    {
+     "word": "screw",
+     "def": "A small piece of metal you turn to hold things together."
+    },
+    {
+     "word": "loop",
+     "def": "A part of a string that goes around like a circle."
+    },
+    {
+     "word": "hook",
+     "def": "A curved piece that can hold something."
+    },
+    {
+     "word": "tug",
+     "def": "A quick pull."
+    },
+    {
+     "word": "slope",
+     "def": "A surface that goes up or down at an angle."
+    },
+    {
+     "word": "rattle",
+     "def": "A sound made by quick little hits."
+    }
+   ],
+   "read_aloud": "Nora moved the light closer. The string went through a hole just big enough for it. On the other side of the wall, she found it again near the floor. She walked beside it all the way to the back door, where a loop of string went around a hook near the bottom.",
+   "questions": [
+    {
+     "q": "What stopped the little door from opening all the way?",
+     "choices": [
+      "A wheel",
+      "A screw",
+      "A box",
+      "A hook"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Nora find the other end of the string?",
+     "choices": [
+      "Under the table",
+      "On the shelf",
+      "On the boat",
+      "On the back door"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mr. Reed put the boat on the cart?",
+     "choices": [
+      "To wipe the shelf",
+      "To ring the bell",
+      "To move a box",
+      "To show Ben the tracks"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Ben open the back door wide that morning?",
+     "choices": [
+      "To let in some air",
+      "To look for Nora",
+      "To bring in a box",
+      "To move the cart"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What made the bell ring behind the wall?",
+     "choices": [
+      "A wheel hit the shelf.",
+      "The bell hit a board.",
+      "Ben rang it by hand.",
+      "The wind blew on it."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mr. Reed opens the door",
+    "String to back door",
+    "Boat left on cart",
+    "Ben carries a box",
+    "Door pulls the cart",
+    "Bell hits a board"
+   ],
+   "dictation": [
+    "The little boat was close enough for Ben to touch.",
+    "She heard the wheels rolling before Ben called out again.",
+    "He looked at the cart for a long moment."
+   ]
+  },
+  {
+   "id": "s5-u17-c5",
+   "n": 5,
+   "title": "One Ring for the Fair",
+   "pages": [
+    {
+     "text": "Nora lay on her side and reached through the little door. The string was still tied to the front of the cart. She could just get two fingers around it.\n“Can you untie it?” Ben asked.\n“I can if you stop pulling the cart.”\n“Oh.” Ben let go. “That would help, wouldn't it?”\nNora worked the knot open. Ben pulled the cart out, a little at a time. First came the front wheels. Then came the long blue side of the boat. The last thing to come out was the little brass bell.\n“There you are,” said Mr. Reed.\nBen lifted the boat with both hands. Something fell onto the cart with a light tap. Nora picked it up. It was a washer, a little flat ring of metal with a hole in it.\n“Did that come off the boat?” she asked.\nBen touched the bell with one finger. It moved from side to side.\n“It shouldn't wobble like that,” Mr. Reed said. He bent down to look. “Good thing you picked up that little ring. We're going to need it.”"
+    },
+    {
+     "text": "They took the boat to a table by the window. Mr. Reed held it steady while Nora looked at the piece of wood above the bell. The screw that held the bell was almost out.\n“Can you fit the ring back under the head of the screw?” Mr. Reed asked.\nNora took the screw out. Ben held the bell in place while she slipped the ring onto the screw. Then she put the screw back in and turned it with the screwdriver. Ben moved his fingers away one by one.\n“Try the bell now,” said Mr. Reed.\nBen reached up inside the bell and touched the clapper, the little piece that hit the bell to make it ring. He gave it a tiny push. The bell made a soft, clear sound.\nNora put a finger on the top of the bell. The top stayed still even when Ben tried it again.\n“That's the sound I've been waiting for all morning,” Mr. Reed said. “Would you two like to open the fair together?”\nBen looked at Nora. “Can we?”\nNora grinned. “I think he just asked us to.”"
+    },
+    {
+     "text": "A little girl stood by the table. She could just see over the edge if she stood on her toes.\n“My dad said the boat was lost,” she said. “Where did you find it?”\n“Behind that wall,” Ben said.\nThe girl looked at the wall, then at the boat. “But boats don't go through walls.”\n“This one had wheels,” Ben said. “Come and see.”\nHe took her over to the empty cart. Nora stayed close enough to see what the girl would do. The girl put both hands on the back of the cart and pushed. The front wheels went right into the little doorway.\n“Where did the front go?” she asked.\n“Get down here and look,” Ben said.\nThe girl got down on her knees. With her head close to the floor, she could see the tracks go on behind the wall. She pushed the cart a little farther and watched the back wheels go in, too. Ben kept one hand on the back of the cart so he could pull it out again.\nThe girl sat back. “I would have looked in the river first.”"
+    },
+    {
+     "text": "“So would I,” said Ben. “Next time I'd look here first.”\nSomeone outside called that it was nearly time. Nora carried the boat across the room. When she reached the back door, Ben hurried ahead of her to open it. He put his hand on the door, then stopped.\n“Go on,” Nora said. “The string's off.”\n“I know,” he said. “I'm just getting used to knowing.”\nHe opened the door as wide as it would go. Nora waited one second. This time the only bell she could hear was the one in her hands, making a little sound when she moved.\nOutside, people were still coming down the path by the river. A man had a pie in each hand. Two children were trying to walk side by side with their feet in the same big box. The little girl from the hall waved to Nora from beside her dad.\n“Can she see it from there?” Nora asked.\nBen looked. A tall man had just stopped in front of the girl.\n“Let's go up a step,” he said.\nThey went back to the hall steps. Nora turned so the blue side of the boat faced the people. The girl moved around the tall man, and this time Nora could see her wave."
+    },
+    {
+     "text": "Mr. Reed came out and stood at the foot of the steps. He waited while a few more people came up from the river. Then he raised one hand.\n“It's time to open the summer fair,” he said. “Nora and Ben, will you give us a ring?”\nNora lifted the boat a little higher. It was heavier than it looked, and the point of the boat tried to drop. She moved one hand under the front and held it level. Ben waited until she nodded.\nHe reached under the bell and pulled the clapper to one side. Then he let it swing back. One clear ring went out over the people. For a moment even the children in the box stood still. Then everybody began to clap, and the little girl clapped with her hands high above her head.\n“Did you hear it?” her dad asked.\n“I saw it,” she said.\nNora carried the boat back inside and set it on its shelf. On her way out, she found Ben holding the back door wide for the man with the pies.\n“Both hands full,” Ben said to Nora. “I know how that feels.”\nHe held the door for her, too."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "untie",
+     "def": "Open a knot so the string comes free."
+    },
+    {
+     "word": "washer",
+     "def": "A little flat ring that goes under the head of a screw."
+    },
+    {
+     "word": "wobble",
+     "def": "Move a little from side to side."
+    },
+    {
+     "word": "steady",
+     "def": "Held still so it does not move."
+    },
+    {
+     "word": "clapper",
+     "def": "The piece inside a bell that hits it to make it ring."
+    }
+   ],
+   "read_aloud": "He reached under the bell and pulled the clapper to one side. Then he let it swing back. One clear ring went out over the people. For a moment even the children in the box stood still. Then everybody began to clap, and the little girl clapped with her hands high above her head.",
+   "questions": [
+    {
+     "q": "What did Nora do before Ben pulled the cart out?",
+     "choices": [
+      "She opened the back door.",
+      "She untied the string.",
+      "She lifted the boat.",
+      "She rang the bell."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What fell onto the cart when Ben lifted the boat?",
+     "choices": [
+      "A wheel",
+      "A nail",
+      "A piece of wood",
+      "A little metal ring"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who held the boat steady while the cousins fixed the bell?",
+     "choices": [
+      "Mr. Reed",
+      "The little girl",
+      "The girl's dad",
+      "The man with the pies"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Ben show the girl where they found the boat?",
+     "choices": [
+      "He drew a picture.",
+      "He took her to the river.",
+      "He let her push the cart.",
+      "He showed her the shelf."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Ben do while Nora held the boat up?",
+     "choices": [
+      "He pushed the cart.",
+      "He rang the bell.",
+      "He called Mr. Reed.",
+      "He opened the back door."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Nora unties the string",
+    "Ben pulls the cart out",
+    "The cousins fix the bell",
+    "Mr. Reed asks them",
+    "The girl pushes the cart",
+    "One ring opens the fair"
+   ],
+   "dictation": [
+    "Ben pulled the cart out, a little at a time.",
+    "One clear ring went out over the people.",
+    "When she reached the back door, Ben hurried ahead of her to open it."
+   ]
+  }
+ ]
+}

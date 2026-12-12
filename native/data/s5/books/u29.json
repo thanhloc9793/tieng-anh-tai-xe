@@ -1,0 +1,637 @@
+{
+ "unit": 29,
+ "title": "One More Stop",
+ "kind": "Realistic fiction",
+ "names": [
+  "Mai",
+  "Lan",
+  "Uncle Bao"
+ ],
+ "keys": [
+  "Bag under a seat",
+  "Speech in red notebook",
+  "Wrong girl at shop",
+  "Note about bike shop",
+  "Lan gets bag back",
+  "Last page too wet",
+  "Lan's own words",
+  "New friends at school"
+ ],
+ "journal": [
+  "Day 1. What makes Mai want to find the owner of the bag?",
+  "Day 2. Think of a time you helped someone while driving for work in your city. What happened?",
+  "Day 3. How does Lan feel when she gets her bag back? How do her feelings change?",
+  "Day 4. Describe a street you know well from driving for work in your city. What helps you find a shop there?"
+ ],
+ "opinion": [
+  "Do you think Mai was right to open the bag? Why?",
+  "Do you think Uncle Bao was right to make time for another stop? Why?",
+  "Do you think Lan could have given her speech without the notebook? Why?",
+  "Do you think a speech sounds better when you tell it in your own words? Why?"
+ ],
+ "summary_prompt": "Tell the story from the moment Mai finds the blue bag to what happens after Lan's speech.",
+ "model_summary": "Mai finds a blue bag under a seat in Uncle Bao's van. Inside, she finds a red notebook with a speech for the next morning. She and Uncle Bao check at a food shop, but the bag belongs to someone else. A note in the notebook leads them to a bike shop, where Lan is trying to write her speech again. Lan is glad to get her bag back, but the last page is too wet to read. Mai asks what happened the day Lan learned to ride a bike. When Lan tells the story, she finds a new way to end her speech. The next morning, Mai comes to listen. Lan loses her place, but she finishes in her own words. After the speech, Lan offers to teach Mai how to fix a bike chain.",
+ "chapters": [
+  {
+   "id": "s5-u29-c1",
+   "n": 1,
+   "title": "The Blue Bag",
+   "pages": [
+    {
+     "text": "The van was almost empty by the time Uncle Bao picked Mai up after school. A man in a white shirt sat near the front with a bag of rice between his feet. Mai took her usual seat by the window.\n\"How was school?\" Uncle Bao asked.\n\"I had to stand up in English class and talk about what I did on Sunday.\"\n\"What did you do on Sunday?\"\n\"I slept until ten. I had to make that last a whole minute.\"\n\"Did you tell them what you had for breakfast?\"\n\"Yes. I even told them how long it took to cook the egg.\"\nThe man with the rice laughed. At the next corner, he got out and held up his bag so Uncle Bao could see that he had it. Uncle Bao drove people home from work all day, and he liked to make sure they took everything with them.\nMai pulled her seat belt over her school shirt. The sky over the houses was dark. She hoped they would get home before the rain. She had left her shoes out to dry that morning, right where the rain could get them."
+    },
+    {
+     "text": "Two streets later, Uncle Bao turned into a place that sold hot rice and chicken.\n\"Dinner?\" Mai asked. \"I thought we were going home.\"\n\"Your mom asked me to bring something hot. I'd ask you to cook, but I hear it takes you a long time to make an egg.\"\n\"I can make one in three minutes. I can talk about it for a lot longer.\"\nUncle Bao laughed and got out. Through the open window, Mai heard him ask for three boxes of rice. She was trying to decide if she was hungry enough to ask for a fourth when she dropped her phone.\nHer phone slid under the seat in front of her. She got down on her knees and reached for it. Her hand hit something soft. She thought it was a coat at first, but when she pulled it out, she found a blue bag.\nShe held it up by one end. It was the kind of bag students carried to school, only a little smaller than hers. There was a black mark near the bottom. Her phone was on the floor right behind it, with the light still on."
+    },
+    {
+     "text": "Mai took the blue bag out to Uncle Bao. He was standing at the counter, watching a woman put pieces of chicken into three white boxes.\n\"Did the man with the rice have this too?\" Mai asked.\nUncle Bao looked down. \"He got on with the rice and a bottle of water. He drank the water before he got off. Where was that?\"\n\"Under a seat.\"\n\"Anyone could have left it there. I had a full van just before I got you.\"\nMai turned the bag over. There was no name on the back. She looked in the little pocket on the front. It held two clean pieces of paper and a yellow pen.\n\"Can I open the big part?\" she asked.\n\"See if there's a name inside,\" Uncle Bao said. \"Most of the students I pick up live near here. We might be able to take it back on the way home.\"\nMai went back to the van with the bag. The zipper was hard to move around one corner. She pulled it slowly so it would not break. A white school shirt lay on top of a red notebook. The shirt was folded so well that she could see only one sleeve."
+    },
+    {
+     "text": "Mai lifted the shirt out with both hands. She looked inside the neck for a name. Her mom used to write her name there when she was little, because she once came home in a shirt that went down to her knees. This shirt had no name in it.\nShe put it across the back of a seat and opened the red notebook. The first page had a title in big blue letters. Under it, someone had written, \"Speech tomorrow. Three minutes. Look up when you say the first line.\"\nThere were plans all over the next page. Some lines had been crossed out. One line had three stars beside it. Next to the stars were the words, \"Wait here. Let them laugh.\"\nMai smiled. She wanted to know what the funny part was. Then she thought about standing in English class that afternoon. She had held on to her piece of paper so hard that it shook. And that was just one minute about an egg.\nShe checked the inside of the front cover, then the inside of the back cover. There was still no name."
+    },
+    {
+     "text": "Uncle Bao opened the door and set the warm dinner boxes on the front seat. Mai held up the notebook so he could see the red cover.\n\"It's for a speech tomorrow,\" she said. \"Look how much work she did.\"\nUncle Bao leaned in to look at the page. \"Maybe she has another copy at home.\"\n\"Maybe,\" Mai said. She pointed to a line that had been written again in smaller letters above the old one. \"But see this? What if she only fixed it here?\"\nUncle Bao looked at the line for a moment. A drop of rain hit his hand where it rested on the open door. He moved his hand and another drop landed in the same place.\n\"If that were my speech, I'd be turning the whole house upside down by now.\"\nUncle Bao looked at her. \"The whole house?\"\n\"I once looked in the rice box for my math book.\"\n\"Was it there?\"\n\"No. It was under my head. I'd fallen asleep doing math in bed.\"\nHe laughed, but when he got into his seat, he looked at the blue bag again. \"Let's think about who was in the van today,\" he said."
+    },
+    {
+     "text": "Mai put the shirt back in the bag. She tried to fold it the way she had found it, but both sleeves stuck out. After two tries, she got them to stay down long enough to close the zipper.\n\"Should I put the bag up front?\" she asked.\n\"Keep it with you for now. I'm thinking.\"\nUncle Bao rested both hands on the wheel. He named a few people who rode with him most days. There was a woman who always sat at the front so she could get out fast. There were two brothers who got off at the same corner and went in different directions. Then he went quiet again.\nRain began to hit the roof hard enough that Mai could hear it over the sound of the van. She thought about her shoes. They would be wet by now. She could wear an old pair tomorrow.\n\"We have time for one more stop, right?\" she asked.\nUncle Bao glanced at the dinner boxes. \"Call your mom and tell her to start without us if she's hungry.\"\nMai took out her phone. Before she could make the call, Uncle Bao tapped the wheel twice.\n\"Wait,\" he said. \"I think I saw that bag this afternoon.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "van",
+     "def": "A large car with room for people or things."
+    },
+    {
+     "word": "seat belt",
+     "def": "A long band that holds you in your seat in a car."
+    },
+    {
+     "word": "counter",
+     "def": "A high table where people pay for things or get food."
+    },
+    {
+     "word": "zipper",
+     "def": "A row of small parts that join when you pull it shut."
+    },
+    {
+     "word": "notebook",
+     "def": "A book with pages for you to write on."
+    },
+    {
+     "word": "sleeve",
+     "def": "The part of a shirt that goes over your arm."
+    },
+    {
+     "word": "speech",
+     "def": "A talk you give to a group of people."
+    },
+    {
+     "word": "glanced",
+     "def": "Looked at something for a very short time."
+    }
+   ],
+   "read_aloud": "Her phone slid under the seat in front of her. She got down on her knees and reached for it. Her hand hit something soft. She thought it was a coat at first, but when she pulled it out, she found a blue bag.",
+   "questions": [
+    {
+     "q": "Why does Uncle Bao stop before going home?",
+     "choices": [
+      "To pick up dinner",
+      "To get some gas",
+      "To buy Mai a shirt",
+      "To take a man home"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is Mai looking for when she finds the blue bag?",
+     "choices": [
+      "Her shoes",
+      "Her math book",
+      "Her phone",
+      "Her pen"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Mai open the blue bag?",
+     "choices": [
+      "To put her phone in it",
+      "To look for a name",
+      "To take out her own shirt",
+      "To see why it is wet"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Mai think the person needs the notebook soon?",
+     "choices": [
+      "It has a phone number in it.",
+      "It belongs to her uncle.",
+      "It has her math work in it.",
+      "The speech is tomorrow."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Uncle Bao remember at the end?",
+     "choices": [
+      "He thinks he saw the bag that afternoon.",
+      "He left his phone at the food shop.",
+      "He saw Mai's shoes by the door.",
+      "He forgot to order dinner."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Ride home after school",
+    "Stop for dinner",
+    "Phone under the seat",
+    "A shirt and notebook",
+    "Plans for tomorrow's speech",
+    "Uncle Bao remembers"
+   ],
+   "dictation": [
+    "Her phone slid under the seat in front of her.",
+    "The first page had a title in big blue letters.",
+    "She tried to fold it the way she had found it, but both sleeves stuck out."
+   ]
+  },
+  {
+   "id": "s5-u29-c2",
+   "n": 2,
+   "title": "The Wrong Door",
+   "pages": [
+    {
+     "text": "Uncle Bao came back to the van with two hot buns in a paper bag. Mai had the blue bag on her knees and the red notebook open in her lap.\n“Any luck?” he asked.\n“No name. But the speech is tomorrow.”\n“Eat first,” he said. “It's hard to think when you're hungry.”\nMai took a bun. “Have you had yours?”\n“I'm waiting for you to tell me if it's any good.”\nShe took a bite. It was so hot she had to open her mouth and let the air in. Uncle Bao laughed and took the other bun.\nWhen Mai moved the blue bag to make room for the food, he put his hand out. “Wait. Let me see that.”\nHe turned the bag so the front faced him. “I picked up a girl with a bag like this after school. She was outside that little food shop by the bridge.”\n“Did you see where she got off?”\n“I had a full van then. But the woman in the shop came to the door to wave to her.”\nMai closed the notebook. “Then she might know who it is.”"
+    },
+    {
+     "text": "Uncle Bao finished his bun and turned the van around. By the time they got to the bridge, rain was hitting the front window so hard that Mai could hardly see the other side of the road.\n“There it is,” he said. “The shop with the green awning.”\nMai put the notebook back with the school shirt and held the bag against her chest. Uncle Bao stopped close to the shop, but there was a wide puddle between the van and the door.\n“I can jump that,” Mai said.\nShe got one foot over it. The other went right in. Cold water filled her left shoe.\nUncle Bao opened his door. “Can I jump it?”\n“Only if you're better at it than I am.”\nHe shut his door and drove a little farther down the road. A moment later he walked up to the shop with both shoes dry.\n“Very funny,” Mai said, before he could say a word.\nThe woman inside saw them through the glass. She came over and opened the door. “Get in here before you get soaked.”"
+    },
+    {
+     "text": "The woman gave Mai an old towel for her foot. Mai sat down just inside the door and pulled off her wet shoe. Water dripped out when she turned it over.\n“That's a lot of rain for such a small shoe,” the woman said.\nMai laughed. “Most of it was already on the ground.”\nUncle Bao pointed to the blue bag. “I picked up a girl here today. I think she had one like that.”\n“That was my daughter,” the woman said. “She has a bag just like it.”\nMai stood up with one shoe on. “Oh, good. Would you give it to her? She's going to need it tonight.”\nThe woman took a closer look. “My daughter's already home with hers. She called me when she got in. She had to take her key out of the little front pocket to open the door.”\n“Could she have taken the wrong bag?” Mai asked.\n“She found her key. And I put an orange in that pocket for her this morning. She told me she ate it as soon as she got home.”"
+    },
+    {
+     "text": "Mai sat back down. “I guess that settles it.”\nMai put her shoe back on. Outside, a car went by and sent water up over the edge of the road. She took her hand off the door.\n“Give it a few minutes,” the woman said. “You can sit by the window.”\nMai and Uncle Bao took their bags to a small table. Mai set the blue one on her knees. She had wanted to hand it over and see someone smile. Instead, she still had the bag, and now she had a wet foot.\nUncle Bao looked out at the van. “There were two girls who got off near the bridge. Then three more by the park. I can't remember what any of them were carrying.”\n“Could we drive back the way you came?”\n“We could. What would we look for?”\nMai watched a man across the street run from one door to the next with his hands over his head. In this rain, everyone would be inside soon. Even if she saw one of the girls, what would she say? She didn't know a single thing about the girl except what was in the bag."
+    },
+    {
+     "text": "Mai pulled out the red notebook again.\nThe first page began with a question about riding a bike. Mai remembered reading that part in the van. She had run her finger over the top of the page, right where she wrote her name on her own schoolwork. Then she had turned it over and looked at the next page.\nThis time she read all the way down. The very last line was close to the bottom. There was a gray smudge beside it, as if someone had tried to rub out an old note and write a new one in the same place.\n“Practice with Dad at the bike shop after six.”\nMai read it twice. Then she pushed the notebook across the table so Uncle Bao could see.\n“Do you know a bike shop on your road?” she asked.\nHe put on his glasses. “I know more than one.”\n“Would they still be open?”\n“Some close at six.”\n“But her dad might be there after it closes,” Mai said. “It would be a good time to practice. No one coming in to buy things.”"
+    },
+    {
+     "text": "Uncle Bao took out his phone and checked the time. “It's ten past.”\nThe rain eased while they were at the table. Mai could see the bridge again. Water still ran off the awning, but she could hear the woman moving cups behind the counter now.\n“Anything?” the woman asked.\n“A bike shop,” said Mai. “Her dad is meeting her there to help her practice.”\n“Which shop?”\n“She didn't write that part.”\nThe woman smiled. “She knew which one she meant.”\nMai looked down at the line again. The girl had written it for herself, the way Mai wrote things like *bring it Friday* and knew exactly what she meant. She wished she could ask what the girl called the shop when she talked about it at home.\nUncle Bao stood up and put his glasses away. “We'll take my usual road. I know two shops we can see right from the van.” He picked up the paper bag with the last piece of Mai's bun in it. “Ready?”\nMai thanked the woman for the towel and followed him out. This time she went around the puddle. When she climbed into the van, Uncle Bao handed her the bun.\n“Where to?” he asked.\n“The first bike shop,” Mai said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "awning",
+     "def": "a cover over a door or window that keeps off sun or rain"
+    },
+    {
+     "word": "puddle",
+     "def": "a small area of water on the ground"
+    },
+    {
+     "word": "soaked",
+     "def": "very wet all the way through"
+    },
+    {
+     "word": "dripped",
+     "def": "fell one drop at a time"
+    },
+    {
+     "word": "smudge",
+     "def": "a dirty mark made when something is rubbed"
+    },
+    {
+     "word": "eased",
+     "def": "became less strong"
+    }
+   ],
+   "read_aloud": "This time she read all the way down. The very last line was close to the bottom. There was a gray smudge beside it, as if someone had tried to rub out an old note and write a new one in the same place.",
+   "questions": [
+    {
+     "q": "Why does Uncle Bao take Mai to the food shop?",
+     "choices": [
+      "He left his phone there.",
+      "He picked up a girl there.",
+      "He wants another bun.",
+      "He needs a towel."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Mai get her shoe wet?",
+     "choices": [
+      "She walks across the bridge.",
+      "She drops it outside.",
+      "She spills a cup of water.",
+      "She lands in a puddle."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the woman's daughter take from the front pocket to open the door at home?",
+     "choices": [
+      "Her key",
+      "Her phone",
+      "An orange",
+      "A note"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Mai find the note about meeting Dad?",
+     "choices": [
+      "Inside the front pocket",
+      "Under a van seat",
+      "Near the bottom of the first page",
+      "On the back of the school shirt"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where do Mai and Uncle Bao decide to go next?",
+     "choices": [
+      "To the park",
+      "To the first bike shop",
+      "To the woman's house",
+      "To Mai's school"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A girl outside the shop",
+    "One wet shoe",
+    "Daughter has her bag",
+    "Waiting for lighter rain",
+    "Practice with Dad",
+    "First bike shop"
+   ],
+   "dictation": [
+    "The woman gave Mai an old towel for her foot.",
+    "Mai set the blue one on her knees.",
+    "The rain eased while they were at the table."
+   ]
+  },
+  {
+   "id": "s5-u29-c3",
+   "n": 3,
+   "title": "The Last Light",
+   "pages": [
+    {
+     "text": "By the time Mai and Uncle Bao got back in the van, the rain was light enough for Mai to see the end of the street. She set the blue bag on her knees.\n“After six,” she said. “What time is it now?”\n“Almost seven.” Uncle Bao turned the van around. “I know two bike shops on my usual road. We can try those.”\n“Only two?”\n“Two that I can think of. I spend most of my time looking at the road.”\nThe first shop was only a few minutes away. A white bike stood outside, and for a second Mai thought someone might be there. Then she saw that both wheels were locked to a rack. The shop was dark.\nMai looked down at the bag. “Maybe they practiced already.”\n“Maybe,” Uncle Bao said. “Would you go home if you still had to find your speech?”\nMai thought about what she would do. She would call her best friend. Then she would walk from room to room telling everyone to stop asking where she had last seen it.\n“I'd still be looking,” she said."
+    },
+    {
+     "text": "At the second shop, Uncle Bao pulled over and left the van running. A little light above the door let Mai see the hours on a sign. She got out to read it. The shop had closed at six.\nShe was about to get back in when she saw a man coming out of the shop next door with a box in his arms.\n“Excuse me,” Mai said. “Is there another bike shop near here?”\nHe set the box down. “There's one past the bridge. It's on your left, just before the road goes up the hill.”\nUncle Bao leaned across Mai's seat. “That little place with the green door? I pass it every day.”\n“It used to be green,” the man said. “Now it's blue.”\nOn the bridge, Mai held the bag close as the van went over a rough spot. She could see the lights on the hill, where the houses began. Then she saw one light much closer, low down beside the road.\n“There,” she said, pointing.\nA bike wheel hung in the window. Behind it was a blue door, open just wide enough to let out a line of light."
+    },
+    {
+     "text": "Mai stepped out with the bag. Before she reached the door, she heard a girl say, “Dad, what did I say after that?”\n“How would I know?” a man said. “You told me I had to wait until tomorrow to hear it.”\n“I know. That was when I still had it.”\nMai pushed the door open a little more. A man was fixing a bike under a bright light. He turned a wrench once, then set it down and pushed a pedal with his hand. The back wheel went around without a sound.\nAt a small table near the door, a girl in a white school shirt held a pen above a piece of paper. She wrote a few words, read them to herself, and drew a line through them.\n“Want me to tell you what I remember?” the man asked.\n“No, then I'll start writing it the way you tell it.” She looked up at him. “You always say I fell into the grass. I sat down in the grass. I did it on purpose.”\nThe man smiled. “All right. You sat down.”"
+    },
+    {
+     "text": "Then the girl looked up and saw Mai.\n“Were you in a van this afternoon?” Mai asked.\nThe girl put down her pen. “Yes. Did you find something?”\nMai held up the bag. The girl laughed and reached for it.\n“That's mine. See the black mark? Same bike, same dirty chain.”\nShe pointed to a mark near the bottom of the bag and then to the bike her dad was working on.\n“I put the bag down right next to it this morning,” she said. “I didn't see the grease until I got to school.”\n“So that's where the mark came from,” her dad said. He picked up a rag and wiped his hands. “I thought you'd used the bag to clean your bike.”\n“Dad. It has my lunch in it.” She paused. “Well, it did.”\nUncle Bao came in and looked from the girl to the bag. “I'm glad we found you. We tried two other shops first.”\n“How did you know to look in a bike shop?” the girl asked.\n“There was a note on the first page,” Mai said. “About practicing with your dad after six.”"
+    },
+    {
+     "text": "“Oh,” the girl said. “I guess I'm glad I wrote that down. I'm Lan, by the way.”\n“Mai.”\nLan pulled out the school shirt first. “I can wear this tomorrow. I got a mark on this one at lunch.” She pointed to a spot by her sleeve. Then she took out the red notebook and held it up for her dad to see.\n“Now you can hear it,” she told him.\nHer dad dragged a chair over to the small table. The legs made a loud sound on the floor, and Lan covered one ear with her hand.\n“I'm sitting down,” he said. “On purpose.”\nLan laughed again. She opened the notebook to the first page, then turned the next two pages quickly. Mai saw little lines under some of the words. At the bottom of one page, Lan had written, “Look up here.”\nThen Lan got to the last page. She slid a finger under one corner, but the paper stuck to the back of the notebook. When she lifted it, a little piece tore off.\n“Oh,” she said softly."
+    },
+    {
+     "text": "Blue ink had spread across the bottom of the page. Lan held the notebook closer to the light. The words were so blurred that some of them looked like blue clouds.\n“Is it just that page?” her dad asked.\nLan went back one page and ran her finger along the last line. “This one's fine.” She turned to the wet page again. “I can read ‘When I looked back.’ After that, I can't even tell how many words there are.”\nMai leaned over the table. She could make out a tall letter near the edge of the page. It could have been the start of almost anything.\nLan set the notebook down and touched the bottom of the bag. “It's wet here, too.”\n“The floor under the seat was wet when I found it,” Mai said. She wished she'd taken the notebook out and checked the whole thing back at the food shop.\n“I'm glad you found it,” Lan said. “Look how far I got without it.” She held up the paper she'd been writing on. There were three lines, and two had been crossed out.\nHer dad moved the wet notebook a little closer to the light. Lan tried to read the last page once more. Then she sat down and looked at the empty part of her paper.\n“I had it just right this morning,” she said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rack",
+     "def": "a frame that holds things in place"
+    },
+    {
+     "word": "wrench",
+     "def": "a tool used to turn small metal parts"
+    },
+    {
+     "word": "pedal",
+     "def": "the part of a bike you push with your foot"
+    },
+    {
+     "word": "chain",
+     "def": "a line of metal rings joined together"
+    },
+    {
+     "word": "grease",
+     "def": "thick oil that helps parts move easily"
+    },
+    {
+     "word": "rag",
+     "def": "an old piece of cloth used for cleaning"
+    },
+    {
+     "word": "blurred",
+     "def": "hard to see clearly"
+    }
+   ],
+   "read_aloud": "The words were so blurred that some of them looked like blue clouds. “Is it just that page?” her dad asked. Lan went back one page and ran her finger along the last line. “This one's fine.” She turned to the wet page again.",
+   "questions": [
+    {
+     "q": "How did Mai know the second bike shop was closed?",
+     "choices": [
+      "A man locked the door.",
+      "She read the hours on a sign.",
+      "Uncle Bao called the shop.",
+      "Someone turned off the light."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was Lan doing when Mai came in?",
+     "choices": [
+      "Cleaning her bike",
+      "Looking under a seat",
+      "Reading to her dad",
+      "Trying to write her speech again"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What made the black mark on Lan's bag?",
+     "choices": [
+      "A dirty bike chain",
+      "Blue ink from a pen",
+      "A wet van seat",
+      "Food from her lunch"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Mai know to look for Lan at a bike shop?",
+     "choices": [
+      "Lan called Uncle Bao.",
+      "The shop name was on the shirt.",
+      "Mai read a note in the notebook.",
+      "The woman at the food shop told her."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why couldn't Lan read most of the last page?",
+     "choices": [
+      "The light went out.",
+      "Water had made the ink spread.",
+      "Her dad had taken the page.",
+      "She had crossed out every line."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Two closed shops",
+    "A light past the bridge",
+    "Lan tries to remember",
+    "The black mark",
+    "The red notebook",
+    "A wet last page"
+   ],
+   "dictation": [
+    "The first shop was only a few minutes away.",
+    "He picked up a rag and wiped his hands.",
+    "Then she took out the red notebook and held it up for her dad to see."
+   ]
+  },
+  {
+   "id": "s5-u29-c4",
+   "n": 4,
+   "title": "Say It Your Way",
+   "pages": [
+    {
+     "text": "Lan held the last page of the red notebook up to the light. She could still see where she had written her name at the bottom. Above it, there was a wide blue smudge.\n\"I can read one word,\" she said. \"And. That's a big help.\"\nMai laughed. Lan smiled for a second, then set the notebook down.\nUncle Bao looked out at the road. The rain had eased, and a man across the street was waiting under the light of a shop.\n\"I told him I'd give him a ride home from work,\" Uncle Bao said. \"He lives two streets over. Want to stay here while I take him?\"\n\"Can I?\" Mai asked.\nLan's dad pulled a stool out from under the counter. \"Of course. Sit here, away from that dirty chain.\"\nMai sat. Lan's dad gave her a cup of warm water, then went back to the bike. Uncle Bao tapped on the glass as he went past the window. Mai lifted her cup to him. A moment later, the van turned the corner, and she could hear the small sounds of the shop again."
+    },
+    {
+     "text": "Lan took a breath and looked down at the first page.\n\"When I was seven, my dad taught me to ride a bike,\" she began. \"We went out early on a Sunday because there weren't many people on the road.\"\nShe told Mai about the little red bike and how her dad had put one hand on the back of the seat. At first, Lan couldn't keep the front wheel steady. It went one way, and then it went the other. She kept looking down at her feet to make sure they were still on the pedals.\n\"Look where you want to go,\" her dad said from the back of the shop.\nLan turned to him. \"That's in the speech, Dad. I just haven't got there yet.\"\n\"I know,\" he said. \"I'm talking to the bike.\"\nHe gave the front wheel a turn, and Lan went back to her notebook. She read the next few lines more quickly. Then she reached the bottom of the dry page.\n\"My dad told me to look up, and when I did . . .\"\nShe stopped. Her thumb was already under the wet page, ready to turn it."
+    },
+    {
+     "text": "\"How did I start the next part?\" Lan asked. She looked down at the wet page again, as if the words might come back if she waited long enough.\nShe tried the line a second time. \"My dad told me to look up, and when I did . . .\" She stopped in the same place.\nMai put down her cup. \"What did you do when you saw he'd let go?\"\n\"I yelled at him to hold on,\" Lan said. \"Then I saw how far I'd gone, and I laughed.\"\nMai waited for more. Lan looked from the notebook to Mai.\n\"That's what happened,\" Lan said.\n\"Then use those very words. I wanted to hear what happened next.\"\nLan ran a finger along the edge of the page. \"I spent all last night trying to make the ending sound good.\"\n\"Try saying it to me once,\" Mai said.\nLan looked right at her this time. \"I yelled at him to hold on. Then I saw how far I'd gone, and I laughed.\"\nAt the back of the shop, her dad stopped turning the wheel. \"I can still hear you yelling,\" he said."
+    },
+    {
+     "text": "\"You said you were right behind me,\" Lan told him.\n\"I was when I said it.\"\nLan gave him a look, but she was smiling. She turned back to Mai. \"I was past the big tree by then. I could never get past that tree before. Every time I got close, the bike wobbled and I put my feet down.\"\n\"So what happened after you laughed?\" Mai asked.\n\"I forgot to stop. I went all the way to the end of the road. Dad had to run after me.\"\n\"I was wearing my old shoes,\" her dad said. \"One came off.\"\n\"I didn't know that!\"\n\"You were halfway home by the time I got it back on.\"\nLan laughed so hard that she had to put one hand on the counter. Mai could almost see her on that little red bike, calling for her dad to hold on while he ran down the road with one shoe. She wanted to ask how Lan had finally stopped. Before she could, Lan picked up her pen and pulled a dry piece of paper toward her."
+    },
+    {
+     "text": "Lan wrote the two sentences she had just said to Mai. Then she added a few words about the tree.\n\"Are you going to put in the part about his shoe?\" Mai asked.\n\"Maybe. If I look at him when I say it, I'll laugh.\"\nHer dad wiped his hands on a rag. \"I'll try to keep both shoes on tomorrow. That might help.\"\nLan read the new lines quietly to herself. Then she looked up. \"What if I get to school and forget these words, too?\"\nMai looked at the little red bike in her mind again. \"Could you just write down what you need to remember? The things you can see when you tell it?\"\nLan thought about that. Under the two sentences, she wrote three things in big letters. Dad's hand. The tree. One shoe.\nShe turned the paper so Mai could see it. The last two words were a little crooked because she'd written them so fast.\n\"Funny,\" Lan said. \"I remember his hand on the seat, but I don't remember when it went away. I guess I was busy riding.\""
+    },
+    {
+     "text": "Headlights moved across the shop wall. Uncle Bao pulled up outside, and Mai slid off the stool. She picked up her cup to take it back to the counter.\n\"Wait,\" Lan said. \"Can I try the end one more time?\"\nMai sat back down. Lan looked at the three things she'd written. Then she told the story from the place where her dad had asked her to look up. She said she'd yelled for him to hold on. When she got to the tree, she lifted her hand to show how far away it was. She got all the way to the end, and this time Mai found out how she'd stopped. Lan had turned into the yard, put both feet down, and called for her dad to come and see where she was.\nUncle Bao opened the door. \"Ready?\"\nMai nodded. Lan folded the new page and put it in the notebook.\n\"Do you think you could come tomorrow?\" she asked Mai. \"We start right after the first bell.\"\nMai looked at Uncle Bao. He thought for a moment, then said, \"I can make one more stop.\"\n\"I'll be there,\" Mai said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stool",
+     "def": "a seat with no back"
+    },
+    {
+     "word": "steady",
+     "def": "staying in place or moving without shaking"
+    },
+    {
+     "word": "edge",
+     "def": "the line where something ends"
+    },
+    {
+     "word": "wobbled",
+     "def": "moved from side to side without falling"
+    },
+    {
+     "word": "crooked",
+     "def": "bent or going to one side"
+    },
+    {
+     "word": "headlights",
+     "def": "the lights at the front of a car"
+    }
+   ],
+   "read_aloud": "Mai put down her cup. \"What did you do when you saw he'd let go?\"\n\"I yelled at him to hold on,\" Lan said. \"Then I saw how far I'd gone, and I laughed.\"\nMai waited for more. Lan looked from the notebook to Mai.\n\"That's what happened,\" Lan said.",
+   "questions": [
+    {
+     "q": "Why does Uncle Bao leave the bike shop for a little while?",
+     "choices": [
+      "To get some food",
+      "To take a worker home",
+      "To bring back a bike",
+      "To look for a bag"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Lan keep stopping as she reads her speech?",
+     "choices": [
+      "At her name",
+      "At the first line",
+      "At the part about her feet",
+      "Just before the wet page"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Lan do when she sees how far she has ridden?",
+     "choices": [
+      "She laughs",
+      "She calls for her mom",
+      "She gets off at the tree",
+      "She turns back right away"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happens to Lan's dad as he runs after her?",
+     "choices": [
+      "He hits the tree",
+      "He drops his keys",
+      "One shoe comes off",
+      "His bike falls over"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Lan ask Mai to do the next morning?",
+     "choices": [
+      "Bring her a new notebook",
+      "Come hear her speech",
+      "Meet her at the bike shop",
+      "Ride a bike with her"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai stays behind",
+    "Lan stops reading",
+    "Mai asks what happened",
+    "Lan yells and laughs",
+    "Three things to remember",
+    "Mai will come tomorrow"
+   ],
+   "dictation": [
+    "Lan held the last page of the red notebook up to the light.",
+    "Lan ran a finger along the edge of the page.",
+    "Lan folded the new page and put it in the notebook."
+   ]
+  },
+  {
+   "id": "s5-u29-c5",
+   "n": 5,
+   "title": "A Seat Near the Front",
+   "pages": [
+    {
+     "text": "Uncle Bao was already in the van when Mai came out. She had a piece of bread in one hand and her school bag in the other.\n\"Look at you,\" he said. \"Yesterday I had to call you twice. Today the sun's barely up.\"\n\"I told Lan I'd come early.\"\n\"Does she know where you're going to sit?\"\n\"Near the front, if I can get a seat.\"\nMai put on her seat belt. The streets still shone from last night's rain. A man was setting out little red chairs in front of his food shop. He lifted one hand as the van went by, and Uncle Bao lifted his.\n\"Did she get her last page back?\" he asked.\n\"She left it open on the counter. Her dad said it might be dry by morning.\"\n\"That's good.\"\n\"It might be dry and still look like soup.\"\nUncle Bao laughed. Mai took a bite of bread. She had spent half of breakfast thinking about Lan getting up in front of all those people. Now she could hardly eat the other half.\nLan was waiting for her outside the school gym. She wore the shirt from the blue bag, and she held the red notebook against her chest."
+    },
+    {
+     "text": "\"Well?\" Mai asked.\nLan opened to the last page. It was dry, but the words had run into long blue lines. She turned the notebook a little. \"If I hold it like this, I can read one word.\"\n\"Which one?\"\n\"The.\"\nMai laughed, and Lan did too. Then someone inside the gym spoke into the microphone. The voice came out so loud that the girls could hear it all the way down the hallway. Lan shut the notebook.\n\"What if I get to the end and my head goes empty?\"\n\"Tell me what you did after your dad let go. Just like you did last night.\"\nA teacher opened the gym door. Inside, there were rows of folding chairs and a table with cups of water on it. Lan had to go find the other students who were going to speak. Before she left, she pointed to a chair by the aisle in the front row.\n\"That one?\"\n\"That one,\" Mai said.\nBy the time it was Lan's turn, every chair was full. Lan set her notebook on the table and held the microphone in both hands."
+    },
+    {
+     "text": "\"When I was seven, my dad found a bike for me. It was a little too big. He said I'd grow. I asked if I could grow before lunch.\"\nA few people laughed. Lan smiled down at her shoes. Then she told them how her dad ran beside the bike with his hand on the back of the seat. He told her to look where she wanted to go. She kept looking down at her feet.\n\"Dad said, 'Are you going to ride all the way home looking at your shoes?' I told him I might. I knew the way.\"\nThis time more people laughed. Mai could hear one boy behind her laughing after everyone else had stopped.\nThen Lan reached the part where her dad let go. She looked down at the notebook, turned the page, and stopped. Mai could see the blue lines from her seat. Lan turned the page back. No one laughed now.\nLan lifted her eyes and found Mai in the front row. Mai kept her eyes on Lan. For a moment, she could almost hear the rain on the roof of the bike shop. She remembered the way Lan had laughed into her cup when she told this part the night before."
+    },
+    {
+     "text": "Lan took one hand off the microphone. \"I yelled, 'Hold on, Dad!' And then I heard him yell back, 'I can't! You're too far away!'\"\nShe held her free hand out in front of her, as if her dad were still back there and she could show everyone just how far she had gone.\n\"So I looked up. I'd gone past our door. I'd gone past the next door too. I started laughing so hard I nearly ran into a tree. Dad had taught me how to stop, but I forgot. I put both feet down and let my shoes do it.\"\nThis time Mai laughed first. Lan looked right at her and finished. \"My dad still tells people he taught me to ride that day. I always tell them my shoes helped.\"\nThe room filled with sound as everyone clapped.\nAfter the last student spoke, Mai waited by the door. Lan came down the aisle with the notebook under her arm and a cup of water in each hand. She gave one to Mai and drank half of the other in one go."
+    },
+    {
+     "text": "\"I thought you were going to drink that up there,\" Mai said.\n\"I was afraid I'd pour it down my shirt.\"\nThey stepped into the hallway to let a group of students through. Lan leaned against the wall and opened the notebook again.\n\"I left out the part where my dad had to sit down on the ground because he was laughing so hard,\" she said.\n\"You can tell me that part now.\"\n\"Come by the shop after school tomorrow. You can ask him if it's true.\" Lan shut the notebook. \"Do you want to learn how to fix a bike chain while you're there?\"\n\"Yes, if you teach me on a bike that already needs fixing.\"\n\"I know just the bike. It's mine.\"\n\"Are you sure?\"\n\"You saw what it did to my bag,\" Lan said. \"It owes me.\"\nOn the ride home that afternoon, Mai told Uncle Bao the whole story. She even did Lan's dad's voice when she got to the part where he yelled that he couldn't hold on. Uncle Bao laughed so hard he had to wait a second before he could ask what happened next."
+    },
+    {
+     "text": "At the next stop, a boy picked up his school bag and stepped out. Uncle Bao checked the road. Mai moved her foot and heard something slide on the floor. A yellow lunch box had come out from under the seat in front of her.\n\"Wait!\" she called. \"Hey, you forgot your lunch box!\"\nThe boy turned. He looked at his school bag, then back at Mai. She held up the box so he could see it. He ran back and took it with both hands.\n\"Thanks,\" he said. \"I was already in trouble for leaving it at school yesterday.\"\n\"Well, now you can get in trouble for something new.\"\nHe grinned and ran toward his house. Uncle Bao looked back at Mai. \"Ready?\"\nMai bent down and took a quick look under the seat. Then she sat up and said, \"Now I am.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "gym",
+     "def": "a large room where people play sports or do exercises"
+    },
+    {
+     "word": "microphone",
+     "def": "something you speak into so people can hear you better"
+    },
+    {
+     "word": "hallway",
+     "def": "a long space inside a building that leads to rooms"
+    },
+    {
+     "word": "folding",
+     "def": "able to close up so it takes less space"
+    },
+    {
+     "word": "aisle",
+     "def": "a space you can walk through between rows of seats"
+    },
+    {
+     "word": "clapped",
+     "def": "hit their hands together to show they liked something"
+    },
+    {
+     "word": "lunch box",
+     "def": "a box for carrying food to eat at lunch"
+    }
+   ],
+   "read_aloud": "Lan lifted her eyes and found Mai in the front row. Mai kept her eyes on Lan. For a moment, she could almost hear the rain on the roof of the bike shop. She remembered the way Lan had laughed into her cup when she told this part the night before.",
+   "questions": [
+    {
+     "q": "Why did Mai take an early ride to school?",
+     "choices": [
+      "To fix a bike",
+      "To find her bag",
+      "To hear Lan speak",
+      "To help a teacher"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What could Lan read on the last page that morning?",
+     "choices": [
+      "One word",
+      "Her dad's name",
+      "The whole page",
+      "The last line"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who did Lan see when she lost her place?",
+     "choices": [
+      "Her dad",
+      "Uncle Bao",
+      "A boy from the van",
+      "Mai"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Lan stop her bike in the story?",
+     "choices": [
+      "Her dad caught her",
+      "She put her feet down",
+      "She hit a tree",
+      "She rode into the shop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Mai give back to the boy?",
+     "choices": [
+      "A school shirt",
+      "A red notebook",
+      "A yellow lunch box",
+      "A blue bag"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Early ride to school",
+    "One word on the page",
+    "Mai in front",
+    "Lan's own ending",
+    "A bike to fix",
+    "Boy's yellow lunch box"
+   ],
+   "dictation": [
+    "Uncle Bao was already in the van when Mai came out.",
+    "She looked down at the notebook, turned the page, and stopped.",
+    "A yellow lunch box had come out from under the seat in front of her."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "unit": 57,
+ "title": "The Last Stop",
+ "kind": "Short story",
+ "names": [
+  "Minh",
+  "Lan",
+  "Huy",
+  "Mai"
+ ],
+ "keys": [
+  "The old bus stop",
+  "Lan's heavy soup pot",
+  "The space by the bakery",
+  "The flour truck",
+  "Lan's lost customers",
+  "A spot by the store",
+  "More time to board",
+  "A sign with directions"
+ ],
+ "journal": [
+  "Why does Lan need the bus to stop near her home?",
+  "Where do you pick people up or stop for work in your city? What makes that place easy or hard to use?",
+  "What does Lan want Minh to do differently next time?",
+  "Write about a time you changed your route or schedule at work. How did the change affect your day?"
+ ],
+ "opinion": [
+  "Do you think Mai is right to close the old stop? Why?",
+  "Do you think Minh should have told his passengers about the bakery stop so soon? Why?",
+  "Do you think Lan was right to speak to Minh the way she did? Why?",
+  "Do you think a driver should wait for a regular passenger who is late? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from the news about the old stop to Minh's lunch at the market.",
+ "model_summary": "Minh drives a small bus through a busy city. His boss, Mai, says the bus must stop going down a narrow street. Lan needs that stop because she takes a heavy pot of soup to the market each morning. Huy shows Minh a place by a bakery, and Mai lets him try it. On the first morning, a flour truck is in the way, and Minh has to drive past the people waiting there. Lan gets to the market late and loses some customers. She shows Minh another place to stop, by a store that opens late. Minh and Mai check it in the morning. Huy helps Lan bring her pot in a cart, and everyone gets on safely. Mai keeps the new stop and adds a few minutes to the schedule. Minh puts up a sign at the old stop to help people find their way. Later, he sits down for a bowl of Lan's soup.",
+ "chapters": [
+  {
+   "id": "s5-u57-c1",
+   "n": 1,
+   "title": "One More Week",
+   "pages": [
+    {
+     "text": "Minh knew it was six in the morning because the man at the corner was putting out his blue chairs. The clock on the bus said five fifty-seven. It had been three minutes slow for as long as Minh could remember.\nHe drove past a woman with two bags of bread and a boy who was trying to put on his shoes while he walked. At the next light, people on bikes filled the space around the little bus. When the light turned green, they went first. Minh knew better than to hurry them.\nBy the time he turned into Lan's street, most of the seats were full. This was his last stop for picking people up before the market. An old man got on with a bag of green onions. Then Minh looked in the mirror on his door.\nNo Lan.\nHe put his hand on the door button and counted to ten. At eight, he saw her come around the corner with her big soup pot.\nLan took short steps. She held the pot with both hands, close to her body. There was a little dent in the lid. Minh knew that dent almost as well as he knew the faces on his bus."
+    },
+    {
+     "text": "\"I saw your lights,\" she said as she got on. \"I thought you'd go.\"\n\"I nearly did.\"\n\"You say that every morning.\"\nA man near the front moved his feet so she could set the pot down. The bus smelled of hot soup. Someone in the back said, \"Now I'm hungry.\"\n\"Come to the market,\" Lan called back. \"I'll be ready by seven.\"\nMinh closed the door and pulled away from the curb. At the far end of the street, a woman was taking boxes out of a car. There was too little room to pass, so he waited. She held up one hand and kept working.\nIn the mirror, Minh saw Lan press one foot against the side of the pot to keep it steady. She had closed her eyes. He wondered how early she got up to make the soup.\nAt the market, Lan waited for everyone else to get off. Then she bent down and lifted the pot. Minh heard her take a quick breath as she straightened up.\n\"Want a hand?\" he asked.\n\"Can you drive with one hand and carry soup with the other?\""
+    },
+    {
+     "text": "\"I can turn the bus off.\"\n\"Go on,\" she said, smiling. \"You've got people waiting.\"\nHe watched her cross the road. Halfway to her table, a man in a white shirt saw her coming and got up from a low chair. He moved it out of her way. Then he sat right back down and opened his newspaper. Minh had seen him there before. He always seemed to get the first bowl.\nWhen Minh finished his morning trips that Monday, his boss, Mai, was standing where the drivers left their buses. She had two cups of tea. She gave one to Minh and sat on the step by the door.\n\"Can you sit for a minute?\" she asked.\nMinh sat. The step was warm through his pants.\n\"From next Monday, your bus won't go down Lan's street,\" Mai said.\nMinh held his tea with both hands. \"Where do I turn?\"\n\"At the light. Then straight to the market.\"\nHe pictured the bus at the light. Lan's street would be just to his left. He would be able to see the corner where she came out with her pot."
+    },
+    {
+     "text": "\"It's a narrow street,\" Mai said. \"When a car stops, you have to wait behind it. Last week you got to the market late four mornings out of five.\"\n\"I know. On Thursday I sat there while a man went back inside for his keys.\"\n\"And when you get to the market late, you pick up the next group late too. A woman called me on Friday. She said her boss had asked her why she kept coming in late.\"\nMinh looked down at his tea. He knew which woman it was. She got on at the market in a clean white shirt and ate her breakfast out of a little bag on the way to work.\n\"Does everyone on that street know?\" Minh asked.\n\"I'll put up a sign this afternoon. Can you tell people in the morning? Some of them may walk right past it.\"\nMinh thought about asking for another week. Then he thought of the woman eating breakfast on the bus. An extra week would be five more mornings for her, too.\n\"I'll tell them,\" he said."
+    },
+    {
+     "text": "Mai stood up and looked down at him. \"Finish your tea first. You've got a few minutes.\"\nAt lunch, Minh took the long way through the market. He found Lan behind her table, washing bowls in a large blue bowl of water. The soup pot stood open. He could see the bottom of it.\n\"You came too late,\" she said. \"I sold the last bowl ten minutes ago.\"\n\"How many bowls do you get out of that pot?\"\n\"About forty, if nobody asks for more. Somebody always asks for more.\"\nShe took her hands out of the water. \"You wanted something?\"\nA woman came up to buy a bottle of water, and Minh stepped back to let her through.\nWhen the woman left, Lan picked up the pot. Even empty, it took both hands to lift. She was about to put it under the table when Minh spoke.\n\"Starting next Monday, the bus won't come down your street. We'll turn at the light and come straight here.\"\nLan set the pot down on the table. The lid moved a little and went quiet."
+    },
+    {
+     "text": "\"How far is it from your house to the stop before mine?\" Minh asked.\n\"Ten minutes, maybe.\" She put one hand on a handle. \"I can walk ten minutes. This pot can't.\"\nMinh looked at her hand. The handle was wide enough for three fingers. He had seen her change hands when she carried a bag, or set it down to open a door. With the pot, both her hands had to stay where they were.\n\"I could take less soup,\" she said. \"I'd have to work out how much I could still sell.\"\nFrom the next table, someone called Lan's name. She held up a wet hand. \"Give me a minute.\"\nMinh pulled the low chair out from under the table and sat down. From there he could see all the way to the road. A little bus went past with its windows open. Somebody inside was laughing, and the sound stayed in the air after the bus was gone.\n\"How long do we have?\" Lan asked.\n\"One more week. I'll be there through Friday.\"\nShe took a cloth from the table and wiped her hands. \"The man who comes first has to be at work at seven thirty. If I get here late, he'll have to eat somewhere else. He's been coming to me since I had just two chairs.\""
+    },
+    {
+     "text": "Minh looked around. She had six now. One had a book under a leg to keep it from moving.\n\"I'll look for another place to stop,\" he said. \"Somewhere you can get to with the pot.\"\nLan picked up a bowl and turned it over to let the water run out. \"Tell me when you find it,\" she said. \"I'll walk there with you.\"\nOn his way back to the bus, Minh walked down Lan's street. He had only ever seen it from his seat, high above the road. On foot, he could see that there was a step in front of nearly every door. At one house, a man was cutting a board right where Lan would need to walk. Minh had to step into the street to get around him.\nAt the old stop, he turned and looked toward the light. A car came up behind him, and he moved close to a wall to let it pass. He could see why Mai had made her choice. Now he had to find a place where she could say yes.\nThat evening, before he went home, he drew Lan's street and the roads around it on the back of an old piece of paper. He put a dot where she got on. Then he drew a circle around the dot, close enough, he hoped, for a woman carrying a full pot of soup."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "dent",
+     "def": "A small place pushed in on the outside of something."
+    },
+    {
+     "word": "lid",
+     "def": "The top you take off a pot or box."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the street and the place people walk."
+    },
+    {
+     "word": "steady",
+     "def": "Still and safe from falling or moving."
+    },
+    {
+     "word": "straightened up",
+     "def": "Stood tall again after bending down."
+    },
+    {
+     "word": "narrow",
+     "def": "With little space from one side to the other."
+    },
+    {
+     "word": "handle",
+     "def": "The part you hold to pick up or move something."
+    }
+   ],
+   "read_aloud": "Minh pulled the low chair out from under the table and sat down. From there he could see all the way to the road. A little bus went past with its windows open. Somebody inside was laughing, and the sound stayed in the air after the bus was gone.",
+   "questions": [
+    {
+     "q": "Why does Minh wait a little longer at the last stop?",
+     "choices": [
+      "The light is red.",
+      "Lan may still be coming.",
+      "He wants to buy bread.",
+      "Mai is on her way."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why will the bus stop going down Lan's street?",
+     "choices": [
+      "The market is moving.",
+      "Lan is leaving the market.",
+      "The bus needs a new driver.",
+      "The street is narrow and the bus is often late."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What makes the ten-minute walk hard for Lan?",
+     "choices": [
+      "She has to carry a full pot.",
+      "She doesn't know the way.",
+      "She can't see the stop.",
+      "She has to carry six chairs."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why might Lan's first customer eat somewhere else?",
+     "choices": [
+      "He wants to read at home.",
+      "He has to catch Minh's bus.",
+      "He has to get to work by seven thirty.",
+      "He wants to buy bread instead."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Minh tell Lan he will do?",
+     "choices": [
+      "Carry her pot every day.",
+      "Find another place for the bus to stop.",
+      "Bring her a smaller pot.",
+      "Open her table at seven."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Minh waits for Lan",
+    "Lan's heavy soup pot",
+    "Mai's Monday news",
+    "The ten-minute walk",
+    "Minh offers to look",
+    "Minh draws the streets"
+   ],
+   "dictation": [
+    "He put his hand on the door button and counted to ten.",
+    "Even empty, it took both hands to lift.",
+    "From there he could see all the way to the road."
+   ]
+  },
+  {
+   "id": "s5-u57-c2",
+   "n": 2,
+   "title": "A Place by the Bakery",
+   "pages": [
+    {
+     "text": "On Tuesday morning, Huy sat in the first seat with his eyes shut. Minh knew he was awake. Every time the bus stopped, Huy opened one eye to see where they were.\n“Did you find us a new stop yet?” Huy asked.\n“I looked at two places yesterday. There was no room at either one.”\n“What about the bakery?”\nMinh looked at him in the mirror. “Which bakery?”\n“The one behind the old stop. Go past the house with the blue door and turn left. I buy bread there after my night shift.”\n“Is there room for a bus?”\n“There's room for my bed, my kitchen table, and your bus.”\n“Let's leave your bed at home.”\nHuy laughed. “I'd bring it to work if they'd let me.”\nAt the next red light, Huy drew the two streets on the back of an old bus ticket. He put a little square where the bakery was. Then he drew a much bigger square next to it.\n“That's the place,” he said. “It looks like part of the street, but it's set back from the road.”"
+    },
+    {
+     "text": "When Minh got to the old stop, Lan was already waiting. She stood with one foot on the curb and one hand on the lid of her soup pot.\n“You're early,” he said as he opened the door.\n“I got up ten minutes early. Then I spent nine minutes looking for my keys.”\n“Where were they?”\n“In my hand when I went to open the door.”\nMinh laughed and went down the steps to help her. Huy took his bag off the seat behind the driver. Lan liked to sit there so she could keep the pot between her feet and hold it steady as the bus turned.\n“Huy thinks he found a place for us,” Minh said when they were back on the road. “By the bakery.”\n“Can I get there from the blue door?” Lan asked.\n“That's the way I'd go,” Huy said. “It's two minutes from here.”\n“Two minutes with your hands in your pockets.” Lan looked down at her pot. “Still, I'd take two of your minutes over ten of mine.”\nMinh could hear her smiling. He kept the ticket in his shirt pocket."
+    },
+    {
+     "text": "After his last morning run, Minh drove the bus back and found Mai at her desk. She was eating an egg with one hand and writing with the other.\n“Have you got a minute?” he asked.\n“About half an egg,” she said. “Come in.”\nHe set Huy's ticket on her desk and showed her the two squares.\n“If we stop there, we can stay on the wider street,” he said. “We won't have to turn down the narrow one at all.”\nMai moved her egg away from the ticket. “Can you get the whole bus out of the lane?”\n“I can go look.”\n“Let's take the bus,” she said. “It's easy to look at a space and think it's big enough. Then you open the door and find there's a tree where the first step should be.”\n“Did that happen to you?”\n“Of course it did. How do you think I know?”\nShe finished her egg and took her jacket off the back of her chair. Out in the yard, she climbed into the first seat. Minh had never driven her anywhere before. He checked his mirrors twice."
+    },
+    {
+     "text": "They reached the bakery just after lunch. A woman came out with a loaf of bread under one arm. She broke off the end and handed it to a boy who was waiting by the door. The smell of warm bread came in through Minh's open window.\nThe space was just where Huy had drawn it. There was a low wall at one end and a stack of empty crates near the bakery door. Mai asked Minh to go around the block so they could come up to the space from the same way he would in the morning.\nOn the second pass, Minh put on his lights to show he was turning. He pulled over slowly and stopped. Mai put one foot on the bottom step while Minh opened the door.\n“Room for me,” she said, stepping down. “Open it again when I'm out here.”\nHe closed the door and opened it again. Mai stood where a person would wait to get on. Then she walked to the back of the bus and looked at the road.\nA car went by without slowing down. Mai gave Minh a little wave to say she was coming back."
+    },
+    {
+     "text": "Mai climbed in and sat down again. “How far is it from here to the old stop?”\n“Huy says two minutes.”\n“Let's walk it.”\nMinh turned off the bus. They went past the house with the blue door and turned down the narrow street. A man on a bike came up behind them. Mai stepped closer to Minh so the man could pass.\n“Do you see what happens there?” she said. “I can make myself smaller. Your bus can't.”\nAt the old stop, Minh looked back the way they had come. It was a short walk, even at Mai's slow, easy speed. He thought of Lan setting her pot down to rest. There was a low wall where she could do that, and only one street to cross.\nBack at the bakery, Mai stood by the open bus door. “We can try it for two mornings, Monday and Tuesday. You can stop here if you can pull all the way over without getting in anyone's way.”\n“Six twenty,” Minh said. “That's when I'll be here.”\nMai looked down the street. “We know what it looks like after lunch. Morning could be different.”"
+    },
+    {
+     "text": "On Wednesday, Huy got on with his work bag hanging from one shoulder. He had hardly sat down when Minh said, “You found us a stop.”\n“Did the whole bus fit?”\n“Even with the door open. Mai says we can try it Monday and Tuesday.”\nHuy grinned. “I should have drawn a bigger bus.”\nAs more of the usual riders got on, Minh told them the same thing. “Monday and Tuesday, wait by the bakery at six twenty.” One man asked if Minh meant the bakery with the yellow door. Minh said yes. A woman said she would tell her sister, who took the bus on Mondays. By the time they reached the old stop, Huy had told the man with the bakery question how to get there from his house.\nLan stood by her pot, rubbing her hands together in the cool air. When Minh opened the door, she looked past him at all the faces.\n“Why is everyone looking at me?” she asked.\n“We're moving to the bakery on Monday,” Minh said. “For two mornings to see how it goes.”"
+    },
+    {
+     "text": "Lan let go of the lid. “Well,” she said. “That will save my arms.”\nAt the market, Lan waited for the other riders to get off before she lifted her pot. Minh came around to take the other handle. They went down the steps together, one at a time.\n“Show me where to stand,” she said when they had set it down.\nMinh took the ticket out of his pocket. It had gone soft at the corners. He pointed to the big square. “Here, by the low wall. You'll have a place to set the pot while you wait.”\n“Six twenty?”\n“Six twenty.”\nShe took the ticket and held it close to her face. “Is that little square the bakery?”\n“That's right.”\n“My first customer gets here before seven,” she said. “He always asks if he's early. I always say yes, even when I'm the one who's late.”\n“See you by the wall on Monday, then.”\nLan put the ticket in her pocket and lifted the pot. Minh watched her carry it between the market tables. He had seen the bus fit. He had seen the door open. The only time he had stood by that wall was after lunch, with the smell of bread in the air and the whole space empty."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bakery",
+     "def": "A shop that makes and sells bread."
+    },
+    {
+     "word": "shift",
+     "def": "The hours a person works in one day or night."
+    },
+    {
+     "word": "lane",
+     "def": "A part of a road wide enough for one line of cars."
+    },
+    {
+     "word": "loaf",
+     "def": "One whole piece of bread before you cut it."
+    },
+    {
+     "word": "crates",
+     "def": "Strong boxes used to carry things."
+    }
+   ],
+   "read_aloud": "At the next red light, Huy drew the two streets on the back of an old bus ticket. He put a little square where the bakery was. Then he drew a much bigger square next to it.\n“That's the place,” he said. “It looks like part of the street, but it's set back from the road.”",
+   "questions": [
+    {
+     "q": "Who told Minh about the space by the bakery?",
+     "choices": [
+      "Lan",
+      "Mai",
+      "Huy",
+      "A boy"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Huy draw the two streets on?",
+     "choices": [
+      "An old bus ticket",
+      "A bread bag",
+      "His hand",
+      "A piece of wood"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mai want to take the bus to the bakery?",
+     "choices": [
+      "To buy bread",
+      "To meet Lan",
+      "To give Huy a ride",
+      "To see if it fit"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Which mornings did Mai agree to try the stop?",
+     "choices": [
+      "Thursday and Friday",
+      "Monday and Tuesday",
+      "Tuesday and Wednesday",
+      "Saturday and Sunday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When had Minh seen the space by the bakery?",
+     "choices": [
+      "Before work",
+      "At six twenty",
+      "After lunch",
+      "Late at night"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Huy suggests the bakery",
+    "Map on a ticket",
+    "Mai checks the space",
+    "Two mornings to try",
+    "Minh tells his riders",
+    "Only seen after lunch"
+   ],
+   "dictation": [
+    "He put a little square where the bakery was.",
+    "Lan put the ticket in her pocket and lifted the pot.",
+    "Minh came around to take the other handle."
+   ]
+  },
+  {
+   "id": "s5-u57-c3",
+   "n": 3,
+   "title": "A Truck at the Stop",
+   "pages": [
+    {
+     "text": "On the first morning of the test, Minh turned onto the bakery street a little before six. There were only three people on the bus. Huy sat near the front with his eyes closed. He had worked all night, but he had asked Minh to wake him when they got to the new stop.\nMinh could see Lan from the corner. She stood with two other passengers, and her soup pot was on the ground between her feet. She saw the bus and reached down for the pot.\nThen Minh saw the truck.\nIt was parked in the wide space in front of the bakery. Its back doors were open. A man came out of the bakery and lifted a white bag from the truck. There was flour on the front of his shirt.\nMinh took his foot off the gas. A car was coming the other way, and two bikes were close behind the bus. There was no room to open the bus door by the curb. If he stopped where he was, Lan would have to step into the street with her pot."
+    },
+    {
+     "text": "Huy opened his eyes. \"Are we there?\"\n\"That's the place,\" Minh said.\nLan had both hands on the pot now. One of the women beside her raised a hand. Minh shook his head and pointed at the truck, but he could tell from their faces that they didn't understand. Then the car went by, and he drove on.\nIn the mirror, he saw Lan set the pot down again.\n\"Can we go around and come back?\" Huy asked.\n\"By the time we get back here, I have to be at the market,\" Minh said. \"And that truck's still half full.\"\nAt the next stop, Minh took out his phone. He had Mai's number, but he didn't have Lan's. Yesterday he had told her where to stand and what time to be there. He hadn't thought to ask how he could reach her.\nHe called Mai and told her about the flour delivery.\n\"Did anyone get on?\" she asked.\n\"No. Three people were waiting.\"\nA woman at the stop came up to the open door. Minh put his phone away and let her on."
+    },
+    {
+     "text": "Back at the bakery, Lan watched the other two women walk away. One offered to help her carry the pot, but she was going in the wrong direction. Lan thanked her and stood by the pot a little longer. It was still hot enough to warm her hands through the handles.\nShe called a man who sometimes gave people rides in his car. He pulled up a few minutes later and opened the back door for her.\n\"Can you hold that thing the whole way?\" he asked.\n\"If you go easy around the corners.\"\n\"I can do that.\"\nThe fare was more than Lan usually paid for the bus in two days. She counted out the money before she got in so she wouldn't have to look for it with the pot on her knees.\nBy the time she reached the market, the seats in front of her table were empty. The woman who sold eggs next to her looked up.\n\"Your first two came,\" she said. \"They waited a bit. Then they had to get to work.\"\nLan had already put out two bowls for them. She turned the bowls over to keep the dust out."
+    },
+    {
+     "text": "Minh came to the market after his morning run. Lan was cutting green onions. When she saw him, she moved a bag off a low seat with her foot. He sat down.\n\"I went by the bakery again,\" he said. \"The truck was gone. The man inside said it comes early most mornings.\"\nLan kept cutting. \"I could have asked him that yesterday. I bought bread there on my way home.\"\n\"I should have asked him.\"\nA man came up and asked for soup. Lan lifted the lid, and steam rose between her and Minh. She filled a bowl, put some green onions on top, and took it to the man. Then she came back and picked up her knife.\n\"You said six,\" she told Minh. \"I paid for a ride at ten past. I could have called the man from home and had him take me straight here.\"\n\"I really thought there would be room,\" Minh said.\n\"Next time, tell me what you know. I'll make my own plans.\"\nMinh looked down at his hands. He had told her the bus would come as easily as he had told her the time."
+    },
+    {
+     "text": "Lan finished cutting the onions and pushed them into a little bowl. Minh stood up to go, then sat back down.\n\"Could you walk that street with me after work?\" he asked. \"I can see what it's like from the bus. You were the one standing out there.\"\nLan looked at the pot. \"Come back at one. If there's still soup, you'll have to help me eat it.\"\nAt one, there was enough for two small bowls. Lan gave Minh the bowl with more in it. He tried to trade, but she had already put her spoon in hers.\n\"How far can you carry the pot when it's full?\" he asked.\n\"How far can you carry it when it's full?\"\nMinh laughed. \"I don't know.\"\n\"Neither do I. I put it down when my hands tell me to.\"\nAfter they ate, Lan washed the two bowls. She left her empty pot with the woman who sold eggs, then took Minh out through the side of the market. It was the way she walked home. He had never been through that gate."
+    },
+    {
+     "text": "They passed the bakery first. The truck had left a white line of flour along the curb. A boy came out with a loaf under his arm and stepped over it.\n\"I was right here,\" Lan said. She stood where she had waited that morning. \"I saw you look at me. I thought that meant you were stopping.\"\nMinh stood beside her and looked back toward the corner. From there he could see where the bus had turned. The bakery door was behind him. In the morning, the truck had been between that door and the bus.\n\"Come a little farther,\" Lan said.\nThey walked past two houses and came to a store that sold lamps. There was a long, open space beside it. Lan walked to the far end of the space and turned around.\n\"I pass here every day,\" she said. \"This store opens late. Sometimes it's still closed when I go home.\"\nMinh walked back along the curb, looking at how much room he would have to pull in. There was space for the whole bus, with room left at both ends."
+    },
+    {
+     "text": "Lan pointed to a bench beside the store wall. \"I could set my pot there while I wait. On the ground, I have to bend all the way down to pick it up.\"\nMinh looked from the bench to the place where the front door of his bus would be. It was only a few steps. He walked those steps himself.\n\"What do you think?\" Lan asked.\n\"There's room for the bus now,\" he said. \"I'll ask Mai to come with me before six and see what it's like then.\"\n\"All right. What should I do tomorrow?\"\n\"Keep the ride if you can. I'll call you after Mai and I have looked.\"\nLan held out her hand for his phone. She put in her number, then called her own phone so she would have his. Somewhere inside her bag, it rang. She let it ring twice before she handed his phone back.\n\"There,\" she said. \"Now you can tell me.\"\nMinh walked with her back to the corner. When she turned toward home, he took out his phone again and called Mai."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "flour",
+     "def": "The soft white or brown stuff used to make bread."
+    },
+    {
+     "word": "delivery",
+     "def": "Bringing something to a person or place."
+    },
+    {
+     "word": "fare",
+     "def": "The money you pay for a ride."
+    },
+    {
+     "word": "dust",
+     "def": "Very small bits of dirt that can float in the air."
+    },
+    {
+     "word": "steam",
+     "def": "What rises from water when it gets very hot."
+    },
+    {
+     "word": "bench",
+     "def": "A long seat that can hold more than one person."
+    }
+   ],
+   "read_aloud": "The fare was more than Lan usually paid for the bus in two days. She counted out the money before she got in so she wouldn't have to look for it with the pot on her knees.\nBy the time she reached the market, the seats in front of her table were empty.",
+   "questions": [
+    {
+     "q": "Why did Minh drive past the people outside the bakery?",
+     "choices": [
+      "He was done for the day.",
+      "A truck was in the space.",
+      "He took a wrong turn.",
+      "The bus was full."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Lan get to the market that morning?",
+     "choices": [
+      "She walked.",
+      "Huy took her.",
+      "She caught another bus.",
+      "She paid for a ride."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What had Lan's first two customers done by the time she arrived?",
+     "choices": [
+      "They had left for work.",
+      "They had helped sell eggs.",
+      "They had gone to the bakery.",
+      "They had called Minh."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Lan ask Minh to do next time?",
+     "choices": [
+      "Wait ten more minutes.",
+      "Pay for her ride.",
+      "Tell her what he knows.",
+      "Carry the pot himself."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where did Lan show Minh another place for the bus?",
+     "choices": [
+      "Behind the market.",
+      "Beside a lamp store.",
+      "Outside her house.",
+      "Across from the bakery."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Truck by the bakery",
+    "Bus goes past",
+    "Lan pays for a ride",
+    "First customers leave",
+    "Lan wants clear news",
+    "Space by the store"
+   ],
+   "dictation": [
+    "In the mirror, he saw Lan set the pot down again.",
+    "By the time she reached the market, the seats in front of her table were empty.",
+    "Lan walked to the far end of the space and turned around."
+   ]
+  },
+  {
+   "id": "s5-u57-c4",
+   "n": 4,
+   "title": "How Long It Takes",
+   "pages": [
+    {
+     "text": "After she showed Minh the place beside the store, Lan went home. Minh stayed a little longer. He could picture his bus standing there with its door open. There was room for another car to pass, and the walk from the old stop was short. He wanted to call Lan and tell her that her problem was over.\nThen he thought of the flour truck.\nHe called Mai instead. She listened while he told her about the store.\n\"What time does it open?\" she asked.\n\"Ten. That's what it says on the door.\"\n\"A door can say ten. A truck can come at six.\"\nMinh looked down the street. \"Can we see it together at six forty? That's when I'd be here.\"\nMai said she could get another driver to take his usual route the next morning. They would look at the new place together and run the second test the morning after that.\n\"I'll tell Lan what we're doing,\" Minh said. \"Just that much.\"\nAt six thirty-five the next morning, Minh and Mai stood outside the closed store. Across the street, a man put two chairs outside his door and sat in one of them to drink his tea. A woman on a bike stopped to talk to him. Then she rode on."
+    },
+    {
+     "text": "At six forty, a white truck came around the corner. Minh stopped talking in the middle of a word. The truck went past them and turned at the next street.\nMai looked at him. \"I held my breath, too,\" she said.\nThey stayed until six fifty. A few more cars went by. No one stopped in front of the store. Mai walked to the place where the bus door would be and looked down. There was a good place to step up from the curb.\n\"We can try it here tomorrow,\" she said. \"At six forty. How long do people need to get on?\"\n\"I think a minute.\"\nMai took out her phone and showed him the clock. \"Let's see how long a minute feels when there's soup.\"\nMinh found Lan at the market that afternoon. She was washing bowls in a big blue bowl of water. He told her what he and Mai had seen and when the bus would come for the test.\n\"Six forty,\" Lan said. \"All right. I'll leave home at six twenty.\"\n\"It took us six minutes to walk there yesterday.\""
+    },
+    {
+     "text": "\"We didn't have the pot yesterday.\"\nMinh looked at her hands in the water. He had carried the pot from her seat to the bus door once. He remembered how glad he was to set it down.\nHuy was eating at the end of the table. He lifted his head. \"I've got a little cart. I use it when I bring rice home. We can put your pot on it.\"\n\"A full pot?\" Lan asked.\n\"We can try it here before you cook tomorrow. Put some water in it. If it falls, we'll only lose the water.\"\nLan looked at the bowls she still had to wash. \"How about we try now? I've got all the water we need.\"\nHuy lived two doors from Lan. At six twenty the next morning, he came out with the cart. Lan was standing by her front door with the pot at her feet. Together they lifted it onto the cart. Huy put a strap around the pot to keep it in place. They had done the same thing with water the day before, but the smell coming from under the lid made him walk a little more slowly."
+    },
+    {
+     "text": "At the first corner, one wheel went into a hole. Lan put both hands on the lid. Huy pulled the cart back, and they went around the hole.\n\"I go around that every day,\" Lan said. \"I could have told you.\"\n\"You can tell me about the next one.\"\nShe did. She also showed him where the ground was low enough to get the cart up beside the store. When they got there, two people were already waiting. Huy checked his phone. They still had four minutes.\nLan took her hands off the pot. \"Well,\" she said. \"Look at us.\"\nMinh saw the four of them from the corner. Mai was sitting behind him. As he pulled in beside the store, he watched a car go by with room to spare. He pressed the brake and looked at the clock. It was six forty.\nOne man stepped on and paid his fare. A woman got on after him. Huy started to bring the cart up to the door, but Lan touched his arm.\n\"Pot first,\" she said. \"Then the cart.\""
+    },
+    {
+     "text": "Huy stepped onto the bus and turned to take one side of the pot. Lan lifted the other side from the street. Minh watched the clock, then looked back at Lan. She had one foot on the step and one on the ground. He kept his hands still. She and Huy brought the pot in without a drop falling.\nHuy went back for the cart. It took him two tries to turn it so the wheels would go through the door. When he sat down, Minh looked at the clock again. Two minutes had passed.\nThe road to the market was busy by then. At the last light, Minh could see the market gate. He could also see the clock. He had one minute left.\nA man pushing a bike was still crossing the street when the light changed. Minh waited for him to reach the other side. Then he drove through and pulled up at the gate.\n\"Seven,\" Mai said from behind him. \"You made it.\"\n\"Barely,\" Minh said. He opened the door.\nHuy took the cart out first this time. While he put the pot on it, Lan stood by Minh's window."
+    },
+    {
+     "text": "\"I can wait a little if you're coming around the corner,\" Minh told her. \"Like I used to.\"\nLan looked past him at the clock. \"I'd rather know the bus will come than have you wait for me,\" she said. \"Tell me six forty, and I'll work out how to get there.\"\nSomeone inside the market called her name. Lan looked over and lifted a hand. Then she turned back to Minh. \"Six forty really means six forty?\"\n\"It did today,\" he said.\nMai got off with Minh at the market. They stood by the bus as Huy and Lan took the cart through the gate. There was a line of people buying fish just inside. Lan had to wait for a woman to move before she could get past.\n\"Two minutes to get on,\" Mai said. \"And they were ready when we came.\"\nMinh nodded. \"Some mornings there'll be more people.\"\nMai took the morning schedule out of her bag and looked at it. \"The bus had room to pull in. The people had room to wait. We can keep the stop.\""
+    },
+    {
+     "text": "She ran her finger down the page. On Monday, she said, Minh could leave three minutes earlier at the start of his run. He would get to the store at six forty and have a few minutes there for people to get on. He would still reach the market at seven.\nMinh looked through the gate. Lan and the pot were gone from sight. He went in to find her.\nLan was setting out her bowls when Minh came up to her table. Huy sat at the end with both hands around a cup of tea. The cart stood under his chair.\n\"Mai says we can keep the stop,\" Minh said. \"Starting Monday, I'll be there at six forty. There'll be time to get the pot on.\"\nLan set the last bowl down. \"She said that herself?\"\n\"She showed me where the extra minutes would go.\"\n\"Good,\" Lan said. She looked at Huy. \"What do you think? Six twenty-five at my door?\"\nHuy took a drink of tea. \"Six twenty. I want time to go around all those holes you know about.\"\nLan laughed. \"Six twenty, then.\"\nMinh could hear people coming in through the gate. He started to move away from the table so Lan could work. Before he left, he saw her take a piece of paper from under the bowls. She wrote down the time and put it in her pocket. Then she lifted the lid on the pot."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "route",
+     "def": "The way you go from place to place."
+    },
+    {
+     "word": "cart",
+     "def": "A small thing with wheels that you use to move heavy things."
+    },
+    {
+     "word": "strap",
+     "def": "A long, strong piece of material that holds something in place."
+    },
+    {
+     "word": "brake",
+     "def": "The part of a car or bike that makes it slow down or stop."
+    },
+    {
+     "word": "barely",
+     "def": "Only just, with very little time or room left."
+    },
+    {
+     "word": "schedule",
+     "def": "A plan that shows when things happen."
+    }
+   ],
+   "read_aloud": "Minh saw the four of them from the corner. Mai was sitting behind him. As he pulled in beside the store, he watched a car go by with room to spare. He pressed the brake and looked at the clock. It was six forty.",
+   "questions": [
+    {
+     "q": "When did Minh and Mai check the place beside the store?",
+     "choices": [
+      "At ten",
+      "Around six forty",
+      "At seven",
+      "After lunch"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who brought the little cart?",
+     "choices": [
+      "Minh",
+      "Mai",
+      "Lan",
+      "Huy"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How long did it take everyone to get on the bus?",
+     "choices": [
+      "Two minutes",
+      "One minute",
+      "Four minutes",
+      "Ten minutes"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Lan want most from Minh?",
+     "choices": [
+      "Help making soup",
+      "A ride from home",
+      "A time she could count on",
+      "A longer wait for her"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai change for Monday?",
+     "choices": [
+      "She sent the bus to another market.",
+      "She gave Minh more time in the morning.",
+      "She moved the stop back to the bakery.",
+      "She made the bus come at seven forty."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Check the new stop",
+    "Pot on the cart",
+    "Two minutes to board",
+    "Market just on time",
+    "A time Lan trusts",
+    "Mai adds three minutes"
+   ],
+   "dictation": [
+    "He pressed the brake and looked at the clock.",
+    "She wrote down the time and put it in her pocket.",
+    "I use it when I bring rice home."
+   ]
+  },
+  {
+   "id": "s5-u57-c5",
+   "n": 5,
+   "title": "The First Bowl",
+   "pages": [
+    {
+     "text": "On the first Monday of the new schedule, Minh left home early enough to buy a hot drink. He set it beside his seat and forgot about it before he took the first turn.\nAt the light, he could see down the narrow street to the old stop. A man in a gray shirt was standing there with a blue bag between his feet. Minh knew that bag. The man always held it on his knees, even when the bus was full and he had to turn sideways to let people pass.\nThe man saw the bus and picked up his bag. Then the light changed, and Minh had to go straight. A line of cars moved up behind him. By the time he could look in his mirror again, all he could see was the front of a white car.\nHe had told people about the new stop on Friday. What if the man hadn't been on the bus that day? What if someone else was getting ready to walk down that street right now?\nThe drink was still too hot when Minh finally remembered it."
+    },
+    {
+     "text": "At the new stop, Lan was waiting beside her little cart. Huy stood with her, yawning with his mouth wide open. He had just come from work.\n“Did you sleep at all last night?” Minh asked him.\n“Ask me in two stops,” Huy said. “I'll be asleep by then.”\nLan lifted the pot while Huy held the door. Minh watched her set it down between her feet. She kept one hand on the lid until the bus was moving. This time she had been able to get on without asking anyone to move faster.\n“Do you know the man with the blue bag?” Minh asked when they reached the market.\n“The one who sits right behind you?”\n“He was at the old stop.”\nLan looked back at the empty seat. “I didn't see him on Friday.”\n“Neither did I,” Minh said. “I thought he'd hear from somebody.”\n“Maybe he thought you'd tell him.”\nLan took the cart and pulled it toward the market. Minh stayed at the door until she reached the place where she sold her soup. Then he went back for his drink. It was cold."
+    },
+    {
+     "text": "After his morning run, Minh asked Mai for a piece of paper big enough to read from across the street. She found a white board in the back room. There were a few old marks on one side, but the other side was clean.\nMinh wrote BUS STOP MOVED in large black letters. Under that he wrote WALK TO THE END OF THIS STREET. TURN LEFT. WAIT BY THE STORE WITH THE GREEN DOOR.\nMai read the sign over his shoulder. “Which way do they face when they read it?”\nMinh held it up to the wall and tried to picture the street. Then he put the top back on his pen. He could draw an arrow once he knew where the sign would go.\nHe took some string and walked to the old stop. Huy was already there, sitting on the bench with his eyes shut.\n“I thought you went home,” Minh said.\n“I did. Then I thought about that man. He takes the bus home about now, doesn't he?”\nMinh sat down next to him. “He gets off here about now. He might walk home this way.”"
+    },
+    {
+     "text": "They tied the board to the old bus stop sign. Huy walked across the street to see if he could read it.\n“I can see the words,” he called. “But from here, I'd go the wrong way.”\nMinh stood where the man had stood that morning. There were two ways to go from the bench, and both looked right to him. So he changed the first line of the directions to WALK TOWARD THE BIG TREE and drew an arrow that pointed along the street.\nHe was putting his pen away when the man in the gray shirt came around the corner. He had the blue bag over his shoulder.\n“I saw you this morning,” the man said.\n“I saw you too,” Minh said. “How did you get to work?”\n“I walked. They'd already started when I got there. A woman let me in through the back.” He looked up at the sign. “The store with the green door. Is that the one that sells shoes?”\n“That's it,” said Minh.\n“I can show you,” said Huy. “It's on my way home if I take the long way.”"
+    },
+    {
+     "text": "The three men walked past the big tree and turned left. A woman was washing the front of her house. She lifted her hose so they could step over it, then went back to work. The shoe store was just past her house. With the store closed, the green door was easy to see.\n“Here?” the man asked.\n“Right here,” said Minh. “I'll be here at seven tomorrow.”\nThe man nodded and put his bag down. “All right. I'll leave home five minutes early and see how long it takes me.”\nHuy sat on the low wall by the store. “I might leave five minutes late. I'm here too early every day.”\n“You could sleep five minutes more,” Minh said.\n“I get off work at six. Where am I going to sleep?”\nThe man pointed at the wall. “Looks like you've already found a place.”\nHuy laughed and stood up. The man took a folded piece of paper out of his bag and wrote down the time. Then he walked back the way they had come, looking down at his watch."
+    },
+    {
+     "text": "On Tuesday, the man with the blue bag was beside the green door when Minh pulled over. He got on first and sat behind Minh as usual. He set his bag on his knees and leaned forward.\n“Four minutes,” he said.\n“From your house?”\n“From the old stop. I went there first. There was a woman looking at your sign. I told her I'd tried the walk yesterday.”\nWhile he was talking, the woman came around the corner. She had been carrying two bags in one hand. When she saw the open door, she took one in each hand and began to run.\n“You have time,” Minh called.\nShe slowed to a walk. Once she was inside, Huy moved his feet and made room for her bags. Only then did Minh close the door.\nAt the market, Lan waited until the woman had picked up both bags before she brought her pot down. Then she turned back to Minh.\n“My first customer is back,” she said. “He came by yesterday. I was there in time to give him his bowl.”"
+    },
+    {
+     "text": "“What did he say?”\n“He asked if I'd put more salt in it. He says that every Monday.”\nAt lunch, Minh went to the market. He often ate at the back of the bus with the door open, but that day he left it with Mai and walked across the street. He found Lan at her usual table, cutting green onions. There was a small empty chair beside the wall.\n“Have you got enough left for me?” he asked.\n“I saved you some,” Lan said. “I saw you looking at the pot this morning.”\n“I was making sure it wouldn't fall over.”\n“You looked at it again when you got to the market.”\nMinh smiled. “How much?”\nLan told him, and he put the money on the table. He reached for the bowl, ready to take it with him, but she set it down in front of the empty chair.\n“Sit down. You've got time today.”\nHe looked at the clock over the next table. She was right. He sat down and took a spoonful. It was too hot, so he set his spoon down for a minute. Across the street, he could see his bus through a space between two buildings. He turned his chair a little so he could watch Lan cut the onions."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sideways",
+     "def": "With one side facing the way you move."
+    },
+    {
+     "word": "yawning",
+     "def": "Opening your mouth wide when you are tired."
+    },
+    {
+     "word": "string",
+     "def": "A thin line you can use to tie things."
+    },
+    {
+     "word": "arrow",
+     "def": "A mark with a point that shows which way to go."
+    },
+    {
+     "word": "hose",
+     "def": "A long, soft tube that water can go through."
+    },
+    {
+     "word": "folded",
+     "def": "Bent so that one part lies over another."
+    },
+    {
+     "word": "spoonful",
+     "def": "The amount that fits in one spoon."
+    }
+   ],
+   "read_aloud": "On Tuesday, the man with the blue bag was beside the green door when Minh pulled over. He got on first and sat behind Minh as usual. He set his bag on his knees and leaned forward.\n“Four minutes,” he said.\n“From your house?”\n“From the old stop. I went there first. There was a woman looking at your sign. I told her I'd tried the walk yesterday.”",
+   "questions": [
+    {
+     "q": "What worries Minh on Monday morning?",
+     "choices": [
+      "His drink is too hot.",
+      "A man is at the old stop.",
+      "Lan's pot is open.",
+      "The bus door is stuck."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Minh put up at the old stop?",
+     "choices": [
+      "A clock",
+      "A picture of Lan",
+      "A list of names",
+      "A sign that shows the way"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who walks to the new stop with the man in the gray shirt?",
+     "choices": [
+      "Minh and Huy",
+      "Lan and Mai",
+      "Mai and Huy",
+      "Minh and Lan"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What good news does Lan tell Minh on Tuesday?",
+     "choices": [
+      "She bought a new pot.",
+      "She found a place to sell shoes.",
+      "Her first customer came back.",
+      "Her soup sold out before lunch."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Minh do with his soup at lunch?",
+     "choices": [
+      "He takes it to Mai.",
+      "He sits down at Lan's table.",
+      "He eats it on the bus.",
+      "He saves it for Huy."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Man at old stop",
+    "Sign with an arrow",
+    "Walk to green door",
+    "Man catches the bus",
+    "First customer comes back",
+    "Minh sits for lunch"
+   ],
+   "dictation": [
+    "The man saw the bus and picked up his bag.",
+    "They tied the board to the old bus stop sign.",
+    "The three men walked past the big tree and turned left."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,621 @@
+{
+ "unit": 4,
+ "title": "The Lamp in the Window",
+ "kind": "Family story",
+ "names": [
+  "Nina",
+  "Leo"
+ ],
+ "keys": [
+  "Friday dinners with Grandma",
+  "Grandma's big move",
+  "Leo's special menu",
+  "Taking the lamp home",
+  "Soup on the stairs",
+  "Nina says sorry",
+  "Toast dipped in soup",
+  "The new window"
+ ],
+ "journal": [
+  "Why does Leo make a menu after Nina says, \"Why bother?\"",
+  "Think of a familiar street in your city that has changed since you started driving for work. What do you remember about it?",
+  "Write what Nina could say to Leo when she finds him by the front door.",
+  "Think of a meal you shared after a long day driving in your city. Who was there, and what do you remember most?"
+ ],
+ "opinion": [
+  "Do you think Leo was right to ask for one last dinner at the old apartment? Why?",
+  "Would you have offered to take the lamp home if you were Nina? Why?",
+  "Do you think Nina should have asked Leo to help carry the soup from the start? Why?",
+  "Would you enjoy a dinner like the one Grandma serves on the floor? Why?"
+ ],
+ "summary_prompt": "Summarize the whole story in your own words, from Grandma's news to the light in her new window.",
+ "model_summary": "Nina and Leo eat at Grandma's every Friday. When Grandma says she's moving, Leo makes a menu for one last dinner. Nina takes Grandma's yellow lamp home while she packs. On Friday, some soup spills on the stairs, and Nina gets mad at Leo. She says she's sorry when she learns he was trying to help. Grandma makes toast to dip in the soup, and they eat on the floor. The next Friday they bring the lamp to Grandma's new place. After dinner, they see her wave from the bright window.",
+ "chapters": [
+  {
+   "id": "s5-u4-c1",
+   "n": 1,
+   "title": "The Last Friday",
+   "pages": [
+    {
+     "text": "Nina could see Grandma's yellow lamp from the corner. It stood in the front window of her apartment, two floors above the street. Every Friday, Grandma turned it on before Nina and Leo came for dinner. Even in the summer, when the sun was still up, there it was.\n\"I'm going to beat you,\" Leo said.\n\"You say that every week.\"\n\"One week it'll be true.\"\nLeo got to the door first, but he had to wait for Nina to open it. By the time they ran up the stairs, Grandma was standing in the hallway with a spoon in her hand.\n\"I heard somebody coming,\" she said. \"I thought it was a horse.\"\n\"It was two horses,\" said Leo.\nGrandma gave him the spoon to taste the soup. He took one small taste, then went back for more.\n\"That's enough for one horse,\" Grandma said.\nNina took three plates from the shelf. She knew where everything was, even the good spoons Grandma kept in a cup behind the little ones. She liked being able to set the table without asking a single question."
+    },
+    {
+     "text": "Grandma always sat by the window. Nina sat next to her, and Leo sat where he could see the clock. He liked to tell them when it was time for something sweet. Some weeks he said it before Grandma had even sat down.\nThat night, Grandma put down her spoon while there was still soup in her bowl.\n\"I have something to tell you two,\" she said. \"I'm moving at the end of the month.\"\nLeo looked at the door. \"Out of here?\"\nGrandma nodded. \"My new place is on Bell Street. I can walk to the shops from there. And it has a small room where you two can sleep when you come over.\"\nNina had been to Bell Street. The bus went right past it. It was close enough, but she couldn't think of what the windows there looked like.\n\"But what about next Friday?\" Leo asked. \"Can we have one last Friday dinner here?\"\nGrandma looked around the table. \"I think we could. I'd have to leave a few things out when I pack.\"\nLeo turned to Nina. \"We could help make it.\""
+    },
+    {
+     "text": "\"Why bother? It won't feel the same.\"\nNina said it so fast that she heard the words at almost the same time Leo did. His mouth stayed open for a second. Then he looked down and pushed a piece of bread around the edge of his plate.\nGrandma picked up her spoon again. \"There's more bread if you want it.\"\nNina took a piece because it gave her something to do. She pulled it in half and saw how soft it was inside. Grandma always warmed the bread in the oven. At home, Nina ate it right out of the bag.\nAfter dinner, Nina carried the plates to the sink. From there she could see the lamp. Its shade was a little crooked. She went over and put it straight.\nDown on the street, a woman stopped to tie her son's shoe. The boy held on to her shoulder and looked up at the windows. Nina wondered if he knew the yellow lamp, too. Maybe he passed it every Friday and looked for it the way she did.\n\"Ready?\" Leo asked from behind her. He already had his coat on."
+    },
+    {
+     "text": "On the way home, Nina waited for Leo to walk beside her. He stayed one step ahead all the way to their door. Usually he tried to step on her shadow under the streetlights. Tonight he went right over it.\nAt home, Mom was on the couch with a book. \"How was dinner?\"\n\"Good,\" Nina said.\nLeo took off his shoes. \"Grandma's moving.\"\nMom closed her book. \"She told you tonight, then.\"\n\"Did you know already?\" Nina asked.\n\"She told me on Tuesday. She wanted to tell you herself.\"\nNina went to her room and sat on her bed with her coat still on. She tried to think of the first Friday she'd had dinner at Grandma's. She could remember Leo in his high chair, dropping bread and looking down to see where it went. Before that there must have been Fridays when it was just her and Grandma. She wished she could remember one.\nFrom the kitchen came the sound of a chair being pulled out. Then Leo asked Mom how to spell a word. Nina couldn't hear which one. She took off her coat and went to see."
+    },
+    {
+     "text": "Leo was at the kitchen table, writing on the back of a piece of paper. He put his hand over it when Nina came in. Then he moved his hand just enough for her to see the top.\nIt said FRIDAY MENU in big letters. Under that he had written Grandma, Nina, and Leo. There was a line beside each name. Only his line had anything on it yet.\n\"Toast?\" Nina asked.\n\"With butter,\" he said. \"I haven't put that part down.\"\nHe wrote it in small letters to make it fit. Then he drew a box around the whole thing. He had to turn the paper sideways to get the last line straight.\nNina touched the empty line beside her name. \"You put me down.\"\nLeo didn't look up. \"Well, you always come.\"\nHe set the pencil between them. Nina almost picked it up. She could think of three things Grandma made that she wanted to eat at that table one more time.\n\"Can you leave my line empty for now?\" she asked.\nLeo looked at her then. \"Sure,\" he said, and slid the menu over so she could see the whole thing."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "apartment",
+     "def": "A home that is part of a larger building."
+    },
+    {
+     "word": "hallway",
+     "def": "A long space you walk through to get to rooms or doors."
+    },
+    {
+     "word": "bother",
+     "def": "To do something that takes time or work."
+    },
+    {
+     "word": "shade",
+     "def": "The cover around a lamp that makes its light softer."
+    },
+    {
+     "word": "crooked",
+     "def": "Turned to one side when it should be straight."
+    },
+    {
+     "word": "menu",
+     "def": "A list of food you can choose or plan to eat."
+    }
+   ],
+   "read_aloud": "Leo was at the kitchen table, writing on the back of a piece of paper. He put his hand over it when Nina came in. Then he moved his hand just enough for her to see the top.\nIt said FRIDAY MENU in big letters. Under that he had written Grandma, Nina, and Leo.",
+   "questions": [
+    {
+     "q": "Where does Grandma put the yellow lamp?",
+     "choices": [
+      "By the front door",
+      "In the front window",
+      "On the kitchen table",
+      "At the top of the stairs"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Grandma tell Nina and Leo at dinner?",
+     "choices": [
+      "She is buying a lamp.",
+      "She is making more soup.",
+      "She is coming to their house.",
+      "She is moving soon."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Leo ask to do before Grandma moves?",
+     "choices": [
+      "Have one last Friday dinner there",
+      "Take the bus to Bell Street",
+      "Buy Grandma some bread",
+      "Sleep at Grandma's new place"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Nina say, “Why bother?”",
+     "choices": [
+      "She wants to eat at home.",
+      "She has to help Mom.",
+      "She thinks dinner will feel different.",
+      "She doesn't like the soup."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What food does Leo write beside his own name?",
+     "choices": [
+      "Soup",
+      "Toast with butter",
+      "Something sweet",
+      "Bread from a bag"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The yellow window lamp",
+    "Dinner at Grandma's",
+    "Grandma's news",
+    "Leo's dinner idea",
+    "Nina's quick answer",
+    "Leo's menu for three"
+   ],
+   "dictation": [
+    "Leo got to the door first, but he had to wait for Nina to open it.",
+    "After dinner, Nina carried the plates to the sink.",
+    "Only his line had anything on it yet."
+   ]
+  },
+  {
+   "id": "s5-u4-c2",
+   "n": 2,
+   "title": "A Box by the Door",
+   "pages": [
+    {
+     "text": "On Sunday, Nina went to Grandma's apartment to help her pack. Grandma opened the door with a piece of tape stuck to her arm.\n\"Are you putting yourself in a box, too?\" Nina asked.\nGrandma looked at her arm. \"Only if I can find one big enough.\"\nNina took off her shoes and set them by the door. There was just enough room for them between a bag of old books and an open box. Something yellow caught her eye. She pulled back one flap of the box.\nIt was the lamp from Grandma's front window. Its yellow shade sat on top of a blue towel. Grandma always turned it on before Nina and Leo came for Friday dinner. On the walk from home, Leo liked to race ahead to the big tree on the corner. That was where you could first see the light.\nNina looked across the room. The little table by the window was still there. A round mark on top showed where the lamp had stood.\n\"You packed it already?\" she asked.\n\"I had to put it somewhere,\" Grandma said. \"I keep catching my foot on the cord when I carry boxes past the window. This morning the whole table wobbled. I caught the lamp, but my cup of tea went all over the rug.\""
+    },
+    {
+     "text": "\"Did you say a bad word?\"\n\"I said two. Then I made another cup of tea.\"\nNina laughed. She ran a finger along the top of the yellow shade. From the street, it looked as bright as an egg. Down here in the box, with a towel around it, it looked small.\n\"I could take it home until you move,\" she said. \"There's room on my desk.\"\n\"Can you still do your homework with a lamp on it?\"\n\"I can if I move the books I'm supposed to be reading.\"\n\"Oh, well, in that case.\" Grandma gave her a little push toward the kitchen. \"Come help me with these cups first.\"\nThey wrapped the cups in old paper. Every time Nina picked one up, Grandma remembered something about it. The smallest one was the one Leo used to drink from with both hands.\nWhen the cups were ready, Grandma shut the lamp box and put tape across the top. Nina carried it all the way home with both arms around it. At the big tree, she turned to look back. It was the middle of the day. Of course there was no light in Grandma's window. She looked anyway."
+    },
+    {
+     "text": "Leo was on the floor at home, looking under the couch for a lost sock. He came over in one sock and one bare foot as Nina opened the box.\n\"What's in there?\"\nNina lifted out the towel. Leo saw the lamp and stopped right beside her.\n\"Did she say we couldn't come on Friday?\"\n\"No. I said I'd keep it here until she moves. She kept catching her foot on the cord.\"\nLeo put his hands in his pockets. \"She always puts it on for us. If she was going to have dinner, she would have left it there.\"\nNina started to tell him that you could eat dinner without a lamp in the window. Then she remembered what she'd said on Friday. She'd been the first one to say it wouldn't feel the same.\n\"Go get your menu,\" Nina said.\nLeo rubbed his bare foot against his other leg. \"You said there was no point.\"\n\"I know. Can I see it anyway?\"\nHe went to the kitchen and came back with a piece of paper folded in half. On the front, he'd drawn three plates. Two were big, and one was small. Each plate had a name beside it."
+    },
+    {
+     "text": "Nina sat down on the floor. Leo sat beside her and opened the paper on his knees. He had written down toast for Grandma and eggs for himself. Next to Nina's name he had left a line.\n\"I didn't know what you wanted,\" he said.\nNina did know. When Grandma made tomato soup, she let it cook while Nina and Leo played cards at the kitchen table. The whole room smelled good long before it was time to eat. Sometimes Grandma let Nina taste it from the big spoon. Nina always said it needed one more taste.\n\"Do you have a pencil?\" Nina asked.\nLeo reached into his pocket and pulled out a very short one. \"It still works,\" he said.\nNina wrote TOMATO SOUP on the empty line. The pencil was so short that her fingers nearly touched the paper.\nLeo read it. \"Grandma might have packed the big pot.\"\n\"We have a pot. We can make the soup here and bring it over.\"\n\"Will you let me taste it?\"\n\"Once.\"\n\"Grandma lets you taste it twice.\"\nNina looked at him. \"How do you know that?\""
+    },
+    {
+     "text": "\"I can see you from the table.\"\nShe gave him back his pencil. \"All right. Twice.\"\nLeo read the whole menu again, this time moving his lips. Then he drew a little bowl beside Nina's name, so close to the edge that part of it went off the paper.\nTogether they carried the lamp to Nina's room. Leo held the cord so it wouldn't catch on anything. Nina moved her books and set the lamp on her desk. When she turned it on, Leo opened the menu and laid it in the yellow light.\n\"Leave it here,\" he said. \"Then you'll see it when you get up.\"\nNina tucked one corner of the paper under the lamp. \"I know what I ordered,\" she said. But she left it there."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "tape",
+     "def": "A thin strip that sticks to things and holds them together."
+    },
+    {
+     "word": "flap",
+     "def": "A part of a box that folds over to close it."
+    },
+    {
+     "word": "cord",
+     "def": "The long, thin part that brings power to a lamp."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved from side to side as if it might fall."
+    },
+    {
+     "word": "rug",
+     "def": "A thick piece of cloth that covers part of a floor."
+    },
+    {
+     "word": "folded",
+     "def": "Bent one part over another, as with a piece of paper."
+    },
+    {
+     "word": "tucked",
+     "def": "Put something into or under a small space."
+    }
+   ],
+   "read_aloud": "Nina did know. When Grandma made tomato soup, she let it cook while Nina and Leo played cards at the kitchen table. The whole room smelled good long before it was time to eat. Sometimes Grandma let Nina taste it from the big spoon. Nina always said it needed one more taste.",
+   "questions": [
+    {
+     "q": "Where does Nina find the lamp at Grandma's apartment?",
+     "choices": [
+      "Under the table",
+      "In a box by the door",
+      "Beside the kitchen sink",
+      "In the front window"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Grandma put the lamp in a box?",
+     "choices": [
+      "She wanted to give it away.",
+      "She wanted to wash the shade.",
+      "She needed the light in another room.",
+      "She kept catching her foot on its cord."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Leo think when he sees the lamp at home?",
+     "choices": [
+      "Their Friday dinner is off.",
+      "The lamp is broken.",
+      "Grandma bought a new lamp.",
+      "Nina wants to read."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Nina write on the menu?",
+     "choices": [
+      "Eggs",
+      "Toast",
+      "Tomato soup",
+      "Tea"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Leo want to leave the menu by the lamp?",
+     "choices": [
+      "So Grandma can read it that night.",
+      "So Nina will see it when she gets up.",
+      "So he can draw on it in bed.",
+      "So it will be warm in the morning."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lamp by the door",
+    "Grandma trips on the cord",
+    "Nina takes it home",
+    "Leo worries about Friday",
+    "Nina adds tomato soup",
+    "Menu in the lamplight"
+   ],
+   "dictation": [
+    "The whole room smelled good long before it was time to eat.",
+    "That was where you could first see the light.",
+    "He went to the kitchen and came back with a piece of paper folded in half."
+   ]
+  },
+  {
+   "id": "s5-u4-c3",
+   "n": 3,
+   "title": "Soup on the Stairs",
+   "pages": [
+    {
+     "text": "On the last Friday, Leo stood outside Grandma's building and looked up at her window. Nina knew what he was looking for. The yellow lamp was at their house, right where they had left it.\n\"She can still see us from up there,\" Nina said.\nLeo waved. No one waved back.\n\"She's getting dinner ready,\" he said. \"We're a little early.\"\nNina held the pot of soup while Leo pulled open the front door. The pot had two short handles, and she needed both of them. Mom had put an old cloth under it for the walk over. Now the cloth was in Nina's bag, and the bottom of the pot was still warm.\n\"Want me to take one side?\" Leo asked.\nNina looked at the stairs. They were wide enough for the two of them, but Leo took the steps two at a time when he was happy.\n\"You have the menu to look after,\" she said.\nLeo put one hand on his pocket. \"It's right here. I checked three times on the way.\"\n\"Then it must be pretty safe,\" Nina said, and started up."
+    },
+    {
+     "text": "At the first landing, Nina set the pot down for a moment. The handles had left little red lines on her fingers. She opened and closed her hands while Leo stood on the next step.\n\"We could say it's a special soup,\" he said.\n\"It is a special soup. It's my favorite.\"\n\"I mean we could give it a name. Friday Soup.\"\n\"Then what do we call it when we eat it on Tuesday?\"\nLeo thought about that. \"Leftovers.\"\nNina laughed and picked up the pot again. They went up a few more steps before she heard a voice above them.\n\"Can I get by, kids?\"\nTheir neighbor was coming down with a bag in each hand. Nina stopped and turned sideways to give him room. Her bag slid down her arm. She tried to move it back with her elbow, and the pot went low on one side.\nLeo reached past her and grabbed the lower handle.\n\"I've got it,\" he said.\nNina pulled the pot back just as Leo lifted his side. The lid slid off. Soup splashed across two steps and ran down to the landing."
+    },
+    {
+     "text": "For a second, all Nina could hear was the lid hitting the stairs. It came to a stop against their neighbor's shoe. He put down his bags and picked it up.\n\"Did any of that get on you?\" he asked.\nNina looked at her hands. \"I'm okay. Leo?\"\n\"I'm okay,\" Leo said. His hand was still on the handle.\n\"Why can't you just wait?\" Nina snapped.\nLeo let go. Nina felt the full weight of the pot again. She pulled it close and held it there until her arms began to shake.\nTheir neighbor took the pot from her and set it on a dry step. Nina looked back for Leo, but he was already going down. His hand ran along the railing as he turned the corner. Then she couldn't see him at all.\n\"There's an old cloth in my bag,\" Nina told their neighbor. It felt good to have something to do with her hands. She got the cloth out and knelt beside the puddle. A piece of carrot lay on the edge of a step. She picked it up first."
+    },
+    {
+     "text": "Their neighbor waited while Nina wiped the steps. He held his bags high when she came to the place where he was standing.\n\"You missed a little by my foot,\" he said.\nNina moved the cloth over the spot. \"There?\"\n\"That's it. Thanks.\"\nAfter he left, Nina went over the steps once more. The cloth had a new orange stain. It smelled like dinner. She put it on the landing next to the pot and took a look inside. She could see some soup, but the line it had left high on the side showed how much had been there before.\nUpstairs, a door opened. Nina almost called for Grandma. Then she heard people talking in voices she didn't know, and the door shut again.\nShe put the lid back on the pot and left it close to the wall, where there was room for people to pass. As she went down, she tried to think of what to say to Leo. Every time she began, she heard what she had already said to him. Her voice had been loud enough for people behind closed doors to hear."
+    },
+    {
+     "text": "Leo was sitting by the front door with his knees up. He had the menu spread across them. Nina could see the place where she had written the name of the soup. Leo had drawn a little star next to it.\n\"Did it get wet?\" she asked.\nHe shook his head. \"I kept it in my pocket.\"\nNina sat down beside him. Through the glass in the door, she could see a woman walking home with bread in a paper bag. Leo moved the menu so Nina could see the whole thing. He had drawn three bowls at the bottom. Each bowl had a different face on it. Nina knew which one was hers because it had her big front teeth.\n\"I saw your hands,\" Leo said.\nNina looked down at them. The red lines had almost gone away.\n\"When you put the pot down,\" he said. \"Then your bag fell, and the pot looked so heavy. I thought if I took one side, you could fix your bag.\"\nNina looked at the three bowls again. She had thought he was in a hurry. He had been watching her hands."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "landing",
+     "def": "a flat place between sets of stairs"
+    },
+    {
+     "word": "elbow",
+     "def": "the part in the middle of your arm where it bends"
+    },
+    {
+     "word": "lid",
+     "def": "the top that covers a pot or box"
+    },
+    {
+     "word": "splashed",
+     "def": "flew out in drops"
+    },
+    {
+     "word": "snapped",
+     "def": "spoke in a quick, angry voice"
+    },
+    {
+     "word": "railing",
+     "def": "the bar you can hold as you go up or down stairs"
+    },
+    {
+     "word": "knelt",
+     "def": "went down on one or both knees"
+    },
+    {
+     "word": "puddle",
+     "def": "a small area of water or other liquid on the ground"
+    },
+    {
+     "word": "stain",
+     "def": "a mark that is hard to wipe or wash away"
+    }
+   ],
+   "read_aloud": "Nina sat down beside him. Through the glass in the door, she could see a woman walking home with bread in a paper bag. Leo moved the menu so Nina could see the whole thing. He had drawn three bowls at the bottom. Each bowl had a different face on it.",
+   "questions": [
+    {
+     "q": "What are Nina and Leo bringing to Grandma?",
+     "choices": [
+      "A bag of bread",
+      "A pot of soup",
+      "Three bowls",
+      "The yellow lamp"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Nina stop on the stairs?",
+     "choices": [
+      "She hears Grandma call.",
+      "Leo drops the menu.",
+      "She wants to look out a window.",
+      "A neighbor needs to get by."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Nina use to wipe the steps?",
+     "choices": [
+      "An old cloth",
+      "A paper bag",
+      "The menu",
+      "Her coat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Nina find Leo after she cleans up?",
+     "choices": [
+      "Outside Grandma's door",
+      "At home",
+      "By the front door",
+      "On the first landing"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Leo grab the handle?",
+     "choices": [
+      "He wanted to open the pot.",
+      "He thought Nina needed help.",
+      "He wanted to take the soup home.",
+      "He thought Nina was going the wrong way."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Soup for Grandma",
+    "Room for the neighbor",
+    "Soup on the stairs",
+    "Nina gets angry",
+    "Leo by the door",
+    "Leo wanted to help"
+   ],
+   "dictation": [
+    "The pot had two short handles, and she needed both of them.",
+    "She put it on the landing next to the pot and took a look inside.",
+    "Leo moved the menu so Nina could see the whole thing."
+   ]
+  },
+  {
+   "id": "s5-u4-c4",
+   "n": 4,
+   "title": "Three Plates",
+   "pages": [
+    {
+     "text": "Nina sat down on the bottom step. Leo was still by the front door, looking at his shoes. She could see just the end of his nose.\n“I'm sorry I yelled,” she said. “You saw me carrying something heavy, and you wanted to help.”\nLeo looked up. “It was leaning over.”\n“I know. My hand was getting tired.”\n“Then why didn't you give it to me?”\n“I thought I could get it all the way up.” Nina looked at the stairs. Three more steps and she would have been able to put the pot down outside Grandma's door. Three steps had seemed like nothing.\n“Is there any soup left?” Leo asked.\n“Some. Come see.”\nThe pot was still where Nina had left it. She took off the lid so Leo could look inside. He bent over it and took a long breath.\n“At least it still smells like dinner,” he said.\nNina put the lid back on. “Want to take one side?”\nLeo put both hands on his side of the pot. This time, Nina waited until he said he was ready."
+    },
+    {
+     "text": "They went up one step at a time. When they got to Grandma's door, Leo said, “How are we going to knock?”\nBefore Nina could answer, the door opened.\n“I could hear someone saying ‘step’ over and over,” Grandma said.\n“That was me,” said Leo. “Nina was going too fast.”\n“Only on the first step,” Nina said. She was glad Leo was smiling when he said it.\nThey carried the pot into the kitchen and set it down. Grandma took three bowls out of the cupboard. Then she lifted the lid and looked into the pot.\n“We lost some on the stairs,” Nina said.\n“Quite a lot,” said Leo.\nNina watched Grandma tip the pot a little. The soup ran to one side, and Nina could see the bottom. There was enough for one bowl, maybe. She looked at the three bowls on the kitchen counter. She knew which one was hers. It had a little blue bird inside.\nGrandma put the bowls back. “Leo, could you get me the bread?”\nLeo opened the cupboard next to the stove. He never had to ask where Grandma kept things."
+    },
+    {
+     "text": "Grandma made toast and cut each piece in half. She gave Nina three cups, and Nina poured a little soup into each one. She had to go back and give Leo's cup a bit more. He was standing right beside her, watching.\n“What do we do with those?” Leo asked.\n“Take a piece of toast and dip it in the soup,” Grandma said. “Here, try the corner first.”\nLeo put a corner in and took a bite. Then he put the same corner back in for so long that the bread went soft and fell off.\n“I was saving that bite,” he said.\n“It's still in there,” Nina told him.\nGrandma got him a spoon. While he was trying to find his piece of bread, Nina took three plates from the stack by the sink. She turned to carry them to the table. There was only an empty space where the table had been.\n“Oh,” she said. “You packed it already.”\n“Yesterday,” Grandma said. “I keep walking over there with my coffee. This morning I almost put my cup right down in the air.”"
+    },
+    {
+     "text": "Grandma sat down on the floor where her chair used to be. Nina sat across from her, and Leo sat between them. They each put a plate on their knees and a cup on the floor close by.\n“Look,” Leo said. “I can reach everybody's plate from here.”\nNina picked up her toast before he could show her. She dipped the crust into her cup. The soup was still warm. A little ran down her finger, and she caught it with her tongue.\nFor a while, they ate without talking. Nina could hear the scrape of Leo's spoon as he tried to get the last bit of bread out of his cup. A few crumbs fell from Grandma's plate. She picked up a big one and ate it.\n“I do that at the table, too,” Grandma said. “You just can't see me.”\nWhen Leo reached into his pocket for a clean napkin, something fell onto his plate. It was a piece of paper, folded twice. Nina knew what it was before he opened it. She could see the end of the word FRIDAY in big blue letters."
+    },
+    {
+     "text": "Grandma leaned over. “Is that for tonight?”\n“It was.” Leo looked down at his menu. “It says soup in bowls.”\n“It was very good soup in cups,” Grandma said. “Does your menu have room for toast?”\nLeo looked at the bottom of the page. “If I write small.”\nGrandma found a pencil in the kitchen. Leo set the menu on the floor and wrote TOAST beneath the line Nina had added. There was enough room after all. He even drew a little square of bread beside the word.\n“Save that for me, will you?” Grandma said. “Then you'll know what to order at my new place.”\nLeo stopped drawing. “Can I order the soup in a cup there, too?”\n“You can even ask for a second cup.”\nLeo folded the menu along its old lines. This time he gave it to Nina to put in her pocket. His hands were busy holding out his plate. There was one piece of toast left, and Grandma broke it into three. Nina held her cup sideways so she could get a little soup on her last bite."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "toast",
+     "def": "Bread cooked until the outside is brown and dry."
+    },
+    {
+     "word": "dip",
+     "def": "Put something into water or another wet thing for a short time."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things set one on top of another."
+    },
+    {
+     "word": "crust",
+     "def": "The harder outside part of bread."
+    },
+    {
+     "word": "scrape",
+     "def": "The sound of something being pulled across a hard place."
+    },
+    {
+     "word": "crumbs",
+     "def": "Very small pieces that break off food like bread."
+    }
+   ],
+   "read_aloud": "Grandma sat down on the floor where her chair used to be. Nina sat across from her, and Leo sat between them. They each put a plate on their knees and a cup on the floor close by.\n“Look,” Leo said. “I can reach everybody's plate from here.”",
+   "questions": [
+    {
+     "q": "Why does Nina tell Leo she's sorry?",
+     "choices": [
+      "She forgot his menu.",
+      "She yelled when he tried to help.",
+      "She left him at home.",
+      "She ate his toast."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How do Nina and Leo get the pot to Grandma's door?",
+     "choices": [
+      "Grandma carries it.",
+      "Leo pulls it up alone.",
+      "Nina asks a neighbor.",
+      "They each hold one side."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Grandma put the bowls away?",
+     "choices": [
+      "There is too little soup.",
+      "The bowls are dirty.",
+      "Leo wants the blue bowl.",
+      "The soup is too hot."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do they eat on the floor?",
+     "choices": [
+      "Leo drops his cup.",
+      "The floor is warm.",
+      "Grandma has packed the table.",
+      "They want to look under the chairs."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Grandma ask Leo to save the menu?",
+     "choices": [
+      "She wants to draw on it.",
+      "He can use it to order at her new place.",
+      "Nina needs it for school.",
+      "She wants to give it to a neighbor."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Nina says sorry",
+    "They carry the pot",
+    "Too little soup",
+    "Toast and soup cups",
+    "Dinner on the floor",
+    "Save Leo's menu"
+   ],
+   "dictation": [
+    "The pot was still where Nina had left it.",
+    "Grandma made toast and cut each piece in half.",
+    "Grandma sat down on the floor where her chair used to be."
+   ]
+  },
+  {
+   "id": "s5-u4-c5",
+   "n": 5,
+   "title": "A Light Upstairs",
+   "pages": [
+    {
+     "text": "On the first Friday after the move, Nina and Leo carried the yellow lamp to Grandma's new building. Nina held it with both hands. Leo walked beside her with the cord.\n\"You're walking too fast,\" he said.\n\"I'm walking as slowly as I can.\"\n\"Then how come I'm running?\"\nNina looked down. Leo was taking tiny steps on purpose. She took one very long step, and he laughed and had to jump to keep up.\nAt the corner, Nina looked up without thinking. On the way to Grandma's old place, this was where she could first see the lamp. Leo used to say he saw it before she did, even when he was looking down at his shoes.\nThere was still a little light in the sky. All the windows in the new building looked gray.\nGrandma opened the door and called, \"Up here!\"\nNina looked up again. Grandma was by the door at the top of the front steps, with her head out just far enough to see them.\n\"I knew which door it was,\" Nina said.\n\"Good,\" said Grandma. \"That makes one of us. I tried my key in the door next to mine this morning.\""
+    },
+    {
+     "text": "Grandma went up the stairs ahead of them. Leo counted the steps out loud until he lost his place. At the top, he said, \"How many?\"\n\"I thought you were telling me,\" said Nina.\nInside, the kitchen smelled like dinner. Nina almost set the lamp down on the table and left it there. Then Leo said, \"Which window?\"\nThey tried the kitchen first. The lamp fit on the sill, but when Nina looked down, all she could see was the back of the building next door. Someone had left a red shirt out to dry.\n\"At least the shirt can see it,\" Leo said.\nThe next window was in Grandma's room. Nina could see the street if she put her face close to the glass and looked to the left.\n\"What if we turn the lamp that way?\" Leo asked.\nNina did. Leo went to the far side of the room to see how it looked. Then he came back and put his face close to the glass, too.\n\"I think we'd have to be taller than the building,\" he said."
+    },
+    {
+     "text": "The last window was by Grandma's big chair. Nina looked out and saw the front steps and the corner where she and Leo had stopped. There was a small table beside the chair, but it was full of books.\n\"Can we move these?\" Nina called.\n\"You can move anything but my chair,\" Grandma called back. \"It took me all morning to find the right place for that.\"\nThey put the books on the floor and pulled the table closer to the window. Nina set the lamp down. Leo got under the table to plug it in. When Nina turned it on, a soft yellow glow fell across his hands.\nHe stood up and looked at the lamp. \"Can we go down and see it now?\"\nBefore Nina could answer, Grandma called, \"Are you two coming to eat, or should I bring your plates over there?\"\n\"Over here, please,\" Leo called back.\n\"Nice try,\" Grandma said.\nNina took one last look at the lamp. From inside, it looked just as it always had. She hoped it would look that way from the corner, too."
+    },
+    {
+     "text": "Leo had saved his menu. He took it out of his pocket and put it beside his plate. The paper had gone soft where he had folded it.\n\"I'd like soup, please,\" he said.\nGrandma set a bowl in front of him. Steam rose into his face. \"Will you be having anything with that?\"\nLeo looked into his bowl and saw three little dumplings. \"I'll have what's already in it.\"\n\"Good choice,\" Grandma said. \"That's what I'm having.\"\nNina took a bite. At the old place, she used to sit with her back to the window. Here, she could see the lamp from her chair. Every time she looked up, there it was.\nBy the time they finished eating, it was dark outside. Leo slid off his chair, then came back for the menu.\n\"You can leave it here if you want,\" Grandma said.\nLeo thought about that for a moment. Then he laid it beside her bowl. \"Okay. But next time I'm adding cake.\"\n\"Put it at the top,\" Grandma said. \"I might want to order it first.\"\nGrandma stayed upstairs while Nina and Leo went down to the street. Leo ran to the corner, but Nina stopped at the curb and looked up. She could see the lamp right away. A second later, Grandma leaned into the yellow light and waved."
+    },
+    {
+     "text": "\"Leo!\" Nina called.\nHe ran back. By then Grandma had both hands up. She waved them so hard that Nina started to laugh. Leo waved both hands back.\nThen he said, \"Come on. You have to see it from the corner.\"\nThey walked there together. Nina could still see the light. She could even see the white part of Grandma's shirt as Grandma turned away from the window.\n\"She thinks we're coming back up,\" Leo said.\n\"We are. Our coats are up there.\"\nBut they stood at the corner a little longer. A car went by, then a man walked past with a small dog. Leo stepped closer to Nina to give the dog room. When she looked up again, Grandma was back at the window. This time she had on her coat. She pointed down at the front steps.\nNina took Leo's hand. \"Come on. She's coming down with us.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sill",
+     "def": "The flat part at the bottom of a window where you can set things."
+    },
+    {
+     "word": "plug",
+     "def": "To put the end of a cord into the wall so something gets power."
+    },
+    {
+     "word": "glow",
+     "def": "A soft light that keeps shining."
+    },
+    {
+     "word": "steam",
+     "def": "The water in the air that you can see rising from hot food or hot water."
+    },
+    {
+     "word": "dumplings",
+     "def": "Small soft balls of flour and water that you cook and eat."
+    },
+    {
+     "word": "curb",
+     "def": "The hard edge between the street and the place where people walk."
+    }
+   ],
+   "read_aloud": "Grandma stayed upstairs while Nina and Leo went down to the street. Leo ran to the corner, but Nina stopped at the curb and looked up. She could see the lamp right away. A second later, Grandma leaned into the yellow light and waved.",
+   "questions": [
+    {
+     "q": "What did Leo carry on the way to Grandma's building?",
+     "choices": [
+      "A bowl of soup",
+      "The lamp cord",
+      "A small table",
+      "Grandma's books"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What could Nina see from the kitchen window?",
+     "choices": [
+      "Grandma's chair",
+      "The front steps",
+      "Leo at the corner",
+      "A red shirt"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Nina and Leo leave the lamp?",
+     "choices": [
+      "By Grandma's big chair",
+      "On the kitchen table",
+      "In Grandma's room",
+      "At the front door"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Leo say he would add to the menu next time?",
+     "choices": [
+      "Toast",
+      "Soup",
+      "Cake",
+      "Dumplings"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Grandma do when Nina first saw the lamp from the street?",
+     "choices": [
+      "She closed the window.",
+      "She leaned into the light and waved.",
+      "She turned off the lamp.",
+      "She came down the front steps."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Carry the lamp",
+    "Try different windows",
+    "Find the right window",
+    "Eat dinner together",
+    "Look up from outside",
+    "Grandma waves down"
+   ],
+   "dictation": [
+    "At the corner, Nina looked up without thinking.",
+    "They put the books on the floor and pulled the table closer to the window.",
+    "By the time they finished eating, it was dark outside."
+   ]
+  }
+ ]
+}

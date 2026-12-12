@@ -1,0 +1,648 @@
+{
+ "unit": 48,
+ "title": "The Last Stop",
+ "kind": "Realistic fiction",
+ "names": [
+  "Linh",
+  "Mai",
+  "Minh"
+ ],
+ "keys": [
+  "Late start at work",
+  "Missing bag of towels",
+  "Deep water ahead",
+  "Call to Mai",
+  "Minh takes two stops",
+  "Extra bag of sheets",
+  "Talk with new worker",
+  "Counting the next load"
+ ],
+ "journal": [
+  "Why does Linh leave without counting the bags? Write what happens next.",
+  "Write about a time rain or traffic changed your route while you were driving for work in your city.",
+  "What does Minh do for Linh? Write how her day changes after his call.",
+  "Think of the last stop on a workday in your city. Write about a time someone asked you to do one more thing."
+ ],
+ "opinion": [
+  "Do you think Linh should have promised to come back before noon? Why?",
+  "Do you think Linh made the right choice when she turned the truck around? Why?",
+  "Do you think it was hard for Linh to let Minh take two of her stops? Why?",
+  "Do you think Linh was right to take the last bag of sheets? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from Linh's late start to what she does the next morning.",
+ "model_summary": "Linh drives a truck that takes clean sheets and towels to hotels. One rainy morning, she starts late and leaves without counting the bags. At her first stop, she finds out that a bag of towels is missing. She says she will bring it back before noon. On her way back for the bag, she finds a street full of water. She turns around and calls Mai to say she will be late. Mai asks Minh to take the towels and make another stop for Linh. While he does that, Linh has time to eat a sandwich. At her last stop, she makes room for an extra bag of used sheets. Back at work, she talks with the new worker and helps him move the carts so they can see all the bags. The next morning, they count every bag together before she leaves.",
+ "chapters": [
+  {
+   "id": "s5-u48-c1",
+   "n": 1,
+   "title": "Already Late",
+   "pages": [
+    {
+     "text": "Linh knew how long it took to carry six bags of clean sheets into a hotel. At the hotel with the wide back door, she could do it in four minutes. At the one with the steps, it took seven. If the cook was outside taking a break, it took eight. He always had something to tell her.\nOn Monday morning, she sat in her small truck and watched the rain run down the front window. She had been ready to leave at seven. It was now twelve past, and the back of the truck was still open.\nA new worker was loading it for her. She could hear the wheels of his cart every time he came across the floor. For a while, he had come out with a bag almost every minute. Now she hadn't heard the wheels for some time.\nLinh picked up her cup. There was just enough coffee left for one good drink. She put it down again. She wanted to save it for the first red light.\nShe got out and went back into the laundry. The air inside was warm from the big machines. A woman at a table was folding white towels, and the new worker stood near her with two bags at his feet. He was trying to read a wet piece of paper tied to one of the bags."
+    },
+    {
+     "text": "\"Is this a three or an eight?\" he asked Linh.\nShe bent down to look. \"A three. That's for me.\"\nHe lifted the bag onto his cart. Then he picked up the other one and held it against his chest.\n\"That one's for the truck next to mine,\" Linh said.\nHe put it down. \"I had them all in order before I opened the door. Then everybody needed to get past me.\"\n\"It took me a week to learn where to stand in here,\" she said. \"You think you're out of the way, and then someone comes through with a cart as wide as a bed.\"\nJust then, the woman at the table said, \"Behind you, please.\" Linh stepped aside. The new worker laughed.\nLinh walked back to the truck with him. He pushed the bag inside and went to get the last one. While she waited, Linh ran a finger down the list on her clipboard. There were four bags for her first stop. Three held sheets, and one held towels. She could see all three bags of sheets near the back. The towel bags were smaller, and sometimes they fell into the space between the big ones."
+    },
+    {
+     "text": "The new worker came back with another bag of sheets. He pushed it inside and looked at the clock over the laundry door.\n\"Is that it?\" Linh asked.\n\"I think so. Do you want me to count again?\"\nShe usually counted every bag herself. It took two minutes if she could see all the pieces of paper. If she had to move the big bags, it could take five.\nA truck was waiting behind hers. Its driver lifted a hand to get her eye, then pointed at her open doors. Linh looked once more at the bags nearest her.\n\"I'll go,\" she said, and shut the doors.\nAt the first red light, Linh took the drink of coffee she'd saved. It was cold. She drank it anyway and turned the radio down so she could hear the rain.\nHer first stop was a small hotel between a flower shop and a place that sold hot bread. On dry mornings, there were tables outside the bread shop. Today, someone had put the chairs up on the tables, and rain fell through the holes in the seats."
+    },
+    {
+     "text": "Linh took the turn behind the hotel and backed up to the door. The woman who took the delivery was there with a ring of keys in one hand. She was holding the door open with her foot.\n\"Morning,\" Linh called as she climbed down.\n\"Come on in. The floor's wet by the door.\"\n\"You should see the inside of my shoes.\"\nThe woman smiled. \"Put the sheets by the wall, would you? I'll take the towels up with me.\"\nLinh carried the three bags inside, one at a time. On her third trip, the woman set her keys down and came out to help.\nLinh climbed into the back of the truck. She moved a bag of sheets and found a towel bag behind it. The paper on that bag had a number for a hotel across town. She turned it over to make sure. The same number was on the other side.\nShe pushed two more bags apart. Then she moved the bag she'd just moved back to where it had been. Now she could see all the way to the floor."
+    },
+    {
+     "text": "\"How big is it?\" the woman asked from below.\nLinh held her hands about a foot apart. \"About like that. White bag with a blue tie.\"\n\"There's something blue by your foot.\"\nLinh picked it up. It was a loose piece of string. She set it down and looked once more behind the bags by the front wall. Then she sat on the edge of the truck and let her feet hang down.\n\"I don't have it,\" she said.\nThe woman looked back at the open door. \"I've got six rooms to finish before lunch.\"\nThe woman picked up her keys from just inside the door. Someone upstairs called her name, and she called back, \"One minute!\" Then she looked at Linh again.\n\"I've got enough towels for two rooms,\" she said. \"Maybe three if I look in the little room upstairs. People take things from there and don't tell me.\"\n\"Let me call work,\" Linh said.\nShe went around to the front of the truck and sat inside with the door open. Rain fell into the space between the door and her seat. She pulled her wet feet in and shut it."
+    },
+    {
+     "text": "Mai answered on the second ring. She planned the drivers' routes. In the mornings, Linh could usually tell how busy she was by how she said hello. This time, Mai just said, \"Which stop?\"\n\"The first one. I've got the sheets here, but I'm short one bag of towels.\"\n\"Have you looked behind the big bags?\"\n\"Twice. I should've counted before I left.\"\nMai was quiet for a moment. Linh could hear someone in the room with her asking where to put a cup.\n\"I'll go look for it,\" Mai said. \"What's the number?\"\nLinh read it off the list and waited while Mai wrote it down. Through the window, she could see the woman at the hotel door. She had brought out one of the bags of sheets and was trying to undo the tie with her wet fingers.\n\"I can come back for it now,\" Linh said. \"Then I'll bring it here before noon.\"\n\"You have two more stops on that side of town this morning.\"\nLinh looked at the list. She knew which of those hotels had someone at the back door all day. The other one was harder. If she came late, she might have to wait for someone to come down and let her in."
+    },
+    {
+     "text": "\"I know,\" she said. \"She needs the towels to finish the rooms.\"\n\"All right. Call me when you're close. By then I should know where the bag is.\"\nLinh put her phone down. She had her hand on the key before she remembered that the woman outside was still waiting to hear what would happen.\nThe woman had got the bag open by the time Linh went back. She pulled out a clean sheet and held it up to check the size. Then she folded it over her arm.\n\"I'll bring your towels back before noon,\" Linh said.\n\"You can leave them right here if I'm upstairs. Just knock twice. The cook will hear you.\"\n\"Does he mind opening the door?\"\n\"He likes it. Gives him someone new to talk to.\"\nLinh smiled. \"I've met him.\"\nThe woman held the door with her hip and pulled the bag of sheets inside. Linh picked up the other two bags and moved them farther from the wet part of the floor. As she turned to go, she heard the woman call upstairs again.\n\"Which rooms can we do with what we've got?\"\nBack in the truck, Linh checked the time. She knew how long it took to get to the laundry from here, even with the lights on the main road. She put the truck in gear. If Mai found the bag soon, there was still time."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "loading",
+     "def": "Putting things into a truck or other place so they can be carried."
+    },
+    {
+     "word": "cart",
+     "def": "A thing with wheels that you push to carry things."
+    },
+    {
+     "word": "laundry",
+     "def": "Here, a place where people wash and dry sheets, towels, and other things for work."
+    },
+    {
+     "word": "clipboard",
+     "def": "A hard board that holds paper so you can write while standing."
+    },
+    {
+     "word": "delivery",
+     "def": "Things brought to a person or place."
+    },
+    {
+     "word": "routes",
+     "def": "The ways drivers go, including which places they stop at first, next, and last."
+    }
+   ],
+   "read_aloud": "Linh knew how long it took to carry six bags of clean sheets into a hotel. At the hotel with the wide back door, she could do it in four minutes. At the one with the steps, it took seven. If the cook was outside taking a break, it took eight. He always had something to tell her.",
+   "questions": [
+    {
+     "q": "What does Linh bring to hotels?",
+     "choices": [
+      "Bread and flowers",
+      "Clean sheets and towels",
+      "Tables and chairs",
+      "Food for the cooks"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Linh usually do before she leaves?",
+     "choices": [
+      "Calls the first hotel",
+      "Drinks all her coffee",
+      "Moves the other truck",
+      "Counts every bag herself"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Linh find behind a bag of sheets at the first hotel?",
+     "choices": [
+      "Towels for another hotel",
+      "The towels she needs",
+      "A ring of keys",
+      "An empty bag"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many rooms does the woman need to finish before lunch?",
+     "choices": [
+      "Two",
+      "Three",
+      "Six",
+      "Eight"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When does Linh say she'll bring the towels back?",
+     "choices": [
+      "After lunch",
+      "Before noon",
+      "At the end of the day",
+      "The next morning"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A late, rainy start",
+    "A new worker",
+    "Linh skips the count",
+    "One towel bag missing",
+    "Six rooms before lunch",
+    "A promise before noon"
+   ],
+   "dictation": [
+    "Linh walked back to the truck with him.",
+    "The same number was on the other side.",
+    "At the first red light, Linh took the drink of coffee she'd saved."
+   ]
+  },
+  {
+   "id": "s5-u48-c2",
+   "n": 2,
+   "title": "Water at the Door",
+   "pages": [
+    {
+     "text": "The rain came down harder as Linh drove away from the hotel. At the next light, she turned right. This was the way back to work, where she hoped to find the missing bag of towels.\nShe usually liked this part of the drive. A man on the corner sold hot bread in the morning, and the smell came in if she had her window open. Today his table was gone. Water ran off the roof and fell right where he usually stood.\nThe woman at the hotel had been holding a room key when Linh told her about the missing bag. As Linh spoke, the woman had moved the key from one hand to the other.\n“I’ve got six rooms to finish before lunch,” she’d said.\n“I’ll get it back here before noon,” Linh had told her.\nThe woman had looked down at the key. “I can do the beds first.”\nNow Linh could see her going from room to room, making six beds and leaving six bathrooms with no clean towels.\nThe street went down a hill and came up again on the other side. On a clear day, Linh could see the light at the far end from the top of the hill. Today she could see it only when the wipers swept the water off the windshield. It was green."
+    },
+    {
+     "text": "A car came up behind her as she went down the hill. She saw its lights in both of her mirrors. The driver was close enough that she could see him take one hand off the wheel to rub his face.\nAt the bottom of the hill, water poured out of a side street and across the road. It ran along the curb to a drain, where a wet paper bag turned slowly in a circle. Past the drain, the road was one wide sheet of brown water.\nLinh took her foot off the gas. She looked to the right for the edge of the sidewalk. She knew where it should be, but she couldn’t see it. The water had covered it.\nA small white car was parked at the bottom of the hill. Brown water came up to its doors. A coffee cup floated past the back wheel and hit the door with a soft tap. Linh watched it turn and go on down the street.\nShe stopped just short of the water. The driver behind her leaned on his horn. In the small truck, the sound seemed to come from right behind her head. She pulled her shoulders up and held the wheel tight."
+    },
+    {
+     "text": "“Give me a second,” she said, though her window was shut.\nThe road rose again past the white car. There were dry steps in front of a house on the far side. Linh looked at those steps for a moment. If she kept going, she could be back at work in a few minutes. She could jump out, find the bag, and leave the truck running while she went to get it.\nThen she looked at the white car again. She could see the door handle. She could hardly see the top of the wheel.\nLinh looked in her left mirror. There was another side street just behind her, on the high side of the road. She could see the lines between the squares of sidewalk there. If she backed into that street, she could turn the truck around. The car behind her was in the way.\nThe horn went again, two short sounds this time. The man lifted one hand, palm up. Linh knew the look on his face. She’d had that same look herself on mornings when someone sat through a green light."
+    },
+    {
+     "text": "She put her window down. Rain hit her arm as soon as she put it out.\n“Can you back up?” she called. She pointed past the front of her truck. “Look at the white car.”\nThe man leaned toward his own window. For a few seconds he didn’t move. Then he put both hands on the wheel and backed up the hill. He stopped with enough room for Linh to get into the side street. Linh raised her hand to thank him. This time he raised his, too.\nLinh put the truck in reverse. She backed slowly into the dry side street, checking both mirrors as the truck turned. There was a low wall on one side and a row of houses on the other. A woman stood under a roof by her front door, holding a bowl. She watched Linh until the truck was clear of the corner, then shook water out of the bowl and went inside.\nLinh pulled over by the wall and stopped. She put the window up. A few drops of rain ran down her arm and into the end of her shirt sleeve. She dried her hand on her pants before picking up the phone."
+    },
+    {
+     "text": "Through her windshield, she could still see part of the low street. The other driver had turned around. His car went back up the hill the way they had both come.\nLinh knew two ways back to work from here. One would take her past a school where cars often lined up in the rain. The other went all the way around the hill.\nLinh called Mai. She picked up on the second ring.\n“Are you back already?” Mai asked.\n“I’m by the low street. The water’s up to the doors of a car.”\n“Where are you now?”\n“On a side street. I backed out. It’s dry here.”\n“Okay,” Mai said. “Good. Are you parked?”\n“Yes.” There were voices behind Mai, then the sound of a door closing. For a minute, the only thing Linh could hear on her own end was the rain on the roof.\n“Do you know which way you’ll go?” Mai asked.\n“I could go by the school. I don’t know how long it’ll take.” Linh ran her finger over a tear in the seat next to her. “I said I’d be there before noon.”"
+    },
+    {
+     "text": "She took the phone away from her ear and looked at the time. It was 11:57. In three minutes she wouldn’t even be back at work. She put the phone to her ear again.\n“Can you tell her I won’t make it?”\n“Yes,” Mai said. “I’ll call her.”\nLinh had been ready to tell Mai how the bag had been left behind, or how bad the rain was, or how long she’d waited for the man to move his car. Now that Mai had said yes, Linh could hear how tired she was. She let her back rest against the seat.\n“She said she could do the beds first,” Linh said. “If she knows we’re going to be late, maybe she can do something else while she waits.”\n“I’ll tell her what we know,” Mai said. “Was it one bag of towels?”\n“One big blue bag. The name of the hotel should be on it.”\n“All right. Give me a few minutes. Stay where you are so I can reach you.”\n“Okay. Thanks, Mai.”\nMai hung up. Linh set the phone on the seat next to her, where she could see it light up. She had a little water left in a bottle by her feet. She took a drink and found she wanted another."
+    },
+    {
+     "text": "At noon the phone was still dark. Linh knew because she touched the screen to check. For a moment she pictured the woman at the hotel opening the back door and looking out at the empty space where the truck usually stood. She hoped Mai had already reached her.\nThe rain grew lighter. Linh could hear water running down the street behind her. Through the window she could see the house with the low wall. Someone had left a pair of work shoes under the front steps. One had fallen on its side. The water ran right past it.\nLinh picked up the piece of paper with her stops for the day. She had drawn a line under the name of the first hotel that morning. At the time she’d thought that would be her fastest stop. Now she wrote “blue towels” beside the name. There was room to write a time next to it. She left that space open.\nShe laid the paper on the empty seat beside her phone. When the screen lit up, it was Mai."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wipers",
+     "def": "Parts that move across the front window of a car to clear away rain."
+    },
+    {
+     "word": "windshield",
+     "def": "The big front window of a car or truck."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between a road and the path beside it."
+    },
+    {
+     "word": "drain",
+     "def": "An opening that lets water flow away."
+    },
+    {
+     "word": "sidewalk",
+     "def": "A path beside a road where people walk."
+    },
+    {
+     "word": "horn",
+     "def": "A part of a car or truck that makes a loud sound to get someone’s attention."
+    },
+    {
+     "word": "reverse",
+     "def": "The setting that lets a car or truck move backward."
+    }
+   ],
+   "read_aloud": "A small white car was parked at the bottom of the hill. Brown water came up to its doors. A coffee cup floated past the back wheel and hit the door with a soft tap. Linh watched it turn and go on down the street.",
+   "questions": [
+    {
+     "q": "Why was Linh driving back to work?",
+     "choices": [
+      "To get a room key",
+      "To find the towel bag",
+      "To pick up Mai",
+      "To get some bread"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How high was the water by the white car?",
+     "choices": [
+      "Below the wheels",
+      "Over the roof",
+      "Up to the windows",
+      "Up to the doors"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Linh ask the other driver to back up?",
+     "choices": [
+      "She needed room to turn",
+      "She wanted him to go first",
+      "He had dropped something",
+      "His lights were off"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What time did Linh see on her phone during the call?",
+     "choices": [
+      "11:30",
+      "11:45",
+      "11:57",
+      "12:15"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Linh ask Mai to tell the woman at the hotel?",
+     "choices": [
+      "The bag was at the door",
+      "Linh would miss noon",
+      "The truck had stopped working",
+      "The rooms were ready"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Back for the towels",
+    "Water at the doors",
+    "A driver honks",
+    "Into a dry street",
+    "Three minutes to noon",
+    "Mai calls the hotel"
+   ],
+   "dictation": [
+    "He stopped with enough room for Linh to get into the side street.",
+    "The other went all the way around the hill.",
+    "One would take her past a school where cars often lined up in the rain."
+   ]
+  },
+  {
+   "id": "s5-u48-c3",
+   "n": 3,
+   "title": "Two Stops for Minh",
+   "pages": [
+    {
+     "text": "Linh put her phone down. Mai was going to call the hotel. There was nothing for Linh to do about the towels until she heard back.\nShe could still hear the horn from the other street. Two short sounds this time. A moment later, a car came past the end of the side street. It was going back the way it had come. Maybe the driver had finally looked past her truck and seen the water.\nHer phone rang.\n“I found your towels,” Mai said. “The bag is right here.”\n“Good. I'll come get it.” Linh reached for her keys, then left them where they were. “It'll take me a while.”\n“Minh's still here. He can take the towels. He can do your stop on King Street, too. It's on his way.”\nBoth stops? Linh knew every turn between those two hotels. She almost told Mai she could do them herself. Then she looked down the side street. From where she sat, she could see rain running into the deep water she had just turned away from.\n“Is he there with you?” she asked."
+    },
+    {
+     "text": "“Right here,” Minh said. “Where are you?”\n“Pine Street. I'm by the little store with the red steps. Come in from the other end. The low street is full of water.”\n“Got it. I'll get the King Street bags from you there.”\nLinh heard him tell Mai he was taking the towel bag. Then she remembered the back door at the first hotel.\n“Minh? The door by the kitchen sticks. Pull it toward you before you turn the handle. If you just turn the handle, the latch won't move.”\n“Pull first. Then turn.”\n“And the woman there needs the towels for six rooms. She was going to finish them before lunch.”\n“I'll go there first,” he said. “Have you eaten?”\nLinh looked at the paper cup in the holder beside her. “Does coffee count?”\n“Only if you ate the cup. Go on, eat something. I'll be there in ten minutes.”\nHe hung up before she could tell him the cup would have been better than the coffee. She put her hand on the seat beside her. Her lunch was still there in its brown paper bag."
+    },
+    {
+     "text": "Before she opened her lunch, Linh went to find the bags for King Street. There were three. The first two were close to the back of the truck. She had to move a bag of sheets to get to the third.\nShe read all three tags. One had turned under the bag, so she pulled it out and read it again. King Street. She set the bags together, where she could get a good grip on them.\nMinh came up Pine Street slowly. He stopped behind her and got out. By the time he reached her truck, the shoulders of his shirt were soaked.\n“Three for King Street,” she said.\nHe took the first bag. She took the second, and they carried them to his truck. When she went back for the third, a truck went by on the next street. One of her back doors began to rattle in the wind. Minh caught it and held it steady while she got the bag out.\n“I told the woman I'd be back myself,” Linh said.\n“What's her name?”\nLinh thought for a second. “I don't know. She had a blue pen behind her ear.”"
+    },
+    {
+     "text": "“I'll look for the pen.”\nMinh set the bag down and held up both hands. “That's three, right?”\n“Right.” Linh could see the towel bag beside the other three. It had a wide white tag. She had written the hotel name on that tag herself the day before.\nMinh closed his truck. “You still have the stop by the park?”\n“Yes.”\n“Go out the way I came in. Turn right at the end of Pine. I came past the park. The road's fine there.”\n“Thanks,” she said. She had meant to say it when he arrived. It came out now, as he was about to climb into his truck.\nHe gave her a small wave and shut his door. She stayed by the back of her truck until he had room to pull out. He turned at the far end of the street, where the houses stood a little higher.\nBack in her seat, Linh picked up her phone to look at the way to the park. Then her stomach made a sound loud enough for her to hear over the rain. She put the phone down and opened the brown bag."
+    },
+    {
+     "text": "The bottom of the sandwich was a little soggy where a piece of tomato had made the bread wet. Linh turned it over and took a bite from the dry side. She had made it that morning while the coffee was getting cold on the kitchen table. At the time she'd thought she might save half for the afternoon.\nShe was halfway through the sandwich when her phone lit up. Minh had sent her a picture. There was the towel bag beside the hotel door, with her white tag facing out. At the edge of the picture she could see a hand holding the door open.\nA message came a moment later. “Pull first. Worked.”\nLinh looked at the picture again. In the corner, just above the hand, was the end of a blue pen.\n“You found her,” she wrote.\n“She found me. Came out when she saw the bag.”\nLinh started to write, “Tell her I'm sorry I was late.” She stopped with her finger over the screen. Minh might already be back in his truck. She sent him a thank-you and took another bite."
+    },
+    {
+     "text": "When she finished eating, Linh called the first hotel. A man answered. She asked for the woman who had just taken a bag of towels.\n“That's me,” a voice said a moment later. “He put the bag right on my cart. I'm taking it up now.”\n“I'm glad you got it,” Linh said. “I'm sorry you had to wait.”\n“I did the beds while I waited. Now I've got six rooms that look done until you go in the bathroom.”\nLinh laughed. “Well, I'll let you get upstairs.”\n“Hang on. Are you the one who told him about the door?”\n“Yes.”\n“Good. Last week a man stood out there knocking for five minutes. I was upstairs the whole time.”\nSomeone spoke near the woman, and Linh heard the wheels of the cart start to move.\n“I'd better go,” the woman said. “Thanks for calling.”\nLinh ended the call and folded the empty sandwich bag. She had spent most of the morning thinking about what she would say when she got back to that hotel. Now the woman was on her way upstairs, and Linh could get back to work too."
+    },
+    {
+     "text": "At the end of Pine Street, Linh turned right. She passed a row of houses and a man standing under a tree with a little dog. The man held a bag over his own head. The dog took its time smelling a fence.\nThe road by the park was clear, just as Minh had said. At the hotel, Linh parked and went around to the back of the truck. There was an open space where the King Street bags had been. She could see the tag on the park hotel's bag without moving anything.\nBy the time she got back to her seat, Mai had sent a message. Minh had finished the King Street stop. The hotel had taken all three bags.\nLinh opened the day's list on her phone. She marked the park stop done. There was one more hotel on her list, the one where she had to pick up used sheets. She knew the back door there, too. It opened right out over the place where she usually left her truck. She'd leave a little more room today so the man inside could open it all the way."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "latch",
+     "def": "A small part that holds a door shut."
+    },
+    {
+     "word": "grip",
+     "def": "A firm hold on something with your hand."
+    },
+    {
+     "word": "soaked",
+     "def": "Very wet all the way through."
+    },
+    {
+     "word": "rattle",
+     "def": "To make quick sounds by shaking or hitting against something."
+    },
+    {
+     "word": "steady",
+     "def": "Still and held in place."
+    },
+    {
+     "word": "soggy",
+     "def": "Wet and soft in a way you do not want."
+    }
+   ],
+   "read_aloud": "She was halfway through the sandwich when her phone lit up. Minh had sent her a picture. There was the towel bag beside the hotel door, with her white tag facing out. At the edge of the picture she could see a hand holding the door open.",
+   "questions": [
+    {
+     "q": "What does Mai ask Minh to do?",
+     "choices": [
+      "Take two stops for Linh",
+      "Bring Linh a sandwich",
+      "Drive Linh's truck back",
+      "Call the woman at the hotel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Linh tell Minh to open the hotel door?",
+     "choices": [
+      "Push hard",
+      "Lift the handle",
+      "Pull before turning the handle",
+      "Turn the handle twice"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many bags does Linh give Minh for King Street?",
+     "choices": [
+      "One",
+      "Three",
+      "Two",
+      "Six"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Minh send Linh while she eats?",
+     "choices": [
+      "A picture of the flooded road",
+      "A new list of stops",
+      "The woman's phone number",
+      "A picture of the towel bag"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the hotel worker do while she waited for the towels?",
+     "choices": [
+      "Called Mai again",
+      "Made the beds",
+      "Cleaned the back door",
+      "Ate her lunch"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai finds the towels",
+    "Minh takes two stops",
+    "Pull the door first",
+    "Three King Street bags",
+    "Sandwich and towel photo",
+    "One hotel left"
+   ],
+   "dictation": [
+    "She could still hear the horn from the other street.",
+    "Minh set the bag down and held up both hands.",
+    "She put the phone down and opened the brown bag."
+   ]
+  },
+  {
+   "id": "s5-u48-c4",
+   "n": 4,
+   "title": "Room for One More Bag",
+   "pages": [
+    {
+     "text": "The rain had stopped by the time Linh reached the last hotel. Water still fell from the roof in big drops. She left the truck a little farther from the back door than usual. There was a deep puddle where she liked to park.\nHer phone showed one stop left. She had been waiting all day to see those words. She turned off the truck and sat for a moment with both hands in her lap. Then she picked up her phone and got out.\nA man stood just inside the back door, pushing a wet cloth across the floor with his foot. Each time he got the floor dry, a little more water ran in under the door.\n\"Is it all right if I come in?\" Linh asked.\n\"Sure. Step on the mat if you can. I moved it over here.\"\nShe took a long step through the door. The man looked down at her feet.\n\"That's the first time anyone's done what I asked all day,\" he said.\nLinh knew the man from other days, but they usually just said hello. He worked in the back of the hotel and always seemed to be on his way somewhere. Today the ends of his pants were dark with water."
+    },
+    {
+     "text": "\"Did it get far in?\" she asked.\n\"Only as far as that wall. I put a cloth under the door, but people have to come through.\"\nLinh brought in the clean sheets. The man pointed to a low shelf, where she made a stack of the white bags. He wiped his hands on his pants and moved the top bag a little farther from the edge.\n\"Somebody always comes around that corner too fast,\" he said.\n\"Sometimes it's me.\"\n\"I know. That's why I said somebody.\"\nLinh laughed. It felt good to laugh about work for a change. She took her phone out to scan the tag on the shelf. Then she turned to the two bags of used sheets by the door. Both were tied and ready to go.\nThe first bag was round and full. The second was long and soft at the top. Linh set her phone to two bags. She could wheel both out together, close the truck, and be on her way. She could almost feel the warm air coming out by her feet when she turned the truck on again."
+    },
+    {
+     "text": "\"Can you take that one too?\" the man asked.\nHe pointed to a third bag just inside the door, partly under a table. Linh had taken it for an empty bag at first. Its top lay open, but she could see sheets inside now. One white corner hung over the side and almost touched the floor.\nLinh looked at the two on her cart. There had been room for two when she opened the truck. Three would be close.\n\"Let me look,\" she said.\nThe man bent down and picked up the corner of the sheet.\n\"It'll wait here if it has to,\" he said. Then he looked at the wet floor and pulled the bag a little farther under the table.\nLinh wheeled the first two bags to the truck. The little ramp was still damp, and the cart pulled to one side as she pushed it up. She stopped halfway and put both hands on the handle. By the time she reached the top, her arms felt as if this were the tenth bag of the day. It might have been. She had lost count long before lunch."
+    },
+    {
+     "text": "Inside, she set the two bags down. There was a narrow space beside them. She looked at it for a moment, then pulled the long bag toward the wall and stood it up. It fell right back over.\n\"Fine,\" she said to the bag. \"Stay there.\"\nShe pushed the round bag in next to it. This time they held each other up. That left a place near the door for a third bag, with room to pull the strap across all three.\nShe took out her phone and changed the two to a three. Then she went back down the ramp with the empty cart.\nWhen Linh got back to the door, the man was trying to tie the third bag. He pulled one end of the string, and the other end slipped out of his hand. The top fell open again.\n\"I can come back in a minute,\" she said.\n\"No, I've got it. I think I've got it.\"\nShe set the cart down and held the top of the bag together while he found both ends of the string. He pulled them tight and made a knot. Then he gave the string one more pull to make sure it would hold."
+    },
+    {
+     "text": "From somewhere upstairs, a bell rang. The man looked up. Linh thought he might leave right then, but he bent down to check that the sheet was all the way inside the bag.\n\"They can give me a minute,\" he said.\nLinh put her phone back in her pocket. She had spent half the day looking at the time, even when there was nothing she could do about it. Here she could wait until he was ready.\nTogether they got the bag onto the cart. It was heavier than it looked. Linh let it settle, then put her foot against a wheel so the cart would stay still while the man went for the door.\nHe held it wide with his back. As Linh wheeled the bag past him, he said, \"I thought I'd have to carry that upstairs again.\"\n\"You carried it down by yourself?\"\n\"I had help coming down. She went home at three.\" He looked at the bag as it went by. \"I was trying to think who was still here.\"\nOutside, Linh stopped to turn the cart away from the puddle. She could see a little of the sky in the water now. Behind her, the man took his foot off the mat and let the door close slowly."
+    },
+    {
+     "text": "\"Thanks for checking,\" he said before it shut.\n\"Yeah,\" Linh said. \"I'm glad I did.\"\nShe heard the bell again. By the time she looked back, he was gone from the little window in the door.\nThe third bag fit where Linh had made room for it. She pulled the strap across all three bags and gave it a good pull. Then she stood at the back of the truck with her phone in one hand and counted the bags once more before she touched the screen.\nMai called while Linh was putting the ramp away.\n\"How are you doing?\" Mai asked.\n\"Just finished. I picked up three here.\"\n\"I had two on my list.\"\n\"So did I. He had one more ready by the time I left.\"\nThere was a short pause. Linh could hear someone talking near Mai, and the sound of a chair moving across the floor.\n\"Did you get to eat?\" Mai asked.\n\"Did Minh tell you to ask me that?\"\n\"He said you might try to tell me coffee was lunch.\"\n\"I had a sandwich. You can tell him that.\""
+    },
+    {
+     "text": "\"Tell him yourself when you get back. He's here.\"\nLinh shut the back of the truck and put the phone in her pocket. Her hands were cold, but she was smiling.\nFrom the driver's seat, Linh could see the back door of the hotel in her mirror. The man came out with the wet cloth in his hand. He bent to wipe a thin line of water that had run in while the door was open. Then someone inside spoke to him. He stood up and went in, taking the cloth with him.\nLinh turned on the truck. The air at her feet was cold at first, so she sat still and waited for it to warm up. On the seat beside her lay the paper from her sandwich. She had left the last bite wrapped in it when she got back on the road. She opened the paper and ate it while it was still light enough to see what she was doing.\nThe truck beside her pulled out, leaving her more room to turn. She let it go ahead. Then she drove out slowly, past the back door and around the puddle. By the time she reached the street, warm air was coming out by her feet."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "mat",
+     "def": "A small piece of thick material you put on the floor."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things set one on top of another."
+    },
+    {
+     "word": "scan",
+     "def": "To use a phone or other tool to read a mark."
+    },
+    {
+     "word": "tag",
+     "def": "A small piece of material with a name, number, or mark on it."
+    },
+    {
+     "word": "ramp",
+     "def": "A flat surface that goes up from a low place to a higher place."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "strap",
+     "def": "A long, flat piece of material used to hold things in place."
+    },
+    {
+     "word": "knot",
+     "def": "A place where string or rope is tied."
+    }
+   ],
+   "read_aloud": "She set the cart down and held the top of the bag together while he found both ends of the string. He pulled them tight and made a knot. Then he gave the string one more pull to make sure it would hold.",
+   "questions": [
+    {
+     "q": "What was the hotel worker doing when Linh arrived?",
+     "choices": [
+      "Carrying sheets upstairs",
+      "Drying the floor",
+      "Moving a table",
+      "Eating a sandwich"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where was the third bag when the man pointed it out?",
+     "choices": [
+      "On the truck",
+      "On a shelf",
+      "Partly under a table",
+      "At the top of the stairs"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did Linh make room in the truck?",
+     "choices": [
+      "She moved the first two bags.",
+      "She took out the clean sheets.",
+      "She put a bag by her seat.",
+      "She left a bag at the hotel."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the man do as Linh wheeled the last bag out?",
+     "choices": [
+      "He called Mai.",
+      "He went upstairs.",
+      "He picked up the mat.",
+      "He held the door open."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the man think he might have to do with the third bag?",
+     "choices": [
+      "Ask Mai to send another truck",
+      "Carry it upstairs again",
+      "Leave it outside in the rain",
+      "Put clean sheets in it"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Wet floor at hotel",
+    "Two bags ready",
+    "One more bag",
+    "Room in the truck",
+    "Change to three",
+    "Man holds the door"
+   ],
+   "dictation": [
+    "She left the truck a little farther from the back door than usual.",
+    "She took out her phone and changed the two to a three.",
+    "The third bag fit where Linh had made room for it."
+   ]
+  },
+  {
+   "id": "s5-u48-c5",
+   "n": 5,
+   "title": "Before We Go",
+   "pages": [
+    {
+     "text": "By the time Linh got back to the warehouse, the rain had stopped. She left the truck by the back door and took the three bags of used sheets inside. The last bag was the smallest. It was also the one that kept falling off the cart.\n“Come on,” she said, setting it back on top. “We're both going home soon.”\nAcross the room, the new worker stood beside a line of clean bags. He had a sheet of paper in one hand and a black marker in the other. He bent to look at a tag, made a mark on the paper, and went on to the next bag.\nLinh hung up her truck key. She could see her coat on the wall. All she had to do was put it on and walk out.\nThen the new worker looked up. “Did they get their towels?”\n“They did,” Linh said. She let go of her coat. “Minh took them over.”\nThe new worker put the marker down. “I thought I put that bag on your truck. I could see it right by the door when you came in.”"
+    },
+    {
+     "text": "“I thought all the bags were on there, too,” Linh said. “I left without counting them.”\n“You were late.”\n“I was. I still had time to count.”\nHe picked up the marker again, but he didn't write anything. “Want to see where I found it? After Mai called me, I looked all the way down by the door. Then I came back here, and there it was.”\nHe led her to the place where she had stood that morning with her keys in her hand. Two empty carts were parked side by side. He reached between them and touched the wall.\n“It was down there. I had to pull one cart out to get to it.”\nFrom where Linh stood, she could see only a little piece of the floor behind the carts. A bag could sit there all day.\n“Where do these go when they're empty?” Linh asked.\n“Here, I thought. That's where they were when I came in yesterday.”\nLinh took one cart by the handle. “Let's see if they fit under that shelf.”\nShe pushed the first one across the room. It fit, but its handle stuck out. The new worker turned it around and pushed it in from the other end. Then he brought the second cart over and did the same thing. Linh walked past both carts with her arms out a little. She didn't touch either one."
+    },
+    {
+     "text": "“Now try coming in the way you did this morning,” he said.\nShe went out through the back door and came in again. From the door she could see the whole line of bags. She could even see the little one at the far end.\n“Is that one mine?” she asked.\n“Yes. The small hotel only wants hand towels tomorrow.”\nLinh walked over and turned the tag so she could read it from the door.\nMinh came in while Linh was getting her coat. He put his keys on the hook next to hers and rubbed his hands together.\n“How many stops did you end up doing?” she asked.\n“All of mine and two of yours.”\n“I owe you lunch.”\n“Did you eat yours?”\n“Every bit of it.”\n“Good,” he said. “What kind was it?”\n“Egg.”\n“Then you can still buy me lunch. I don't want half of an old egg sandwich.”\nLinh laughed. “Thanks for taking those stops, Minh. Seeing that bag by the door helped. I could sit there and finish eating.”\n“The woman at the hotel came out right after I sent the picture,” he said. “She took one look at the bag and called up the stairs, ‘You can finish those rooms now!’ I don't think she even saw me leave.”"
+    },
+    {
+     "text": "Linh pulled on her coat. “Can you show me the street you took around the deep water? I know how to get out of that side street. I don't know where to go after that.”\nMinh pulled his phone out of his pocket. They stood by the door while he found the little blue line on the map.\n“See the school?” he said. “I went up past it and turned left at the store with the green door. Then I went down the hill and came out behind the hotel.”\nLinh put a finger on the screen. “That's the back of the hotel?”\n“Right where the door sticks. I did what you said. I pulled it toward me first. Opened right up.”\nShe looked at the map again. “I always turn the other way at that store. I take the main road because I think it's faster.”\n“It is most days,” Minh said.\nShe took out her own phone and found the street. On the map, it was so close to the corner where she had sat with her sandwich that she could cover both places with one finger."
+    },
+    {
+     "text": "At the door, she called to the new worker. “I'll be here at seven. Can we count them together?”\n“Sure,” he said. “I'll have the paper ready.”\nAt seven the next morning, the truck windows were still wet. Linh wiped the driver's window, opened the back of the truck, and went inside for the first bag.\nThe new worker was waiting by the line of bags. He held out the paper so they could both see it.\n“One bag of towels for the first hotel,” he said.\nLinh read the tag. “One bag of towels.”\nShe set it on the cart, and he made a mark. They did the same with the sheets for the next stop. At the third stop on the list, Linh reached for a big white bag.\n“That's for the stop after this one,” he said.\nShe bent down and read the tag. “So it is. Can you turn that little bag this way?”\nHe turned it, and she read the name of the small hotel out loud. The little bag was lighter than she expected. She set it on top, between two bigger bags, where it couldn't slide off."
+    },
+    {
+     "text": "They took the full cart out together. The new worker held it still while Linh climbed into the truck. He passed the bags up to her one by one. She put the towels for the first stop near the back, where she could reach them from the ground.\nWhen they went inside again, one bag was still by the wall. It was a wide bag of clean sheets. The new worker looked down at the paper, then across at the bag.\n“That's the last one,” he said. “I left it there because the cart was full.”\nLinh read the tag from where she stood. It was right where she could see it, with nothing in front of it. She walked over and took one end of the bag. The new worker took the other. They lifted it onto the empty cart.\nA driver pulled up outside. He tapped his horn once, and Linh saw his hand come up behind the glass. She put her head out the door.\n“Give us a minute. We've got one more.”\nThe driver lifted his hand again and turned off his truck. Linh wheeled the last bag out with the new worker beside her. One of the wheels caught at the door, and he lifted his end of the cart just enough to get it over. At the truck, they raised the bag together and pushed it into place."
+    },
+    {
+     "text": "The new worker looked at his paper. “That's all of them.”\nLinh looked with him. There was a black mark beside every bag on the list. She ran her finger down to the bottom, then shut the back of the truck.\n“See you this afternoon,” she said.\n“I'll leave you some room by the door for the used sheets.”\nLinh climbed into the driver's seat. The other driver started his truck as she pulled away. At the end of the street, she stopped and looked both ways. A little water still ran along the curb. She knew where she'd turn if the low street was still full."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "warehouse",
+     "def": "a large building where things are kept before they are used or taken away"
+    },
+    {
+     "word": "marker",
+     "def": "a pen that makes thick lines"
+    },
+    {
+     "word": "handle",
+     "def": "the part of something that you hold to lift, pull, or move it"
+    },
+    {
+     "word": "shelf",
+     "def": "a flat place to put things on, often on a wall"
+    },
+    {
+     "word": "hook",
+     "def": "a bent piece of metal or other hard thing that you hang things on"
+    }
+   ],
+   "read_aloud": "They took the full cart out together. The new worker held it still while Linh climbed into the truck. He passed the bags up to her one by one. She put the towels for the first stop near the back, where she could reach them from the ground.",
+   "questions": [
+    {
+     "q": "What did Linh tell the new worker about that morning?",
+     "choices": [
+      "She left without her keys.",
+      "She left without counting the bags.",
+      "She took the wrong truck.",
+      "She forgot to call Mai."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did the new worker find the missing towel bag?",
+     "choices": [
+      "On a shelf",
+      "Inside Minh's truck",
+      "By the hotel door",
+      "Behind two empty carts"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Linh ask Minh to show her?",
+     "choices": [
+      "The street he took around the water",
+      "The picture of the towels",
+      "The place where he ate lunch",
+      "The way to open the hotel door"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the last bag still by the wall?",
+     "choices": [
+      "It was for another driver.",
+      "It had no tag.",
+      "The cart was full.",
+      "The sheets were still wet."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did Linh and the new worker check the next morning's load?",
+     "choices": [
+      "They asked Minh to count it.",
+      "They checked the tags and marked the list.",
+      "They counted the empty carts.",
+      "They took a picture of each bag."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh admits skipping the count",
+    "Bag behind two carts",
+    "Carts under the shelf",
+    "Minh shows his turn",
+    "Counting the bags together",
+    "One more to load"
+   ],
+   "dictation": [
+    "From the door she could see the whole line of bags.",
+    "The new worker was waiting by the line of bags.",
+    "There was a black mark beside every bag on the list."
+   ]
+  }
+ ]
+}

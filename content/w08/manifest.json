@@ -1,0 +1,1866 @@
+{
+ "week": 8,
+ "lessons": [
+  {
+   "id": "w08-l01",
+   "week": 8,
+   "unit": 5,
+   "order": 1,
+   "title_vi": "An toàn: giữ túi, điện thoại và qua đường",
+   "approved": true,
+   "image": "content/w08/img/w08-l01.png",
+   "note_vi": "Khách nước ngoài thường hay cầm điện thoại xem bản đồ sát mép đường và rất ngại băng qua dòng xe máy. Nhắc nhẹ một câu ngắn trước khi khách xuống xe sẽ giúp họ an tâm và quý mến tài xế hơn.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Is it safe to walk around District 1?",
+     "vi": "Đi bộ quanh Quận 1 có an toàn không anh?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, it's safe, just be careful.",
+     "vi": "An toàn ạ, chỉ cần cẩn thận một chút."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Anything I should watch out for?",
+     "vi": "Tôi cần chú ý điều gì không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Don't use your phone near the street.",
+     "vi": "Đừng dùng điện thoại sát mép đường nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Oh, because of motorbikes?",
+     "vi": "À, vì xe máy giật đồ đúng không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes. Keep your bag on the inside.",
+     "vi": "Đúng rồi ạ. Anh/chị đeo túi phía bên trong nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Got it. And how do I cross the road?",
+     "vi": "Tôi hiểu rồi. Thế qua đường thế nào đây?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Walk slowly and don't stop. Motorbikes go around you.",
+     "vi": "Cứ đi chậm và đừng dừng lại. Xe máy sẽ tự tránh."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w08-l01-p01",
+     "en": "Please hold your bag tight.",
+     "vi": "Anh/chị giữ chặt túi nhé.",
+     "ipa": {
+      "tight": "/taɪt/"
+     },
+     "image": "content/w08/img/w08-l01.png",
+     "audio": {
+      "slow": "content/w08/w08-l01/a/w08-l01-p01_slow.mp3",
+      "normal": "content/w08/w08-l01/a/w08-l01-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-p02",
+     "en": "Don't use your phone near the street.",
+     "vi": "Đừng dùng điện thoại gần mép đường.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l01.png",
+     "audio": {
+      "slow": "content/w08/w08-l01/a/w08-l01-p02_slow.mp3",
+      "normal": "content/w08/w08-l01/a/w08-l01-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-p03",
+     "en": "Watch out for motorbikes when you walk.",
+     "vi": "Nhớ để ý xe máy khi đi bộ nhé.",
+     "ipa": {
+      "motorbikes": "/ˈmoʊ.t̬ɚ.baɪks/"
+     },
+     "image": "content/w08/img/w08-l01.png",
+     "audio": {
+      "slow": "content/w08/w08-l01/a/w08-l01-p03_slow.mp3",
+      "normal": "content/w08/w08-l01/a/w08-l01-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-p04",
+     "en": "Keep your bag on the inside.",
+     "vi": "Đeo túi ở phía bên trong lề đường nhé.",
+     "ipa": {
+      "inside": "/ˈɪn.saɪd/"
+     },
+     "image": "content/w08/img/w08-l01.png",
+     "audio": {
+      "slow": "content/w08/w08-l01/a/w08-l01-p04_slow.mp3",
+      "normal": "content/w08/w08-l01/a/w08-l01-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-p05",
+     "en": "It's safe here, just be careful.",
+     "vi": "Ở đây an toàn, chỉ cần cẩn thận chút thôi.",
+     "ipa": {
+      "careful": "/ˈker.fəl/"
+     },
+     "image": "content/w08/img/w08-l01.png",
+     "audio": {
+      "slow": "content/w08/w08-l01/a/w08-l01-p05_slow.mp3",
+      "normal": "content/w08/w08-l01/a/w08-l01-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-p06",
+     "en": "Walk slowly when you cross the street.",
+     "vi": "Đi chậm thôi khi qua đường nhé.",
+     "ipa": {
+      "slowly": "/ˈsloʊ.li/"
+     },
+     "image": "content/w08/img/w08-l01.png",
+     "audio": {
+      "slow": "content/w08/w08-l01/a/w08-l01-p06_slow.mp3",
+      "normal": "content/w08/w08-l01/a/w08-l01-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-p07",
+     "en": "Don't stop or run in traffic.",
+     "vi": "Đừng dừng đột ngột hay chạy giữa dòng xe.",
+     "ipa": {
+      "traffic": "/ˈtræf.ɪk/"
+     },
+     "image": "content/w08/img/w08-l01.png",
+     "audio": {
+      "slow": "content/w08/w08-l01/a/w08-l01-p07_slow.mp3",
+      "normal": "content/w08/w08-l01/a/w08-l01-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-p08",
+     "en": "Motorbikes will go around you.",
+     "vi": "Xe máy sẽ tự chạy vòng tránh bạn.",
+     "ipa": {
+      "around": "/əˈraʊnd/"
+     },
+     "image": "content/w08/img/w08-l01.png",
+     "audio": {
+      "slow": "content/w08/w08-l01/a/w08-l01-p08_slow.mp3",
+      "normal": "content/w08/w08-l01/a/w08-l01-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-p09",
+     "en": "You can cross with local people.",
+     "vi": "Bạn có thể qua đường cùng người dân địa phương.",
+     "ipa": {
+      "local": "/ˈloʊ.kəl/"
+     },
+     "image": "content/w08/img/w08-l01.png",
+     "audio": {
+      "slow": "content/w08/w08-l01/a/w08-l01-p09_slow.mp3",
+      "normal": "content/w08/w08-l01/a/w08-l01-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w08-l01-r01",
+     "prompts": [
+      "Is it safe to walk around here?",
+      "Reckon it's safe to walk around District 1?",
+      "Is this area okay to walk?"
+     ],
+     "answer": "Yes, it's safe. Just watch your bag.",
+     "answer_vi": "Có, an toàn ạ. Chỉ cần để ý túi xách.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l01/a/w08-l01-r01_q0.mp3",
+       "content/w08/w08-l01/a/w08-l01-r01_q1.mp3",
+       "content/w08/w08-l01/a/w08-l01-r01_q2.mp3"
+      ],
+      "answer": "content/w08/w08-l01/a/w08-l01-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-r02",
+     "prompts": [
+      "Why shouldn't I hold my phone near the road?",
+      "What's the problem with using my phone on the street?"
+     ],
+     "answer": "People on motorbikes sometimes snatch phones near the road.",
+     "answer_vi": "Người đi xe máy thỉnh thoảng giật điện thoại sát đường.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l01/a/w08-l01-r02_q0.mp3",
+       "content/w08/w08-l01/a/w08-l01-r02_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l01/a/w08-l01-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-r03",
+     "prompts": [
+      "How do I cross this busy street?",
+      "How am I gonna get across the road?",
+      "How do people cross with so many motorbikes?"
+     ],
+     "answer": "Walk slowly and don't stop. Motorbikes go around you.",
+     "answer_vi": "Đi chậm và đừng dừng lại. Xe máy sẽ tự tránh.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l01/a/w08-l01-r03_q0.mp3",
+       "content/w08/w08-l01/a/w08-l01-r03_q1.mp3",
+       "content/w08/w08-l01/a/w08-l01-r03_q2.mp3"
+      ],
+      "answer": "content/w08/w08-l01/a/w08-l01-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l01-r04",
+     "prompts": [
+      "Should I keep my backpack in front?",
+      "Is it better to wear my bag on the front?"
+     ],
+     "answer": "Yes, keep your bag in front of you.",
+     "answer_vi": "Đúng rồi ạ, anh/chị đeo túi phía trước người nhé.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l01/a/w08-l01-r04_q0.mp3",
+       "content/w08/w08-l01/a/w08-l01-r04_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l01/a/w08-l01-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Don't use your phone near the street.",
+    "examples": [
+     "Don't hold your bag near the street.",
+     "Don't stop in the middle of the road.",
+     "Don't leave your wallet in your back pocket."
+    ],
+    "explain_vi": "Dùng \"Don't + động từ\" để nhắc khách tránh làm việc gì đó nguy hiểm. Nói nhẹ nhàng, lịch sự sẽ giúp khách cảm thấy được quan tâm.",
+    "repeat": "Don't use your phone near the street."
+   },
+   "grammar": {
+    "pattern": "Don't + động từ nguyên mẫu + ...",
+    "explain_vi": "Mẫu câu khuyên hoặc nhắc nhở đừng làm gì. Chỉ cần đặt \"Don't\" trước động từ nguyên mẫu (không chia).",
+    "examples": [
+     {
+      "en": "Don't use your phone near the street.",
+      "vi": "Đừng dùng điện thoại gần mép đường.",
+      "audio": "content/w08/w08-l01/a/g0.mp3"
+     },
+     {
+      "en": "Don't stop or run in traffic.",
+      "vi": "Đừng dừng lại hay chạy giữa dòng xe.",
+      "audio": "content/w08/w08-l01/a/g1.mp3"
+     },
+     {
+      "en": "Don't leave your bag on the table.",
+      "vi": "Đừng để túi trên bàn.",
+      "audio": "content/w08/w08-l01/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Don't walk too fast across the road.",
+     "vi": "Đừng đi quá nhanh khi qua đường."
+    }
+   },
+   "chat": [
+    {
+     "id": "w08-l01-c01",
+     "from": "Is it safe to walk to Ben Thanh Market from here?",
+     "vi": "Đi bộ từ đây ra chợ Bến Thành có an toàn không anh?",
+     "options": [
+      "Sorry, the air conditioning is broken.",
+      "Yes, it's safe. Just keep your phone in your bag.",
+      "We arrived at the airport."
+     ],
+     "answer": 1,
+     "answer_vi": "Có, an toàn ạ. Chỉ cần cất điện thoại vào túi nhé."
+    },
+    {
+     "id": "w08-l01-c02",
+     "from": "Any tips for crossing the street in Saigon?",
+     "vi": "Có mẹo nào để qua đường ở Sài Gòn không anh?",
+     "options": [
+      "Walk slowly and don't run.",
+      "Please pay by cash only.",
+      "My car is a white sedan."
+     ],
+     "answer": 0,
+     "answer_vi": "Đi chậm thôi và đừng chạy."
+    },
+    {
+     "id": "w08-l01-c03",
+     "from": "Should I hold my handbag tightly outside?",
+     "vi": "Ra ngoài đường tôi có nên giữ chặt túi xách không?",
+     "options": [
+      "No, it's raining very hard.",
+      "The hotel is on the left.",
+      "Yes, keep it on the inside away from the road."
+     ],
+     "answer": 2,
+     "answer_vi": "Có ạ, đeo phía bên trong tránh sát mặt đường nhé."
+    }
+   ],
+   "video": "content/w08/w08-l01/video.mp4",
+   "subs": {
+    "en": "content/w08/w08-l01/subs.en.vtt",
+    "vi": "content/w08/w08-l01/subs.vi.vtt"
+   },
+   "listen": "content/w08/w08-l01/listen.mp3",
+   "dialogue_audio": [
+    "content/w08/w08-l01/a/d0.mp3",
+    "content/w08/w08-l01/a/d1.mp3",
+    "content/w08/w08-l01/a/d2.mp3",
+    "content/w08/w08-l01/a/d3.mp3",
+    "content/w08/w08-l01/a/d4.mp3",
+    "content/w08/w08-l01/a/d5.mp3",
+    "content/w08/w08-l01/a/d6.mp3",
+    "content/w08/w08-l01/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w08-l02",
+   "week": 8,
+   "unit": 5,
+   "order": 2,
+   "title_vi": "Giá hợp lý và tránh bị chặt chém",
+   "approved": true,
+   "image": "content/w08/img/w08-l02.png",
+   "note_vi": "Khách du lịch rất sợ bị nói thách khi mua hàng hoặc đi taxi dù. Khi nói giá tham khảo, tài xế nên dùng \"about\" (khoảng) thay vì khẳng định một con số cố định.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "I'm going to Ben Thanh Market. Any advice on prices?",
+     "vi": "Tôi sắp đi chợ Bến Thành. Anh có lời khuyên nào về giá cả không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Always ask the price first.",
+     "vi": "Anh/chị luôn hỏi giá trước nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "How do I know if the price is fair?",
+     "vi": "Làm sao tôi biết giá đó có hợp lý không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "You can check two or three shops.",
+     "vi": "Bạn có thể hỏi thử hai hoặc ba quầy."
+    },
+    {
+     "speaker": "passenger",
+     "en": "What if they ask way too much?",
+     "vi": "Nếu họ nói giá cao quá thì sao?"
+    },
+    {
+     "speaker": "driver",
+     "en": "If it's too high, just walk away.",
+     "vi": "Nếu cao quá thì cứ đi chỗ khác thôi."
+    },
+    {
+     "speaker": "passenger",
+     "en": "And what about taxis outside the market?",
+     "vi": "Còn taxi đậu ngoài chợ thì sao?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Better to use Grab. The price is fixed.",
+     "vi": "Nên đặt Grab ạ. Giá đã cố định sẵn trên app."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w08-l02-p01",
+     "en": "Always ask the price first.",
+     "vi": "Luôn hỏi giá trước nhé.",
+     "ipa": {
+      "always": "/ˈɔːl.weɪz/"
+     },
+     "image": "content/w08/img/w08-l02.png",
+     "audio": {
+      "slow": "content/w08/w08-l02/a/w08-l02-p01_slow.mp3",
+      "normal": "content/w08/w08-l02/a/w08-l02-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-p02",
+     "en": "Check the menu price before you order.",
+     "vi": "Xem giá trên thực đơn trước khi gọi món.",
+     "ipa": {
+      "menu": "/ˈmen.juː/"
+     },
+     "image": "content/w08/img/w08-l02.png",
+     "audio": {
+      "slow": "content/w08/w08-l02/a/w08-l02-p02_slow.mp3",
+      "normal": "content/w08/w08-l02/a/w08-l02-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-p03",
+     "en": "That sounds a bit expensive.",
+     "vi": "Nghe có vẻ hơi đắt đó.",
+     "ipa": {
+      "expensive": "/ɪkˈspen.sɪv/"
+     },
+     "image": "content/w08/img/w08-l02.png",
+     "audio": {
+      "slow": "content/w08/w08-l02/a/w08-l02-p03_slow.mp3",
+      "normal": "content/w08/w08-l02/a/w08-l02-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-p04",
+     "en": "You can check two or three shops.",
+     "vi": "Bạn có thể hỏi giá hai hoặc ba tiệm.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l02.png",
+     "audio": {
+      "slow": "content/w08/w08-l02/a/w08-l02-p04_slow.mp3",
+      "normal": "content/w08/w08-l02/a/w08-l02-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-p05",
+     "en": "Grab shows the fixed price on the app.",
+     "vi": "Grab hiện sẵn giá cố định trên ứng dụng.",
+     "ipa": {
+      "fixed": "/fɪkst/"
+     },
+     "image": "content/w08/img/w08-l02.png",
+     "audio": {
+      "slow": "content/w08/w08-l02/a/w08-l02-p05_slow.mp3",
+      "normal": "content/w08/w08-l02/a/w08-l02-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-p06",
+     "en": "Be careful with taxis without a meter.",
+     "vi": "Cẩn thận với taxi không có đồng hồ tính tiền.",
+     "ipa": {
+      "meter": "/ˈmiː.t̬ɚ/"
+     },
+     "image": "content/w08/img/w08-l02.png",
+     "audio": {
+      "slow": "content/w08/w08-l02/a/w08-l02-p06_slow.mp3",
+      "normal": "content/w08/w08-l02/a/w08-l02-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-p07",
+     "en": "A bowl of pho is about fifty thousand dong.",
+     "vi": "Một tô phở khoảng năm mươi nghìn đồng.",
+     "ipa": {
+      "thousand": "/ˈθaʊ.zənd/"
+     },
+     "image": "content/w08/img/w08-l02.png",
+     "audio": {
+      "slow": "content/w08/w08-l02/a/w08-l02-p07_slow.mp3",
+      "normal": "content/w08/w08-l02/a/w08-l02-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-p08",
+     "en": "If it's too high, just walk away.",
+     "vi": "Nếu giá cao quá, bạn cứ đi chỗ khác.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l02.png",
+     "audio": {
+      "slow": "content/w08/w08-l02/a/w08-l02-p08_slow.mp3",
+      "normal": "content/w08/w08-l02/a/w08-l02-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-p09",
+     "en": "Count your change before you leave.",
+     "vi": "Đếm tiền thối lại trước khi rời đi nhé.",
+     "ipa": {
+      "change": "/tʃeɪndʒ/"
+     },
+     "image": "content/w08/img/w08-l02.png",
+     "audio": {
+      "slow": "content/w08/w08-l02/a/w08-l02-p09_slow.mp3",
+      "normal": "content/w08/w08-l02/a/w08-l02-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w08-l02-r01",
+     "prompts": [
+      "How do I avoid getting overcharged?",
+      "How can I make sure I pay a fair price?",
+      "How do I know if a price is fair?"
+     ],
+     "answer": "Ask the price first and check another shop.",
+     "answer_vi": "Hỏi giá trước và xem thêm tiệm khác.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l02/a/w08-l02-r01_q0.mp3",
+       "content/w08/w08-l02/a/w08-l02-r01_q1.mp3",
+       "content/w08/w08-l02/a/w08-l02-r01_q2.mp3"
+      ],
+      "answer": "content/w08/w08-l02/a/w08-l02-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-r02",
+     "prompts": [
+      "Is a hundred thousand dong fair for street coffee?",
+      "Is one hundred thousand too much for iced coffee?"
+     ],
+     "answer": "That's too high. Street coffee is about thirty thousand.",
+     "answer_vi": "Giá đó cao quá. Cà phê vỉa hè khoảng ba mươi nghìn thôi.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l02/a/w08-l02-r02_q0.mp3",
+       "content/w08/w08-l02/a/w08-l02-r02_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l02/a/w08-l02-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-r03",
+     "prompts": [
+      "Should I take a random taxi outside the market?",
+      "Is it okay to hop in any cab waiting outside?"
+     ],
+     "answer": "Better to book on Grab. The price is fixed.",
+     "answer_vi": "Nên đặt trên Grab hơn. Giá cố định rõ ràng.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l02/a/w08-l02-r03_q0.mp3",
+       "content/w08/w08-l02/a/w08-l02-r03_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l02/a/w08-l02-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l02-r04",
+     "prompts": [
+      "What should I do if the seller asks too much?",
+      "What if they wanna charge me way too much?"
+     ],
+     "answer": "Say no thank you and walk away.",
+     "answer_vi": "Nói không cảm ơn rồi đi chỗ khác thôi.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l02/a/w08-l02-r04_q0.mp3",
+       "content/w08/w08-l02/a/w08-l02-r04_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l02/a/w08-l02-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Always ask the price first.",
+    "examples": [
+     "Always check the menu first.",
+     "Always count your change first.",
+     "Always book a ride on the app."
+    ],
+    "explain_vi": "Đặt \"Always\" trước động từ để khuyên khách nên luôn làm một việc gì đó. Ngắn gọn, dễ nhớ và rất hữu ích khi nói về mua sắm.",
+    "repeat": "Always ask the price first."
+   },
+   "grammar": {
+    "pattern": "Always + động từ nguyên mẫu + ...",
+    "explain_vi": "Dùng để đưa ra lời khuyên nên luôn làm gì. \"Always\" đứng đầu câu, ngay sau là động từ nguyên mẫu.",
+    "examples": [
+     {
+      "en": "Always ask the price first.",
+      "vi": "Luôn hỏi giá trước.",
+      "audio": "content/w08/w08-l02/a/g0.mp3"
+     },
+     {
+      "en": "Always check the menu before you order.",
+      "vi": "Luôn xem thực đơn trước khi gọi món.",
+      "audio": "content/w08/w08-l02/a/g1.mp3"
+     },
+     {
+      "en": "Always count your change carefully.",
+      "vi": "Luôn đếm kỹ tiền thối.",
+      "audio": "content/w08/w08-l02/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Always check the price on the app.",
+     "vi": "Luôn kiểm tra giá trên ứng dụng."
+    }
+   },
+   "chat": [
+    {
+     "id": "w08-l02-c01",
+     "from": "How much is a normal local meal here?",
+     "vi": "Một bữa ăn bình dân ở đây khoảng bao nhiêu tiền anh?",
+     "options": [
+      "Please fasten your seatbelt.",
+      "Turn left at the traffic light.",
+      "About fifty to seventy thousand dong."
+     ],
+     "answer": 2,
+     "answer_vi": "Khoảng năm mươi đến bảy mươi nghìn đồng."
+    },
+    {
+     "id": "w08-l02-c02",
+     "from": "A driver outside offered me a ride without the app. Should I take it?",
+     "vi": "Có tài xế ngoài đường mời đi không qua app. Tôi có nên đi không?",
+     "options": [
+      "Yes, the weather is sunny.",
+      "Better to use Grab so the price is clear.",
+      "I forgot my umbrella at home."
+     ],
+     "answer": 1,
+     "answer_vi": "Nên dùng Grab để giá cả rõ ràng hơn."
+    },
+    {
+     "id": "w08-l02-c03",
+     "from": "Can I check the price before I sit down at a street stall?",
+     "vi": "Tôi hỏi giá trước khi ngồi xuống quán vỉa hè được không?",
+     "options": [
+      "Yes, always ask the price first.",
+      "No, the trunk is empty.",
+      "I'm waiting at Gate 2."
+     ],
+     "answer": 0,
+     "answer_vi": "Được chứ, cứ luôn hỏi giá trước nhé."
+    }
+   ],
+   "video": "content/w08/w08-l02/video.mp4",
+   "subs": {
+    "en": "content/w08/w08-l02/subs.en.vtt",
+    "vi": "content/w08/w08-l02/subs.vi.vtt"
+   },
+   "listen": "content/w08/w08-l02/listen.mp3",
+   "dialogue_audio": [
+    "content/w08/w08-l02/a/d0.mp3",
+    "content/w08/w08-l02/a/d1.mp3",
+    "content/w08/w08-l02/a/d2.mp3",
+    "content/w08/w08-l02/a/d3.mp3",
+    "content/w08/w08-l02/a/d4.mp3",
+    "content/w08/w08-l02/a/d5.mp3",
+    "content/w08/w08-l02/a/d6.mp3",
+    "content/w08/w08-l02/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w08-l03",
+   "week": 8,
+   "unit": 5,
+   "order": 3,
+   "title_vi": "Đi chơi buổi tối và về an toàn",
+   "approved": true,
+   "image": "content/w08/img/w08-l03.png",
+   "note_vi": "Phố đi bộ Nguyễn Huệ phù hợp để đi dạo nhẹ nhàng, còn Bùi Viện rất ồn ào và đông đúc. Hỏi trước khách thích yên tĩnh hay sôi động sẽ giúp gợi ý đúng ý hơn.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Where is a good place to go tonight?",
+     "vi": "Tối nay đi chơi ở đâu vui anh?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Do you want a quiet bar or a busy one?",
+     "vi": "Anh/chị thích quán yên tĩnh hay chỗ đông vui?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Something lively, maybe for a walk and a drink.",
+     "vi": "Chỗ nào sôi động chút, đi dạo và uống gì đó."
+    },
+    {
+     "speaker": "driver",
+     "en": "Nguyen Hue Walking Street is nice at night.",
+     "vi": "Phố đi bộ Nguyễn Huệ buổi tối đẹp lắm ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "What about Bui Vien Street?",
+     "vi": "Còn phố Bùi Viện thì sao?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Bui Vien is very lively and loud.",
+     "vi": "Bùi Viện rất sôi động nhưng hơi ồn."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Is it easy to get back to my hotel late?",
+     "vi": "Về khách sạn khuya có dễ bắt xe không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes. Book a Grab and check the license plate.",
+     "vi": "Dễ ạ. Đặt Grab và nhớ xem biển số xe trước khi lên."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w08-l03-p01",
+     "en": "Nguyen Hue Walking Street is nice at night.",
+     "vi": "Phố đi bộ Nguyễn Huệ buổi tối rất đẹp.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l03.png",
+     "audio": {
+      "slow": "content/w08/w08-l03/a/w08-l03-p01_slow.mp3",
+      "normal": "content/w08/w08-l03/a/w08-l03-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-p02",
+     "en": "Bui Vien is very lively and loud.",
+     "vi": "Bùi Viện rất sôi động và ồn ào.",
+     "ipa": {
+      "lively": "/ˈlaɪv.li/"
+     },
+     "image": "content/w08/img/w08-l03.png",
+     "audio": {
+      "slow": "content/w08/w08-l03/a/w08-l03-p02_slow.mp3",
+      "normal": "content/w08/w08-l03/a/w08-l03-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-p03",
+     "en": "There are many rooftop bars in District 1.",
+     "vi": "Có nhiều quán bar sân thượng ở Quận 1.",
+     "ipa": {
+      "rooftop": "/ˈruːf.tɑːp/"
+     },
+     "image": "content/w08/img/w08-l03.png",
+     "audio": {
+      "slow": "content/w08/w08-l03/a/w08-l03-p03_slow.mp3",
+      "normal": "content/w08/w08-l03/a/w08-l03-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-p04",
+     "en": "Do you want a quiet bar or a busy one?",
+     "vi": "Bạn muốn quán bar yên tĩnh hay quán đông vui?",
+     "ipa": {
+      "quiet": "/ˈkwaɪ.ət/"
+     },
+     "image": "content/w08/img/w08-l03.png",
+     "audio": {
+      "slow": "content/w08/w08-l03/a/w08-l03-p04_slow.mp3",
+      "normal": "content/w08/w08-l03/a/w08-l03-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-p05",
+     "en": "It gets very crowded after eight o'clock.",
+     "vi": "Sau tám giờ tối ở đó rất đông.",
+     "ipa": {
+      "crowded": "/ˈkraʊ.dɪd/"
+     },
+     "image": "content/w08/img/w08-l03.png",
+     "audio": {
+      "slow": "content/w08/w08-l03/a/w08-l03-p05_slow.mp3",
+      "normal": "content/w08/w08-l03/a/w08-l03-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-p06",
+     "en": "Book a Grab when you go back.",
+     "vi": "Lúc về bạn cứ đặt Grab nhé.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l03.png",
+     "audio": {
+      "slow": "content/w08/w08-l03/a/w08-l03-p06_slow.mp3",
+      "normal": "content/w08/w08-l03/a/w08-l03-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-p07",
+     "en": "Check the license plate before you get in.",
+     "vi": "Kiểm tra biển số xe trước khi lên xe nhé.",
+     "ipa": {
+      "license": "/ˈlaɪ.səns/"
+     },
+     "image": "content/w08/img/w08-l03.png",
+     "audio": {
+      "slow": "content/w08/w08-l03/a/w08-l03-p07_slow.mp3",
+      "normal": "content/w08/w08-l03/a/w08-l03-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-p08",
+     "en": "Share your trip on the app with friends.",
+     "vi": "Chia sẻ chuyến đi trên app cho bạn bè nhé.",
+     "ipa": {
+      "share": "/ʃer/"
+     },
+     "image": "content/w08/img/w08-l03.png",
+     "audio": {
+      "slow": "content/w08/w08-l03/a/w08-l03-p08_slow.mp3",
+      "normal": "content/w08/w08-l03/a/w08-l03-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-p09",
+     "en": "Stay on bright, busy streets at night.",
+     "vi": "Buổi tối nên đi ở những đường sáng và đông người.",
+     "ipa": {
+      "bright": "/braɪt/"
+     },
+     "image": "content/w08/img/w08-l03.png",
+     "audio": {
+      "slow": "content/w08/w08-l03/a/w08-l03-p09_slow.mp3",
+      "normal": "content/w08/w08-l03/a/w08-l03-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w08-l03-r01",
+     "prompts": [
+      "Where is a good place to go tonight?",
+      "Where should we head out this evening?",
+      "What's good to do at night in Saigon?"
+     ],
+     "answer": "Nguyen Hue Walking Street is great for a walk.",
+     "answer_vi": "Phố đi bộ Nguyễn Huệ rất hợp để đi dạo.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l03/a/w08-l03-r01_q0.mp3",
+       "content/w08/w08-l03/a/w08-l03-r01_q1.mp3",
+       "content/w08/w08-l03/a/w08-l03-r01_q2.mp3"
+      ],
+      "answer": "content/w08/w08-l03/a/w08-l03-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-r02",
+     "prompts": [
+      "What's Bui Vien Street like?",
+      "How is Bui Vien at night?"
+     ],
+     "answer": "It's very lively, loud, and full of bars.",
+     "answer_vi": "Ở đó rất sôi động, ồn ào và nhiều quán bar.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l03/a/w08-l03-r02_q0.mp3",
+       "content/w08/w08-l03/a/w08-l03-r02_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l03/a/w08-l03-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-r03",
+     "prompts": [
+      "Is it easy to get a Grab late at night?",
+      "Can we still book a ride after midnight?",
+      "Are cabs easy to find late at night?"
+     ],
+     "answer": "Yes, Grab runs all night in District 1.",
+     "answer_vi": "Có ạ, Grab chạy suốt đêm ở Quận 1.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l03/a/w08-l03-r03_q0.mp3",
+       "content/w08/w08-l03/a/w08-l03-r03_q1.mp3",
+       "content/w08/w08-l03/a/w08-l03-r03_q2.mp3"
+      ],
+      "answer": "content/w08/w08-l03/a/w08-l03-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l03-r04",
+     "prompts": [
+      "How do I make sure I get into the right car?",
+      "What should I check before getting in the cab?"
+     ],
+     "answer": "Check the license plate on your app first.",
+     "answer_vi": "Xem biển số xe trên app trước khi lên.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l03/a/w08-l03-r04_q0.mp3",
+       "content/w08/w08-l03/a/w08-l03-r04_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l03/a/w08-l03-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Check the license plate before you get in.",
+    "examples": [
+     "Check the driver's name before you get in.",
+     "Check your phone before you get out.",
+     "Check the address before you book."
+    ],
+    "explain_vi": "\"Before you + động từ\" nghĩa là \"trước khi bạn làm gì đó\". Ghép với \"Check...\" để nhắc khách kiểm tra cho an toàn.",
+    "repeat": "Check the license plate before you get in."
+   },
+   "grammar": {
+    "pattern": "Check + danh từ + before you + động từ",
+    "explain_vi": "Dùng để nhắc ai đó kiểm tra một thứ gì trước khi làm việc khác. \"Before you\" nối hai hành động theo thứ tự thời gian.",
+    "examples": [
+     {
+      "en": "Check the license plate before you get in.",
+      "vi": "Kiểm tra biển số xe trước khi lên xe.",
+      "audio": "content/w08/w08-l03/a/g0.mp3"
+     },
+     {
+      "en": "Check your bags before you leave.",
+      "vi": "Kiểm tra túi xách trước khi rời đi.",
+      "audio": "content/w08/w08-l03/a/g1.mp3"
+     },
+     {
+      "en": "Check the price before you order.",
+      "vi": "Kiểm tra giá trước khi gọi món.",
+      "audio": "content/w08/w08-l03/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Check the driver's name before you get in.",
+     "vi": "Kiểm tra tên tài xế trước khi lên xe."
+    }
+   },
+   "chat": [
+    {
+     "id": "w08-l03-c01",
+     "from": "Where can we go for a quiet drink tonight?",
+     "vi": "Tối nay tụi mình đi đâu uống nước yên tĩnh được anh?",
+     "options": [
+      "Try a rooftop bar in District 1.",
+      "The airport is thirty minutes away.",
+      "Please put your bag in the trunk."
+     ],
+     "answer": 0,
+     "answer_vi": "Anh/chị thử quán bar sân thượng ở Quận 1 nhé."
+    },
+    {
+     "id": "w08-l03-c02",
+     "from": "Will it be hard to get a car back at 1 AM?",
+     "vi": "Một giờ sáng có khó bắt xe về không anh?",
+     "options": [
+      "I like iced coffee with milk.",
+      "It's raining near the bridge.",
+      "No, there are still many Grab cars at night."
+     ],
+     "answer": 2,
+     "answer_vi": "Không ạ, buổi tối vẫn có nhiều xe Grab."
+    },
+    {
+     "id": "w08-l03-c03",
+     "from": "Is Nguyen Hue Street good for walking at night?",
+     "vi": "Phố Nguyễn Huệ buổi tối đi dạo có thích không?",
+     "options": [
+      "Sorry, I don't have change.",
+      "Yes, it's bright, safe, and very popular.",
+      "We need to pay the toll fee."
+     ],
+     "answer": 1,
+     "answer_vi": "Thích lắm ạ, sáng đèn, an toàn và đông vui."
+    }
+   ],
+   "video": "content/w08/w08-l03/video.mp4",
+   "subs": {
+    "en": "content/w08/w08-l03/subs.en.vtt",
+    "vi": "content/w08/w08-l03/subs.vi.vtt"
+   },
+   "listen": "content/w08/w08-l03/listen.mp3",
+   "dialogue_audio": [
+    "content/w08/w08-l03/a/d0.mp3",
+    "content/w08/w08-l03/a/d1.mp3",
+    "content/w08/w08-l03/a/d2.mp3",
+    "content/w08/w08-l03/a/d3.mp3",
+    "content/w08/w08-l03/a/d4.mp3",
+    "content/w08/w08-l03/a/d5.mp3",
+    "content/w08/w08-l03/a/d6.mp3",
+    "content/w08/w08-l03/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w08-l04",
+   "week": 8,
+   "unit": 5,
+   "order": 4,
+   "title_vi": "Đi ngoại ô và đặt xe cả ngày",
+   "approved": true,
+   "image": "content/w08/img/w08-l04.png",
+   "note_vi": "Khách đi Củ Chi hay miền Tây thường hỏi có đặt xe một chiều được không. Nên giải thích rõ là ở xa khó bắt xe chiều về, đặt xe khứ hồi hoặc thuê theo ngày sẽ tiện hơn nhiều.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "We want to visit Cu Chi Tunnels tomorrow. Is it far?",
+     "vi": "Ngày mai tụi tôi muốn đi Địa đạo Củ Chi. Có xa không anh?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Cu Chi Tunnels is about two hours away.",
+     "vi": "Địa đạo Củ Chi cách đây khoảng hai tiếng ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Can we book a car for the whole day?",
+     "vi": "Tụi tôi đặt xe đi cả ngày được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes. The driver can wait for you there.",
+     "vi": "Được ạ. Tài xế có thể đợi anh/chị ở đó."
+    },
+    {
+     "speaker": "passenger",
+     "en": "What time should we leave?",
+     "vi": "Mấy giờ tụi tôi nên đi?"
+    },
+    {
+     "speaker": "driver",
+     "en": "It's better to leave early in the morning.",
+     "vi": "Nên đi sớm vào buổi sáng thì hơn ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Why so early?",
+     "vi": "Sao phải đi sớm vậy?"
+    },
+    {
+     "speaker": "driver",
+     "en": "The highway is clear before seven o'clock.",
+     "vi": "Trước bảy giờ đường ra ngoại ô thoáng lắm."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w08-l04-p01",
+     "en": "Cu Chi Tunnels is about two hours away.",
+     "vi": "Địa đạo Củ Chi cách khoảng hai tiếng đi xe.",
+     "ipa": {
+      "tunnels": "/ˈtʌn.əlz/"
+     },
+     "image": "content/w08/img/w08-l04.png",
+     "audio": {
+      "slow": "content/w08/w08-l04/a/w08-l04-p01_slow.mp3",
+      "normal": "content/w08/w08-l04/a/w08-l04-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-p02",
+     "en": "The Mekong Delta is a nice day trip.",
+     "vi": "Miền Tây rất hợp để đi chơi trong ngày.",
+     "ipa": {
+      "delta": "/ˈdel.tə/"
+     },
+     "image": "content/w08/img/w08-l04.png",
+     "audio": {
+      "slow": "content/w08/w08-l04/a/w08-l04-p02_slow.mp3",
+      "normal": "content/w08/w08-l04/a/w08-l04-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-p03",
+     "en": "You can book a car for the whole day.",
+     "vi": "Bạn có thể đặt xe đi cả ngày.",
+     "ipa": {
+      "whole": "/hoʊl/"
+     },
+     "image": "content/w08/img/w08-l04.png",
+     "audio": {
+      "slow": "content/w08/w08-l04/a/w08-l04-p03_slow.mp3",
+      "normal": "content/w08/w08-l04/a/w08-l04-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-p04",
+     "en": "The driver can wait for you there.",
+     "vi": "Tài xế có thể đợi bạn ở đó.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l04.png",
+     "audio": {
+      "slow": "content/w08/w08-l04/a/w08-l04-p04_slow.mp3",
+      "normal": "content/w08/w08-l04/a/w08-l04-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-p05",
+     "en": "It's better to leave early in the morning.",
+     "vi": "Nên khởi hành sớm vào buổi sáng.",
+     "ipa": {
+      "early": "/ˈɝː.li/"
+     },
+     "image": "content/w08/img/w08-l04.png",
+     "audio": {
+      "slow": "content/w08/w08-l04/a/w08-l04-p05_slow.mp3",
+      "normal": "content/w08/w08-l04/a/w08-l04-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-p06",
+     "en": "The highway is clear before seven o'clock.",
+     "vi": "Đường cao tốc thoáng trước bảy giờ sáng.",
+     "ipa": {
+      "highway": "/ˈhaɪ.weɪ/"
+     },
+     "image": "content/w08/img/w08-l04.png",
+     "audio": {
+      "slow": "content/w08/w08-l04/a/w08-l04-p06_slow.mp3",
+      "normal": "content/w08/w08-l04/a/w08-l04-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-p07",
+     "en": "Return rides from far places are hard to find.",
+     "vi": "Xe chiều về từ chỗ xa hơi khó bắt.",
+     "ipa": {
+      "return": "/rɪˈtɝːn/"
+     },
+     "image": "content/w08/img/w08-l04.png",
+     "audio": {
+      "slow": "content/w08/w08-l04/a/w08-l04-p07_slow.mp3",
+      "normal": "content/w08/w08-l04/a/w08-l04-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-p08",
+     "en": "Do you want a round trip or one way?",
+     "vi": "Bạn muốn đi khứ hồi hay một chiều?",
+     "ipa": {},
+     "image": "content/w08/img/w08-l04.png",
+     "audio": {
+      "slow": "content/w08/w08-l04/a/w08-l04-p08_slow.mp3",
+      "normal": "content/w08/w08-l04/a/w08-l04-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-p09",
+     "en": "We can stop for lunch on the way.",
+     "vi": "Mình có thể dừng ăn trưa trên đường đi.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l04.png",
+     "audio": {
+      "slow": "content/w08/w08-l04/a/w08-l04-p09_slow.mp3",
+      "normal": "content/w08/w08-l04/a/w08-l04-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w08-l04-r01",
+     "prompts": [
+      "How far is Cu Chi Tunnels from here?",
+      "How long does it take to get to Cu Chi?"
+     ],
+     "answer": "About one and a half to two hours.",
+     "answer_vi": "Khoảng một tiếng rưỡi đến hai tiếng ạ.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l04/a/w08-l04-r01_q0.mp3",
+       "content/w08/w08-l04/a/w08-l04-r01_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l04/a/w08-l04-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-r02",
+     "prompts": [
+      "Can I book a car for the full day?",
+      "Is it possible to hire a driver for the whole day?",
+      "Can we book a cab for the entire day?"
+     ],
+     "answer": "Yes, a full-day car is very convenient for long trips.",
+     "answer_vi": "Được ạ, đặt xe cả ngày rất tiện khi đi xa.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l04/a/w08-l04-r02_q0.mp3",
+       "content/w08/w08-l04/a/w08-l04-r02_q1.mp3",
+       "content/w08/w08-l04/a/w08-l04-r02_q2.mp3"
+      ],
+      "answer": "content/w08/w08-l04/a/w08-l04-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-r03",
+     "prompts": [
+      "What time should we leave for the Mekong Delta?",
+      "When is the best time to head out of the city?"
+     ],
+     "answer": "Around seven in the morning to avoid traffic.",
+     "answer_vi": "Khoảng bảy giờ sáng để tránh kẹt xe.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l04/a/w08-l04-r03_q0.mp3",
+       "content/w08/w08-l04/a/w08-l04-r03_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l04/a/w08-l04-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l04-r04",
+     "prompts": [
+      "Will it be easy to get a Grab back from Cu Chi?",
+      "Can we just call another ride back from there?"
+     ],
+     "answer": "Not always. Better to book a round trip.",
+     "answer_vi": "Không phải lúc nào cũng có. Nên đặt chuyến khứ hồi hơn.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l04/a/w08-l04-r04_q0.mp3",
+       "content/w08/w08-l04/a/w08-l04-r04_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l04/a/w08-l04-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "It's better to leave early in the morning.",
+    "examples": [
+     "It's better to book a round trip.",
+     "It's better to go on a weekday.",
+     "It's better to bring water and a hat."
+    ],
+    "explain_vi": "\"It's better to + động từ\" nghĩa là \"tốt hơn là nên...\". Dùng để khuyên khách rất tự nhiên mà không nghe như ra lệnh.",
+    "repeat": "It's better to leave early in the morning."
+   },
+   "grammar": {
+    "pattern": "It's better to + động từ nguyên mẫu + ...",
+    "explain_vi": "Mẫu câu gợi ý cách làm hay hơn. \"It's\" là viết tắt của \"It is\", theo sau \"better to\" luôn là động từ nguyên mẫu.",
+    "examples": [
+     {
+      "en": "It's better to leave early in the morning.",
+      "vi": "Tốt hơn là nên đi sớm vào buổi sáng.",
+      "audio": "content/w08/w08-l04/a/g0.mp3"
+     },
+     {
+      "en": "It's better to book a round trip.",
+      "vi": "Tốt hơn là nên đặt chuyến khứ hồi.",
+      "audio": "content/w08/w08-l04/a/g1.mp3"
+     },
+     {
+      "en": "It's better to avoid rush hour.",
+      "vi": "Tốt hơn là nên tránh giờ cao điểm.",
+      "audio": "content/w08/w08-l04/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "It's better to book a car for the day.",
+     "vi": "Tốt hơn là nên đặt xe cả ngày."
+    }
+   },
+   "chat": [
+    {
+     "id": "w08-l04-c01",
+     "from": "How long is the drive to the Mekong Delta?",
+     "vi": "Chạy xe đi miền Tây mất khoảng bao lâu anh?",
+     "options": [
+      "Yes, please sit in the front.",
+      "About two hours each way.",
+      "The air conditioner is cold."
+     ],
+     "answer": 1,
+     "answer_vi": "Khoảng hai tiếng mỗi chiều ạ."
+    },
+    {
+     "id": "w08-l04-c02",
+     "from": "Should we book a one-way ride to Cu Chi?",
+     "vi": "Tụi tôi đặt xe một chiều đi Củ Chi được không?",
+     "options": [
+      "I'm wearing a green shirt.",
+      "The coffee shop is closed.",
+      "Better to book a round trip. Return rides are hard to find."
+     ],
+     "answer": 2,
+     "answer_vi": "Nên đặt khứ hồi ạ. Chiều về hơi khó bắt xe."
+    },
+    {
+     "id": "w08-l04-c03",
+     "from": "What time should we start our day trip tomorrow?",
+     "vi": "Ngày mai mấy giờ mình nên bắt đầu chuyến đi?",
+     "options": [
+      "Around seven in the morning is best.",
+      "Please rate me five stars.",
+      "Turn right at the roundabout."
+     ],
+     "answer": 0,
+     "answer_vi": "Khoảng bảy giờ sáng là đẹp nhất ạ."
+    }
+   ],
+   "video": "content/w08/w08-l04/video.mp4",
+   "subs": {
+    "en": "content/w08/w08-l04/subs.en.vtt",
+    "vi": "content/w08/w08-l04/subs.vi.vtt"
+   },
+   "listen": "content/w08/w08-l04/listen.mp3",
+   "dialogue_audio": [
+    "content/w08/w08-l04/a/d0.mp3",
+    "content/w08/w08-l04/a/d1.mp3",
+    "content/w08/w08-l04/a/d2.mp3",
+    "content/w08/w08-l04/a/d3.mp3",
+    "content/w08/w08-l04/a/d4.mp3",
+    "content/w08/w08-l04/a/d5.mp3",
+    "content/w08/w08-l04/a/d6.mp3",
+    "content/w08/w08-l04/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w08-l05",
+   "week": 8,
+   "unit": 5,
+   "order": 5,
+   "title_vi": "Gợi ý cho gia đình và người lớn tuổi",
+   "approved": true,
+   "image": "content/w08/img/w08-l05.png",
+   "note_vi": "Khi chở gia đình có trẻ nhỏ hoặc người lớn tuổi, khách rất thích các chỗ mát mẻ, có thang máy, ít phải đi bộ dưới nắng trưa. Chủ động nói \"Take your time\" khi họ lên xuống xe sẽ rất ghi điểm.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "We're traveling with our kids and my parents. Any nice places to visit?",
+     "vi": "Nhà tôi đi cùng trẻ nhỏ và bố mẹ lớn tuổi. Có chỗ nào hay để đi không anh?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Saigon Zoo is great for young kids.",
+     "vi": "Thảo Cầm Viên rất hợp cho trẻ nhỏ ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Is there a lot of walking? My mom gets tired easily.",
+     "vi": "Có phải đi bộ nhiều không? Mẹ tôi dễ mệt lắm."
+    },
+    {
+     "speaker": "driver",
+     "en": "It has lots of shade and benches. Go in the morning.",
+     "vi": "Trong đó nhiều bóng mát và ghế đá. Đi buổi sáng sẽ mát ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "What about the afternoon when it's hot?",
+     "vi": "Còn buổi chiều lúc trời nóng thì sao?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Landmark 81 has cool air-conditioning and elevators.",
+     "vi": "Landmark 81 có máy lạnh mát và thang máy tiện lợi."
+    },
+    {
+     "speaker": "passenger",
+     "en": "That sounds perfect for everyone. Thank you!",
+     "vi": "Nghe quá hợp cho cả nhà luôn. Cảm ơn anh!"
+    },
+    {
+     "speaker": "driver",
+     "en": "I can drop you right at the main gate.",
+     "vi": "Tôi có thể thả cả nhà ngay cổng chính ạ."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w08-l05-p01",
+     "en": "Saigon Zoo is great for young kids.",
+     "vi": "Thảo Cầm Viên rất tuyệt cho trẻ nhỏ.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l05.png",
+     "audio": {
+      "slow": "content/w08/w08-l05/a/w08-l05-p01_slow.mp3",
+      "normal": "content/w08/w08-l05/a/w08-l05-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-p02",
+     "en": "Landmark 81 has cool air-conditioning and elevators.",
+     "vi": "Landmark 81 có máy lạnh mát và thang máy.",
+     "ipa": {
+      "elevators": "/ˈel.ə.veɪ.t̬ɚz/"
+     },
+     "image": "content/w08/img/w08-l05.png",
+     "audio": {
+      "slow": "content/w08/w08-l05/a/w08-l05-p02_slow.mp3",
+      "normal": "content/w08/w08-l05/a/w08-l05-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-p03",
+     "en": "Tao Dan Park is nice for a morning walk.",
+     "vi": "Công viên Tao Đàn rất hợp đi dạo buổi sáng.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l05.png",
+     "audio": {
+      "slow": "content/w08/w08-l05/a/w08-l05-p03_slow.mp3",
+      "normal": "content/w08/w08-l05/a/w08-l05-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-p04",
+     "en": "This place is easy for strollers and wheelchairs.",
+     "vi": "Chỗ này dễ đi cho xe đẩy em bé và xe lăn.",
+     "ipa": {
+      "strollers": "/ˈstroʊ.lɚz/",
+      "wheelchairs": "/ˈwiːl.tʃerz/"
+     },
+     "image": "content/w08/img/w08-l05.png",
+     "audio": {
+      "slow": "content/w08/w08-l05/a/w08-l05-p04_slow.mp3",
+      "normal": "content/w08/w08-l05/a/w08-l05-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-p05",
+     "en": "It has a lot of shade and benches.",
+     "vi": "Ở đó có nhiều bóng râm và ghế ngồi.",
+     "ipa": {
+      "shade": "/ʃeɪd/",
+      "benches": "/ˈben.tʃɪz/"
+     },
+     "image": "content/w08/img/w08-l05.png",
+     "audio": {
+      "slow": "content/w08/w08-l05/a/w08-l05-p05_slow.mp3",
+      "normal": "content/w08/w08-l05/a/w08-l05-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-p06",
+     "en": "Avoid walking at noon. It's too hot.",
+     "vi": "Tránh đi bộ buổi trưa nhé. Trời nóng lắm.",
+     "ipa": {
+      "avoid": "/əˈvɔɪd/"
+     },
+     "image": "content/w08/img/w08-l05.png",
+     "audio": {
+      "slow": "content/w08/w08-l05/a/w08-l05-p06_slow.mp3",
+      "normal": "content/w08/w08-l05/a/w08-l05-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-p07",
+     "en": "I can drop you right at the main gate.",
+     "vi": "Tôi có thể trả khách ngay cổng chính.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l05.png",
+     "audio": {
+      "slow": "content/w08/w08-l05/a/w08-l05-p07_slow.mp3",
+      "normal": "content/w08/w08-l05/a/w08-l05-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-p08",
+     "en": "Take your time getting out of the car.",
+     "vi": "Cứ từ từ xuống xe nhé, không cần vội đâu ạ.",
+     "ipa": {},
+     "image": "content/w08/img/w08-l05.png",
+     "audio": {
+      "slow": "content/w08/w08-l05/a/w08-l05-p08_slow.mp3",
+      "normal": "content/w08/w08-l05/a/w08-l05-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-p09",
+     "en": "There are family restaurants inside the mall.",
+     "vi": "Có nhiều nhà hàng gia đình bên trong trung tâm thương mại.",
+     "ipa": {
+      "restaurants": "/ˈres.tə.rɑːnts/"
+     },
+     "image": "content/w08/img/w08-l05.png",
+     "audio": {
+      "slow": "content/w08/w08-l05/a/w08-l05-p09_slow.mp3",
+      "normal": "content/w08/w08-l05/a/w08-l05-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w08-l05-r01",
+     "prompts": [
+      "Where can we take our kids today?",
+      "What's a good spot for little children?",
+      "Got any ideas for a family with young kids?"
+     ],
+     "answer": "Saigon Zoo or the mall at Landmark 81.",
+     "answer_vi": "Thảo Cầm Viên hoặc trung tâm thương mại Landmark 81 ạ.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l05/a/w08-l05-r01_q0.mp3",
+       "content/w08/w08-l05/a/w08-l05-r01_q1.mp3",
+       "content/w08/w08-l05/a/w08-l05-r01_q2.mp3"
+      ],
+      "answer": "content/w08/w08-l05/a/w08-l05-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-r02",
+     "prompts": [
+      "My parents can't walk far. Where should we go?",
+      "Where is easy for older people who get tired quickly?"
+     ],
+     "answer": "Landmark 81 or a river cruise. Very little walking.",
+     "answer_vi": "Landmark 81 hoặc đi tàu trên sông. Ít phải đi bộ lắm.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l05/a/w08-l05-r02_q0.mp3",
+       "content/w08/w08-l05/a/w08-l05-r02_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l05/a/w08-l05-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-r03",
+     "prompts": [
+      "Can you drop us right at the entrance?",
+      "Could you pull up close to the main door for my mom?"
+     ],
+     "answer": "Of course. I'll stop right at the main gate.",
+     "answer_vi": "Được chứ ạ. Tôi sẽ dừng ngay cổng chính.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l05/a/w08-l05-r03_q0.mp3",
+       "content/w08/w08-l05/a/w08-l05-r03_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l05/a/w08-l05-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w08-l05-r04",
+     "prompts": [
+      "Is it too hot to visit the park at noon?",
+      "Should we go to the zoo in the middle of the day?"
+     ],
+     "answer": "Noon is very hot. Morning is much cooler.",
+     "answer_vi": "Buổi trưa nắng nóng lắm. Buổi sáng mát hơn nhiều.",
+     "audio": {
+      "prompts": [
+       "content/w08/w08-l05/a/w08-l05-r04_q0.mp3",
+       "content/w08/w08-l05/a/w08-l05-r04_q1.mp3"
+      ],
+      "answer": "content/w08/w08-l05/a/w08-l05-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "I can drop you right at the main gate.",
+    "examples": [
+     "I can drop you right at the hotel lobby.",
+     "I can drop you right at the mall entrance.",
+     "I can drop you right at the restaurant door."
+    ],
+    "explain_vi": "\"Right at + địa điểm\" nghĩa là \"ngay sát chỗ đó\". Nói câu này khi chở người lớn tuổi hoặc gia đình có trẻ nhỏ để họ yên tâm không phải đi bộ xa.",
+    "repeat": "I can drop you right at the main gate."
+   },
+   "grammar": {
+    "pattern": "I can drop you right at + địa điểm",
+    "explain_vi": "\"Drop someone at...\" là thả khách xuống ở đâu. Thêm \"right\" trước \"at\" để nhấn mạnh là ngay sát cửa, không phải đi bộ xa.",
+    "examples": [
+     {
+      "en": "I can drop you right at the main gate.",
+      "vi": "Tôi có thể thả bạn ngay cổng chính.",
+      "audio": "content/w08/w08-l05/a/g0.mp3"
+     },
+     {
+      "en": "I can drop you right at the hotel lobby.",
+      "vi": "Tôi có thể thả bạn ngay sảnh khách sạn.",
+      "audio": "content/w08/w08-l05/a/g1.mp3"
+     },
+     {
+      "en": "I can drop you right at the mall entrance.",
+      "vi": "Tôi có thể thả bạn ngay lối vào trung tâm thương mại.",
+      "audio": "content/w08/w08-l05/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "I can drop you right at the front door.",
+     "vi": "Tôi có thể thả bạn ngay cửa trước."
+    }
+   },
+   "chat": [
+    {
+     "id": "w08-l05-c01",
+     "from": "We have a baby stroller. Is the mall easy to walk around?",
+     "vi": "Nhà tôi có xe đẩy em bé. Trung tâm thương mại có dễ đi không anh?",
+     "options": [
+      "Sorry, there is a traffic jam.",
+      "About fifty thousand dong.",
+      "Yes, it has plenty of space and elevators."
+     ],
+     "answer": 2,
+     "answer_vi": "Dễ lắm ạ, không gian rộng rãi và có thang máy."
+    },
+    {
+     "id": "w08-l05-c02",
+     "from": "Can you pick us up near the main entrance? My dad walks slowly.",
+     "vi": "Anh đón tụi tôi gần cổng chính được không? Bố tôi đi chậm.",
+     "options": [
+      "Sure. I'll wait right at the main entrance.",
+      "No, I don't eat spicy food.",
+      "The flight is delayed."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ. Tôi sẽ đợi ngay cổng chính."
+    },
+    {
+     "id": "w08-l05-c03",
+     "from": "What's a good place to visit with kids and grandparents?",
+     "vi": "Có chỗ nào hợp đi cùng trẻ nhỏ và ông bà không anh?",
+     "options": [
+      "Please open the window.",
+      "Saigon Zoo in the morning, or Landmark 81.",
+      "I have two sisters."
+     ],
+     "answer": 1,
+     "answer_vi": "Thảo Cầm Viên buổi sáng, hoặc Landmark 81 ạ."
+    }
+   ],
+   "video": "content/w08/w08-l05/video.mp4",
+   "subs": {
+    "en": "content/w08/w08-l05/subs.en.vtt",
+    "vi": "content/w08/w08-l05/subs.vi.vtt"
+   },
+   "listen": "content/w08/w08-l05/listen.mp3",
+   "dialogue_audio": [
+    "content/w08/w08-l05/a/d0.mp3",
+    "content/w08/w08-l05/a/d1.mp3",
+    "content/w08/w08-l05/a/d2.mp3",
+    "content/w08/w08-l05/a/d3.mp3",
+    "content/w08/w08-l05/a/d4.mp3",
+    "content/w08/w08-l05/a/d5.mp3",
+    "content/w08/w08-l05/a/d6.mp3",
+    "content/w08/w08-l05/a/d7.mp3"
+   ]
+  }
+ ],
+ "files": [
+  "content/w08/img/w08-l01.png",
+  "content/w08/img/w08-l02.png",
+  "content/w08/img/w08-l03.png",
+  "content/w08/img/w08-l04.png",
+  "content/w08/img/w08-l05.png",
+  "content/w08/w08-l01/a/d0.mp3",
+  "content/w08/w08-l01/a/d1.mp3",
+  "content/w08/w08-l01/a/d2.mp3",
+  "content/w08/w08-l01/a/d3.mp3",
+  "content/w08/w08-l01/a/d4.mp3",
+  "content/w08/w08-l01/a/d5.mp3",
+  "content/w08/w08-l01/a/d6.mp3",
+  "content/w08/w08-l01/a/d7.mp3",
+  "content/w08/w08-l01/a/g0.mp3",
+  "content/w08/w08-l01/a/g1.mp3",
+  "content/w08/w08-l01/a/g2.mp3",
+  "content/w08/w08-l01/a/w08-l01-p01_normal.mp3",
+  "content/w08/w08-l01/a/w08-l01-p01_slow.mp3",
+  "content/w08/w08-l01/a/w08-l01-p02_normal.mp3",
+  "content/w08/w08-l01/a/w08-l01-p02_slow.mp3",
+  "content/w08/w08-l01/a/w08-l01-p03_normal.mp3",
+  "content/w08/w08-l01/a/w08-l01-p03_slow.mp3",
+  "content/w08/w08-l01/a/w08-l01-p04_normal.mp3",
+  "content/w08/w08-l01/a/w08-l01-p04_slow.mp3",
+  "content/w08/w08-l01/a/w08-l01-p05_normal.mp3",
+  "content/w08/w08-l01/a/w08-l01-p05_slow.mp3",
+  "content/w08/w08-l01/a/w08-l01-p06_normal.mp3",
+  "content/w08/w08-l01/a/w08-l01-p06_slow.mp3",
+  "content/w08/w08-l01/a/w08-l01-p07_normal.mp3",
+  "content/w08/w08-l01/a/w08-l01-p07_slow.mp3",
+  "content/w08/w08-l01/a/w08-l01-p08_normal.mp3",
+  "content/w08/w08-l01/a/w08-l01-p08_slow.mp3",
+  "content/w08/w08-l01/a/w08-l01-p09_normal.mp3",
+  "content/w08/w08-l01/a/w08-l01-p09_slow.mp3",
+  "content/w08/w08-l01/a/w08-l01-r01_a.mp3",
+  "content/w08/w08-l01/a/w08-l01-r01_q0.mp3",
+  "content/w08/w08-l01/a/w08-l01-r01_q1.mp3",
+  "content/w08/w08-l01/a/w08-l01-r01_q2.mp3",
+  "content/w08/w08-l01/a/w08-l01-r02_a.mp3",
+  "content/w08/w08-l01/a/w08-l01-r02_q0.mp3",
+  "content/w08/w08-l01/a/w08-l01-r02_q1.mp3",
+  "content/w08/w08-l01/a/w08-l01-r03_a.mp3",
+  "content/w08/w08-l01/a/w08-l01-r03_q0.mp3",
+  "content/w08/w08-l01/a/w08-l01-r03_q1.mp3",
+  "content/w08/w08-l01/a/w08-l01-r03_q2.mp3",
+  "content/w08/w08-l01/a/w08-l01-r04_a.mp3",
+  "content/w08/w08-l01/a/w08-l01-r04_q0.mp3",
+  "content/w08/w08-l01/a/w08-l01-r04_q1.mp3",
+  "content/w08/w08-l01/listen.mp3",
+  "content/w08/w08-l01/subs.en.vtt",
+  "content/w08/w08-l01/subs.vi.vtt",
+  "content/w08/w08-l01/video.mp4",
+  "content/w08/w08-l02/a/d0.mp3",
+  "content/w08/w08-l02/a/d1.mp3",
+  "content/w08/w08-l02/a/d2.mp3",
+  "content/w08/w08-l02/a/d3.mp3",
+  "content/w08/w08-l02/a/d4.mp3",
+  "content/w08/w08-l02/a/d5.mp3",
+  "content/w08/w08-l02/a/d6.mp3",
+  "content/w08/w08-l02/a/d7.mp3",
+  "content/w08/w08-l02/a/g0.mp3",
+  "content/w08/w08-l02/a/g1.mp3",
+  "content/w08/w08-l02/a/g2.mp3",
+  "content/w08/w08-l02/a/w08-l02-p01_normal.mp3",
+  "content/w08/w08-l02/a/w08-l02-p01_slow.mp3",
+  "content/w08/w08-l02/a/w08-l02-p02_normal.mp3",
+  "content/w08/w08-l02/a/w08-l02-p02_slow.mp3",
+  "content/w08/w08-l02/a/w08-l02-p03_normal.mp3",
+  "content/w08/w08-l02/a/w08-l02-p03_slow.mp3",
+  "content/w08/w08-l02/a/w08-l02-p04_normal.mp3",
+  "content/w08/w08-l02/a/w08-l02-p04_slow.mp3",
+  "content/w08/w08-l02/a/w08-l02-p05_normal.mp3",
+  "content/w08/w08-l02/a/w08-l02-p05_slow.mp3",
+  "content/w08/w08-l02/a/w08-l02-p06_normal.mp3",
+  "content/w08/w08-l02/a/w08-l02-p06_slow.mp3",
+  "content/w08/w08-l02/a/w08-l02-p07_normal.mp3",
+  "content/w08/w08-l02/a/w08-l02-p07_slow.mp3",
+  "content/w08/w08-l02/a/w08-l02-p08_normal.mp3",
+  "content/w08/w08-l02/a/w08-l02-p08_slow.mp3",
+  "content/w08/w08-l02/a/w08-l02-p09_normal.mp3",
+  "content/w08/w08-l02/a/w08-l02-p09_slow.mp3",
+  "content/w08/w08-l02/a/w08-l02-r01_a.mp3",
+  "content/w08/w08-l02/a/w08-l02-r01_q0.mp3",
+  "content/w08/w08-l02/a/w08-l02-r01_q1.mp3",
+  "content/w08/w08-l02/a/w08-l02-r01_q2.mp3",
+  "content/w08/w08-l02/a/w08-l02-r02_a.mp3",
+  "content/w08/w08-l02/a/w08-l02-r02_q0.mp3",
+  "content/w08/w08-l02/a/w08-l02-r02_q1.mp3",
+  "content/w08/w08-l02/a/w08-l02-r03_a.mp3",
+  "content/w08/w08-l02/a/w08-l02-r03_q0.mp3",
+  "content/w08/w08-l02/a/w08-l02-r03_q1.mp3",
+  "content/w08/w08-l02/a/w08-l02-r04_a.mp3",
+  "content/w08/w08-l02/a/w08-l02-r04_q0.mp3",
+  "content/w08/w08-l02/a/w08-l02-r04_q1.mp3",
+  "content/w08/w08-l02/listen.mp3",
+  "content/w08/w08-l02/subs.en.vtt",
+  "content/w08/w08-l02/subs.vi.vtt",
+  "content/w08/w08-l02/video.mp4",
+  "content/w08/w08-l03/a/d0.mp3",
+  "content/w08/w08-l03/a/d1.mp3",
+  "content/w08/w08-l03/a/d2.mp3",
+  "content/w08/w08-l03/a/d3.mp3",
+  "content/w08/w08-l03/a/d4.mp3",
+  "content/w08/w08-l03/a/d5.mp3",
+  "content/w08/w08-l03/a/d6.mp3",
+  "content/w08/w08-l03/a/d7.mp3",
+  "content/w08/w08-l03/a/g0.mp3",
+  "content/w08/w08-l03/a/g1.mp3",
+  "content/w08/w08-l03/a/g2.mp3",
+  "content/w08/w08-l03/a/w08-l03-p01_normal.mp3",
+  "content/w08/w08-l03/a/w08-l03-p01_slow.mp3",
+  "content/w08/w08-l03/a/w08-l03-p02_normal.mp3",
+  "content/w08/w08-l03/a/w08-l03-p02_slow.mp3",
+  "content/w08/w08-l03/a/w08-l03-p03_normal.mp3",
+  "content/w08/w08-l03/a/w08-l03-p03_slow.mp3",
+  "content/w08/w08-l03/a/w08-l03-p04_normal.mp3",
+  "content/w08/w08-l03/a/w08-l03-p04_slow.mp3",
+  "content/w08/w08-l03/a/w08-l03-p05_normal.mp3",
+  "content/w08/w08-l03/a/w08-l03-p05_slow.mp3",
+  "content/w08/w08-l03/a/w08-l03-p06_normal.mp3",
+  "content/w08/w08-l03/a/w08-l03-p06_slow.mp3",
+  "content/w08/w08-l03/a/w08-l03-p07_normal.mp3",
+  "content/w08/w08-l03/a/w08-l03-p07_slow.mp3",
+  "content/w08/w08-l03/a/w08-l03-p08_normal.mp3",
+  "content/w08/w08-l03/a/w08-l03-p08_slow.mp3",
+  "content/w08/w08-l03/a/w08-l03-p09_normal.mp3",
+  "content/w08/w08-l03/a/w08-l03-p09_slow.mp3",
+  "content/w08/w08-l03/a/w08-l03-r01_a.mp3",
+  "content/w08/w08-l03/a/w08-l03-r01_q0.mp3",
+  "content/w08/w08-l03/a/w08-l03-r01_q1.mp3",
+  "content/w08/w08-l03/a/w08-l03-r01_q2.mp3",
+  "content/w08/w08-l03/a/w08-l03-r02_a.mp3",
+  "content/w08/w08-l03/a/w08-l03-r02_q0.mp3",
+  "content/w08/w08-l03/a/w08-l03-r02_q1.mp3",
+  "content/w08/w08-l03/a/w08-l03-r03_a.mp3",
+  "content/w08/w08-l03/a/w08-l03-r03_q0.mp3",
+  "content/w08/w08-l03/a/w08-l03-r03_q1.mp3",
+  "content/w08/w08-l03/a/w08-l03-r03_q2.mp3",
+  "content/w08/w08-l03/a/w08-l03-r04_a.mp3",
+  "content/w08/w08-l03/a/w08-l03-r04_q0.mp3",
+  "content/w08/w08-l03/a/w08-l03-r04_q1.mp3",
+  "content/w08/w08-l03/listen.mp3",
+  "content/w08/w08-l03/subs.en.vtt",
+  "content/w08/w08-l03/subs.vi.vtt",
+  "content/w08/w08-l03/video.mp4",
+  "content/w08/w08-l04/a/d0.mp3",
+  "content/w08/w08-l04/a/d1.mp3",
+  "content/w08/w08-l04/a/d2.mp3",
+  "content/w08/w08-l04/a/d3.mp3",
+  "content/w08/w08-l04/a/d4.mp3",
+  "content/w08/w08-l04/a/d5.mp3",
+  "content/w08/w08-l04/a/d6.mp3",
+  "content/w08/w08-l04/a/d7.mp3",
+  "content/w08/w08-l04/a/g0.mp3",
+  "content/w08/w08-l04/a/g1.mp3",
+  "content/w08/w08-l04/a/g2.mp3",
+  "content/w08/w08-l04/a/w08-l04-p01_normal.mp3",
+  "content/w08/w08-l04/a/w08-l04-p01_slow.mp3",
+  "content/w08/w08-l04/a/w08-l04-p02_normal.mp3",
+  "content/w08/w08-l04/a/w08-l04-p02_slow.mp3",
+  "content/w08/w08-l04/a/w08-l04-p03_normal.mp3",
+  "content/w08/w08-l04/a/w08-l04-p03_slow.mp3",
+  "content/w08/w08-l04/a/w08-l04-p04_normal.mp3",
+  "content/w08/w08-l04/a/w08-l04-p04_slow.mp3",
+  "content/w08/w08-l04/a/w08-l04-p05_normal.mp3",
+  "content/w08/w08-l04/a/w08-l04-p05_slow.mp3",
+  "content/w08/w08-l04/a/w08-l04-p06_normal.mp3",
+  "content/w08/w08-l04/a/w08-l04-p06_slow.mp3",
+  "content/w08/w08-l04/a/w08-l04-p07_normal.mp3",
+  "content/w08/w08-l04/a/w08-l04-p07_slow.mp3",
+  "content/w08/w08-l04/a/w08-l04-p08_normal.mp3",
+  "content/w08/w08-l04/a/w08-l04-p08_slow.mp3",
+  "content/w08/w08-l04/a/w08-l04-p09_normal.mp3",
+  "content/w08/w08-l04/a/w08-l04-p09_slow.mp3",
+  "content/w08/w08-l04/a/w08-l04-r01_a.mp3",
+  "content/w08/w08-l04/a/w08-l04-r01_q0.mp3",
+  "content/w08/w08-l04/a/w08-l04-r01_q1.mp3",
+  "content/w08/w08-l04/a/w08-l04-r02_a.mp3",
+  "content/w08/w08-l04/a/w08-l04-r02_q0.mp3",
+  "content/w08/w08-l04/a/w08-l04-r02_q1.mp3",
+  "content/w08/w08-l04/a/w08-l04-r02_q2.mp3",
+  "content/w08/w08-l04/a/w08-l04-r03_a.mp3",
+  "content/w08/w08-l04/a/w08-l04-r03_q0.mp3",
+  "content/w08/w08-l04/a/w08-l04-r03_q1.mp3",
+  "content/w08/w08-l04/a/w08-l04-r04_a.mp3",
+  "content/w08/w08-l04/a/w08-l04-r04_q0.mp3",
+  "content/w08/w08-l04/a/w08-l04-r04_q1.mp3",
+  "content/w08/w08-l04/listen.mp3",
+  "content/w08/w08-l04/subs.en.vtt",
+  "content/w08/w08-l04/subs.vi.vtt",
+  "content/w08/w08-l04/video.mp4",
+  "content/w08/w08-l05/a/d0.mp3",
+  "content/w08/w08-l05/a/d1.mp3",
+  "content/w08/w08-l05/a/d2.mp3",
+  "content/w08/w08-l05/a/d3.mp3",
+  "content/w08/w08-l05/a/d4.mp3",
+  "content/w08/w08-l05/a/d5.mp3",
+  "content/w08/w08-l05/a/d6.mp3",
+  "content/w08/w08-l05/a/d7.mp3",
+  "content/w08/w08-l05/a/g0.mp3",
+  "content/w08/w08-l05/a/g1.mp3",
+  "content/w08/w08-l05/a/g2.mp3",
+  "content/w08/w08-l05/a/w08-l05-p01_normal.mp3",
+  "content/w08/w08-l05/a/w08-l05-p01_slow.mp3",
+  "content/w08/w08-l05/a/w08-l05-p02_normal.mp3",
+  "content/w08/w08-l05/a/w08-l05-p02_slow.mp3",
+  "content/w08/w08-l05/a/w08-l05-p03_normal.mp3",
+  "content/w08/w08-l05/a/w08-l05-p03_slow.mp3",
+  "content/w08/w08-l05/a/w08-l05-p04_normal.mp3",
+  "content/w08/w08-l05/a/w08-l05-p04_slow.mp3",
+  "content/w08/w08-l05/a/w08-l05-p05_normal.mp3",
+  "content/w08/w08-l05/a/w08-l05-p05_slow.mp3",
+  "content/w08/w08-l05/a/w08-l05-p06_normal.mp3",
+  "content/w08/w08-l05/a/w08-l05-p06_slow.mp3",
+  "content/w08/w08-l05/a/w08-l05-p07_normal.mp3",
+  "content/w08/w08-l05/a/w08-l05-p07_slow.mp3",
+  "content/w08/w08-l05/a/w08-l05-p08_normal.mp3",
+  "content/w08/w08-l05/a/w08-l05-p08_slow.mp3",
+  "content/w08/w08-l05/a/w08-l05-p09_normal.mp3",
+  "content/w08/w08-l05/a/w08-l05-p09_slow.mp3",
+  "content/w08/w08-l05/a/w08-l05-r01_a.mp3",
+  "content/w08/w08-l05/a/w08-l05-r01_q0.mp3",
+  "content/w08/w08-l05/a/w08-l05-r01_q1.mp3",
+  "content/w08/w08-l05/a/w08-l05-r01_q2.mp3",
+  "content/w08/w08-l05/a/w08-l05-r02_a.mp3",
+  "content/w08/w08-l05/a/w08-l05-r02_q0.mp3",
+  "content/w08/w08-l05/a/w08-l05-r02_q1.mp3",
+  "content/w08/w08-l05/a/w08-l05-r03_a.mp3",
+  "content/w08/w08-l05/a/w08-l05-r03_q0.mp3",
+  "content/w08/w08-l05/a/w08-l05-r03_q1.mp3",
+  "content/w08/w08-l05/a/w08-l05-r04_a.mp3",
+  "content/w08/w08-l05/a/w08-l05-r04_q0.mp3",
+  "content/w08/w08-l05/a/w08-l05-r04_q1.mp3",
+  "content/w08/w08-l05/listen.mp3",
+  "content/w08/w08-l05/subs.en.vtt",
+  "content/w08/w08-l05/subs.vi.vtt",
+  "content/w08/w08-l05/video.mp4"
+ ]
+}

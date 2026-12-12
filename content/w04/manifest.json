@@ -1,0 +1,1825 @@
+{
+ "week": 4,
+ "lessons": [
+  {
+   "id": "w04-l01",
+   "week": 4,
+   "unit": 4,
+   "order": 1,
+   "title_vi": "Khách từ nước nào đến",
+   "approved": true,
+   "image": "content/w04/img/w04-l01.png",
+   "note_vi": "Hỏi \"Where are you from?\" là cách mở chuyện rất tự nhiên và lịch sự với khách nước ngoài. Tránh hỏi tuổi, lương hay chuyện riêng tư ngay lúc đầu. Nếu không nghe rõ tên nước, cứ cười và hỏi lại ngắn gọn.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Where are you from?",
+     "vi": "Bạn đến từ nước nào ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "I'm from Australia.",
+     "vi": "Tôi đến từ Úc."
+    },
+    {
+     "speaker": "driver",
+     "en": "Oh, Australia! Welcome to Vietnam.",
+     "vi": "Ồ, nước Úc ạ! Chào mừng bạn đến Việt Nam."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Thank you. Nice to meet you.",
+     "vi": "Cảm ơn anh. Rất vui được gặp anh."
+    },
+    {
+     "speaker": "driver",
+     "en": "Which city in Australia?",
+     "vi": "Bạn ở thành phố nào của Úc ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Sydney. Have you heard of it?",
+     "vi": "Sydney. Anh có nghe qua chưa?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, Sydney is very famous.",
+     "vi": "Có ạ, Sydney rất nổi tiếng."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yeah, it's a nice city.",
+     "vi": "Ừ, thành phố đó đẹp lắm."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w04-l01-p01",
+     "en": "Where are you from?",
+     "vi": "Bạn đến từ nước nào ạ?",
+     "ipa": {},
+     "image": "content/w04/img/w04-l01.png",
+     "audio": {
+      "slow": "content/w04/w04-l01/a/w04-l01-p01_slow.mp3",
+      "normal": "content/w04/w04-l01/a/w04-l01-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-p02",
+     "en": "Welcome to Vietnam.",
+     "vi": "Chào mừng bạn đến Việt Nam.",
+     "ipa": {
+      "welcome": "/ˈwel.kəm/"
+     },
+     "image": "content/w04/img/w04-l01.png",
+     "audio": {
+      "slow": "content/w04/w04-l01/a/w04-l01-p02_slow.mp3",
+      "normal": "content/w04/w04-l01/a/w04-l01-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-p03",
+     "en": "Which city are you from?",
+     "vi": "Bạn ở thành phố nào ạ?",
+     "ipa": {},
+     "image": "content/w04/img/w04-l01.png",
+     "audio": {
+      "slow": "content/w04/w04-l01/a/w04-l01-p03_slow.mp3",
+      "normal": "content/w04/w04-l01/a/w04-l01-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-p04",
+     "en": "Sorry, could you say that again?",
+     "vi": "Xin lỗi, bạn nói lại được không ạ?",
+     "ipa": {
+      "again": "/əˈɡen/"
+     },
+     "image": "content/w04/img/w04-l01.png",
+     "audio": {
+      "slow": "content/w04/w04-l01/a/w04-l01-p04_slow.mp3",
+      "normal": "content/w04/w04-l01/a/w04-l01-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-p05",
+     "en": "That's a very nice country.",
+     "vi": "Đất nước đó rất đẹp ạ.",
+     "ipa": {
+      "country": "/ˈkʌn.tri/"
+     },
+     "image": "content/w04/img/w04-l01.png",
+     "audio": {
+      "slow": "content/w04/w04-l01/a/w04-l01-p05_slow.mp3",
+      "normal": "content/w04/w04-l01/a/w04-l01-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-p06",
+     "en": "It's very far from Vietnam.",
+     "vi": "Từ đó đến Việt Nam xa lắm ạ.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l01.png",
+     "audio": {
+      "slow": "content/w04/w04-l01/a/w04-l01-p06_slow.mp3",
+      "normal": "content/w04/w04-l01/a/w04-l01-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-p07",
+     "en": "Was your flight long?",
+     "vi": "Chuyến bay của bạn có dài không ạ?",
+     "ipa": {
+      "flight": "/flaɪt/"
+     },
+     "image": "content/w04/img/w04-l01.png",
+     "audio": {
+      "slow": "content/w04/w04-l01/a/w04-l01-p07_slow.mp3",
+      "normal": "content/w04/w04-l01/a/w04-l01-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-p08",
+     "en": "I have many passengers from Korea.",
+     "vi": "Tôi chở nhiều khách từ Hàn Quốc lắm.",
+     "ipa": {
+      "Korea": "/kəˈriː.ə/"
+     },
+     "image": "content/w04/img/w04-l01.png",
+     "audio": {
+      "slow": "content/w04/w04-l01/a/w04-l01-p08_slow.mp3",
+      "normal": "content/w04/w04-l01/a/w04-l01-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-p09",
+     "en": "I'm from Ho Chi Minh City.",
+     "vi": "Tôi người Thành phố Hồ Chí Minh ạ.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l01.png",
+     "audio": {
+      "slow": "content/w04/w04-l01/a/w04-l01-p09_slow.mp3",
+      "normal": "content/w04/w04-l01/a/w04-l01-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w04-l01-r01",
+     "prompts": [
+      "I'm from Australia.",
+      "We're from Sydney, Australia."
+     ],
+     "answer": "Oh, Australia! Welcome to Vietnam.",
+     "answer_vi": "Ồ, nước Úc ạ! Chào mừng bạn đến Việt Nam.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l01/a/w04-l01-r01_q0.mp3",
+       "content/w04/w04-l01/a/w04-l01-r01_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l01/a/w04-l01-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-r02",
+     "prompts": [
+      "Where are you from?",
+      "What city are you from?"
+     ],
+     "answer": "I'm from Ho Chi Minh City.",
+     "answer_vi": "Tôi người Thành phố Hồ Chí Minh ạ.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l01/a/w04-l01-r02_q0.mp3",
+       "content/w04/w04-l01/a/w04-l01-r02_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l01/a/w04-l01-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-r03",
+     "prompts": [
+      "I'm from the US.",
+      "I come from California."
+     ],
+     "answer": "Nice! Was your flight long?",
+     "answer_vi": "Hay quá! Chuyến bay của bạn có dài không ạ?",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l01/a/w04-l01-r03_q0.mp3",
+       "content/w04/w04-l01/a/w04-l01-r03_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l01/a/w04-l01-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l01-r04",
+     "prompts": [
+      "I'm from Japan.",
+      "We're from Tokyo."
+     ],
+     "answer": "Oh, Japan! Welcome to Vietnam.",
+     "answer_vi": "Ồ, Nhật Bản ạ! Chào mừng bạn đến Việt Nam.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l01/a/w04-l01-r04_q0.mp3",
+       "content/w04/w04-l01/a/w04-l01-r04_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l01/a/w04-l01-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Where are you from?",
+    "examples": [
+     "I'm from Australia.",
+     "I'm from the US.",
+     "I'm from Ho Chi Minh City."
+    ],
+    "explain_vi": "Hỏi \"Where are you from?\" để bắt chuyện lịch sự. Khi nghe tên nước, khen nhẹ hoặc nói \"Welcome to Vietnam.\" là khách rất vui.",
+    "repeat": "Where are you from?"
+   },
+   "grammar": {
+    "pattern": "Where + be + chủ ngữ + from?",
+    "explain_vi": "Dùng để hỏi quê quán hoặc đất nước. Trả lời bằng \"I'm from + tên nước hoặc thành phố\".",
+    "examples": [
+     {
+      "en": "Where are you from?",
+      "vi": "Bạn đến từ đâu?",
+      "audio": "content/w04/w04-l01/a/g0.mp3"
+     },
+     {
+      "en": "I'm from Vietnam.",
+      "vi": "Tôi đến từ Việt Nam.",
+      "audio": "content/w04/w04-l01/a/g1.mp3"
+     },
+     {
+      "en": "My passenger is from France.",
+      "vi": "Khách của tôi đến từ Pháp.",
+      "audio": "content/w04/w04-l01/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Where are you from?",
+     "vi": "Bạn đến từ đâu?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w04-l01-c01",
+     "from": "Hi, I'm from Korea. I don't speak Vietnamese.",
+     "vi": "Chào anh, tôi người Hàn Quốc. Tôi không nói được tiếng Việt.",
+     "options": [
+      "Please open the window.",
+      "No problem. I speak a little English.",
+      "The airport is far."
+     ],
+     "answer": 1,
+     "answer_vi": "Không sao đâu ạ. Tôi nói được một ít tiếng Anh."
+    },
+    {
+     "id": "w04-l01-c02",
+     "from": "We are two people from Singapore, waiting at the lobby.",
+     "vi": "Chúng tôi có hai người từ Singapore, đang đợi ở sảnh.",
+     "options": [
+      "Okay, I'm coming to the lobby.",
+      "Yes, I like coffee.",
+      "Sorry, it is raining."
+     ],
+     "answer": 0,
+     "answer_vi": "Vâng, tôi đang chạy tới sảnh ạ."
+    },
+    {
+     "id": "w04-l01-c03",
+     "from": "Sorry, my English is not very good. I'm from France.",
+     "vi": "Xin lỗi, tiếng Anh của tôi không tốt lắm. Tôi người Pháp.",
+     "options": [
+      "Turn left at the corner.",
+      "About twenty minutes.",
+      "That's okay. We can use the app."
+     ],
+     "answer": 2,
+     "answer_vi": "Không sao đâu ạ. Mình có thể dùng app."
+    }
+   ],
+   "video": "content/w04/w04-l01/video.mp4",
+   "subs": {
+    "en": "content/w04/w04-l01/subs.en.vtt",
+    "vi": "content/w04/w04-l01/subs.vi.vtt"
+   },
+   "listen": "content/w04/w04-l01/listen.mp3",
+   "dialogue_audio": [
+    "content/w04/w04-l01/a/d0.mp3",
+    "content/w04/w04-l01/a/d1.mp3",
+    "content/w04/w04-l01/a/d2.mp3",
+    "content/w04/w04-l01/a/d3.mp3",
+    "content/w04/w04-l01/a/d4.mp3",
+    "content/w04/w04-l01/a/d5.mp3",
+    "content/w04/w04-l01/a/d6.mp3",
+    "content/w04/w04-l01/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w04-l02",
+   "week": 4,
+   "unit": 4,
+   "order": 2,
+   "title_vi": "Lần đầu đến Việt Nam chưa",
+   "approved": true,
+   "image": "content/w04/img/w04-l02.png",
+   "note_vi": "Câu \"Is this your first time in Vietnam?\" rất dễ mở rộng câu chuyện. Nếu khách nói đã đến rồi, bạn có thể nói \"Welcome back!\" hoặc \"You must like Vietnam!\" để tạo không khí thân thiện.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Is this your first time in Vietnam?",
+     "vi": "Đây có phải lần đầu bạn đến Việt Nam không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yes, it's my first time.",
+     "vi": "Đúng rồi, lần đầu tiên của tôi."
+    },
+    {
+     "speaker": "driver",
+     "en": "Welcome! How do you like it so far?",
+     "vi": "Chào mừng bạn! Tới giờ bạn thấy Việt Nam thế nào?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "I love it. People are very friendly.",
+     "vi": "Tôi thích lắm. Người dân rất thân thiện."
+    },
+    {
+     "speaker": "driver",
+     "en": "I'm glad to hear that.",
+     "vi": "Nghe vậy tôi vui lắm ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "The traffic is a bit crazy though.",
+     "vi": "Nhưng giao thông hơi hỗn loạn một chút."
+    },
+    {
+     "speaker": "driver",
+     "en": "Haha, yes. Many motorbikes in Saigon.",
+     "vi": "Haha, đúng ạ. Sài Gòn nhiều xe máy lắm."
+    },
+    {
+     "speaker": "passenger",
+     "en": "So many! It's very interesting.",
+     "vi": "Nhiều thật đấy! Rất thú vị."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w04-l02-p01",
+     "en": "Is this your first time in Vietnam?",
+     "vi": "Đây có phải lần đầu bạn đến Việt Nam không?",
+     "ipa": {
+      "first": "/fɝːst/"
+     },
+     "image": "content/w04/img/w04-l02.png",
+     "audio": {
+      "slow": "content/w04/w04-l02/a/w04-l02-p01_slow.mp3",
+      "normal": "content/w04/w04-l02/a/w04-l02-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-p02",
+     "en": "Is this your first time in Saigon?",
+     "vi": "Đây có phải lần đầu bạn đến Sài Gòn không?",
+     "ipa": {},
+     "image": "content/w04/img/w04-l02.png",
+     "audio": {
+      "slow": "content/w04/w04-l02/a/w04-l02-p02_slow.mp3",
+      "normal": "content/w04/w04-l02/a/w04-l02-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-p03",
+     "en": "Welcome back to Vietnam!",
+     "vi": "Chào mừng bạn quay lại Việt Nam!",
+     "ipa": {},
+     "image": "content/w04/img/w04-l02.png",
+     "audio": {
+      "slow": "content/w04/w04-l02/a/w04-l02-p03_slow.mp3",
+      "normal": "content/w04/w04-l02/a/w04-l02-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-p04",
+     "en": "How do you like Vietnam so far?",
+     "vi": "Bạn thấy Việt Nam tới giờ thế nào?",
+     "ipa": {},
+     "image": "content/w04/img/w04-l02.png",
+     "audio": {
+      "slow": "content/w04/w04-l02/a/w04-l02-p04_slow.mp3",
+      "normal": "content/w04/w04-l02/a/w04-l02-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-p05",
+     "en": "I'm glad you like it.",
+     "vi": "Tôi mừng vì bạn thích.",
+     "ipa": {
+      "glad": "/ɡlæd/"
+     },
+     "image": "content/w04/img/w04-l02.png",
+     "audio": {
+      "slow": "content/w04/w04-l02/a/w04-l02-p05_slow.mp3",
+      "normal": "content/w04/w04-l02/a/w04-l02-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-p06",
+     "en": "You must like Vietnam!",
+     "vi": "Chắc bạn thích Việt Nam lắm!",
+     "ipa": {},
+     "image": "content/w04/img/w04-l02.png",
+     "audio": {
+      "slow": "content/w04/w04-l02/a/w04-l02-p06_slow.mp3",
+      "normal": "content/w04/w04-l02/a/w04-l02-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-p07",
+     "en": "Have you been to Hanoi?",
+     "vi": "Bạn đã đi Hà Nội chưa?",
+     "ipa": {},
+     "image": "content/w04/img/w04-l02.png",
+     "audio": {
+      "slow": "content/w04/w04-l02/a/w04-l02-p07_slow.mp3",
+      "normal": "content/w04/w04-l02/a/w04-l02-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-p08",
+     "en": "Many motorbikes here, right?",
+     "vi": "Ở đây nhiều xe máy lắm, đúng không?",
+     "ipa": {
+      "motorbikes": "/ˈmoʊ.t̬ɚ.baɪks/"
+     },
+     "image": "content/w04/img/w04-l02.png",
+     "audio": {
+      "slow": "content/w04/w04-l02/a/w04-l02-p08_slow.mp3",
+      "normal": "content/w04/w04-l02/a/w04-l02-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-p09",
+     "en": "People here are very friendly.",
+     "vi": "Người dân ở đây thân thiện lắm.",
+     "ipa": {
+      "friendly": "/ˈfrend.li/"
+     },
+     "image": "content/w04/img/w04-l02.png",
+     "audio": {
+      "slow": "content/w04/w04-l02/a/w04-l02-p09_slow.mp3",
+      "normal": "content/w04/w04-l02/a/w04-l02-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w04-l02-r01",
+     "prompts": [
+      "Yes, it's my first time here.",
+      "Yeah, first time in Vietnam."
+     ],
+     "answer": "Welcome! I hope you enjoy your trip.",
+     "answer_vi": "Chào mừng bạn! Chúc bạn có chuyến đi vui vẻ.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l02/a/w04-l02-r01_q0.mp3",
+       "content/w04/w04-l02/a/w04-l02-r01_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l02/a/w04-l02-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-r02",
+     "prompts": [
+      "No, this is my second time.",
+      "I came here two years ago."
+     ],
+     "answer": "Oh, welcome back to Vietnam!",
+     "answer_vi": "Ồ, chào mừng bạn quay lại Việt Nam!",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l02/a/w04-l02-r02_q0.mp3",
+       "content/w04/w04-l02/a/w04-l02-r02_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l02/a/w04-l02-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-r03",
+     "prompts": [
+      "I really like Saigon so far.",
+      "This city is amazing."
+     ],
+     "answer": "I'm glad you like it.",
+     "answer_vi": "Tôi mừng vì bạn thích.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l02/a/w04-l02-r03_q0.mp3",
+       "content/w04/w04-l02/a/w04-l02-r03_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l02/a/w04-l02-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l02-r04",
+     "prompts": [
+      "Isn't it hard to drive with so many motorbikes?",
+      "How do you drive in this traffic?"
+     ],
+     "answer": "We are used to it. Just drive slowly.",
+     "answer_vi": "Chúng tôi quen rồi ạ. Cứ chạy chậm là được.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l02/a/w04-l02-r04_q0.mp3",
+       "content/w04/w04-l02/a/w04-l02-r04_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l02/a/w04-l02-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Is this your first time in Vietnam?",
+    "examples": [
+     "Is this your first time in Saigon?",
+     "Is this your first time in Asia?",
+     "Is this your first time in District 1?"
+    ],
+    "explain_vi": "Mẫu \"Is this your first time in + nơi?\" dùng để hỏi khách đã từng đến nơi đó chưa. Rất dễ bắt chuyện trên đường từ sân bay.",
+    "repeat": "Is this your first time in Vietnam?"
+   },
+   "grammar": {
+    "pattern": "Is this your first time in + nơi chốn?",
+    "explain_vi": "Dùng để hỏi xem có phải lần đầu khách đến một nơi không. Có thể thay tên nước, thành phố hoặc địa điểm.",
+    "examples": [
+     {
+      "en": "Is this your first time in Vietnam?",
+      "vi": "Đây có phải lần đầu bạn đến Việt Nam không?",
+      "audio": "content/w04/w04-l02/a/g0.mp3"
+     },
+     {
+      "en": "Is this your first time in Ho Chi Minh City?",
+      "vi": "Đây có phải lần đầu bạn đến TP. Hồ Chí Minh không?",
+      "audio": "content/w04/w04-l02/a/g1.mp3"
+     },
+     {
+      "en": "Is this your first time in Phu Quoc?",
+      "vi": "Đây có phải lần đầu bạn đến Phú Quốc không?",
+      "audio": "content/w04/w04-l02/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Is this your first time in Hanoi?",
+     "vi": "Đây có phải lần đầu bạn đến Hà Nội không?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w04-l02-c01",
+     "from": "It's my first time in Saigon. I'm waiting outside Gate 2.",
+     "vi": "Đây là lần đầu tôi đến Sài Gòn. Tôi đang đợi ngoài Cổng 2.",
+     "options": [
+      "The traffic is bad.",
+      "I'm from District 3.",
+      "Welcome! I'm near Gate 2 now."
+     ],
+     "answer": 2,
+     "answer_vi": "Chào mừng bạn! Tôi đang ở gần Cổng 2 rồi ạ."
+    },
+    {
+     "id": "w04-l02-c02",
+     "from": "First time here, sorry if I pinned the wrong spot.",
+     "vi": "Lần đầu tôi tới đây, xin lỗi nếu tôi ghim nhầm vị trí.",
+     "options": [
+      "I like pho.",
+      "No worries. Can you tell me the shop name?",
+      "Yes, it is very hot."
+     ],
+     "answer": 1,
+     "answer_vi": "Không sao đâu ạ. Bạn cho tôi biết tên quán được không?"
+    },
+    {
+     "id": "w04-l02-c03",
+     "from": "I'm back in Vietnam! Please wait two minutes at the hotel.",
+     "vi": "Tôi quay lại Việt Nam rồi! Anh đợi tôi hai phút ở khách sạn nhé.",
+     "options": [
+      "Welcome back! Take your time.",
+      "Turn right ahead.",
+      "Please put on your seatbelt."
+     ],
+     "answer": 0,
+     "answer_vi": "Chào mừng bạn quay lại! Bạn cứ từ từ ạ."
+    }
+   ],
+   "video": "content/w04/w04-l02/video.mp4",
+   "subs": {
+    "en": "content/w04/w04-l02/subs.en.vtt",
+    "vi": "content/w04/w04-l02/subs.vi.vtt"
+   },
+   "listen": "content/w04/w04-l02/listen.mp3",
+   "dialogue_audio": [
+    "content/w04/w04-l02/a/d0.mp3",
+    "content/w04/w04-l02/a/d1.mp3",
+    "content/w04/w04-l02/a/d2.mp3",
+    "content/w04/w04-l02/a/d3.mp3",
+    "content/w04/w04-l02/a/d4.mp3",
+    "content/w04/w04-l02/a/d5.mp3",
+    "content/w04/w04-l02/a/d6.mp3",
+    "content/w04/w04-l02/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w04-l03",
+   "week": 4,
+   "unit": 4,
+   "order": 3,
+   "title_vi": "Ở lại bao lâu",
+   "approved": true,
+   "image": "content/w04/img/w04-l03.png",
+   "note_vi": "Hỏi \"How long are you staying?\" là hỏi lịch trình chuyến đi, rất tự nhiên với khách du lịch. Nhớ nghe kỹ \"days\" (ngày) hay \"weeks\" (tuần) để trả lời đúng ý khách.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "How long are you staying in Vietnam?",
+     "vi": "Bạn ở lại Việt Nam bao lâu ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "About two weeks.",
+     "vi": "Khoảng hai tuần."
+    },
+    {
+     "speaker": "driver",
+     "en": "Nice! Where else will you go?",
+     "vi": "Hay quá! Bạn còn đi đâu nữa không?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Da Nang and Hanoi.",
+     "vi": "Đà Nẵng và Hà Nội."
+    },
+    {
+     "speaker": "driver",
+     "en": "Da Nang has very nice beaches.",
+     "vi": "Đà Nẵng có biển đẹp lắm ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yeah, I'm excited to see it.",
+     "vi": "Ừ, tôi rất hào hứng muốn đi xem."
+    },
+    {
+     "speaker": "driver",
+     "en": "When do you fly to Da Nang?",
+     "vi": "Khi nào bạn bay đi Đà Nẵng ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "In three days.",
+     "vi": "Ba ngày nữa."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w04-l03-p01",
+     "en": "How long are you staying?",
+     "vi": "Bạn ở lại bao lâu ạ?",
+     "ipa": {
+      "staying": "/ˈsteɪ.ɪŋ/"
+     },
+     "image": "content/w04/img/w04-l03.png",
+     "audio": {
+      "slow": "content/w04/w04-l03/a/w04-l03-p01_slow.mp3",
+      "normal": "content/w04/w04-l03/a/w04-l03-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-p02",
+     "en": "How long are you staying in Saigon?",
+     "vi": "Bạn ở lại Sài Gòn bao lâu ạ?",
+     "ipa": {},
+     "image": "content/w04/img/w04-l03.png",
+     "audio": {
+      "slow": "content/w04/w04-l03/a/w04-l03-p02_slow.mp3",
+      "normal": "content/w04/w04-l03/a/w04-l03-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-p03",
+     "en": "Just a few days?",
+     "vi": "Chỉ vài ngày thôi ạ?",
+     "ipa": {},
+     "image": "content/w04/img/w04-l03.png",
+     "audio": {
+      "slow": "content/w04/w04-l03/a/w04-l03-p03_slow.mp3",
+      "normal": "content/w04/w04-l03/a/w04-l03-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-p04",
+     "en": "Two weeks is a good amount of time.",
+     "vi": "Hai tuần là khoảng thời gian đẹp đó ạ.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l03.png",
+     "audio": {
+      "slow": "content/w04/w04-l03/a/w04-l03-p04_slow.mp3",
+      "normal": "content/w04/w04-l03/a/w04-l03-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-p05",
+     "en": "Where else will you visit?",
+     "vi": "Bạn còn đi thăm nơi nào khác không?",
+     "ipa": {
+      "visit": "/ˈvɪz.ɪt/"
+     },
+     "image": "content/w04/img/w04-l03.png",
+     "audio": {
+      "slow": "content/w04/w04-l03/a/w04-l03-p05_slow.mp3",
+      "normal": "content/w04/w04-l03/a/w04-l03-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-p06",
+     "en": "When do you go back home?",
+     "vi": "Khi nào bạn bay về nước ạ?",
+     "ipa": {},
+     "image": "content/w04/img/w04-l03.png",
+     "audio": {
+      "slow": "content/w04/w04-l03/a/w04-l03-p06_slow.mp3",
+      "normal": "content/w04/w04-l03/a/w04-l03-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-p07",
+     "en": "That's a very short trip.",
+     "vi": "Chuyến đi ngắn quá ạ.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l03.png",
+     "audio": {
+      "slow": "content/w04/w04-l03/a/w04-l03-p07_slow.mp3",
+      "normal": "content/w04/w04-l03/a/w04-l03-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-p08",
+     "en": "Da Nang has beautiful beaches.",
+     "vi": "Đà Nẵng có biển đẹp lắm ạ.",
+     "ipa": {
+      "beaches": "/ˈbiː.tʃɪz/"
+     },
+     "image": "content/w04/img/w04-l03.png",
+     "audio": {
+      "slow": "content/w04/w04-l03/a/w04-l03-p08_slow.mp3",
+      "normal": "content/w04/w04-l03/a/w04-l03-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-p09",
+     "en": "Have a great time in Vietnam.",
+     "vi": "Chúc bạn có thời gian vui vẻ ở Việt Nam.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l03.png",
+     "audio": {
+      "slow": "content/w04/w04-l03/a/w04-l03-p09_slow.mp3",
+      "normal": "content/w04/w04-l03/a/w04-l03-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w04-l03-r01",
+     "prompts": [
+      "We're staying for ten days.",
+      "I'll be here for two weeks."
+     ],
+     "answer": "Nice! Where else will you visit?",
+     "answer_vi": "Hay quá! Bạn còn đi thăm nơi nào khác không?",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l03/a/w04-l03-r01_q0.mp3",
+       "content/w04/w04-l03/a/w04-l03-r01_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l03/a/w04-l03-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-r02",
+     "prompts": [
+      "Only three days in Saigon.",
+      "Just two nights, then I fly out."
+     ],
+     "answer": "Oh, that's a short trip.",
+     "answer_vi": "Ồ, chuyến đi ngắn quá ạ.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l03/a/w04-l03-r02_q0.mp3",
+       "content/w04/w04-l03/a/w04-l03-r02_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l03/a/w04-l03-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-r03",
+     "prompts": [
+      "We're going to Phu Quoc next.",
+      "Next week we fly to Da Nang."
+     ],
+     "answer": "Great choice! The beaches are very nice.",
+     "answer_vi": "Chọn đúng chỗ rồi ạ! Biển ở đó đẹp lắm.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l03/a/w04-l03-r03_q0.mp3",
+       "content/w04/w04-l03/a/w04-l03-r03_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l03/a/w04-l03-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l03-r04",
+     "prompts": [
+      "How many days do I need for Saigon?",
+      "How long should I stay in Ho Chi Minh City?"
+     ],
+     "answer": "About three or four days is good.",
+     "answer_vi": "Khoảng ba hoặc bốn ngày là đẹp ạ.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l03/a/w04-l03-r04_q0.mp3",
+       "content/w04/w04-l03/a/w04-l03-r04_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l03/a/w04-l03-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "How long are you staying in Vietnam?",
+    "examples": [
+     "How long are you staying in Saigon?",
+     "How long are you staying at this hotel?",
+     "How long are you staying in District 1?"
+    ],
+    "explain_vi": "\"How long\" dùng để hỏi khoảng thời gian. Thêm \"are you staying\" để hỏi khách ở lại bao lâu.",
+    "repeat": "How long are you staying in Vietnam?"
+   },
+   "grammar": {
+    "pattern": "How long are you staying in + nơi chốn?",
+    "explain_vi": "Hỏi khách ở lại một nơi trong bao lâu. Thì hiện tại tiếp diễn \"are you staying\" dùng cho kế hoạch chuyến đi.",
+    "examples": [
+     {
+      "en": "How long are you staying in Vietnam?",
+      "vi": "Bạn ở lại Việt Nam bao lâu?",
+      "audio": "content/w04/w04-l03/a/g0.mp3"
+     },
+     {
+      "en": "How long are you staying in Hanoi?",
+      "vi": "Bạn ở lại Hà Nội bao lâu?",
+      "audio": "content/w04/w04-l03/a/g1.mp3"
+     },
+     {
+      "en": "How long are you staying here?",
+      "vi": "Bạn ở lại đây bao lâu?",
+      "audio": "content/w04/w04-l03/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "How long are you staying in Saigon?",
+     "vi": "Bạn ở lại Sài Gòn bao lâu?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w04-l03-c01",
+     "from": "I'm leaving Vietnam tonight. Please be quick, I have a flight.",
+     "vi": "Tối nay tôi rời Việt Nam rồi. Anh chạy nhanh chút nhé, tôi có chuyến bay.",
+     "options": [
+      "Okay, I'm on my way now.",
+      "Da Nang has nice beaches.",
+      "Welcome to Saigon."
+     ],
+     "answer": 0,
+     "answer_vi": "Vâng, tôi đang chạy tới ngay đây ạ."
+    },
+    {
+     "id": "w04-l03-c02",
+     "from": "We're staying at this hotel for five days. Can you pick us up at the main gate?",
+     "vi": "Chúng tôi ở khách sạn này năm ngày. Anh đón ở cổng chính được không?",
+     "options": [
+      "It's two weeks.",
+      "Yes, I like the beach.",
+      "Sure, I'll wait at the main gate."
+     ],
+     "answer": 2,
+     "answer_vi": "Được ạ, tôi sẽ đợi ở cổng chính."
+    },
+    {
+     "id": "w04-l03-c03",
+     "from": "Just arrived for a short trip. I'm wearing a blue shirt.",
+     "vi": "Tôi mới tới cho chuyến đi ngắn ngày. Tôi mặc áo màu xanh dương.",
+     "options": [
+      "When do you fly home?",
+      "Got it. I see you now.",
+      "The air conditioning is cold."
+     ],
+     "answer": 1,
+     "answer_vi": "Tôi rõ rồi ạ. Tôi thấy bạn rồi."
+    }
+   ],
+   "video": "content/w04/w04-l03/video.mp4",
+   "subs": {
+    "en": "content/w04/w04-l03/subs.en.vtt",
+    "vi": "content/w04/w04-l03/subs.vi.vtt"
+   },
+   "listen": "content/w04/w04-l03/listen.mp3",
+   "dialogue_audio": [
+    "content/w04/w04-l03/a/d0.mp3",
+    "content/w04/w04-l03/a/d1.mp3",
+    "content/w04/w04-l03/a/d2.mp3",
+    "content/w04/w04-l03/a/d3.mp3",
+    "content/w04/w04-l03/a/d4.mp3",
+    "content/w04/w04-l03/a/d5.mp3",
+    "content/w04/w04-l03/a/d6.mp3",
+    "content/w04/w04-l03/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w04-l04",
+   "week": 4,
+   "unit": 4,
+   "order": 4,
+   "title_vi": "Thời tiết nóng, mưa, mùa",
+   "approved": true,
+   "image": "content/w04/img/w04-l04.png",
+   "note_vi": "Thời tiết là chủ đề an toàn nhất để trò chuyện với mọi khách nước ngoài. Miền Nam có mùa mưa (rainy season) và mùa khô (dry season) — giải thích ngắn gọn như vậy khách rất thích nghe.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Wow, it's really hot today!",
+     "vi": "Chà, hôm nay trời nóng thật đấy!"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, very hot and humid.",
+     "vi": "Vâng, rất nóng và ẩm ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Is it always this hot in Saigon?",
+     "vi": "Sài Gòn lúc nào cũng nóng thế này à?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Most of the year. Only two seasons here.",
+     "vi": "Gần như quanh năm ạ. Ở đây chỉ có hai mùa."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Oh, what are they?",
+     "vi": "Ồ, hai mùa gì vậy?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Dry season and rainy season.",
+     "vi": "Mùa khô và mùa mưa ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Does it rain a lot now?",
+     "vi": "Bây giờ có mưa nhiều không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, usually in the afternoon. Then it stops quickly.",
+     "vi": "Có ạ, thường mưa buổi chiều. Rồi tạnh nhanh lắm."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w04-l04-p01",
+     "en": "It's very hot today.",
+     "vi": "Hôm nay trời nóng quá ạ.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l04.png",
+     "audio": {
+      "slow": "content/w04/w04-l04/a/w04-l04-p01_slow.mp3",
+      "normal": "content/w04/w04-l04/a/w04-l04-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-p02",
+     "en": "It's hot and humid.",
+     "vi": "Trời vừa nóng vừa ẩm ạ.",
+     "ipa": {
+      "humid": "/ˈhjuː.mɪd/"
+     },
+     "image": "content/w04/img/w04-l04.png",
+     "audio": {
+      "slow": "content/w04/w04-l04/a/w04-l04-p02_slow.mp3",
+      "normal": "content/w04/w04-l04/a/w04-l04-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-p03",
+     "en": "It's nice and cool tonight.",
+     "vi": "Tối nay trời mát mẻ dễ chịu quá.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l04.png",
+     "audio": {
+      "slow": "content/w04/w04-l04/a/w04-l04-p03_slow.mp3",
+      "normal": "content/w04/w04-l04/a/w04-l04-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-p04",
+     "en": "Saigon has two seasons.",
+     "vi": "Sài Gòn có hai mùa ạ.",
+     "ipa": {
+      "seasons": "/ˈsiː.zənz/"
+     },
+     "image": "content/w04/img/w04-l04.png",
+     "audio": {
+      "slow": "content/w04/w04-l04/a/w04-l04-p04_slow.mp3",
+      "normal": "content/w04/w04-l04/a/w04-l04-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-p05",
+     "en": "Dry season and rainy season.",
+     "vi": "Mùa khô và mùa mưa ạ.",
+     "ipa": {
+      "season": "/ˈsiː.zən/"
+     },
+     "image": "content/w04/img/w04-l04.png",
+     "audio": {
+      "slow": "content/w04/w04-l04/a/w04-l04-p05_slow.mp3",
+      "normal": "content/w04/w04-l04/a/w04-l04-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-p06",
+     "en": "It's the rainy season now.",
+     "vi": "Bây giờ đang là mùa mưa ạ.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l04.png",
+     "audio": {
+      "slow": "content/w04/w04-l04/a/w04-l04-p06_slow.mp3",
+      "normal": "content/w04/w04-l04/a/w04-l04-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-p07",
+     "en": "It usually rains in the afternoon.",
+     "vi": "Trời thường mưa vào buổi chiều.",
+     "ipa": {
+      "usually": "/ˈjuː.ʒu.ə.li/"
+     },
+     "image": "content/w04/img/w04-l04.png",
+     "audio": {
+      "slow": "content/w04/w04-l04/a/w04-l04-p07_slow.mp3",
+      "normal": "content/w04/w04-l04/a/w04-l04-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-p08",
+     "en": "The rain stops very quickly.",
+     "vi": "Mưa tạnh nhanh lắm ạ.",
+     "ipa": {
+      "quickly": "/ˈkwɪk.li/"
+     },
+     "image": "content/w04/img/w04-l04.png",
+     "audio": {
+      "slow": "content/w04/w04-l04/a/w04-l04-p08_slow.mp3",
+      "normal": "content/w04/w04-l04/a/w04-l04-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-p09",
+     "en": "Let me turn up the AC.",
+     "vi": "Để tôi bật máy lạnh mạnh hơn nhé.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l04.png",
+     "audio": {
+      "slow": "content/w04/w04-l04/a/w04-l04-p09_slow.mp3",
+      "normal": "content/w04/w04-l04/a/w04-l04-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w04-l04-r01",
+     "prompts": [
+      "It's so hot outside!",
+      "The weather is really hot today."
+     ],
+     "answer": "Yes, very hot. I'll turn up the AC.",
+     "answer_vi": "Vâng, nóng lắm ạ. Tôi bật máy lạnh mạnh hơn nhé.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l04/a/w04-l04-r01_q0.mp3",
+       "content/w04/w04-l04/a/w04-l04-r01_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l04/a/w04-l04-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-r02",
+     "prompts": [
+      "Is it rainy season right now?",
+      "Does it rain every day?"
+     ],
+     "answer": "Yes, usually in the afternoon.",
+     "answer_vi": "Vâng, thường mưa vào buổi chiều ạ.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l04/a/w04-l04-r02_q0.mp3",
+       "content/w04/w04-l04/a/w04-l04-r02_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l04/a/w04-l04-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-r03",
+     "prompts": [
+      "What's the weather like in Hanoi?",
+      "How is the weather in the north?"
+     ],
+     "answer": "It's cooler in winter. Saigon is always warm.",
+     "answer_vi": "Mùa đông ngoài đó mát hơn. Sài Gòn thì ấm quanh năm.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l04/a/w04-l04-r03_q0.mp3",
+       "content/w04/w04-l04/a/w04-l04-r03_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l04/a/w04-l04-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l04-r04",
+     "prompts": [
+      "When does the rainy season end?",
+      "What months are dry here?"
+     ],
+     "answer": "It's dry from November to April.",
+     "answer_vi": "Từ tháng mười một đến tháng tư là mùa khô ạ.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l04/a/w04-l04-r04_q0.mp3",
+       "content/w04/w04-l04/a/w04-l04-r04_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l04/a/w04-l04-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "It's very hot today.",
+    "examples": [
+     "It's very humid today.",
+     "It's very rainy today.",
+     "It's nice and cool today."
+    ],
+    "explain_vi": "Nói về thời tiết luôn bắt đầu bằng \"It's + tính từ\". Rất dễ dùng để mở chuyện khi khách vừa lên xe.",
+    "repeat": "It's very hot today."
+   },
+   "grammar": {
+    "pattern": "It's + tính từ thời tiết + today / now",
+    "explain_vi": "Tiếng Anh dùng \"It's\" (It is) để nói về thời tiết, không cần chủ ngữ chỉ người hay \"trời\".",
+    "examples": [
+     {
+      "en": "It's very hot today.",
+      "vi": "Hôm nay trời rất nóng.",
+      "audio": "content/w04/w04-l04/a/g0.mp3"
+     },
+     {
+      "en": "It's really windy now.",
+      "vi": "Bây giờ trời gió mạnh lắm.",
+      "audio": "content/w04/w04-l04/a/g1.mp3"
+     },
+     {
+      "en": "It's cool in the evening.",
+      "vi": "Buổi tối trời mát.",
+      "audio": "content/w04/w04-l04/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "It's very hot and humid today.",
+     "vi": "Hôm nay trời rất nóng và ẩm."
+    }
+   },
+   "chat": [
+    {
+     "id": "w04-l04-c01",
+     "from": "It's raining hard. Can you pull up under the roof?",
+     "vi": "Trời đang mưa to. Anh tấp vào dưới mái hiên được không?",
+     "options": [
+      "Dry season is in December.",
+      "Yes, I'll stop right under the roof.",
+      "I'm from Ho Chi Minh City."
+     ],
+     "answer": 1,
+     "answer_vi": "Vâng, tôi sẽ dừng ngay dưới mái hiên ạ."
+    },
+    {
+     "id": "w04-l04-c02",
+     "from": "It's so hot outside. Could you keep the AC on?",
+     "vi": "Ngoài trời nóng quá. Anh để sẵn máy lạnh nhé.",
+     "options": [
+      "It's my first time.",
+      "About three days.",
+      "Sure, the AC is already on."
+     ],
+     "answer": 2,
+     "answer_vi": "Được ạ, tôi bật sẵn máy lạnh rồi."
+    },
+    {
+     "id": "w04-l04-c03",
+     "from": "Heavy rain here, I'll wait inside the cafe until you arrive.",
+     "vi": "Chỗ này mưa to quá, tôi đợi trong quán cà phê tới khi anh đến nhé.",
+     "options": [
+      "Okay, I'll message you when I'm outside.",
+      "You must like Vietnam.",
+      "Turn left at the bridge."
+     ],
+     "answer": 0,
+     "answer_vi": "Vâng, tới ngoài cửa tôi sẽ nhắn bạn ạ."
+    }
+   ],
+   "video": "content/w04/w04-l04/video.mp4",
+   "subs": {
+    "en": "content/w04/w04-l04/subs.en.vtt",
+    "vi": "content/w04/w04-l04/subs.vi.vtt"
+   },
+   "listen": "content/w04/w04-l04/listen.mp3",
+   "dialogue_audio": [
+    "content/w04/w04-l04/a/d0.mp3",
+    "content/w04/w04-l04/a/d1.mp3",
+    "content/w04/w04-l04/a/d2.mp3",
+    "content/w04/w04-l04/a/d3.mp3",
+    "content/w04/w04-l04/a/d4.mp3",
+    "content/w04/w04-l04/a/d5.mp3",
+    "content/w04/w04-l04/a/d6.mp3",
+    "content/w04/w04-l04/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w04-l05",
+   "week": 4,
+   "unit": 4,
+   "order": 5,
+   "title_vi": "Đi du lịch hay đi công tác",
+   "approved": true,
+   "image": "content/w04/img/w04-l05.png",
+   "note_vi": "Câu \"Are you here for vacation or business?\" giúp bạn hiểu nhanh mục đích của khách: khách công tác thường cần đúng giờ và yên tĩnh, còn khách du lịch hay thích nghe gợi ý ăn uống, đi chơi.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Are you here for vacation or business?",
+     "vi": "Bạn đến đây đi du lịch hay công tác ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "For business. I have meetings this week.",
+     "vi": "Đi công tác. Tuần này tôi có mấy cuộc họp."
+    },
+    {
+     "speaker": "driver",
+     "en": "Oh, I see. Are you busy today?",
+     "vi": "Ồ, ra vậy ạ. Hôm nay bạn có bận không?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yes, three meetings in District 1.",
+     "vi": "Có, ba cuộc họp ở Quận 1."
+    },
+    {
+     "speaker": "driver",
+     "en": "Do you have time to see the city?",
+     "vi": "Bạn có thời gian đi tham quan thành phố không?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Maybe on the weekend.",
+     "vi": "Chắc để cuối tuần."
+    },
+    {
+     "speaker": "driver",
+     "en": "Good! Saigon is fun on weekends.",
+     "vi": "Hay đó ạ! Cuối tuần Sài Gòn vui lắm."
+    },
+    {
+     "speaker": "passenger",
+     "en": "I hope so. Thanks!",
+     "vi": "Tôi cũng mong vậy. Cảm ơn anh!"
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w04-l05-p01",
+     "en": "Are you here for vacation or business?",
+     "vi": "Bạn đến đây đi du lịch hay công tác ạ?",
+     "ipa": {
+      "business": "/ˈbɪz.nəs/"
+     },
+     "image": "content/w04/img/w04-l05.png",
+     "audio": {
+      "slow": "content/w04/w04-l05/a/w04-l05-p01_slow.mp3",
+      "normal": "content/w04/w04-l05/a/w04-l05-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-p02",
+     "en": "Are you on vacation?",
+     "vi": "Bạn đang đi nghỉ mát ạ?",
+     "ipa": {
+      "vacation": "/veɪˈkeɪ.ʃən/"
+     },
+     "image": "content/w04/img/w04-l05.png",
+     "audio": {
+      "slow": "content/w04/w04-l05/a/w04-l05-p02_slow.mp3",
+      "normal": "content/w04/w04-l05/a/w04-l05-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-p03",
+     "en": "Are you traveling alone?",
+     "vi": "Bạn đi một mình ạ?",
+     "ipa": {
+      "alone": "/əˈloʊn/"
+     },
+     "image": "content/w04/img/w04-l05.png",
+     "audio": {
+      "slow": "content/w04/w04-l05/a/w04-l05-p03_slow.mp3",
+      "normal": "content/w04/w04-l05/a/w04-l05-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-p04",
+     "en": "Are you here with family?",
+     "vi": "Bạn đi cùng gia đình ạ?",
+     "ipa": {
+      "family": "/ˈfæm.əl.i/"
+     },
+     "image": "content/w04/img/w04-l05.png",
+     "audio": {
+      "slow": "content/w04/w04-l05/a/w04-l05-p04_slow.mp3",
+      "normal": "content/w04/w04-l05/a/w04-l05-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-p05",
+     "en": "Are you here with friends?",
+     "vi": "Bạn đi cùng bạn bè ạ?",
+     "ipa": {},
+     "image": "content/w04/img/w04-l05.png",
+     "audio": {
+      "slow": "content/w04/w04-l05/a/w04-l05-p05_slow.mp3",
+      "normal": "content/w04/w04-l05/a/w04-l05-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-p06",
+     "en": "Do you have a meeting today?",
+     "vi": "Hôm nay bạn có cuộc họp ạ?",
+     "ipa": {
+      "meeting": "/ˈmiː.t̬ɪŋ/"
+     },
+     "image": "content/w04/img/w04-l05.png",
+     "audio": {
+      "slow": "content/w04/w04-l05/a/w04-l05-p06_slow.mp3",
+      "normal": "content/w04/w04-l05/a/w04-l05-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-p07",
+     "en": "Good luck with your meeting.",
+     "vi": "Chúc bạn họp thuận lợi nhé.",
+     "ipa": {},
+     "image": "content/w04/img/w04-l05.png",
+     "audio": {
+      "slow": "content/w04/w04-l05/a/w04-l05-p07_slow.mp3",
+      "normal": "content/w04/w04-l05/a/w04-l05-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-p08",
+     "en": "Enjoy your vacation!",
+     "vi": "Chúc bạn đi chơi vui vẻ nhé!",
+     "ipa": {
+      "enjoy": "/ɪnˈdʒɔɪ/"
+     },
+     "image": "content/w04/img/w04-l05.png",
+     "audio": {
+      "slow": "content/w04/w04-l05/a/w04-l05-p08_slow.mp3",
+      "normal": "content/w04/w04-l05/a/w04-l05-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-p09",
+     "en": "Do you have time to explore?",
+     "vi": "Bạn có thời gian đi khám phá không?",
+     "ipa": {
+      "explore": "/ɪkˈsplɔːr/"
+     },
+     "image": "content/w04/img/w04-l05.png",
+     "audio": {
+      "slow": "content/w04/w04-l05/a/w04-l05-p09_slow.mp3",
+      "normal": "content/w04/w04-l05/a/w04-l05-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w04-l05-r01",
+     "prompts": [
+      "I'm here on vacation.",
+      "Just traveling for fun."
+     ],
+     "answer": "Nice! Enjoy your vacation in Vietnam.",
+     "answer_vi": "Tuyệt ạ! Chúc bạn đi chơi vui vẻ ở Việt Nam.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l05/a/w04-l05-r01_q0.mp3",
+       "content/w04/w04-l05/a/w04-l05-r01_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l05/a/w04-l05-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-r02",
+     "prompts": [
+      "I'm here for business.",
+      "It's a work trip."
+     ],
+     "answer": "I see. Good luck with your work.",
+     "answer_vi": "Ra vậy ạ. Chúc bạn làm việc thuận lợi nhé.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l05/a/w04-l05-r02_q0.mp3",
+       "content/w04/w04-l05/a/w04-l05-r02_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l05/a/w04-l05-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-r03",
+     "prompts": [
+      "I'm visiting my friends here.",
+      "I came to see my family."
+     ],
+     "answer": "That's wonderful! Have a great time.",
+     "answer_vi": "Tuyệt quá ạ! Chúc bạn đi chơi thật vui.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l05/a/w04-l05-r03_q0.mp3",
+       "content/w04/w04-l05/a/w04-l05-r03_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l05/a/w04-l05-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w04-l05-r04",
+     "prompts": [
+      "What should I do on my free day?",
+      "Where can I go after my meeting?"
+     ],
+     "answer": "You can visit Ben Thanh Market or Landmark 81.",
+     "answer_vi": "Bạn có thể ghé chợ Bến Thành hoặc Landmark 81 ạ.",
+     "audio": {
+      "prompts": [
+       "content/w04/w04-l05/a/w04-l05-r04_q0.mp3",
+       "content/w04/w04-l05/a/w04-l05-r04_q1.mp3"
+      ],
+      "answer": "content/w04/w04-l05/a/w04-l05-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Are you here for vacation or business?",
+    "examples": [
+     "I'm here on vacation.",
+     "I'm here for business.",
+     "I'm here for a meeting."
+    ],
+    "explain_vi": "Mẫu \"for A or B\" giúp đưa hai lựa chọn rõ ràng. Khách chỉ cần chọn một ý để trả lời, rất dễ nghe hiểu.",
+    "repeat": "Are you here for vacation or business?"
+   },
+   "grammar": {
+    "pattern": "Are you here for + A + or + B?",
+    "explain_vi": "Câu hỏi lựa chọn dùng \"or\" (hay là). Dùng \"for + danh từ\" để nói mục đích chuyến đi.",
+    "examples": [
+     {
+      "en": "Are you here for vacation or business?",
+      "vi": "Bạn đến đây du lịch hay công tác?",
+      "audio": "content/w04/w04-l05/a/g0.mp3"
+     },
+     {
+      "en": "Are you here for work or study?",
+      "vi": "Bạn đến đây làm việc hay học tập?",
+      "audio": "content/w04/w04-l05/a/g1.mp3"
+     },
+     {
+      "en": "Is this trip for fun or work?",
+      "vi": "Chuyến này đi chơi hay đi làm?",
+      "audio": "content/w04/w04-l05/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Are you here for vacation or business?",
+     "vi": "Bạn đến đây du lịch hay công tác?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w04-l05-c01",
+     "from": "I have an important meeting at 9 AM. Please hurry if you can.",
+     "vi": "Tôi có cuộc họp quan trọng lúc 9 giờ sáng. Anh chạy nhanh chút nếu được nhé.",
+     "options": [
+      "Enjoy your vacation!",
+      "It's rainy season now.",
+      "Understood. I'll get there as fast as I can."
+     ],
+     "answer": 2,
+     "answer_vi": "Tôi hiểu rồi ạ. Tôi sẽ chạy nhanh hết mức có thể."
+    },
+    {
+     "id": "w04-l05-c02",
+     "from": "We are a family of four on vacation with two big suitcases.",
+     "vi": "Chúng tôi là gia đình bốn người đi du lịch, có hai vali lớn.",
+     "options": [
+      "No problem, my trunk has plenty of space.",
+      "Good luck with your meeting.",
+      "Where are you from?"
+     ],
+     "answer": 0,
+     "answer_vi": "Không sao ạ, cốp xe tôi rộng thoải mái."
+    },
+    {
+     "id": "w04-l05-c03",
+     "from": "I'm traveling alone. Is the pickup spot right in front of the hotel?",
+     "vi": "Tôi đi một mình. Điểm đón là ngay trước cửa khách sạn phải không?",
+     "options": [
+      "It's very humid today.",
+      "Yes, right in front of the main door.",
+      "About two weeks."
+     ],
+     "answer": 1,
+     "answer_vi": "Đúng rồi ạ, ngay trước cửa chính."
+    }
+   ],
+   "video": "content/w04/w04-l05/video.mp4",
+   "subs": {
+    "en": "content/w04/w04-l05/subs.en.vtt",
+    "vi": "content/w04/w04-l05/subs.vi.vtt"
+   },
+   "listen": "content/w04/w04-l05/listen.mp3",
+   "dialogue_audio": [
+    "content/w04/w04-l05/a/d0.mp3",
+    "content/w04/w04-l05/a/d1.mp3",
+    "content/w04/w04-l05/a/d2.mp3",
+    "content/w04/w04-l05/a/d3.mp3",
+    "content/w04/w04-l05/a/d4.mp3",
+    "content/w04/w04-l05/a/d5.mp3",
+    "content/w04/w04-l05/a/d6.mp3",
+    "content/w04/w04-l05/a/d7.mp3"
+   ]
+  }
+ ],
+ "files": [
+  "content/w04/img/w04-l01.png",
+  "content/w04/img/w04-l02.png",
+  "content/w04/img/w04-l03.png",
+  "content/w04/img/w04-l04.png",
+  "content/w04/img/w04-l05.png",
+  "content/w04/w04-l01/a/d0.mp3",
+  "content/w04/w04-l01/a/d1.mp3",
+  "content/w04/w04-l01/a/d2.mp3",
+  "content/w04/w04-l01/a/d3.mp3",
+  "content/w04/w04-l01/a/d4.mp3",
+  "content/w04/w04-l01/a/d5.mp3",
+  "content/w04/w04-l01/a/d6.mp3",
+  "content/w04/w04-l01/a/d7.mp3",
+  "content/w04/w04-l01/a/g0.mp3",
+  "content/w04/w04-l01/a/g1.mp3",
+  "content/w04/w04-l01/a/g2.mp3",
+  "content/w04/w04-l01/a/w04-l01-p01_normal.mp3",
+  "content/w04/w04-l01/a/w04-l01-p01_slow.mp3",
+  "content/w04/w04-l01/a/w04-l01-p02_normal.mp3",
+  "content/w04/w04-l01/a/w04-l01-p02_slow.mp3",
+  "content/w04/w04-l01/a/w04-l01-p03_normal.mp3",
+  "content/w04/w04-l01/a/w04-l01-p03_slow.mp3",
+  "content/w04/w04-l01/a/w04-l01-p04_normal.mp3",
+  "content/w04/w04-l01/a/w04-l01-p04_slow.mp3",
+  "content/w04/w04-l01/a/w04-l01-p05_normal.mp3",
+  "content/w04/w04-l01/a/w04-l01-p05_slow.mp3",
+  "content/w04/w04-l01/a/w04-l01-p06_normal.mp3",
+  "content/w04/w04-l01/a/w04-l01-p06_slow.mp3",
+  "content/w04/w04-l01/a/w04-l01-p07_normal.mp3",
+  "content/w04/w04-l01/a/w04-l01-p07_slow.mp3",
+  "content/w04/w04-l01/a/w04-l01-p08_normal.mp3",
+  "content/w04/w04-l01/a/w04-l01-p08_slow.mp3",
+  "content/w04/w04-l01/a/w04-l01-p09_normal.mp3",
+  "content/w04/w04-l01/a/w04-l01-p09_slow.mp3",
+  "content/w04/w04-l01/a/w04-l01-r01_a.mp3",
+  "content/w04/w04-l01/a/w04-l01-r01_q0.mp3",
+  "content/w04/w04-l01/a/w04-l01-r01_q1.mp3",
+  "content/w04/w04-l01/a/w04-l01-r02_a.mp3",
+  "content/w04/w04-l01/a/w04-l01-r02_q0.mp3",
+  "content/w04/w04-l01/a/w04-l01-r02_q1.mp3",
+  "content/w04/w04-l01/a/w04-l01-r03_a.mp3",
+  "content/w04/w04-l01/a/w04-l01-r03_q0.mp3",
+  "content/w04/w04-l01/a/w04-l01-r03_q1.mp3",
+  "content/w04/w04-l01/a/w04-l01-r04_a.mp3",
+  "content/w04/w04-l01/a/w04-l01-r04_q0.mp3",
+  "content/w04/w04-l01/a/w04-l01-r04_q1.mp3",
+  "content/w04/w04-l01/listen.mp3",
+  "content/w04/w04-l01/subs.en.vtt",
+  "content/w04/w04-l01/subs.vi.vtt",
+  "content/w04/w04-l01/video.mp4",
+  "content/w04/w04-l02/a/d0.mp3",
+  "content/w04/w04-l02/a/d1.mp3",
+  "content/w04/w04-l02/a/d2.mp3",
+  "content/w04/w04-l02/a/d3.mp3",
+  "content/w04/w04-l02/a/d4.mp3",
+  "content/w04/w04-l02/a/d5.mp3",
+  "content/w04/w04-l02/a/d6.mp3",
+  "content/w04/w04-l02/a/d7.mp3",
+  "content/w04/w04-l02/a/g0.mp3",
+  "content/w04/w04-l02/a/g1.mp3",
+  "content/w04/w04-l02/a/g2.mp3",
+  "content/w04/w04-l02/a/w04-l02-p01_normal.mp3",
+  "content/w04/w04-l02/a/w04-l02-p01_slow.mp3",
+  "content/w04/w04-l02/a/w04-l02-p02_normal.mp3",
+  "content/w04/w04-l02/a/w04-l02-p02_slow.mp3",
+  "content/w04/w04-l02/a/w04-l02-p03_normal.mp3",
+  "content/w04/w04-l02/a/w04-l02-p03_slow.mp3",
+  "content/w04/w04-l02/a/w04-l02-p04_normal.mp3",
+  "content/w04/w04-l02/a/w04-l02-p04_slow.mp3",
+  "content/w04/w04-l02/a/w04-l02-p05_normal.mp3",
+  "content/w04/w04-l02/a/w04-l02-p05_slow.mp3",
+  "content/w04/w04-l02/a/w04-l02-p06_normal.mp3",
+  "content/w04/w04-l02/a/w04-l02-p06_slow.mp3",
+  "content/w04/w04-l02/a/w04-l02-p07_normal.mp3",
+  "content/w04/w04-l02/a/w04-l02-p07_slow.mp3",
+  "content/w04/w04-l02/a/w04-l02-p08_normal.mp3",
+  "content/w04/w04-l02/a/w04-l02-p08_slow.mp3",
+  "content/w04/w04-l02/a/w04-l02-p09_normal.mp3",
+  "content/w04/w04-l02/a/w04-l02-p09_slow.mp3",
+  "content/w04/w04-l02/a/w04-l02-r01_a.mp3",
+  "content/w04/w04-l02/a/w04-l02-r01_q0.mp3",
+  "content/w04/w04-l02/a/w04-l02-r01_q1.mp3",
+  "content/w04/w04-l02/a/w04-l02-r02_a.mp3",
+  "content/w04/w04-l02/a/w04-l02-r02_q0.mp3",
+  "content/w04/w04-l02/a/w04-l02-r02_q1.mp3",
+  "content/w04/w04-l02/a/w04-l02-r03_a.mp3",
+  "content/w04/w04-l02/a/w04-l02-r03_q0.mp3",
+  "content/w04/w04-l02/a/w04-l02-r03_q1.mp3",
+  "content/w04/w04-l02/a/w04-l02-r04_a.mp3",
+  "content/w04/w04-l02/a/w04-l02-r04_q0.mp3",
+  "content/w04/w04-l02/a/w04-l02-r04_q1.mp3",
+  "content/w04/w04-l02/listen.mp3",
+  "content/w04/w04-l02/subs.en.vtt",
+  "content/w04/w04-l02/subs.vi.vtt",
+  "content/w04/w04-l02/video.mp4",
+  "content/w04/w04-l03/a/d0.mp3",
+  "content/w04/w04-l03/a/d1.mp3",
+  "content/w04/w04-l03/a/d2.mp3",
+  "content/w04/w04-l03/a/d3.mp3",
+  "content/w04/w04-l03/a/d4.mp3",
+  "content/w04/w04-l03/a/d5.mp3",
+  "content/w04/w04-l03/a/d6.mp3",
+  "content/w04/w04-l03/a/d7.mp3",
+  "content/w04/w04-l03/a/g0.mp3",
+  "content/w04/w04-l03/a/g1.mp3",
+  "content/w04/w04-l03/a/g2.mp3",
+  "content/w04/w04-l03/a/w04-l03-p01_normal.mp3",
+  "content/w04/w04-l03/a/w04-l03-p01_slow.mp3",
+  "content/w04/w04-l03/a/w04-l03-p02_normal.mp3",
+  "content/w04/w04-l03/a/w04-l03-p02_slow.mp3",
+  "content/w04/w04-l03/a/w04-l03-p03_normal.mp3",
+  "content/w04/w04-l03/a/w04-l03-p03_slow.mp3",
+  "content/w04/w04-l03/a/w04-l03-p04_normal.mp3",
+  "content/w04/w04-l03/a/w04-l03-p04_slow.mp3",
+  "content/w04/w04-l03/a/w04-l03-p05_normal.mp3",
+  "content/w04/w04-l03/a/w04-l03-p05_slow.mp3",
+  "content/w04/w04-l03/a/w04-l03-p06_normal.mp3",
+  "content/w04/w04-l03/a/w04-l03-p06_slow.mp3",
+  "content/w04/w04-l03/a/w04-l03-p07_normal.mp3",
+  "content/w04/w04-l03/a/w04-l03-p07_slow.mp3",
+  "content/w04/w04-l03/a/w04-l03-p08_normal.mp3",
+  "content/w04/w04-l03/a/w04-l03-p08_slow.mp3",
+  "content/w04/w04-l03/a/w04-l03-p09_normal.mp3",
+  "content/w04/w04-l03/a/w04-l03-p09_slow.mp3",
+  "content/w04/w04-l03/a/w04-l03-r01_a.mp3",
+  "content/w04/w04-l03/a/w04-l03-r01_q0.mp3",
+  "content/w04/w04-l03/a/w04-l03-r01_q1.mp3",
+  "content/w04/w04-l03/a/w04-l03-r02_a.mp3",
+  "content/w04/w04-l03/a/w04-l03-r02_q0.mp3",
+  "content/w04/w04-l03/a/w04-l03-r02_q1.mp3",
+  "content/w04/w04-l03/a/w04-l03-r03_a.mp3",
+  "content/w04/w04-l03/a/w04-l03-r03_q0.mp3",
+  "content/w04/w04-l03/a/w04-l03-r03_q1.mp3",
+  "content/w04/w04-l03/a/w04-l03-r04_a.mp3",
+  "content/w04/w04-l03/a/w04-l03-r04_q0.mp3",
+  "content/w04/w04-l03/a/w04-l03-r04_q1.mp3",
+  "content/w04/w04-l03/listen.mp3",
+  "content/w04/w04-l03/subs.en.vtt",
+  "content/w04/w04-l03/subs.vi.vtt",
+  "content/w04/w04-l03/video.mp4",
+  "content/w04/w04-l04/a/d0.mp3",
+  "content/w04/w04-l04/a/d1.mp3",
+  "content/w04/w04-l04/a/d2.mp3",
+  "content/w04/w04-l04/a/d3.mp3",
+  "content/w04/w04-l04/a/d4.mp3",
+  "content/w04/w04-l04/a/d5.mp3",
+  "content/w04/w04-l04/a/d6.mp3",
+  "content/w04/w04-l04/a/d7.mp3",
+  "content/w04/w04-l04/a/g0.mp3",
+  "content/w04/w04-l04/a/g1.mp3",
+  "content/w04/w04-l04/a/g2.mp3",
+  "content/w04/w04-l04/a/w04-l04-p01_normal.mp3",
+  "content/w04/w04-l04/a/w04-l04-p01_slow.mp3",
+  "content/w04/w04-l04/a/w04-l04-p02_normal.mp3",
+  "content/w04/w04-l04/a/w04-l04-p02_slow.mp3",
+  "content/w04/w04-l04/a/w04-l04-p03_normal.mp3",
+  "content/w04/w04-l04/a/w04-l04-p03_slow.mp3",
+  "content/w04/w04-l04/a/w04-l04-p04_normal.mp3",
+  "content/w04/w04-l04/a/w04-l04-p04_slow.mp3",
+  "content/w04/w04-l04/a/w04-l04-p05_normal.mp3",
+  "content/w04/w04-l04/a/w04-l04-p05_slow.mp3",
+  "content/w04/w04-l04/a/w04-l04-p06_normal.mp3",
+  "content/w04/w04-l04/a/w04-l04-p06_slow.mp3",
+  "content/w04/w04-l04/a/w04-l04-p07_normal.mp3",
+  "content/w04/w04-l04/a/w04-l04-p07_slow.mp3",
+  "content/w04/w04-l04/a/w04-l04-p08_normal.mp3",
+  "content/w04/w04-l04/a/w04-l04-p08_slow.mp3",
+  "content/w04/w04-l04/a/w04-l04-p09_normal.mp3",
+  "content/w04/w04-l04/a/w04-l04-p09_slow.mp3",
+  "content/w04/w04-l04/a/w04-l04-r01_a.mp3",
+  "content/w04/w04-l04/a/w04-l04-r01_q0.mp3",
+  "content/w04/w04-l04/a/w04-l04-r01_q1.mp3",
+  "content/w04/w04-l04/a/w04-l04-r02_a.mp3",
+  "content/w04/w04-l04/a/w04-l04-r02_q0.mp3",
+  "content/w04/w04-l04/a/w04-l04-r02_q1.mp3",
+  "content/w04/w04-l04/a/w04-l04-r03_a.mp3",
+  "content/w04/w04-l04/a/w04-l04-r03_q0.mp3",
+  "content/w04/w04-l04/a/w04-l04-r03_q1.mp3",
+  "content/w04/w04-l04/a/w04-l04-r04_a.mp3",
+  "content/w04/w04-l04/a/w04-l04-r04_q0.mp3",
+  "content/w04/w04-l04/a/w04-l04-r04_q1.mp3",
+  "content/w04/w04-l04/listen.mp3",
+  "content/w04/w04-l04/subs.en.vtt",
+  "content/w04/w04-l04/subs.vi.vtt",
+  "content/w04/w04-l04/video.mp4",
+  "content/w04/w04-l05/a/d0.mp3",
+  "content/w04/w04-l05/a/d1.mp3",
+  "content/w04/w04-l05/a/d2.mp3",
+  "content/w04/w04-l05/a/d3.mp3",
+  "content/w04/w04-l05/a/d4.mp3",
+  "content/w04/w04-l05/a/d5.mp3",
+  "content/w04/w04-l05/a/d6.mp3",
+  "content/w04/w04-l05/a/d7.mp3",
+  "content/w04/w04-l05/a/g0.mp3",
+  "content/w04/w04-l05/a/g1.mp3",
+  "content/w04/w04-l05/a/g2.mp3",
+  "content/w04/w04-l05/a/w04-l05-p01_normal.mp3",
+  "content/w04/w04-l05/a/w04-l05-p01_slow.mp3",
+  "content/w04/w04-l05/a/w04-l05-p02_normal.mp3",
+  "content/w04/w04-l05/a/w04-l05-p02_slow.mp3",
+  "content/w04/w04-l05/a/w04-l05-p03_normal.mp3",
+  "content/w04/w04-l05/a/w04-l05-p03_slow.mp3",
+  "content/w04/w04-l05/a/w04-l05-p04_normal.mp3",
+  "content/w04/w04-l05/a/w04-l05-p04_slow.mp3",
+  "content/w04/w04-l05/a/w04-l05-p05_normal.mp3",
+  "content/w04/w04-l05/a/w04-l05-p05_slow.mp3",
+  "content/w04/w04-l05/a/w04-l05-p06_normal.mp3",
+  "content/w04/w04-l05/a/w04-l05-p06_slow.mp3",
+  "content/w04/w04-l05/a/w04-l05-p07_normal.mp3",
+  "content/w04/w04-l05/a/w04-l05-p07_slow.mp3",
+  "content/w04/w04-l05/a/w04-l05-p08_normal.mp3",
+  "content/w04/w04-l05/a/w04-l05-p08_slow.mp3",
+  "content/w04/w04-l05/a/w04-l05-p09_normal.mp3",
+  "content/w04/w04-l05/a/w04-l05-p09_slow.mp3",
+  "content/w04/w04-l05/a/w04-l05-r01_a.mp3",
+  "content/w04/w04-l05/a/w04-l05-r01_q0.mp3",
+  "content/w04/w04-l05/a/w04-l05-r01_q1.mp3",
+  "content/w04/w04-l05/a/w04-l05-r02_a.mp3",
+  "content/w04/w04-l05/a/w04-l05-r02_q0.mp3",
+  "content/w04/w04-l05/a/w04-l05-r02_q1.mp3",
+  "content/w04/w04-l05/a/w04-l05-r03_a.mp3",
+  "content/w04/w04-l05/a/w04-l05-r03_q0.mp3",
+  "content/w04/w04-l05/a/w04-l05-r03_q1.mp3",
+  "content/w04/w04-l05/a/w04-l05-r04_a.mp3",
+  "content/w04/w04-l05/a/w04-l05-r04_q0.mp3",
+  "content/w04/w04-l05/a/w04-l05-r04_q1.mp3",
+  "content/w04/w04-l05/listen.mp3",
+  "content/w04/w04-l05/subs.en.vtt",
+  "content/w04/w04-l05/subs.vi.vtt",
+  "content/w04/w04-l05/video.mp4"
+ ]
+}

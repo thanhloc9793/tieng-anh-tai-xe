@@ -1,0 +1,157 @@
+{
+  "bands": [
+    {
+      "from": 1000,
+      "to": 1300,
+      "mix": {
+        "learner_ci": 0.15,
+        "kids_show": 0.6,
+        "read_aloud": 0.2,
+        "songs": 0.05
+      }
+    },
+    {
+      "from": 1300,
+      "to": 1700,
+      "mix": {
+        "learner_ci": 0.1,
+        "kids_show": 0.65,
+        "read_aloud": 0.25
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "ci4-001",
+      "title": "VOA Learning English",
+      "url": "https://www.youtube.com/@voalearningenglish",
+      "kind": "learner_ci",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 25.0,
+      "reserved_for_test": false,
+      "note_vi": "Bản tin tiếng Anh Mỹ chậm, rõ. Chọn chuyên mục tin tức, không chọn bài dạy ngữ pháp."
+    },
+    {
+      "id": "ci4-002",
+      "title": "English Comprehensible Input for ESL Beginners",
+      "url": "https://www.youtube.com/@ComprehensibleEnglish",
+      "kind": "learner_ci",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 15.0,
+      "reserved_for_test": false,
+      "note_vi": "Chọn video mức khó nhất của kênh. Không bật phụ đề."
+    },
+    {
+      "id": "kids4-001",
+      "title": "Wild Kratts",
+      "url": "https://www.youtube.com/@WildKratts",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 35.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài và nói nhanh như cho trẻ 6–9 tuổi: theo dõi câu chuyện, đoán ý từ ngữ cảnh."
+    },
+    {
+      "id": "kids4-002",
+      "title": "Arthur",
+      "url": "https://www.youtube.com/@arthur",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 35.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài và nói nhanh như cho trẻ 6–9 tuổi: theo dõi câu chuyện, đoán ý từ ngữ cảnh."
+    },
+    {
+      "id": "kids4-003",
+      "title": "PBS KIDS",
+      "url": "https://www.youtube.com/@PBSKIDS",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 30.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài và nói nhanh như cho trẻ 6–9 tuổi: theo dõi câu chuyện, đoán ý từ ngữ cảnh."
+    },
+    {
+      "id": "kids4-004",
+      "title": "Curious George Official",
+      "url": "https://www.youtube.com/@CuriousGeorge",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 15.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài và nói nhanh như cho trẻ 6–9 tuổi: theo dõi câu chuyện, đoán ý từ ngữ cảnh."
+    },
+    {
+      "id": "kids4-005",
+      "title": "SciShow Kids",
+      "url": "https://www.youtube.com/@SciShowKids",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 25.0,
+      "reserved_for_test": false,
+      "note_vi": "Phim khoa học cho trẻ em, giọng Mỹ rõ. Xem không phụ đề; nghe cách người bản xứ giải thích sự việc."
+    },
+    {
+      "id": "kids4-006",
+      "title": "Nat Geo Kids",
+      "url": "https://www.youtube.com/@NatGeoKids",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 20.0,
+      "reserved_for_test": false,
+      "note_vi": "Phim khoa học cho trẻ em, giọng Mỹ rõ. Xem không phụ đề; nghe cách người bản xứ giải thích sự việc."
+    },
+    {
+      "id": "kids4-007",
+      "title": "Crash Course Kids",
+      "url": "https://www.youtube.com/@CrashCourseKids",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 15.0,
+      "reserved_for_test": false,
+      "note_vi": "Phim khoa học cho trẻ em, giọng Mỹ rõ. Xem không phụ đề; nghe cách người bản xứ giải thích sự việc."
+    },
+    {
+      "id": "read4-001",
+      "title": "Storyline Online",
+      "url": "https://www.youtube.com/@StorylineOnline",
+      "kind": "read_aloud",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 20.0,
+      "reserved_for_test": false,
+      "note_vi": "Người đọc to sách thiếu nhi, chữ hiện trên trang. Đọc thầm theo: nhiều từ giờ bạn đã tự đọc được."
+    },
+    {
+      "id": "read4-002",
+      "title": "KidTimeStoryTime",
+      "url": "https://www.youtube.com/@KidTimeStoryTime",
+      "kind": "read_aloud",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 25.0,
+      "reserved_for_test": false,
+      "note_vi": "Người đọc to sách thiếu nhi, chữ hiện trên trang. Đọc thầm theo: nhiều từ giờ bạn đã tự đọc được."
+    },
+    {
+      "id": "read4-003",
+      "title": "Brightly Storytime",
+      "url": "https://www.youtube.com/@BrightlyStorytime",
+      "kind": "read_aloud",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 15.0,
+      "reserved_for_test": false,
+      "note_vi": "Người đọc to sách thiếu nhi, chữ hiện trên trang. Đọc thầm theo: nhiều từ giờ bạn đã tự đọc được."
+    }
+  ]
+}

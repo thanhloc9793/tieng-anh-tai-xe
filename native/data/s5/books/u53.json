@@ -1,0 +1,666 @@
+{
+ "unit": 53,
+ "title": "A Bowl for Mai",
+ "kind": "Short story",
+ "names": [
+  "Mai",
+  "Lan"
+ ],
+ "keys": [
+  "An old friendship",
+  "Lan's new soup stall",
+  "One quick trip",
+  "The late key",
+  "Mai's lost job",
+  "A fight over soup",
+  "An honest talk",
+  "A paid second trip"
+ ],
+ "journal": [
+  "Why does Mai agree to help Lan? Use one detail from their breakfast.",
+  "Write about a time when a delay changed your plans while you were driving for work in your city.",
+  "If Mai could say one more thing to Lan, what would you want her to say?",
+  "A friend asks for a ride while you are driving for work in your city. Write what you would say if you were busy."
+ ],
+ "opinion": [
+  "Do you think Mai was right to fit the move in before work? Why?",
+  "Do you think Mai should have left when she first saw the time? Why?",
+  "Do you think it was fair for Lan to bring up the breakfasts she gave Mai? Why?",
+  "Do you think Mai was ready to talk when she went to buy lunch? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from Lan's first request to the last bowl of soup.",
+ "model_summary": "Mai drives a van for work. Her old friend Lan sells soup and is moving to a new market. Mai agrees to move a table and some bowls before her first job on Friday. The man with the key is late. Mai says she needs to go, but Lan asks her to stay, and Mai misses a job. The next morning, Lan asks for help with a second table. Mai gets angry, and Lan brings up the times she gave Mai breakfast. Later, Mai comes to the stall for lunch. Lan says she is sorry she asked Mai to stay after Mai said she had to go. Mai explains that she did not want to leave her friend alone with a heavy table. A week later, Lan pays Mai to move the second table after work. When they are done, Lan asks if Mai has time for soup. This time, Mai does.",
+ "chapters": [
+  {
+   "id": "s5-u53-c1",
+   "n": 1,
+   "title": "One Quick Trip",
+   "pages": [
+    {
+     "text": "Mai heard Lan before she saw her.\n“Your usual?” Lan called.\nMai looked down at the keys in her hand. She had meant to go straight to her first job. There was a box of books in the back of her van, and the woman who had bought them wanted them before nine. But there was still time for breakfast if she ate it while it was hot.\n“Make it a small bowl,” Mai said.\n“You always say that when you're hungry.”\n“And you always give me a big one.”\nLan held up two bowls, one in each hand. She looked from one to the other as if she had a hard choice to make. Then she put the small one back.\nMai sat at the end of the table, where she could see her van across the street. A thin line of water ran down the front window. She had washed it the night before. By the end of the day, it would be dirty again.\nLan set the bowl down with a spoon. The broth was clear and hot, with green leaves floating on top. Mai took one slow taste. She had been awake for two hours, but only now did she feel ready to talk to anyone."
+    },
+    {
+     "text": "“Do you remember the first bowl you sold me?” she asked.\nLan pulled out the chair across from her. “Of course. You asked for more salt.”\n“I asked for water.”\n“First you asked for salt.”\nMai put her spoon down. The whole morning came back to her. She had just bought the van, and she had driven it to the market with almost no money left in her pocket. Lan had opened her soup stall that same week. She had been so busy talking to Mai about the van that she had put salt in the bowl twice.\n“I thought it was meant to taste like that,” Mai said. “I didn't want you to think I knew nothing about soup.”\n“You drank three cups of water.”\n“And you asked me if I wanted another bowl.”\n“I wanted to see how far you'd go to be nice.”\nMai laughed so hard that she had to put both hands flat on the table. Lan laughed too. A man walking by looked in at them, then looked down at the pot as if the soup might tell him what the joke was."
+    },
+    {
+     "text": "“Did I ever pay for that first bowl?” Mai asked.\n“You put your money under the cup.”\n“You saw that?”\n“I saw you walk away without your keys, too.”\nMai looked at the end of the table. It was the same table, though the wood was darker now where people had set their wet cups. Back then she had often sat there after breakfast, waiting for her phone to ring. On good days someone needed a bed moved or a load of fruit picked up. On other days Lan brought her a second cup of tea and sat with her until it was time to wash the lunch bowls.\nWhen Mai reached for the little dish of green leaves, she saw that two of Lan's shelves were empty. A brown box sat under them with its top still open.\n“Are those the good bowls?” she asked.\nLan nodded. “I wrapped them last night. I'm leaving a few out for tomorrow.”\n“Tomorrow's your last day here?”\n“That's the idea. I get the key to the new stall on Friday morning.”\nMai had walked through the new market once. There was a roof over the whole place, and at the back there were wide doors where people could bring things in. Here, when the rain came in from the street, Lan had to move the chairs closer to the pot."
+    },
+    {
+     "text": "“Will you miss this spot?” Mai asked.\nLan looked out at the street. The woman across the way was putting oranges in a basket, one at a time.\n“I'll miss her,” Lan said. “She tells me when my soup needs salt.”\n“Does she ever tell you it has enough?”\n“Once. I wrote down the date.”\nLan stood up to fill Mai's cup. She brought it back and turned it so the handle was easy to reach.\n“Could you help me move something on Friday?” she asked.\n“What have you got?”\n“This table and that box of bowls.”\nMai looked under the table. One leg was shorter than the others. Lan had pushed a flat piece of wood under it to keep it from moving.\n“You're taking this old thing with you?”\n“It's only wobbly here. The floor at the new place is flat.”\n“That's what you said when you moved it away from the door.”\nLan gave the table a little push. The cups stayed still. “See? It's learned how to stand.”\nMai smiled. “What about the other table?”\n“My brother can keep it at his place for now. One will do to get me open.” Lan sat down again. “I paid for the new stall and a bigger pot. I've got enough left to buy food for the first few days. If I pay for a van too, it'll be a very small pot of soup.”"
+    },
+    {
+     "text": "Mai picked up her phone to check Friday's jobs. Her first delivery was a set of chairs for a woman who was opening a small place to cut hair. The woman had called twice to make sure Mai would be there at eight. Her first customer was coming at nine.\n“What time do you get the key?” Mai asked.\n“Seven,” Lan said. “That's when the man said he'd meet me.”\nMai looked out at the van. She could put the table on its side and leave a space beside it for the box. The new market was only a few streets away. If they left as soon as the table was in, she could be back for the chairs with time to spare.\n“I can make one quick trip before my first paid job,” she said. “I'll be here a little before seven.”\nLan's hands were resting on the edge of the table. She let go and sat back.\n“That's early for you to come all this way,” she said.\n“It's early for your new neighbors to find out how loud you are.”"
+    },
+    {
+     "text": "“They'll get used to me.”\nMai finished her soup while Lan served a man who wanted breakfast to take with him. He asked for a receipt, and Lan tore a small piece of paper from a book and wrote down what he had paid. Then she told him where to find her next week. He made her say the name of the new market twice.\nWhen he left, Mai took some money out of her pocket and put it on the table.\n“Put that away,” Lan said. “You're coming here before seven on a Friday.”\n“Today is Wednesday. Today I'm buying breakfast.”\nLan looked at her for a moment. Then she took the money and brought back the change. Mai left one coin on the table, the way she did when Lan had filled her cup more than once.\n“I'll have the box by the door when you get here,” Lan said.\n“And don't lift the table by yourself. I'll take the heavy end.”\nLan looked down at the table. “Which end is the heavy end?”\n“The one you're holding, as soon as we get to the door.”"
+    },
+    {
+     "text": "Mai stood and slipped her phone into her pocket. Across the street, the sun had dried the front window of her van. She could see the box of books through the glass.\n“Hang on,” Lan said. “I want to show you something.”\nShe reached under the counter and brought out a plain white bowl. It had a little blue line around the top.\n“I thought you'd packed the good ones,” Mai said.\n“This one's yours. I bought it when I got the key to this place. It was the only one in the shop with a blue line.”\nMai took it with both hands. She knew the bowl. Lan had used it for her for years, and once, when someone else was about to take it, Lan had reached right over the table to get it back.\n“Better put it in the box,” Mai said. “I'll need it at the new place.”\nLan took the bowl from her. “And don't leave your keys.”\nMai opened her hand to show them to her. All the way across the street, she could hear Lan laughing."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "van",
+     "def": "A large car with room in the back to carry things."
+    },
+    {
+     "word": "broth",
+     "def": "The thin, warm part of a soup."
+    },
+    {
+     "word": "stall",
+     "def": "A small place in a market where someone sells things."
+    },
+    {
+     "word": "wobbly",
+     "def": "Moving from side to side when it should stay still."
+    },
+    {
+     "word": "delivery",
+     "def": "A trip to bring something to the person who is waiting for it."
+    },
+    {
+     "word": "receipt",
+     "def": "A piece of paper that shows what someone paid."
+    },
+    {
+     "word": "counter",
+     "def": "A high table where people pay or get their food."
+    }
+   ],
+   "read_aloud": "Mai sat at the end of the table, where she could see her van across the street. A thin line of water ran down the front window. She had washed it the night before. By the end of the day, it would be dirty again.",
+   "questions": [
+    {
+     "q": "What does Mai have in her van when she stops for breakfast?",
+     "choices": [
+      "A box of books",
+      "A set of chairs",
+      "A bag of oranges",
+      "A new soup pot"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mai drink three cups of water with her first bowl of soup?",
+     "choices": [
+      "The soup was cold.",
+      "She had been driving all day.",
+      "Lan had put salt in twice.",
+      "She had eaten too fast."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Lan ask Mai to help with the move?",
+     "choices": [
+      "She has lost the key.",
+      "She has already spent most of her money.",
+      "She cannot find the market.",
+      "She wants to move both tables."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When does Mai say she can help?",
+     "choices": [
+      "After lunch on Friday",
+      "After her last job",
+      "On Wednesday afternoon",
+      "Before her first job on Friday"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai ask Lan to put in the box at the end?",
+     "choices": [
+      "The bowl with the blue line",
+      "A cup of tea",
+      "Her van keys",
+      "A piece of wood"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Breakfast before work",
+    "The first salty bowl",
+    "A new market",
+    "A table and bowls",
+    "One quick Friday trip",
+    "Mai's blue bowl"
+   ],
+   "dictation": [
+    "A thin line of water ran down the front window.",
+    "She brought it back and turned it so the handle was easy to reach.",
+    "Across the street, the sun had dried the front window of her van."
+   ]
+  },
+  {
+   "id": "s5-u53-c2",
+   "n": 2,
+   "title": "Ten More Minutes",
+   "pages": [
+    {
+     "text": "On Friday morning, Mai pulled up to the new market at seven twenty-five. Lan was waiting by a wide green door. She had a bag over one arm and a piece of paper in her hand.\n\"This is it,\" Lan said. \"See? I put the number on the map so I wouldn't forget.\"\nMai looked at the paper. \"You put a little bowl where the stall goes.\"\n\"Well, I know what a bowl looks like. All these little boxes look the same to me.\"\nMai turned off the van. Behind her sat the table and a box of bowls. She had pulled a strap tight around the table so it wouldn't move on the way over. There was a long scratch on the top that she knew almost as well as the lines on her own hand. She had eaten at that table for years.\nLan pulled on the green door. It didn't open. She pulled again, then looked down the street.\n\"The man with the key said seven fifteen,\" she said.\nMai looked at the clock in the van. \"I need to be across town by eight.\""
+    },
+    {
+     "text": "\"How long does that take?\"\n\"Twenty minutes if the road is clear.\"\nLan put her bag down on the curb. \"Can you give him ten more minutes? I'll call him again.\"\nMai took out her phone and checked the address for her first paid job. A man was waiting for her to pick up a bed. He had asked her to come at eight because he had to leave for work soon after that.\n\"Ten minutes,\" Mai said. \"If he gets here soon, we can still get the table inside.\"\nLan walked a few steps away to make the call. Mai opened the back of the van and lifted one side of the table. She had forgotten how heavy it was. At the old market, a man from the stall next door had helped them get it into the van.\nWhen Lan came back, she had her phone in her hand. \"He says he's on his way. You want coffee?\"\nLan came back with two cups and handed Mai the one with a little blue mark on the lid.\n\"That's yours. No sugar.\""
+    },
+    {
+     "text": "Mai took a drink. \"You remember.\"\n\"Of course I remember. You used to make a face if I got it wrong.\"\n\"I made a face because you watched me take the first drink every time. It made me feel like I had to do something.\"\nLan tried to look hurt, but she was already laughing. They sat in the front of the van with the doors open. Across the street, a woman set out little red chairs in front of her shop. One of them had a short leg. Each time she set it down, she moved it a little, as if the ground might be better there.\n\"That's what you did with this table for a whole week,\" Mai said.\n\"And then you put a piece of paper under one leg.\"\n\"I could've done that on the first day if you'd let me.\"\n\"I know,\" Lan said. \"But then you would have been right on the first day.\"\nFor a little while, it felt like one of their old mornings. Back then, there had been days when Mai sat in the van for an hour before her first job came in. Lan would bring out a bowl of soup and sit with her until someone came to the stall."
+    },
+    {
+     "text": "Mai reached for her cup again and saw the time. Seven thirty-five.\n\"I need to go, Lan.\" She put her coffee down and reached for her keys.\nLan stepped out and went around to the back of the van. Mai could see her standing beside the open doors, looking at the table.\n\"Could you stay until we get this inside?\" Lan asked. \"I can do the bowls. I don't know how I'd do the table by myself.\"\nMai looked at the empty road. She could close the back doors, take the table with her, and come back some other time. But she had jobs all morning, and Lan had already told her how much she wanted to get done before lunch.\nMai let go of the keys. \"All right. I'll stay for the table.\"\nThe man with the key came around the corner at seven forty-three. He had a bag of bread in one hand and a ring of keys in the other.\n\"Sorry,\" he said. \"Have you been here long?\"\n\"We had time for coffee,\" Lan said. She picked up her bag and followed him to the door."
+    },
+    {
+     "text": "Mai sent her customer a message. She said she was running late and could be there a little after eight. She waited long enough to see that the message had gone through, then put the phone in her pocket.\nInside, the man turned on the lights and showed Lan where her stall began and ended. It was near the front, just as she had hoped. But they had to get past a stack of empty boxes right inside the door. Lan took them away, two at a time, while Mai went back to the van to get the table ready.\nWhen Lan came out, she put both hands under one end. \"Ready?\"\n\"Wait. Let me get a better grip.\"\nThey lifted the table and took three small steps toward the door. Lan was walking backward, so Mai told her when to step up from the street. Then one of the table legs hit the side of the door.\n\"Hold it there,\" Mai said. \"We have to tilt it a little. Your side up.\"\nLan lifted her end. The table came through so fast that both of them had to take another step."
+    },
+    {
+     "text": "\"Oh!\" Lan said, and laughed. \"I thought we were going to be out there all day.\"\nThey set the table down by the wall. For a second Mai thought they were done, but Lan put both hands on top and gave it a push.\n\"A bit farther this way,\" Lan said. \"So people can get by when I'm standing here.\"\nMai helped her move it. Then she went back to the van for the box of bowls. Lan met her at the door, and they each took a side. The bowls made a soft sound as they set the box on the table.\nLan opened the box and took out the top bowl. She set it in the middle of the table and stood back to look at it.\n\"There,\" she said. \"Now it looks like my place.\"\nThe bowl had a blue line around the top. Mai had eaten from bowls just like it on mornings when she had made good money and on mornings when she had made none at all. She touched the edge of the table with two fingers. It stood firm on the new floor."
+    },
+    {
+     "text": "\"Look at that,\" Mai said. \"You won't even need a piece of paper.\"\nLan tried to make the table move. When it didn't, she smiled. \"I should've moved years ago.\"\nShe picked up her bag. She had some things to buy for the next morning, and the woman who sold her eggs was only there until ten.\n\"I'm glad we had coffee,\" she said. \"Seems like we never get to sit down anymore.\"\nMai walked out with her. At the corner Lan turned back and gave her a little wave.\nIn the van, Mai pulled out her phone. It was seven fifty-eight. There were two messages from the man with the bed. The first asked how late she would be. The second said he had found another driver who could come right away.\nMai read the second message again. She had planned to use the money from that trip to fill the van and buy a few things for dinner. There was enough gas for her next job. Dinner could be eggs and rice. She could work it out."
+    },
+    {
+     "text": "Across the street, the woman with the red chairs was pouring tea for her first customer. Mai watched him drape his jacket over the back of his chair. Then she picked up her coffee. There was still a little left, and it had gone cold. She drank it anyway.\nHer phone was still in her hand. She opened the messages between her and Lan. The last one, sent the night before, was a picture of the green door. Under it Lan had written, \"Here we go!\"\nMai looked at the picture for a moment. Then she put the phone down and started the van."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "strap",
+     "def": "A long, narrow piece of strong material used to hold something in place."
+    },
+    {
+     "word": "scratch",
+     "def": "A thin mark left when something hard moves across the top or side of something."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between a street and the place where people walk."
+    },
+    {
+     "word": "lid",
+     "def": "A top that covers a cup, box, or pot."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things placed one on top of another."
+    },
+    {
+     "word": "grip",
+     "def": "A firm hold on something with your hand."
+    },
+    {
+     "word": "tilt",
+     "def": "To move something so one side is higher than the other."
+    },
+    {
+     "word": "drape",
+     "def": "To lay something over an object so part of it hangs down."
+    }
+   ],
+   "read_aloud": "For a little while, it felt like one of their old mornings. Back then, there had been days when Mai sat in the van for an hour before her first job came in. Lan would bring out a bowl of soup and sit with her until someone came to the stall.",
+   "questions": [
+    {
+     "q": "Why can't Mai and Lan take the table inside when they arrive?",
+     "choices": [
+      "The table is broken.",
+      "The man with the key is late.",
+      "Their stall is full.",
+      "Lan has lost her map."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Lan know which coffee to give Mai?",
+     "choices": [
+      "Mai points to a cup.",
+      "Mai brings her own cup.",
+      "The larger cup is Mai's.",
+      "Lan marks the cup with no sugar."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Lan ask Mai to stay after Mai says she needs to go?",
+     "choices": [
+      "She needs help with the heavy table.",
+      "She wants another coffee.",
+      "She needs a ride to buy eggs.",
+      "She wants Mai to call the customer."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do they do when a table leg hits the door?",
+     "choices": [
+      "They take the leg off.",
+      "They go to another door.",
+      "They lift one end higher.",
+      "They ask the man to help."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai learn when she gets back in the van?",
+     "choices": [
+      "The customer is still waiting.",
+      "The customer found another driver.",
+      "Lan needs more bowls.",
+      "Her next job is across the street."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Locked market door",
+    "Coffee and old times",
+    "Mai stays to help",
+    "Table and bowls inside",
+    "Lan leaves smiling",
+    "Customer finds another driver"
+   ],
+   "dictation": [
+    "On Friday morning, Mai pulled up to the new market at seven twenty-five.",
+    "The second said he had found another driver who could come right away.",
+    "She had a bag over one arm and a piece of paper in her hand."
+   ]
+  },
+  {
+   "id": "s5-u53-c3",
+   "n": 3,
+   "title": "The Soup Gets Cold",
+   "pages": [
+    {
+     "text": "On Saturday morning, Mai sat on the front step with her work book open on one knee. She had a job at nine. A man wanted her to take a bed to his son's new home. He had called twice to tell her the bed was big. Both times she had told him the van was big too.\nAcross the street, someone was washing a bike. Water ran down the road past the back wheel of Mai's van. She was watching a leaf go by in the water when she heard Lan call her name.\nLan came up the front walk with a bowl in both hands. A spoon stuck out of her coat pocket. It was wrapped in a paper napkin.\n\"Tell me you haven't eaten,\" Lan said.\n\"I've had half a banana.\"\n\"Good. The other half can wait.\"\nMai moved her work book so Lan could sit on the step. Lan put the bowl down between them and took off the lid. Steam rose from the soup. Mai could smell the green onions.\n\"I put in extra meat,\" Lan said. \"I had to keep telling myself it was for you.\""
+    },
+    {
+     "text": "Lan gave Mai the spoon. The first piece of meat fell off it and went back into the bowl. A drop of soup landed on Mai's knee.\n\"That's what you get for trying to eat the best part first,\" Lan said.\nMai almost smiled. Then she saw the empty line in her work book, just above Saturday's job. On Thursday night she had written down the name and the price of her first Friday job. Yesterday she had rubbed them out. She could still see where she had pressed hard with her pen.\n\"I went back to the market after you left,\" Lan said. \"I put the bowls on the shelf. They look good up there.\"\nMai took a little soup from the side of the bowl, where it was cool enough to drink.\n\"There's a woman two streets over with a table she doesn't need,\" Lan went on. \"It's a little smaller than the one we moved. She said she'd give it to me if I could get it out of her house today.\"\nLan took a piece of paper from her pocket. It had a name and a house number on it."
+    },
+    {
+     "text": "\"Could you pick it up this afternoon?\"\nMai put the spoon down. She had meant to tell Lan about the lost job yesterday. She had even taken out her phone to call. Then she had thought of Lan standing in the new stall, looking at the table they had finally got inside. Mai had put the phone away.\nNow Lan was holding out the piece of paper as if all Mai had to do was take it.\n\"Did you think I had nothing else to do yesterday?\" Mai said.\nLan flinched. Her hand came down, and the paper touched the wet spot on the step where the bowl had been.\n\"You said you could make a trip before work.\"\n\"I could make one quick trip. I couldn't wait all morning for a man with a key.\"\n\"We didn't wait all morning.\"\n\"Long enough.\"\nMai set her keys down beside the bowl. She had been holding them so hard that one had left a mark on her hand.\n\"I called my customer as soon as I got back in the van,\" she said. \"The woman on the phone had already found another driver.\""
+    },
+    {
+     "text": "Lan looked up at her. \"You lost the job?\"\n\"Yes,\" said Mai. \"I lost the job.\"\nThe man across the street turned off the water. In the sudden quiet Mai could hear the soft sound of Lan folding the piece of paper. Lan folded it once, then again. Her hands were always busy when she had something hard to say. Mai had known that about her for years.\n\"I wish you'd called me,\" Lan said.\n\"I wish I'd called you too.\"\nLan put the paper into her pocket. \"But why did you say it like that? As if I think you sit here all day waiting for me to ask for something.\"\nMai looked down at the soup. A little green piece of onion was stuck to the spoon.\n\"I don't think that,\" Lan said. \"I know what it's like when you need work. I remember when you used to sit in that van all morning with your phone in your hand. I'd bring you breakfast before I opened. Some days you ate it right there with the door open because you didn't want to miss a call.\""
+    },
+    {
+     "text": "\"I remember,\" Mai said.\n\"I didn't bring a bowl once or twice, Mai. I did it for weeks.\"\nMai remembered one wet morning when Lan had come out with her coat over the bowl to keep the rain off it. She had knocked on the van window with her free hand. By the time Mai opened the door, water was running off Lan's sleeve. Lan had asked if she could sit inside and get warm. The two of them had put their cold hands around the same bowl.\n\"I remember every bowl,\" Mai said. \"Sometimes seeing you walk over was the best thing that happened to me all morning.\"\nLan looked down the street. \"Then why are we talking like this?\"\nMai wanted to say something that would make Lan look at her again. But she had spent all of yesterday wishing she had said one thing more clearly. She could still say it now.\n\"I wish you'd listened the first time I said I had to go.\"\nLan turned back. She opened her mouth, then shut it.\n\"I said it before we even picked up the table,\" Mai went on. \"I was standing by the van. I had the keys in my hand.\""
+    },
+    {
+     "text": "\"I remember where you were,\" Lan said.\nMai waited. She thought Lan might say more, but Lan just pulled her coat shut. The morning was getting warmer. Neither of them moved out of the shade.\nAt last Lan said, \"When the man didn't come with the key, I kept thinking about what I'd do if I had to leave the table outside. I'd paid for the place. I'd paid for the sign. I couldn't pay anyone else to move it.\"\n\"You could have told me you were scared,\" Mai said.\nLan picked at the corner of the doormat with the side of her shoe. \"I was trying to tell myself it would all be fine in ten minutes.\"\nA phone rang inside Mai's house. Both women turned toward the door. Mai could tell by the sound that it was hers. She had left it on the kitchen table to charge.\n\"That's probably the man with the bed,\" she said.\nLan stood up. \"You should get it.\"\nMai got up too. \"I can't go for the table this afternoon, Lan.\"\nFor a moment she thought Lan might ask about Sunday. Lan put both hands in her pockets."
+    },
+    {
+     "text": "\"All right,\" she said.\nThe man with the bed wanted to know if Mai was still coming. She told him she'd be there at nine and asked him to make sure the front door was wide open. When she put down the phone, she stood in the kitchen for a moment, listening for Lan's steps. The house was quiet.\nThe bowl was still there when Mai came back outside. Lan was at the end of the front walk. She was going slowly, as if she hadn't quite decided to go home.\n\"Lan,\" Mai called.\nLan stopped and turned.\nMai picked up the bowl. \"I'll bring this back.\"\n\"There's no hurry,\" Lan said. She took another step, then looked back once more. \"Did I give you enough meat?\"\nMai looked into the bowl. The piece she had dropped was right on top. There were two more under it.\n\"You did,\" she said.\nLan gave a small nod and walked on.\nMai sat down again. The soup had gone cold, and the noodles had gone soggy. She ate the meat first. This time she held the spoon over the bowl until she was sure the piece would stay on."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "napkin",
+     "def": "a piece of paper or cloth you use to clean your hands or mouth when you eat"
+    },
+    {
+     "word": "steam",
+     "def": "the white cloud you can see above very hot water or food"
+    },
+    {
+     "word": "flinched",
+     "def": "moved suddenly because something hurt, scared, or surprised you"
+    },
+    {
+     "word": "sleeve",
+     "def": "the part of a shirt or coat that covers your arm"
+    },
+    {
+     "word": "doormat",
+     "def": "a small rug by a door where people clean the bottoms of their shoes"
+    },
+    {
+     "word": "shade",
+     "def": "a place where something keeps the sun from shining on you"
+    },
+    {
+     "word": "soggy",
+     "def": "too wet and soft"
+    }
+   ],
+   "read_aloud": "The man across the street turned off the water. In the sudden quiet Mai could hear the soft sound of Lan folding the piece of paper. Lan folded it once, then again. Her hands were always busy when she had something hard to say. Mai had known that about her for years.",
+   "questions": [
+    {
+     "q": "What does Lan bring to Mai on Saturday morning?",
+     "choices": [
+      "A bowl of soup",
+      "A cup of coffee",
+      "A box of bowls",
+      "A bag of fruit"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Lan ask Mai to pick up that afternoon?",
+     "choices": [
+      "A bed",
+      "A market key",
+      "A second table",
+      "A new sign"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Mai lose her Friday job?",
+     "choices": [
+      "Her van broke down.",
+      "Her customer found another driver.",
+      "She forgot to call the market.",
+      "She went to the wrong house."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Lan used to do while Mai waited for work?",
+     "choices": [
+      "Wash Mai's van",
+      "Look for jobs with Mai",
+      "Open the van doors",
+      "Bring Mai breakfast"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai say before Lan leaves?",
+     "choices": [
+      "She can move the table on Sunday.",
+      "She can't pick up the table that afternoon.",
+      "She needs Lan to help move the bed.",
+      "She has already eaten the soup."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Soup on Saturday morning",
+    "A second table",
+    "The lost Friday job",
+    "Breakfast by the van",
+    "Mai wanted Lan to listen",
+    "Mai eats cold soup"
+   ],
+   "dictation": [
+    "Mai set her keys down beside the bowl.",
+    "The woman on the phone had already found another driver.",
+    "The bowl was still there when Mai came back outside."
+   ]
+  },
+  {
+   "id": "s5-u53-c4",
+   "n": 4,
+   "title": "Three Empty Seats",
+   "pages": [
+    {
+     "text": "On her first morning at the new market, Lan stood in front of her stall with her hands in her apron. She had one table and three chairs. She had meant to have two tables by now, but she was glad she had somewhere for people to sit.\nThe sign over the stall hung crooked. Lan stood on a chair and fixed it. Then she got down and waited for someone to read it.\nA woman walked by with two bags of fruit. Her eyes went right past the sign. A man stopped to tie his shoe. Lan had already picked up her ladle by the time she saw what he was doing.\nShe put it down again. At the old market, there had been mornings when she wished she could sit down for five minutes. Now she could sit for as long as she liked.\nLan put a cup of water at each empty seat. After an hour, all three cups were still full.\nAt lunch, Lan heard a voice in front of the stall.\n\"How much for a bowl?\""
+    },
+    {
+     "text": "She looked up. Mai had her work bag over one shoulder and some coins in her hand.\nLan almost said what she always said when Mai took out money. Put that away. The words were right there in her mouth. Then she saw that Mai was looking at the sign with the prices on it.\n\"The small bowl is twenty,\" Lan said.\n\"I'll have a small one, please.\"\nMai set the money on the counter. Lan counted it and put it in the box under her apron. Behind her, one of the chairs made a scrape as Mai pulled it out.\n\"Sorry,\" Mai said. She lifted the chair the rest of the way.\n\"They all do that,\" Lan said. \"I found out this morning. I tried every one.\"\nShe heard Mai laugh a little. It was the first time Lan had heard her laugh since Friday.\nLan filled the bowl. A drop of soup fell from the ladle onto the counter. She watched another drop start to form. There was no line. She had all the time in the world to stand there and watch soup drip."
+    },
+    {
+     "text": "\"Do you want a little more?\" she asked.\n\"That's plenty, thanks.\"\nLan brought the bowl to the table. Mai had set her bag on the chair next to her. She moved her cup to give Lan room to put the bowl down.\n\"Are you on your way to a job?\" Lan asked.\n\"I have one at two. It's close. I've got time to eat.\"\nLan nodded. She could have gone back to the counter. There was a wet spot to wipe up, and no one would have thought it strange if she went and wiped it.\nInstead, she put her hand on the back of the third chair.\n\"Can I sit here a minute?\" she asked.\nMai looked up at her. \"Sure.\"\nLan sat down. From that chair she could see the front door. On Friday she had stood at that same door, waiting for the man with the key.\n\"I heard you on Friday,\" she said. \"When you told me you had to go. I heard you the first time.\"\nMai stopped with her spoon halfway to her mouth. She lowered it into the bowl."
+    },
+    {
+     "text": "\"I looked at that table and thought, if she goes, how am I going to get it inside?\" Lan said. \"So I asked you to stay anyway. I'm sorry, Mai.\"\nOut in the hall, someone called to a friend. Lan waited while the two voices went past.\n\"My customer had already found another driver by the time I called,\" Mai said. \"It was a good job. I'd been counting on it.\"\n\"I didn't know you'd lost the job.\"\n\"I know. I wanted to tell you when we were carrying the table in. Then you said we'd had a good morning, and I couldn't think how to say it.\"\nMai wrapped both hands around the warm bowl. \"I could have left,\" she said. \"I had the keys right in my hand. Then I looked at you by that big table. I was afraid to drive off and leave you there with it. I kept trying to think of a way to go that wouldn't hurt your feelings.\"\nLan looked down at her own hands. \"What did you think I'd say if you left?\""
+    },
+    {
+     "text": "\"Maybe nothing. That's what I was afraid of. I thought you might stop coming out with my soup in the mornings.\"\n\"Oh, Mai.\" Lan reached for her water. Then she remembered that she had put the cups out for customers and hadn't poured one for herself.\nMai pushed her cup across the table. \"Go ahead. I haven't had any.\"\nLan took a drink. \"I might have been cross for a while,\" she said. \"I get cross when a door won't open. But I'd still want to see you the next morning.\"\nMai took a bite of soup. Lan waited while she ate it.\n\"Next time, I could tell you what time I have to leave before we start,\" Mai said. \"On Friday all I said was that I could make a quick trip.\"\n\"Quick can mean a lot of things,\" Lan said. \"What time did you really need to go?\"\n\"Nine.\"\n\"Then tell me nine. If we're still on the street at nine, I'll ask someone at the market to give me a hand.\"\nMai lifted her spoon again. \"And if you ask me for ten more minutes?\""
+    },
+    {
+     "text": "Lan smiled and shook her head. \"You can say, 'It's nine, Lan. Give me my keys.'\"\n\"I already had my keys.\"\n\"Good. That saves us a whole minute.\"\nThis time they both laughed. Lan heard how loud she was and looked toward the door. There was still no one there. When she turned back, Mai was holding out her cup.\n\"Is there any spare water back there?\"\nLan brought over a bottle of water and filled both cups. Mai turned hers slowly on the table.\n\"About yesterday,\" Mai said. \"I wish I'd told you about the job before you brought up the second table. I sat there getting mad while you were trying to tell me what you needed.\"\n\"I thought bringing soup would make it easier to ask,\" Lan said. \"Then you got mad, and I got mad, and all I could talk about was soup.\"\nMai looked down at her bowl. \"This one's still hot.\"\n\"You've got time. Eat it while it is.\"\nLan went back to the counter. She wiped the soup away and started to fold a clean cloth. When she looked up again, Mai was holding her bowl close to her mouth to get the last bit of soup. She had eaten that way at the old stall, too. Once, years ago, she'd asked Lan if it was all right to do that. Lan had brought her a bigger bowl the next day."
+    },
+    {
+     "text": "Just as Mai set down her bowl, two women came in from the hall. One had a market bag in each hand. The other was reading the sign out loud to her.\n\"Small or large?\" she asked her friend.\n\"Can we sit down first? My hands hurt.\"\nThe two women stopped just inside the door and looked at the table. Mai lifted her work bag off the chair beside her and put it between her feet.\n\"Here you go,\" she said. She pulled the chair out a little. It made the same sound as before, and she looked across the table at Lan.\nLan was already on her feet. She picked up Mai's bowl and set out two fresh cups. The woman with the bags put them down with a long breath.\n\"Two small bowls, please,\" her friend said.\nMai took one last drink of water. Lan heard her say, \"See you,\" on her way out. She had just enough time to say it back before the woman at the table asked what smelled so good."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "apron",
+     "def": "Something you wear over the front of your clothes to keep them clean."
+    },
+    {
+     "word": "crooked",
+     "def": "Not straight."
+    },
+    {
+     "word": "ladle",
+     "def": "A deep spoon with a long handle, used to serve soup."
+    },
+    {
+     "word": "coins",
+     "def": "Small, round pieces of money made of metal."
+    },
+    {
+     "word": "scrape",
+     "def": "A rough sound made when one thing moves against another."
+    },
+    {
+     "word": "drip",
+     "def": "To fall in small drops."
+    },
+    {
+     "word": "cross",
+     "def": "A little angry."
+    },
+    {
+     "word": "spare",
+     "def": "More than you need right now."
+    },
+    {
+     "word": "fold",
+     "def": "To bend one part of something over another part."
+    }
+   ],
+   "read_aloud": "Mai wrapped both hands around the warm bowl. \"I could have left,\" she said. \"I had the keys right in my hand. Then I looked at you by that big table. I was afraid to drive off and leave you there with it. I kept trying to think of a way to go that wouldn't hurt your feelings.\"",
+   "questions": [
+    {
+     "q": "How many seats were empty during Lan's first hour?",
+     "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Lan ask Mai to stay on Friday?",
+     "choices": [
+      "She needed help with the table.",
+      "She wanted more coffee.",
+      "She had lost her money.",
+      "She wanted a ride home."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mai lose after she stayed to help?",
+     "choices": [
+      "Her keys",
+      "Her work bag",
+      "Her chair",
+      "A paid job"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai say she could do before they start next time?",
+     "choices": [
+      "Order a large bowl.",
+      "Say when she has to leave.",
+      "Bring another driver.",
+      "Put away her keys."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mai do when two women come in?",
+     "choices": [
+      "She fills their cups.",
+      "She asks them to wait.",
+      "She moves her bag.",
+      "She brings them soup."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Three empty seats",
+    "Mai buys lunch",
+    "Lan says she's sorry",
+    "Mai feared hurting Lan",
+    "A clear leaving time",
+    "Mai makes room"
+   ],
+   "dictation": [
+    "Lan put a cup of water at each empty seat.",
+    "Mai wrapped both hands around the warm bowl.",
+    "The two women stopped just inside the door and looked at the table."
+   ]
+  },
+  {
+   "id": "s5-u53-c5",
+   "n": 5,
+   "title": "After the Last Job",
+   "pages": [
+    {
+     "text": "A week after Lan opened her soup stall at the new market, Mai came by for breakfast. A woman sat at the table with a little boy. He was picking the green leaves out of his soup and putting them in his mother's bowl. Every time she looked away, he gave her one more.\nMai took her bowl to the bench by the door. When Lan had a free moment, she came over and sat beside her.\n“Do you still move things for people after your last job?” Lan asked.\n“If I know about it before I go home.”\nLan smiled. “Good. How much would you charge to move my second table?”\nMai set her bowl down between them. “Is it still at your sister's place?”\n“Yes. She wants it out of her kitchen. She says she's tired of walking around it just to get a glass of water.”\n“I thought she liked that table.”\n“She did when it was in my kitchen.”\nMai told Lan the price. It was the same price she gave anyone who needed a short trip across town. For a moment she wanted to say she could do it for less. Then the boy at the table dropped his spoon, and Lan got up to bring him a clean one."
+    },
+    {
+     "text": "While Mai finished her breakfast, Lan took a small box from under the counter. She counted the money she had made that week. She counted it once, then put some back in the box and counted the rest again.\n“I have enough,” she said. “And I can still buy food for tomorrow. What day can you do it?”\n“Thursday. My last job is near your sister's street. I can be at her door by five.”\nLan took a piece of chalk and wrote the day and time on a little board behind the counter.\n“Thursday at five,” she said. “Put me down for one table.”\nMai took out her phone. “One table. What's the name?”\n“Very funny,” Lan said.\nOn Thursday, Mai's last customer lived on the third floor. He met her at the foot of the stairs and took his boxes one at a time. When only the last box was left, he asked if she could wait while he opened it. He wanted to make sure his cups were all in one piece.\nMai looked at the time. “I can wait five minutes,” she said. “I have another job at five.”"
+    },
+    {
+     "text": "“Five is plenty.” He put the box on the bottom step and opened it right there. He took out one cup, then another. His daughter came down and carried both of them away, one in each hand.\n“All good,” he said at last.\nMai reached Lan's sister's place a few minutes early. Lan was already outside. She held up a little bag.\n“My sister gave us two sweet buns,” she said. “She says we can have them when the table is gone.”\n“She really wants that table out.”\nLan looked into the bag. “She gave us the big ones.”\nThe table stood in the middle of the kitchen. There was a clear space around it where Lan's sister had moved the chairs. Mai took one end, and Lan took the other.\nAt the door, Lan's end went out easily. Mai's end caught on the door handle. Both women stopped.\n“If I lift my side an inch, can you get your end a little lower?” Mai asked.\n“I can try. Tell me when.”\nThey moved together. This time the table went through. From inside the house, Lan's sister called, “I can open my kitchen door all the way!”"
+    },
+    {
+     "text": "“You could come out and help,” Lan called back.\n“I gave you buns.”\nMai laughed so hard she had to set her end down. They took a breath, then carried the table to the van. Mai put a strap around it to keep it from moving on the way to the market. Lan held the loose end while Mai pulled it tight.\n“Ready?” Mai asked.\nLan checked both her hands. “Table, yes. Buns, no.”\nLan went back for the bag. When she came out again, her sister was behind her, smiling and waving from the door. Mai waved back. She could see all the way into the kitchen now. One chair was already standing where the table had been.\nOn the way to the market, Lan held the bag in her lap. Each time Mai turned a corner, the paper made a little sound.\n“You can eat yours,” Mai said.\n“Then you'll have to sit there and smell it.”\n“I can smell it now.”\nLan laughed, but she kept the bag closed. “I'll wait.”\nWhen they reached the market, the doors were wide open. The man with the key was on his way out. He saw the table through the back window of the van and held the door for them."
+    },
+    {
+     "text": "“Where do you want it?” Mai asked as they carried it inside.\n“By the wall,” Lan said. “I've been looking at that space all week.”\nThey set it down. Then Lan tried to open the door under the counter. It hit the table.\n“I looked at the space with the door shut,” Lan said.\nMai held one end of the table while Lan took the other. They turned it so that the long side faced the walk through the market. Lan opened the little door again. This time it swung all the way out.\n“That looks better,” Lan said.\nJust then a woman came by with a bag of rice in each hand. She turned to one side to get past the table. One of her bags brushed a corner. Mai put out a hand to steady the table, and the woman looked back.\n“I can get through,” she said.\n“You shouldn't have to turn like that,” Lan said. “People come this way with hot soup, too.”\nThe woman took two more steps, then stopped. “Can I get a bowl now?”"
+    },
+    {
+     "text": "“I can make you one in a few minutes.”\n“I'll come back after I put these down.”\nWhen the woman had gone, Lan looked at the table again.\n“One more turn?” she asked.\nMai picked up her end. “Show me where.”\nThey turned the table a third way and moved it closer to the first one. Lan opened the door under the counter. Then Mai took two chairs and set them out as if people were sitting in them. She walked past with her hands held wide, pretending to carry two big bags.\n“Try it with your eyes open,” Lan said.\nMai opened one eye. There was room to walk between the tables and the next stall. She went back the other way without touching a chair.\nLan sat down and pressed both hands on the table. One leg lifted a little. Mai found a piece of thick paper, and Lan folded it and put it under the short leg. Then she pressed again. The table stayed still.\nLan took the money out of her pocket and held it out to Mai. Mai counted it and gave her a receipt. Lan put it in the box where she kept the money from the stall."
+    },
+    {
+     "text": "“Five to half past,” Lan said, looking at the clock. “That's good to know.”\nThe woman came back without her bags. She took a seat at the new table, by the wall. Lan brought her a bowl, and the woman moved one of the other chairs out a little so Lan could set it down. A man walked past them with a box against his chest. He had room to spare.\nMai put her keys in her pocket. Lan came back to the counter and picked up the bag with the buns.\n“Do you have time for soup?” she asked.\nMai looked at the clock. She had told herself she would go home when the table was set up. There was food at home, but there was no one there waiting for her to eat it.\n“I've got time for a bowl,” she said. “Have you had dinner?”\nLan shook her head.\n“Then bring two.”\nMai pulled up a chair at the first table. Lan came over with the soup and sat down. The woman at the next table asked for a little more hot water. Lan started to get up, but the woman lifted her spoon.\n“After you eat is fine,” she said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bench",
+     "def": "A long seat with room for two or more people."
+    },
+    {
+     "word": "chalk",
+     "def": "A small stick you can use to write on a board."
+    },
+    {
+     "word": "buns",
+     "def": "Small, round kinds of bread."
+    },
+    {
+     "word": "handle",
+     "def": "The part you hold to open a door or pick something up."
+    },
+    {
+     "word": "inch",
+     "def": "A small unit used to say how long something is. One foot has twelve."
+    },
+    {
+     "word": "steady",
+     "def": "To hold something still so it does not move or fall."
+    }
+   ],
+   "read_aloud": "They turned the table a third way and moved it closer to the first one. Lan opened the door under the counter. Then Mai took two chairs and set them out as if people were sitting in them. She walked past with her hands held wide, pretending to carry two big bags.",
+   "questions": [
+    {
+     "q": "What price does Mai give Lan?",
+     "choices": [
+      "Half her usual price",
+      "Her usual price",
+      "The price of two bowls",
+      "A higher price"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When does Lan book the trip?",
+     "choices": [
+      "Before breakfast",
+      "During the lunch hour",
+      "Before Mai's first job",
+      "After Mai's last job"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Lan's sister want the table out?",
+     "choices": [
+      "It is in her way.",
+      "She wants to sell it.",
+      "One leg is broken.",
+      "She wants to paint it."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What makes them turn the table a third time?",
+     "choices": [
+      "A chair is missing.",
+      "The table is too low.",
+      "A woman has trouble getting past.",
+      "The man wants to close the door."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai ask Lan to bring at the end?",
+     "choices": [
+      "Two clean spoons",
+      "Two bowls of soup",
+      "Two bags of rice",
+      "Two more chairs"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai's usual price",
+    "Lan counts her money",
+    "After the last job",
+    "Table out the door",
+    "Room to walk past",
+    "Dinner together"
+   ],
+   "dictation": [
+    "Mai took her bowl to the bench by the door.",
+    "Mai reached Lan's sister's place a few minutes early.",
+    "Mai pulled up a chair at the first table."
+   ]
+  }
+ ]
+}

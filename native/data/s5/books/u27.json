@@ -1,0 +1,629 @@
+{
+ "unit": 27,
+ "title": "The Bell Under the Stairs",
+ "kind": "Mystery",
+ "names": [
+  "Mai",
+  "Binh",
+  "Lan"
+ ],
+ "keys": [
+  "Market's last day",
+  "Missing brass bell",
+  "Squeaky cart",
+  "Bell under stairs",
+  "Loose wall hook",
+  "Sellers share sounds",
+  "Child rings handbell",
+  "Old bell recording"
+ ],
+ "journal": [
+  "Why does Mai want to record the old bell? What do you think it means to her?",
+  "What sound helps you know where you are when you drive for work in your city? Describe where you hear it.",
+  "Imagine you are Mai. What would you say to Lan after seeing the loose hook?",
+  "Think of a street you drive down often for work. If it changed tomorrow, what sound would you miss?"
+ ],
+ "opinion": [
+  "Do you think a sound can tell you more about a place than a photo can? Why?",
+  "Do you think Mai should trust what she hears on her recording more than what people remember? Why?",
+  "Do you think Lan should have told the sellers when she took the bell down? Why?",
+  "Do you think a sound as simple as someone counting change is worth saving? Why?"
+ ],
+ "summary_prompt": "Retell the whole story in your own words, from the missing bell to the last sounds at the market.",
+ "model_summary": "Mai is making a sound map before the old market closes. On its last day, she finds that the brass bell is gone. She and Binh hear a squeaky cart on her recording and find Lan pulling the same cart. Lan shows them the bell under the stairs. She took it down because its hook was loose and the bell could fall. The friends can hardly lift it, so Mai asks the sellers to share their own sounds at closing time. They chop food, call out to people, and count change. Lan lets a child ring a little handbell. Later, Mai plays the sound of the old bell for Binh. He asks to hear it again.",
+ "chapters": [
+  {
+   "id": "s5-u27-c1",
+   "n": 1,
+   "title": "One Last Ring",
+   "pages": [
+    {
+     "text": "On Friday morning, Mai stood outside the old market and held up her phone. A bus went by. Then another bus went by. Then Binh came up behind her and said, right into her phone, \"Good morning, people of the future. Mai is making us late.\"\n\"I can take you out of it,\" Mai said.\n\"People of the future, I take it back.\"\nMai laughed and put her phone down. At fifteen, she could walk through the market with her eyes shut. She knew the little drop in the floor by the west door. She knew the smell of hot bread that meant she had gone one stall too far to buy eggs.\nOn Saturday, the old market would open for the last time. The doors would close at six. The sellers would take their things to the new market or go home.\nMai was making a map of the old place. You would touch a spot on the map and hear what it sounded like to stand there.\nMai had already put a few sounds on the map. There was the sound of the west door when the wind pushed it shut. There was the low hum of the light by the fish stall. There was even the sound of her own feet on the steps, though Binh said that one sounded like somebody falling down with a bag of books."
+    },
+    {
+     "text": "She had saved a big spot by the front door for the brass bell. For years, people inside the market had rung it to call people in from the street. Mai wanted to record it from the place where she used to wait for her mother, with one foot inside the door and one foot out.\n\"You ring it,\" she told Binh. \"I'll stand down here.\"\nHe walked up the two front steps and looked above the door. Then he looked at Mai.\n\"Ring what?\"\nShe went up beside him. The hook was still there, high on the wall. The bell and its long red rope were gone.\nFor a moment, Mai thought she had come in the wrong door. But there was the step with the broken corner. There was the little blue star she had drawn on the wall when she was eight. She put her hand over it. The star was smaller than she remembered.\n\"Maybe someone took it to the new market,\" Binh said.\n\"They left the hook.\"\n\"Maybe the new market has a hook.\"\nMai looked down at her phone. She could see the blank spot on her map. Yesterday, when she'd had time to get the bell, she had gone home to eat. She'd been sure she could get it today."
+    },
+    {
+     "text": "Binh took a step back into the street and looked up again. \"It was there last night. I heard it from the bridge.\"\n\"What time?\"\n\"Just after six. I was on my way home. I stopped because I thought someone was calling me. Then I heard the bell again.\"\nMai put her phone in her pocket. \"Let's find out who was still here.\"\nThe woman at the egg stall was putting eggs into a box. When Mai asked about the bell, she set down the egg in her hand and looked up at the front door.\n\"Oh,\" she said. \"That makes the door look funny.\"\n\"Did you hear it last night?\" Mai asked.\n\"Twice. I was under this table, looking for an egg I'd dropped. Then I heard something else. A little clink. I thought the egg had hit one of the table legs.\"\nBinh looked under the table. \"Did you find it?\"\n\"My foot did.\"\nBinh stood up quickly. The woman laughed and showed him the bottom of her shoe. It was clean.\n\"Where did the clink come from?\" asked Mai."
+    },
+    {
+     "text": "The woman picked up another egg. \"I had my head under a table. It could have come from anywhere. But the man who sells rice was still here. I saw him take his cup to the back to wash it. Ask him. He always takes his time going home.\"\nThe rice seller was eating breakfast out of a white cup. His stall was open, but he had left a chair in the way. He moved it when he saw Mai and Binh.\nMai told him about the sound the woman at the egg stall had heard. He picked up his spoon and let it fall into his cup.\nClink.\n\"Like that?\" he asked.\n\"Maybe,\" said Mai. \"She saw you go past with it.\"\n\"I dropped the spoon in the hall on my way to wash up. I had to get down on my hands and knees. You can ask the cat. She sat there and watched.\"\nBinh looked at Mai. \"Do you want me to find the cat?\"\n\"Only if she can tell us what happened to the bell.\"\nThe man set his cup down. \"I heard it ring. After that, I heard the back door shut. I thought I was the last one here, but there was a light on at the fruit stall when I left.\""
+    },
+    {
+     "text": "They took the long way to the fruit stall because two men were carrying a table through the middle of the hall. On the way, Binh saw a girl with a bag of bread. She stood on the bottom step by the front door and reached up as high as she could.\n\"She wants the rope,\" he said.\nThe girl jumped once. Then she turned to the woman with her. \"Can you lift me?\"\nThe woman looked up and took the girl's free hand. They went inside together. The girl kept looking back at the door until a table got in the way.\nMai had been about that small when her mother first let her ring the bell. She had pulled with both hands and made one thin sound. Then her mother had put a hand over hers, and they'd pulled together. A man across the street had turned around with half a piece of bread in his mouth.\n\"What?\" Binh asked.\nMai could feel herself smiling. \"I hope we find it.\"\nAt the fruit stall, a woman was cutting a big green fruit into pieces. She pushed two pieces across the table when she saw Mai and Binh."
+    },
+    {
+     "text": "\"Try it,\" she said. \"Tell me if it's ready.\"\nBinh took a bite. His eyes went wide. He tried to say something, but all that came out was a small sound through his nose.\n\"One more day, then,\" the woman said, and put the rest of the fruit away.\nMai held her piece in her hand. \"The rice seller said your light was on when he went home. Were you here after the bell rang?\"\n\"I was waiting for my son. He said he'd come at six.\" She looked at Binh. \"What time do you think he came?\"\nBinh had just managed to get his piece of fruit down. \"Seven?\"\n\"Near eight. I turned my light off after a while, but I stayed right here in this chair.\"\nBy eight, the street outside was almost quiet. In an empty hall, Mai thought, you could hear someone set down a cup clear across the room.\nShe leaned closer. \"What did you hear after you turned out the light?\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stall",
+     "def": "A table or small space where someone sells things."
+    },
+    {
+     "word": "hum",
+     "def": "A low sound that goes on and on."
+    },
+    {
+     "word": "brass",
+     "def": "A yellow metal that looks a little like gold."
+    },
+    {
+     "word": "record",
+     "def": "Save a sound so you can hear it again later."
+    },
+    {
+     "word": "hook",
+     "def": "A bent piece of metal you can hang something on."
+    },
+    {
+     "word": "seller",
+     "def": "Someone who gives you things in return for money."
+    },
+    {
+     "word": "clink",
+     "def": "A short, light sound, like a spoon hitting a cup."
+    }
+   ],
+   "read_aloud": "For a moment, Mai thought she had come in the wrong door. But there was the step with the broken corner. There was the little blue star she had drawn on the wall when she was eight. She put her hand over it. The star was smaller than she remembered.",
+   "questions": [
+    {
+     "q": "What is Mai putting on her map?",
+     "choices": [
+      "Prices",
+      "Pictures",
+      "Sounds",
+      "Names"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where was Binh when he heard the bell?",
+     "choices": [
+      "On the bridge",
+      "At the fruit stall",
+      "On the front steps",
+      "At home"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the woman at the egg stall under her table?",
+     "choices": [
+      "She was washing a cup.",
+      "She was looking for a cat.",
+      "She was fixing a leg.",
+      "She was looking for an egg."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who helped Mai ring the bell when she was little?",
+     "choices": [
+      "Binh",
+      "Her mother",
+      "The rice seller",
+      "The fruit seller"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the fruit seller stay so late?",
+     "choices": [
+      "She was cutting fruit.",
+      "She was looking for the bell.",
+      "She was waiting for her son.",
+      "She was moving a table."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Mai's sound map",
+    "The empty hook",
+    "Binh on the bridge",
+    "A clink in the hall",
+    "Mai rings with Mom",
+    "Waiting in the dark"
+   ],
+   "dictation": [
+    "On Saturday, the old market would open for the last time.",
+    "The bell and its long red rope were gone.",
+    "The woman looked up and took the girl's free hand."
+   ]
+  },
+  {
+   "id": "s5-u27-c2",
+   "n": 2,
+   "title": "Wheels in the Dark",
+   "pages": [
+    {
+     "text": "The fruit seller pushed a box of oranges across her table. One orange fell out, and Binh caught it against his shirt.\n“You can keep that one,” she said. “A good catch should get you something.”\nBinh set it back in the box. “How about an answer instead? Did you hear anything after the bell rang last night?”\nThe woman picked up the orange and turned it in her hand. “I heard wheels in the hall. It was long after we closed. I was still here, putting away my fruit.”\n“Did you see who it was?” Mai asked.\n“From back here? I can hardly see you now.” The woman pointed past the boxes at the end of her stall. There was just enough room for one person to get through. “I called out to see if they wanted a hand. The wheels kept going.”\nMai looked toward the front of the market. From here, she could see the empty hook over the door.\n“Which way were the wheels going?” she asked.\n“Toward the back,” the woman said. Then she held the orange out to Binh again. This time he took it."
+    },
+    {
+     "text": "Mai and Binh walked down the hall with their eyes on the floor. Most of it was covered with bits of paper and leaves from the vegetable stalls. People walked past them carrying bags, and a little boy stopped to see what they were looking at.\n“Did you lose money?” he asked.\n“I wish,” said Binh.\nThe boy went on. Mai kept looking. Near the wall, she saw a patch of dry mud. It was about as big as a plate. A narrow line ran through the middle of it.\n“Look at this,” she said.\nBinh got down beside her. He held the orange in one hand and put one finger next to the line. “A wheel could do that.”\nMai followed the mark with her eyes. It went almost straight through the mud and stopped where the floor turned to stone. She looked farther down the hall. The stone was clean all the way to the stairs.\n“So much for following it,” Binh said. He stood up and gave Mai his hand.\nShe took it. “Maybe we can hear where it went.”"
+    },
+    {
+     "text": "Mai led Binh to a place by the wall where they could stand without getting in anyone’s way. She took out her phone.\n“I left it on last night,” she said. “I put it on that low shelf while I helped carry in some boxes.”\nBinh looked at the shelf. “You left your phone there?”\n“I could see it the whole time. Almost the whole time.”\nShe found the recording and pressed play. First came Mai’s own voice, much louder than she had expected.\n“Back hall,” said the voice on the phone. “It’s quiet back here now.”\nRight after that, a box hit the floor with a bang.\nBinh laughed. “Very quiet.”\n“Just listen.”\nThere was a short scrape as Mai moved the phone onto the shelf. After that, they heard her feet move away. For a while there was only a low hum and a few voices from outside. Binh started to pull the skin off his orange. Mai put a hand on his arm. Something was coming through the little speaker, so soft she had to hold the phone closer."
+    },
+    {
+     "text": "There was a low sound, like something rolling over the floor. Then came a little squeak. It came again a few seconds later, louder this time. Mai held the phone between them. The rolling sound grew loud enough to cover the voices outside. Then it began to die away.\nBinh stopped with a piece of orange halfway to his mouth. “Play that again.”\nMai went back a little. This time she closed her eyes. The squeak came three times. The first one sounded far away. The second was clear. By the third one, she could just hear it.\n“Something went right past your phone,” Binh said. “I wonder why it didn’t wake you up.”\n“I was awake.”\n“You know what I mean.”\nMai remembered standing outside with a box in her arms, trying to get through the back door without dropping it. She had heard plenty of things that night. The sound of wheels in the market was so ordinary that she might have heard it and forgotten it.\n“Do you hear a bell on there?” Binh asked.\nMai let the recording go on. A door shut somewhere. Then there was only the hum again."
+    },
+    {
+     "text": "Binh gave Mai half the orange. They ate without speaking. Across the hall, two women were lifting a table. One said she could get her end up if the other would stop standing on her foot. Mai would have recorded that on any other morning.\nShe looked at the empty hook again. She had planned to put the bell at the start of her sound map. A tap on the map would take you to the front door, and you would hear what people had heard from the street for years. After that, you could go wherever you liked.\n“Anyone could have pushed something down the hall last night,” Binh said. He spoke softly, as if he knew she wanted it to be more than that.\n“Sure,” Mai said. “But I’d still like to ask them what they were moving.”\nShe put the phone in her pocket. The women set the table down. For a moment there was a break in the talk around them. From the far end of the hall came a sound so small that Mai might have missed it if she had spoken first."
+    },
+    {
+     "text": "Squeak.\nMai turned. Lan was coming out from beside the stairs, pulling a small cart. She took care of the market, and Mai had seen her move tables and boxes on that cart before. Today there was only a bucket on it. Lan kept one hand on the bucket to hold it steady as she walked.\nThe wheels rolled a little farther. Then came the same high sound.\nBinh looked down at Mai’s pocket. “You can leave it there,” he said. “I hear it too.”\nLan stopped to let a man with two bags pass. When she pulled the cart again, Mai watched the front wheel. It went around once and made the sound just as a dark spot on the wheel came back up. Mai thought of the line in the mud and took a step into the hall.\n“Are you going to ask her?” Binh said.\nMai had known Lan for years. She had gone to her for lost bags, for a chair, even for a glass of water on a hot day. This time she had to say Lan’s name twice before it came out loud enough for Lan to hear."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "patch",
+     "def": "a small area that is different from what is around it"
+    },
+    {
+     "word": "narrow",
+     "def": "with very little room from one side to the other"
+    },
+    {
+     "word": "recording",
+     "def": "sound saved so you can hear it again"
+    },
+    {
+     "word": "scrape",
+     "def": "a rough sound made when one thing moves against another"
+    },
+    {
+     "word": "squeak",
+     "def": "a short, high sound"
+    },
+    {
+     "word": "cart",
+     "def": "something with wheels that you push or pull to carry things"
+    },
+    {
+     "word": "steady",
+     "def": "still and in place"
+    }
+   ],
+   "read_aloud": "There was a low sound, like something rolling over the floor. Then came a little squeak. It came again a few seconds later, louder this time. Mai held the phone between them. The rolling sound grew loud enough to cover the voices outside. Then it began to die away.",
+   "questions": [
+    {
+     "q": "What did the fruit seller hear after the market closed?",
+     "choices": [
+      "A box falling",
+      "Wheels in the hall",
+      "A child crying",
+      "Two women talking"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did the wheel mark end?",
+     "choices": [
+      "At the fruit stall",
+      "Under the stairs",
+      "By the front door",
+      "Where the floor turned to stone"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Mai leave her phone the night before?",
+     "choices": [
+      "On a low shelf",
+      "In a fruit box",
+      "On the stairs",
+      "In her pocket"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What sound kept coming back on Mai’s recording?",
+     "choices": [
+      "A door shutting",
+      "The old bell",
+      "A little squeak",
+      "A box hitting the floor"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who was pulling the cart at the far end of the hall?",
+     "choices": [
+      "Binh",
+      "Lan",
+      "The fruit seller",
+      "A man with two bags"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Wheels after closing",
+    "One mark in mud",
+    "Clean stone floor",
+    "Mai plays the recording",
+    "The squeak comes back",
+    "Lan’s cart squeaks"
+   ],
+   "dictation": [
+    "A narrow line ran through the middle of it.",
+    "The rolling sound grew loud enough to cover the voices outside.",
+    "Lan stopped to let a man with two bags pass."
+   ]
+  },
+  {
+   "id": "s5-u27-c3",
+   "n": 3,
+   "title": "Under the Stairs",
+   "pages": [
+    {
+     "text": "The cart gave another squeak as Lan pulled it past the last table in the hall. Mai looked down at her phone. She had heard that sound three times on the recording from last night. Out here in the light, it seemed like a very small sound to have kept her up half the night.\nBinh put one hand on the end of the cart. Lan stopped and looked back at him.\n“Could you let go of that?” she said. “I've got a box on here that likes to slide.”\nBinh took his hand away. Lan set the box on a table. There was nothing left on the cart but a piece of string.\n“Lan,” said Mai, “what did you move on your cart last night?”\nLan looked at her. “How do you know I moved anything?”\n“I heard the wheel. It makes that same sound every few steps.”\n“I keep meaning to do something about that wheel.” Lan wiped her hands on her pants. “Come with me.”\nLan led them to the stairs at the back of the hall. Mai had sat on the bottom step many times to eat lunch with Binh. She had even left her bag under the stairs once. But she had never paid much attention to the little door there. It was the same gray as the wall, and you had to bend down to see the lock."
+    },
+    {
+     "text": "“Is this where you keep the things people leave behind?” Binh asked.\n“Only if I want them to stay lost,” Lan said. “I can hardly get in here myself.”\nShe took a key from her pocket and unlocked the door. Binh bent down to look over her shoulder. He hit his head on the beam above the door.\n“That was the beam,” Lan said. “It'll be there when you stand up, too.”\nBinh rubbed his head and moved aside. From the hall, Mai could see a pair of old shoes and a brown coat on the floor. Then she saw the round edge of something under the coat.\nLan took the coat by one sleeve and pulled it back. There was the bell. It lay on its side with its open end toward Mai. She had only ever seen it high on the wall. Down here she could see little marks all over the brass. Near the bottom was a spot that was still bright from all the hands that had touched it.\n“Can I?” Mai asked.\nLan nodded. Mai put two fingers on the bright spot. She had thought the bell might feel warm after lying in the coat all night. It was as cold as the floor. She took her hand away and put it in her pocket."
+    },
+    {
+     "text": "“Why'd you take it down?” Binh asked.\n“I saw a crack in the wall beside the hook,” Lan said. “Yesterday it was wide enough to put the end of my key in. When I came back after closing, I found white dust on the floor.”\nMai looked at the coat again. One of its pockets was turned inside out.\n“I was on the bridge when it rang last night,” Binh said. “Who rang it?”\n“I did,” said Lan. “I was up on the ladder trying to get it off the hook. It rang when I lifted it. Then I put my hand inside to stop it from ringing again.”\nMai tried to picture Lan on the ladder with the bell in her arms. She could reach the bottom of the bell with her fingers if she stood on a chair. She had never thought about how someone would get it down.\n“Were you here all by yourself?” she asked.\n“The fruit seller was still out back. I called him in to hold the ladder. He went home as soon as we got it onto the cart.”"
+    },
+    {
+     "text": "“He said he heard wheels,” said Mai. “I thought he meant he was inside.”\n“His house is right behind the market,” Lan said. “With that wheel, he could hear me from his bed.”\nBinh looked back down the hall at the empty cart. “I think I could hear you from mine.”\nLan laid the coat over the bell again. She left the little door open and walked back up the hall. Mai and Binh followed her to the front of the market, where the sun made a wide square on the stone floor.\n“Stand in the doorway a minute, Mai,” she said. “Right where you are. Now look up.”\nMai tipped her head back. It took her a moment to see what Lan was pointing at. There was a white line on the wall where the back of the hook used to sit. The hook had pulled away from that line. Its end pointed down at the top of Mai's head.\n“I wanted one last ring too,” Lan said, “but look where it would have landed.”\nMai stepped back. Just then a woman came in from the street with a little boy. He stopped in the doorway to pick up a coin. His mother held the door open for him while he got down on both knees to reach it."
+    },
+    {
+     "text": "The boy came up with the coin between his fingers. He ran past Mai to show it to his mother. Mai watched the two of them go down the hall.\n“I kept thinking somebody had taken it home,” she said.\n“I thought about taking it to my house,” Lan said. “Then I looked at the steps up to my front door.”\nMai laughed. Lan smiled a little and rested her hand on the door. From somewhere behind them came the sound of a cup being set down hard on a table.\n“What are you going to do with it?” Mai asked.\n“I don't know yet,” Lan said. “This morning I came in and almost pulled the rope before I remembered. I've opened this door with one hand and pulled that rope with the other for years.”\nMai put her hand out where the rope used to hang. She had stood in that spot on her first day with the sound map. She had held her phone so close to the bell that she'd had to cover one ear.\nBack under the stairs, Binh sat on the bottom step while Mai looked into the little room again. The coat had a button that was hanging by a thread. Mai tucked the loose sleeve up off the floor so it wouldn't get caught in the door."
+    },
+    {
+     "text": "“You can leave it open for now,” Lan said. “I'll be right here with my cart.”\nMai took out her phone. She found the part of last night's recording where the bell rang. She was about to play it when Lan reached down and picked up the coat. For a second Mai thought she meant to move the bell again. But Lan only shook the dust off the coat and laid it back down, this time with both sleeves folded in.\n“Did you ever ring it when nobody was here?” Mai asked.\n“Every morning,” Lan said. “I always got here first.”\nDown the hall, someone called for a cup of tea. Someone else called back to ask how much sugar. Mai turned off the screen and sat down next to Binh."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "beam",
+     "def": "a long, strong piece of wood or metal that holds part of a building up"
+    },
+    {
+     "word": "crack",
+     "def": "a thin opening where something has started to break"
+    },
+    {
+     "word": "dust",
+     "def": "very small bits of dirt or other dry things"
+    },
+    {
+     "word": "doorway",
+     "def": "the opening you go through when a door is open"
+    },
+    {
+     "word": "thread",
+     "def": "a very thin string used to make or fix clothes"
+    }
+   ],
+   "read_aloud": "Lan took the coat by one sleeve and pulled it back. There was the bell. It lay on its side with its open end toward Mai. She had only ever seen it high on the wall. Down here she could see little marks all over the brass. Near the bottom was a spot that was still bright from all the hands that had touched it.",
+   "questions": [
+    {
+     "q": "What sound helped Mai recognize Lan's cart?",
+     "choices": [
+      "A bell",
+      "A falling box",
+      "A wheel squeak",
+      "A cup hitting a table"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the bell wrapped in?",
+     "choices": [
+      "An old coat",
+      "A piece of paper",
+      "A dark bag",
+      "A long rope"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Lan take the bell down?",
+     "choices": [
+      "She wanted to clean it",
+      "It was too loud",
+      "She needed the rope",
+      "Its hook was pulling out"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the fruit seller do for Lan?",
+     "choices": [
+      "He opened the little door",
+      "He held the ladder",
+      "He pulled the cart",
+      "He rang the bell"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Lan ask Mai to look up from the doorway?",
+     "choices": [
+      "To see the old rope",
+      "To find a lost coin",
+      "To see where the bell could fall",
+      "To see who was coming in"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "The cart's squeak",
+    "Lan unlocks the door",
+    "Bell under a coat",
+    "Crack beside the hook",
+    "Boy in the doorway",
+    "Lan's morning bell"
+   ],
+   "dictation": [
+    "She took a key from her pocket and unlocked the door.",
+    "She had only ever seen it high on the wall.",
+    "The boy came up with the coin between his fingers."
+   ]
+  },
+  {
+   "id": "s5-u27-c4",
+   "n": 4,
+   "title": "Room for One More",
+   "pages": [
+    {
+     "text": "Binh bent down beside the bell. It was still half wrapped in Lan’s old coat.\n“We could carry it out to the street,” he said. “It could ring down there.”\nMai looked at him. “Have you tried picking it up?”\n“That’s why I said we.”\nThey each put both hands under the bell. Mai counted to three. On three, she pulled as hard as she could. The bell came up about as high as her little finger. Then the coat slipped under her hand, and she set her side down fast. Binh set his side down even faster.\n“How far did we get?” he asked.\n“We’re still under the stairs.”\n“I meant up.”\nMai held up her little finger. Binh looked at it for a moment.\n“You have very small fingers,” he said.\nLan came back with her keys. She looked at their red hands and then at the bell.\n“It can stay right there,” she said.\nThis time, neither of them had anything to say.\nOut in the hall, Mai sat on a bench and opened her sound map. She had drawn the market from above, with little boxes for the stalls and long lines for the walls. By the front door, she had drawn a bell. There was plenty of room beside it. She had been saving that space for the last day."
+    },
+    {
+     "text": "“Hey!” called a woman from the fish stall. “You left your lunch with me again!”\nAcross the hall, a man stopped with a box in his arms. “Did you eat it?”\n“Only the good part!”\nThe man laughed, and the woman held up a bag so he could see she still had it. Mai could hear the smile in the woman’s voice even after she looked down at her map.\nShe put one finger on the fish stall. Then she looked at all the other little boxes. Most of them were empty.\n“Binh,” she said, “what if we ask each seller for one sound?”\n“One sound for what?”\n“For everyone to hear when we close.”\nMai went to the fish stall first. The woman was pouring water into a big white bowl. She listened to Mai, then put the bowl down.\n“One sound?” she said. “You could have twelve from me before I even open.”\nA seller at the next stall heard her and laughed. “Just give her that laugh. We all know that one.”\nThe fish seller turned to him. “And which sound are you giving her?”"
+    },
+    {
+     "text": "He picked up an empty box and held it in front of his face. “I’m busy.”\nThat got a bigger laugh. Mai smiled too, though she was glad when Binh came to stand beside her. It was harder to ask the next person with three people watching.\nThen the fish seller picked up two bowls. She hit one against the other, just hard enough to make a little tap.\n“My girl knows that sound,” she said. “She hears it from the door and knows I’m almost ready to go home.”\nMai wrote *two bowls* beside the fish stall.\nAt the rice stall, a man was putting change into a little metal box. The coins rattled as they fell in. Mai waited until he shut the box before she asked him for a sound.\n“Why would anyone want to hear me count change?” he said.\n“I haven’t heard you do it yet,” Mai said.\n“You just did.”\n“I heard you put it away. That’s different.”\nThe man looked down at his box. A girl who had been waiting beside the stall stood up on her toes to see over the front. She had come with her father, who was still trying to fit a bag of rice into the bottom of their cart."
+    },
+    {
+     "text": "“Do it the way you do for me,” the girl said.\nThe man looked at her. “That takes all day.”\n“No, it doesn’t. You just keep getting it wrong.”\nShe had a wide grin on her face. Mai moved a little to the side so the girl could get closer. The man tipped some coins out into his palm.\nHe put the coins down one at a time. He went fast at first. Then, when he got to seven, he slowed down. At eight, he looked up at the girl. She pressed both hands over her mouth. He put down one more coin and said, very softly, “Nine.”\nHis hand hung over the coins. The girl leaned in. The man picked them all up again.\n“One,” he said.\n“Nine!” the girl cried. “You were at nine!”\n“Was I?” He looked down at his hand as if the coins might tell him. Then he put down another one. “Two.”\nThe girl’s father had stopped trying to fix the bag in his cart. A woman on her way to the door stopped too, with a bag in each hand. By the time the man got back to eight, a little crowd had formed. Mai could hear people counting along in a whisper."
+    },
+    {
+     "text": "At nine, the man looked up again. This time, even the girl’s father called out, “Ten!”\nThe man held up his empty hand. “Who said I had ten?”\nFor a moment, the hall was full of laughter. The girl reached out and began to count the coins herself. Her father left the cart where it was and came to look over her shoulder.\nMai waited for a few people to move away. Then she held up her map so the man could see the little box she had drawn for his stall.\n“Can I put you here?” she asked.\nHe looked at the map. “What are you going to write?”\n“Counting change.”\nHe put one finger beside the box. “Write ‘up to nine.’ So people know what they’re getting.”\nThe seller who had hidden behind his box came over. He held a paper bag by the top and gave it a quick shake. It opened with a soft pop.\n“Would that do?” he asked.\n“Do it again,” said Binh. “I was looking the other way.”\n“You can hear it that way too,” the man said, but he got out another bag."
+    },
+    {
+     "text": "Mai and Binh went down the rest of the hall together. A woman at the far end wanted to call out for hot soup, the way she did when she put out the first bowls of the day. A man with a big knife said he would save something for his last chop. Mai wrote each sound beside its stall and asked the sellers to meet near the foot of the stairs when the market closed.\nWhen they got back to the bench, Binh sat down and held his hands out in front of him.\n“Mine still hurt,” he said.\nMai opened and shut her hands. “Mine too.”\nThey looked at the little door under the stairs. Then Binh moved closer on the bench so he could see the map. Mai had written right up to the edge of the paper.\n“Have we got room for one more?” he asked.\n“Who did we miss?”\n“Lan.”\nMai looked at the space she had saved beside the front door. She wrote Lan’s name there, in small letters, with room after it."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wrapped",
+     "def": "covered by something put around it"
+    },
+    {
+     "word": "bench",
+     "def": "a long seat for two or more people"
+    },
+    {
+     "word": "tap",
+     "def": "a light hit or the sound it makes"
+    },
+    {
+     "word": "coins",
+     "def": "small, round pieces of metal used as money"
+    },
+    {
+     "word": "rattled",
+     "def": "made quick little sounds by hitting against each other"
+    },
+    {
+     "word": "grin",
+     "def": "a big smile"
+    },
+    {
+     "word": "palm",
+     "def": "the inside part of your hand"
+    },
+    {
+     "word": "whisper",
+     "def": "a very quiet way of speaking"
+    }
+   ],
+   "read_aloud": "He put the coins down one at a time. He went fast at first. Then, when he got to seven, he slowed down. At eight, he looked up at the girl. She pressed both hands over her mouth. He put down one more coin and said, very softly, “Nine.”",
+   "questions": [
+    {
+     "q": "Why do Mai and Binh leave the bell under the stairs?",
+     "choices": [
+      "It is too heavy.",
+      "It is too loud.",
+      "The door is locked.",
+      "The coat is wet."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What gives Mai the idea to ask the sellers for sounds?",
+     "choices": [
+      "A girl counts coins.",
+      "Binh opens a bag.",
+      "The fish seller calls across the hall.",
+      "Lan comes back with her keys."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What sound does the fish seller choose?",
+     "choices": [
+      "Water going into a bowl",
+      "Two bowls hitting each other",
+      "A box hitting the floor",
+      "Her friend laughing"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the rice seller do when he reaches nine the first time?",
+     "choices": [
+      "He gives the girl a coin.",
+      "He asks the crowd to leave.",
+      "He calls out ten.",
+      "He picks up the coins and starts again."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Whose name does Mai write beside the front door on her map?",
+     "choices": [
+      "Binh’s",
+      "Her own",
+      "Lan’s",
+      "The little girl’s"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "The bell barely moves",
+    "A call across the hall",
+    "One sound from each seller",
+    "Two bowls tap",
+    "Counting to nine again",
+    "Room for Lan"
+   ],
+   "dictation": [
+    "The bell came up about as high as her little finger.",
+    "The woman was pouring water into a big white bowl.",
+    "The girl reached out and began to count the coins herself."
+   ]
+  },
+  {
+   "id": "s5-u27-c5",
+   "n": 5,
+   "title": "Play It Again",
+   "pages": [
+    {
+     "text": "At closing time, Mai stood in the middle of the hall with her phone in her hand. From there she could see the empty hook above the door. It didn't look strange to her anymore. That was the strange part.\n“Are you ready?” Binh asked.\n“I was ready until everyone started looking at me.”\nHe turned his back to her.\n“What are you doing?” she asked.\n“Now you've got one less person looking at you.”\nMai laughed. A few people near them laughed too, and then the fish seller called, “Who goes first? I've got a bus to catch.”\nThe woman who sold hot soup put up her hand. “Let the man with the knife go first. If he goes after me, everyone will think I'm cutting up my bowls.”\nThe man held up a piece of wood with three deep cuts in it. He set it down in front of him and put a green onion on top.\n“Just do it the way you always do,” Mai told him.\nHe looked down at the onion. “Well, I usually have more than one.”"
+    },
+    {
+     "text": "Someone brought him two more onions. Mai lifted her phone, and the man went to work. Chop, chop, chop. He stopped to push the cut onions to one side, then started again. Mai had walked past him a hundred times without hearing the little break in his rhythm.\nWhen he finished, he held out the onions to the soup woman. “Here. For your last bowl.”\n“My last bowl here,” she said. “Come by my house on Monday and you'll get another one.”\nShe dropped the onions into her pot and called, “Hot soup! Come and get it while it's hot!”\nHer voice went all the way down the hall. An echo came back so softly that Mai wasn't sure she'd caught it on her phone.\nThen someone near the street called, “How much?”\n“It's free if you bring back my blue bowl!” the soup woman shouted.\nA man at the door looked down at the bowl in his hands. It was blue. He walked back into the hall while everyone laughed, and the soup woman took his bowl and filled it again."
+    },
+    {
+     "text": "The man who counted change went next. He had brought nine coins and a little boy to help him. The boy was just tall enough to see over the table if he stood on his toes.\n“One, two, three,” the man began. He went all the way to nine. Then he picked up the first coin and said, “One.”\n“Ten,” said the boy.\nThe man looked at the coin. “Are you sure?”\nThe boy took it from him. “I'm keeping this until you learn.”\nMai had meant to stop the recording after the counting. She kept it going through the boy's answer and the laugh that followed. Behind her, someone said, “He used to do that to you.” She turned just in time to see a woman take her grown son's arm.\nAfter that came the fish seller's call, the sound of a broom on the stone floor, and the soft slap of a shop door as a woman closed it. The broom was so quiet that people in the back leaned forward. Mai could hear Binh breathe beside her. He was trying so hard to be still that she almost laughed again."
+    },
+    {
+     "text": "Lan came out of the little office with something in her hand. It was a handbell, small enough to fit in her coat pocket.\n“I keep this by my desk,” she said. “People ring it when they need me. Sometimes they ring it when they can see I'm already coming.”\n“That's me,” said the soup woman.\nLan smiled and looked around. “Who's the youngest one here?”\nThe boy with the coin pointed to a little girl by the door. She had been sitting on the floor, taking off one shoe and putting it back on. When Lan held out the bell, the girl looked up at her father. He picked her up so she could reach it.\nShe took the bell in both hands and shook it once. The bell gave one bright ring, and the girl went still. For a moment, so did everyone else.\nThen she held it out to Lan. “Your turn.”\n“You did it for me,” Lan said.\nThe girl looked down at the bell again. She gave it one more little shake before she let it go."
+    },
+    {
+     "text": "By the time Mai put her phone in her pocket, the man with the knife had gone back for his piece of wood. He said goodbye to the soup woman on his way out. Then he came back to ask where she lived.\nLan waited at the door while people carried out their bags and boxes. Mai stopped beside her.\n“I got both rings,” Mai said.\n“Did you get what she said?”\n“Every word.”\nLan looked out at the little girl, who was riding on her father's back now. One shoe was coming off again. “I'd like to hear that part sometime.”\nMai took out her phone. “You can hear it now.”\nSo they stood by the door and listened to the short clip together. When the girl's voice came out of the phone, Lan laughed the way she hadn't when everyone was watching.\n“Send me that one?” she asked.\nMai sent it before she went outside. Binh was waiting on the bottom step with his hands in his pockets. He moved over to make room for her.\nAcross the street, a man was walking home with a bag of soup. He held it out from his leg so it wouldn't hit his knee. Mai watched him go past the corner and out of sight."
+    },
+    {
+     "text": "“What goes first on your map?” Binh asked.\nMai had been sure it would be the old bell. Now she thought about the knife, and the boy who'd taken the coin, and the little girl saying, “Your turn.”\n“I don't know yet,” she said. “But listen to this.”\nShe found a recording from the Friday night before, a week before she'd found the hook empty. She'd been standing right here on the step. At the start of the recording, a bike went by and someone called to a friend across the street. Then came the deep sound of the old bell.\nBinh took his hands out of his pockets. Mai could hear the bell getting softer, the way it used to when she was halfway home. Before the last note was gone, Binh leaned a little closer.\n“Play it again,” he said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rhythm",
+     "def": "The way sounds or moves come again and again."
+    },
+    {
+     "word": "echo",
+     "def": "A sound you hear again after it hits a wall or another hard thing."
+    },
+    {
+     "word": "handbell",
+     "def": "A small bell you hold in your hand to ring."
+    },
+    {
+     "word": "clip",
+     "def": "A short piece of sound or video."
+    },
+    {
+     "word": "note",
+     "def": "One sound that a bell, a voice, or a thing that makes music can make."
+    }
+   ],
+   "read_aloud": "She took the bell in both hands and shook it once. The bell gave one bright ring, and the girl went still. For a moment, so did everyone else.\nThen she held it out to Lan. “Your turn.”\n“You did it for me,” Lan said.",
+   "questions": [
+    {
+     "q": "What did the man with the knife cut?",
+     "choices": [
+      "Fish",
+      "Green onions",
+      "Bread",
+      "An apple"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the boy do when the man started counting again?",
+     "choices": [
+      "He walked away.",
+      "He started to cry.",
+      "He rang a bell.",
+      "He took a coin."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Lan usually keep the handbell?",
+     "choices": [
+      "By her desk",
+      "Under a bench",
+      "In her coat",
+      "By the soup pot"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which recording did Lan ask Mai to send her?",
+     "choices": [
+      "The man counting",
+      "The broom on the floor",
+      "The girl with the handbell",
+      "The old market bell"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Binh ask Mai to play again?",
+     "choices": [
+      "The call for soup",
+      "The old bell",
+      "The sound of the knife",
+      "The fish seller's call"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The knife goes first",
+    "One last soup call",
+    "The boy takes a coin",
+    "Lan shares her handbell",
+    "The youngest child rings",
+    "Binh hears the old bell"
+   ],
+   "dictation": [
+    "He stopped to push the cut onions to one side, then started again.",
+    "She took the bell in both hands and shook it once.",
+    "Binh was waiting on the bottom step with his hands in his pockets."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,671 @@
+{
+ "unit": 71,
+ "title": "A Chair in the Shade",
+ "kind": "Podcast interview",
+ "names": [
+  "Mai",
+  "Linh"
+ ],
+ "keys": [
+  "Lunch by the motorbike",
+  "Seven minutes of rest",
+  "Sharing the blue chair",
+  "A second chair",
+  "The blocked shop door",
+  "Shade around the corner",
+  "Time to finish lunch",
+  "An offer to sit"
+ ],
+ "journal": [
+  "Why do seven minutes in the blue chair matter so much to Linh?",
+  "Where do you stop to eat when you drive for work? Write about what it is like to take a break there.",
+  "What does Linh think when the owner takes the chairs inside? Write what you think he was trying to tell her.",
+  "Think of a street you often drive on for work. Where could you take a short break, and what would make that spot work for you?"
+ ],
+ "opinion": [
+  "Do you think a seven-minute break can change the rest of a workday? Why?",
+  "Do you think Linh was right to ask for a second chair? Why?",
+  "Do you think the owner did the right thing when he took both chairs inside? Why?",
+  "Do you think it is worth turning down an order so you can finish lunch? Why?"
+ ],
+ "summary_prompt": "Summarize the whole interview in your own words, from Linh's first break in the blue chair to her offer to the new driver.",
+ "model_summary": "Mai interviews Linh, a delivery driver who often eats lunch beside her motorbike. One hot day, a repair shop owner offers her a blue chair in the shade. She sits for only seven minutes, but she feels better when she gets back on her motorbike. The next week, Linh finds another driver in the chair. At first she wishes he would get up. Then she sees him put half his lunch away and asks the owner if there is room for a second chair.\nFor a while, both chairs sit near the shop door. Then a customer has trouble getting his motorbike past them, and the owner takes the chairs inside. Linh thinks he is angry with her. When she goes back, he shows her a space around the corner. They move the chairs until both are in the shade. A month later, Linh tells Mai she still finds it hard to stop on a busy day, but she gives herself time to finish lunch. When she sees a new driver eating by his motorbike, she offers him a seat.",
+ "chapters": [
+  {
+   "id": "s5-u71-c1",
+   "n": 1,
+   "title": "Seven Minutes",
+   "pages": [
+    {
+     "text": "Mai: This is A Chair in the Shade. I'm Mai, and I'm here with Linh, who delivers food in a busy city in southern Vietnam. Linh, when we first talked, you said you used to eat lunch standing next to your motorbike. Why standing?\nLinh: Well, the seat would burn my legs if the bike had been in the sun. I could put my bag on it, but I couldn't sit on it. Also, I was always about to go somewhere. At least, that's what I told myself.\nMai: Even when you were on your lunch break?\nLinh: I didn't really have a lunch break. I had lunch, and every now and then I had a break. Getting the two together was the hard part.\nMai: Where would you buy your lunch?\nLinh: There was a woman near the market who sold rice and eggs. If she saw me coming, she'd ask, \"One egg or two?\" Most days I'd say one. On the day I met the man with the blue chair, I said two. I'd been thinking about those eggs since ten in the morning."
+    },
+    {
+     "text": "Mai: What do you remember about that morning?\nLinh: The heat. I took my helmet off at my first stop, and the hair under it was wet. I thought, well, it's going to be a long day. By noon I had my rice and eggs, but just as I put the bag on my bike, my phone rang. There was a delivery at a noodle shop two streets away.\nMai: And you took it.\nLinh: Of course. The shop was close, and the address was close too. I'd be back on that same street in ten minutes. I even told the woman who sold me the rice that I'd come back and eat by her door.\nMai: Did she believe you?\nLinh: She said, \"Then I'll see you at two.\" She'd heard me say ten minutes before.\nMai: What happened at the noodle shop?\nLinh: The woman there looked at my order on the phone and called to the man in the back. He looked out at me and held up five fingers. I should have asked him what he meant. Maybe he meant five more orders."
+    },
+    {
+     "text": "Mai: How long did you wait?\nLinh: Long enough to see two people come in, eat, and leave. I stood by the door with my helmet in my hand. One of them had the same noodles I was there to pick up. He left a little in the bowl. I remember looking at that bowl and thinking, how can you leave any?\nMai: Your own food was right there, though. Could you have eaten while you waited?\nLinh: I could have. I even opened the bag. Then the man in the back called out a number, and I thought it was mine. So I closed the bag and went up to the front. It was for someone else. After that I kept thinking my order would be next. You don't want to be the person with a mouth full of rice when they call your number.\nMai: What did you do when they finally called it?\nLinh: I took the noodles and left so fast that I had to go back for my helmet. It was right there by the door, where I'd put it."
+    },
+    {
+     "text": "Mai: And then you went to the wrong address?\nLinh: Yes. I read the address too fast and went to number sixty-one. I remember being glad it was easy to find. There was a green door and a little boy out front with a cup of water. He was giving his feet a drink. You know how kids do that? A little on each foot.\nMai: Did he say anything to you?\nLinh: He went inside and got his dad. His dad said, \"We didn't order anything.\" I said, \"Are you sure?\" That was a silly thing to say. The man looked back into his house, like maybe I knew something he didn't.\nMai: When did you see your mistake?\nLinh: As soon as I took out my phone. It said sixteen. I'd read the six first and put it in the wrong place. By then I was so tired and hungry that I had to look at the number twice more. I said it out loud before I put my phone away. Sixteen. I didn't want to go up to another green door and ask some other man if he was sure about his lunch."
+    },
+    {
+     "text": "Mai: Was sixteen on the same street?\nLinh: Yes, but it was back the way I'd come. I found the number on a narrow door next to a motorbike repair shop. The customer had sent a message asking me to call when I got there. So I called, and she said she was coming down. I could hear a baby crying before she hung up. I thought it might take her a minute to get out the door.\nMai: Where did you wait?\nLinh: Next to my bike. My lunch bag was still warm, so I opened it and took a bite of egg. I had the bag in one hand and my phone in the other. Then my phone started to move in my hand again, and I nearly dropped the egg trying to see who it was.\nMai: Was it the customer?\nLinh: Yes. She wanted to tell me she was still coming. I said, \"Take your time,\" which was easy to say with half an egg in my mouth. Then I heard a chair move behind me."
+    },
+    {
+     "text": "Mai: What did you see when you turned around?\nLinh: A man from the repair shop was pulling a blue chair out of the sun. He put it in the shade by the wall. Then he went back to the bike he'd been working on. I thought he was getting the chair ready for someone who'd left a bike with him.\nMai: What made you realize it was for you?\nLinh: He looked up and said, \"You can sit.\" I pointed at myself, even though there was no one else there. He said, \"Yes, you. Your food's falling out of the bag.\"\nMai: Was it?\nLinh: A little rice had fallen on my shoe. I felt like I'd been caught doing something silly. I told him I was waiting for a customer. He said, \"You can wait sitting down. She'll still find you.\"\nMai: Did you sit right away?\nLinh: No. I was going to tell him I was fine. I got as far as opening my mouth. Then I looked at the chair and thought about how good it would feel to take both feet off the ground for a second."
+    },
+    {
+     "text": "Mai: Both feet? What were you going to do with them?\nLinh: Well, the first thing I did was take my helmet off. I set it on the ground and put my feet up on it for a second. Then it rolled over. The man looked up when he heard it, and I put my feet back down like I'd meant to do that all along.\nMai: Did the customer see any of this?\nLinh: She came out just after that. She had the baby on her shoulder. When I stood up to give her the noodles, she said, \"Oh, you can stay there. I can come to you.\" But I was up already. I gave her the bag, and she went back inside.\nMai: So the delivery was done. What made you stay?\nLinh: My rice was still open on the chair. I could pick it up and walk back to the bike, or I could pick it up and sit down again. I remember looking at the seat of my bike in the sun. That made the choice a little easier."
+    },
+    {
+     "text": "Mai: I'm going to guess you stayed for half an hour.\nLinh: [Laughs.] Half an hour? What would I have done with the other twenty-three minutes?\nMai: Wait. You stayed for seven minutes?\nLinh: Yes. I looked at my phone when I sat back down and again when I got up. I thought maybe the clock was wrong. I'd eaten my rice and the rest of both eggs. I'd had some water. I'd even watched a little brown bird come down to see what I'd dropped. It had time to look at two bits of rice and walk away from both of them.\nMai: That's quite a lunch for seven minutes.\nLinh: It felt long enough for me to finish one thing before I started another. I could take a bite and put my hand down while I ate it. Usually I was getting the next bite ready before I'd even tasted the first one. That day I could taste the pepper on the eggs.\nMai: Did the man talk to you while you ate?\nLinh: No. He worked on the bike. Every so often I'd hear him set a tool down."
+    },
+    {
+     "text": "Mai: Did you say anything to him when you left?\nLinh: I said thanks and picked up the chair to put it back. He asked where I was taking it. I said, \"Back to your shop.\" He said, \"It's already at my shop. You can leave it there.\"\nMai: And was it hard to get back on the bike?\nLinh: A little. The seat was still hot. I had to stand there a moment before I could sit on it. But I'd finished my lunch, so at least I had two free hands. I put one on each side of the bike and got on.\nMai: Do you remember where you went next?\nLinh: I went back to the market. I had another order near the woman who sold me the eggs. She saw the time and called out, \"I told you I'd see you at two!\"\nMai: What did you say?\nLinh: I told her I'd already eaten. She asked if I'd finished both eggs. I said yes, and then I said, \"They were good.\" I bought eggs from her all the time, but I think that was the first time I'd ever told her how they tasted."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "motorbike",
+     "def": "A small road vehicle with two wheels and a motor."
+    },
+    {
+     "word": "helmet",
+     "def": "A hard hat that keeps your head safe."
+    },
+    {
+     "word": "delivery",
+     "def": "The act of taking food or other things to someone."
+    },
+    {
+     "word": "noodles",
+     "def": "Long, thin pieces of food that you cook in water."
+    },
+    {
+     "word": "address",
+     "def": "The number and street name that help you find a place."
+    },
+    {
+     "word": "repair",
+     "def": "To fix something that is broken."
+    },
+    {
+     "word": "shade",
+     "def": "A place where something keeps the sun off you."
+    },
+    {
+     "word": "pepper",
+     "def": "A black or white powder that gives food a hot taste."
+    }
+   ],
+   "read_aloud": "It felt long enough for me to finish one thing before I started another. I could take a bite and put my hand down while I ate it. Usually I was getting the next bite ready before I'd even tasted the first one. That day I could taste the pepper on the eggs.",
+   "questions": [
+    {
+     "q": "Why didn't Linh sit on her motorbike to eat?",
+     "choices": [
+      "The seat was wet.",
+      "The seat was too hot.",
+      "The bike was broken.",
+      "Her helmet was on it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was Linh waiting for at the noodle shop?",
+     "choices": [
+      "Her friend's lunch",
+      "A phone call",
+      "A glass of water",
+      "A customer's order"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Which address did Linh go to first?",
+     "choices": [
+      "Number sixty-one",
+      "Number sixteen",
+      "Number six",
+      "Number ten"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did the man put the blue chair?",
+     "choices": [
+      "By the green door",
+      "Inside the shop",
+      "In the shade by the wall",
+      "Next to the boy"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Linh notice when she ate sitting down?",
+     "choices": [
+      "Her food was cold.",
+      "She could taste the pepper.",
+      "She had lost an egg.",
+      "The rice was too hot."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lunch by the bike",
+    "A long wait",
+    "The wrong house number",
+    "A chair in the shade",
+    "Seven minutes to eat",
+    "The taste of pepper"
+   ],
+   "dictation": [
+    "I stood by the door with my helmet in my hand.",
+    "He put it in the shade by the wall.",
+    "That day I could taste the pepper on the eggs."
+   ]
+  },
+  {
+   "id": "s5-u71-c2",
+   "n": 2,
+   "title": "Someone Else's Turn",
+   "pages": [
+    {
+     "text": "Mai: Last time, you told me about seven minutes in a blue chair. Did you go back the next day?\nLinh: It took me a week to get another order near that shop. But when I saw the name of the street on my phone, I thought, oh, I know where I'm having lunch.\nMai: Had you brought lunch with you?\nLinh: Yes. Rice and an egg. I dropped off the order and bought a little bag of cut fruit from a woman down the street. I remember thinking I'd eat the fruit last. I was making all these plans for a lunch that would take ten minutes.\nMai: You were looking forward to it.\nLinh: I was. There was sweat running down my back by then, and my bag felt like it had a pot of hot water in it. I could see the shade before I could see the chair. I parked by the curb and turned off the motorbike. Then I took two steps toward the shop and saw someone's feet right where I wanted to put mine."
+    },
+    {
+     "text": "Mai: Who was it?\nLinh: Another driver. I'd seen him once or twice picking up food. He was sitting in the blue chair with a white box on his knees. He had one shoe half off. I remember that because I thought, look how easy it is for him to sit there.\nMai: Did he say anything?\nLinh: He said hello. He moved his foot so I could get past, even though I had nowhere to go. I said hello back. I hope I sounded friendly.\nMai: What were you feeling?\nLinh: A little angry. And jealous. I wanted what he had. The chair belonged to the man who owned the shop. He had offered it to both of us. Still, for about two seconds, I was ready to tell this poor man he was in my seat.\nMai: Did you really think of it as your seat?\nLinh: Listen to what I said at the start of this talk. I saw the street and thought I knew where I was having lunch. I didn't even think to look for a place until I'd already bought the fruit."
+    },
+    {
+     "text": "Mai: What did you say to the shop owner?\nLinh: He looked up from a wheel and asked if I'd come for lunch again. I told him I was just passing by.\nMai: Holding your lunch.\nLinh: In one hand. Fruit in the other. I could have said yes. The driver in the chair even looked down the street, like he was trying to see where I might be going.\nMai: Did you leave?\nLinh: I went back to my motorbike. I put the fruit away and opened my lunch. The lid was hard to get off. When it finally came free, a little rice fell onto the seat. I picked it up with my fingers and ate it. And I thought, well, here I am again.\nMai: Right back where you used to eat every day.\nLinh: Yes. I could have stood closer to the shop and had some shade. There was room for that. But I'd just said I was passing by, so there I was in the sun, trying to eat fast enough to make it look true."
+    },
+    {
+     "text": "Mai: Could you see the other driver from there?\nLinh: Yes. He had rice too. He took a bite, then looked at his phone. He put the phone down, took one more bite, and picked the phone up again. I knew that little dance. I do it with my own lunch.\nMai: Waiting to see if there's another order?\nLinh: Yes. And thinking about how long you can wait before you take it. After a minute or so, his phone made a sound. He looked at it and said, very softly, that he could get there in five minutes. I think he was saying it to himself.\nMai: What did he do with his food?\nLinh: He put the lid back on. Most of the rice on one side was still there, with half an egg on top. He folded a napkin around his spoon and put it on the box. Then he held the whole thing flat in one hand while he got his shoe back on. I'd spent all that time looking at his chair. Now I was looking at his lunch."
+    },
+    {
+     "text": "Mai: Did he know you were watching?\nLinh: Well, I asked him if he was done eating. I meant to ask if the seat was free, but that's what came out. He looked down at the box and said he'd finish when he got a chance. Then he asked me to hold it while he opened the bag on his bike.\nMai: So you ended up holding his lunch.\nLinh: For a few seconds. I told him I sometimes ate the rest of mine at four. He said four sounded pretty good. Last Friday he'd found his lunch in his bag when he got home. His wife had made him dinner by then. She asked if he'd like to eat both meals at the same time.\nMai: Did he?\nLinh: I asked him that! He said he ate dinner and put the rice in the fridge. Then he took the box from me, put it in his bag, and left. He'd been there long enough to take his shoe half off. That was about as far as he got.\nMai: And now the chair was free. Did you take it?"
+    },
+    {
+     "text": "Linh: I did. I put my lunch on my knees and took a drink of water. Across the street, a woman on a motorbike was eating bread out of a bag. Every time a car went by, the bag moved and she had to catch it. A man came out of a food shop with two bags for an order. He had a piece of bread in his mouth while he tried to get the bags onto his bike.\nMai: Were they people you knew?\nLinh: I'd never seen the woman before. I think I'd seen the man at another shop. What I knew was how they were eating. I could have told you where the woman would put her bread when she had to use both hands. Right there between the handlebars, if the bag would stay.\nMai: Is that where she put it?\nLinh: Yes. And then she drove away with it still there. I wondered how many people I'd passed doing the same thing while I was looking for somewhere to eat.\nMai: Had you ever talked to other drivers about lunch before that day?"
+    },
+    {
+     "text": "Linh: About where to buy it. We'd tell each other which shops gave you a little more rice for the same money. Once a woman told me which drinks would stay cold in my bag. But I couldn't tell you where she went to drink hers. We had that talk while we were waiting for someone else's food.\nMai: Could you go home for lunch?\nLinh: If I was close, sure. That day I was a long way from home. I could spend half an hour getting there and then have to come right back to the same street. So I sat there eating my egg and thinking about all the places I worked. I knew where to get water. I knew where I could stop to look at my phone. I knew one place where I could sit down and eat without buying anything. And that place had one chair.\nMai: Were you already thinking about asking for another one?\nLinh: I was thinking about what I'd do if that man came back while I was still eating.\nMai: What would you have done?"
+    },
+    {
+     "text": "Linh: I'd have said hello and hoped he'd come back for something he left behind. I still wanted to finish lunch! But I didn't want him to go stand by his bike. It seemed silly that one of us had to do that when there was room for the two of us to sit.\nMai: Did you see another chair in the shop?\nLinh: There was one by a small table inside. It had some papers and a cup on it. I'd seen the owner reach past it to get his water. I kept looking at it as I ate. Then I finished the rice and started on the fruit, so I'd have a reason to sit there a little longer.\nMai: You needed time to think of what to say?\nLinh: Yes. When he gave me the chair the first time, he was in the middle of work. He'd stopped what he was doing to bring it out. Now I was going to ask him to get up and move more things. And I'd told him I was just passing by."
+    },
+    {
+     "text": "Mai: What did you say when you asked him for a second chair?\nLinh: First I told him I'd come back on purpose. He said he knew. I asked how he knew, and he said I'd put my lunch on my knees almost as soon as the other driver left.\nMai: So much for passing by.\nLinh: Yes. We both laughed. Then I asked, would you mind putting out a second chair? I said I'd wanted to sit down when I came by, and I'd seen the other driver leave with half his lunch. If there were two chairs, we could sit down at the same time.\nMai: And then?\nLinh: I started to tell him I could move the cup and the papers myself. He put a hand up because he wanted to say something. So I stopped talking.\nMai: What did he say?\nLinh: He asked where I'd put the second chair. I pointed right next to mine. I could reach out and touch the spot with my foot. That's how sure I was that I'd found room."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sweat",
+     "def": "water that comes out of your skin when you get hot"
+    },
+    {
+     "word": "curb",
+     "def": "the raised edge between the street and the place where people walk"
+    },
+    {
+     "word": "jealous",
+     "def": "unhappy because someone else has something you want"
+    },
+    {
+     "word": "lid",
+     "def": "the top that closes a box or a pot"
+    },
+    {
+     "word": "napkin",
+     "def": "a small piece of paper or cloth you use to clean your hands or mouth as you eat"
+    },
+    {
+     "word": "fridge",
+     "def": "a large box that keeps food cold"
+    },
+    {
+     "word": "handlebars",
+     "def": "the bar you hold with both hands to turn a bike"
+    }
+   ],
+   "read_aloud": "He looked down at the box and said he'd finish when he got a chance. Then he asked me to hold it while he opened the bag on his bike.\nMai: So you ended up holding his lunch.\nLinh: For a few seconds. I told him I sometimes ate the rest of mine at four. He said four sounded pretty good.",
+   "questions": [
+    {
+     "q": "Why did Linh stop after taking two steps toward the shop?",
+     "choices": [
+      "She dropped her fruit.",
+      "She saw someone in the chair.",
+      "The shop was closed.",
+      "Her phone rang."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Linh feel when she saw the other driver sitting down?",
+     "choices": [
+      "Glad he had found her",
+      "Afraid he needed help",
+      "Worried about her order",
+      "A little angry and jealous"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the other driver do with the food he had left?",
+     "choices": [
+      "He saved it in his bag.",
+      "He gave it to Linh.",
+      "He ate it at the shop.",
+      "He gave it to the owner."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Linh wonder after watching the woman ride away?",
+     "choices": [
+      "Where the woman bought bread",
+      "How far the woman had to go",
+      "How many drivers ate that way",
+      "Who the woman was taking food to"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the owner ask when Linh asked for a second chair?",
+     "choices": [
+      "What she had for lunch",
+      "Where she would put it",
+      "When the other driver would return",
+      "Who had moved his cup"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Back the next week",
+    "Someone in the chair",
+    "Lunch by the motorbike",
+    "Half an egg left",
+    "Other drivers eating",
+    "Asking for another chair"
+   ],
+   "dictation": [
+    "I could see the shade before I could see the chair.",
+    "Then he asked me to hold it while he opened the bag on his bike.",
+    "He asked where I'd put the second chair."
+   ]
+  },
+  {
+   "id": "s5-u71-c3",
+   "n": 3,
+   "title": "Too Close to the Door",
+   "pages": [
+    {
+     "text": "Mai: So what did you say when you asked him for a second chair?\nLinh: I said, “Do you have another one of these?” I was sitting in the blue chair, with my feet out in front of me. I pulled them back as soon as I said it. I felt like I was asking for a bigger piece of cake at someone else's house.\nMai: Did you tell him why you wanted it?\nLinh: I said another driver had been there before me. He'd eaten half his lunch and taken the rest away. I thought it would be nice if two people could sit at the same time. The shop owner just said, “Wait here.” Then he went inside.\nMai: How long did he make you wait?\nLinh: About as long as it took you to ask that. He came out with a chair in one hand and a cup of tea in the other. The second chair was brown, with a white mark on the seat. I asked if he wanted me to clean it off. He looked down and said, “That mark's older than my son.”"
+    },
+    {
+     "text": "Mai: Where did he put the brown chair?\nLinh: Next to mine, under the cover at the front of the shop. You know how some shops have a little roof that sticks out over the street? It was like that. There was room to sit out of the sun, and when it rained, you could keep your feet dry if you pulled them in.\nMai: Were the chairs right by the door?\nLinh: Mine was by the wall. The brown one stood between me and the door. From where I was sitting, the way in looked wide enough. The owner took his tea inside, and I watched him walk past the brown chair. He didn't even turn to the side.\nMai: A man with a cup of tea can get through a pretty small space.\nLinh: Yes, well, I wasn't thinking about how wide he was. I was thinking how good it would feel to see someone sit down next to me. I even moved my bag off the brown chair before there was anyone there to ask me to move it."
+    },
+    {
+     "text": "Mai: How long were the two chairs out there before you had a problem?\nLinh: A few days. On the afternoon I'm thinking of, the sun was still hot at three. I'd been carrying people's lunches since eleven, and I still had my own in my bag. When I got to the shop, a driver was sitting in the brown chair, talking to his little girl on the phone. She wanted to know if he'd be home before dark. He said, “Ask me again at five.”\nMai: What did you do?\nLinh: I sat in the blue chair and took out my lunch. He finished his call, and I asked him how old his daughter was. He held up five fingers. Then his phone made a sound, and he stood up. He held up the same five fingers again and said, “That's how many minutes I have to get across town.” I told him I hoped his daughter had better luck with him at five.\nMai: Did he laugh?\nLinh: He did. Then he pulled the brown chair forward to get his bag from behind it. That's where he left it."
+    },
+    {
+     "text": "Mai: Did you see him move it?\nLinh: Yes. I was trying to swallow a big bite of rice so I could say goodbye. By the time I could talk, he was out on the street. I could see the whole front of the shop from there. One man was waiting beside his motorbike. Another man was standing in the doorway, asking what a repair would cost. The shop owner was inside with his hands busy. Then I heard someone coming up behind me.\nMai: The man with the flat tire?\nLinh: Yes. He was walking his motorbike so slowly that at first I thought he was looking for a place to park. Then I saw how low the back of the bike was. The tire was flat at the bottom, right where it met the ground. He stopped by the door and called inside to ask if they could fix it.\nMai: Could the owner hear him over the other man?\nLinh: He heard him. He looked up and called, “Bring it in.” I took another bite of rice."
+    },
+    {
+     "text": "Mai: When did you see that he couldn't get through?\nLinh: When he tried to turn. He had to squeeze between the brown chair and his motorbike. He could get his body past, but then the handlebars got close to the wall. He turned them the other way, and the bike caught the back of the chair. I heard the chair scrape across the floor.\nMai: Did he say anything to you?\nLinh: He said, “Could you get that?” He said it so low it was almost a whisper. I think he was saving his breath for the motorbike. I put my lunch on the blue chair and took hold of the brown one. But when I pulled it toward me, I caught one of its legs against my own foot.\nMai: So now you couldn't move either.\nLinh: I could move. I just had to put the chair down first, and that was the one thing I didn't want to do. I wanted to get it out of his way so fast that I made him stand there even longer. Finally I put it down, moved my foot, and picked it up again."
+    },
+    {
+     "text": "Mai: Where did you put it?\nLinh: Out near the street. The man got his motorbike into the shop. Once he could let go with one hand, he looked back at me and said, “Thanks.” I wanted to say something back, but all I could think about was that he'd had to ask me to move the chair in the first place.\nMai: What was the owner doing?\nLinh: He came to the front, took the brown chair from me, and carried it inside. Then he came back for the blue one. My lunch was still on it. He waited while I picked up the box. I remember trying to find the lid. It was right there, under the box, but I was looking on the ground for it.\nMai: Did he help you look?\nLinh: He said, “It's in your hand.” And it was. So I closed the box and put it in my bag. He carried the blue chair inside, too. I watched him set it down by the wall. That was the first time I'd seen that spot empty since he'd brought the chair out for me."
+    },
+    {
+     "text": "Mai: What did you do after he took the chairs inside?\nLinh: I went to my motorbike. My phone made a sound, and I pulled it out just to stop the sound. I didn't even read the screen. I was halfway home before I turned the sound back on.\nMai: You went straight home?\nLinh: Yes. I took my lunch upstairs and put it on the table. Then I stood there eating out of the box. I had a chair right behind me. It took about three bites before I saw what I was doing.\nMai: What were you thinking about on the way home?\nLinh: I kept seeing him carry the blue chair in. I thought he was angry with me for asking for the other one. By the time I got home, I'd even decided he wished he'd never brought out the first chair.\nMai: Did you tell anyone about it that night?\nLinh: My sister called. I said, “I think I lost my place to sit.” She asked if the shop had closed. I said no. Then she waited for me to tell her what had happened. I told her what I thought had happened."
+    },
+    {
+     "text": "Mai: What did you actually hear him say?\nLinh: That the chairs couldn't stay there.\nMai: Those were his words?\nLinh: Let me think. He said, “I need this space clear.” He said it when he came back for the blue chair. Then, after he put it inside, he said my name.\nMai: You hadn't mentioned that. What did he say after your name?\nLinh: I don't know. I was already picking up my helmet. I remember him starting to say something else, but I called out that I had to go. I didn't have to go. There was no order on my phone that I'd said yes to. I just wanted to get away before I heard the rest.\nMai: What did you think the rest would be?\nLinh: I thought he'd say, “Please don't come back here to eat.” I could almost hear him saying it.\nMai: Even now, when you know you walked away first?\nLinh: Yes. Isn't that strange? I can hear the words I made up better than I can hear him saying my name. Give me a second. I never really thought about where I cut him off."
+    },
+    {
+     "text": "Mai: How far away were you when you called out that you had to go?\nLinh: A few steps. My motorbike was right in front of the shop. I could still see him when I put on my helmet. He had one hand on the back of the blue chair. I thought he was standing there waiting for me to leave. Now that we're talking about it, I think he might have been waiting for me to turn around.\nMai: Did you go past the shop again that evening?\nLinh: No. I thought about it after dinner. The shop isn't far from my place. I could have walked over in the time it took me to wash the dishes and find things to put away. I put away things that were already where they belonged.\nMai: Did your sister have anything to say about all this?\nLinh: She said, “If you see him tomorrow, give him time to get to the end of his sentence.” Well, that sounded easy enough while I was standing in my own kitchen with a dry plate in my hand."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "tire",
+     "def": "the round black part around a wheel that touches the road"
+    },
+    {
+     "word": "swallow",
+     "def": "to make food or drink go down from your mouth"
+    },
+    {
+     "word": "doorway",
+     "def": "the opening you go through to enter or leave a room or building"
+    },
+    {
+     "word": "squeeze",
+     "def": "to move through a space that is almost too small"
+    },
+    {
+     "word": "scrape",
+     "def": "to rub hard against something, often making a rough sound"
+    },
+    {
+     "word": "whisper",
+     "def": "a very quiet way of speaking"
+    }
+   ],
+   "read_aloud": "I don't know. I was already picking up my helmet. I remember him starting to say something else, but I called out that I had to go. I didn't have to go. There was no order on my phone that I'd said yes to. I just wanted to get away before I heard the rest.",
+   "questions": [
+    {
+     "q": "Why did Linh ask for a second chair?",
+     "choices": [
+      "She wanted to keep her bag off the floor.",
+      "She wanted two people to be able to sit.",
+      "She wanted to give it to her sister.",
+      "She wanted a chair closer to the wall."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the other driver pull the brown chair forward?",
+     "choices": [
+      "To make room for a customer",
+      "To sit closer to Linh",
+      "To get out of the sun",
+      "To get his bag"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why was the customer pushing his motorbike?",
+     "choices": [
+      "It had a flat tire.",
+      "He had lost his key.",
+      "He was saving time.",
+      "He was moving it into the sun."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Linh think when the owner took the chairs inside?",
+     "choices": [
+      "He was closing early.",
+      "He wanted to clean them.",
+      "He was angry with her.",
+      "He needed a place to eat."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why didn't Linh hear what the owner meant to say after he called her name?",
+     "choices": [
+      "Her phone was too loud.",
+      "She called out that she had to go.",
+      "The customer began to talk.",
+      "The owner went to the back of the shop."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Two chairs out front",
+    "Driver moves brown chair",
+    "Customer with flat tire",
+    "Both chairs go inside",
+    "Linh thinks he's angry",
+    "Leaves before he finishes"
+   ],
+   "dictation": [
+    "The second chair was brown, with a white mark on the seat.",
+    "I could see the whole front of the shop from there.",
+    "I was halfway home before I turned the sound back on."
+   ]
+  },
+  {
+   "id": "s5-u71-c4",
+   "n": 4,
+   "title": "Around the Corner",
+   "pages": [
+    {
+     "text": "Mai: You went back to the repair shop the next morning. How far did you get before you wanted to turn around?\nLinh: I wanted to turn around before I even got off my motorbike.\nMai: That bad?\nLinh: I parked where I always parked, and I sat there with my helmet on. I could see him working. He hadn't seen me yet. I thought, I can just start the motorbike again. He'll never know I came.\nMai: What were you afraid he'd say?\nLinh: That he was sorry he'd ever put the blue chair out. I could hear him saying it in my head. I'd heard it so many times since the day before that it almost felt like he'd said it to my face.\nMai: What made you get off the bike?\nLinh: He looked up and raised his hand. So I raised mine. Then I thought, Well, now if I leave, that's going to be even more awkward.\nMai: Did he come out to meet you?\nLinh: No. He went right back to work. I had to walk in."
+    },
+    {
+     "text": "Mai: Did you have something ready to say?\nLinh: Oh, I had a whole speech. I was going to say I'd only asked for a second chair because I'd seen another driver save half his lunch. Then I was going to say I could see now that two chairs were too much. I was halfway through my first sentence when he put his hand up.\nMai: What did he say?\nLinh: He said, \"Linh, I need the door clear. A man with a flat tire has enough trouble getting here. He shouldn't have to ask someone to move before he can get inside.\"\nMai: How did that feel to hear?\nLinh: My face got hot. I'd seen that man push his motorbike past the chair. I'd pulled my feet in, like that was going to help. There was still a whole chair in his way.\nMai: What did you say?\nLinh: I said, \"I'll stay out of the way from now on.\" I thought we were done. Then he said, \"Don't go yet.\" I'd already taken a step toward the street."
+    },
+    {
+     "text": "Mai: What did he want to show you?\nLinh: He took me around the corner. There's a narrow space beside the shop. I'd seen it from the street, but I'd always thought it belonged to the house next door. He said it was his. He kept a bucket there, and there was an old drain in the ground where he poured out dirty water.\nMai: Did he say you could sit there?\nLinh: He said, \"Do you think anybody would want to sit here?\" I looked around. There was a bit of paper blowing back and forth by the wall. It was dusty. But I could stand there and hear him talk without having to raise my voice over the road.\nMai: How much room was there?\nLinh: I held my arms out to see. He said, \"What are you doing?\" I said, \"I'm trying to be two chairs.\"\nMai: Did you fit?\nLinh: I did until I stuck my feet out. Then I decided we should try it with real chairs.\nMai: So he still had both of them?"
+    },
+    {
+     "text": "Linh: Yes. He'd put them inside, one on top of the other. I took the blue one, and he brought the other one out. I put mine down first. One leg was right on the edge of the drain. When I sat, the chair moved a little under me. I got up so fast he thought I'd seen a mouse.\nMai: Where did you put it after that?\nLinh: A little farther along the wall. I pushed down on the seat with both hands to see if it was steady. Then I sat and asked him to walk past me with his bucket. I kept my feet where I'd normally put them when I ate.\nMai: Could he get through?\nLinh: Yes. He even went back the other way because I'd asked him to try with the bucket in his other hand. Finally he said, \"Linh, if I drop this bucket, it's going to be because you made me carry it all morning.\"\nMai: Was there any water in it?\nLinh: A little. You could hear it.\nMai: What about the second chair?"
+    },
+    {
+     "text": "Linh: We put it beside the blue one. I sat in that one, too. Both seats were in the shade. I remember thinking I'd like to eat there that day, so I went out to work and came back a little before noon. The shop owner was eating inside. He asked me to tell him how it went.\nMai: How long did it take to find a problem?\nLinh: About as long as it took to open my lunch. I always took the blue chair, so that was where I sat. Then I put my bag on the other seat. A few minutes later, I looked over and saw a little patch of sun on my bag. By noon the whole seat was in the sun.\nMai: Would you have sat there to eat?\nLinh: If it were the only chair going, maybe. But your legs get hot enough when you ride all morning. A seat that's been in the sun can make you wish you'd stayed on your feet.\nMai: Did you finish eating before you moved it?\nLinh: I tried. I'd put my lunch on my knees and taken one bite. Then I caught myself looking at the ground to see where the shade ended. I put my lunch back in my bag and picked up the second chair."
+    },
+    {
+     "text": "Mai: Where could it go?\nLinh: I moved it closer to the blue one. Then I sat back down and tried to open my lunch again. My arm hit the back of the other chair. I thought about the man with the flat tire. I could hear myself telling some poor driver to pull their arms in so I could eat.\nMai: So you moved it again?\nLinh: I turned it so it faced me and set it farther down the wall. There was shade there. The seats ended up far enough apart that I could set my bag on the ground between us. I got pretty good at opening that lunch by then. I got to open it three times.\nMai: Did the owner come out to see where you'd put it?\nLinh: He did. He had a little piece of white chalk in his hand. He uses it at work. He wanted to make a mark on the ground by each chair so he'd know where to put them the next day.\nMai: And did he?\nLinh: He gave me the chalk. I bent down with it and thought for a second about where my feet would go. Then I drew two little lines. When I stood up, he was looking at me and smiling."
+    },
+    {
+     "text": "Mai: What was he smiling about?\nLinh: I asked him that. He said, \"You know I can move a chair by myself, right?\" I said, \"Well, you wanted to know where to put them.\" He picked up the blue chair, set it back in the same place, and said, \"How's that?\"\nMai: What did you say?\nLinh: I said it was fine. Then I moved it a tiny bit with my foot. I don't think he saw me do that.\nMai: You had work that day. Why spend all that time moving chairs when you could take another order?\nLinh: I did think about leaving. While I was moving the second chair, my phone rang in my bag. I knew what it was. I almost set the chair down right there to look. An extra order can pay for lunch. On a slow day I think about every order I let go.\nMai: What kept you there that time?\nLinh: I knew where I'd eat if I left. I'd pull up somewhere and take a few bites beside my motorbike. Then I'd close the lid as soon as the phone rang. I'd been doing that for months. The day I read the address wrong, I'd only eaten a little of my lunch. I had to call the customer twice. By the end of the second call he was standing in the street looking for me."
+    },
+    {
+     "text": "Mai: Were you thinking about him while you moved the chair?\nLinh: A little. Mostly I was thinking about how good it would feel to finish a meal while it was still warm.\nMai: You already had a place to sit that day. You could have left the second chair in the sun.\nLinh: I could have. But I kept thinking about the driver who'd saved half his lunch. When he got up that day, I was so glad to get the blue chair that I hardly looked at him. I remember his hands, though. He had to hold his lunch closed with one hand while he put on his helmet with the other.\nMai: Did you see him that day around the corner?\nLinh: No. I ate by myself. I could hear the owner talking to a customer out front. The customer rolled his motorbike in while I was eating. I heard it go all the way inside. Nobody had to get up.\nMai: Did you finish your lunch?\nLinh: Yes. I stayed a little longer, too. I drank some water and looked at the other chair. From the street, you couldn't see either seat. I thought about the next driver who might come by. They'd have to know to look around the corner."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "awkward",
+     "def": "making you feel uncomfortable or unsure how to act"
+    },
+    {
+     "word": "narrow",
+     "def": "With little space from one side to the other."
+    },
+    {
+     "word": "drain",
+     "def": "A hole that water can run down."
+    },
+    {
+     "word": "dusty",
+     "def": "Covered with fine, dry dirt."
+    },
+    {
+     "word": "steady",
+     "def": "Staying in place without shaking or moving."
+    },
+    {
+     "word": "patch",
+     "def": "A small area that looks or feels different from the area around it."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick used to write or draw on a board or the ground."
+    }
+   ],
+   "read_aloud": "Linh: A little farther along the wall. I pushed down on the seat with both hands to see if it was steady. Then I sat and asked him to walk past me with his bucket. I kept my feet where I'd normally put them when I ate.",
+   "questions": [
+    {
+     "q": "Why did the owner need the shop door clear?",
+     "choices": [
+      "He wanted more sun.",
+      "Customers needed room to bring motorbikes in.",
+      "He wanted to wash the chairs.",
+      "Drivers needed a place to park."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Linh check that the owner could get past her chair?",
+     "choices": [
+      "She pushed a motorbike past it.",
+      "She drew a line on the ground.",
+      "She held out both arms.",
+      "She asked him to walk past with his bucket."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happened to the second seat by noon?",
+     "choices": [
+      "It was in the sun.",
+      "It fell into the drain.",
+      "It got wet.",
+      "Someone took it inside."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Linh draw two lines with chalk?",
+     "choices": [
+      "To show where the sun reached.",
+      "To keep people away from the drain.",
+      "To show where the chairs went.",
+      "To mark a place for bags."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Linh keep working on the second chair?",
+     "choices": [
+      "She wanted to take it home.",
+      "She wanted another driver to have a place to eat.",
+      "She wanted to sit closer to the street.",
+      "She wanted to leave her bag on it."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Hard to go back",
+    "Keep the door clear",
+    "Space around the corner",
+    "Sun on one seat",
+    "Chalk marks for chairs",
+    "Room for another driver"
+   ],
+   "dictation": [
+    "I could see now that two chairs were too much.",
+    "I pushed down on the seat with both hands to see if it was steady.",
+    "Mai: You went back to the repair shop the next morning."
+   ]
+  },
+  {
+   "id": "s5-u71-c5",
+   "n": 5,
+   "title": "Your Lunch Can Wait",
+   "pages": [
+    {
+     "text": "Mai: Let's go forward a month. It's a workday, and I'm coming with you. Where do we start?\nLinh: At my front door. And if you're coming with me, could you hold it open? I've got my bag in one hand and my lunch in the other.\nMai: What's for lunch?\nLinh: Rice, an egg, and some green beans. I put two eggs in the pan that morning, but I ate one while I was waiting for the rice. I was already hungry.\nMai: Did you know you'd eat at the repair shop?\nLinh: I hoped so. But I don't always work near that street. That morning I took a man his breakfast, then I brought three cups of tea to a woman at a store. I could see the repair shop from where she stood.\nMai: So you rode right over?\nLinh: I looked at the time. It was ten in the morning. Even I thought that was a little early for lunch. Then my phone gave a buzz, and by the time I looked up again, the woman had gone inside."
+    },
+    {
+     "text": "Mai: What did the phone say?\nLinh: Someone wanted soup. I went to pick it up, and there were six other drivers waiting at the same place. One of them said, 'If you want a seat, there's one inside.' I took a step toward the door. Then he said, 'Oh, that's where I left my bag.'\nMai: Did he go and get it?\nLinh: He did. And just as I sat down, my soup was ready. I think I got about as much rest as it takes to say, 'Is this my soup?'\nMai: Was the whole morning like that?\nLinh: Pretty much. The lunch rush started early. At one place, a woman had to call my name twice. I was looking at a plate of rice on the table next to me. I could see the steam coming off it. The man who'd paid for it was still talking on his phone.\nMai: Oh, come on. Eat your rice, man.\nLinh: That's just what I thought. Then I remembered I had rice of my own. I'd been carrying it around for four hours."
+    },
+    {
+     "text": "Mai: Where were you when you finally stopped?\nLinh: I was one street away from the repair shop. I'd just left some food with a man who worked upstairs. He came down to get it in his socks. He said, 'I'd ask you to come up, but I've only got one bowl.' I said, 'You're all right. I've got my own lunch.' And as soon as I said it, I thought, well, I could go and eat it.\nMai: Was the blue chair free?\nLinh: Both chairs were free. I could hear the shop owner working around the corner. He called out, 'Is that you, Linh?' I said yes. He said, 'Good. I left my cup on the blue chair. Can you bring it here?'\nMai: You didn't even get to sit down first.\nLinh: No, but I got to see what he was doing. He had a motorbike right in the middle of the door. There was room for him to walk all the way around it. I gave him his cup and went back to my chair.\nMai: When you say 'my chair,' do you still feel that way about it?"
+    },
+    {
+     "text": "Linh: A little. I like the blue one. The other one is good, too, but the blue one is just the right height for me. I can put my feet flat on the ground. I set my bag on the other chair and opened my lunch.\nMai: Did the phone go off as soon as you opened it?\nLinh: Before I got the lid all the way off. I looked. It was a good order. The food was close, and the place it had to go was close, too. I even knew which side of the street to stop on.\nMai: So what did you do?\nLinh: I turned the phone over on my leg. Then I turned it right back. I could still take the order. I had my finger right there, over the little place you press. And I heard myself say, 'Your lunch can wait.' I say that to myself all the time. That day I could hear how tired I sounded.\nMai: What made you put the phone down again?\nLinh: I picked up a bite of egg. That was all. I had the phone in one hand and my food in the other. The egg was good. There was a little pepper on it. Then I took a bite of rice, and when I looked back at my phone, the order was gone."
+    },
+    {
+     "text": "Mai: How did you feel when you saw that?\nLinh: For a second, I wanted it back. I thought about how much it would have paid. I'd planned to buy cooking oil on my way home, and I knew what it cost. Then I put the phone inside my bag. I could still hear the street, but I couldn't see the screen.\nMai: And you finished the rice?\nLinh: I ate every bit of it. There was one green bean left in the corner of the box. I went after it. Then I drank some water and sat there with both hands empty. It felt so good to have nothing in my hands for a minute.\nMai: What happened when you went back to work?\nLinh: I took an order for two bowls of soup. I had to wait for them, and while I waited, I thought, I could have taken that first order and been done with it by now.\nMai: After all that, you were still thinking about it?\nLinh: Yes. And then the woman at the soup place asked if I'd eaten. Usually I say, 'Later.' This time I got to say, 'Yes, I have.' She said, 'Good,' and went back to pouring soup. I wanted to tell her about the egg. I think I was just pleased that I'd tasted it."
+    },
+    {
+     "text": "Mai: Did the rest of the day feel different?\nLinh: Well, I still got hot. I still had to go back to a house because I'd stopped one door too soon. But when the woman who lived there came out, I could laugh about it with her. She said, 'Did you ring next door?' I said, 'Twice.' She said, 'Oh, he'll be at his window now. Give him a little wave when you go.' So I did.\nMai: Did you go back to the shop that day?\nLinh: Yes, a little after two. I'd just dropped off some food nearby, and I wanted a drink of water. I sat in the blue chair and put my bag on the other one again. Then I saw a driver across the street. He'd stopped beside his motorbike. He had his lunch in one hand, and he was trying to get his phone out with the other.\nMai: Did you know him?\nLinh: I'd never seen him before. He put the phone away, took one bite, and took the phone out again. Then a bus went by, and when I could see him again, he was trying to fold the paper around his food with one hand. It kept falling open."
+    },
+    {
+     "text": "Mai: What did you do?\nLinh: I took my bag off the second chair and put it between my feet. Then I called out, 'There's a seat over here.' He looked behind him. I said, 'Yes, you. Bring your lunch.'\nMai: Did he come right over?\nLinh: He looked down the street first. I thought he hadn't heard me, but he was waiting for a bus to pass. Then he came across with his lunch still open in his hand. He stood by the empty chair and asked if it was all right to sit there. I said, 'Yes. The man who owns the shop put it here for us.'\nMai: What did he say then?\nLinh: Oh, this still makes me laugh. He looked at the chair, then at his food, and said, 'Do I have time to finish my whole lunch?' He asked me like I was the one who sent out the orders.\nMai: What did you tell him?\nLinh: I said, 'I don't know. How much have you got left?' He showed me. It was a piece of bread with meat inside, and he'd only eaten the end of it. I said, 'Well, you'd better sit down.' So he sat. I started to get up, and he said, 'You can stay. I eat better when someone's eating with me.'"
+    },
+    {
+     "text": "Mai: But you'd already finished your lunch.\nLinh: I told him that. He said, 'Water counts.' So I took another drink. We sat there for a while. He told me he'd started driving that week, and he was still trying to work out where to stop on some of the busy streets. He asked if I'd ever left food at the wrong door. I said, 'How much time have you got?'\nMai: Did he finish his lunch?\nLinh: All of it. The last bit of meat fell into the paper, and he picked it up with two fingers. Then he turned his phone over and said, 'Oh. There you are.' An order had just come in. He took it, thanked me, and went back across the street.\nMai: What did you do with your bag when he left?\nLinh: I left it where it was. A few minutes later, another driver came around the corner. She had a bowl in both hands. She looked at me, then she looked at the chair. I moved my feet so she could get past."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "buzz",
+     "def": "A low sound like the sound a phone makes when it shakes."
+    },
+    {
+     "word": "rush",
+     "def": "A short time when many people want something at once."
+    },
+    {
+     "word": "steam",
+     "def": "The white cloud you can see above very hot food or water."
+    },
+    {
+     "word": "pouring",
+     "def": "Making water, soup, or another drink or food flow out of something."
+    },
+    {
+     "word": "fold",
+     "def": "To turn one part of a piece of paper over another part."
+    }
+   ],
+   "read_aloud": "I ate every bit of it. There was one green bean left in the corner of the box. I went after it. Then I drank some water and sat there with both hands empty. It felt so good to have nothing in my hands for a minute.",
+   "questions": [
+    {
+     "q": "What did Linh bring for lunch?",
+     "choices": [
+      "Two bowls of soup",
+      "Rice, an egg, and green beans",
+      "Bread and meat",
+      "Rice and fish"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Linh want to take the order that came in at lunch?",
+     "choices": [
+      "The shop owner asked her to take it.",
+      "It was her last order of the day.",
+      "It came from someone she knew.",
+      "The food and the next stop were both close."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Linh put her phone after the order was gone?",
+     "choices": [
+      "Inside her bag",
+      "Under the blue chair",
+      "On her motorbike",
+      "Beside the owner's cup"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the new driver ask before he sat down?",
+     "choices": [
+      "Where can I get some water?",
+      "How long have you worked here?",
+      "Do I have time to finish my whole lunch?",
+      "Can I take this chair across the street?"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Linh do with her bag after the new driver left?",
+     "choices": [
+      "She put it back on the second chair.",
+      "She left it between her feet.",
+      "She took it into the shop.",
+      "She hung it on her motorbike."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A busy morning",
+    "Lunch around the corner",
+    "A good order",
+    "The last green bean",
+    "Room for another driver",
+    "Time to finish lunch"
+   ],
+   "dictation": [
+    "I set my bag on the other chair and opened my lunch.",
+    "There was one green bean left in the corner of the box.",
+    "I moved my feet so she could get past."
+   ]
+  }
+ ]
+}

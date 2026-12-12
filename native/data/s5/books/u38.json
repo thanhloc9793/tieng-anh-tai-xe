@@ -1,0 +1,672 @@
+{
+ "unit": 38,
+ "title": "A Day in a Town Long Ago",
+ "kind": "Social history",
+ "names": [
+  "United States"
+ ],
+ "keys": [
+  "Water from a well",
+  "Cooking on a stove",
+  "Fixing broken tools",
+  "Children helping with work",
+  "One room for school",
+  "Wagons on muddy roads",
+  "Evenings by lamplight",
+  "Neighbors helping each other"
+ ],
+ "journal": [
+  "What did the family do before breakfast? Describe two jobs.",
+  "What do you check before you start driving for work in your city? Write about one thing you do and why.",
+  "Describe what the younger and older children do at the same time in the schoolroom.",
+  "Think of a day when heavy rain slowed you down at work. What did you do?"
+ ],
+ "opinion": [
+  "Do you think you would mind getting up early to carry water every day? Why?",
+  "Do you think fixing a farm tool would be an interesting job? Why?",
+  "Do you think children of different ages can learn well in one room? Why?",
+  "Do you think waiting for a muddy road to dry would be worth it? Why?"
+ ],
+ "summary_prompt": "Summarize a day in the town from morning to night, using details from all five chapters.",
+ "model_summary": "In a small farming town in the United States in the 1870s, people had work to do before they could eat breakfast. They carried water from a well and lit a fire in the stove. During the day, some people worked in fields. Others washed clothes by hand or fixed tools, and children helped with jobs such as feeding chickens. At school, one teacher taught children of different ages in the same room. Some children read out loud while others did sums. A trip to the store could take longer when rain made the roads muddy. People bought things like salt and cloth and stopped to share news. After supper, families read or mended clothes by the light of an oil lamp. When someone fell sick, neighbors sometimes brought food to help the family get through the day.",
+ "chapters": [
+  {
+   "id": "s5-u38-c1",
+   "n": 1,
+   "title": "Before Breakfast",
+   "pages": [
+    {
+     "text": "Rose woke to the sound of her father looking for his shoes. He found one under a chair. The other was under the bed, where Rose’s little brother had left it the night before.\n“Sam,” Rose called across the room, “did you have a good time wearing Pa’s shoes?”\nSam pulled the cover over his head. “I could walk in them if I held on to the wall.”\nIt was still dark outside. The floor was cold under Rose’s feet, so she dressed sitting on the edge of the bed. From the kitchen came the sound of a small iron door opening. Pa was at the cookstove, the big stove the family used to cook their meals.\nIt was the 1870s in a small farming town in the United States. Rose and her family are made up, but their morning jobs were real. A family with a stove like theirs needed wood to make it hot. A family that got its water from a well had to go outside to get it. At Rose’s house, both jobs began before anyone sat down to eat."
+    },
+    {
+     "text": "The kitchen was almost as cold as the bedroom. Rose stood beside her father and looked into the stove. All she could see was gray ash, the soft dust left after wood burns. Pa moved some of it aside with a small iron tool. Under it, a few coals from last night’s fire still glowed red.\n“Hand me some of those little sticks,” he said.\nRose took them from the box beside the stove. She had helped fill the box the night before. The wood inside was dry, even though it had rained in the night. Pa laid the thin sticks over the coals. Rose watched until a little flame began to jump from one stick to the next. Then Pa added a thicker piece of wood and shut the iron door.\n“Can I warm my hands now?” Sam asked from the kitchen door.\n“Give it a minute,” Pa said. “You two can get the water while the stove heats up.”\nOn a shelf near the table stood the pail that held their drinking water. Sam picked it up and looked inside. There was just enough water left to cover the bottom."
+    },
+    {
+     "text": "Outside, Rose could just see the houses across the road. Beyond them were open fields. The rain had left little pools in the road, and Sam stepped right into one before he saw it.\n“Now one foot’s awake,” he said.\nThe well stood behind the house. It was a deep hole with stone sides. There was water far down in it, where the light of the morning could not reach. A pail hung from a rope at the top. Rose let the rope slide through her hands until she heard the pail hit the water. Then she pulled it up, one hand over the other.\nSam held the pail from the kitchen steady while Rose poured. She stopped when it was a little more than half full.\n“Fill it up,” Sam said.\n“Then you carry it.”\nSam picked up the pail with both hands. He stood still for a moment. “I think that’s enough water.”\nRose laughed, but she let him carry it. He made it as far as the back step. There he put it down, and Rose carried it the rest of the way to the shelf."
+    },
+    {
+     "text": "Ma dipped a cup into the pail and poured some water into a pot. She set it on top of the stove to heat. Then she gave Rose a bowl and asked her to mix flour with some cornmeal. The flour was soft enough to leave a white mark on Rose’s sleeve. The cornmeal felt rough when she rubbed a little of it between her fingers.\nMa added milk and broke an egg into the bowl. Rose stirred until she had a thick batter that ran slowly off her spoon. They were going to make little cakes in a flat iron pan. Ma put a bit of fat in the pan. When it melted and began to make a soft sound, Rose knew the pan was hot enough.\n“How many can I put in?” she asked.\n“Three, if you leave room to turn them.”\nRose put three spoonfuls into the pan. The first two made nice round cakes. The last one came out long and thin because she lifted the spoon too soon.\nSam leaned over the table to look. “That one’s mine,” he said. “It looks like my wet shoe.”"
+    },
+    {
+     "text": "Rose waited until little holes opened on top of the cakes. Then she slid a flat piece of metal under each one and turned it over. The cooked sides were brown. Sam’s cake folded when she turned it, and she had to open it out again with the edge of her spoon.\nWhile Rose cooked the next three, Sam took four plates from the shelf. He put one at each place and carried the spoons to the table in his shirt, holding up the bottom with both hands. When he let go at the table, the spoons fell out with a great noise.\n“One at a time next time,” Ma said.\n“That would take four trips,” Sam said.\nMa looked at him. “You have two hands.”\nPa took off his coat and sat down. The kitchen was warm enough now that he could hang it by the door. Ma poured hot water into his cup and hers to make tea. Then Rose brought the plate of cakes to the table. Sam found his long one right away. It was the only one with a line across the middle."
+    },
+    {
+     "text": "For a while, everyone was too busy eating to talk. Sam took a bite of his cake and looked down at his foot. His shoe was still wet, so he slipped it off under the table. Rose heard it hit the floor.\n“Put it by the stove after breakfast,” she told him. “You’ll want it dry when you go out again.”\n“Are we getting more water?” he asked.\n“Later,” Ma said. “I’ll need some to wash these plates.”\nSam looked at the pail on the shelf. From his chair he could see the line the water had left on the inside. It was already lower than when he and Rose had come in. Ma had used some for tea and some to wash the batter off her hands. Rose had poured a little into their cups.\nSam took another bite. “We could take turns carrying it all the way home next time.”\n“We could,” Rose said. “And we could go around the big pool.”\nBy then the sun was up. Across the road, a door opened, and a boy came out with a pail of his own."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cookstove",
+     "def": "A stove with a place for a fire inside and a place to cook food on top."
+    },
+    {
+     "word": "ash",
+     "def": "The soft gray dust left after something burns."
+    },
+    {
+     "word": "coals",
+     "def": "Hot pieces of wood that are still burning after the flames die down."
+    },
+    {
+     "word": "pail",
+     "def": "A round open thing with a handle, used to carry water or other things."
+    },
+    {
+     "word": "well",
+     "def": "A deep hole people make in the ground to get water."
+    },
+    {
+     "word": "flour",
+     "def": "A soft white powder often used to make bread."
+    },
+    {
+     "word": "cornmeal",
+     "def": "Small bits made by breaking dry corn into very fine pieces."
+    },
+    {
+     "word": "batter",
+     "def": "A wet mix used to make cakes and other foods."
+    },
+    {
+     "word": "glowed",
+     "def": "to give off light because of heat"
+    },
+    {
+     "word": "melted",
+     "def": "to become liquid when heated"
+    }
+   ],
+   "read_aloud": "The well stood behind the house. It was a deep hole with stone sides. There was water far down in it, where the light of the morning could not reach. A pail hung from a rope at the top. Rose let the rope slide through her hands until she heard the pail hit the water.",
+   "questions": [
+    {
+     "q": "What did Pa find under the ash?",
+     "choices": [
+      "A small egg",
+      "Hot coals",
+      "A wet stick",
+      "A lost spoon"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Rose know the pail had reached the water?",
+     "choices": [
+      "She saw it from above.",
+      "Sam called to her.",
+      "The rope broke.",
+      "She heard it hit the water."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Sam decide they had enough water?",
+     "choices": [
+      "The pail felt heavy.",
+      "The well was dry.",
+      "Ma called them inside.",
+      "The pail was full."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Sam want the long cake?",
+     "choices": [
+      "It was the hottest.",
+      "He had made it.",
+      "It looked like his wet shoe.",
+      "It had more egg in it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What would Ma need more water for after breakfast?",
+     "choices": [
+      "To wash the plates",
+      "To clean the road",
+      "To fill the pan",
+      "To put out the fire"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Waking before sunrise",
+    "Starting the stove fire",
+    "Drawing water from the well",
+    "Carrying the heavy pail",
+    "Making cakes in a pan",
+    "Eating breakfast together"
+   ],
+   "dictation": [
+    "The kitchen was almost as cold as the bedroom.",
+    "A pail hung from a rope at the top.",
+    "Ma put a bit of fat in the pan."
+   ]
+  },
+  {
+   "id": "s5-u38-c2",
+   "n": 2,
+   "title": "Work for Many Hands",
+   "pages": [
+    {
+     "text": "By the time breakfast was over, the chickens were making more noise than anyone in the house. Nell took a bowl of grain out the back door. The smallest hen ran straight between her feet.\n\"You'll get some,\" Nell said. \"Let me put my foot down first.\"\nIt was a morning in the 1870s, in a small farming town in the United States. The family in this chapter is imagined. The work they do was part of everyday life for many families in towns like theirs.\nNell shook a little grain onto the ground and watched the hens rush over. Then she shook some onto a bare spot where the smallest hen could eat without getting pushed away. Her brother Ben came out with a pail. He poured water into a low dish and set it where the hens could reach it.\nBeyond the chicken yard, their father was already at work. Every so often they heard the soft sound of his hoe cutting into the ground. Then came a sharp sound, and the work stopped.\nNell and Ben found their father standing between two rows of beans. At his feet lay a stone he had just pulled out of the ground. He held up the hoe. The flat metal blade at the end had bent when it hit the stone."
+    },
+    {
+     "text": "\"Can you bend it back?\" Ben asked.\nHis father put the blade against the stone and pressed down on the handle. The handle moved a little. The blade stayed bent.\n\"Any harder and I'll break the handle too,\" he said. \"I'll take it to the shop.\"\nHe had been using the hoe to cut down the wild plants growing among the beans. With the blade bent, he could hardly cut anything without digging too deep. He had several rows left to do.\nNell crouched and pulled a small plant out by its roots. Ben pulled another, then reached for one with wide leaves.\n\"That's a bean,\" said Nell.\nBen took his hand away. His father pointed out a few plants they could pull while he was gone.\nTheir father laid the hoe across his shoulder and set off toward the middle of town. A few houses stood close together there, and one of the shops had both doors open. From the road he could hear the ring of a hammer on metal.\nThe man inside was a blacksmith. People brought him things made of iron when they needed fixing. He could make new things, too. That morning, he had been working on a part for a wagon."
+    },
+    {
+     "text": "The blacksmith set the wagon part down and took the hoe. He turned it over in his hands. A bit of earth fell from the blade onto his shoe.\n\"Find a stone?\" he asked.\n\"The biggest one in the row, by the sound of it.\"\nThe blacksmith ran a finger over the bent part. Then he looked at the place where the blade met the handle.\n\"The handle's sound,\" he said. \"I'll take it off before I heat the blade. It would burn if I left it on.\"\nThe blacksmith slipped the wooden handle out and picked up the blade with a pair of long tongs. He put the bent end into the hot part of his fire. The fire burned in a place called a forge. It could get hot enough to make iron easier to bend.\nWhen the edge of the blade began to glow red, he carried it to the anvil, a heavy block of iron with a flat top. He laid the blade on it and struck the bent part with his hammer. After a few blows, he stopped to look at the edge. One side still stood up a little. He gave it two more blows and looked again."
+    },
+    {
+     "text": "\"That'll go through dirt now,\" he said.\nHe set the blade down to cool. While they waited, the farmer stepped out of the shop and looked back the way he had come. From the door he could see the field. Two small figures were bent over in the bean rows.\nBy the time their father came back with the hoe, Nell and Ben had gone to the house. Their mother was washing clothes in a wide wooden tub. She had heated water on the cookstove and poured it into the tub. Now she dipped a shirt into the warm, soapy water and rubbed the dirty parts against a washboard. The board had hard ridges that helped rub dirt out of the cloth.\nNell held up one of Ben's socks. It was stiff with dry mud.\n\"Were you wearing shoes when you got this dirty?\"\n\"Most of the time,\" Ben said.\nTheir mother dropped the sock into the water to soak. Then she asked Nell to bring a pail of clean water from the well. They would need it to rinse the clothes and get the soap out. Ben carried the clothes that were still dry from the house to the tub. He made two trips. The first time he tried to take the whole pile, a shirt slid off and landed in the dirt."
+    },
+    {
+     "text": "In the field, their father set the blade just below the leaves of a little wild plant. He pulled the hoe toward him. The blade cut through the stem, and the plant fell over. He took another step along the row and did it again. Where Nell and Ben had worked, he could take two or three steps at a time.\nAt the house, Nell helped her mother twist the water out of a wet sheet. They stood at opposite ends, each holding on with both hands. Water ran down into the tub. When they carried the sheet to the line, Nell had to hold her end high to keep it off the ground.\nBen heard a hen making a fuss and went to see what was wrong. He came back with an egg in each hand. His mother told him to leave them on the kitchen table. By then his father's hoe had gone quiet again. This time, when Ben looked out, he saw him walking home for dinner with the hoe over his shoulder."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "hoe",
+     "def": "A tool with a long handle and a flat metal end for working the ground."
+    },
+    {
+     "word": "blade",
+     "def": "The flat part of a tool that cuts."
+    },
+    {
+     "word": "blacksmith",
+     "def": "A person who heats iron to make or fix things."
+    },
+    {
+     "word": "tongs",
+     "def": "A tool with two long arms that close around something to pick it up."
+    },
+    {
+     "word": "forge",
+     "def": "A place where a very hot fire heats metal so it can be bent."
+    },
+    {
+     "word": "anvil",
+     "def": "A heavy block with a flat top for hitting metal into shape."
+    },
+    {
+     "word": "tub",
+     "def": "A large, open thing that holds water for washing."
+    },
+    {
+     "word": "soapy",
+     "def": "Full of or covered with soap."
+    },
+    {
+     "word": "washboard",
+     "def": "A board with raised lines that people rub wet clothes against to clean them."
+    },
+    {
+     "word": "ridges",
+     "def": "Long, narrow parts that stand up from a surface."
+    },
+    {
+     "word": "rinse",
+     "def": "To use clean water to take away soap or dirt."
+    },
+    {
+     "word": "glow",
+     "def": "to give off light because of heat"
+    }
+   ],
+   "read_aloud": "When the edge of the blade began to glow red, he carried it to the anvil, a heavy block of iron with a flat top. He laid the blade on it and struck the bent part with his hammer. After a few blows, he stopped to look at the edge. One side still stood up a little.",
+   "questions": [
+    {
+     "q": "What bent the blade of the hoe?",
+     "choices": [
+      "A stick",
+      "A stone",
+      "A bean plant",
+      "A wagon wheel"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the blacksmith take off the handle?",
+     "choices": [
+      "It was too short.",
+      "It was hard to hold.",
+      "It had already broken.",
+      "It could burn."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Nell bring from the well?",
+     "choices": [
+      "Clean water",
+      "Chicken feed",
+      "Two eggs",
+      "A wet shirt"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Ben carry from the house to the tub?",
+     "choices": [
+      "Wood for the fire",
+      "A bowl of grain",
+      "Clothes to wash",
+      "Plants from the field"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How could the father tell that the hoe worked again?",
+     "choices": [
+      "It felt lighter.",
+      "It cut through a plant stem.",
+      "The handle was longer.",
+      "The blade was still warm."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Feeding the chickens",
+    "The blade hits stone",
+    "A trip to the shop",
+    "Heating and fixing the blade",
+    "Washing clothes by hand",
+    "Back in the bean rows"
+   ],
+   "dictation": [
+    "Nell took a bowl of grain out the back door.",
+    "Their father laid the hoe across his shoulder and set off toward the middle of town.",
+    "Their mother dropped the sock into the water to soak."
+   ]
+  },
+  {
+   "id": "s5-u38-c3",
+   "n": 3,
+   "title": "One Room, Many Ages",
+   "pages": [
+    {
+     "text": "On a cool morning in the 1870s, children walk down a dirt road in a small farming town in the United States. Two sisters are on their way to school. The older girl walks fast. Her little sister keeps stopping to pick up bright leaves.\n“You can bring one,” the older girl says. “You’ll need a hand for your book.”\nThe little girl looks at the leaves in both hands. She picks a red one and lets the rest fall.\nWe can imagine these two girls walking to school. The girls and their words are made up, but the kind of school they go to was real. Many small towns had a schoolhouse with just one room and one teacher. Children of different ages spent the school day together there.\nThe sisters reach the schoolhouse just as the teacher opens the door. Inside, the little girl slips her red leaf into her book. Her sister takes a seat, and a boy who is even taller sits near her. The little girl looks around for someone her own size.\nShe finds a place beside a boy on a long wooden bench. As she sits, he moves over just enough to give her room."
+    },
+    {
+     "text": "At the front of the room is a big dark board. The teacher can write on it with chalk so everyone can see. Some children have a small board of their own called a slate. They can write on it, wipe it clean, and use it again. If you get a number wrong, you can rub it out with a bit of cloth. Of course, if you rub too hard, the right number next to it may go, too.\nThe teacher writes some sums on the big board. The older children copy them and begin to work. Then the teacher calls a few younger children to the front with their books. She can hear them read while the older children work on their own.\nThe little girl opens her book and finds the red leaf. It marks the very page she needs. She leaves it on the bench and carries her book to the front.\nThe teacher listens to a boy read first. He goes so fast that he misses a word. The teacher puts a finger on the word and waits. The boy looks down, reads it, and goes on."
+    },
+    {
+     "text": "Then it is the little girl’s turn. She reads the first few words so softly that even the boy beside her has to lean close. She comes to a word she knows, but she stops anyway. She can hear someone writing behind her. She wishes she could go back to the start of the line.\n“Can I start again?”\n“Of course. Take your time.”\nThis time the girl keeps her eyes on the page and reads the whole line. At the end, she looks up. The teacher gives her a small smile and calls on the next child.\nBack at her seat, the girl finds her leaf where she left it. The boy on the bench has moved over again. She sits down and reads the same line to herself. It feels a little easier now.\nWhen the younger children go back to their seats, the teacher turns to the older group. One of the sums asks how much six eggs will cost if each egg costs two cents. The little girl’s sister has written twelve on her slate. The boy near her has written eight."
+    },
+    {
+     "text": "“How did you get eight?” the teacher asks.\n“I put six and two together,” he says.\nThe teacher makes six little marks on the board. The marks stand for the six eggs. Under each mark she writes a two. The boy looks at the board for a moment.\n“Oh,” he says. “Two for every egg.”\nHe wipes away the eight and tries again. Across the room, the younger children are trying to copy a line from their books. One boy has a letter that takes up most of his slate. He rubs it out and makes it smaller so the rest of the word will fit.\nFrom the little girl’s seat, it is easy to hear the older group. She can follow the egg sum. But when the teacher goes on to a harder one, the girl goes back to her letters.\nAt midday, the children take their food outside. The little girl and her sister sit on the step to eat. A boy goes by with a piece of bread in one hand. He is trying to finish it before his friends start running across the yard."
+    },
+    {
+     "text": "“Did you hear me read?” the little girl asks her sister.\n“A little,” her sister says. “Then I got busy with my sums.”\n“I had to start over.”\nHer sister takes another bite. “I started one of my sums over three times.”\nThe little girl looks at her. From across the room, it had seemed as if her sister knew just what to do.\nOn some days, children missed school because their families needed help at home or on the farm. A child might come back to find that the others had gone ahead in a book. In a room where several groups were already working on different lessons, the teacher could listen to that child read a few lines and see where to begin.\nThe girls finish eating, and the little one gets up to join a game in the yard.\nLater in the day, the teacher calls the older children up to read. Now the little girl is the one at her seat while her sister stands at the front. The older children read from a harder book. The little girl listens for a while and hears a word she knows. Then she looks down at her slate and finishes the last word she has to copy. She has left just enough room for it."
+    },
+    {
+     "text": "When school is over, feet move under the benches and books close. Outside, the sisters start down the same dirt road they took that morning. This time the older girl walks slowly enough for the little one to keep up.\n“Do you still have your leaf?” she asks.\nThe little girl opens her book. There it is, a little bent at one end. She finds the line she read that morning and reads it one more time, right there in the road. Her sister waits beside her. When the little girl comes to the end of the line, she shuts the book and takes her sister’s hand."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "schoolhouse",
+     "def": "A building where children go to school."
+    },
+    {
+     "word": "bench",
+     "def": "A long seat with room for more than one person."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick used to write on a dark board."
+    },
+    {
+     "word": "slate",
+     "def": "A small board made of flat stone that you can write on and wipe clean."
+    },
+    {
+     "word": "sums",
+     "def": "Number problems to work out."
+    }
+   ],
+   "read_aloud": "When school is over, feet move under the benches and books close. Outside, the sisters start down the same dirt road they took that morning. This time the older girl walks slowly enough for the little one to keep up.",
+   "questions": [
+    {
+     "q": "Who teaches the children in the schoolhouse?",
+     "choices": [
+      "One teacher",
+      "Two teachers",
+      "The oldest child",
+      "The sisters’ mother"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do the older children do while the teacher hears the younger children read?",
+     "choices": [
+      "Play in the yard",
+      "Eat their food",
+      "Work on sums",
+      "Walk home"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the little girl ask to do when she stops reading?",
+     "choices": [
+      "Close her book",
+      "Start again",
+      "Sit by her sister",
+      "Read another page"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did some children miss school on certain days?",
+     "choices": [
+      "They lost a book",
+      "They had a game",
+      "They went to town",
+      "Their families needed help"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the little girl do on the road home?",
+     "choices": [
+      "She reads the line again",
+      "She picks a new leaf",
+      "She works on a sum",
+      "She runs ahead"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Two sisters walk to school",
+    "One teacher, many ages",
+    "Writing on slates",
+    "Reading the line again",
+    "Counting the cost of eggs",
+    "Reading on the way home"
+   ],
+   "dictation": [
+    "The little girl looks at the leaves in both hands.",
+    "The teacher writes some sums on the big board.",
+    "She has left just enough room for it."
+   ]
+  },
+  {
+   "id": "s5-u38-c4",
+   "n": 4,
+   "title": "A Trip to the Store",
+   "pages": [
+    {
+     "text": "In the 1870s, many families near small towns in the United States grew much of what they ate. A family might have chickens for eggs, a cow for milk, and a garden full of food. Still, some things had to come from the store. Here is how one trip to town might have gone.\nMay was looking for eggs when her father called from the yard. “Want to come to town?”\n“Can I come in one shoe?” she called back.\n“You can. Your other foot will get wet.”\nMay found the missing shoe under the kitchen table. By the time she came out, her father had put a wooden box in the back of the wagon. He sometimes carried eggs to town in it. Today it was empty.\n“What are we getting?” May asked.\n“Salt and cloth. Your mother says there’s enough salt for supper, if nobody drops the dish.”\nMay climbed up beside him. Her father took the reins in his hands, and the horse started down the road. Before they reached the end of the field, May felt the first drop of rain on her nose."
+    },
+    {
+     "text": "The rain came down harder, and May pulled her coat close. Water ran off the fields and into the low places in the road. On a dry day, a wagon could roll along this road and leave a little cloud of dust behind it. Now the dust was mud, and the wheels cut deep ruts as they went.\nAt the bottom of a hill, one wheel sank into a soft spot. The wagon leaned to May's side, and the empty box slid across the floor. May caught it with her foot. Her father asked the horse to stop, and for a moment all they could hear was the rain.\nHer father got down and walked a little way up the road. The ground was higher and firmer on one side. He came back and led the horse toward that side, a little at a time. The wheel came up out of the mud with a wet sound.\n“I thought we might have to walk,” May said when her father got back up.\n“We still might,” he said. “But let's give the horse a chance to get us there.”"
+    },
+    {
+     "text": "By the time they reached the store, the rain had let up. May's father tied the horse where it could stand on firmer ground. May tried to get from the wagon to the store porch in one big step. She almost made it. One shoe landed in the mud.\nInside, a woman was buying a bar of soap. Behind her stood a man with a broken lamp in his hands. There were boxes on the floor and shelves that went almost to the top of the room. May could see cups, tools, and a row of shoes. Her father was looking for something much smaller than a shoe.\n“Two pounds of salt, please,” he said when it was his turn.\nThe man who kept the store took salt from a large box. He put it on a scale to see how much it weighed. Then he poured it into a paper bag and folded the top.\nAt home, May could go out to the garden for beans and dig up potatoes for supper. The salt came from far away. A little of it gave the potatoes more taste. Her mother also used salt to keep some foods longer."
+    },
+    {
+     "text": "May's father took a small piece of blue cloth out of his pocket. May knew it at once. It came from the sleeve of her younger brother's shirt. He had caught it on a fence, and their mother had cut off a piece to send to the store.\n“Have you got anything close to this?” her father asked.\nThe storekeeper brought down a bolt of blue cloth. He set it on the long table and opened it so May and her father could see the color in the light from the window.\n“It's a little darker,” May said.\n“His sleeve will be a little darker, then,” said her father. “I think he can live with that.”\nThey bought enough for more than one small repair. The storekeeper measured a yard of cloth and cut it, then folded it into a neat square. At home, May's mother could make clothes and fix them when they tore. Buying cloth gave her something to work with. A piece left from one job could go into a pocket, a child's shirt, or a cover for a bed."
+    },
+    {
+     "text": "May's father had paid for the salt and cloth when a woman came in and set a basket by the door. May knew her. She lived on the far side of a hill, and May could count on one hand the times she had seen her since spring.\n“How's your boy?” May's father asked. “I heard he'd hurt his foot.”\n“He walked to the gate this morning,” the woman said. “Took him half the morning, too. He wanted to do it himself.”\nMay's father smiled. “I bet he did.”\nThe man with the broken lamp was still there. He had come in by the road beside the creek. He said the water had covered part of it, and he planned to go home by the hill road.\n“Was it up to the bridge?” May's father asked.\n“Almost, when I came through.”\nMay's father had been thinking of taking the creek road home. It was a little shorter. After hearing about the water, he decided to go back the way they had come. Before the woman picked up her basket, May asked her to tell her boy hello."
+    },
+    {
+     "text": "Outside, May's father put the salt and cloth in the wooden box and covered them with his coat. The rain had stopped, but water still stood in the ruts. When they came to the hill where the wheel had sunk, he kept the horse on the higher side from the start. May held the box with both feet anyway.\nNear home, they met a neighbor walking toward town. He stopped, and May's father told him what they had heard about the creek. The neighbor looked down at his shoes. Then he looked at the long hill ahead of him.\n“Well,” he said, “I guess my feet can take me a little farther.”\nMay watched him turn toward the hill. At the store, a few words from a man with a broken lamp had changed their way home. Now those same words were changing someone else's walk.\nWhen the wagon reached the house, May carried the salt and cloth inside. Her mother opened the cloth and held it up to the torn sleeve. May put the salt by the stove. The potatoes were already cooking, and the whole kitchen smelled like supper."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wagon",
+     "def": "A cart with four wheels that a horse can pull."
+    },
+    {
+     "word": "reins",
+     "def": "Long strips you hold to guide a horse."
+    },
+    {
+     "word": "ruts",
+     "def": "Long marks pressed into the ground by wheels."
+    },
+    {
+     "word": "porch",
+     "def": "A floor outside a door, often with a roof over it."
+    },
+    {
+     "word": "scale",
+     "def": "A tool that shows how much something weighs."
+    },
+    {
+     "word": "cloth",
+     "def": "Soft material used to make things like shirts and bed covers."
+    },
+    {
+     "word": "bolt",
+     "def": "A long piece of cloth wrapped around a board or tube."
+    },
+    {
+     "word": "yard",
+     "def": "A measure of length equal to three feet."
+    },
+    {
+     "word": "creek",
+     "def": "A small river."
+    }
+   ],
+   "read_aloud": "At the bottom of a hill, one wheel sank into a soft spot. The wagon leaned to May's side, and the empty box slid across the floor. May caught it with her foot. Her father asked the horse to stop, and for a moment all they could hear was the rain.",
+   "questions": [
+    {
+     "q": "Why did May and her father go to town?",
+     "choices": [
+      "To sell eggs",
+      "To buy salt and cloth",
+      "To buy a lamp",
+      "To see a bridge"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What helped the wagon get out of the mud?",
+     "choices": [
+      "A second horse",
+      "A push from May",
+      "A board under the wheel",
+      "Firmer ground at the side"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the storekeeper use to weigh the salt?",
+     "choices": [
+      "A scale",
+      "A cup",
+      "A paper bag",
+      "A wooden box"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did May's father bring a piece of blue cloth?",
+     "choices": [
+      "To clean the lamp",
+      "To cover the salt",
+      "To find cloth for a torn shirt",
+      "To show May a new color"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What news changed the way May and her father went home?",
+     "choices": [
+      "The boy could walk again.",
+      "Water had covered part of the creek road.",
+      "The store was closing soon.",
+      "The rain had stopped."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A trip for supplies",
+    "A wheel in mud",
+    "Salt from far away",
+    "Cloth for a shirt",
+    "News at the store",
+    "A neighbor changes roads"
+   ],
+   "dictation": [
+    "May found the missing shoe under the kitchen table.",
+    "The wagon leaned to May's side, and the empty box slid across the floor.",
+    "The man with the broken lamp was still there."
+   ]
+  },
+  {
+   "id": "s5-u38-c5",
+   "n": 5,
+   "title": "When the Lamps Come On",
+   "pages": [
+    {
+     "text": "By the time Anna and her father got home from the store, the rain had stopped. There was still enough light to see the mud on the wagon wheels. Anna stepped down and put one foot straight into a pool of water.\n“Right through my shoe,” she said.\n“Take it off by the door,” her father said. “Your mother has had enough water on the floor for one day.”\nA family like Anna's could have lived in a small farming town in the United States in the 1870s. Anna and her family are made up, but the work they do was part of life in many homes then. Even near the end of the day, there was work to do before anyone could sit down.\nFrom the door, Anna could smell the hot food. She put the salt and cloth from the store on the kitchen table. Her mother was cutting bread for supper, the last meal of the day.\n“Can I have a piece now?” Anna asked.\nHer mother cut her a small one. “Eat that while you put on your dry shoes. The chickens are waiting for their supper too.”"
+    },
+    {
+     "text": "Anna's little brother Ben came out with her. He held a bowl of dry corn against his chest with both hands. The chickens came running as soon as they saw him. One ran right between his feet.\n“Wait till I put it down!” Ben said.\n“They don't know what ‘wait’ means,” Anna told him.\n“They know what the bowl means.”\nAnna shut the chickens in for the night after they ate. She pulled on the little door to make sure the latch would hold. Then she took a pail to the well. The cow had water left, but it was dirty. Anna poured it out and gave her clean water. While she worked, her father took care of the horse. It had pulled the wagon through the mud, and it was ready to eat.\nOn the way back to the house, Anna stopped at the wood pile. She carried in a few pieces of dry wood for the morning fire. She left them where her mother could find them before sunrise. It was easier to bring in the wood now while she could still see the path."
+    },
+    {
+     "text": "The family sat down to bowls of bean stew and thick pieces of bread. Anna dipped her bread into her bowl. The middle of the bread grew soft, and the hard edge was still good to bite. Ben used his last piece to wipe his bowl clean.\nTheir father told them what he had heard at the store. Mrs. Hill, who lived a short walk away, was sick in bed. Her oldest child, Rose, had gone home early to help. She still had to feed their cow and get her two little brothers ready for bed.\n“Did Rose say what they were having for supper?” Anna's mother asked.\n“She said she'd think about that once she got the cow in.”\nAnna's mother looked into the pot. There was enough stew left for another meal. She put the cover back on to keep the food warm.\n“Let's leave that by the fire,” she said. “Anna, will you get the lamp?”\nThe window had gone dark while they ate. Ben reached for his cup and put his hand in his empty bowl instead."
+    },
+    {
+     "text": "Anna brought the lamp to the table. It had oil in the bottom and a strip of cloth called a wick. One end of the wick sat in the oil. Anna's mother lit the other end, and a small flame gave light. She set the glass cover back over it to keep the air from blowing the flame out.\nAnna held her hands over the table and made a bird on the wall. Ben tried to make one too, but his bird looked like a big dog with one ear. Their father moved the lamp closer to his chair and opened a book. Soon Ben forgot about the bird.\nAnna's mother brought Ben's shirt over to the table to mend a tear in the side. The light was good enough for her to see where to put each small stitch. At the far end of the room, Anna could hardly see the hands of the clock.\n“Read that part again,” Ben said. “I missed what the boy said.”\nHis father went back a few lines. This time Ben rested his chin on his hands and listened."
+    },
+    {
+     "text": "When their father came to the end of the story, Anna's mother brought a clean pot to the cookstove. She filled it with the rest of the stew and put the cover on it. Then she wrapped some bread in a clean cloth.\n“Come with me to Rose's house,” she said to Anna. “You can carry the bread.”\nThey had to walk slowly. The rain had left pools of water in the road, and Anna had already used up her dry pair of shoes for the day. She held the bread close and followed her mother along the grassy edge. She could see a little light in the Hills' front window.\nRose opened the door. One of her brothers was behind her, asking where his cup was. The other was sitting on the floor with one shoe on. Rose still had her work shoes on too.\n“We brought you some supper,” Anna said.\nRose looked down at the bread in Anna's hands. “Oh, good,” she said. “I just put water on. I hadn't put anything in it yet.”\nRose took three bowls down while Anna's mother put the pot on the table. Rose stopped with her hand on the shelf. Then she took down a fourth bowl."
+    },
+    {
+     "text": "“Ma said she might eat a little if I brought it to her,” she said.\nShe put some stew in that bowl first and carried it into the next room. Anna set out the bread. The boy with one shoe came close enough to smell the stew.\n“Is that ours?” he asked.\n“Yes,” Anna said. “Can you find a spoon for your brother?”\nHe found two and put one beside each of the smaller bowls. When Rose came back, she sat right down in her work shoes and took a bite. She had been on her feet since early that morning.\nA meal was one way neighbors could help when someone fell sick. There were still animals to feed, water to carry, and children to get to bed. That night, Rose got to sit down while the food was still hot. When Anna and her mother stepped outside, they heard Rose ask her brothers if anyone wanted more bread."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "supper",
+     "def": "The meal you eat in the evening."
+    },
+    {
+     "word": "latch",
+     "def": "A small part that holds a door shut."
+    },
+    {
+     "word": "stew",
+     "def": "Food made by slowly cooking things like meat, beans, or vegetables in water."
+    },
+    {
+     "word": "lamp",
+     "def": "Something that gives light."
+    },
+    {
+     "word": "wick",
+     "def": "A piece of cloth or string that carries oil up to a flame."
+    },
+    {
+     "word": "flame",
+     "def": "The bright part of a fire that moves in the air."
+    },
+    {
+     "word": "mend",
+     "def": "To fix something that is torn or broken."
+    },
+    {
+     "word": "stitch",
+     "def": "One small loop of thread that holds cloth together."
+    }
+   ],
+   "read_aloud": "Anna held her hands over the table and made a bird on the wall. Ben tried to make one too, but his bird looked like a big dog with one ear. Their father moved the lamp closer to his chair and opened a book. Soon Ben forgot about the bird.",
+   "questions": [
+    {
+     "q": "Why did Anna change her shoes?",
+     "choices": [
+      "A chicken took one.",
+      "She stepped in water.",
+      "She was going to bed.",
+      "She had bought new ones."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Anna bring wood into the house?",
+     "choices": [
+      "To fix the table.",
+      "To close the chicken door.",
+      "To help the horse.",
+      "To start the morning fire."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Anna's mother fix by the light of the lamp?",
+     "choices": [
+      "Ben's shirt.",
+      "Anna's shoe.",
+      "The glass cover.",
+      "The book."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why had Rose's family not eaten yet?",
+     "choices": [
+      "They were waiting for bread from the store.",
+      "They had eaten a big lunch.",
+      "Her mother was sick and Rose had other jobs to do.",
+      "Her brothers had lost the bowls."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who got the first bowl of stew at Rose's house?",
+     "choices": [
+      "Anna.",
+      "Rose's mother.",
+      "Rose.",
+      "The boy with one shoe."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Home from the store",
+    "Feed the animals",
+    "Wood for morning",
+    "Read and mend",
+    "Bring supper to Rose",
+    "First bowl for Ma"
+   ],
+   "dictation": [
+    "From the door, Anna could smell the hot food.",
+    "She left them where her mother could find them before sunrise.",
+    "Rose took three bowls down while Anna's mother put the pot on the table."
+   ]
+  }
+ ]
+}

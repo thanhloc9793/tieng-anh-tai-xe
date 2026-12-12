@@ -1,0 +1,1874 @@
+{
+ "week": 7,
+ "lessons": [
+  {
+   "id": "w07-l01",
+   "week": 7,
+   "unit": 5,
+   "order": 1,
+   "title_vi": "Món Việt: phở, bánh mì, cà phê",
+   "approved": true,
+   "image": "content/w07/img/w07-l01.png",
+   "note_vi": "Khách nước ngoài thường biết phở, bánh mì và cà phê sữa đá, nhưng hay hỏi sự khác nhau giữa phở bò và phở gà, hoặc cà phê đen và cà phê sữa. Giải thích ngắn gọn bằng nguyên liệu quen thuộc (beef, chicken, sweet milk) sẽ dễ hiểu nhất.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "I just arrived today. What Vietnamese food should I try first?",
+     "vi": "Tôi mới đến hôm nay. Tôi nên thử món Việt nào đầu tiên?"
+    },
+    {
+     "speaker": "driver",
+     "en": "You should try beef pho and banh mi.",
+     "vi": "Bạn nên thử phở bò và bánh mì ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "What is in banh mi?",
+     "vi": "Trong bánh mì có gì vậy?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Crispy bread with pork, herbs, and fresh vegetables.",
+     "vi": "Bánh mì giòn với thịt heo, rau thơm và rau tươi ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Sounds delicious! And what about Vietnamese coffee?",
+     "vi": "Nghe ngon quá! Còn cà phê Việt Nam thì sao?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Vietnamese iced coffee is very strong and sweet.",
+     "vi": "Cà phê sữa đá Việt Nam rất đậm và ngọt ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Can I ask for less sugar?",
+     "vi": "Tôi có thể xin ít đường không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes. Just say less sweet, please.",
+     "vi": "Được ạ. Cứ nói ít ngọt nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w07-l01-p01",
+     "en": "You should try Vietnamese iced coffee.",
+     "vi": "Bạn nên thử cà phê sữa đá Việt Nam.",
+     "ipa": {
+      "coffee": "/ˈkɑː.fi/"
+     },
+     "image": "content/w07/img/w07-l01.png",
+     "audio": {
+      "slow": "content/w07/w07-l01/a/w07-l01-p01_slow.mp3",
+      "normal": "content/w07/w07-l01/a/w07-l01-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-p02",
+     "en": "Pho is noodle soup with beef or chicken.",
+     "vi": "Phở là món nước với thịt bò hoặc gà.",
+     "ipa": {
+      "noodle": "/ˈnuː.dəl/",
+      "soup": "/suːp/"
+     },
+     "image": "content/w07/img/w07-l01.png",
+     "audio": {
+      "slow": "content/w07/w07-l01/a/w07-l01-p02_slow.mp3",
+      "normal": "content/w07/w07-l01/a/w07-l01-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-p03",
+     "en": "Banh mi has crispy bread and pork.",
+     "vi": "Bánh mì có vỏ giòn và thịt heo.",
+     "ipa": {
+      "crispy": "/ˈkrɪs.pi/"
+     },
+     "image": "content/w07/img/w07-l01.png",
+     "audio": {
+      "slow": "content/w07/w07-l01/a/w07-l01-p03_slow.mp3",
+      "normal": "content/w07/w07-l01/a/w07-l01-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-p04",
+     "en": "Vietnamese coffee is very strong.",
+     "vi": "Cà phê Việt Nam rất đậm.",
+     "ipa": {
+      "strong": "/strɔːŋ/"
+     },
+     "image": "content/w07/img/w07-l01.png",
+     "audio": {
+      "slow": "content/w07/w07-l01/a/w07-l01-p04_slow.mp3",
+      "normal": "content/w07/w07-l01/a/w07-l01-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-p05",
+     "en": "It has sweet milk and ice.",
+     "vi": "Nó có sữa đặc ngọt và đá.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l01.png",
+     "audio": {
+      "slow": "content/w07/w07-l01/a/w07-l01-p05_slow.mp3",
+      "normal": "content/w07/w07-l01/a/w07-l01-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-p06",
+     "en": "You can ask for less sugar.",
+     "vi": "Bạn có thể xin ít đường.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l01.png",
+     "audio": {
+      "slow": "content/w07/w07-l01/a/w07-l01-p06_slow.mp3",
+      "normal": "content/w07/w07-l01/a/w07-l01-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-p07",
+     "en": "We eat pho for breakfast.",
+     "vi": "Người Việt ăn phở vào buổi sáng.",
+     "ipa": {
+      "breakfast": "/ˈbrek.fəst/"
+     },
+     "image": "content/w07/img/w07-l01.png",
+     "audio": {
+      "slow": "content/w07/w07-l01/a/w07-l01-p07_slow.mp3",
+      "normal": "content/w07/w07-l01/a/w07-l01-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-p08",
+     "en": "Fresh herbs make it taste great.",
+     "vi": "Rau thơm tươi làm món ăn rất ngon.",
+     "ipa": {
+      "herbs": "/ɝːbz/"
+     },
+     "image": "content/w07/img/w07-l01.png",
+     "audio": {
+      "slow": "content/w07/w07-l01/a/w07-l01-p08_slow.mp3",
+      "normal": "content/w07/w07-l01/a/w07-l01-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-p09",
+     "en": "It's cheap and very tasty.",
+     "vi": "Nó rẻ và rất ngon.",
+     "ipa": {
+      "tasty": "/ˈteɪ.sti/"
+     },
+     "image": "content/w07/img/w07-l01.png",
+     "audio": {
+      "slow": "content/w07/w07-l01/a/w07-l01-p09_slow.mp3",
+      "normal": "content/w07/w07-l01/a/w07-l01-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w07-l01-r01",
+     "prompts": [
+      "What is pho exactly?",
+      "Can you tell me what's in a bowl of pho?",
+      "What kind of dish is pho?"
+     ],
+     "answer": "It's noodle soup with beef or chicken.",
+     "answer_vi": "Đó là món phở nước với thịt bò hoặc gà.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l01/a/w07-l01-r01_q0.mp3",
+       "content/w07/w07-l01/a/w07-l01-r01_q1.mp3",
+       "content/w07/w07-l01/a/w07-l01-r01_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l01/a/w07-l01-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-r02",
+     "prompts": [
+      "Is Vietnamese coffee really strong?",
+      "Is the iced coffee here strong, mate?"
+     ],
+     "answer": "Yes, it's very strong and sweet.",
+     "answer_vi": "Đúng rồi, nó rất đậm và ngọt.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l01/a/w07-l01-r02_q0.mp3",
+       "content/w07/w07-l01/a/w07-l01-r02_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l01/a/w07-l01-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-r03",
+     "prompts": [
+      "What should I try first in Saigon?",
+      "Which dish do you reckon I should try first?",
+      "What's a must-try Vietnamese food?"
+     ],
+     "answer": "You should try beef pho and banh mi.",
+     "answer_vi": "Bạn nên thử phở bò và bánh mì.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l01/a/w07-l01-r03_q0.mp3",
+       "content/w07/w07-l01/a/w07-l01-r03_q1.mp3",
+       "content/w07/w07-l01/a/w07-l01-r03_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l01/a/w07-l01-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l01-r04",
+     "prompts": [
+      "Where can I grab a good banh mi?",
+      "Where do people usually buy banh mi around here?"
+     ],
+     "answer": "Many street stalls in District 1 sell it.",
+     "answer_vi": "Nhiều xe bánh mì ở Quận 1 bán ngon lắm.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l01/a/w07-l01-r04_q0.mp3",
+       "content/w07/w07-l01/a/w07-l01-r04_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l01/a/w07-l01-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "You should try Vietnamese iced coffee.",
+    "examples": [
+     "You should try beef pho.",
+     "You should try banh mi.",
+     "You should try fresh spring rolls."
+    ],
+    "explain_vi": "Dùng \"You should try + món ăn\" để gợi ý món ngon Việt Nam cho khách một cách thân thiện.",
+    "repeat": "You should try Vietnamese iced coffee."
+   },
+   "grammar": {
+    "pattern": "You should try + món ăn",
+    "explain_vi": "\"You should try...\" nghĩa là \"bạn nên thử...\". Đây là cách gợi ý lịch sự và tự nhiên nhất khi giới thiệu món ăn.",
+    "examples": [
+     {
+      "en": "You should try beef pho.",
+      "vi": "Bạn nên thử phở bò.",
+      "audio": "content/w07/w07-l01/a/g0.mp3"
+     },
+     {
+      "en": "You should try banh mi.",
+      "vi": "Bạn nên thử bánh mì.",
+      "audio": "content/w07/w07-l01/a/g1.mp3"
+     },
+     {
+      "en": "You should try fresh spring rolls.",
+      "vi": "Bạn nên thử gỏi cuốn tươi.",
+      "audio": "content/w07/w07-l01/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "You should try Vietnamese iced coffee.",
+     "vi": "Bạn nên thử cà phê sữa đá Việt Nam."
+    }
+   },
+   "chat": [
+    {
+     "id": "w07-l01-c01",
+     "from": "Can we stop by a coffee shop for iced coffee?",
+     "vi": "Mình ghé quán cà phê mua cà phê đá được không anh?",
+     "options": [
+      "My car has four seats.",
+      "Sure, there's a good coffee shop ahead.",
+      "No, the airport is closed."
+     ],
+     "answer": 1,
+     "answer_vi": "Được ạ, phía trước có quán cà phê ngon."
+    },
+    {
+     "id": "w07-l01-c02",
+     "from": "Does banh mi usually have pork?",
+     "vi": "Bánh mì thường có thịt heo phải không?",
+     "options": [
+      "Turn left at the traffic light.",
+      "It's raining very hard today.",
+      "Yes, but you can ask for egg or chicken."
+     ],
+     "answer": 2,
+     "answer_vi": "Đúng ạ, nhưng bạn có thể gọi trứng hoặc gà."
+    },
+    {
+     "id": "w07-l01-c03",
+     "from": "What do locals drink in the morning?",
+     "vi": "Người địa phương hay uống gì vào buổi sáng?",
+     "options": [
+      "Most people drink iced milk coffee.",
+      "Please fasten your seat belt.",
+      "I have been driving for two years."
+     ],
+     "answer": 0,
+     "answer_vi": "Hầu hết mọi người uống cà phê sữa đá."
+    }
+   ],
+   "video": "content/w07/w07-l01/video.mp4",
+   "subs": {
+    "en": "content/w07/w07-l01/subs.en.vtt",
+    "vi": "content/w07/w07-l01/subs.vi.vtt"
+   },
+   "listen": "content/w07/w07-l01/listen.mp3",
+   "dialogue_audio": [
+    "content/w07/w07-l01/a/d0.mp3",
+    "content/w07/w07-l01/a/d1.mp3",
+    "content/w07/w07-l01/a/d2.mp3",
+    "content/w07/w07-l01/a/d3.mp3",
+    "content/w07/w07-l01/a/d4.mp3",
+    "content/w07/w07-l01/a/d5.mp3",
+    "content/w07/w07-l01/a/d6.mp3",
+    "content/w07/w07-l01/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w07-l02",
+   "week": 7,
+   "unit": 5,
+   "order": 2,
+   "title_vi": "Quán ăn nên thử, hỏi khách thích gì",
+   "approved": true,
+   "image": "content/w07/img/w07-l02.png",
+   "note_vi": "Nhiều khách nước ngoài ăn chay (vegetarian), không ăn được cay (spicy) hoặc dị ứng đậu phộng (peanuts). Hỏi trước sở thích của khách giúp anh/chị gợi ý đúng quán và tạo ấn tượng chuyên nghiệp.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "I'm hungry. Can you recommend a good place for dinner?",
+     "vi": "Tôi đói rồi. Anh gợi ý giúp một chỗ ăn tối ngon được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Sure. What kind of food do you like?",
+     "vi": "Được ạ. Bạn thích loại đồ ăn nào?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "I love seafood and local noodles.",
+     "vi": "Tôi thích hải sản và các món mì, bún địa phương."
+    },
+    {
+     "speaker": "driver",
+     "en": "Do you like spicy food?",
+     "vi": "Bạn có thích đồ ăn cay không?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "A little spicy is fine, not too hot.",
+     "vi": "Cay nhẹ thì được, đừng cay quá."
+    },
+    {
+     "speaker": "driver",
+     "en": "Do you want street food or a restaurant?",
+     "vi": "Bạn muốn ăn quán vỉa hè hay nhà hàng ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "A clean local restaurant would be great.",
+     "vi": "Một quán ăn địa phương sạch sẽ thì tuyệt."
+    },
+    {
+     "speaker": "driver",
+     "en": "There's a popular spot in District 1. Locals love it.",
+     "vi": "Có một quán nổi tiếng ở Quận 1. Người địa phương rất thích."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w07-l02-p01",
+     "en": "What kind of food do you like?",
+     "vi": "Bạn thích loại đồ ăn nào?",
+     "ipa": {},
+     "image": "content/w07/img/w07-l02.png",
+     "audio": {
+      "slow": "content/w07/w07-l02/a/w07-l02-p01_slow.mp3",
+      "normal": "content/w07/w07-l02/a/w07-l02-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-p02",
+     "en": "Do you like spicy food?",
+     "vi": "Bạn có thích đồ ăn cay không?",
+     "ipa": {
+      "spicy": "/ˈspaɪ.si/"
+     },
+     "image": "content/w07/img/w07-l02.png",
+     "audio": {
+      "slow": "content/w07/w07-l02/a/w07-l02-p02_slow.mp3",
+      "normal": "content/w07/w07-l02/a/w07-l02-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-p03",
+     "en": "Are you vegetarian?",
+     "vi": "Bạn có ăn chay không?",
+     "ipa": {
+      "vegetarian": "/ˌvedʒ.əˈter.i.ən/"
+     },
+     "image": "content/w07/img/w07-l02.png",
+     "audio": {
+      "slow": "content/w07/w07-l02/a/w07-l02-p03_slow.mp3",
+      "normal": "content/w07/w07-l02/a/w07-l02-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-p04",
+     "en": "Do you want street food or a restaurant?",
+     "vi": "Bạn muốn ăn đồ đường phố hay nhà hàng?",
+     "ipa": {
+      "restaurant": "/ˈres.tə.rɑːnt/"
+     },
+     "image": "content/w07/img/w07-l02.png",
+     "audio": {
+      "slow": "content/w07/w07-l02/a/w07-l02-p04_slow.mp3",
+      "normal": "content/w07/w07-l02/a/w07-l02-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-p05",
+     "en": "There's a great local spot nearby.",
+     "vi": "Có một quán địa phương rất ngon gần đây.",
+     "ipa": {
+      "local": "/ˈloʊ.kəl/",
+      "nearby": "/ˌnɪrˈbaɪ/"
+     },
+     "image": "content/w07/img/w07-l02.png",
+     "audio": {
+      "slow": "content/w07/w07-l02/a/w07-l02-p05_slow.mp3",
+      "normal": "content/w07/w07-l02/a/w07-l02-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-p06",
+     "en": "It's very clean and popular.",
+     "vi": "Quán rất sạch sẽ và đông khách.",
+     "ipa": {
+      "popular": "/ˈpɑː.pjə.lɚ/"
+     },
+     "image": "content/w07/img/w07-l02.png",
+     "audio": {
+      "slow": "content/w07/w07-l02/a/w07-l02-p06_slow.mp3",
+      "normal": "content/w07/w07-l02/a/w07-l02-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-p07",
+     "en": "Locals love eating there.",
+     "vi": "Người địa phương rất thích ăn ở đó.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l02.png",
+     "audio": {
+      "slow": "content/w07/w07-l02/a/w07-l02-p07_slow.mp3",
+      "normal": "content/w07/w07-l02/a/w07-l02-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-p08",
+     "en": "It's about fifty thousand dong a bowl.",
+     "vi": "Khoảng năm mươi nghìn đồng một tô.",
+     "ipa": {
+      "thousand": "/ˈθaʊ.zənd/",
+      "bowl": "/boʊl/"
+     },
+     "image": "content/w07/img/w07-l02.png",
+     "audio": {
+      "slow": "content/w07/w07-l02/a/w07-l02-p08_slow.mp3",
+      "normal": "content/w07/w07-l02/a/w07-l02-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-p09",
+     "en": "I can drop you off right outside.",
+     "vi": "Tôi có thể trả bạn ngay trước cửa quán.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l02.png",
+     "audio": {
+      "slow": "content/w07/w07-l02/a/w07-l02-p09_slow.mp3",
+      "normal": "content/w07/w07-l02/a/w07-l02-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w07-l02-r01",
+     "prompts": [
+      "Where do locals usually eat around here?",
+      "Can you recommend a nice local spot?",
+      "Where's a good place for dinner nearby?"
+     ],
+     "answer": "There's a great local spot in District 1.",
+     "answer_vi": "Có một quán địa phương rất ngon ở Quận 1.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l02/a/w07-l02-r01_q0.mp3",
+       "content/w07/w07-l02/a/w07-l02-r01_q1.mp3",
+       "content/w07/w07-l02/a/w07-l02-r01_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l02/a/w07-l02-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-r02",
+     "prompts": [
+      "Is the food there very spicy?",
+      "Does that restaurant serve spicy dishes?"
+     ],
+     "answer": "Not too spicy. You can add chili yourself.",
+     "answer_vi": "Không cay lắm đâu. Bạn có thể tự thêm ớt.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l02/a/w07-l02-r02_q0.mp3",
+       "content/w07/w07-l02/a/w07-l02-r02_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l02/a/w07-l02-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-r03",
+     "prompts": [
+      "Do they have vegetarian options?",
+      "Can my vegetarian friend eat there?"
+     ],
+     "answer": "Yes, they have many vegetable dishes.",
+     "answer_vi": "Có ạ, quán có nhiều món rau củ.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l02/a/w07-l02-r03_q0.mp3",
+       "content/w07/w07-l02/a/w07-l02-r03_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l02/a/w07-l02-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l02-r04",
+     "prompts": [
+      "How much is a meal there?",
+      "Roughly how much does a bowl cost?",
+      "What's the usual price for lunch there?"
+     ],
+     "answer": "About fifty thousand dong a bowl.",
+     "answer_vi": "Khoảng năm mươi nghìn đồng một tô.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l02/a/w07-l02-r04_q0.mp3",
+       "content/w07/w07-l02/a/w07-l02-r04_q1.mp3",
+       "content/w07/w07-l02/a/w07-l02-r04_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l02/a/w07-l02-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "What kind of food do you like?",
+    "examples": [
+     "Do you like spicy food?",
+     "Do you like seafood?",
+     "Do you like street food?"
+    ],
+    "explain_vi": "Hỏi \"What kind of food do you like?\" trước khi gợi ý quán để chọn đúng khẩu vị của khách.",
+    "repeat": "What kind of food do you like?"
+   },
+   "grammar": {
+    "pattern": "Do you like + loại đồ ăn?",
+    "explain_vi": "Dùng \"Do you like...?\" để hỏi sở thích của khách. Có thể thay bằng \"spicy food\", \"seafood\" hoặc \"noodles\".",
+    "examples": [
+     {
+      "en": "Do you like spicy food?",
+      "vi": "Bạn có thích đồ ăn cay không?",
+      "audio": "content/w07/w07-l02/a/g0.mp3"
+     },
+     {
+      "en": "Do you like seafood?",
+      "vi": "Bạn có thích hải sản không?",
+      "audio": "content/w07/w07-l02/a/g1.mp3"
+     },
+     {
+      "en": "Do you like street food?",
+      "vi": "Bạn có thích đồ ăn đường phố không?",
+      "audio": "content/w07/w07-l02/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Do you like spicy street food?",
+     "vi": "Bạn có thích đồ ăn đường phố cay không?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w07-l02-c01",
+     "from": "I'm vegetarian. Do you know a good place nearby?",
+     "vi": "Tôi ăn chay. Anh biết quán nào ngon gần đây không?",
+     "options": [
+      "Yes, there's a nice vegetarian restaurant in District 1.",
+      "The traffic is heavy on the bridge.",
+      "Please wait at gate two."
+     ],
+     "answer": 0,
+     "answer_vi": "Có ạ, có một nhà hàng chay ngon ở Quận 1."
+    },
+    {
+     "id": "w07-l02-c02",
+     "from": "Is that noodle place clean and safe to eat at?",
+     "vi": "Quán bún đó có sạch sẽ và ăn an toàn không?",
+     "options": [
+      "I will turn on the air conditioning.",
+      "Your hotel is ten minutes away.",
+      "Yes, it's very clean and always busy."
+     ],
+     "answer": 2,
+     "answer_vi": "Có ạ, quán rất sạch và lúc nào cũng đông khách."
+    },
+    {
+     "id": "w07-l02-c03",
+     "from": "Can we go to a takeaway spot instead of a big restaurant?",
+     "vi": "Mình ghé chỗ mua mang đi thay vì nhà hàng lớn được không?",
+     "options": [
+      "My phone battery is low.",
+      "Sure, I know a quick takeaway spot nearby.",
+      "Good morning, welcome to Vietnam."
+     ],
+     "answer": 1,
+     "answer_vi": "Được ạ, tôi biết một chỗ mua mang đi nhanh gần đây."
+    }
+   ],
+   "video": "content/w07/w07-l02/video.mp4",
+   "subs": {
+    "en": "content/w07/w07-l02/subs.en.vtt",
+    "vi": "content/w07/w07-l02/subs.vi.vtt"
+   },
+   "listen": "content/w07/w07-l02/listen.mp3",
+   "dialogue_audio": [
+    "content/w07/w07-l02/a/d0.mp3",
+    "content/w07/w07-l02/a/d1.mp3",
+    "content/w07/w07-l02/a/d2.mp3",
+    "content/w07/w07-l02/a/d3.mp3",
+    "content/w07/w07-l02/a/d4.mp3",
+    "content/w07/w07-l02/a/d5.mp3",
+    "content/w07/w07-l02/a/d6.mp3",
+    "content/w07/w07-l02/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w07-l03",
+   "week": 7,
+   "unit": 5,
+   "order": 3,
+   "title_vi": "Chợ Bến Thành, mua sắm, trả giá",
+   "approved": true,
+   "image": "content/w07/img/w07-l03.png",
+   "note_vi": "Ở chợ Bến Thành, người bán thường nói giá cao hơn và khách có thể trả giá (bargain) lịch sự. Nếu khách muốn mua giá niêm yết không cần trả giá, có thể gợi ý trung tâm thương mại (shopping mall) hoặc siêu thị.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "I wanna buy some souvenirs at Ben Thanh Market.",
+     "vi": "Tôi muốn mua ít quà lưu niệm ở chợ Bến Thành."
+    },
+    {
+     "speaker": "driver",
+     "en": "Ben Thanh Market has coffee, clothes, and bags.",
+     "vi": "Chợ Bến Thành có cà phê, quần áo và túi xách ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Should I bargain with the sellers there?",
+     "vi": "Tôi có nên trả giá với người bán ở đó không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes. You can bargain politely at the market.",
+     "vi": "Có ạ. Bạn có thể trả giá lịch sự ở chợ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "How much should I offer?",
+     "vi": "Tôi nên trả khoảng bao nhiêu?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Start with about half the first price.",
+     "vi": "Bắt đầu bằng khoảng nửa giá người bán nói ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "What if I prefer fixed prices?",
+     "vi": "Nếu tôi thích chỗ giá cố định thì sao?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Shopping malls like Saigon Centre have fixed prices.",
+     "vi": "Trung tâm thương mại như Saigon Centre có giá niêm yết ạ."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w07-l03-p01",
+     "en": "You can bargain politely at the market.",
+     "vi": "Bạn có thể trả giá lịch sự ở chợ.",
+     "ipa": {
+      "bargain": "/ˈbɑːr.ɡɪn/",
+      "politely": "/pəˈlaɪt.li/"
+     },
+     "image": "content/w07/img/w07-l03.png",
+     "audio": {
+      "slow": "content/w07/w07-l03/a/w07-l03-p01_slow.mp3",
+      "normal": "content/w07/w07-l03/a/w07-l03-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-p02",
+     "en": "Always ask the price first.",
+     "vi": "Luôn hỏi giá trước nhé.",
+     "ipa": {
+      "price": "/praɪs/"
+     },
+     "image": "content/w07/img/w07-l03.png",
+     "audio": {
+      "slow": "content/w07/w07-l03/a/w07-l03-p02_slow.mp3",
+      "normal": "content/w07/w07-l03/a/w07-l03-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-p03",
+     "en": "Try offering about half the first price.",
+     "vi": "Thử trả khoảng một nửa giá ban đầu.",
+     "ipa": {
+      "offering": "/ˈɑː.fɚ.ɪŋ/"
+     },
+     "image": "content/w07/img/w07-l03.png",
+     "audio": {
+      "slow": "content/w07/w07-l03/a/w07-l03-p03_slow.mp3",
+      "normal": "content/w07/w07-l03/a/w07-l03-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-p04",
+     "en": "It's famous for souvenirs and coffee.",
+     "vi": "Chợ nổi tiếng về quà lưu niệm và cà phê.",
+     "ipa": {
+      "souvenirs": "/ˌsuː.vəˈnɪrz/"
+     },
+     "image": "content/w07/img/w07-l03.png",
+     "audio": {
+      "slow": "content/w07/w07-l03/a/w07-l03-p04_slow.mp3",
+      "normal": "content/w07/w07-l03/a/w07-l03-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-p05",
+     "en": "Shopping malls have fixed prices.",
+     "vi": "Trung tâm thương mại có giá cố định.",
+     "ipa": {
+      "fixed": "/fɪkst/"
+     },
+     "image": "content/w07/img/w07-l03.png",
+     "audio": {
+      "slow": "content/w07/w07-l03/a/w07-l03-p05_slow.mp3",
+      "normal": "content/w07/w07-l03/a/w07-l03-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-p06",
+     "en": "Check the quality before you buy.",
+     "vi": "Kiểm tra chất lượng trước khi mua.",
+     "ipa": {
+      "quality": "/ˈkwɑː.lə.ti/"
+     },
+     "image": "content/w07/img/w07-l03.png",
+     "audio": {
+      "slow": "content/w07/w07-l03/a/w07-l03-p06_slow.mp3",
+      "normal": "content/w07/w07-l03/a/w07-l03-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-p07",
+     "en": "Just smile and walk away if it's expensive.",
+     "vi": "Cứ cười rồi đi chỗ khác nếu thấy đắt.",
+     "ipa": {
+      "expensive": "/ɪkˈspen.sɪv/"
+     },
+     "image": "content/w07/img/w07-l03.png",
+     "audio": {
+      "slow": "content/w07/w07-l03/a/w07-l03-p07_slow.mp3",
+      "normal": "content/w07/w07-l03/a/w07-l03-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-p08",
+     "en": "The night market starts around six.",
+     "vi": "Chợ đêm bắt đầu khoảng sáu giờ.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l03.png",
+     "audio": {
+      "slow": "content/w07/w07-l03/a/w07-l03-p08_slow.mp3",
+      "normal": "content/w07/w07-l03/a/w07-l03-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-p09",
+     "en": "Bring small bills for shopping.",
+     "vi": "Mang theo tiền lẻ để mua sắm.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l03.png",
+     "audio": {
+      "slow": "content/w07/w07-l03/a/w07-l03-p09_slow.mp3",
+      "normal": "content/w07/w07-l03/a/w07-l03-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w07-l03-r01",
+     "prompts": [
+      "Should I bargain at Ben Thanh Market?",
+      "Is it okay to haggle with sellers there?",
+      "Do tourists usually bargain at this market?"
+     ],
+     "answer": "Yes, you can bargain politely there.",
+     "answer_vi": "Đúng rồi, bạn có thể trả giá lịch sự ở đó.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l03/a/w07-l03-r01_q0.mp3",
+       "content/w07/w07-l03/a/w07-l03-r01_q1.mp3",
+       "content/w07/w07-l03/a/w07-l03-r01_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l03/a/w07-l03-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-r02",
+     "prompts": [
+      "What souvenirs can I buy there?",
+      "What's good to shop for at Ben Thanh?"
+     ],
+     "answer": "Coffee, clothes, bags, and local snacks.",
+     "answer_vi": "Cà phê, quần áo, túi xách và đồ ăn vặt địa phương.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l03/a/w07-l03-r02_q0.mp3",
+       "content/w07/w07-l03/a/w07-l03-r02_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l03/a/w07-l03-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-r03",
+     "prompts": [
+      "How much should I offer first?",
+      "How low should I bargain?"
+     ],
+     "answer": "Try offering about half the first price.",
+     "answer_vi": "Thử trả khoảng một nửa giá ban đầu.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l03/a/w07-l03-r03_q0.mp3",
+       "content/w07/w07-l03/a/w07-l03-r03_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l03/a/w07-l03-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l03-r04",
+     "prompts": [
+      "Where can I shop with fixed prices?",
+      "Where should I go if I don't wanna bargain?",
+      "Which mall is good for fixed-price shopping?"
+     ],
+     "answer": "Try Saigon Centre or Vincom mall.",
+     "answer_vi": "Thử Saigon Centre hoặc trung tâm thương mại Vincom.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l03/a/w07-l03-r04_q0.mp3",
+       "content/w07/w07-l03/a/w07-l03-r04_q1.mp3",
+       "content/w07/w07-l03/a/w07-l03-r04_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l03/a/w07-l03-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "You can bargain politely at the market.",
+    "examples": [
+     "You can buy souvenirs at the market.",
+     "You can ask the price first.",
+     "You can shop at Saigon Centre."
+    ],
+    "explain_vi": "Dùng \"You can + động từ\" để hướng dẫn khách cách mua sắm và trả giá một cách tự nhiên.",
+    "repeat": "You can bargain politely at the market."
+   },
+   "grammar": {
+    "pattern": "You can + động từ + nơi chốn / cách làm",
+    "explain_vi": "\"You can...\" nghĩa là \"bạn có thể...\". Dùng để gợi ý cách mua sắm hoặc trả giá cho khách rất lịch sự.",
+    "examples": [
+     {
+      "en": "You can bargain politely at the market.",
+      "vi": "Bạn có thể trả giá lịch sự ở chợ.",
+      "audio": "content/w07/w07-l03/a/g0.mp3"
+     },
+     {
+      "en": "You can ask the price first.",
+      "vi": "Bạn có thể hỏi giá trước.",
+      "audio": "content/w07/w07-l03/a/g1.mp3"
+     },
+     {
+      "en": "You can shop at Saigon Centre.",
+      "vi": "Bạn có thể mua sắm ở Saigon Centre.",
+      "audio": "content/w07/w07-l03/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "You can bargain politely at Ben Thanh Market.",
+     "vi": "Bạn có thể trả giá lịch sự ở chợ Bến Thành."
+    }
+   },
+   "chat": [
+    {
+     "id": "w07-l03-c01",
+     "from": "Which gate of Ben Thanh Market will you drop me at?",
+     "vi": "Anh sẽ trả tôi ở cổng nào của chợ Bến Thành?",
+     "options": [
+      "Yes, I like pho very much.",
+      "It's very sunny this week.",
+      "I'll drop you at the South Gate."
+     ],
+     "answer": 2,
+     "answer_vi": "Tôi sẽ trả bạn ở Cổng Nam."
+    },
+    {
+     "id": "w07-l03-c02",
+     "from": "Is the night market open tonight?",
+     "vi": "Tối nay chợ đêm có mở không anh?",
+     "options": [
+      "Yes, it starts around six every evening.",
+      "Please put your suitcase in the trunk.",
+      "No, I don't have a map."
+     ],
+     "answer": 0,
+     "answer_vi": "Có ạ, chợ mở khoảng sáu giờ mỗi tối."
+    },
+    {
+     "id": "w07-l03-c03",
+     "from": "I don't like bargaining. Where should I buy Vietnamese coffee?",
+     "vi": "Tôi không thích trả giá. Tôi nên mua cà phê Việt Nam ở đâu?",
+     "options": [
+      "The bridge is under repair.",
+      "You can buy it at a supermarket with fixed prices.",
+      "Nice to meet you too."
+     ],
+     "answer": 1,
+     "answer_vi": "Bạn có thể mua ở siêu thị có giá niêm yết."
+    }
+   ],
+   "video": "content/w07/w07-l03/video.mp4",
+   "subs": {
+    "en": "content/w07/w07-l03/subs.en.vtt",
+    "vi": "content/w07/w07-l03/subs.vi.vtt"
+   },
+   "listen": "content/w07/w07-l03/listen.mp3",
+   "dialogue_audio": [
+    "content/w07/w07-l03/a/d0.mp3",
+    "content/w07/w07-l03/a/d1.mp3",
+    "content/w07/w07-l03/a/d2.mp3",
+    "content/w07/w07-l03/a/d3.mp3",
+    "content/w07/w07-l03/a/d4.mp3",
+    "content/w07/w07-l03/a/d5.mp3",
+    "content/w07/w07-l03/a/d6.mp3",
+    "content/w07/w07-l03/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w07-l04",
+   "week": 7,
+   "unit": 5,
+   "order": 4,
+   "title_vi": "Chỗ tham quan, giờ mở cửa",
+   "approved": true,
+   "image": "content/w07/img/w07-l04.png",
+   "note_vi": "Nhiều điểm tham quan nổi tiếng ở Quận 1 như Dinh Độc Lập, Bảo tàng Chứng tích Chiến tranh hay Bưu điện Trung tâm rất gần nhau, khách có thể đi bộ qua lại. Nhắc khách giờ mở cửa giúp khách sắp xếp lịch trình hợp lý.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "I have a free afternoon. What places should I visit?",
+     "vi": "Tôi rảnh buổi chiều. Tôi nên tham quan những đâu?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Visit the War Remnants Museum and Independence Palace.",
+     "vi": "Bạn nên đi Bảo tàng Chứng tích Chiến tranh và Dinh Độc Lập ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "What time does the museum close?",
+     "vi": "Bảo tàng đóng cửa mấy giờ?"
+    },
+    {
+     "speaker": "driver",
+     "en": "It closes at five thirty in the afternoon.",
+     "vi": "Nó đóng cửa lúc năm giờ rưỡi chiều ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Are they far from the Central Post Office?",
+     "vi": "Hai chỗ đó có xa Bưu điện Trung tâm không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "No. You can walk between them easily.",
+     "vi": "Không ạ. Bạn có thể đi bộ giữa các chỗ đó dễ dàng."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Where do I get tickets for the museum?",
+     "vi": "Tôi mua vé vào bảo tàng ở đâu?"
+    },
+    {
+     "speaker": "driver",
+     "en": "You can buy tickets at the gate.",
+     "vi": "Bạn có thể mua vé ngay tại cổng ạ."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w07-l04-p01",
+     "en": "It opens at seven thirty in the morning.",
+     "vi": "Nơi đó mở cửa lúc bảy giờ rưỡi sáng.",
+     "ipa": {
+      "thirty": "/ˈθɝː.t̬i/"
+     },
+     "image": "content/w07/img/w07-l04.png",
+     "audio": {
+      "slow": "content/w07/w07-l04/a/w07-l04-p01_slow.mp3",
+      "normal": "content/w07/w07-l04/a/w07-l04-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-p02",
+     "en": "The museum closes at five thirty.",
+     "vi": "Bảo tàng đóng cửa lúc năm giờ rưỡi.",
+     "ipa": {
+      "museum": "/mjuːˈziː.əm/"
+     },
+     "image": "content/w07/img/w07-l04.png",
+     "audio": {
+      "slow": "content/w07/w07-l04/a/w07-l04-p02_slow.mp3",
+      "normal": "content/w07/w07-l04/a/w07-l04-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-p03",
+     "en": "It's open every day.",
+     "vi": "Nơi đó mở cửa mỗi ngày.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l04.png",
+     "audio": {
+      "slow": "content/w07/w07-l04/a/w07-l04-p03_slow.mp3",
+      "normal": "content/w07/w07-l04/a/w07-l04-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-p04",
+     "en": "You can buy tickets at the gate.",
+     "vi": "Bạn có thể mua vé tại cổng.",
+     "ipa": {
+      "tickets": "/ˈtɪk.ɪts/"
+     },
+     "image": "content/w07/img/w07-l04.png",
+     "audio": {
+      "slow": "content/w07/w07-l04/a/w07-l04-p04_slow.mp3",
+      "normal": "content/w07/w07-l04/a/w07-l04-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-p05",
+     "en": "Visit Independence Palace and the Post Office.",
+     "vi": "Hãy tham quan Dinh Độc Lập và Bưu điện.",
+     "ipa": {
+      "independence": "/ˌɪn.dɪˈpen.dəns/",
+      "palace": "/ˈpæl.əs/"
+     },
+     "image": "content/w07/img/w07-l04.png",
+     "audio": {
+      "slow": "content/w07/w07-l04/a/w07-l04-p05_slow.mp3",
+      "normal": "content/w07/w07-l04/a/w07-l04-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-p06",
+     "en": "The War Remnants Museum is very famous.",
+     "vi": "Bảo tàng Chứng tích Chiến tranh rất nổi tiếng.",
+     "ipa": {
+      "remnants": "/ˈrem.nənts/"
+     },
+     "image": "content/w07/img/w07-l04.png",
+     "audio": {
+      "slow": "content/w07/w07-l04/a/w07-l04-p06_slow.mp3",
+      "normal": "content/w07/w07-l04/a/w07-l04-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-p07",
+     "en": "You can walk between them easily.",
+     "vi": "Bạn có thể đi bộ qua lại rất dễ.",
+     "ipa": {
+      "between": "/bɪˈtwiːn/"
+     },
+     "image": "content/w07/img/w07-l04.png",
+     "audio": {
+      "slow": "content/w07/w07-l04/a/w07-l04-p07_slow.mp3",
+      "normal": "content/w07/w07-l04/a/w07-l04-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-p08",
+     "en": "Early morning is the best time to go.",
+     "vi": "Sáng sớm là lúc đẹp nhất để đi.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l04.png",
+     "audio": {
+      "slow": "content/w07/w07-l04/a/w07-l04-p08_slow.mp3",
+      "normal": "content/w07/w07-l04/a/w07-l04-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-p09",
+     "en": "It's about a five-minute walk.",
+     "vi": "Đi bộ khoảng năm phút thôi.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l04.png",
+     "audio": {
+      "slow": "content/w07/w07-l04/a/w07-l04-p09_slow.mp3",
+      "normal": "content/w07/w07-l04/a/w07-l04-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w07-l04-r01",
+     "prompts": [
+      "What places should I visit in District 1?",
+      "What are the top sights around here?",
+      "Where should I go sightseeing today?"
+     ],
+     "answer": "Visit the Post Office and Independence Palace.",
+     "answer_vi": "Hãy ghé Bưu điện và Dinh Độc Lập.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l04/a/w07-l04-r01_q0.mp3",
+       "content/w07/w07-l04/a/w07-l04-r01_q1.mp3",
+       "content/w07/w07-l04/a/w07-l04-r01_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l04/a/w07-l04-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-r02",
+     "prompts": [
+      "What time does the museum open?",
+      "When does the War Remnants Museum open?"
+     ],
+     "answer": "It opens at seven thirty every morning.",
+     "answer_vi": "Bảo tàng mở cửa lúc bảy giờ rưỡi mỗi sáng.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l04/a/w07-l04-r02_q0.mp3",
+       "content/w07/w07-l04/a/w07-l04-r02_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l04/a/w07-l04-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-r03",
+     "prompts": [
+      "Is the Post Office far from the palace?",
+      "Is it a long walk to the Post Office?"
+     ],
+     "answer": "No, it's about a five-minute walk.",
+     "answer_vi": "Không, đi bộ khoảng năm phút thôi.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l04/a/w07-l04-r03_q0.mp3",
+       "content/w07/w07-l04/a/w07-l04-r03_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l04/a/w07-l04-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l04-r04",
+     "prompts": [
+      "Where can I buy tickets?",
+      "Where do I get a ticket for the palace?",
+      "Where's the ticket counter?"
+     ],
+     "answer": "You can buy tickets at the gate.",
+     "answer_vi": "Bạn có thể mua vé ngay tại cổng.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l04/a/w07-l04-r04_q0.mp3",
+       "content/w07/w07-l04/a/w07-l04-r04_q1.mp3",
+       "content/w07/w07-l04/a/w07-l04-r04_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l04/a/w07-l04-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "It opens at seven thirty in the morning.",
+    "examples": [
+     "It opens at eight in the morning.",
+     "It closes at five thirty in the afternoon.",
+     "It's open every day."
+    ],
+    "explain_vi": "Dùng \"It opens at + giờ\" và \"It closes at + giờ\" để báo giờ mở cửa, đóng cửa điểm tham quan.",
+    "repeat": "It opens at seven thirty in the morning."
+   },
+   "grammar": {
+    "pattern": "It opens / closes at + giờ",
+    "explain_vi": "Khi nói về một địa điểm, thêm \"s\" vào động từ: \"opens\" (mở cửa), \"closes\" (đóng cửa), rồi cộng \"at + giờ\".",
+    "examples": [
+     {
+      "en": "It opens at seven thirty.",
+      "vi": "Nơi đó mở cửa lúc bảy giờ rưỡi.",
+      "audio": "content/w07/w07-l04/a/g0.mp3"
+     },
+     {
+      "en": "It closes at five in the afternoon.",
+      "vi": "Nơi đó đóng cửa lúc năm giờ chiều.",
+      "audio": "content/w07/w07-l04/a/g1.mp3"
+     },
+     {
+      "en": "The Post Office opens at seven.",
+      "vi": "Bưu điện mở cửa lúc bảy giờ.",
+      "audio": "content/w07/w07-l04/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "The museum closes at five thirty.",
+     "vi": "Bảo tàng đóng cửa lúc năm giờ rưỡi."
+    }
+   },
+   "chat": [
+    {
+     "id": "w07-l04-c01",
+     "from": "Is Independence Palace open on Sundays?",
+     "vi": "Chủ nhật Dinh Độc Lập có mở cửa không anh?",
+     "options": [
+      "I like iced coffee with milk.",
+      "Yes, it's open every day.",
+      "Please close the window."
+     ],
+     "answer": 1,
+     "answer_vi": "Có ạ, nơi đó mở cửa mỗi ngày."
+    },
+    {
+     "id": "w07-l04-c02",
+     "from": "Will we reach the museum before it closes?",
+     "vi": "Mình có kịp tới bảo tàng trước khi đóng cửa không?",
+     "options": [
+      "Yes, we'll arrive in ten minutes.",
+      "My car is white.",
+      "No, I don't eat spicy food."
+     ],
+     "answer": 0,
+     "answer_vi": "Kịp ạ, mười phút nữa mình tới nơi."
+    },
+    {
+     "id": "w07-l04-c03",
+     "from": "Can I walk from the Post Office to Book Street?",
+     "vi": "Tôi đi bộ từ Bưu điện qua Đường Sách được không?",
+     "options": [
+      "It's about fifty thousand dong.",
+      "The traffic jam is very long.",
+      "Yes, Book Street is right next to it."
+     ],
+     "answer": 2,
+     "answer_vi": "Được ạ, Đường Sách nằm ngay bên cạnh."
+    }
+   ],
+   "video": "content/w07/w07-l04/video.mp4",
+   "subs": {
+    "en": "content/w07/w07-l04/subs.en.vtt",
+    "vi": "content/w07/w07-l04/subs.vi.vtt"
+   },
+   "listen": "content/w07/w07-l04/listen.mp3",
+   "dialogue_audio": [
+    "content/w07/w07-l04/a/d0.mp3",
+    "content/w07/w07-l04/a/d1.mp3",
+    "content/w07/w07-l04/a/d2.mp3",
+    "content/w07/w07-l04/a/d3.mp3",
+    "content/w07/w07-l04/a/d4.mp3",
+    "content/w07/w07-l04/a/d5.mp3",
+    "content/w07/w07-l04/a/d6.mp3",
+    "content/w07/w07-l04/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w07-l05",
+   "week": 7,
+   "unit": 5,
+   "order": 5,
+   "title_vi": "Đổi tiền, ATM, thẻ",
+   "approved": true,
+   "image": "content/w07/img/w07-l05.png",
+   "note_vi": "Khách mới đến thường đổi tiền ở sân bay hoặc điểm đổi tiền được cấp phép quanh chợ Bến Thành vì tỷ giá tốt hơn. Nhắc khách mang theo ít tiền mặt vì quán ăn nhỏ và chợ thường không nhận thẻ.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Where can I exchange some US dollars?",
+     "vi": "Tôi có thể đổi ít đô la Mỹ ở đâu?"
+    },
+    {
+     "speaker": "driver",
+     "en": "There's a good exchange shop near Ben Thanh Market.",
+     "vi": "Có một chỗ đổi tiền tốt gần chợ Bến Thành ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Is the exchange rate good there?",
+     "vi": "Tỷ giá ở đó có tốt không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, better than at the airport.",
+     "vi": "Có ạ, tốt hơn ở sân bay."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Can I pay by credit card most places?",
+     "vi": "Tôi có thể trả bằng thẻ tín dụng ở hầu hết mọi nơi không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Big shops take cards, small stalls take cash.",
+     "vi": "Cửa hàng lớn nhận thẻ, quán nhỏ nhận tiền mặt ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Okay. Could you stop at an ATM on the way?",
+     "vi": "Được rồi. Anh dừng ở cây ATM trên đường giúp tôi nhé?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Sure. There's a bank ATM right ahead.",
+     "vi": "Được ạ. Ngay phía trước có cây ATM ngân hàng."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w07-l05-p01",
+     "en": "Big shops take cards, small stalls take cash.",
+     "vi": "Cửa hàng lớn nhận thẻ, quán nhỏ nhận tiền mặt.",
+     "ipa": {
+      "stalls": "/stɔːlz/"
+     },
+     "image": "content/w07/img/w07-l05.png",
+     "audio": {
+      "slow": "content/w07/w07-l05/a/w07-l05-p01_slow.mp3",
+      "normal": "content/w07/w07-l05/a/w07-l05-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-p02",
+     "en": "You can exchange money at a bank.",
+     "vi": "Bạn có thể đổi tiền ở ngân hàng.",
+     "ipa": {
+      "exchange": "/ɪksˈtʃeɪndʒ/"
+     },
+     "image": "content/w07/img/w07-l05.png",
+     "audio": {
+      "slow": "content/w07/w07-l05/a/w07-l05-p02_slow.mp3",
+      "normal": "content/w07/w07-l05/a/w07-l05-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-p03",
+     "en": "The exchange shop near Ben Thanh is popular.",
+     "vi": "Tiệm đổi tiền gần chợ Bến Thành rất nổi tiếng.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l05.png",
+     "audio": {
+      "slow": "content/w07/w07-l05/a/w07-l05-p03_slow.mp3",
+      "normal": "content/w07/w07-l05/a/w07-l05-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-p04",
+     "en": "The exchange rate is good there.",
+     "vi": "Tỷ giá ở đó rất tốt.",
+     "ipa": {
+      "rate": "/reɪt/"
+     },
+     "image": "content/w07/img/w07-l05.png",
+     "audio": {
+      "slow": "content/w07/w07-l05/a/w07-l05-p04_slow.mp3",
+      "normal": "content/w07/w07-l05/a/w07-l05-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-p05",
+     "en": "There's a bank ATM on the right.",
+     "vi": "Có một cây ATM ngân hàng bên phải.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l05.png",
+     "audio": {
+      "slow": "content/w07/w07-l05/a/w07-l05-p05_slow.mp3",
+      "normal": "content/w07/w07-l05/a/w07-l05-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-p06",
+     "en": "Hotels and malls take credit cards.",
+     "vi": "Khách sạn và trung tâm thương mại nhận thẻ tín dụng.",
+     "ipa": {
+      "credit": "/ˈkred.ɪt/"
+     },
+     "image": "content/w07/img/w07-l05.png",
+     "audio": {
+      "slow": "content/w07/w07-l05/a/w07-l05-p06_slow.mp3",
+      "normal": "content/w07/w07-l05/a/w07-l05-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-p07",
+     "en": "Small street stalls only take cash.",
+     "vi": "Quán vỉa hè nhỏ chỉ nhận tiền mặt.",
+     "ipa": {},
+     "image": "content/w07/img/w07-l05.png",
+     "audio": {
+      "slow": "content/w07/w07-l05/a/w07-l05-p07_slow.mp3",
+      "normal": "content/w07/w07-l05/a/w07-l05-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-p08",
+     "en": "Keep small bills for street food.",
+     "vi": "Giữ tiền mệnh giá nhỏ để mua đồ ăn đường phố.",
+     "ipa": {
+      "bills": "/bɪlz/"
+     },
+     "image": "content/w07/img/w07-l05.png",
+     "audio": {
+      "slow": "content/w07/w07-l05/a/w07-l05-p08_slow.mp3",
+      "normal": "content/w07/w07-l05/a/w07-l05-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-p09",
+     "en": "Do you need to stop at an ATM?",
+     "vi": "Bạn có cần dừng ở cây ATM không?",
+     "ipa": {},
+     "image": "content/w07/img/w07-l05.png",
+     "audio": {
+      "slow": "content/w07/w07-l05/a/w07-l05-p09_slow.mp3",
+      "normal": "content/w07/w07-l05/a/w07-l05-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w07-l05-r01",
+     "prompts": [
+      "Where can I change money around here?",
+      "Where's a good place to exchange cash?",
+      "Where do tourists usually exchange dollars?"
+     ],
+     "answer": "Try the exchange shop near Ben Thanh.",
+     "answer_vi": "Thử tiệm đổi tiền gần chợ Bến Thành.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l05/a/w07-l05-r01_q0.mp3",
+       "content/w07/w07-l05/a/w07-l05-r01_q1.mp3",
+       "content/w07/w07-l05/a/w07-l05-r01_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l05/a/w07-l05-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-r02",
+     "prompts": [
+      "Can I pay by card everywhere?",
+      "Do most places accept credit cards?",
+      "Will my card work at street stalls?"
+     ],
+     "answer": "Big shops take cards, small stalls need cash.",
+     "answer_vi": "Cửa hàng lớn nhận thẻ, quán nhỏ cần tiền mặt.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l05/a/w07-l05-r02_q0.mp3",
+       "content/w07/w07-l05/a/w07-l05-r02_q1.mp3",
+       "content/w07/w07-l05/a/w07-l05-r02_q2.mp3"
+      ],
+      "answer": "content/w07/w07-l05/a/w07-l05-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-r03",
+     "prompts": [
+      "Is there a cash machine nearby?",
+      "Can you stop at an ATM on the way?"
+     ],
+     "answer": "Yes, there's an ATM on the right.",
+     "answer_vi": "Vâng ạ, có cây ATM ngay bên phải.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l05/a/w07-l05-r03_q0.mp3",
+       "content/w07/w07-l05/a/w07-l05-r03_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l05/a/w07-l05-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w07-l05-r04",
+     "prompts": [
+      "How much cash should I carry for a day?",
+      "How much Vietnamese dong do I need today?"
+     ],
+     "answer": "About five hundred thousand dong is enough.",
+     "answer_vi": "Khoảng năm trăm nghìn đồng là đủ.",
+     "audio": {
+      "prompts": [
+       "content/w07/w07-l05/a/w07-l05-r04_q0.mp3",
+       "content/w07/w07-l05/a/w07-l05-r04_q1.mp3"
+      ],
+      "answer": "content/w07/w07-l05/a/w07-l05-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Big shops take cards, small stalls take cash.",
+    "examples": [
+     "Hotels take credit cards.",
+     "Malls take Visa and Mastercard.",
+     "Street stalls only take cash."
+    ],
+    "explain_vi": "Dùng \"take cards\" (nhận thẻ) và \"take cash\" (nhận tiền mặt) rất ngắn gọn, khách nghe hiểu ngay.",
+    "repeat": "Big shops take cards, small stalls take cash."
+   },
+   "grammar": {
+    "pattern": "Nơi chốn + take(s) + cards / cash",
+    "explain_vi": "\"Take\" ở đây nghĩa là \"nhận thanh toán bằng...\". Số nhiều dùng \"take\" (shops take cards), số ít dùng \"takes\" (this cafe takes cash).",
+    "examples": [
+     {
+      "en": "Hotels take credit cards.",
+      "vi": "Khách sạn nhận thẻ tín dụng.",
+      "audio": "content/w07/w07-l05/a/g0.mp3"
+     },
+     {
+      "en": "This cafe takes cash only.",
+      "vi": "Quán cà phê này chỉ nhận tiền mặt.",
+      "audio": "content/w07/w07-l05/a/g1.mp3"
+     },
+     {
+      "en": "Big restaurants take Visa and Mastercard.",
+      "vi": "Nhà hàng lớn nhận thẻ Visa và Mastercard.",
+      "audio": "content/w07/w07-l05/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Small street stalls only take cash.",
+     "vi": "Quán vỉa hè nhỏ chỉ nhận tiền mặt."
+    }
+   },
+   "chat": [
+    {
+     "id": "w07-l05-c01",
+     "from": "Could we stop at a bank ATM for two minutes?",
+     "vi": "Mình dừng ở cây ATM ngân hàng hai phút được không?",
+     "options": [
+      "Sure, I'll stop at the next ATM.",
+      "Yes, the museum opens at eight.",
+      "Sorry, I don't like seafood."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ, tôi sẽ dừng ở cây ATM tiếp theo."
+    },
+    {
+     "id": "w07-l05-c02",
+     "from": "Do I need cash for the street food stalls?",
+     "vi": "Tôi có cần tiền mặt cho mấy quán đồ ăn đường phố không?",
+     "options": [
+      "Your flight is on time.",
+      "Yes, small stalls usually only take cash.",
+      "The air conditioning is too cold."
+     ],
+     "answer": 1,
+     "answer_vi": "Có ạ, quán nhỏ thường chỉ nhận tiền mặt."
+    },
+    {
+     "id": "w07-l05-c03",
+     "from": "Where can I exchange Australian dollars near District 1?",
+     "vi": "Tôi đổi đô la Úc ở đâu gần Quận 1 được?",
+     "options": [
+      "Please sit in the back seat.",
+      "It's a five-minute walk to the park.",
+      "You can exchange them near Ben Thanh Market."
+     ],
+     "answer": 2,
+     "answer_vi": "Bạn có thể đổi gần chợ Bến Thành."
+    }
+   ],
+   "video": "content/w07/w07-l05/video.mp4",
+   "subs": {
+    "en": "content/w07/w07-l05/subs.en.vtt",
+    "vi": "content/w07/w07-l05/subs.vi.vtt"
+   },
+   "listen": "content/w07/w07-l05/listen.mp3",
+   "dialogue_audio": [
+    "content/w07/w07-l05/a/d0.mp3",
+    "content/w07/w07-l05/a/d1.mp3",
+    "content/w07/w07-l05/a/d2.mp3",
+    "content/w07/w07-l05/a/d3.mp3",
+    "content/w07/w07-l05/a/d4.mp3",
+    "content/w07/w07-l05/a/d5.mp3",
+    "content/w07/w07-l05/a/d6.mp3",
+    "content/w07/w07-l05/a/d7.mp3"
+   ]
+  }
+ ],
+ "files": [
+  "content/w07/img/w07-l01.png",
+  "content/w07/img/w07-l02.png",
+  "content/w07/img/w07-l03.png",
+  "content/w07/img/w07-l04.png",
+  "content/w07/img/w07-l05.png",
+  "content/w07/w07-l01/a/d0.mp3",
+  "content/w07/w07-l01/a/d1.mp3",
+  "content/w07/w07-l01/a/d2.mp3",
+  "content/w07/w07-l01/a/d3.mp3",
+  "content/w07/w07-l01/a/d4.mp3",
+  "content/w07/w07-l01/a/d5.mp3",
+  "content/w07/w07-l01/a/d6.mp3",
+  "content/w07/w07-l01/a/d7.mp3",
+  "content/w07/w07-l01/a/g0.mp3",
+  "content/w07/w07-l01/a/g1.mp3",
+  "content/w07/w07-l01/a/g2.mp3",
+  "content/w07/w07-l01/a/w07-l01-p01_normal.mp3",
+  "content/w07/w07-l01/a/w07-l01-p01_slow.mp3",
+  "content/w07/w07-l01/a/w07-l01-p02_normal.mp3",
+  "content/w07/w07-l01/a/w07-l01-p02_slow.mp3",
+  "content/w07/w07-l01/a/w07-l01-p03_normal.mp3",
+  "content/w07/w07-l01/a/w07-l01-p03_slow.mp3",
+  "content/w07/w07-l01/a/w07-l01-p04_normal.mp3",
+  "content/w07/w07-l01/a/w07-l01-p04_slow.mp3",
+  "content/w07/w07-l01/a/w07-l01-p05_normal.mp3",
+  "content/w07/w07-l01/a/w07-l01-p05_slow.mp3",
+  "content/w07/w07-l01/a/w07-l01-p06_normal.mp3",
+  "content/w07/w07-l01/a/w07-l01-p06_slow.mp3",
+  "content/w07/w07-l01/a/w07-l01-p07_normal.mp3",
+  "content/w07/w07-l01/a/w07-l01-p07_slow.mp3",
+  "content/w07/w07-l01/a/w07-l01-p08_normal.mp3",
+  "content/w07/w07-l01/a/w07-l01-p08_slow.mp3",
+  "content/w07/w07-l01/a/w07-l01-p09_normal.mp3",
+  "content/w07/w07-l01/a/w07-l01-p09_slow.mp3",
+  "content/w07/w07-l01/a/w07-l01-r01_a.mp3",
+  "content/w07/w07-l01/a/w07-l01-r01_q0.mp3",
+  "content/w07/w07-l01/a/w07-l01-r01_q1.mp3",
+  "content/w07/w07-l01/a/w07-l01-r01_q2.mp3",
+  "content/w07/w07-l01/a/w07-l01-r02_a.mp3",
+  "content/w07/w07-l01/a/w07-l01-r02_q0.mp3",
+  "content/w07/w07-l01/a/w07-l01-r02_q1.mp3",
+  "content/w07/w07-l01/a/w07-l01-r03_a.mp3",
+  "content/w07/w07-l01/a/w07-l01-r03_q0.mp3",
+  "content/w07/w07-l01/a/w07-l01-r03_q1.mp3",
+  "content/w07/w07-l01/a/w07-l01-r03_q2.mp3",
+  "content/w07/w07-l01/a/w07-l01-r04_a.mp3",
+  "content/w07/w07-l01/a/w07-l01-r04_q0.mp3",
+  "content/w07/w07-l01/a/w07-l01-r04_q1.mp3",
+  "content/w07/w07-l01/listen.mp3",
+  "content/w07/w07-l01/subs.en.vtt",
+  "content/w07/w07-l01/subs.vi.vtt",
+  "content/w07/w07-l01/video.mp4",
+  "content/w07/w07-l02/a/d0.mp3",
+  "content/w07/w07-l02/a/d1.mp3",
+  "content/w07/w07-l02/a/d2.mp3",
+  "content/w07/w07-l02/a/d3.mp3",
+  "content/w07/w07-l02/a/d4.mp3",
+  "content/w07/w07-l02/a/d5.mp3",
+  "content/w07/w07-l02/a/d6.mp3",
+  "content/w07/w07-l02/a/d7.mp3",
+  "content/w07/w07-l02/a/g0.mp3",
+  "content/w07/w07-l02/a/g1.mp3",
+  "content/w07/w07-l02/a/g2.mp3",
+  "content/w07/w07-l02/a/w07-l02-p01_normal.mp3",
+  "content/w07/w07-l02/a/w07-l02-p01_slow.mp3",
+  "content/w07/w07-l02/a/w07-l02-p02_normal.mp3",
+  "content/w07/w07-l02/a/w07-l02-p02_slow.mp3",
+  "content/w07/w07-l02/a/w07-l02-p03_normal.mp3",
+  "content/w07/w07-l02/a/w07-l02-p03_slow.mp3",
+  "content/w07/w07-l02/a/w07-l02-p04_normal.mp3",
+  "content/w07/w07-l02/a/w07-l02-p04_slow.mp3",
+  "content/w07/w07-l02/a/w07-l02-p05_normal.mp3",
+  "content/w07/w07-l02/a/w07-l02-p05_slow.mp3",
+  "content/w07/w07-l02/a/w07-l02-p06_normal.mp3",
+  "content/w07/w07-l02/a/w07-l02-p06_slow.mp3",
+  "content/w07/w07-l02/a/w07-l02-p07_normal.mp3",
+  "content/w07/w07-l02/a/w07-l02-p07_slow.mp3",
+  "content/w07/w07-l02/a/w07-l02-p08_normal.mp3",
+  "content/w07/w07-l02/a/w07-l02-p08_slow.mp3",
+  "content/w07/w07-l02/a/w07-l02-p09_normal.mp3",
+  "content/w07/w07-l02/a/w07-l02-p09_slow.mp3",
+  "content/w07/w07-l02/a/w07-l02-r01_a.mp3",
+  "content/w07/w07-l02/a/w07-l02-r01_q0.mp3",
+  "content/w07/w07-l02/a/w07-l02-r01_q1.mp3",
+  "content/w07/w07-l02/a/w07-l02-r01_q2.mp3",
+  "content/w07/w07-l02/a/w07-l02-r02_a.mp3",
+  "content/w07/w07-l02/a/w07-l02-r02_q0.mp3",
+  "content/w07/w07-l02/a/w07-l02-r02_q1.mp3",
+  "content/w07/w07-l02/a/w07-l02-r03_a.mp3",
+  "content/w07/w07-l02/a/w07-l02-r03_q0.mp3",
+  "content/w07/w07-l02/a/w07-l02-r03_q1.mp3",
+  "content/w07/w07-l02/a/w07-l02-r04_a.mp3",
+  "content/w07/w07-l02/a/w07-l02-r04_q0.mp3",
+  "content/w07/w07-l02/a/w07-l02-r04_q1.mp3",
+  "content/w07/w07-l02/a/w07-l02-r04_q2.mp3",
+  "content/w07/w07-l02/listen.mp3",
+  "content/w07/w07-l02/subs.en.vtt",
+  "content/w07/w07-l02/subs.vi.vtt",
+  "content/w07/w07-l02/video.mp4",
+  "content/w07/w07-l03/a/d0.mp3",
+  "content/w07/w07-l03/a/d1.mp3",
+  "content/w07/w07-l03/a/d2.mp3",
+  "content/w07/w07-l03/a/d3.mp3",
+  "content/w07/w07-l03/a/d4.mp3",
+  "content/w07/w07-l03/a/d5.mp3",
+  "content/w07/w07-l03/a/d6.mp3",
+  "content/w07/w07-l03/a/d7.mp3",
+  "content/w07/w07-l03/a/g0.mp3",
+  "content/w07/w07-l03/a/g1.mp3",
+  "content/w07/w07-l03/a/g2.mp3",
+  "content/w07/w07-l03/a/w07-l03-p01_normal.mp3",
+  "content/w07/w07-l03/a/w07-l03-p01_slow.mp3",
+  "content/w07/w07-l03/a/w07-l03-p02_normal.mp3",
+  "content/w07/w07-l03/a/w07-l03-p02_slow.mp3",
+  "content/w07/w07-l03/a/w07-l03-p03_normal.mp3",
+  "content/w07/w07-l03/a/w07-l03-p03_slow.mp3",
+  "content/w07/w07-l03/a/w07-l03-p04_normal.mp3",
+  "content/w07/w07-l03/a/w07-l03-p04_slow.mp3",
+  "content/w07/w07-l03/a/w07-l03-p05_normal.mp3",
+  "content/w07/w07-l03/a/w07-l03-p05_slow.mp3",
+  "content/w07/w07-l03/a/w07-l03-p06_normal.mp3",
+  "content/w07/w07-l03/a/w07-l03-p06_slow.mp3",
+  "content/w07/w07-l03/a/w07-l03-p07_normal.mp3",
+  "content/w07/w07-l03/a/w07-l03-p07_slow.mp3",
+  "content/w07/w07-l03/a/w07-l03-p08_normal.mp3",
+  "content/w07/w07-l03/a/w07-l03-p08_slow.mp3",
+  "content/w07/w07-l03/a/w07-l03-p09_normal.mp3",
+  "content/w07/w07-l03/a/w07-l03-p09_slow.mp3",
+  "content/w07/w07-l03/a/w07-l03-r01_a.mp3",
+  "content/w07/w07-l03/a/w07-l03-r01_q0.mp3",
+  "content/w07/w07-l03/a/w07-l03-r01_q1.mp3",
+  "content/w07/w07-l03/a/w07-l03-r01_q2.mp3",
+  "content/w07/w07-l03/a/w07-l03-r02_a.mp3",
+  "content/w07/w07-l03/a/w07-l03-r02_q0.mp3",
+  "content/w07/w07-l03/a/w07-l03-r02_q1.mp3",
+  "content/w07/w07-l03/a/w07-l03-r03_a.mp3",
+  "content/w07/w07-l03/a/w07-l03-r03_q0.mp3",
+  "content/w07/w07-l03/a/w07-l03-r03_q1.mp3",
+  "content/w07/w07-l03/a/w07-l03-r04_a.mp3",
+  "content/w07/w07-l03/a/w07-l03-r04_q0.mp3",
+  "content/w07/w07-l03/a/w07-l03-r04_q1.mp3",
+  "content/w07/w07-l03/a/w07-l03-r04_q2.mp3",
+  "content/w07/w07-l03/listen.mp3",
+  "content/w07/w07-l03/subs.en.vtt",
+  "content/w07/w07-l03/subs.vi.vtt",
+  "content/w07/w07-l03/video.mp4",
+  "content/w07/w07-l04/a/d0.mp3",
+  "content/w07/w07-l04/a/d1.mp3",
+  "content/w07/w07-l04/a/d2.mp3",
+  "content/w07/w07-l04/a/d3.mp3",
+  "content/w07/w07-l04/a/d4.mp3",
+  "content/w07/w07-l04/a/d5.mp3",
+  "content/w07/w07-l04/a/d6.mp3",
+  "content/w07/w07-l04/a/d7.mp3",
+  "content/w07/w07-l04/a/g0.mp3",
+  "content/w07/w07-l04/a/g1.mp3",
+  "content/w07/w07-l04/a/g2.mp3",
+  "content/w07/w07-l04/a/w07-l04-p01_normal.mp3",
+  "content/w07/w07-l04/a/w07-l04-p01_slow.mp3",
+  "content/w07/w07-l04/a/w07-l04-p02_normal.mp3",
+  "content/w07/w07-l04/a/w07-l04-p02_slow.mp3",
+  "content/w07/w07-l04/a/w07-l04-p03_normal.mp3",
+  "content/w07/w07-l04/a/w07-l04-p03_slow.mp3",
+  "content/w07/w07-l04/a/w07-l04-p04_normal.mp3",
+  "content/w07/w07-l04/a/w07-l04-p04_slow.mp3",
+  "content/w07/w07-l04/a/w07-l04-p05_normal.mp3",
+  "content/w07/w07-l04/a/w07-l04-p05_slow.mp3",
+  "content/w07/w07-l04/a/w07-l04-p06_normal.mp3",
+  "content/w07/w07-l04/a/w07-l04-p06_slow.mp3",
+  "content/w07/w07-l04/a/w07-l04-p07_normal.mp3",
+  "content/w07/w07-l04/a/w07-l04-p07_slow.mp3",
+  "content/w07/w07-l04/a/w07-l04-p08_normal.mp3",
+  "content/w07/w07-l04/a/w07-l04-p08_slow.mp3",
+  "content/w07/w07-l04/a/w07-l04-p09_normal.mp3",
+  "content/w07/w07-l04/a/w07-l04-p09_slow.mp3",
+  "content/w07/w07-l04/a/w07-l04-r01_a.mp3",
+  "content/w07/w07-l04/a/w07-l04-r01_q0.mp3",
+  "content/w07/w07-l04/a/w07-l04-r01_q1.mp3",
+  "content/w07/w07-l04/a/w07-l04-r01_q2.mp3",
+  "content/w07/w07-l04/a/w07-l04-r02_a.mp3",
+  "content/w07/w07-l04/a/w07-l04-r02_q0.mp3",
+  "content/w07/w07-l04/a/w07-l04-r02_q1.mp3",
+  "content/w07/w07-l04/a/w07-l04-r03_a.mp3",
+  "content/w07/w07-l04/a/w07-l04-r03_q0.mp3",
+  "content/w07/w07-l04/a/w07-l04-r03_q1.mp3",
+  "content/w07/w07-l04/a/w07-l04-r04_a.mp3",
+  "content/w07/w07-l04/a/w07-l04-r04_q0.mp3",
+  "content/w07/w07-l04/a/w07-l04-r04_q1.mp3",
+  "content/w07/w07-l04/a/w07-l04-r04_q2.mp3",
+  "content/w07/w07-l04/listen.mp3",
+  "content/w07/w07-l04/subs.en.vtt",
+  "content/w07/w07-l04/subs.vi.vtt",
+  "content/w07/w07-l04/video.mp4",
+  "content/w07/w07-l05/a/d0.mp3",
+  "content/w07/w07-l05/a/d1.mp3",
+  "content/w07/w07-l05/a/d2.mp3",
+  "content/w07/w07-l05/a/d3.mp3",
+  "content/w07/w07-l05/a/d4.mp3",
+  "content/w07/w07-l05/a/d5.mp3",
+  "content/w07/w07-l05/a/d6.mp3",
+  "content/w07/w07-l05/a/d7.mp3",
+  "content/w07/w07-l05/a/g0.mp3",
+  "content/w07/w07-l05/a/g1.mp3",
+  "content/w07/w07-l05/a/g2.mp3",
+  "content/w07/w07-l05/a/w07-l05-p01_normal.mp3",
+  "content/w07/w07-l05/a/w07-l05-p01_slow.mp3",
+  "content/w07/w07-l05/a/w07-l05-p02_normal.mp3",
+  "content/w07/w07-l05/a/w07-l05-p02_slow.mp3",
+  "content/w07/w07-l05/a/w07-l05-p03_normal.mp3",
+  "content/w07/w07-l05/a/w07-l05-p03_slow.mp3",
+  "content/w07/w07-l05/a/w07-l05-p04_normal.mp3",
+  "content/w07/w07-l05/a/w07-l05-p04_slow.mp3",
+  "content/w07/w07-l05/a/w07-l05-p05_normal.mp3",
+  "content/w07/w07-l05/a/w07-l05-p05_slow.mp3",
+  "content/w07/w07-l05/a/w07-l05-p06_normal.mp3",
+  "content/w07/w07-l05/a/w07-l05-p06_slow.mp3",
+  "content/w07/w07-l05/a/w07-l05-p07_normal.mp3",
+  "content/w07/w07-l05/a/w07-l05-p07_slow.mp3",
+  "content/w07/w07-l05/a/w07-l05-p08_normal.mp3",
+  "content/w07/w07-l05/a/w07-l05-p08_slow.mp3",
+  "content/w07/w07-l05/a/w07-l05-p09_normal.mp3",
+  "content/w07/w07-l05/a/w07-l05-p09_slow.mp3",
+  "content/w07/w07-l05/a/w07-l05-r01_a.mp3",
+  "content/w07/w07-l05/a/w07-l05-r01_q0.mp3",
+  "content/w07/w07-l05/a/w07-l05-r01_q1.mp3",
+  "content/w07/w07-l05/a/w07-l05-r01_q2.mp3",
+  "content/w07/w07-l05/a/w07-l05-r02_a.mp3",
+  "content/w07/w07-l05/a/w07-l05-r02_q0.mp3",
+  "content/w07/w07-l05/a/w07-l05-r02_q1.mp3",
+  "content/w07/w07-l05/a/w07-l05-r02_q2.mp3",
+  "content/w07/w07-l05/a/w07-l05-r03_a.mp3",
+  "content/w07/w07-l05/a/w07-l05-r03_q0.mp3",
+  "content/w07/w07-l05/a/w07-l05-r03_q1.mp3",
+  "content/w07/w07-l05/a/w07-l05-r04_a.mp3",
+  "content/w07/w07-l05/a/w07-l05-r04_q0.mp3",
+  "content/w07/w07-l05/a/w07-l05-r04_q1.mp3",
+  "content/w07/w07-l05/listen.mp3",
+  "content/w07/w07-l05/subs.en.vtt",
+  "content/w07/w07-l05/subs.vi.vtt",
+  "content/w07/w07-l05/video.mp4"
+ ]
+}

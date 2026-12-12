@@ -1,0 +1,1955 @@
+{
+ "θ": {
+  "voiced": false,
+  "air": true,
+  "jaw": 8,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    114
+   ],
+   [
+    106,
+    108
+   ],
+   [
+    132,
+    98
+   ],
+   [
+    158,
+    86
+   ]
+  ],
+  "contact": [
+   157,
+   86
+  ],
+  "front": [
+   26,
+   9
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "between"
+ },
+ "ð": {
+  "voiced": true,
+  "air": true,
+  "jaw": 8,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    114
+   ],
+   [
+    106,
+    108
+   ],
+   [
+    132,
+    98
+   ],
+   [
+    158,
+    86
+   ]
+  ],
+  "contact": [
+   157,
+   86
+  ],
+  "front": [
+   26,
+   9
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "between"
+ },
+ "r": {
+  "voiced": true,
+  "air": false,
+  "jaw": 6,
+  "round": 0.8,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    94
+   ],
+   [
+    100,
+    108
+   ],
+   [
+    118,
+    96
+   ],
+   [
+    134,
+    76
+   ]
+  ],
+  "contact": null,
+  "front": [
+   14,
+   10
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "l": {
+  "voiced": true,
+  "air": false,
+  "jaw": 7,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    112
+   ],
+   [
+    106,
+    108
+   ],
+   [
+    128,
+    86
+   ],
+   [
+    146,
+    66
+   ]
+  ],
+  "contact": [
+   147,
+   64
+  ],
+  "front": [
+   24,
+   10
+  ],
+  "teeth": [
+   1,
+   0
+  ],
+  "tongue": "up"
+ },
+ "v": {
+  "voiced": true,
+  "air": true,
+  "jaw": 2,
+  "round": 0,
+  "tuck": true,
+  "t": [
+   [
+    78,
+    116
+   ],
+   [
+    106,
+    116
+   ],
+   [
+    128,
+    112
+   ],
+   [
+    142,
+    112
+   ]
+  ],
+  "contact": [
+   150,
+   78
+  ],
+  "front": [
+   26,
+   8
+  ],
+  "teeth": [
+   1,
+   0
+  ],
+  "tongue": "none"
+ },
+ "z": {
+  "voiced": true,
+  "air": true,
+  "jaw": 2,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    112
+   ],
+   [
+    106,
+    100
+   ],
+   [
+    128,
+    84
+   ],
+   [
+    143,
+    74
+   ]
+  ],
+  "contact": null,
+  "front": [
+   26,
+   4
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "ʃ": {
+  "voiced": false,
+  "air": true,
+  "jaw": 4,
+  "round": 0.8,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    108
+   ],
+   [
+    106,
+    96
+   ],
+   [
+    124,
+    82
+   ],
+   [
+    132,
+    70
+   ]
+  ],
+  "contact": null,
+  "front": [
+   15,
+   9
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "ʒ": {
+  "voiced": true,
+  "air": true,
+  "jaw": 4,
+  "round": 0.8,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    108
+   ],
+   [
+    106,
+    96
+   ],
+   [
+    124,
+    82
+   ],
+   [
+    132,
+    70
+   ]
+  ],
+  "contact": null,
+  "front": [
+   15,
+   9
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "tʃ": {
+  "voiced": false,
+  "air": true,
+  "jaw": 4,
+  "round": 0.8,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    108
+   ],
+   [
+    106,
+    96
+   ],
+   [
+    122,
+    74
+   ],
+   [
+    133,
+    60
+   ]
+  ],
+  "contact": [
+   133,
+   58
+  ],
+  "front": [
+   15,
+   9
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "dʒ": {
+  "voiced": true,
+  "air": true,
+  "jaw": 4,
+  "round": 0.8,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    108
+   ],
+   [
+    106,
+    96
+   ],
+   [
+    122,
+    74
+   ],
+   [
+    133,
+    60
+   ]
+  ],
+  "contact": [
+   133,
+   58
+  ],
+  "front": [
+   15,
+   9
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "w": {
+  "voiced": true,
+  "air": false,
+  "jaw": 4,
+  "round": 1,
+  "tuck": false,
+  "t": [
+   [
+    70,
+    82
+   ],
+   [
+    86,
+    62
+   ],
+   [
+    110,
+    100
+   ],
+   [
+    130,
+    114
+   ],
+   [
+    140,
+    118
+   ]
+  ],
+  "contact": null,
+  "front": [
+   10,
+   9
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "ŋ": {
+  "voiced": true,
+  "air": false,
+  "nasal": true,
+  "jaw": 6,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    70,
+    72
+   ],
+   [
+    88,
+    48
+   ],
+   [
+    112,
+    92
+   ],
+   [
+    134,
+    112
+   ],
+   [
+    142,
+    118
+   ]
+  ],
+  "contact": [
+   88,
+   44
+  ],
+  "front": [
+   24,
+   9
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "æ": {
+  "voiced": true,
+  "air": false,
+  "jaw": 14,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    124
+   ],
+   [
+    106,
+    120
+   ],
+   [
+    128,
+    112
+   ],
+   [
+    142,
+    114
+   ]
+  ],
+  "contact": null,
+  "front": [
+   28,
+   17
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "mid"
+ },
+ "ɪ": {
+  "voiced": true,
+  "air": false,
+  "jaw": 5,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    106
+   ],
+   [
+    106,
+    96
+   ],
+   [
+    128,
+    86
+   ],
+   [
+    140,
+    92
+   ]
+  ],
+  "contact": null,
+  "front": [
+   26,
+   8
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "i": {
+  "voiced": true,
+  "air": false,
+  "jaw": 3,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    100
+   ],
+   [
+    106,
+    82
+   ],
+   [
+    128,
+    70
+   ],
+   [
+    140,
+    78
+   ]
+  ],
+  "contact": null,
+  "front": [
+   32,
+   5
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "ʊ": {
+  "voiced": true,
+  "air": false,
+  "jaw": 5,
+  "round": 0.5,
+  "tuck": false,
+  "t": [
+   [
+    76,
+    84
+   ],
+   [
+    104,
+    102
+   ],
+   [
+    126,
+    114
+   ],
+   [
+    138,
+    118
+   ]
+  ],
+  "contact": null,
+  "front": [
+   17,
+   8
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "u": {
+  "voiced": true,
+  "air": false,
+  "jaw": 4,
+  "round": 1,
+  "tuck": false,
+  "t": [
+   [
+    70,
+    84
+   ],
+   [
+    86,
+    66
+   ],
+   [
+    110,
+    98
+   ],
+   [
+    130,
+    114
+   ],
+   [
+    140,
+    118
+   ]
+  ],
+  "contact": null,
+  "front": [
+   11,
+   8
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "ʌ": {
+  "voiced": true,
+  "air": false,
+  "jaw": 9,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    116
+   ],
+   [
+    106,
+    112
+   ],
+   [
+    128,
+    110
+   ],
+   [
+    142,
+    114
+   ]
+  ],
+  "contact": null,
+  "front": [
+   24,
+   13
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "mid"
+ },
+ "ɚ": {
+  "voiced": true,
+  "air": false,
+  "jaw": 6,
+  "round": 0.4,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    94
+   ],
+   [
+    104,
+    108
+   ],
+   [
+    122,
+    94
+   ],
+   [
+    134,
+    78
+   ]
+  ],
+  "contact": null,
+  "front": [
+   16,
+   9
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "p": {
+  "voiced": false,
+  "air": true,
+  "jaw": 0,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    116
+   ],
+   [
+    106,
+    116
+   ],
+   [
+    128,
+    114
+   ],
+   [
+    142,
+    114
+   ]
+  ],
+  "contact": null,
+  "front": [
+   24,
+   1
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "b": {
+  "voiced": true,
+  "air": false,
+  "jaw": 0,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    116
+   ],
+   [
+    106,
+    116
+   ],
+   [
+    128,
+    114
+   ],
+   [
+    142,
+    114
+   ]
+  ],
+  "contact": null,
+  "front": [
+   24,
+   1
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "t": {
+  "voiced": false,
+  "air": true,
+  "jaw": 5,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    112
+   ],
+   [
+    106,
+    106
+   ],
+   [
+    128,
+    84
+   ],
+   [
+    146,
+    66
+   ]
+  ],
+  "contact": [
+   147,
+   64
+  ],
+  "front": [
+   24,
+   7
+  ],
+  "teeth": [
+   1,
+   0
+  ],
+  "tongue": "up"
+ },
+ "d": {
+  "voiced": true,
+  "air": false,
+  "jaw": 5,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    112
+   ],
+   [
+    106,
+    106
+   ],
+   [
+    128,
+    84
+   ],
+   [
+    146,
+    66
+   ]
+  ],
+  "contact": [
+   147,
+   64
+  ],
+  "front": [
+   24,
+   7
+  ],
+  "teeth": [
+   1,
+   0
+  ],
+  "tongue": "up"
+ },
+ "k": {
+  "voiced": false,
+  "air": true,
+  "jaw": 6,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    70,
+    72
+   ],
+   [
+    88,
+    48
+   ],
+   [
+    112,
+    92
+   ],
+   [
+    134,
+    112
+   ],
+   [
+    142,
+    118
+   ]
+  ],
+  "contact": [
+   88,
+   44
+  ],
+  "front": [
+   24,
+   9
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "ɡ": {
+  "voiced": true,
+  "air": false,
+  "jaw": 6,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    70,
+    72
+   ],
+   [
+    88,
+    48
+   ],
+   [
+    112,
+    92
+   ],
+   [
+    134,
+    112
+   ],
+   [
+    142,
+    118
+   ]
+  ],
+  "contact": [
+   88,
+   44
+  ],
+  "front": [
+   24,
+   9
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "f": {
+  "voiced": false,
+  "air": true,
+  "jaw": 2,
+  "round": 0,
+  "tuck": true,
+  "t": [
+   [
+    78,
+    116
+   ],
+   [
+    106,
+    116
+   ],
+   [
+    128,
+    112
+   ],
+   [
+    142,
+    112
+   ]
+  ],
+  "contact": [
+   150,
+   78
+  ],
+  "front": [
+   26,
+   8
+  ],
+  "teeth": [
+   1,
+   0
+  ],
+  "tongue": "none"
+ },
+ "s": {
+  "voiced": false,
+  "air": true,
+  "jaw": 2,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    112
+   ],
+   [
+    106,
+    100
+   ],
+   [
+    128,
+    84
+   ],
+   [
+    143,
+    74
+   ]
+  ],
+  "contact": null,
+  "front": [
+   26,
+   4
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "h": {
+  "voiced": false,
+  "air": true,
+  "jaw": 8,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    118
+   ],
+   [
+    106,
+    116
+   ],
+   [
+    128,
+    114
+   ],
+   [
+    142,
+    116
+   ]
+  ],
+  "contact": null,
+  "front": [
+   24,
+   11
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "m": {
+  "voiced": true,
+  "air": false,
+  "nasal": true,
+  "jaw": 0,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    116
+   ],
+   [
+    106,
+    116
+   ],
+   [
+    128,
+    114
+   ],
+   [
+    142,
+    114
+   ]
+  ],
+  "contact": null,
+  "front": [
+   24,
+   1
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "n": {
+  "voiced": true,
+  "air": false,
+  "nasal": true,
+  "jaw": 5,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    112
+   ],
+   [
+    106,
+    106
+   ],
+   [
+    128,
+    84
+   ],
+   [
+    146,
+    66
+   ]
+  ],
+  "contact": [
+   147,
+   64
+  ],
+  "front": [
+   24,
+   7
+  ],
+  "teeth": [
+   1,
+   0
+  ],
+  "tongue": "up"
+ },
+ "j": {
+  "voiced": true,
+  "air": false,
+  "jaw": 4,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    94
+   ],
+   [
+    106,
+    60
+   ],
+   [
+    124,
+    68
+   ],
+   [
+    140,
+    94
+   ]
+  ],
+  "contact": null,
+  "front": [
+   29,
+   6
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "ɛ": {
+  "voiced": true,
+  "air": false,
+  "jaw": 9,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    114
+   ],
+   [
+    106,
+    108
+   ],
+   [
+    128,
+    100
+   ],
+   [
+    141,
+    104
+   ]
+  ],
+  "contact": null,
+  "front": [
+   26,
+   12
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "mid"
+ },
+ "ɑ": {
+  "voiced": true,
+  "air": false,
+  "jaw": 15,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    74,
+    118
+   ],
+   [
+    102,
+    124
+   ],
+   [
+    124,
+    124
+   ],
+   [
+    136,
+    126
+   ]
+  ],
+  "contact": null,
+  "front": [
+   23,
+   18
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "mid"
+ },
+ "ɔ": {
+  "voiced": true,
+  "air": false,
+  "jaw": 11,
+  "round": 0.5,
+  "tuck": false,
+  "t": [
+   [
+    74,
+    108
+   ],
+   [
+    100,
+    118
+   ],
+   [
+    122,
+    122
+   ],
+   [
+    136,
+    124
+   ]
+  ],
+  "contact": null,
+  "front": [
+   18,
+   14
+  ],
+  "teeth": [
+   0,
+   0
+  ],
+  "tongue": "none"
+ },
+ "ə": {
+  "voiced": true,
+  "air": false,
+  "jaw": 6,
+  "round": 0,
+  "tuck": false,
+  "t": [
+   [
+    78,
+    114
+   ],
+   [
+    106,
+    112
+   ],
+   [
+    128,
+    112
+   ],
+   [
+    141,
+    114
+   ]
+  ],
+  "contact": null,
+  "front": [
+   22,
+   8
+  ],
+  "teeth": [
+   1,
+   1
+  ],
+  "tongue": "none"
+ },
+ "eɪ": {
+  "glide": [
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 9,
+    "round": 0,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      114
+     ],
+     [
+      106,
+      108
+     ],
+     [
+      128,
+      100
+     ],
+     [
+      141,
+      104
+     ]
+    ],
+    "contact": null,
+    "front": [
+     26,
+     12
+    ],
+    "teeth": [
+     1,
+     1
+    ],
+    "tongue": "mid"
+   },
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 5,
+    "round": 0,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      106
+     ],
+     [
+      106,
+      96
+     ],
+     [
+      128,
+      86
+     ],
+     [
+      140,
+      92
+     ]
+    ],
+    "contact": null,
+    "front": [
+     26,
+     8
+    ],
+    "teeth": [
+     1,
+     1
+    ],
+    "tongue": "none"
+   }
+  ]
+ },
+ "aɪ": {
+  "glide": [
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 15,
+    "round": 0,
+    "tuck": false,
+    "t": [
+     [
+      74,
+      118
+     ],
+     [
+      102,
+      124
+     ],
+     [
+      124,
+      124
+     ],
+     [
+      136,
+      126
+     ]
+    ],
+    "contact": null,
+    "front": [
+     23,
+     18
+    ],
+    "teeth": [
+     1,
+     1
+    ],
+    "tongue": "mid"
+   },
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 5,
+    "round": 0,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      106
+     ],
+     [
+      106,
+      96
+     ],
+     [
+      128,
+      86
+     ],
+     [
+      140,
+      92
+     ]
+    ],
+    "contact": null,
+    "front": [
+     26,
+     8
+    ],
+    "teeth": [
+     1,
+     1
+    ],
+    "tongue": "none"
+   }
+  ]
+ },
+ "aʊ": {
+  "glide": [
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 15,
+    "round": 0,
+    "tuck": false,
+    "t": [
+     [
+      74,
+      118
+     ],
+     [
+      102,
+      124
+     ],
+     [
+      124,
+      124
+     ],
+     [
+      136,
+      126
+     ]
+    ],
+    "contact": null,
+    "front": [
+     23,
+     18
+    ],
+    "teeth": [
+     1,
+     1
+    ],
+    "tongue": "mid"
+   },
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 5,
+    "round": 0.5,
+    "tuck": false,
+    "t": [
+     [
+      76,
+      84
+     ],
+     [
+      104,
+      102
+     ],
+     [
+      126,
+      114
+     ],
+     [
+      138,
+      118
+     ]
+    ],
+    "contact": null,
+    "front": [
+     17,
+     8
+    ],
+    "teeth": [
+     0,
+     0
+    ],
+    "tongue": "none"
+   }
+  ]
+ },
+ "ɔɪ": {
+  "glide": [
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 11,
+    "round": 0.5,
+    "tuck": false,
+    "t": [
+     [
+      74,
+      108
+     ],
+     [
+      100,
+      118
+     ],
+     [
+      122,
+      122
+     ],
+     [
+      136,
+      124
+     ]
+    ],
+    "contact": null,
+    "front": [
+     18,
+     14
+    ],
+    "teeth": [
+     0,
+     0
+    ],
+    "tongue": "none"
+   },
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 5,
+    "round": 0,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      106
+     ],
+     [
+      106,
+      96
+     ],
+     [
+      128,
+      86
+     ],
+     [
+      140,
+      92
+     ]
+    ],
+    "contact": null,
+    "front": [
+     26,
+     8
+    ],
+    "teeth": [
+     1,
+     1
+    ],
+    "tongue": "none"
+   }
+  ]
+ },
+ "oʊ": {
+  "glide": [
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 8,
+    "round": 0.5,
+    "tuck": false,
+    "t": [
+     [
+      74,
+      96
+     ],
+     [
+      102,
+      110
+     ],
+     [
+      124,
+      118
+     ],
+     [
+      137,
+      120
+     ]
+    ],
+    "contact": null,
+    "front": [
+     18,
+     11
+    ],
+    "teeth": [
+     0,
+     0
+    ],
+    "tongue": "none"
+   },
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 5,
+    "round": 0.75,
+    "tuck": false,
+    "t": [
+     [
+      76,
+      84
+     ],
+     [
+      104,
+      102
+     ],
+     [
+      126,
+      114
+     ],
+     [
+      138,
+      118
+     ]
+    ],
+    "contact": null,
+    "front": [
+     14,
+     8
+    ],
+    "teeth": [
+     0,
+     0
+    ],
+    "tongue": "none"
+   }
+  ]
+ },
+ "ɪr": {
+  "glide": [
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 5,
+    "round": 0,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      106
+     ],
+     [
+      106,
+      96
+     ],
+     [
+      128,
+      86
+     ],
+     [
+      140,
+      92
+     ]
+    ],
+    "contact": null,
+    "front": [
+     26,
+     8
+    ],
+    "teeth": [
+     1,
+     1
+    ],
+    "tongue": "none"
+   },
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 6,
+    "round": 0.8,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      94
+     ],
+     [
+      100,
+      108
+     ],
+     [
+      118,
+      96
+     ],
+     [
+      134,
+      76
+     ]
+    ],
+    "contact": null,
+    "front": [
+     14,
+     10
+    ],
+    "teeth": [
+     0,
+     0
+    ],
+    "tongue": "none"
+   }
+  ]
+ },
+ "ɛr": {
+  "glide": [
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 9,
+    "round": 0,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      114
+     ],
+     [
+      106,
+      108
+     ],
+     [
+      128,
+      100
+     ],
+     [
+      141,
+      104
+     ]
+    ],
+    "contact": null,
+    "front": [
+     26,
+     12
+    ],
+    "teeth": [
+     1,
+     1
+    ],
+    "tongue": "mid"
+   },
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 6,
+    "round": 0.8,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      94
+     ],
+     [
+      100,
+      108
+     ],
+     [
+      118,
+      96
+     ],
+     [
+      134,
+      76
+     ]
+    ],
+    "contact": null,
+    "front": [
+     14,
+     10
+    ],
+    "teeth": [
+     0,
+     0
+    ],
+    "tongue": "none"
+   }
+  ]
+ },
+ "ɑr": {
+  "glide": [
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 15,
+    "round": 0,
+    "tuck": false,
+    "t": [
+     [
+      74,
+      118
+     ],
+     [
+      102,
+      124
+     ],
+     [
+      124,
+      124
+     ],
+     [
+      136,
+      126
+     ]
+    ],
+    "contact": null,
+    "front": [
+     23,
+     18
+    ],
+    "teeth": [
+     1,
+     1
+    ],
+    "tongue": "mid"
+   },
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 6,
+    "round": 0.8,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      94
+     ],
+     [
+      100,
+      108
+     ],
+     [
+      118,
+      96
+     ],
+     [
+      134,
+      76
+     ]
+    ],
+    "contact": null,
+    "front": [
+     14,
+     10
+    ],
+    "teeth": [
+     0,
+     0
+    ],
+    "tongue": "none"
+   }
+  ]
+ },
+ "ɔr": {
+  "glide": [
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 11,
+    "round": 0.5,
+    "tuck": false,
+    "t": [
+     [
+      74,
+      108
+     ],
+     [
+      100,
+      118
+     ],
+     [
+      122,
+      122
+     ],
+     [
+      136,
+      124
+     ]
+    ],
+    "contact": null,
+    "front": [
+     18,
+     14
+    ],
+    "teeth": [
+     0,
+     0
+    ],
+    "tongue": "none"
+   },
+   {
+    "voiced": true,
+    "air": false,
+    "jaw": 6,
+    "round": 0.8,
+    "tuck": false,
+    "t": [
+     [
+      78,
+      94
+     ],
+     [
+      100,
+      108
+     ],
+     [
+      118,
+      96
+     ],
+     [
+      134,
+      76
+     ]
+    ],
+    "contact": null,
+    "front": [
+     14,
+     10
+    ],
+    "teeth": [
+     0,
+     0
+    ],
+    "tongue": "none"
+   }
+  ]
+ }
+}

@@ -1,0 +1,645 @@
+{
+ "unit": 49,
+ "title": "The Last Bus Home",
+ "kind": "Short story",
+ "names": [
+  "Mai",
+  "Linh",
+  "Ben"
+ ],
+ "keys": [
+  "Linh in the rain",
+  "The last bus notice",
+  "Workers miss the bus",
+  "Two evenings counting",
+  "Ten extra minutes",
+  "The last train",
+  "Waiting at the hospital",
+  "A one-month trial"
+ ],
+ "journal": [
+  "Why can't Mai solve Linh's problem by giving her a ride that night?",
+  "Think of a time you drove for work in your city and arrived just a few minutes late. What happened?",
+  "Which worker's story would you put first on the sisters' page? Why?",
+  "Write about a spot on your work route where you often have to wait. What do you usually do there?"
+ ],
+ "opinion": [
+  "Do you think Mai should offer to drive Linh home every night? Why?",
+  "Do you think the bus company should keep a bus running when only a few people ride it? Why?",
+  "Do you think the workers' stories are as important as the numbers the sisters count? Why?",
+  "Do you think ten minutes is a fair wait for the people already on the bus? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from the night Mai finds Linh in the rain to the first night of the new bus schedule.",
+ "model_summary": "One rainy night, Mai finds her sister Linh waiting for the last bus home from the hospital. Ben, the driver, tells them the city plans to end the late bus run. Mai and Linh ride the bus and see that it leaves the hospital just before some workers get out. They spend two evenings counting the people who miss it and ask for ten more minutes. But if the whole bus run starts later, a man who rides to the station will miss the last train. Then Ben tells the sisters that he usually waits fifteen minutes farther down the road. Mai asks if he can wait at the hospital instead. The woman who makes the schedule agrees to try the change for a month. On the first night, the kitchen workers catch the bus, and the man gets to the station in time for his train.",
+ "chapters": [
+  {
+   "id": "s5-u49-c1",
+   "n": 1,
+   "title": "A Light in the Rain",
+   "pages": [
+    {
+     "text": "At ten forty on a wet Thursday night, Mai had one more delivery to make. A bag of hot food sat on the seat next to her. It smelled so good that she turned her head toward it every time she stopped at a red light. She had eaten two pieces of bread for dinner. One of them had fallen on the floor of the car, so really it was one and a half.\nRain beat on the car roof. The wipers went back and forth as fast as they could. Across the street, a man held a newspaper over his head as he ran for a taxi. The taxi drove away before he got there. He stood under the light of a closed store and looked down at his wet paper.\nThen Mai saw a woman at the bus stop. She had one foot in a puddle and her hands deep in the pockets of a yellow coat. Mai knew that coat. She had given it to her sister.\nMai pulled over and opened the window a little.\n“Linh!” she called. “Is that your foot in the water?”"
+    },
+    {
+     "text": "Linh looked down and moved her foot. “I was trying to see if the bus was coming.”\n“Did that help?”\n“No, but now I know my shoe has a hole.”\nLinh came up to the car and bent down to look in. She still had on the white shirt she wore in the hospital kitchen. A little bit of green onion was stuck to her arm. Mai reached out and picked it off.\n“How long have you been here?” Mai asked.\n“About twenty minutes. I washed the last pot and came right out. I thought I might miss the bus.” Linh looked up the road again. “I could have washed that pot twice.”\nMai moved the bag of food off the seat. “Get in for a minute. You can at least get warm.”\n“Are you done for the night?”\n“One more stop. It's in one of those tall buildings by the river.”\n“Then go,” said Linh. “Somebody's waiting for dinner.”\nMai looked at the time on her phone. She had twelve minutes to get to the building. On a dry night, it took six."
+    },
+    {
+     "text": "“I can wait with you for two minutes,” she said.\nLinh opened the door and sat down. She held her hands in front of the warm air coming out of the car. Mai could see thin red lines across the backs of her hands.\n“That looks like it hurts,” she said.\n“Only when I wash my hands.”\nMai looked at her.\n“Yes, I hear it,” Linh said, and laughed. “That's what I do all night.”\nThey sat for a moment without talking. A bus came down the street in the other direction. There was one person inside, sitting near the back with his eyes closed. Then the bus was gone, and the street looked dark again.\n“Ours was late on Monday, too,” Linh said. “I got home after midnight. The woman next door was leaving for work when I came up the stairs. She said good morning.”\n“Did you say it back?”\n“I said good night. We were both right.”\nBy the time Linh got out, there were drops of water all over the seat. She tried to dry it with her hand, which only made her hand wet."
+    },
+    {
+     "text": "“Go on,” she told Mai. “I'll text you when I'm on the bus.”\nMai drove to the river. At the building, a man in socks stepped out of an elevator to meet her. He looked about as tired as she felt.\n“I ordered this before I put my kids to bed,” he said. “I almost fell asleep in there with them.”\nHe took the bag, and steam rose when he opened it to check what was inside. The smell followed Mai all the way out to the street. She got back into the car and took out her phone. There was still no message from Linh.\nShe called her. “Have you seen a bus yet?”\n“I saw a white car that looked like yours. I nearly waved at it.”\n“Wave at the next one,” Mai said. “It'll be me.”\nShe put the phone down and drove back the way she had come.\nThis time Mai parked just past the bus stop and got out. Linh made a little room for her under the narrow roof. Rain ran off the edge and landed right where their toes were. The sisters took one small step back together."
+    },
+    {
+     "text": "“Always this busy here?” Mai asked.\nLinh looked at the empty street. “You should see it when it gets quiet.”\nAcross the road, a woman came out of the hospital and pulled up the hood of her coat. Linh lifted a hand. The woman waved back and went over to a waiting car.\n“She works with me,” Linh said. “We used to take the bus together on Thursdays.”\nThe car turned the corner and was gone. Mai was about to ask what had changed when a pair of lights came over the hill. The bus came slowly down the road, with a bright number above the front window. Linh stepped out from under the roof and held up her hand.\n“I know he sees me,” she said. “I always do that anyway.”\nThe bus stopped, and the doors opened. Warm air came out. The driver leaned toward them. His name was Ben. Linh had told Mai about him before. On her first night at the hospital, he had called out the name of her stop because she was too tired to keep her eyes open."
+    },
+    {
+     "text": "“I thought you'd given up on me,” Ben said.\n“I thought about it,” Linh said. She put one foot on the first step. “See you tomorrow?”\n“I'll be here tomorrow.” Ben pointed to a notice by the door. “Next Friday, this will be my last night on this road.”\nLinh took her foot off the step. “Who's driving after that?”\nBen looked at her for a second. “There won't be a bus this late after that. They put the notice up today.”\nMai moved closer to read it. The print was small, so she had to lean in. She could still hear the rain outside, but in the warm light by the door it seemed much farther away.\n“What time will the last one come?” Linh asked.\n“Nine forty,” said Ben.\nLinh looked across at the hospital. “At nine forty I'm still washing the dinner plates.”\nBen rubbed his hand over the top of the wheel. “I know. I've picked you up here for two years.”\n“Two and a half,” Linh said.\n“Is that right?”\n“You used to wear a blue hat.”"
+    },
+    {
+     "text": "“I lost it on this bus,” he said. “How do you lose a hat on a bus you drive every night?”\n“Maybe it's still here,” Linh said. She smiled a little, then looked at the notice again.\nFrom inside the bus, someone gave a short, dry cough. Ben looked in his mirror.\n“I'd better go,” he said. “Are you getting on?”\nMai had her car keys in her hand. She could see the wet mark Linh's shoe had left on the first step. It would be dry before the bus got to the next stop.\n“Come with me,” Mai said. “I'll give you a ride home.”\nLinh looked at Mai's keys. “What about the nights you're still working?”\nMai opened her mouth. She had been about to say she could pick Linh up every night. Then she thought of Tuesday, when she'd been on the other side of the city at eleven. If she'd left then, it would have taken her forty minutes to reach the hospital.\n“I don't know,” she said.\nLinh nodded once. Then she looked up at Ben. “I'm going with Mai tonight. See you tomorrow.”"
+    },
+    {
+     "text": "“See you tomorrow,” he said, and closed the doors.\nThe bus pulled out. For a little while, its red lights shone in the water on the road. Then it turned, and the water went dark.\nBack in the car, Mai found a pair of dry socks in the bag she kept behind her seat. Linh took off her wet shoe and pulled one of the socks on. She held the other one in her hand.\n“Can you keep that one here?” she said. “I'll need it next time.”\nMai put it beside the wheel, where she would see it."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "delivery",
+     "def": "Something you take to a person who is waiting for it."
+    },
+    {
+     "word": "wipers",
+     "def": "The parts that move across a car window to clean off rain."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "elevator",
+     "def": "A small room that carries people up and down in a building."
+    },
+    {
+     "word": "steam",
+     "def": "The white cloud you can see above very hot food or water."
+    },
+    {
+     "word": "hood",
+     "def": "The part of a coat that you can pull over your head."
+    },
+    {
+     "word": "notice",
+     "def": "A sign that tells people something they need to know."
+    }
+   ],
+   "read_aloud": "Across the road, a woman came out of the hospital and pulled up the hood of her coat. Linh lifted a hand. The woman waved back and went over to a waiting car.\n“She works with me,” Linh said. “We used to take the bus together on Thursdays.”",
+   "questions": [
+    {
+     "q": "What is Mai doing when she first sees Linh?",
+     "choices": [
+      "Going home from the hospital",
+      "Taking food to someone",
+      "Driving people to work",
+      "Looking for a store"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Linh do at the hospital?",
+     "choices": [
+      "She answers the phone.",
+      "She drives a bus.",
+      "She takes care of sick people.",
+      "She washes dishes."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "When is Ben's last night driving on that road?",
+     "choices": [
+      "Next Friday",
+      "Next Monday",
+      "Thursday night",
+      "Tomorrow night"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why can't Linh take the bus at nine forty?",
+     "choices": [
+      "She has to go to the river.",
+      "She lives too far away.",
+      "She's still washing plates.",
+      "She's already home."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does Linh go home that night?",
+     "choices": [
+      "She walks.",
+      "She rides with Mai.",
+      "She takes Ben's bus.",
+      "She calls a taxi."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai's last delivery",
+    "Linh in the rain",
+    "Back to the stop",
+    "Ben's news",
+    "A ride with Mai",
+    "Nights Mai works"
+   ],
+   "dictation": [
+    "A bag of hot food sat on the seat next to her.",
+    "She held the other one in her hand.",
+    "If she'd left then, it would have taken her forty minutes to reach the hospital."
+   ]
+  },
+  {
+   "id": "s5-u49-c2",
+   "n": 2,
+   "title": "Empty Seats",
+   "pages": [
+    {
+     "text": "The next night, Mai finished work early. She left her car at home and walked to the bus stop on King Street. It was one stop before the hospital. Linh had agreed to meet her there so they could see how many people got on at the hospital.\nA man came out of the store behind Mai. He looked up the street, pulled his coat closer, and went back inside. Across the road, a woman turned off the lights in the window of a small shop. Suddenly Mai could see her own face in the dark glass of the bus stop.\nThen Linh came around the corner, walking fast. She still had her work shoes on.\n“I thought you finished at ten,” Mai said.\n“So did I,” said Linh.\nShe put one foot up on the low seat and tied her shoe. Before she could do the other one, two lights came around the corner.\n“Well,” Linh said, putting her foot down. “That one will have to wait.”\nBen opened the door and looked right past Linh at Mai.\n“Where’s your car?” he asked."
+    },
+    {
+     "text": "“At home. I wanted to see who takes your bus.”\n“You can take your time looking,” he said. “We’ve got room.”\nMai paid her fare and turned to look down the bus. A young man sat at the back, his head against the window. Near the middle, a woman held a bag on her knees. The rest of the seats were empty. Mai had thought they might have to sit apart.\n“Where do you usually sit?” she asked Linh.\n“Right here, if my feet hurt.” Linh took the first seat past the door. “Farther back if I want to sleep.”\n“Have you ever slept past your stop?”\n“Once. Ben called my name, but I thought it was part of my dream.”\n“What were you dreaming about?”\n“Work. I was washing a plate that wouldn’t get clean.”\nMai laughed. Linh took her bag off her knees and bent down to tie her other shoe. By the time she sat up, they could see the hospital.\nThe hospital was bright even at this hour. Mai could see someone in a blue shirt pushing a cart past the big front windows. The bus stop was beside a smaller door, where the people who worked in the kitchen came out."
+    },
+    {
+     "text": "Ben opened the bus doors. Cold air came in around Mai’s feet. A paper cup rolled along the sidewalk. Nobody got on.\nThe doors closed, and the bus pulled away. At that very moment, the side door of the hospital opened. Two kitchen workers stepped out. One had an apron rolled up under her arm. The other raised his hand and took a few quick steps. Then he let his hand drop.\n“That’s Rosa and Dan,” Linh said.\n“Can Ben see them?” Mai turned toward the front. They were already going through the green light at the corner.\n“By the time they got to the stop, we were halfway down the block.”\nMai looked back again. Under the light by the door, Rosa was opening her bag. Dan stood beside her with his hands in his pockets.\nFor a while, neither sister said anything. The bus went past a line of dark stores. In one window, a light had been left on above a table set for two.\n“I almost missed it too,” Linh said. “There was a big pot left in the sink. I had my hands in the water when my friend told me to go.”"
+    },
+    {
+     "text": "“What about the pot?”\n“She washed it for me. I said I’d do hers tomorrow.”\n“Does that happen a lot?”\n“Someone always has one more thing to do. Last night it was me. Tonight it was Rosa and Dan.”\nLinh looked down at her hands. A little bit of white soap had dried inside her ring. She rubbed it away with her thumb.\n“Yesterday I stayed to finish,” she said. “Then the bus was late, so I caught it anyway. Tonight I left early, and I still had to run to meet you.”\nMai thought about all the times she’d sat in her car after work, answering a message or finishing a sandwich. She could leave when she was ready.\nFarther down the road, Ben stopped beside a tall building. A woman in a gray coat got on and lowered herself into the seat across from the sisters. She put a small lunch bag beside her and closed her eyes.\n“Long day?” Ben asked as he pulled away.\n“One more floor than usual,” she said. She opened her eyes and saw Mai looking at her. “I’m a cleaner. The woman who does the fifth floor is home with a sick kid. So I did hers too.”"
+    },
+    {
+     "text": "“Do you take this bus every night?” Mai asked.\n“Every night I work. Are you new?”\n“Just to the bus. I usually drive.”\n“I used to get a ride with my daughter on Fridays,” the woman said. “Then she started working nights too. Now she calls me when we’re both on our way home.”\nShe took out her phone and looked at the screen. Then she put it away again. “She’s got another half hour tonight. I’ll be home before she calls.”\n“What do you do if you miss the bus?” Mai asked.\n“Call for a car,” the woman said. “I did that last week. The ride took twelve minutes, and it cost nearly what I make in an hour.”\n“An hour of cleaning?” Linh asked.\n“Almost. I kept thinking about the floor I’d just washed. I could have gone straight home after the floor before that and had the same money in my pocket.” She smiled a little. “My feet would have been happier too.”\n“How far do you walk from your stop?” Mai asked."
+    },
+    {
+     "text": "“Two blocks. I can see the light over our front door when I get off. My daughter leaves it on for me when she’s home first. I do the same for her.”\nThe woman pulled the cord above her window and picked up her lunch bag. When the doors opened, she stepped down and turned back to Ben.\n“See you tomorrow,” she said.\n“I’ll be here,” Ben said.\nMai watched the woman cross the street. Halfway down the block, a light was shining above a red door.\nThe young man at the back woke up and looked out the window. The other woman lifted her bag from her knees and moved closer to the door. Mai looked down the bus again. There were still more empty seats than people, just as there had been when she got on.\nShe leaned toward Linh. “If Rosa and Dan had made it, they’d be sitting here right now.”\n“Dan would be asleep already,” Linh said. “Rosa would wake him up at his stop. She always does.”\n“Do they finish at the same time as you?”"
+    },
+    {
+     "text": "“We’re all on the same shift. On paper, anyway.”\nMai wanted to ask what time Rosa and Dan had come out, but she hadn’t looked at her phone. She’d been looking right at them. She could still see Dan putting his hand down.\nLinh reached up and pulled the cord for their stop. The bell rang over Ben’s head. He turned on the light by the front door and eased the bus over to the side of the road.\nAt their stop, Linh stood up, but Mai stayed by the front seat.\n“Ben, does the bus company look at how many people take this route at night?” Mai asked.\nBen turned in his seat. “They do. They’re looking at this late bus now.”\n“How do they decide if enough people ride it?” Mai asked.\nLinh put a hand on the rail beside the door. “Two people came out of the hospital just as we left. They take this bus when they can. How would the company know about them?”\nBen looked in his mirror. No one was waiting at the stop. Behind the bus, a car went by, then the street was quiet again.\n“Was it the two who usually come out together?” he asked.\n“Rosa and Dan,” said Linh.\nBen nodded. “I know them. Rosa always says good night on her way out, even when she’s had a bad day.”\nHe took his hand off the wheel and turned a little farther so he could see both sisters. “Let me tell you what the company asks me to do,” he said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "fare",
+     "def": "the money you pay to ride a bus or train"
+    },
+    {
+     "word": "apron",
+     "def": "something you wear over the front of your clothes to keep them clean"
+    },
+    {
+     "word": "cleaner",
+     "def": "a person whose job is to clean places"
+    },
+    {
+     "word": "cord",
+     "def": "a thin line you pull, here to ask the bus driver to stop"
+    },
+    {
+     "word": "shift",
+     "def": "the hours you are given to work in a day or night"
+    },
+    {
+     "word": "rail",
+     "def": "a bar you hold to help you stand or move safely"
+    },
+    {
+     "word": "route",
+     "def": "the way a bus goes from one place to another"
+    }
+   ],
+   "read_aloud": "The hospital was bright even at this hour. Mai could see someone in a blue shirt pushing a cart past the big front windows. The bus stop was beside a smaller door, where the people who worked in the kitchen came out.",
+   "questions": [
+    {
+     "q": "Why did Mai ride the bus with Linh?",
+     "choices": [
+      "To see who took it",
+      "To visit the hospital",
+      "To look for her car",
+      "To go to work"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What surprised Mai when she looked down the bus?",
+     "choices": [
+      "Ben was driving.",
+      "The lights were off.",
+      "Most seats were empty.",
+      "Her sister was asleep."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did Linh get out of work in time?",
+     "choices": [
+      "Ben waited for her.",
+      "A friend washed the last pot.",
+      "She started work early.",
+      "Mai helped in the kitchen."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the cleaner usually take the bus?",
+     "choices": [
+      "Her daughter drove it.",
+      "She worked on the bus.",
+      "She liked talking to Ben.",
+      "A ride in a car cost too much."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the sisters want to find out from Ben?",
+     "choices": [
+      "How the company decides if enough people ride",
+      "Where he goes after work",
+      "How much he pays to ride",
+      "When he started driving"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Mai rides with Linh",
+    "Most seats are empty",
+    "Two workers miss it",
+    "A friend helps Linh",
+    "The cleaner’s costly ride",
+    "Questions for Ben"
+   ],
+   "dictation": [
+    "She left her car at home and walked to the bus stop on King Street.",
+    "Linh put a hand on the rail beside the door.",
+    "Mai paid her fare and turned to look down the bus."
+   ]
+  },
+  {
+   "id": "s5-u49-c3",
+   "n": 3,
+   "title": "Ten Minutes",
+   "pages": [
+    {
+     "text": "“They count the people who get on,” Ben said. “Every time someone steps through that door, the number goes up by one.”\n“What about the two people we saw coming out of the hospital?” Mai asked.\nBen looked at her in the mirror. “Did they get on?”\n“No.”\n“Then the company never saw them.”\nLinh moved her bag off the seat beside her. She had been saving the seat for a woman from the kitchen who sometimes ran out just in time. Tonight, the seat stayed empty all the way to their stop.\nAt home, Mai took a piece of paper from a pile by the phone. There was a shopping list on one side. She turned it over and drew two lines down the back.\n“One place for the time,” she said. “One for the number of people. What should go here?”\nLinh looked at the last space. “Why they were late.”\nMai picked up her pen again.\n“Or,” Linh said, “why the bus was too early.”\nOn Monday, Mai and Linh stood by the hospital stop. Linh had the evening off. She held the paper on an old clipboard so Mai could write without making a hole in it."
+    },
+    {
+     "text": "At 11:40, Ben pulled up to the curb. His bus was so bright inside that Mai could see a blue glove on an empty seat. One man got off. Nobody got on. Ben looked toward the hospital doors before he closed his own.\nTwo minutes later, a woman came out with her coat open and her bag in her hand. She looked down the road.\n“Did I miss it?”\n“By two minutes,” Linh said.\nThe woman closed her eyes. “I should have left the big pot in the sink.”\n“Who would wash it in the morning?” Linh asked.\n“Me.” The woman gave a little laugh and pulled her coat closed.\nFour more people came out before 11:50. Each one had hoped to catch the bus. After the last two crossed the street, Mai looked down at the paper. Five people in ten minutes. The blue glove had gone farther than any of them.\nOn Tuesday, Linh asked a friend to take her last ten minutes at work. She would do the same for him on Thursday. When she came outside, she was still drying her hands on the sides of her coat."
+    },
+    {
+     "text": "“You look cold,” Mai said.\n“The water was warm. I miss it already.”\nMai handed her a cup of tea. Across the street, a man was turning off the lights in a small store. One by one, the windows went dark.\nBen came at 11:40 again. He gave a little wave as he drove away. A moment later, Mai’s phone rang. A bag of hot food was ready across town, and she had to take it to someone’s home.\n“I thought I had ten more minutes,” Mai said.\nLinh took the clipboard from her. “So did the people in the kitchen.”\nMai reached for her car keys, then looked at the paper. “You know what to ask?”\n“Yes. Go before the food gets cold.”\nMai got halfway to her car before Linh called after her. “You forgot your tea.”\n“That one’s yours, too,” Mai called back.\nThe first two kitchen workers came out at 11:43. Both looked up at the same time when they saw headlights. It was a car turning into the hospital drive.\n“Ben’s gone,” Linh said. “Were you both trying to catch him?”"
+    },
+    {
+     "text": "They said yes. Linh wrote down the time. Then she asked where they lived and how they got home when they missed the bus.\nOne woman lived near the park. Linh knew the park well. On the bus, it seemed close.\n“I walk,” the woman said. “It takes forty minutes if I don’t stop.”\n“Even after you’ve been on your feet all night?”\n“Those are the feet I’ve got.” The woman smiled a little. “I could pay for a ride. But I can walk for free, and I need that money at the end of the week.”\nLinh almost wrote down the name of the woman’s street. Then she asked, “Can I write that you walk forty minutes to save money?”\n“Yes. Put forty. It feels like more, but forty is right.”\nThe other woman took out her phone. A picture on the screen showed a little boy asleep with one foot out from under his blanket.\n“My husband sent me that an hour ago,” she said. “Now I have to call him to come get me.”"
+    },
+    {
+     "text": "“Does he bring your boy with him?”\n“He has to. There’s nobody else at home. He wakes him up and carries him out to the car. Then when they get here, my boy wants to tell me everything he did all day.”\n“Does he go back to sleep when you get home?”\n“Sometimes before we even get home. Right in the middle of telling me about his lunch.” She looked at the picture again. “I’d love to hear about his lunch over breakfast.”\nShe told Linh she could put that on the page. Then she called her husband and moved closer to the hospital doors to wait where it was warm.\nLinh watched the time. By 11:50, five more people had come out and said they’d missed the bus. She had seven marks on the paper. She counted them twice.\nMai got home first. When Linh came in, Mai was at the kitchen table, eating rice from a bowl. She pushed the bowl between them and got up for another spoon.\n“How many?” she asked.\n“Seven.”\nMai sat down again. “Five last night, seven tonight. Twelve.”"
+    },
+    {
+     "text": "“Twelve times someone missed it,” Linh said. “Two of the people tonight were there last night, too.”\nMai looked down at the paper. She had already written twelve people across the top. She drew a line through it. Under Monday she wrote five. Under Tuesday she wrote seven. Beside both days she wrote the time Ben left and the time they stopped counting.\n“Do we have room for the little boy?” Linh asked.\nMai moved her bowl. Two drops of tea had dried on one corner of the paper. They found a clean sheet and started again. This time Linh wrote the two women’s stories first. She left enough space at the top for the numbers.\nAt the bottom, Mai wrote a question. Could you try running the last bus ten minutes later?\nThe next afternoon, Mai called the number on the notice from the bus. She was sent from one person to another until a woman picked up and said, “I make the bus schedule. Which bus are you calling about?”\nMai told her. Then she said, “My sister and I watched the hospital stop for two nights. We wrote down what happened after the last bus left.”"
+    },
+    {
+     "text": "“After it left?” the woman asked.\nMai looked at Linh and put the phone on the table so they could both hear.\n“That’s when we get out,” Linh said. “I wash dishes there. The work can run a little late. By the time we get outside, Ben’s already gone.”\n“How much later do you need it to come?”\n“Could you try ten minutes?” Linh asked. “We stayed for ten minutes both nights. Everyone we counted came out in that time.”\nThe woman asked if they could send her the page. Mai took a picture of it while Linh held down the corners. A moment later, the woman said, “I have it. I’ll read it this afternoon.”\nThat night, when Mai came to pick Linh up, she waited by the hospital doors. A last bus went by on the other side of the street. For a moment, she could see the faces of the people inside. Then it turned the corner, and there was only the light from the hospital windows.\nThe woman who walked home came out before Linh. She put both hands in her coat pockets and started toward the crosswalk."
+    },
+    {
+     "text": "“We sent the page today,” Mai called.\nThe woman stopped. “Did you put forty?”\n“We put forty.”\n“Good,” she said. Then the light changed, and she crossed the street.\nA few minutes later, Linh came out, rubbing one hand with the other. Mai held out her car keys.\n“You drive,” she said. “Your hands will warm up faster.”\nLinh took the keys. “Did the woman call back?”\n“Nothing yet.”\nAs they drove away, they passed the bus stop. Linh looked at the clock in the car. It was 11:50. She kept looking down the road a little longer than she needed to."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "clipboard",
+     "def": "A hard board that holds paper so you can write on it."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the street and the place where people walk."
+    },
+    {
+     "word": "headlights",
+     "def": "The lights on the front of a car or bus."
+    },
+    {
+     "word": "schedule",
+     "def": "A list of times when things happen."
+    },
+    {
+     "word": "crosswalk",
+     "def": "A place marked on the street for people to walk across."
+    }
+   ],
+   "read_aloud": "The other woman took out her phone. A picture on the screen showed a little boy asleep with one foot out from under his blanket.\n“My husband sent me that an hour ago,” she said. “Now I have to call him to come get me.”\n“Does he bring your boy with him?”",
+   "questions": [
+    {
+     "q": "Who does the bus company count?",
+     "choices": [
+      "People who work late",
+      "People who wait outside",
+      "People who get on",
+      "People who walk home"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many people missed the bus during the first ten minutes on Monday?",
+     "choices": [
+      "Five",
+      "Two",
+      "Seven",
+      "Ten"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mai leave the hospital stop on Tuesday?",
+     "choices": [
+      "She was too cold.",
+      "She caught the bus.",
+      "She went to wash dishes.",
+      "She had to take food to someone."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does the woman walk forty minutes home?",
+     "choices": [
+      "She likes the park.",
+      "She wants to save money.",
+      "She lives near Linh.",
+      "She wants to buy tea."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the sisters ask the woman to try?",
+     "choices": [
+      "A ride for the little boy",
+      "A new hospital stop",
+      "A bus ten minutes later",
+      "A bus only on Fridays"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Who gets counted",
+    "Five on Monday",
+    "Mai called away",
+    "Forty minutes on foot",
+    "A boy woken up",
+    "Ten more minutes"
+   ],
+   "dictation": [
+    "Ben looked toward the hospital doors before he closed his own.",
+    "She left enough space at the top for the numbers.",
+    "Linh looked at the clock in the car."
+   ]
+  },
+  {
+   "id": "s5-u49-c4",
+   "n": 4,
+   "title": "The Man at the Next Stop",
+   "pages": [
+    {
+     "text": "Mai was eating an egg over the kitchen sink when her phone rang. She had twelve minutes before she had to leave for work. There was another egg in the pan, but that one was for Linh.\n“Is this Mai?” a woman asked. “I have your page here. The one about the hospital.”\nMai put down her fork. “Did you see the part about the woman who walks home?”\n“I did. Forty minutes, right? And I think you're right about the ten minutes. We'd pick up more people at the hospital.”\nMai turned to Linh, who had just come into the kitchen. She held up ten fingers. Linh smiled and reached for her plate.\n“There's a problem at the other end,” the woman said. “The bus gets to the train station at eleven forty-two. The last train leaves at eleven forty-seven. If we move the whole trip ten minutes later, the train will be gone.”\nMai lowered her hands. Linh set the plate back on the table. The egg in the pan started to burn around the sides."
+    },
+    {
+     "text": "“How many people take that train?” Mai asked.\n“I don't know,” the woman said. “We count people when they get on the bus. At the station they get off.”\nAfter the call, Mai turned off the stove. Linh got the egg out of the pan in two pieces and ate the smaller one with her fingers.\n“I wish you'd asked her to try it for one night,” Linh said.\n“I almost did.”\nLinh picked up the other piece. “I know what it feels like to see the back of that bus. I guess somebody knows what it feels like to see the back of that train.”\nThat night, Mai finished her last delivery early and left her car at the hospital. Linh had the night off. She met Mai at the stop with two cups of tea. They stood under the shelter and watched the light above the hospital door. At eleven fifteen, Ben opened the bus doors for them. Through the hospital window, Mai could see a woman in an apron carrying a great pile of white plates.\n“All the way to the station?” Ben asked when the sisters got on."
+    },
+    {
+     "text": "“All the way,” said Mai. “We're going to see who takes the last train.”\nLinh carried the tea to a seat near the front. As the bus went under an overpass, she set one cup down between them and kept a hand on it so it stayed up.\nFive minutes after they left the hospital, Ben pulled in at Pine Street. The shops there were dark. There was a man down the block walking a little white dog, but nobody waited at the stop.\nBen opened his window. The man lifted one hand and the little dog sat down. Then the man and the dog went on. The bus stayed where it was.\nMai took a drink of tea. It was too hot. The next time she took a drink, it was just right. She looked at the time on her phone and saw that they had been there nearly fifteen minutes.\nThen Ben closed his window, and the bus turned toward the station.\nA man in a brown coat was sitting near the back of the bus. Mai had seen him get up when they stopped at Pine Street. He had looked out the window and sat down again. Now, when the doors opened at the station, he went down the steps ahead of the sisters."
+    },
+    {
+     "text": "The man crossed the station with his coat open and his bag under his arm. He took the stairs two at a time. Halfway down, something fell out of his bag. Linh picked it up. It was an apple, still wet from being washed.\n“Hey,” Linh called. “Is this your dinner?”\nThe man stopped at the foot of the stairs. He felt inside his bag, then looked up at her.\n“Part of it,” he said. “Is there a piece of bread up there too?”\nLinh looked. There was no bread. By the time she reached the platform, the man had found it in his bag. He held it up for her to see, then took the apple from her hand.\n“Thanks,” he said. “I was looking forward to that.”\n“Do you take this train every night?” Mai asked.\n“Five nights a week.” The man opened his bag wider so the apple would go all the way in. “I get off work at the hotel. I catch Ben's bus at the stop before the hospital.”\n“How far do you go?” asked Linh."
+    },
+    {
+     "text": "“Three stops on the train. Then it's a short walk.” He pointed to the timetable on the wall. “I missed it on Tuesday. My wife had to come get me. She'd already gone to bed.”\n“How long did it take her?”\n“Half an hour each way. She had to get up at five.” He gave the bag a little shake to get the bread down beside the apple. “She fell asleep in her chair the next day, with her lunch on her lap.”\nThere was a sound from the far end of the platform. The man put his bag over his shoulder.\n“My sister works at the hospital,” Mai said. “Her bus comes a little too soon.”\n“This one comes just in time,” he said. Then he looked at Linh. “I hope yours does too.”\nThe train doors shut at eleven forty-seven. When the train went by, Mai could see the man through a window. He had found a seat and was taking the bread out of his bag. Then the last window went past, and there was only the dark wall on the other side."
+    },
+    {
+     "text": "Upstairs, Ben was standing by the bus with his hands in his pockets.\n“Your car's at the hospital, right?” he asked Mai. “I go past it on my way to the garage. Come on. I'll drop you there.”\nThis time Linh took the seat across from Mai. She put both empty cups inside each other and held them between her knees.\n“One of the women I talked to at work has a little boy,” Linh said. “Her husband brings him along when he comes to get her. Sometimes the boy's still asleep when she gets in. Sometimes he's wide awake and wants breakfast.”\nMai looked through the front window as they turned out of the station. “We should tell the woman about the man on the train,” she said.\n“Yes,” said Linh. “We should tell her about both.”\nOn the way back, the bus went past Pine Street again. The man and the dog were gone. A light was on over the door of one of the shops, and Mai saw a chair outside with one leg missing.\n“Ben, how come we sat there so long?” she asked."
+    },
+    {
+     "text": "“Fifteen minutes,” he said. “Every night. My run has fifteen minutes of waiting built into it before I can take the bus back to the garage. I do my waiting there, then I go on to the station.”\n“What do you do for fifteen minutes?” Linh asked.\n“Eat an orange if I brought one. Wish I'd brought one if I didn't.”\nLinh laughed. Mai turned in her seat to look back at the stop. Then she looked ahead. She knew what would come next on this road. The bus would go under the overpass, pass the tall building with the blue doors, and come to the hospital. It was only a few minutes from one stop to the other.\nShe leaned forward so Ben could hear her over the sound of the bus.\n“Could you spend ten of those minutes at the hospital?” Mai asked. “Get there when you always do, but wait with the doors open?”\nBen looked at her in the mirror. “Then I'd have five minutes left to wait at Pine Street.”\n“And you'd still be at the station at eleven forty-two,” Linh said."
+    },
+    {
+     "text": "Ben didn't say anything for a moment. The bus went under the overpass, and the dark glass in the doors caught the light from inside the bus. Mai could see Linh looking at her from across the way.\n“I'd have to ask,” Ben said at last. “But there's room to wait at the hospital. And I can eat an orange there just as well.”\nHe pulled up beside the shelter. Linh put the cups in a trash can and stood by the front doors of the hospital. Mai went over to join her.\nThrough the glass, they could see two women coming down the hall. One was putting on her coat as she walked. The other was holding the door for her. Mai took out her phone and wrote down the time."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shelter",
+     "def": "A place with a roof that keeps the rain off you."
+    },
+    {
+     "word": "overpass",
+     "def": "A bridge that carries one road over another."
+    },
+    {
+     "word": "platform",
+     "def": "The place beside a train where people get on and off."
+    },
+    {
+     "word": "timetable",
+     "def": "A list that shows when buses or trains come and go."
+    },
+    {
+     "word": "garage",
+     "def": "A building where buses or cars are kept."
+    }
+   ],
+   "read_aloud": "The man crossed the station with his coat open and his bag under his arm. He took the stairs two at a time. Halfway down, something fell out of his bag. Linh picked it up. It was an apple, still wet from being washed.",
+   "questions": [
+    {
+     "q": "Why is the woman worried about moving the whole bus trip ten minutes later?",
+     "choices": [
+      "Ben would miss dinner.",
+      "The last train would be gone.",
+      "The hospital would close.",
+      "The bus would be full."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Linh pick up on the stairs?",
+     "choices": [
+      "A train ticket",
+      "A piece of bread",
+      "A phone",
+      "An apple"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who came to get the man when he missed his train on Tuesday?",
+     "choices": [
+      "His wife",
+      "His sister",
+      "Ben",
+      "Mai"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How long does Ben usually wait at Pine Street?",
+     "choices": [
+      "Five minutes",
+      "Ten minutes",
+      "Fifteen minutes",
+      "Forty minutes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai ask Ben to do at the hospital?",
+     "choices": [
+      "Get there ten minutes early.",
+      "Wait there for ten minutes.",
+      "Go there after the station.",
+      "Pick up the man there."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The woman's phone call",
+    "A ride to the station",
+    "The apple on the stairs",
+    "The man's last train",
+    "Ben's fifteen minute wait",
+    "Ten minutes at the hospital"
+   ],
+   "dictation": [
+    "That night, Mai finished her last delivery early and left her car at the hospital.",
+    "The man put his bag over his shoulder.",
+    "Mai took out her phone and wrote down the time."
+   ]
+  },
+  {
+   "id": "s5-u49-c5",
+   "n": 5,
+   "title": "See You Tomorrow",
+   "pages": [
+    {
+     "text": "On Thursday night, Mai got on the last bus and found a woman sitting in the front seat. She had a small black bag on her knees and a stopwatch in one hand.\n\"Did you bring that for me?\" Ben asked from behind the wheel.\n\"I brought it for the traffic lights,\" the woman said. \"You already know how long ten minutes is.\"\nShe was the woman who made the bus schedule. Mai had only heard her voice on the phone. She had sounded busy then. Tonight, when Mai sat down across from her, she closed her bag and turned to face her.\n\"Tell me where your sister comes out,\" she said.\n\"There's a side door past the big windows,\" Mai said. \"If you look into the lobby, you'll see a row of empty chairs. The kitchen workers come out just past those.\"\n\"Does she know we're coming?\"\nMai nodded. \"She told me to bring a book. She says a minute feels longer when you're looking at a door.\"\nAt the stop before the hospital, an older woman got on with a bag of oranges. She held on to a seat while the bus pulled away. One orange fell out and rolled down the bus. Mai caught it with her foot and brought it back."
+    },
+    {
+     "text": "\"I have more than I need,\" the woman said. \"Here. Take that one.\"\nMai put it in her coat pocket. By the time she sat down, Ben was turning in beside the hospital.\n\"Eleven thirty-eight,\" he said. \"Right on time. This is where I'd wait.\"\nThe woman with the stopwatch leaned forward. There was room for the bus beside the hospital, and a car went past them easily. She looked down the road, then back at the side door.\n\"Let's sit here for the ten minutes,\" she said. \"I want to see what it's like with the bus here.\"\nBen opened the doors. Cold air came in. Across the street, a man was turning off the lights in a bakery. He left one light on over the door.\nFor a while, the only person who came out of the hospital was a man carrying a tray of empty cups. He took it to a car and went back inside.\nThen the side door opened again. Linh came out with two women from the kitchen. One of them had her phone in her hand. When she saw the bus, she stopped so fast that Linh walked into her."
+    },
+    {
+     "text": "\"It's still here,\" she said.\nShe looked down at her phone and started to write something. \"I told my husband to come get me. I'd better catch him before he wakes our boy.\"\nThe other woman almost ran to the bus. At the door, she slowed down and looked at Ben.\n\"Can I get on?\" she asked.\n\"Of course,\" he said. \"Come on in. It's cold out there.\"\nLinh sat beside Mai. Her hands were red from the hot water in the kitchen.\n\"How long have you been here?\" she asked.\nMai looked at the woman in the front seat. She was smiling down at her stopwatch.\n\"Nine minutes,\" Mai said.\nAt eleven forty-eight, Ben shut the doors. Mai had taken this road with him before, but now every red light seemed to last a little longer. At one light, she could see the station sign at the end of the street.\n\"What time is it?\" Linh asked.\n\"The same time it was when you asked me at the last light.\"\nLinh laughed. \"Then put your phone away. You're making me watch it, too.\""
+    },
+    {
+     "text": "The light changed. A minute later, Ben opened the doors at the station. It was eleven fifty-five. The last train would leave at two minutes after twelve. Mai could walk from the bus to the platform in three minutes. She had tried it with Linh the night before.\nFarther down the road, Ben pulled into the place where he usually waited. The woman in the front seat looked at her watch.\n\"Now you have five minutes here?\" she asked.\n\"That's right,\" Ben said. \"Then I take the bus back to the garage.\"\nThe woman opened her bag and took out a pen.\n\"All right,\" she said. \"Let's give it a month.\"\nOn Friday, the woman put a new notice by the front door of the bus. Linh had asked for the hospital time to be big enough to read from outside. The woman had made it so big that there was just room for the words ONE MONTH TRIAL under it.\nThat evening, Mai finished her last delivery and left her car near the stop before the hospital. She had time to buy two hot buns. She ate one standing up and put the other in a paper bag for Linh."
+    },
+    {
+     "text": "The bus came at its usual time. When Mai got on, she saw the man who needed the last train. He had his thermos on the seat next to him. He picked it up to make room for her.\n\"I saw the new time,\" he said. \"My wife told me to call her if I miss the train. She's got work at six in the morning.\"\n\"We got there at eleven fifty-five last night,\" Mai said.\nHe looked at her for a moment. \"You went all the way there to see?\"\n\"I wanted to know, too,\" she said.\nAt the hospital, Ben pulled in and opened the doors. There was no one at the stop yet. The man took a drink from his thermos. Mai held the paper bag in both hands. It was still warm.\nA few minutes later, Linh came through the side door with the woman who usually walked home. They were talking about a pot that had taken both of them to lift. When Linh stepped onto the bus, she was still holding her hands apart to show how wide it was."
+    },
+    {
+     "text": "\"Look what I've got,\" Mai said.\nLinh opened the bag and took a bite before she even sat down. \"You know what I had for dinner? Two little pieces of bread over a sink.\"\nThey left room on the seat for the woman whose husband usually came for her. She came out just before Ben was ready to go, with another kitchen worker behind her. She climbed on, looked around, and let out a long breath.\n\"My boy was asleep when I left for work,\" she said. \"He'll still be asleep when I get home.\"\nThe man with the thermos stood up as the bus turned toward the station. Mai looked past him and saw the big clock through the station windows. It was eleven fifty-five again.\n\"You've got seven minutes,\" Ben said as he opened the doors.\nThe man stepped down. \"I might even have time to finish my tea.\"\nHe walked quickly across the open space in front of the station. Through the glass, Mai watched him go up the stairs to the platform. Just before the bus pulled away, she saw the train come in. The man stepped through its doors with his thermos tucked under his arm."
+    },
+    {
+     "text": "At the sisters' stop, Linh folded the empty paper bag and put it in her pocket. Then she leaned toward the front of the bus.\n\"See you tomorrow, Ben,\" she called.\nThe woman who usually walked home said it next. The woman with the little boy said it from the back. Then the last kitchen worker said it as she stepped down onto the street.\nBen held the door open a moment longer. \"See you tomorrow,\" he said.\nMai and Linh started home. In the windows above them, some lights were going out. Others were just coming on."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stopwatch",
+     "def": "A watch you start and stop to see how much time has passed."
+    },
+    {
+     "word": "lobby",
+     "def": "A large room you walk into when you first enter a building."
+    },
+    {
+     "word": "bakery",
+     "def": "A place where people make or sell bread and cakes."
+    },
+    {
+     "word": "tray",
+     "def": "A flat thing you use to carry food, cups, or dishes."
+    },
+    {
+     "word": "trial",
+     "def": "A time when you try something to see if it works."
+    },
+    {
+     "word": "thermos",
+     "def": "A bottle that keeps a drink hot or cold."
+    }
+   ],
+   "read_aloud": "A few minutes later, Linh came through the side door with the woman who usually walked home. They were talking about a pot that had taken both of them to lift. When Linh stepped onto the bus, she was still holding her hands apart to show how wide it was.",
+   "questions": [
+    {
+     "q": "Why does the woman who makes the schedule ride the bus on Thursday?",
+     "choices": [
+      "To catch the last train",
+      "To meet her husband",
+      "To see if Ben's idea works",
+      "To bring Linh dinner"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When does the bus reach the stop before the hospital on Friday?",
+     "choices": [
+      "At its usual time",
+      "Ten minutes late",
+      "Five minutes early",
+      "Just after midnight"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How long will the woman try the new schedule?",
+     "choices": [
+      "One night",
+      "One week",
+      "Two weeks",
+      "One month"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai see through the station glass on Friday?",
+     "choices": [
+      "Linh buying a ticket",
+      "The man getting on his train",
+      "Ben drinking tea",
+      "A boy looking for his mother"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who says \"See you tomorrow\" after Linh and before Ben replies?",
+     "choices": [
+      "Mai and the man",
+      "The woman with the oranges",
+      "Three other kitchen workers",
+      "The woman who makes the schedule"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Thursday ride with Ben",
+    "Ten minutes at hospital",
+    "Five minutes left",
+    "One month trial",
+    "Man catches last train",
+    "Four workers say goodbye"
+   ],
+   "dictation": [
+    "One orange fell out and rolled down the bus.",
+    "She ate one standing up and put the other in a paper bag for Linh.",
+    "At the hospital, Ben pulled in and opened the doors."
+   ]
+  }
+ ]
+}

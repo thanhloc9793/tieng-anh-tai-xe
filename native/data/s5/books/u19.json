@@ -1,0 +1,606 @@
+{
+ "unit": 19,
+ "title": "Three Knocks at the Door",
+ "kind": "family story",
+ "names": [
+  "Nina",
+  "Tom",
+  "Rosa"
+ ],
+ "keys": [
+  "Three familiar knocks",
+  "Grandma's new apartment",
+  "An outdoor table",
+  "Soup with too much salt",
+  "Tom peels potatoes",
+  "Rain spoils the plan",
+  "A box becomes a table",
+  "Friday dinners continue"
+ ],
+ "journal": [
+  "What changes does Nina notice in Grandma's kitchen? How do they make her feel?",
+  "Think of a time you had to change your route while driving for work. What did you do?",
+  "What does Nina say and do after Tom tells her the soup is too salty?",
+  "Write about a time heavy rain changed your plans while you were driving for work."
+ ],
+ "opinion": [
+  "Do you think Grandma was right to ask Nina for help with Friday dinner? Why?",
+  "Do you think the table in the yard was a good choice for dinner? Why?",
+  "Do you think Tom was right to tell Nina what he thought of the soup? Why?",
+  "Do you think the family should have waited for the rain to stop? Why?"
+ ],
+ "summary_prompt": "Retell the whole story in your own words, from Grandma's move to the family's first Friday dinner in her new apartment.",
+ "model_summary": "Every Friday, Nina and Tom knock three times at Grandma Rosa's door and eat dinner with her. When Grandma moves to a smaller apartment, there is hardly room for three chairs. Tom finds a table in the yard, and Nina makes soup to eat there. She puts in too much salt, but Grandma tells her how to fix it, and Tom helps peel potatoes. On Friday it rains, so they sit in the little kitchen with their bowls on their knees. After Nina spills some soup, the children turn an empty box into a table. Grandma knocks three times on it. After dinner, she saves the box for next Friday.",
+ "chapters": [
+  {
+   "id": "s5-u19-c1",
+   "n": 1,
+   "title": "The Empty Kitchen",
+   "pages": [
+    {
+     "text": "Every Friday, Nina let her little brother, Tom, do the knocking. He always did it the same way. Two quick knocks, a little wait, and one more.\n“Come in, trouble!” Grandma Rosa would call.\nThen Tom would look down at the doormat and say, “Did you hear that, Nina? She thinks you're trouble.”\n“She said it to both of us.”\n“Well, I'm only a little trouble.”\nThis Friday, Tom did the two quick knocks. Then he got busy trying to get a stone out of his shoe. Nina reached over his head and gave the door one last knock.\n“Come in, trouble!” Grandma called.\nTom hopped through the door with one shoe in his hand. Nina followed him down the hallway. She could see the kitchen light was on. She could almost hear the scrape of her chair on the floor. She always pulled it out with her foot, and Grandma always told her to pick it up.\nBut when Nina got to the kitchen, there was no chair to pick up. There was no table, either.\nThree big boxes stood where the chairs used to be. The floor looked strange with so much of it showing. Nina could see the little marks where one leg of the table had stood."
+    },
+    {
+     "text": "Tom put his shoe down in the middle of the floor. “Where did the table go?”\n“Next door,” Grandma said. She was standing at the kitchen window with a cup in her hand. “They needed a table. I asked if they wanted mine.”\n“Did you tell them it was wobbly?” Tom asked.\n“I did. I gave them the bit of paper I kept under the short leg, too.”\n“That was my paper,” said Tom.\n“You can go next door and ask for it back.”\nTom thought about it. “They can keep it.”\nNina looked at the boxes again. One was open. Inside it, she could see a blue bowl with a white line around the top. Grandma always put the bread in that bowl on Fridays.\n“Why is the bread bowl in there?” Nina asked.\nGrandma set her cup on the windowsill. “Come and sit with me a minute.”\nThey went into the front room. Grandma sat in her big chair. Tom and Nina sat on the floor with their backs against it. Grandma put one hand on Tom's head. His hair was still wet from his bath."
+    },
+    {
+     "text": "“I'm moving,” she said. “Next week.”\nNina looked up. “How far?”\n“Just past the park. If you go in one end and come out the other, you're almost there.”\n“Can we walk there?” Tom asked.\n“Yes. I'll show you the way.”\nNina could think of a lot of things to ask, but nothing came out right away. She looked down at the floor. There was a place by Grandma's chair where Tom had dropped a piece of red candy last winter. They had tried to wash it out with water. Nina could still see a little red if she knew where to look.\n“Why do you want to move?” she asked at last.\n“Well,” said Grandma, “you know how I have to stop halfway up the stairs these days?”\n“You say you're looking out the window,” said Tom.\n“Sometimes I am,” Grandma said. “Sometimes I'm waiting for my knees to catch up.”\nTom looked down at Grandma's knees as if they might have something to say.\n“My new place is smaller,” Grandma went on. “And it's on the first floor. I can come in with both bags of food and walk straight to the kitchen.”"
+    },
+    {
+     "text": "Nina had seen Grandma come home with two bags before. She would carry one up the steps, set it by the door, and go back for the other. Sometimes Nina ran down to get it for her. She liked how Grandma always called down to tell her which bag had the eggs.\n“What can we carry when you move?” Nina asked.\n“You can each take a plant, if you like.”\n“I want the one that looks dead,” said Tom.\n“It looks like that because you keep pulling its leaves off.”\n“Then it knows me already.”\nGrandma laughed. Nina did, too. Then she heard the clock in the kitchen. It was the same sound she heard every Friday when they sat down to eat.\n“Are we eating here tonight?” Nina asked.\n“We are. There's chicken in the oven. I thought we'd eat in here.”\n“On the floor?” Tom asked.\n“I'll take the chair,” Grandma said. “You two can sit on the floor if you like.”\nTom was on his feet before Nina could get up. He went to the kitchen and opened the cabinet where Grandma kept the plates."
+    },
+    {
+     "text": "“Which ones?” he called.\n“Any three you can reach.”\nNina stayed right where she was. She had never thought much about Friday dinner. She knew where she would sit and what Grandma would say when Tom tried to take the biggest piece of bread. Sometimes, on a hard day at school, she would think about sitting in her chair with her feet under Grandma's table. Friday seemed closer when she did that.\nTom came back holding three plates against his chest. He put one down by Nina's knee. It was her usual one, with a yellow bird on it.\n“What about next Friday?” Nina asked. “Where will we eat Friday dinner when you move?”\nGrandma reached down and took Nina's hand. “I was hoping you could help me figure that out.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "doormat",
+     "def": "A small rug by a door where people wipe their shoes."
+    },
+    {
+     "word": "hallway",
+     "def": "A long, narrow space you walk through to get from one room to another."
+    },
+    {
+     "word": "scrape",
+     "def": "A rough sound made when something hard moves across the floor or another hard place."
+    },
+    {
+     "word": "wobbly",
+     "def": "Moving from side to side when it should stay still."
+    },
+    {
+     "word": "windowsill",
+     "def": "The flat place at the bottom of a window where you can set a cup."
+    },
+    {
+     "word": "cabinet",
+     "def": "A place with doors where you keep things like plates and cups."
+    }
+   ],
+   "read_aloud": "Every Friday, Nina let her little brother, Tom, do the knocking. He always did it the same way. Two quick knocks, a little wait, and one more.\n“Come in, trouble!” Grandma Rosa would call.\nThen Tom would look down at the doormat and say, “Did you hear that, Nina? She thinks you're trouble.”",
+   "questions": [
+    {
+     "q": "Who usually knocks at Grandma's door on Fridays?",
+     "choices": [
+      "Nina",
+      "Tom",
+      "Grandma",
+      "A person next door"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What stands where the kitchen chairs used to be?",
+     "choices": [
+      "Three plants",
+      "Two bags",
+      "A new table",
+      "Three boxes"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why will it be easier for Grandma to get around in her new place?",
+     "choices": [
+      "It's smaller and on the first floor.",
+      "It has a bigger table.",
+      "It has more rooms.",
+      "It's next door."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Tom bring back from the kitchen?",
+     "choices": [
+      "A bowl of bread",
+      "Two plants",
+      "Three plates",
+      "His shoe"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Grandma want Nina to help figure out?",
+     "choices": [
+      "How to fix the old table",
+      "Where to eat Friday dinner",
+      "What to cook tonight",
+      "How to get to the park"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Three Friday knocks",
+    "Boxes replace the chairs",
+    "Grandma is moving",
+    "A smaller place",
+    "Dinner in the front room",
+    "Next Friday's dinner"
+   ],
+   "dictation": [
+    "Nina reached over his head and gave the door one last knock.",
+    "Tom put his shoe down in the middle of the floor.",
+    "Tom came back holding three plates against his chest."
+   ]
+  },
+  {
+   "id": "s5-u19-c2",
+   "n": 2,
+   "title": "A Plan for Friday",
+   "pages": [
+    {
+     "text": "Nina found Grandma Rosa's new apartment before Tom did. The door was open, but she knocked three times anyway.\n“Come in, trouble!” Grandma called.\nTom ran past Nina. “She means me.”\n“I mean both of you,” Grandma said. “Come see what I can do.”\nShe walked from the front door to the kitchen with a full glass of water. She set it down without spilling a drop.\n“No stairs,” she said. “I could get used to this.”\nNina smiled. Once, at the old place, Grandma had stopped halfway up the stairs and asked Nina to tell her a long joke. By the time Nina got to the funny part, Grandma was ready to walk again.\nThere were still boxes to unpack, but the kitchen already looked like Grandma's. Her red cup was by the sink. Her clock was on the wall. Nina could even hear it over Tom, who was opening and closing every door he could find.\nThen she saw the little table. It looked about the right size for Grandma's glass of water and a sandwich.\nNina put Grandma's chair by the wall. She set a second chair across from it and pulled a third one up to the table. The back of the third chair stuck out into the kitchen door."
+    },
+    {
+     "text": "“I can get past,” Tom said.\nHe turned sideways and tried. His shirt caught on the chair, and Nina had to pull it free.\n“Now try it with three bowls of hot soup,” she said.\nTom looked down at his empty hands. “I think I'd need four hands for that anyway.”\nNina pushed the chair in as far as it would go. Tom could get by, but when he sat down, his knees hit the table. He made the same face he made when he ate a lemon.\nGrandma leaned against the sink. “We could move the table a little.”\nThey moved it toward the wall. Now there was room at the door, but there was nowhere for Grandma's feet.\nNina put the table back where she'd found it. At the old house, she had never once thought about where to put her feet.\n“Let's take the empty boxes out,” Grandma said. “We can think while we walk.”\nAt the back door of the building, Grandma showed Nina how to lift the latch. Nina held the door while Tom carried his box out. He took three steps, put the box down, and ran off."
+    },
+    {
+     "text": "“Nina! Come here! Look what I found!”\nShe set her box beside his and followed him around the side of the building. There was a yard back there, with a tree and a long wooden table. A bench ran along each side. A red brick held one of the legs up where the ground was low.\nTom sat down and slid all the way to the end. “I could sit here. And Grandma could sit there. And you could sit anywhere you want.”\nNina put both hands on the table. It didn't move. She could see the back door from where she stood. Grandma would only have to take a few steps to get here.\n“Where do you want to sit?” Tom asked.\nNina sat down right beside him.\nGrandma came around the corner carrying Tom's box.\n“You left this in the middle of the path,” she said.\n“I found us a table,” Tom told her.\n“Well, that sounds like a fair trade.” Grandma put the box down by the back steps and came over to see.\nNina moved to make room for her. “Can we eat here on Friday?”"
+    },
+    {
+     "text": "“Let me ask.” Grandma took out her phone and called the woman who took care of the building. “Hello. I'm out back with my two helpers. Can we have dinner at the yard table on Friday?”\nTom leaned so close to the phone that Grandma held it up over his head. Nina could hear a little laugh on the other end.\nWhen Grandma put her phone away, she said, “The table is for everyone in the building. We can use it any night we like. If someone else is here, we can all sit together.”\nTom looked down the length of the table. “Even if they bring their whole family?”\n“Even then,” Grandma said. “I could make soup for our first Friday dinner out here.”\nNina remembered sitting at Grandma's old table with her hands around a warm bowl. Grandma always gave Tom the biggest piece of carrot because he liked to bite it in half and look at the two sides. Nina had never asked for the biggest piece. She liked finding the little ones at the bottom of her bowl."
+    },
+    {
+     "text": "“Where's your big soup pot?” Nina asked.\n“Still at the old place,” Grandma said. “I'll bring it over with the last box.”\n“Pack it where I can get it,” Nina said. “I want to cook this time.”\nGrandma turned to look at her. “The whole soup?”\n“The whole soup,” Nina said. “You can tell me what goes in it.”\n“And I can taste it,” said Tom.\n“Once it's ready,” Nina told him.\nTom thought about that. “How will you know it's ready if nobody tastes it?”\nGrandma laughed and got up. “We'd better find that pot.”\nNina stayed on the bench for one more moment. Then she got up and walked back to the door beside Grandma. There was room for Tom to walk beside them, too."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "apartment",
+     "def": "A home inside a building with other homes."
+    },
+    {
+     "word": "unpack",
+     "def": "To take things out of a box or bag."
+    },
+    {
+     "word": "latch",
+     "def": "A small part that keeps a door shut."
+    },
+    {
+     "word": "bench",
+     "def": "A long seat for two or more people."
+    },
+    {
+     "word": "brick",
+     "def": "A hard block often used to build walls."
+    }
+   ],
+   "read_aloud": "She set her box beside his and followed him around the side of the building. There was a yard back there, with a tree and a long wooden table. A bench ran along each side. A red brick held one of the legs up where the ground was low.",
+   "questions": [
+    {
+     "q": "What gets in the way of the kitchen door?",
+     "choices": [
+      "An empty box",
+      "The third chair",
+      "Grandma's glass",
+      "Tom's shoes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who finds the long table?",
+     "choices": [
+      "Nina",
+      "Grandma Rosa",
+      "The woman on the phone",
+      "Tom"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What is under one leg of the long table?",
+     "choices": [
+      "A red brick",
+      "A small box",
+      "A piece of paper",
+      "A flat plate"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who can use the yard table?",
+     "choices": [
+      "Grandma's family only",
+      "Children only",
+      "Everyone in the building",
+      "People with a key"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nina want to do for Friday dinner?",
+     "choices": [
+      "Bring her own chair",
+      "Cook the soup",
+      "Set out the bowls",
+      "Make a sandwich"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Three knocks again",
+    "Third chair blocks door",
+    "Tom finds yard table",
+    "Grandma asks to use it",
+    "Grandma offers soup",
+    "Nina wants to cook"
+   ],
+   "dictation": [
+    "Nina found Grandma Rosa's new apartment before Tom did.",
+    "The back of the third chair stuck out into the kitchen door.",
+    "She could see the back door from where she stood."
+   ]
+  },
+  {
+   "id": "s5-u19-c3",
+   "n": 3,
+   "title": "Too Much Salt",
+   "pages": [
+    {
+     "text": "On Thursday after school, Nina tied Mom's blue apron around her waist. It was so long that she had to pull it up to see her feet.\nTom came into the kitchen. \"Can I help?\"\n\"You can set out two bowls,\" Nina said.\n\"Aren't there three of us?\"\n\"Grandma will get hers tomorrow. These are for us to taste it.\"\nNina set Grandma's soup pot on the stove. All the way home from school, she had thought about carrying that pot out to the long table in the yard. She wanted to see Grandma take the first bite and ask for more.\nShe put potatoes, carrots, and an onion into the broth. When the vegetables were soft, Nina shook in a little salt. Then she thought about how big the pot was and shook in some more. She couldn't see how much went in. The salt was white, and so was the steam.\nTom set two bowls on the table. One was a little bigger than the other.\n\"That one's mine,\" he said. \"In case I like it.\"\nNina put a spoonful of soup in each bowl. Tom blew on his and took a bite. His eyes got big."
+    },
+    {
+     "text": "\"It tastes like the sea,\" he said.\n\"You've never tasted the sea.\"\n\"Yes, I have. I fell in last summer.\"\nNina took a bite from her own bowl. The soup was so salty that she reached for her glass of water before she had even put down her spoon. Tom reached for his glass, too.\n\"You could make it again,\" he said.\nNina put the lid on the pot. It came down with a bang.\n\"Just go away, Tom.\"\nHe took his big bowl to the sink. Nina heard him open his mouth to say something, then let out a little breath instead. A moment later, his feet went down the hall.\nNina stood with one hand on the lid. She had told Grandma to pack the soup pot because she wanted to cook this time. Now she wished she had asked Grandma to come over and cook with her. She took her hand off the lid and went to get the phone.\nGrandma picked up on the third ring. \"Is it Friday already?\"\n\"I put too much salt in the soup,\" Nina said. \"Can I get it out?\""
+    },
+    {
+     "text": "\"I don't know how to get salt out,\" Grandma said. \"How much room is left in the pot?\"\nNina lifted the lid and looked. \"About as much room as there is at your kitchen table.\"\nGrandma laughed. \"Get another pot, then. Make a little more soup in that one and leave out the salt. Then mix the two and see how it tastes.\"\n\"Do I have to cut up another onion? My eyes only just stopped hurting.\"\n\"You can use what you have. What have you got?\"\nNina looked in the bag by the sink. There were two potatoes and a carrot. There was still some broth in the fridge.\n\"That'll do,\" Grandma said.\nNina could hear paper moving at Grandma's end of the call. \"What are you doing?\"\n\"Trying to find my spoons,\" Grandma said. \"I just opened a box and found one shoe.\"\n\"I'll bring spoons tomorrow,\" Nina said.\nNina got out a second pot. She put the two potatoes beside it and looked down the hall.\nTom was on the floor in his room, building a house out of blocks. He had left a space for the door, but it was so small that even his smallest toy could only get in on its side."
+    },
+    {
+     "text": "\"Will you peel two potatoes?\" Nina asked.\nTom pushed the toy through the door. \"I thought I had to go away.\"\nNina sat down beside him. \"I know. I was mad about the soup. I shouldn't have said that to you.\"\nTom put one more block on the house. \"Can I have the big bowl again?\"\n\"If you want it after you taste the soup.\"\nHe got up and followed her to the kitchen. He peeled the potatoes over a plate while Nina cut up the carrot. His first strip of potato skin was longer than his finger. He held it up for Nina to see, and it broke in two.\n\"You saw how long it was, right?\"\n\"I saw,\" Nina said.\nWhen the potatoes were soft, Nina and Tom set the big pot on the table. There was just enough room to add the soup from the second pot if they stopped a little below the top. Nina poured slowly, and Tom watched from the side.\n\"There,\" he said. \"That's enough.\"\nNina stirred the soup. She dipped a spoon into it, then held the spoon out to Tom."
+    },
+    {
+     "text": "\"Me first?\" he said.\n\"You told me the truth the first time.\"\nTom blew on the soup. Nina watched him take a bite. He looked down at the spoon for so long that she nearly asked him what was wrong.\n\"Can I have another one?\" he said.\nNina got him a clean spoon and gave him another spoonful. This time he hardly waited for it to cool.\n\"I'd eat that on purpose.\"\nNina laughed and took a bite from her own spoon. She could taste the carrots now. She filled Tom's big bowl halfway and put the rest of the soup aside for Friday. Then she counted out three spoons and put them by the door."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "apron",
+     "def": "Something you wear over your clothes to keep them clean."
+    },
+    {
+     "word": "broth",
+     "def": "Liquid made by cooking meat or vegetables in water"
+    },
+    {
+     "word": "steam",
+     "def": "What rises from water when it gets very hot."
+    },
+    {
+     "word": "spoonful",
+     "def": "The amount that fits in one spoon."
+    },
+    {
+     "word": "salty",
+     "def": "Tasting of salt."
+    },
+    {
+     "word": "peel",
+     "def": "To take the skin off a fruit or vegetable."
+    },
+    {
+     "word": "strip",
+     "def": "A long, thin piece of something."
+    }
+   ],
+   "read_aloud": "Nina stirred the soup. She dipped a spoon into it, then held the spoon out to Tom.\n\"Me first?\" he said.\n\"You told me the truth the first time.\"\nTom blew on the soup. Nina watched him take a bite. He looked down at the spoon for so long that she nearly asked him what was wrong.",
+   "questions": [
+    {
+     "q": "What did Tom say the first soup tasted like?",
+     "choices": [
+      "An onion",
+      "The sea",
+      "A carrot",
+      "Cold water"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Nina do right after Tom said she could make the soup again?",
+     "choices": [
+      "She cut an onion.",
+      "She washed his bowl.",
+      "She took another bite.",
+      "She put the lid on the pot."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Grandma say to leave out of the second pot?",
+     "choices": [
+      "Salt",
+      "Potatoes",
+      "Broth",
+      "Carrots"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Tom help make the second pot of soup?",
+     "choices": [
+      "He cut the carrot.",
+      "He found the lid.",
+      "He peeled two potatoes.",
+      "He put in more salt."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How can you tell Tom liked the soup at the end?",
+     "choices": [
+      "He asked for another bite.",
+      "He got a glass of water.",
+      "He put his bowl in the sink.",
+      "He went back to his room."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Nina makes soup",
+    "Too much salt",
+    "Tom goes away",
+    "Grandma suggests another pot",
+    "Tom peels two potatoes",
+    "Tom wants another bite"
+   ],
+   "dictation": [
+    "Nina set Grandma's soup pot on the stove.",
+    "She put the two potatoes beside it and looked down the hall.",
+    "There was still some broth in the fridge."
+   ]
+  },
+  {
+   "id": "s5-u19-c4",
+   "n": 4,
+   "title": "Rain on the Table",
+   "pages": [
+    {
+     "text": "Nina could see the long table in the yard from the front steps. She had thought about that table all week. She knew where she would sit and where Tom would sit. Grandma would sit at the end, where she could get up without asking anyone to move.\nThen a dark spot appeared on the table. Another one came, and then three more. Nina stood on the bottom step with both hands around the soup pot. Tom put out his hand. A drop of rain hit the middle of it.\n“Maybe that's all,” he said.\nRain began to fall on the back of his hand, too. He put it in his pocket.\n“Let's get the soup inside,” Nina said. “The table can wait.”\nTom held the front door open for her. They went down the hallway to Grandma's new door. Nina had both hands full, so she gave Tom a little push with her foot.\nHe knocked three times.\n“Come in, trouble!” Grandma called.\nNina had never heard those words through this door before. They sounded just right.\nGrandma opened the door and took the pot from Nina."
+    },
+    {
+     "text": "“Where do you want this?” she asked.\n“By the window, please. I'm going to watch the rain.”\nGrandma put the pot on the little kitchen table. Nina stood at the window and looked down at the yard. The whole table was wet now, even the end where Grandma was going to sit.\n“It might stop in a minute,” Nina said. “We could wait.”\nFrom behind her came a low sound. She turned around. Tom had both hands on his belly.\n“Did you do that on purpose?” she asked.\n“No. Listen.”\nThey stood very still. All Nina heard was the rain.\n“Now it won't do it,” Tom said. He took his hands away. His stomach gave another growl.\n“There,” he said. “It wants dinner.”\nGrandma lifted the lid of the pot and took a deep breath. “Now mine does, too.”\nNina looked out at the yard one more time. She tried to find a dry spot on the long table. She would have liked even a little one.\n“We can have dinner in here,” Grandma said. She sat down in her kitchen chair and smiled at Nina. “I've been looking forward to your soup.”"
+    },
+    {
+     "text": "Nina looked at the space beside Grandma. She knew what would happen if she brought the other chairs over. They had tried that once already. As soon as the third chair went in, the kitchen door couldn't open all the way.\nTom went into the hall. A moment later he came back, pushing a box along the floor.\n“What are you doing with that?” Nina asked.\n“Having a seat.” He sat down on the box. His knees came up so high that Nina could hardly see his chin. “Look, I can open the door from here.”\nHe reached out and pulled it open. His box didn't get in the way at all.\n“Can you get me one?” Nina asked.\nTom brought her a taller box. Nina pressed down on the top with both hands before she sat on it. It held.\n“Look at us,” Grandma said. “Three seats, and I can still get out of my kitchen.”\nNina got up to fill three bowls. There was only room for one bowl on the little table with the pot there. She put Grandma's bowl beside the pot and carried the other two over to the boxes."
+    },
+    {
+     "text": "“Where do I put mine?” Tom asked.\nNina sat down. “Try it like this.” She set her bowl on her knees. “You have to keep your feet flat.”\nTom put both feet down and held his bowl with one hand. He took a bite of potato.\n“I think I know this one,” he said.\n“How can you tell?” Nina asked.\n“I spent a long time with those potatoes.”\nNina smiled and took a bite from her own bowl. She had been thinking so much about where they would eat that she had almost forgotten how good the soup was.\nGrandma took her first taste. Nina watched her reach into the bowl with her spoon again.\n“Did you leave any more in the pot?” Grandma asked.\n“Lots,” said Nina.\n“Good.” Grandma moved her bowl a little closer.\nFrom her box, Nina could see the yard if she sat up very straight. The rain was coming down hard enough to make little rings in the water on the table.\n“Look at that,” she said, and lifted her foot to turn toward the window. She felt her bowl tip. She caught it with both hands, but a spoonful of soup landed on her sock."
+    },
+    {
+     "text": "For a second Nina just stared at her foot. There was a bit of carrot right on her big toe. She had made dinner for three people, and now she had fed her foot.\nNina had to laugh. She laughed so hard she had to put her bowl down. Tom picked the bit of carrot off her sock, and Grandma handed her a dry cloth.\n“Don't rub it in,” Grandma said. “Just let the cloth soak up the soup.”\nNina dried her foot as well as she could. Then she looked down at her bowl on the floor. If she left it there, she'd have to bend down for every bite.\n“Tom,” she said, “are there any more boxes out there?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "yard",
+     "def": "An open area of land next to a house or another building."
+    },
+    {
+     "word": "belly",
+     "def": "The front part of your body below your chest."
+    },
+    {
+     "word": "growl",
+     "def": "A low sound an animal can make or that your stomach can make when you are hungry."
+    },
+    {
+     "word": "lid",
+     "def": "The top that covers a pot, box, or other thing you can put things in."
+    },
+    {
+     "word": "chin",
+     "def": "The part of your face just below your mouth."
+    },
+    {
+     "word": "tip",
+     "def": "To lean to one side."
+    },
+    {
+     "word": "soak up",
+     "def": "To take in water or another liquid, like a cloth does."
+    }
+   ],
+   "read_aloud": "Then a dark spot appeared on the table. Another one came, and then three more. Nina stood on the bottom step with both hands around the soup pot. Tom put out his hand. A drop of rain hit the middle of it.",
+   "questions": [
+    {
+     "q": "How many times does Tom knock on Grandma's door?",
+     "choices": [
+      "Once",
+      "Twice",
+      "Three times",
+      "Four times"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nina want to do when she sees the wet table?",
+     "choices": [
+      "Wait for the rain to stop",
+      "Eat out in the rain",
+      "Go home with the soup",
+      "Dry the table with a cloth"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What tells Nina that Tom is hungry?",
+     "choices": [
+      "He opens the door",
+      "He brings a box",
+      "He looks out the window",
+      "His stomach makes a sound"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What do Nina and Tom sit on in the kitchen?",
+     "choices": [
+      "Chairs",
+      "Boxes",
+      "Steps",
+      "The floor"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What lands on Nina's sock?",
+     "choices": [
+      "Rain from the window",
+      "A dry cloth",
+      "Some soup",
+      "A spoon"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Rain on the table",
+    "Three knocks for Grandma",
+    "Tom's hungry stomach",
+    "Two boxes for seats",
+    "Bowls on their knees",
+    "Soup on Nina's sock"
+   ],
+   "dictation": [
+    "A drop of rain hit the middle of it.",
+    "There was a bit of carrot right on her big toe.",
+    "Tom put both feet down and held his bowl with one hand."
+   ]
+  },
+  {
+   "id": "s5-u19-c5",
+   "n": 5,
+   "title": "Room for Three",
+   "pages": [
+    {
+     "text": "Nina looked down at her sock. A little piece of potato was stuck to her big toe.\n“Is there any soup left in your bowl?” Tom asked.\n“Most of it.” Nina picked the potato off her sock. “Do you want this part?”\nTom pulled his feet back under his box. “I’ll wait for more from the pot.”\nGrandma Rosa held out a towel. Nina took it and dried her foot. Then she tried to put the towel down without moving her bowl. The soup went one way, and her knees went the other.\n“Grandma, can you take my bowl for a second?” she asked.\nAs soon as Grandma had it, Nina stood up. From where she stood, she could see the table in the yard. Water ran off the sides, and a puddle was getting bigger under it. They would be waiting a long time to eat out there.\nNina turned back to the kitchen. Tom was holding his bowl with both hands. Behind him sat a big cardboard box with its top open.\n“Tom,” she said. “What’s in that box?”"
+    },
+    {
+     "text": "“Nothing. I took the winter coats out of it,” Tom said. “Why?”\n“Put your bowl next to the pot and help me move it.”\nTom looked down at his soup. “You mean move the box, right?”\n“Yes, the box,” Nina said. “Your soup has moved enough tonight.”\nThey each took an end of the box and carried it over. Nina set it down in the space between her seat and Tom’s, just in front of Grandma’s chair. Tom pushed the open parts of the top inside the box, and they turned it over together. Nina put her hand on the bottom and pushed down. The box felt steady.\nGrandma put Nina’s bowl on the box. Tom brought his bowl over, and Grandma set hers beside it. Nina started to sit down, then got up again.\n“Wait,” she said. “Can you reach yours, Grandma?”\nGrandma reached for her spoon and picked it up without getting out of her chair. “I can,” she said. “And look. There’s even a place to put my bread.”\nTom put his bread down beside hers. There was just enough room for Nina’s, too."
+    },
+    {
+     "text": "Nina had just put her spoon in her bowl when she heard three knocks. She looked at the kitchen door. Nobody was there. Then she saw Grandma’s hand on the corner of the box. Grandma looked at Nina, then at Tom. She seemed to be waiting for something.\nNina knew those knocks. She and Tom had made them every Friday at Grandma’s old door.\n“Come in, trouble!” Nina called.\nGrandma kept her hand on the box and looked at Tom.\n“Oh,” Tom said. He put down his bread. “Come in, trouble!”\n“Thank you,” Grandma said. “I hear there’s soup.”\n“There is,” Tom said. “But you have to bring your own bread.”\nGrandma picked up the piece beside her bowl. “Good thing I did.”\nNina laughed so hard she had to put down her spoon. For a while they just ate. When Nina wanted a drink, she could take both hands off her bowl and reach for her cup. When Tom wanted to tell them something, he could wave both hands in the air. He did that twice."
+    },
+    {
+     "text": "By the time Grandma lifted her bowl to drink the last of her soup, rain was still falling against the window.\n“Is there any more?” she asked.\nNina grinned. “You should have tasted it this morning.”\n“I did,” Tom said. “It tasted like the sea.”\n“And I told you to go away,” Nina said.\n“You did,” said Tom. “So I went away. For about a minute.”\nNina took Grandma’s bowl to the pot. “I called you because I thought I’d have to throw it all out. Then we made more soup in the other pot, like you said, and mixed them together.”\n“I did the potatoes,” Tom said.\n“He peeled two whole potatoes,” Nina said. “And he tasted it again, even after the first time.”\n“I took a very small bite,” Tom told Grandma. He held his finger and thumb close together to show her how small. “Then I took a bigger one.”\nNina set Grandma’s bowl back on the box. Grandma tasted the soup and looked over at Tom.\n“I think I’ll take a bigger one, too,” she said."
+    },
+    {
+     "text": "After dinner, Tom took the cups to the sink. Nina picked up the bowls and found a wet ring on the top of the box. She wiped it with the dry end of the towel.\n“Where does this go?” Tom asked. He had already picked up one end of the box.\nGrandma got up from her chair. “Here, let me show you.” She took the other end, and they carried it to the wall by the kitchen door. Grandma slid it a little closer to the wall so the door could open all the way.\n“There,” she said. “Now we know where to find it next Friday.”\nNina got her shoes. Her sock was still a little wet, but she put her shoe on anyway. At the door, Tom stopped and turned around.\n“What if it doesn’t rain next week?” he asked.\n“We can eat outside,” Nina said. She could see the box from where she stood. “Can we keep it there anyway?”\n“Of course,” Grandma said.\nNina went back to give the box three little knocks. This time, Grandma and Tom answered together."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "puddle",
+     "def": "A small area of water on the ground."
+    },
+    {
+     "word": "cardboard",
+     "def": "Thick, hard paper used to make boxes."
+    },
+    {
+     "word": "steady",
+     "def": "Able to stay in place without moving from side to side."
+    },
+    {
+     "word": "grinned",
+     "def": "Smiled with a wide smile."
+    },
+    {
+     "word": "thumb",
+     "def": "The short, thick part of your hand that helps your fingers hold things."
+    }
+   ],
+   "read_aloud": "Nina had just put her spoon in her bowl when she heard three knocks. She looked at the kitchen door. Nobody was there. Then she saw Grandma’s hand on the corner of the box. Grandma looked at Nina, then at Tom. She seemed to be waiting for something.",
+   "questions": [
+    {
+     "q": "What had Tom taken out of the big box?",
+     "choices": [
+      "Some old books",
+      "The winter coats",
+      "Three bowls",
+      "A pair of shoes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Nina check that Grandma could use the box as a table?",
+     "choices": [
+      "She moved Grandma’s chair.",
+      "She sat in Grandma’s chair.",
+      "She put bread in Grandma’s hand.",
+      "She asked if Grandma could reach her bowl."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who knocked on the box during dinner?",
+     "choices": [
+      "Grandma",
+      "Nina",
+      "Tom",
+      "Someone at the door"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Nina and Tom save the soup?",
+     "choices": [
+      "They added more salt.",
+      "They took out the potatoes.",
+      "They mixed it with more soup.",
+      "They let it get cold."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Grandma put the box by the kitchen door?",
+     "choices": [
+      "To dry Nina’s sock",
+      "To find it next Friday",
+      "To hold the door shut",
+      "To fill it with coats"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Soup on Nina’s sock",
+    "An empty box",
+    "Room for three bowls",
+    "Grandma’s three knocks",
+    "How they saved dinner",
+    "Ready for next Friday"
+   ],
+   "dictation": [
+    "A little piece of potato was stuck to her big toe.",
+    "Nina had just put her spoon in her bowl when she heard three knocks.",
+    "Grandma tasted the soup and looked over at Tom."
+   ]
+  }
+ ]
+}

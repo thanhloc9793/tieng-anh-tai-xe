@@ -1,0 +1,620 @@
+{
+ "unit": 8,
+ "title": "The Room Next Door",
+ "kind": "School Story",
+ "names": [
+  "Mina",
+  "Leo",
+  "Nell",
+  "Mr. Bell"
+ ],
+ "keys": [
+  "rainy school lunches",
+  "the empty room",
+  "Mina erases the table",
+  "the noisy game",
+  "Nell wants both",
+  "two separate corners",
+  "cheering without sound",
+  "the class vote"
+ ],
+ "journal": [
+  "Why do you think Mina erases Leo's table? Write what she could say to him first.",
+  "Think of a rainy day when you drove for work in your city. What changed about your day?",
+  "How does talking to Nell change Mina's idea for the room?",
+  "Where do you go for a quiet break during your driving day? Describe what you see and hear there."
+ ],
+ "opinion": [
+  "Do you think Leo should have asked before adding a game table? Why?",
+  "Do you think Mina was right to send the players into the hall? Why?",
+  "Do you think the shelf is enough to help the readers and players share the room? Why?",
+  "Do you think silent cheering would be fun? Why or why not?"
+ ],
+ "summary_prompt": "Summarize the whole book in your own words, from the rainy lunches to what Mina asks Leo at the end.",
+ "model_summary": "When rain keeps everyone inside at lunch, Mina wants a quiet place to read. Leo wants a table for games, but Mina erases his table from their plan. When they try the room, the game gets loud and Mina sends the players into the hall. Then Nell tells Mina she likes to read while she waits to play. Mina says she's sorry, and she and Leo make two corners with a shelf between them. The players learn to cheer without shouting, and the class votes to keep both corners. When the sun comes out, Mina asks Leo if she can join the game.",
+ "chapters": [
+  {
+   "id": "s5-u8-c1",
+   "n": 1,
+   "title": "Our Room?",
+   "pages": [
+    {
+     "text": "On Monday, Mina and Leo stood at the school door and looked out at the rain. A puddle covered the bottom step. The top step was wet, too.\n\"We could eat standing up,\" Leo said.\nA drop of water fell from the roof and hit him right on the nose.\n\"Good spot,\" said Mina. \"You won't even need a drink.\"\nLeo laughed and stepped back inside.\nThey ate on the school steps every day. Mina always sat on the left, and Leo always sat on the right. They usually talked while they ate. Then Mina would open a book. Some days Leo read with her. Other days he made up stories about the people who walked past.\nOnce, when a man went by with a big bag, Leo said, \"He's got the moon in there. He takes it home every morning.\"\n\"What's he going to do when it gets full?\" Mina had asked.\n\"Get a bigger bag.\"\nNow everyone had to eat inside. Mina could hardly hear Leo over the sound of all those voices.\nOn Tuesday, it was still raining. On Wednesday, Leo brought a book, too. They tried to read at the end of a long lunch table. Then someone dropped a cup, and half the room called out, \"Oh!\" Mina read the same line four times."
+    },
+    {
+     "text": "By Friday, Mina knew which part of the lunch table got a drip from the ceiling. She knew which chair made a squeak when anyone sat down. She also knew the last two pages of her book by heart. She hadn't found a place quiet enough to start her next one.\nThat afternoon, Mr. Bell stood by the classroom door.\n\"You know the empty room next door?\" he said. \"The one where we used to keep the extra desks? What could we do with it now?\"\n\"Can we go in there at lunch?\" Nell asked.\n\"That depends on what you come up with,\" said Mr. Bell. \"Take a piece of paper. You can work with a friend if you want.\"\nMina pulled the chair next to her out with her foot. Leo sat down and put his pencil between them.\n\"Can we look at the room first?\" Mina asked.\nMr. Bell took the class next door. The room had one big window and a tall shelf against the back wall. There were a few chairs by the door. Mina went straight to the window. She could see the school steps from there. The rain made little rings in the water below them."
+    },
+    {
+     "text": "Leo stood next to her. For a moment the two of them watched the rain without saying a word. It felt a little like being back on the steps.\nThen Nell came over and asked, \"What are you two going to put in here?\"\n\"Books,\" Mina said. She looked at Leo. \"We could read by the window.\"\n\"I'd sit there,\" he said. \"You can have the left side.\"\nBack in class, Mina drew the window first. She put two chairs under it, close enough for her and Leo to share a book. Then she added a place for Nell and two more chairs. She drew books on the tall shelf, some standing up and some lying down.\n\"Look,\" Mina said. \"You could come in, pick a book, and sit wherever you like. We could eat first and then stay here until lunch was over.\"\nLeo ran his finger along the wall Mina had drawn. \"What about when you finish your book and I'm still in the middle of mine?\"\n\"I'd get another one.\"\n\"Sometimes I feel like doing something else after I read,\" he said. \"We could keep a board game here.\""
+    },
+    {
+     "text": "He picked up his pencil and drew a square in the middle of the room. Then he drew four little legs under it.\n\"That's a table,\" he said. \"I only drew it there so you could see how big it would be. We could put it over by the—\"\nMina picked up her eraser and rubbed out the table.\n\"But then people would talk across it,\" she said. \"It's going to be a quiet room.\"\nA gray smudge covered the place where the table had been. Mina brushed the little bits of eraser onto the floor. She was about to draw another chair when she noticed that Leo had put his pencil down.\nAcross the room, Nell held up her paper so Mr. Bell could see it. Mina could see it, too. Nell had drawn three big pillows on the floor. On one of them was a pair of feet. Mina couldn't see the rest of the person from where she sat.\nShe nearly pointed it out to Leo. He liked funny little things in pictures. He once found a cat under a bed in a book Mina had read three times."
+    },
+    {
+     "text": "But Leo was still looking at the gray place on their paper.\n\"Where were you going to put it?\" she asked.\nHe looked over at her. \"I was going to show you.\"\nMina moved the eraser to her side of the desk. She could hear the rain again. It was coming down so hard that there would be water on the top step by the time they went home.\nShe pushed the paper a little closer to Leo. He looked at the two chairs under the window, the ones she had drawn just for them.\n\"I thought it was our plan,\" he said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "puddle",
+     "def": "A small area of water on the ground."
+    },
+    {
+     "word": "drip",
+     "def": "A drop of water that falls from something."
+    },
+    {
+     "word": "ceiling",
+     "def": "The top part of a room above your head."
+    },
+    {
+     "word": "squeak",
+     "def": "A short, high sound."
+    },
+    {
+     "word": "shelf",
+     "def": "A flat place above the floor where you put books or other things."
+    },
+    {
+     "word": "board game",
+     "def": "A game where people move small pieces around on a flat board."
+    },
+    {
+     "word": "eraser",
+     "def": "A small thing you rub over pencil marks to take them off the paper."
+    },
+    {
+     "word": "smudge",
+     "def": "A soft, dirty mark made when something rubs across a surface."
+    }
+   ],
+   "read_aloud": "They ate on the school steps every day. Mina always sat on the left, and Leo always sat on the right. They usually talked while they ate. Then Mina would open a book. Some days Leo read with her. Other days he made up stories about the people who walked past.",
+   "questions": [
+    {
+     "q": "Why did Mina and Leo have to eat inside?",
+     "choices": [
+      "The steps were full.",
+      "It was raining.",
+      "They lost their lunch.",
+      "The school door was shut."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Mr. Bell ask the class to do?",
+     "choices": [
+      "Move the extra desks.",
+      "Read a book at lunch.",
+      "Draw the school steps.",
+      "Think of a use for the empty room."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Mina draw two chairs for herself and Leo?",
+     "choices": [
+      "Under the window.",
+      "Beside the door.",
+      "Behind the shelf.",
+      "Outside on the steps."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Leo want to add to the room?",
+     "choices": [
+      "A bigger window.",
+      "More books.",
+      "A table for games.",
+      "Three pillows."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What had Mina done just before Leo put his pencil down?",
+     "choices": [
+      "She drew another chair.",
+      "She rubbed out his table.",
+      "She showed Nell the picture.",
+      "She moved the two chairs."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lunch on the steps",
+    "Rain sends everyone inside",
+    "Mr. Bell asks for ideas",
+    "Mina draws reading chairs",
+    "Leo adds a table",
+    "Mina rubs it out"
+   ],
+   "dictation": [
+    "Mina and Leo stood at the school door and looked out at the rain.",
+    "Then she added a place for Nell and two more chairs.",
+    "A gray smudge covered the place where the table had been."
+   ]
+  },
+  {
+   "id": "s5-u8-c2",
+   "n": 2,
+   "title": "The Loudest Game",
+   "pages": [
+    {
+     "text": "By lunch, the rain was coming down so hard that Mina could hardly see the school steps. She and Leo usually sat on the bottom step. Today it looked like part of a river.\nMr. Bell stood by the door to the empty room. “You have two lunches to try out your ideas,” he told the class. “Today and tomorrow. Then we'll talk about what worked.”\nMina had brought the book she'd been reading all week. Leo had something under his arm, too. It was a flat box with a picture of a little red house on the front.\n“You brought a game,” she said.\n“Yep.” Leo held the box a little closer to his side. “Mr. Bell said we could try our ideas.”\nMina thought about the table she'd rubbed out of their drawing. She almost said there wouldn't be room for it. But there was already a table by the window, with four chairs around it.\n“I'm going to sit over there,” she said, pointing to a chair by the wall.\n“Okay,” said Leo. “See you after lunch.”"
+    },
+    {
+     "text": "He walked to the table. They were in the same room, but it felt like a strange thing for him to say.\nFor a while, the only sound was the rain on the windows. Mina found her page and pulled her feet up onto her chair. In the book, a girl named Rose was looking for a dog that had run away. Someone had left the back gate open.\nAcross the room, Leo took the lid off his box. Inside was a cardboard board with a path that went all the way around the little red house. Leo set four colored pieces at the start.\n“You move your piece where the spinner tells you,” he said. He gave the arrow a push with his finger. It went around and around, then stopped at six.\n“Six!” said a boy at the table. “Does that count?”\n“We haven't started yet,” Leo said.\nThe boy let out a long groan, and Leo laughed.\nMina looked back at her book. Rose was standing at the open gate. At least, Mina thought she was. She had lost her place and had to go back to the top of the page."
+    },
+    {
+     "text": "Just then, Nell came in with a book under her arm. She stopped by the game table and looked at the board. Then she came over and sat beside Mina.\n“Is that book good?” Nell asked in a whisper.\n“I think so,” Mina said. “It depends on what happens to the dog.”\nNell opened her own book. Mina found the right line again. Rose had just heard something on the other side of the gate.\n“Go back three!” someone cried.\nThere was cheering and a loud thump. One of the players had hit the table with both hands. The table wobbled, and a blue piece fell on the floor. Two players went down after it and hit their heads. That made everyone at the table laugh even harder.\nMina put one finger on the page. She waited for the room to get quiet again, then started reading. Before she got to the end of the line, somebody called, “Come on, six!” and three other voices called it right back.\nShe looked down. She'd lost her place for the third time. She still didn't know what Rose had heard."
+    },
+    {
+     "text": "Mina shut the book and went to the table.\n“Go play in the hall,” she said.\nLeo's hand stopped just above the spinner. “What?”\n“The hall. No one can read in here with all that noise.”\nNell looked up from her book. Nobody at the table said anything for a moment. Then Leo picked up the red piece. He dropped it in the box and started putting the game away.\n“But I was almost home,” said the boy next to him.\n“I know,” Leo said. He slid the lid onto the box. The other players pushed back their chairs and followed him out.\nMina sat down again. Now she could hear the rain tapping the window. She found the line she'd been trying to read. The sound Rose had heard was a little dog crying under the steps. It was the dog she'd been looking for all morning.\nMina turned the page. She used to read the good parts out loud to Leo on the school steps. Sometimes he'd ask her to start a few lines back so he could hear how it happened. She looked at the empty table. One of the chairs was still turned to the side where a player had jumped up."
+    },
+    {
+     "text": "A few minutes went by. Mina hadn't turned another page. She set her book on her chair and went out to see how the game was going.\nLeo was sitting on the floor just outside the door. The game was on his knees, still in its box. The other players were gone.\n“Where is everybody?” Mina asked.\n“They went back to class.” Leo held up the box a little. “We tried to set it up out here, but people kept walking through.”\nMina sat beside him. The floor was cold even through her jeans.\n“I kept losing my place,” she said. “I read the same bit three times.”\n“You could have asked us to turn it down,” Leo said.\nMina opened her mouth. She was about to say that she had asked, but that wasn't what she'd said at all. She'd told them to go.\nLeo ran his finger along one corner of the box. “I would have told them to be quieter.”\n“Even when somebody got a six?”\nHe looked at her then. “I could've told them before anybody got a six.”\nFrom where Mina sat, she could see through the open door. Nell had her book open on her knees. All four chairs at the game table were empty.\nThe bell rang. Leo got up with the box under his arm. Mina went back for her book."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cardboard",
+     "def": "Thick, hard paper, often used to make boxes."
+    },
+    {
+     "word": "spinner",
+     "def": "A part of a game that turns and points to a number or place."
+    },
+    {
+     "word": "groan",
+     "def": "A long, low sound that shows pain or unhappiness."
+    },
+    {
+     "word": "whisper",
+     "def": "A very quiet way of speaking."
+    },
+    {
+     "word": "thump",
+     "def": "A low sound made when something hits a floor or another hard place."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved from side to side as if it might fall."
+    }
+   ],
+   "read_aloud": "Mina looked back at her book. Rose was standing at the open gate. At least, Mina thought she was. She had lost her place and had to go back to the top of the page.\nJust then, Nell came in with a book under her arm. She stopped by the game table and looked at the board. Then she came over and sat beside Mina.",
+   "questions": [
+    {
+     "q": "How many lunches does Mr. Bell give the class to try its ideas?",
+     "choices": [
+      "One",
+      "Three",
+      "Two",
+      "Four"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is on the front of Leo's game box?",
+     "choices": [
+      "A little red house",
+      "An open gate",
+      "A blue dog",
+      "A school window"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Mina tell the players to go into the hall?",
+     "choices": [
+      "She wants their chairs.",
+      "Nell wants to play.",
+      "The table is too small.",
+      "The noise makes reading hard."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why can't the players finish their game in the hall?",
+     "choices": [
+      "The lights go out.",
+      "People keep walking through.",
+      "Leo loses the box.",
+      "The floor gets wet."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Leo wish Mina had asked the players to do?",
+     "choices": [
+      "Read with her",
+      "Start a new game",
+      "Be quieter",
+      "Move the table"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Two lunches to try",
+    "Leo brings a game",
+    "Mina loses her place",
+    "Players leave the room",
+    "Leo sits outside",
+    "Ask us to quiet down"
+   ],
+   "dictation": [
+    "Mina had brought the book she'd been reading all week.",
+    "The table wobbled, and a blue piece fell on the floor.",
+    "The game was on his knees, still in its box."
+   ]
+  },
+  {
+   "id": "s5-u8-c3",
+   "n": 3,
+   "title": "What Nell Was Waiting For",
+   "pages": [
+    {
+     "text": "The next morning, Mina got to school early. She had a book under her arm and an idea in her head. If she took the chair by the window at lunch, she might be far enough from the game table to read. That was if Leo ever brought his game back.\nNell was at the door of the room next door. She had a book, too. In her other hand was a little red game piece.\n“Where did you find that?” Mina asked.\n“Under my chair yesterday. I picked it up, but the game was gone by the time I looked up.”\n“I told them to take it out to the hall,” Mina said.\n“Oh,” said Nell. “I thought they’d finished.”\n“Were you watching the game?”\n“I was waiting for a turn.” Nell held up her book. “I read three pages. Then I got to a good part and read four more.”\nMina had seen Nell with her book open at lunch. She had thought that meant Nell wanted the same thing she did.\n“So you’d rather play today?” Mina asked."
+    },
+    {
+     "text": "“I’d like to do both again,” said Nell. “Well, both this time. I never got to play.”\nNell put the red piece on top of her book. It stood there like a very small person waiting for a bus.\n“Will you give it to Leo if you see him?” she asked. “I have to take this book back before class.”\nMina held out her hand. The piece was so small that she could close her whole hand around it.\nShe found Leo in their classroom, taking things out of his bag. He set two pencils on his desk. One rolled off, and Mina caught it before it hit the floor.\n“Nice catch,” he said.\nShe gave him the pencil. Then she opened her other hand.\n“There it is!” Leo said. “I looked all over the hall for that.”\n“Nell found it under her chair. She was waiting to play.”\nLeo took the red piece. “She could have had my turn. I’d already had two.”\nMina looked down at Leo’s desk. One of his pencils was longer than the other. She put their ends together, then moved her hands away."
+    },
+    {
+     "text": "“I was wrong to send you out,” she said. “I could have asked you to play a little more quietly.”\n“You could ask me today,” said Leo.\n“Does that mean you brought the game?”\nLeo pulled his bag open so she could see the box inside. “I was going to see if anybody wanted to play in the hall.”\n“Come look at something first,” Mina said.\nThey went into the room next door. A tall shelf stood against the far wall. Mina walked over and put one hand on its side.\n“Would you help me move this?” she asked. “If it stood out from the wall, we could have a reading corner on one side and a game corner on the other.”\nLeo walked around the table to see what she meant. “Could the game go by the window?”\nMina had wanted that spot for herself. She looked at the other corner before she answered.\nThe other corner had room for two chairs and a little table. Mina sat down in one of the chairs and opened her book. There was enough light to read. She could even put her feet up on the empty chair, at least until someone came to sit with her."
+    },
+    {
+     "text": "“Okay,” she said. “You take the window.”\nLeo put both hands on the shelf. He gave it a little push. His shoes slid, but the shelf stayed right where it was.\n“I think this is a job for Mr. Bell,” he said.\nThey found Mr. Bell at his desk. He came next door with them and listened while they showed him where they wanted the shelf to go.\n“Let’s see where everything will fit before I move it,” he said. He gave them a roll of blue tape. “Put a little piece on the floor for each corner of the shelf. Then do the same for the tables.”\nLeo knelt by the wall with the tape. Mina stood where the end of the shelf would be and held her book out in front of her.\n“Can you still get past me?” Mina asked.\nLeo walked from the door to the game table. On his first try, his bag caught Mina’s arm.\n“Only if I leave this outside,” he said.\nMina took one step toward the wall. Leo tried again and went right by. He tore off a strip of tape and put it by her feet."
+    },
+    {
+     "text": "“That one’s crooked,” Mina said.\n“So stand crooked,” said Leo.\nMina put one foot at an odd angle. Leo tried to do it too, but he nearly fell over. They were both laughing when Mr. Bell asked them to stand back.\nHe moved the shelf a little at a time. Its feet made a long scrape across the floor. When he set it down on the last blue mark, Mina went to her chair. She could see the door from there. She could see Leo’s shoes, too, under the little space at the bottom of the shelf.\nNell came back with a new book. “Where should I sit at lunch?”\n“Depends,” Leo said, with a grin. He set the red piece on the game table. “Which do you want to do first?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "tape",
+     "def": "a long, thin piece that sticks to things"
+    },
+    {
+     "word": "knelt",
+     "def": "went down on one or both knees"
+    },
+    {
+     "word": "strip",
+     "def": "a long, narrow piece of something"
+    },
+    {
+     "word": "crooked",
+     "def": "bent or turned to one side"
+    },
+    {
+     "word": "scrape",
+     "def": "a rough sound made when one thing moves hard against another"
+    },
+    {
+     "word": "grin",
+     "def": "a big smile"
+    }
+   ],
+   "read_aloud": "“You take the window.” Leo put both hands on the shelf. He gave it a little push. His shoes slid, but the shelf stayed right where it was. “I think this is a job for Mr. Bell,” he said. They found Mr.",
+   "questions": [
+    {
+     "q": "Where did Nell find the red game piece?",
+     "choices": [
+      "By the window",
+      "Under her chair",
+      "Inside her book",
+      "In the hall"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Nell read during lunch?",
+     "choices": [
+      "Her class had a test",
+      "Leo asked her to",
+      "She lost her game",
+      "She was waiting to play"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mina tell Leo she was wrong to do?",
+     "choices": [
+      "Send him out",
+      "Take his pencil",
+      "Move his bag",
+      "Open his game"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which corner does Leo ask for?",
+     "choices": [
+      "The one by the door",
+      "The one in the hall",
+      "The one by the window",
+      "The one with two chairs"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do Mina and Leo use the blue tape for?",
+     "choices": [
+      "To fix the game box",
+      "To mark spots on the floor",
+      "To hold the shelf up",
+      "To keep the door open"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Nell finds a piece",
+    "Reading while waiting",
+    "Mina says she was wrong",
+    "Two corners take shape",
+    "Blue marks on floor",
+    "Mr. Bell moves it"
+   ],
+   "dictation": [
+    "She had a book under her arm and an idea in her head.",
+    "A tall shelf stood against the far wall.",
+    "When he set it down on the last blue mark, Mina went to her chair."
+   ]
+  },
+  {
+   "id": "s5-u8-c4",
+   "n": 4,
+   "title": "One More Lunch",
+   "pages": [
+    {
+     "text": "At lunch, Mina got to the room next door just as Leo came out of it.\n“Going somewhere?” she asked.\n“I forgot the game.” He held up both hands. “I remembered all the rules, though.”\n“Good. You can stand at the table and tell everyone the rules until they go away.”\nLeo laughed and went back for the box. Mina stepped inside. The tall shelf stood where Mr. Bell had put it that morning. From the door, she could see the game table on one side and the reading chairs on the other. From her chair, she could see a stack of books and the toes of anyone who came around the shelf.\nThe first pair of toes belonged to Nell. She had a book under one arm.\n“I'm going to play after Sam,” she said. “Can I sit here till then?”\nMina took her lunch bag off the next chair. Nell sat down and opened her book right in the middle. Mina wondered what it was like to be able to find your place that fast.\nFor a while, Mina could hear just enough of the game to know what was going on. A piece fell off the table. Someone said, “Under your foot.” Then came a little groan that made her think Sam had gone back to the start again."
+    },
+    {
+     "text": "She looked down at her book. The girl in the story had found a dog under a bridge. She was trying to get it to come out with half a sandwich. Mina had half a sandwich left, too. She took a bite and turned the page.\n“I'm one away,” Sam said on the other side of the shelf.\n“So am I,” said Leo.\nNell looked up. “They've been one away for about six turns.”\n“Is that good?”\n“It's good for me. I have two pages left.”\nNell went back to her book. Mina read one more line. The girl held the bread out flat on her hand. The dog took one step, then another. Mina leaned a little closer to the page, as if that might help.\n“I GOT IT!” Sam yelled.\nThe whole table shouted with him. A chair hit the floor. Mina jumped so hard that she bit her tongue.\nShe set her book down and peeked around the shelf. Sam had one fist in the air. Leo was standing up, too, with his mouth wide open. Mina almost told them to take the game into the hall. Then Leo saw her. She kept her eyes on his and held one finger to her lips."
+    },
+    {
+     "text": "Leo closed his mouth. He looked around the table. “Hands up, everybody,” he said. “You can cheer with your hands in the air and your mouths shut. Like this.” He lifted both arms and made a face like he was yelling at the top of his voice. All that came out was a little puff of air.\nSam put his other hand up. The girl beside him wiggled all ten fingers. Soon the whole table was cheering again. Mina could hear the clock over the door.\nBehind her, Mina heard a muffled laugh. Nell had her book up in front of her face, but it was shaking. Then she put it down on her chair and laughed into both hands.\n“It's Sam,” she said when she could talk again. “Look at his face.”\nSam had his eyes shut tight. His hands were still up. He looked like he was trying to lift something much too heavy.\n“You can stop now,” said Leo.\nSam opened one eye. “Can I do it again if I win again?”\n“It's my turn,” Nell said. She got up and went around the shelf. “You can do it if I win.”"
+    },
+    {
+     "text": "Mina went back to the girl under the bridge. She found her place right away this time. The dog ate the bread, then licked the girl's hand. At the game table, Nell asked Leo to pass her the blue piece. Mina turned the page and found out that the dog had been wearing a red collar all along.\nWhen the bell rang, Leo put the game away. Mina was picking up her lunch bag when Sam came around the shelf. He stopped by Nell's empty chair.\n“Could I sit over here tomorrow?” he asked.\n“While you wait for a turn?” said Mina.\nSam shook his head. “I think I want to read first. Nell says there's a book in here about a kid who lives on a boat.”\nMina looked at the stack. She could see a bit of blue water on the bottom book. “I think that's it.”\nSam pulled the book out just far enough to see the front. “That's the one.” Then he pushed it back and ran to catch up with Nell.\nMr. Bell was at the door, waiting for Mina and Leo. Mina picked up a spare chair from beside the door and carried it to her side of the shelf. Leo came around and moved Nell's chair a little closer to his end of the shelf so the new one would fit.\n“There,” said Mina. “Now Sam can see the books.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stack",
+     "def": "a pile of things placed one on top of another"
+    },
+    {
+     "word": "peeked",
+     "def": "took a quick or quiet look"
+    },
+    {
+     "word": "fist",
+     "def": "a hand with the fingers closed tight"
+    },
+    {
+     "word": "wiggled",
+     "def": "moved back and forth in small, quick movements"
+    },
+    {
+     "word": "muffled",
+     "def": "hard to hear clearly because something covers the sound"
+    },
+    {
+     "word": "collar",
+     "def": "a band that goes around an animal's neck"
+    },
+    {
+     "word": "spare",
+     "def": "extra and ready to use if needed"
+    }
+   ],
+   "read_aloud": "Sam had his eyes shut tight. His hands were still up. He looked like he was trying to lift something much too heavy.\n“You can stop now,” said Leo.\nSam opened one eye. “Can I do it again if I win again?”\n“It's my turn,” Nell said. She got up and went around the shelf. “You can do it if I win.”",
+   "questions": [
+    {
+     "q": "Why did Leo leave the room at the start of lunch?",
+     "choices": [
+      "To find Sam",
+      "To get the game",
+      "To move a chair",
+      "To finish eating"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Nell do while she waited to play?",
+     "choices": [
+      "She drew a dog",
+      "She ate a sandwich",
+      "She helped Sam",
+      "She read a book"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Mina let Leo know the group was too loud?",
+     "choices": [
+      "She put a finger to her lips",
+      "She closed the door",
+      "She called Mr. Bell",
+      "She took the game away"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Leo ask the players to cheer?",
+     "choices": [
+      "By clapping softly",
+      "By tapping the table",
+      "With hands up and mouths shut",
+      "With one quiet word"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Sam want to do first the next day?",
+     "choices": [
+      "Teach Nell the game",
+      "Read in the quiet corner",
+      "Eat by the door",
+      "Play another game with Leo"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Nell reads while waiting",
+    "Sam wins and shouts",
+    "Mina catches Leo's eye",
+    "Quiet cheers make Nell laugh",
+    "Sam asks to read",
+    "Mina adds a chair"
+   ],
+   "dictation": [
+    "The tall shelf stood where Mr. Bell had put it that morning.",
+    "Mina jumped so hard that she bit her tongue.",
+    "At lunch, Mina got to the room next door just as Leo came out of it."
+   ]
+  },
+  {
+   "id": "s5-u8-c5",
+   "n": 5,
+   "title": "Save Me a Seat",
+   "pages": [
+    {
+     "text": "On Friday morning, Mr. Bell drew two boxes on the board. Over one he wrote KEEP THE ROOM. Over the other he wrote CLOSE IT.\n“Do we get to keep both corners?” a boy asked.\n“If we keep the room, we keep both corners,” Mr. Bell said. “That’s what we’re going to vote on.”\nMina looked at Leo. He was drawing little hands in the air on the back of his paper. She knew just what they meant. Yesterday, when his side won the game, all the players had cheered without making a sound. She had almost laughed as hard as Nell.\n“Can I say something before we vote?” Mina asked.\nMr. Bell set down his pen.\n“At first I wanted the whole room for books,” Mina said. “But yesterday someone came over from the game table to read. We had a chair for him.”\n“Did he stay?” Mr. Bell asked.\n“Right up to the bell.”\n“And then I took his place at the table,” Nell said. “He left me one good move.”\nMr. Bell asked everyone to put their heads down. Mina closed her eyes and put her head on her arms. When he asked who wanted to keep the room, she put her hand up so fast that her arm hit the side of her desk."
+    },
+    {
+     "text": "“Ow,” she said into her sleeve.\nFrom the next desk she heard Leo say, “Was that a yes?”\nWhen they looked up, Mr. Bell had put twenty marks in the first box and two in the other.\n“All right,” he said. “The room can open at lunch whenever you can take care of it.”\n“Even when it stops raining?” Leo asked.\n“Even then. Before you leave, put the games and books back and see if the floor needs a quick clean.”\nNell leaned over to Mina. “If you find a little blue piece under a chair, it’s mine.”\n“It’s from my game,” Leo said.\n“I know. I’m the one who keeps dropping it.”\nAt lunch they found the blue piece on the table, right where it should be. Leo gave Nell the red one.\nFor the next few lunches, Mina sat in the chair nearest the shelf. She liked that she could look up from her book and see the game through a space between two books. One day she saw Leo put a piece down, think for a moment, and pick it right back up."
+    },
+    {
+     "text": "“I saw that,” Nell said.\n“You were looking at your book!”\n“I was at the end of a page.”\nMina went back to her own book, but the next time she looked up, she tried to guess where Nell would put her piece. She got it right twice. The third time Nell made a move Mina hadn’t even seen, and the game was over.\nAs they got ready to leave, Leo straightened the chairs and Mina picked up some crumbs under the table. Nell put the game away. Then she went to the reading corner for her book.\n“Leave it here if you want,” Mina said. “I can save your place.”\nNell folded a piece of paper in half and put it between the pages. “There. Now you can read it too.”\nA few days later, the sun came out just before lunch. Mina saw a bright square on the classroom floor. Leo stopped beside her desk with his lunch in his hand.\n“Steps?” he asked.\n“Steps,” she said.\nThey carried their lunches outside. The top step was warm, but the one below it was still wet. Mina sat on the top step and held out a hand to stop Leo from sitting too low."
+    },
+    {
+     "text": "“Good catch,” he said. He sat beside her and opened his lunch.\nFor a while they ate and watched the water fall from a tree by the school door. Every time the wind blew, the tree gave one last little shower. A boy went under it with his lunch bag over his head.\nMina squinted up at the sky. “I missed this.”\n“Me too,” Leo said. “My feet fit right here.” He set both feet on the step below them. Then he lifted one. “Well, that shoe’s wet now.”\nMina laughed and moved over to give him room to put it in the sun.\nWhen they finished eating, Mina put the rest of her lunch away. She could hear voices through an open window. Then she heard a few quick taps. She knew the sound of the game pieces on the table.\n“Is there room for one more at the game table?” she asked.\nLeo looked over at her. “Sure,” he said, “but Nell’s going to beat us both.”\n“She might,” Mina said. “I’ve seen some of her moves.”"
+    },
+    {
+     "text": "Inside, Nell was sitting with her book open and the game set out in front of her. When she saw Mina, she pulled out the chair beside her with one foot.\n“I thought you were reading,” Mina said.\n“I was. I was waiting for someone to play.” Nell shut the book. “Do you want blue?”\nMina took the blue piece. On her second turn she saw a move that might take her right past Nell. She tried it. On the very next turn, Nell went right past her.\nLeo put both hands up in the air. This time Mina put hers up too."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "vote",
+     "def": "Show which choice you want a group to make."
+    },
+    {
+     "word": "sleeve",
+     "def": "The part of a shirt or coat that covers your arm."
+    },
+    {
+     "word": "leaned",
+     "def": "Moved the top part of your body to one side or toward something."
+    },
+    {
+     "word": "straightened",
+     "def": "Moved things so they were in a straight line or back in place."
+    },
+    {
+     "word": "crumbs",
+     "def": "Very small pieces of bread or other food."
+    },
+    {
+     "word": "folded",
+     "def": "Bent one part of something over another part."
+    },
+    {
+     "word": "squinted",
+     "def": "Almost closed your eyes to see better or keep out bright light."
+    }
+   ],
+   "read_aloud": "For a while they ate and watched the water fall from a tree by the school door. Every time the wind blew, the tree gave one last little shower. A boy went under it with his lunch bag over his head.",
+   "questions": [
+    {
+     "q": "What did the class vote to keep?",
+     "choices": [
+      "Only the game table",
+      "The room with both corners",
+      "Only the books",
+      "The steps outside"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When did Mr. Bell say the room could open?",
+     "choices": [
+      "After school",
+      "Only on Fridays",
+      "Before class",
+      "At lunch if they cared for it"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Nell put between the pages of her book?",
+     "choices": [
+      "A piece of paper",
+      "A red game piece",
+      "A leaf",
+      "A lunch bag"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Mina and Leo eat when the sun came out?",
+     "choices": [
+      "At their desks",
+      "In the reading corner",
+      "On the school steps",
+      "At the game table"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who pulled out a chair for Mina at the game table?",
+     "choices": [
+      "Mr. Bell",
+      "Nell",
+      "Leo",
+      "The boy from the reading corner"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The class keeps both corners",
+    "Care for the room",
+    "Mina watches Nell play",
+    "Lunch on the steps",
+    "Mina asks to play",
+    "Nell takes the lead"
+   ],
+   "dictation": [
+    "Nell folded a piece of paper in half and put it between the pages.",
+    "When they finished eating, Mina put the rest of her lunch away.",
+    "She could hear voices through an open window."
+   ]
+  }
+ ]
+}

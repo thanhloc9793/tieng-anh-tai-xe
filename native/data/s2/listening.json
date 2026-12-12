@@ -1,0 +1,189 @@
+{
+ "sources": [
+  {
+   "id": "ci2-001",
+   "title": "English Comprehensible Input for ESL Beginners",
+   "url": "https://www.youtube.com/@ComprehensibleEnglish",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 20.0,
+   "reserved_for_test": false,
+   "note_vi": "Kênh cho người học: chọn video mức dễ đến trung bình mà bạn chưa xem ở GĐ1, không bật phụ đề."
+  },
+  {
+   "id": "ci2-002",
+   "title": "EnglishSponge",
+   "url": "https://www.youtube.com/@EnglishSpongeCI",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Kênh cho người học: chọn video mức dễ đến trung bình mà bạn chưa xem ở GĐ1, không bật phụ đề."
+  },
+  {
+   "id": "ci2-003",
+   "title": "English on Autopilot",
+   "url": "https://www.youtube.com/@EnglishonAutopilot.Official",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Kênh cho người học: chọn video mức dễ đến trung bình mà bạn chưa xem ở GĐ1, không bật phụ đề."
+  },
+  {
+   "id": "ci2-004",
+   "title": "Learn English with Jessica",
+   "url": "https://www.youtube.com/@LearnEnglishwithJessica",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Kênh cho người học: chọn video mức dễ đến trung bình mà bạn chưa xem ở GĐ1, không bật phụ đề."
+  },
+  {
+   "id": "ci2-005",
+   "title": "VOA Learning English",
+   "url": "https://www.youtube.com/@voalearningenglish",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Kênh cho người học: chọn video mức dễ đến trung bình mà bạn chưa xem ở GĐ1, không bật phụ đề."
+  },
+  {
+   "id": "kids2-001",
+   "title": "Peppa Pig - Official Channel",
+   "url": "https://www.youtube.com/@PeppaPigOfficial",
+   "kind": "kids_show",
+   "accent": "UK",
+   "level": 2,
+   "est_hours": 30.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem không phụ đề. Theo dõi hình và nét mặt nhân vật để đoán ý, không cần hiểu từng từ. Giọng Anh: nghe để quen, không cần bắt chước."
+  },
+  {
+   "id": "kids2-002",
+   "title": "Bluey - Official Channel",
+   "url": "https://www.youtube.com/@BlueyOfficialChannel",
+   "kind": "kids_show",
+   "accent": "AU",
+   "level": 2,
+   "est_hours": 25.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem không phụ đề. Theo dõi hình và nét mặt nhân vật để đoán ý, không cần hiểu từng từ. Giọng Úc: nghe để quen, không cần bắt chước."
+  },
+  {
+   "id": "kids2-003",
+   "title": "Sesame Street",
+   "url": "https://www.youtube.com/@SesameStreet",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 25.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem không phụ đề. Theo dõi hình và nét mặt nhân vật để đoán ý, không cần hiểu từng từ."
+  },
+  {
+   "id": "kids2-004",
+   "title": "PBS KIDS",
+   "url": "https://www.youtube.com/@PBSKIDS",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 20.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem không phụ đề. Theo dõi hình và nét mặt nhân vật để đoán ý, không cần hiểu từng từ."
+  },
+  {
+   "id": "kids2-005",
+   "title": "Curious George Official",
+   "url": "https://www.youtube.com/@CuriousGeorge",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 15.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem không phụ đề. Theo dõi hình và nét mặt nhân vật để đoán ý, không cần hiểu từng từ."
+  },
+  {
+   "id": "kids2-006",
+   "title": "Blue's Clues & You!",
+   "url": "https://www.youtube.com/@bluesclues",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 15.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem không phụ đề. Theo dõi hình và nét mặt nhân vật để đoán ý, không cần hiểu từng từ."
+  },
+  {
+   "id": "kids2-007",
+   "title": "Blippi",
+   "url": "https://www.youtube.com/@Blippi",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 15.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem không phụ đề. Theo dõi hình và nét mặt nhân vật để đoán ý, không cần hiểu từng từ."
+  },
+  {
+   "id": "songs2-001",
+   "title": "Super Simple Songs",
+   "url": "https://www.youtube.com/@SuperSimpleSongs",
+   "kind": "songs",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Nghe và hát theo, chú ý các cụm lặp lại."
+  },
+  {
+   "id": "songs2-002",
+   "title": "Cocomelon - Nursery Rhymes",
+   "url": "https://www.youtube.com/@CoComelon",
+   "kind": "songs",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Nghe và hát theo, chú ý các cụm lặp lại."
+  },
+  {
+   "id": "songs2-003",
+   "title": "Ms Rachel",
+   "url": "https://www.youtube.com/@msrachel",
+   "kind": "songs",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Nghe và hát theo, chú ý các cụm lặp lại."
+  }
+ ],
+ "bands": [
+  {
+   "from": 200,
+   "to": 300,
+   "mix": {
+    "learner_ci": 0.5,
+    "kids_show": 0.4,
+    "songs": 0.1
+   }
+  },
+  {
+   "from": 300,
+   "to": 500,
+   "mix": {
+    "learner_ci": 0.25,
+    "kids_show": 0.65,
+    "songs": 0.1
+   }
+  }
+ ]
+}

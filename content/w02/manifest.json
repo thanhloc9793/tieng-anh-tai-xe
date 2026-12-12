@@ -1,0 +1,1849 @@
+{
+ "week": 2,
+ "lessons": [
+  {
+   "id": "w02-l01",
+   "week": 2,
+   "unit": 3,
+   "order": 1,
+   "title_vi": "Kẹt xe và đi đường vòng",
+   "approved": true,
+   "image": "content/w02/img/w02-l01.png",
+   "note_vi": "Giờ cao điểm ở TP. Hồ Chí Minh rất dễ kẹt xe. Khi cần rẽ vào hẻm hoặc đi đường vòng, hãy báo ngắn gọn cho khách biết và nhắc giá cước không đổi để họ yên tâm.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Why are we stopping?",
+     "vi": "Sao mình dừng lại vậy?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Sorry. Traffic is very heavy ahead.",
+     "vi": "Xin lỗi ạ. Phía trước xe đông quá."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Oh, is it rush hour?",
+     "vi": "Ồ, giờ cao điểm à?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, five o'clock is always busy.",
+     "vi": "Vâng, năm giờ lúc nào cũng đông ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Can we go another way?",
+     "vi": "Mình đi đường khác được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes. I know a small shortcut.",
+     "vi": "Được ạ. Tôi biết một đường tắt nhỏ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Is it safe and faster?",
+     "vi": "Đường đó an toàn và nhanh hơn không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, much faster. Don't worry.",
+     "vi": "Vâng, nhanh hơn nhiều ạ. Bạn yên tâm."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w02-l01-p01",
+     "en": "Traffic is very heavy.",
+     "vi": "Đường đang rất đông.",
+     "ipa": {
+      "traffic": "/ˈtræf.ɪk/",
+      "heavy": "/ˈhev.i/"
+     },
+     "image": "content/w02/img/w02-l01.png",
+     "audio": {
+      "slow": "content/w02/w02-l01/a/w02-l01-p01_slow.mp3",
+      "normal": "content/w02/w02-l01/a/w02-l01-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-p02",
+     "en": "It's rush hour now.",
+     "vi": "Giờ đang là giờ cao điểm.",
+     "ipa": {
+      "rush": "/rʌʃ/",
+      "hour": "/aʊr/"
+     },
+     "image": "content/w02/img/w02-l01.png",
+     "audio": {
+      "slow": "content/w02/w02-l01/a/w02-l01-p02_slow.mp3",
+      "normal": "content/w02/w02-l01/a/w02-l01-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-p03",
+     "en": "This road is blocked.",
+     "vi": "Đường này bị chặn rồi.",
+     "ipa": {
+      "blocked": "/blɑːkt/"
+     },
+     "image": "content/w02/img/w02-l01.png",
+     "audio": {
+      "slow": "content/w02/w02-l01/a/w02-l01-p03_slow.mp3",
+      "normal": "content/w02/w02-l01/a/w02-l01-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-p04",
+     "en": "Let's take a shortcut.",
+     "vi": "Mình đi đường tắt nhé.",
+     "ipa": {
+      "shortcut": "/ˈʃɔːrt.kʌt/"
+     },
+     "image": "content/w02/img/w02-l01.png",
+     "audio": {
+      "slow": "content/w02/w02-l01/a/w02-l01-p04_slow.mp3",
+      "normal": "content/w02/w02-l01/a/w02-l01-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-p05",
+     "en": "I'll go around the jam.",
+     "vi": "Tôi sẽ đi vòng tránh kẹt xe.",
+     "ipa": {
+      "around": "/əˈraʊnd/"
+     },
+     "image": "content/w02/img/w02-l01.png",
+     "audio": {
+      "slow": "content/w02/w02-l01/a/w02-l01-p05_slow.mp3",
+      "normal": "content/w02/w02-l01/a/w02-l01-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-p06",
+     "en": "This small street is clear.",
+     "vi": "Đường nhỏ này thông thoáng.",
+     "ipa": {
+      "clear": "/klɪr/"
+     },
+     "image": "content/w02/img/w02-l01.png",
+     "audio": {
+      "slow": "content/w02/w02-l01/a/w02-l01-p06_slow.mp3",
+      "normal": "content/w02/w02-l01/a/w02-l01-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-p07",
+     "en": "Sorry for the delay.",
+     "vi": "Xin lỗi vì bị trễ.",
+     "ipa": {
+      "delay": "/dɪˈleɪ/"
+     },
+     "image": "content/w02/img/w02-l01.png",
+     "audio": {
+      "slow": "content/w02/w02-l01/a/w02-l01-p07_slow.mp3",
+      "normal": "content/w02/w02-l01/a/w02-l01-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-p08",
+     "en": "We're moving again.",
+     "vi": "Xe chạy lại được rồi.",
+     "ipa": {
+      "moving": "/ˈmuː.vɪŋ/"
+     },
+     "image": "content/w02/img/w02-l01.png",
+     "audio": {
+      "slow": "content/w02/w02-l01/a/w02-l01-p08_slow.mp3",
+      "normal": "content/w02/w02-l01/a/w02-l01-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-p09",
+     "en": "The fare stays the same.",
+     "vi": "Giá cước vẫn giữ nguyên.",
+     "ipa": {
+      "fare": "/fer/"
+     },
+     "image": "content/w02/img/w02-l01.png",
+     "audio": {
+      "slow": "content/w02/w02-l01/a/w02-l01-p09_slow.mp3",
+      "normal": "content/w02/w02-l01/a/w02-l01-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w02-l01-r01",
+     "prompts": [
+      "Why is traffic so slow?",
+      "What's happening ahead?"
+     ],
+     "answer": "It's rush hour. Many motorbikes ahead.",
+     "answer_vi": "Đang giờ cao điểm ạ. Phía trước nhiều xe máy lắm.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l01/a/w02-l01-r01_q0.mp3",
+       "content/w02/w02-l01/a/w02-l01-r01_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l01/a/w02-l01-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-r02",
+     "prompts": [
+      "Can we avoid the traffic?",
+      "Is there another way?"
+     ],
+     "answer": "Yes. I'll take a small shortcut.",
+     "answer_vi": "Được ạ. Tôi sẽ đi một đường tắt nhỏ.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l01/a/w02-l01-r02_q0.mp3",
+       "content/w02/w02-l01/a/w02-l01-r02_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l01/a/w02-l01-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-r03",
+     "prompts": [
+      "Will this detour cost more?",
+      "Does the price change?"
+     ],
+     "answer": "No, the Grab fare stays the same.",
+     "answer_vi": "Không ạ, giá Grab vẫn giữ nguyên.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l01/a/w02-l01-r03_q0.mp3",
+       "content/w02/w02-l01/a/w02-l01-r03_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l01/a/w02-l01-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l01-r04",
+     "prompts": [
+      "Why did we turn into this alley?",
+      "Why are we going this way?"
+     ],
+     "answer": "The main road is blocked. This way is clear.",
+     "answer_vi": "Đường lớn bị kẹt ạ. Đường này thoáng hơn.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l01/a/w02-l01-r04_q0.mp3",
+       "content/w02/w02-l01/a/w02-l01-r04_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l01/a/w02-l01-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Traffic is very heavy. Let's take a shortcut.",
+    "examples": [
+     "Traffic is very heavy today.",
+     "This road is blocked. Let's take a shortcut.",
+     "Sorry for the delay. Let's take a shortcut."
+    ],
+    "explain_vi": "Dùng \"Let's + động từ\" để đề nghị lịch sự với khách. \"Shortcut\" nghĩa là đường tắt.",
+    "repeat": "Traffic is very heavy. Let's take a shortcut."
+   },
+   "grammar": {
+    "pattern": "Let's + động từ nguyên mẫu",
+    "explain_vi": "\"Let's\" (viết tắt của \"Let us\") nghĩa là \"mình cùng...\". Dùng để gợi ý đi đường tắt hoặc đổi hướng một cách thân thiện.",
+    "examples": [
+     {
+      "en": "Let's take a shortcut.",
+      "vi": "Mình đi đường tắt nhé.",
+      "audio": "content/w02/w02-l01/a/g0.mp3"
+     },
+     {
+      "en": "Let's go this way.",
+      "vi": "Mình đi lối này nhé.",
+      "audio": "content/w02/w02-l01/a/g1.mp3"
+     },
+     {
+      "en": "Let's avoid the main road.",
+      "vi": "Mình tránh đường lớn nhé.",
+      "audio": "content/w02/w02-l01/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Let's take a smaller street.",
+     "vi": "Mình đi đường nhỏ hơn nhé."
+    }
+   },
+   "chat": [
+    {
+     "id": "w02-l01-c01",
+     "from": "Are you stuck in traffic?",
+     "vi": "Anh đang bị kẹt xe à?",
+     "options": [
+      "Yes, I like coffee.",
+      "Yes, traffic is heavy. I'll be there soon.",
+      "Please open the window."
+     ],
+     "answer": 1,
+     "answer_vi": "Vâng, đường đang đông. Tôi sẽ tới sớm ạ."
+    },
+    {
+     "id": "w02-l01-c02",
+     "from": "Please take the fastest way, I hate traffic.",
+     "vi": "Anh đi đường nhanh nhất nhé, tôi ghét kẹt xe lắm.",
+     "options": [
+      "My car is white.",
+      "It's twenty dollars.",
+      "Okay, I'll take a shortcut."
+     ],
+     "answer": 2,
+     "answer_vi": "Được ạ, tôi sẽ đi đường tắt."
+    },
+    {
+     "id": "w02-l01-c03",
+     "from": "Why is the car not moving on the map?",
+     "vi": "Sao trên bản đồ xe không di chuyển vậy?",
+     "options": [
+      "Sorry, there's a big jam here.",
+      "Welcome to Vietnam.",
+      "Put your bag in the trunk."
+     ],
+     "answer": 0,
+     "answer_vi": "Xin lỗi ạ, chỗ này đang kẹt xe lớn."
+    }
+   ],
+   "video": "content/w02/w02-l01/video.mp4",
+   "subs": {
+    "en": "content/w02/w02-l01/subs.en.vtt",
+    "vi": "content/w02/w02-l01/subs.vi.vtt"
+   },
+   "listen": "content/w02/w02-l01/listen.mp3",
+   "dialogue_audio": [
+    "content/w02/w02-l01/a/d0.mp3",
+    "content/w02/w02-l01/a/d1.mp3",
+    "content/w02/w02-l01/a/d2.mp3",
+    "content/w02/w02-l01/a/d3.mp3",
+    "content/w02/w02-l01/a/d4.mp3",
+    "content/w02/w02-l01/a/d5.mp3",
+    "content/w02/w02-l01/a/d6.mp3",
+    "content/w02/w02-l01/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w02-l02",
+   "week": 2,
+   "unit": 3,
+   "order": 2,
+   "title_vi": "Thời gian đến nơi và hỏi khách có vội không",
+   "approved": true,
+   "image": "content/w02/img/w02-l02.png",
+   "note_vi": "Khách ra sân bay hay đi họp thường rất lo trễ giờ. Luôn dùng \"about\" (khoảng) khi báo thời gian để trừ hao kẹt xe, tránh hứa chắc chắn từng phút.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Are you in a rush today?",
+     "vi": "Hôm nay bạn có vội không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "A little. My flight is at seven.",
+     "vi": "Hơi vội. Chuyến bay của tôi lúc bảy giờ."
+    },
+    {
+     "speaker": "driver",
+     "en": "Don't worry. We have plenty of time.",
+     "vi": "Bạn yên tâm. Mình còn nhiều thời gian ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "When will we get there?",
+     "vi": "Khi nào mình tới nơi?"
+    },
+    {
+     "speaker": "driver",
+     "en": "In about twenty-five minutes.",
+     "vi": "Khoảng hai mươi lăm phút nữa ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Will we arrive before six?",
+     "vi": "Mình có tới trước sáu giờ không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, around five forty-five.",
+     "vi": "Có ạ, tầm năm giờ bốn mươi lăm."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Awesome, thanks a lot.",
+     "vi": "Tuyệt quá, cảm ơn anh nhiều."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w02-l02-p01",
+     "en": "Are you in a rush?",
+     "vi": "Bạn có đang vội không?",
+     "ipa": {
+      "rush": "/rʌʃ/"
+     },
+     "image": "content/w02/img/w02-l02.png",
+     "audio": {
+      "slow": "content/w02/w02-l02/a/w02-l02-p01_slow.mp3",
+      "normal": "content/w02/w02-l02/a/w02-l02-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-p02",
+     "en": "What time is your flight?",
+     "vi": "Chuyến bay của bạn mấy giờ?",
+     "ipa": {
+      "flight": "/flaɪt/"
+     },
+     "image": "content/w02/img/w02-l02.png",
+     "audio": {
+      "slow": "content/w02/w02-l02/a/w02-l02-p02_slow.mp3",
+      "normal": "content/w02/w02-l02/a/w02-l02-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-p03",
+     "en": "We'll arrive in ten minutes.",
+     "vi": "Mình sẽ tới trong mười phút nữa.",
+     "ipa": {
+      "arrive": "/əˈraɪv/"
+     },
+     "image": "content/w02/img/w02-l02.png",
+     "audio": {
+      "slow": "content/w02/w02-l02/a/w02-l02-p03_slow.mp3",
+      "normal": "content/w02/w02-l02/a/w02-l02-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-p04",
+     "en": "About half an hour left.",
+     "vi": "Còn khoảng nửa tiếng nữa.",
+     "ipa": {
+      "hour": "/aʊr/"
+     },
+     "image": "content/w02/img/w02-l02.png",
+     "audio": {
+      "slow": "content/w02/w02-l02/a/w02-l02-p04_slow.mp3",
+      "normal": "content/w02/w02-l02/a/w02-l02-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-p05",
+     "en": "We're almost there.",
+     "vi": "Mình sắp tới nơi rồi.",
+     "ipa": {
+      "almost": "/ˈɔːl.moʊst/"
+     },
+     "image": "content/w02/img/w02-l02.png",
+     "audio": {
+      "slow": "content/w02/w02-l02/a/w02-l02-p05_slow.mp3",
+      "normal": "content/w02/w02-l02/a/w02-l02-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-p06",
+     "en": "Just five more minutes.",
+     "vi": "Chỉ còn năm phút nữa thôi.",
+     "ipa": {},
+     "image": "content/w02/img/w02-l02.png",
+     "audio": {
+      "slow": "content/w02/w02-l02/a/w02-l02-p06_slow.mp3",
+      "normal": "content/w02/w02-l02/a/w02-l02-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-p07",
+     "en": "We have plenty of time.",
+     "vi": "Mình còn dư thời gian.",
+     "ipa": {
+      "plenty": "/ˈplen.ti/"
+     },
+     "image": "content/w02/img/w02-l02.png",
+     "audio": {
+      "slow": "content/w02/w02-l02/a/w02-l02-p07_slow.mp3",
+      "normal": "content/w02/w02-l02/a/w02-l02-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-p08",
+     "en": "We'll make it on time.",
+     "vi": "Mình sẽ tới kịp giờ.",
+     "ipa": {},
+     "image": "content/w02/img/w02-l02.png",
+     "audio": {
+      "slow": "content/w02/w02-l02/a/w02-l02-p08_slow.mp3",
+      "normal": "content/w02/w02-l02/a/w02-l02-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-p09",
+     "en": "I'll drive safely and quickly.",
+     "vi": "Tôi sẽ chạy an toàn và nhanh.",
+     "ipa": {
+      "safely": "/ˈseɪf.li/"
+     },
+     "image": "content/w02/img/w02-l02.png",
+     "audio": {
+      "slow": "content/w02/w02-l02/a/w02-l02-p09_slow.mp3",
+      "normal": "content/w02/w02-l02/a/w02-l02-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w02-l02-r01",
+     "prompts": [
+      "How much longer?",
+      "How many more minutes?"
+     ],
+     "answer": "Just about ten more minutes.",
+     "answer_vi": "Chỉ khoảng mười phút nữa thôi ạ.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l02/a/w02-l02-r01_q0.mp3",
+       "content/w02/w02-l02/a/w02-l02-r01_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l02/a/w02-l02-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-r02",
+     "prompts": [
+      "Are we almost there?",
+      "Is it still far?"
+     ],
+     "answer": "We're almost there. Five minutes left.",
+     "answer_vi": "Mình sắp tới rồi. Còn năm phút nữa ạ.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l02/a/w02-l02-r02_q0.mp3",
+       "content/w02/w02-l02/a/w02-l02-r02_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l02/a/w02-l02-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-r03",
+     "prompts": [
+      "What time will we arrive?",
+      "When do we get to the hotel?"
+     ],
+     "answer": "Around three thirty.",
+     "answer_vi": "Khoảng ba giờ rưỡi ạ.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l02/a/w02-l02-r03_q0.mp3",
+       "content/w02/w02-l02/a/w02-l02-r03_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l02/a/w02-l02-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l02-r04",
+     "prompts": [
+      "Will I miss my flight?",
+      "Can we make it by six?"
+     ],
+     "answer": "Don't worry. We'll make it on time.",
+     "answer_vi": "Bạn yên tâm. Mình sẽ tới kịp giờ ạ.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l02/a/w02-l02-r04_q0.mp3",
+       "content/w02/w02-l02/a/w02-l02-r04_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l02/a/w02-l02-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "We'll arrive in about twenty minutes.",
+    "examples": [
+     "We'll arrive in about ten minutes.",
+     "We'll arrive in about fifteen minutes.",
+     "We'll arrive in about half an hour."
+    ],
+    "explain_vi": "\"We'll arrive in + thời gian\" nghĩa là \"mình sẽ tới trong vòng...\". Luôn thêm \"about\" để ước lượng an toàn.",
+    "repeat": "We'll arrive in about twenty minutes."
+   },
+   "grammar": {
+    "pattern": "We'll arrive in about + thời gian",
+    "explain_vi": "Dùng \"in + thời gian\" (không dùng \"after\") để nói bao lâu nữa sẽ tới nơi. \"We'll\" là viết tắt của \"We will\".",
+    "examples": [
+     {
+      "en": "We'll arrive in about five minutes.",
+      "vi": "Mình sẽ tới trong khoảng năm phút nữa.",
+      "audio": "content/w02/w02-l02/a/g0.mp3"
+     },
+     {
+      "en": "We'll arrive in about twenty minutes.",
+      "vi": "Mình sẽ tới trong khoảng hai mươi phút nữa.",
+      "audio": "content/w02/w02-l02/a/g1.mp3"
+     },
+     {
+      "en": "We'll arrive in about an hour.",
+      "vi": "Mình sẽ tới trong khoảng một tiếng nữa.",
+      "audio": "content/w02/w02-l02/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "We'll arrive in about ten minutes.",
+     "vi": "Mình sẽ tới trong khoảng mười phút nữa."
+    }
+   },
+   "chat": [
+    {
+     "id": "w02-l02-c01",
+     "from": "I'm in a rush! How long to the airport?",
+     "vi": "Tôi đang vội lắm! Đi sân bay mất bao lâu?",
+     "options": [
+      "Turn on the AC.",
+      "I like Banh Mi.",
+      "About twenty-five minutes. I'll take the fastest way."
+     ],
+     "answer": 2,
+     "answer_vi": "Khoảng hai mươi lăm phút ạ. Tôi sẽ đi đường nhanh nhất."
+    },
+    {
+     "id": "w02-l02-c02",
+     "from": "Are you close to the pickup point?",
+     "vi": "Anh tới gần điểm đón chưa?",
+     "options": [
+      "Yes, just two minutes away.",
+      "No, the trunk is empty.",
+      "Good evening, sir."
+     ],
+     "answer": 0,
+     "answer_vi": "Vâng, chỉ còn cách hai phút nữa thôi ạ."
+    },
+    {
+     "id": "w02-l02-c03",
+     "from": "My meeting starts at 2 PM. Will we be late?",
+     "vi": "Cuộc họp của tôi bắt đầu lúc 2 giờ chiều. Mình có bị trễ không?",
+     "options": [
+      "Here is your change.",
+      "No, we have plenty of time.",
+      "Yes, it's raining."
+     ],
+     "answer": 1,
+     "answer_vi": "Không ạ, mình còn nhiều thời gian."
+    }
+   ],
+   "video": "content/w02/w02-l02/video.mp4",
+   "subs": {
+    "en": "content/w02/w02-l02/subs.en.vtt",
+    "vi": "content/w02/w02-l02/subs.vi.vtt"
+   },
+   "listen": "content/w02/w02-l02/listen.mp3",
+   "dialogue_audio": [
+    "content/w02/w02-l02/a/d0.mp3",
+    "content/w02/w02-l02/a/d1.mp3",
+    "content/w02/w02-l02/a/d2.mp3",
+    "content/w02/w02-l02/a/d3.mp3",
+    "content/w02/w02-l02/a/d4.mp3",
+    "content/w02/w02-l02/a/d5.mp3",
+    "content/w02/w02-l02/a/d6.mp3",
+    "content/w02/w02-l02/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w02-l03",
+   "week": 2,
+   "unit": 3,
+   "order": 3,
+   "title_vi": "Máy lạnh, nhạc và cửa sổ",
+   "approved": true,
+   "image": "content/w02/img/w02-l03.png",
+   "note_vi": "Khách nước ngoài rất thích tài xế chủ động hỏi về máy lạnh vì trời TP. Hồ Chí Minh nóng ẩm. Trong tiếng Anh, máy lạnh gọi ngắn gọn là \"AC\" (đọc là ây-xi).",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Is the AC okay for you?",
+     "vi": "Máy lạnh như vậy có ổn với bạn không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Could you make it a bit colder?",
+     "vi": "Anh chỉnh lạnh hơn một chút được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Sure. I'll turn it up now.",
+     "vi": "Được ạ. Tôi bật mạnh hơn ngay."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Thanks. That feels much better.",
+     "vi": "Cảm ơn. Thấy dễ chịu hơn nhiều rồi."
+    },
+    {
+     "speaker": "driver",
+     "en": "Do you want some music?",
+     "vi": "Bạn có muốn nghe chút nhạc không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Quiet is fine, thank you.",
+     "vi": "Yên tĩnh là được rồi, cảm ơn anh."
+    },
+    {
+     "speaker": "driver",
+     "en": "No problem. I'll turn the radio off.",
+     "vi": "Không sao ạ. Tôi tắt đài nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Thank you very much.",
+     "vi": "Cảm ơn anh rất nhiều."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w02-l03-p01",
+     "en": "Is the AC okay?",
+     "vi": "Máy lạnh ổn không ạ?",
+     "ipa": {
+      "AC": "/ˌeɪˈsiː/"
+     },
+     "image": "content/w02/img/w02-l03.png",
+     "audio": {
+      "slow": "content/w02/w02-l03/a/w02-l03-p01_slow.mp3",
+      "normal": "content/w02/w02-l03/a/w02-l03-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-p02",
+     "en": "Is it too cold?",
+     "vi": "Có lạnh quá không ạ?",
+     "ipa": {},
+     "image": "content/w02/img/w02-l03.png",
+     "audio": {
+      "slow": "content/w02/w02-l03/a/w02-l03-p02_slow.mp3",
+      "normal": "content/w02/w02-l03/a/w02-l03-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-p03",
+     "en": "I'll turn up the AC.",
+     "vi": "Tôi bật máy lạnh mạnh hơn nhé.",
+     "ipa": {},
+     "image": "content/w02/img/w02-l03.png",
+     "audio": {
+      "slow": "content/w02/w02-l03/a/w02-l03-p03_slow.mp3",
+      "normal": "content/w02/w02-l03/a/w02-l03-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-p04",
+     "en": "I'll turn down the AC.",
+     "vi": "Tôi giảm máy lạnh xuống nhé.",
+     "ipa": {},
+     "image": "content/w02/img/w02-l03.png",
+     "audio": {
+      "slow": "content/w02/w02-l03/a/w02-l03-p04_slow.mp3",
+      "normal": "content/w02/w02-l03/a/w02-l03-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-p05",
+     "en": "Is the music too loud?",
+     "vi": "Nhạc có to quá không ạ?",
+     "ipa": {
+      "loud": "/laʊd/"
+     },
+     "image": "content/w02/img/w02-l03.png",
+     "audio": {
+      "slow": "content/w02/w02-l03/a/w02-l03-p05_slow.mp3",
+      "normal": "content/w02/w02-l03/a/w02-l03-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-p06",
+     "en": "I'll lower the volume.",
+     "vi": "Tôi vặn nhỏ âm lượng lại.",
+     "ipa": {
+      "volume": "/ˈvɑːl.juːm/"
+     },
+     "image": "content/w02/img/w02-l03.png",
+     "audio": {
+      "slow": "content/w02/w02-l03/a/w02-l03-p06_slow.mp3",
+      "normal": "content/w02/w02-l03/a/w02-l03-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-p07",
+     "en": "I'll turn off the music.",
+     "vi": "Tôi tắt nhạc nhé.",
+     "ipa": {},
+     "image": "content/w02/img/w02-l03.png",
+     "audio": {
+      "slow": "content/w02/w02-l03/a/w02-l03-p07_slow.mp3",
+      "normal": "content/w02/w02-l03/a/w02-l03-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-p08",
+     "en": "You can open the window.",
+     "vi": "Bạn có thể mở cửa sổ.",
+     "ipa": {
+      "window": "/ˈwɪn.doʊ/"
+     },
+     "image": "content/w02/img/w02-l03.png",
+     "audio": {
+      "slow": "content/w02/w02-l03/a/w02-l03-p08_slow.mp3",
+      "normal": "content/w02/w02-l03/a/w02-l03-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-p09",
+     "en": "Please close the window.",
+     "vi": "Bạn vui lòng đóng cửa sổ giúp tôi nhé.",
+     "ipa": {
+      "close": "/kloʊz/"
+     },
+     "image": "content/w02/img/w02-l03.png",
+     "audio": {
+      "slow": "content/w02/w02-l03/a/w02-l03-p09_slow.mp3",
+      "normal": "content/w02/w02-l03/a/w02-l03-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w02-l03-r01",
+     "prompts": [
+      "It's quite hot in here.",
+      "Can you turn up the AC?"
+     ],
+     "answer": "Sure. I'll make it colder right now.",
+     "answer_vi": "Được ạ. Tôi chỉnh lạnh hơn ngay đây.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l03/a/w02-l03-r01_q0.mp3",
+       "content/w02/w02-l03/a/w02-l03-r01_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l03/a/w02-l03-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-r02",
+     "prompts": [
+      "It's freezing in the back.",
+      "Can you lower the AC?"
+     ],
+     "answer": "Sorry. I'll turn down the AC.",
+     "answer_vi": "Xin lỗi ạ. Tôi giảm máy lạnh ngay.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l03/a/w02-l03-r02_q0.mp3",
+       "content/w02/w02-l03/a/w02-l03-r02_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l03/a/w02-l03-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-r03",
+     "prompts": [
+      "Could you turn the music down?",
+      "The radio is a bit loud."
+     ],
+     "answer": "Of course. I'll lower the volume.",
+     "answer_vi": "Tất nhiên ạ. Tôi vặn nhỏ lại ngay.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l03/a/w02-l03-r03_q0.mp3",
+       "content/w02/w02-l03/a/w02-l03-r03_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l03/a/w02-l03-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l03-r04",
+     "prompts": [
+      "Can I roll down the window?",
+      "Do you mind if I open the window?"
+     ],
+     "answer": "Go ahead. Feel free to open it.",
+     "answer_vi": "Cứ tự nhiên ạ. Bạn thoải mái mở nhé.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l03/a/w02-l03-r04_q0.mp3",
+       "content/w02/w02-l03/a/w02-l03-r04_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l03/a/w02-l03-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Is the AC okay for you?",
+    "examples": [
+     "Is the temperature okay for you?",
+     "Is the music okay for you?",
+     "Is this seat okay for you?"
+    ],
+    "explain_vi": "\"Is ... okay for you?\" là cách hỏi rất lịch sự để kiểm tra khách có thoải mái không.",
+    "repeat": "Is the AC okay for you?"
+   },
+   "grammar": {
+    "pattern": "Is the + danh từ + too + tính từ?",
+    "explain_vi": "Dùng mẫu này để hỏi xem máy lạnh, nhạc hay nhiệt độ có bị quá mức không (too cold = quá lạnh, too loud = quá to).",
+    "examples": [
+     {
+      "en": "Is the AC too cold?",
+      "vi": "Máy lạnh có lạnh quá không?",
+      "audio": "content/w02/w02-l03/a/g0.mp3"
+     },
+     {
+      "en": "Is the music too loud?",
+      "vi": "Nhạc có to quá không?",
+      "audio": "content/w02/w02-l03/a/g1.mp3"
+     },
+     {
+      "en": "Is the car too hot?",
+      "vi": "Trong xe có nóng quá không?",
+      "audio": "content/w02/w02-l03/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Is the radio too loud?",
+     "vi": "Đài có to quá không?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w02-l03-c01",
+     "from": "Please turn the AC up high, it's super hot outside.",
+     "vi": "Anh bật máy lạnh mạnh nhé, ngoài trời nóng quá.",
+     "options": [
+      "Sure, the AC is already on high.",
+      "We are at the airport.",
+      "Yes, I have change."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ, máy lạnh đang bật mạnh sẵn rồi."
+    },
+    {
+     "id": "w02-l03-c02",
+     "from": "I have a headache, could we have a quiet ride?",
+     "vi": "Tôi bị đau đầu, mình đi yên tĩnh được không?",
+     "options": [
+      "It takes ten minutes.",
+      "Here is the receipt.",
+      "Of course. No music, no problem."
+     ],
+     "answer": 2,
+     "answer_vi": "Tất nhiên ạ. Không mở nhạc, không sao đâu."
+    },
+    {
+     "id": "w02-l03-c03",
+     "from": "Can we keep the windows closed? Too much dust.",
+     "vi": "Mình đóng kín cửa sổ nhé? Ngoài đường bụi quá.",
+     "options": [
+      "Please fasten your seatbelt.",
+      "Yes, all windows are closed.",
+      "Let's take a shortcut."
+     ],
+     "answer": 1,
+     "answer_vi": "Vâng, tất cả cửa sổ đều đóng kín ạ."
+    }
+   ],
+   "video": "content/w02/w02-l03/video.mp4",
+   "subs": {
+    "en": "content/w02/w02-l03/subs.en.vtt",
+    "vi": "content/w02/w02-l03/subs.vi.vtt"
+   },
+   "listen": "content/w02/w02-l03/listen.mp3",
+   "dialogue_audio": [
+    "content/w02/w02-l03/a/d0.mp3",
+    "content/w02/w02-l03/a/d1.mp3",
+    "content/w02/w02-l03/a/d2.mp3",
+    "content/w02/w02-l03/a/d3.mp3",
+    "content/w02/w02-l03/a/d4.mp3",
+    "content/w02/w02-l03/a/d5.mp3",
+    "content/w02/w02-l03/a/d6.mp3",
+    "content/w02/w02-l03/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w02-l04",
+   "week": 2,
+   "unit": 3,
+   "order": 4,
+   "title_vi": "Dừng dọc đường: ATM, nhà vệ sinh và mua nước",
+   "approved": true,
+   "image": "content/w02/img/w02-l04.png",
+   "note_vi": "Khách hay xin ghé cây ATM rút tiền mặt hoặc mua nước ở cửa hàng tiện lợi. Khi dừng nhanh, hãy nói rõ chỗ bạn chờ để khách quay ra tìm xe dễ dàng.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Excuse me, can we make a quick stop?",
+     "vi": "Xin lỗi, mình dừng nhanh một chút được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Sure. What do you need?",
+     "vi": "Được ạ. Bạn cần ghé đâu?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "I need an ATM and some water.",
+     "vi": "Tôi cần rút tiền ATM và mua ít nước."
+    },
+    {
+     "speaker": "driver",
+     "en": "There's a convenience store just ahead.",
+     "vi": "Phía trước có một cửa hàng tiện lợi ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Does it have an ATM too?",
+     "vi": "Ở đó có cây ATM luôn không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, right next to the store.",
+     "vi": "Có ạ, ngay bên cạnh cửa hàng."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Great. I'll only be two minutes.",
+     "vi": "Tuyệt. Tôi chỉ mất hai phút thôi."
+    },
+    {
+     "speaker": "driver",
+     "en": "Take your time. I'll wait right here.",
+     "vi": "Cứ thong thả ạ. Tôi chờ ngay đây."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w02-l04-p01",
+     "en": "Do you need a quick stop?",
+     "vi": "Bạn có cần dừng nhanh không?",
+     "ipa": {
+      "quick": "/kwɪk/"
+     },
+     "image": "content/w02/img/w02-l04.png",
+     "audio": {
+      "slow": "content/w02/w02-l04/a/w02-l04-p01_slow.mp3",
+      "normal": "content/w02/w02-l04/a/w02-l04-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-p02",
+     "en": "There's an ATM ahead.",
+     "vi": "Phía trước có cây ATM.",
+     "ipa": {
+      "ahead": "/əˈhed/"
+     },
+     "image": "content/w02/img/w02-l04.png",
+     "audio": {
+      "slow": "content/w02/w02-l04/a/w02-l04-p02_slow.mp3",
+      "normal": "content/w02/w02-l04/a/w02-l04-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-p03",
+     "en": "There's a convenience store here.",
+     "vi": "Ở đây có cửa hàng tiện lợi.",
+     "ipa": {
+      "convenience": "/kənˈviːn.jəns/"
+     },
+     "image": "content/w02/img/w02-l04.png",
+     "audio": {
+      "slow": "content/w02/w02-l04/a/w02-l04-p03_slow.mp3",
+      "normal": "content/w02/w02-l04/a/w02-l04-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-p04",
+     "en": "The restroom is inside.",
+     "vi": "Nhà vệ sinh ở bên trong.",
+     "ipa": {
+      "restroom": "/ˈrest.ruːm/"
+     },
+     "image": "content/w02/img/w02-l04.png",
+     "audio": {
+      "slow": "content/w02/w02-l04/a/w02-l04-p04_slow.mp3",
+      "normal": "content/w02/w02-l04/a/w02-l04-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-p05",
+     "en": "I'll pull over right here.",
+     "vi": "Tôi tấp vào lề ngay đây nhé.",
+     "ipa": {
+      "pull": "/pʊl/"
+     },
+     "image": "content/w02/img/w02-l04.png",
+     "audio": {
+      "slow": "content/w02/w02-l04/a/w02-l04-p05_slow.mp3",
+      "normal": "content/w02/w02-l04/a/w02-l04-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-p06",
+     "en": "I'll wait right here.",
+     "vi": "Tôi chờ ngay đây.",
+     "ipa": {
+      "wait": "/weɪt/"
+     },
+     "image": "content/w02/img/w02-l04.png",
+     "audio": {
+      "slow": "content/w02/w02-l04/a/w02-l04-p06_slow.mp3",
+      "normal": "content/w02/w02-l04/a/w02-l04-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-p07",
+     "en": "Take your time.",
+     "vi": "Bạn cứ thong thả.",
+     "ipa": {},
+     "image": "content/w02/img/w02-l04.png",
+     "audio": {
+      "slow": "content/w02/w02-l04/a/w02-l04-p07_slow.mp3",
+      "normal": "content/w02/w02-l04/a/w02-l04-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-p08",
+     "en": "I can't park here.",
+     "vi": "Tôi không đậu xe ở đây được.",
+     "ipa": {
+      "park": "/pɑːrk/"
+     },
+     "image": "content/w02/img/w02-l04.png",
+     "audio": {
+      "slow": "content/w02/w02-l04/a/w02-l04-p08_slow.mp3",
+      "normal": "content/w02/w02-l04/a/w02-l04-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-p09",
+     "en": "I'll wait around the corner.",
+     "vi": "Tôi chờ ngay góc đường nhé.",
+     "ipa": {
+      "corner": "/ˈkɔːr.nɚ/"
+     },
+     "image": "content/w02/img/w02-l04.png",
+     "audio": {
+      "slow": "content/w02/w02-l04/a/w02-l04-p09_slow.mp3",
+      "normal": "content/w02/w02-l04/a/w02-l04-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w02-l04-r01",
+     "prompts": [
+      "Can we stop at an ATM?",
+      "Is there an ATM on the way?"
+     ],
+     "answer": "Yes, there's one two minutes ahead.",
+     "answer_vi": "Có ạ, phía trước hai phút có một cây.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l04/a/w02-l04-r01_q0.mp3",
+       "content/w02/w02-l04/a/w02-l04-r01_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l04/a/w02-l04-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-r02",
+     "prompts": [
+      "Where can I buy bottled water?",
+      "Where is the nearest store?"
+     ],
+     "answer": "There's a Circle K right ahead.",
+     "answer_vi": "Ngay phía trước có một cửa hàng Circle K ạ.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l04/a/w02-l04-r02_q0.mp3",
+       "content/w02/w02-l04/a/w02-l04-r02_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l04/a/w02-l04-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-r03",
+     "prompts": [
+      "I really need a restroom.",
+      "Can we stop at a gas station?"
+     ],
+     "answer": "Okay. I'll stop at the next gas station.",
+     "answer_vi": "Được ạ. Tôi sẽ dừng ở cây xăng kế tiếp.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l04/a/w02-l04-r03_q0.mp3",
+       "content/w02/w02-l04/a/w02-l04-r03_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l04/a/w02-l04-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l04-r04",
+     "prompts": [
+      "Where will you wait for me?",
+      "Can you wait here?"
+     ],
+     "answer": "I'll wait right around the corner.",
+     "answer_vi": "Tôi sẽ chờ ngay góc đường ạ.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l04/a/w02-l04-r04_q0.mp3",
+       "content/w02/w02-l04/a/w02-l04-r04_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l04/a/w02-l04-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Take your time. I'll wait right here.",
+    "examples": [
+     "I'll wait right here by the door.",
+     "I'll wait right here near the ATM.",
+     "I'll wait around the corner."
+    ],
+    "explain_vi": "\"Take your time\" nghĩa là \"cứ thong thả, không cần vội\". Kết hợp với \"I'll wait right here\" giúp khách rất yên tâm.",
+    "repeat": "Take your time. I'll wait right here."
+   },
+   "grammar": {
+    "pattern": "There's a/an + địa điểm + ahead",
+    "explain_vi": "\"There's\" (viết tắt của \"There is\") dùng để báo phía trước có địa điểm gì. Dùng \"an\" trước từ bắt đầu bằng âm nguyên âm như ATM.",
+    "examples": [
+     {
+      "en": "There's an ATM ahead.",
+      "vi": "Phía trước có một cây ATM.",
+      "audio": "content/w02/w02-l04/a/g0.mp3"
+     },
+     {
+      "en": "There's a gas station ahead.",
+      "vi": "Phía trước có một cây xăng.",
+      "audio": "content/w02/w02-l04/a/g1.mp3"
+     },
+     {
+      "en": "There's a pharmacy ahead.",
+      "vi": "Phía trước có một tiệm thuốc tây.",
+      "audio": "content/w02/w02-l04/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "There's a coffee shop ahead.",
+     "vi": "Phía trước có một quán cà phê."
+    }
+   },
+   "chat": [
+    {
+     "id": "w02-l04-c01",
+     "from": "Can we stop at a pharmacy on the way?",
+     "vi": "Trên đường mình ghé tiệm thuốc tây một chút được không?",
+     "options": [
+      "The AC is fine.",
+      "Sure, I'll stop at the next pharmacy.",
+      "Nice to meet you."
+     ],
+     "answer": 1,
+     "answer_vi": "Được ạ, tôi sẽ dừng ở tiệm thuốc tây kế tiếp."
+    },
+    {
+     "id": "w02-l04-c02",
+     "from": "I forgot to get cash. Any ATM nearby?",
+     "vi": "Tôi quên rút tiền mặt. Gần đây có cây ATM nào không?",
+     "options": [
+      "Yes, there's an ATM near the corner.",
+      "My car is silver.",
+      "Thank you for the five stars."
+     ],
+     "answer": 0,
+     "answer_vi": "Có ạ, gần góc đường có một cây ATM."
+    },
+    {
+     "id": "w02-l04-c03",
+     "from": "Can you wait 2 minutes while I buy water?",
+     "vi": "Anh chờ 2 phút để tôi mua nước được không?",
+     "options": [
+      "Sorry, it's too cold.",
+      "It's District 1.",
+      "No problem. Take your time."
+     ],
+     "answer": 2,
+     "answer_vi": "Không sao ạ. Bạn cứ thong thả."
+    }
+   ],
+   "video": "content/w02/w02-l04/video.mp4",
+   "subs": {
+    "en": "content/w02/w02-l04/subs.en.vtt",
+    "vi": "content/w02/w02-l04/subs.vi.vtt"
+   },
+   "listen": "content/w02/w02-l04/listen.mp3",
+   "dialogue_audio": [
+    "content/w02/w02-l04/a/d0.mp3",
+    "content/w02/w02-l04/a/d1.mp3",
+    "content/w02/w02-l04/a/d2.mp3",
+    "content/w02/w02-l04/a/d3.mp3",
+    "content/w02/w02-l04/a/d4.mp3",
+    "content/w02/w02-l04/a/d5.mp3",
+    "content/w02/w02-l04/a/d6.mp3",
+    "content/w02/w02-l04/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w02-l05",
+   "week": 2,
+   "unit": 3,
+   "order": 5,
+   "title_vi": "Dùng app bản đồ, khách chỉ đường và đọc tên đường",
+   "approved": true,
+   "image": "content/w02/img/w02-l05.png",
+   "note_vi": "Nhiều địa chỉ ở Việt Nam nằm trong hẻm nhỏ nên định vị Grab hay bị lệch vài chục mét. Khi gần tới, hãy nhờ khách xem bản đồ hoặc đọc số nhà để dừng đúng cửa.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "We're on Le Loi Street now.",
+     "vi": "Mình đang trên đường Lê Lợi rồi ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "My map shows the hotel on the right.",
+     "vi": "Bản đồ của tôi chỉ khách sạn ở bên phải."
+    },
+    {
+     "speaker": "driver",
+     "en": "What's the house number?",
+     "vi": "Số nhà bao nhiêu ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Number forty-two, next to a bakery.",
+     "vi": "Số bốn mươi hai, cạnh một tiệm bánh."
+    },
+    {
+     "speaker": "driver",
+     "en": "Got it. Should I follow the app?",
+     "vi": "Tôi hiểu rồi. Tôi cứ đi theo app nhé?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yes, then turn left into the small alley.",
+     "vi": "Vâng, rồi rẽ trái vào con hẻm nhỏ."
+    },
+    {
+     "speaker": "driver",
+     "en": "Can you check the pin for me?",
+     "vi": "Bạn kiểm tra giúp tôi điểm ghim được không?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Looks right. Stop just ahead, please.",
+     "vi": "Đúng rồi đấy. Dừng ngay phía trước nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w02-l05-p01",
+     "en": "I'm following the map.",
+     "vi": "Tôi đang đi theo bản đồ.",
+     "ipa": {
+      "following": "/ˈfɑː.loʊ.ɪŋ/"
+     },
+     "image": "content/w02/img/w02-l05.png",
+     "audio": {
+      "slow": "content/w02/w02-l05/a/w02-l05-p01_slow.mp3",
+      "normal": "content/w02/w02-l05/a/w02-l05-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-p02",
+     "en": "The GPS pin looks off.",
+     "vi": "Điểm ghim GPS có vẻ bị lệch.",
+     "ipa": {
+      "GPS": "/ˌdʒiː.piːˈes/"
+     },
+     "image": "content/w02/img/w02-l05.png",
+     "audio": {
+      "slow": "content/w02/w02-l05/a/w02-l05-p02_slow.mp3",
+      "normal": "content/w02/w02-l05/a/w02-l05-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-p03",
+     "en": "What's the street name?",
+     "vi": "Tên đường là gì ạ?",
+     "ipa": {
+      "street": "/striːt/"
+     },
+     "image": "content/w02/img/w02-l05.png",
+     "audio": {
+      "slow": "content/w02/w02-l05/a/w02-l05-p03_slow.mp3",
+      "normal": "content/w02/w02-l05/a/w02-l05-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-p04",
+     "en": "What's the house number?",
+     "vi": "Số nhà bao nhiêu ạ?",
+     "ipa": {
+      "number": "/ˈnʌm.bɚ/"
+     },
+     "image": "content/w02/img/w02-l05.png",
+     "audio": {
+      "slow": "content/w02/w02-l05/a/w02-l05-p04_slow.mp3",
+      "normal": "content/w02/w02-l05/a/w02-l05-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-p05",
+     "en": "Is it on the left?",
+     "vi": "Nó ở bên trái phải không?",
+     "ipa": {},
+     "image": "content/w02/img/w02-l05.png",
+     "audio": {
+      "slow": "content/w02/w02-l05/a/w02-l05-p05_slow.mp3",
+      "normal": "content/w02/w02-l05/a/w02-l05-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-p06",
+     "en": "Is it on the right?",
+     "vi": "Nó ở bên phải phải không?",
+     "ipa": {},
+     "image": "content/w02/img/w02-l05.png",
+     "audio": {
+      "slow": "content/w02/w02-l05/a/w02-l05-p06_slow.mp3",
+      "normal": "content/w02/w02-l05/a/w02-l05-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-p07",
+     "en": "Please point when you see it.",
+     "vi": "Thấy chỗ đó bạn chỉ tôi nhé.",
+     "ipa": {
+      "point": "/pɔɪnt/"
+     },
+     "image": "content/w02/img/w02-l05.png",
+     "audio": {
+      "slow": "content/w02/w02-l05/a/w02-l05-p07_slow.mp3",
+      "normal": "content/w02/w02-l05/a/w02-l05-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-p08",
+     "en": "Is it inside this alley?",
+     "vi": "Có phải ở trong hẻm này không?",
+     "ipa": {
+      "alley": "/ˈæl.i/"
+     },
+     "image": "content/w02/img/w02-l05.png",
+     "audio": {
+      "slow": "content/w02/w02-l05/a/w02-l05-p08_slow.mp3",
+      "normal": "content/w02/w02-l05/a/w02-l05-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-p09",
+     "en": "Tell me where to stop.",
+     "vi": "Bạn báo tôi chỗ dừng nhé.",
+     "ipa": {},
+     "image": "content/w02/img/w02-l05.png",
+     "audio": {
+      "slow": "content/w02/w02-l05/a/w02-l05-p09_slow.mp3",
+      "normal": "content/w02/w02-l05/a/w02-l05-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w02-l05-r01",
+     "prompts": [
+      "Which street are we on?",
+      "What road is this?"
+     ],
+     "answer": "We're on Nguyen Hue Street.",
+     "answer_vi": "Mình đang trên đường Nguyễn Huệ ạ.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l05/a/w02-l05-r01_q0.mp3",
+       "content/w02/w02-l05/a/w02-l05-r01_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l05/a/w02-l05-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-r02",
+     "prompts": [
+      "The pin is slightly wrong.",
+      "My hotel is a bit further up."
+     ],
+     "answer": "Okay. Please point when you see it.",
+     "answer_vi": "Được ạ. Thấy chỗ đó bạn chỉ tôi nhé.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l05/a/w02-l05-r02_q0.mp3",
+       "content/w02/w02-l05/a/w02-l05-r02_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l05/a/w02-l05-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-r03",
+     "prompts": [
+      "Can you turn into this alley?",
+      "My apartment is down this lane."
+     ],
+     "answer": "Sure. I'll drive in slowly.",
+     "answer_vi": "Được ạ. Tôi chạy chậm vào trong.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l05/a/w02-l05-r03_q0.mp3",
+       "content/w02/w02-l05/a/w02-l05-r03_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l05/a/w02-l05-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w02-l05-r04",
+     "prompts": [
+      "Are you following Google Maps?",
+      "Which map are you using?"
+     ],
+     "answer": "I'm using the Grab map.",
+     "answer_vi": "Tôi đang dùng bản đồ của Grab ạ.",
+     "audio": {
+      "prompts": [
+       "content/w02/w02-l05/a/w02-l05-r04_q0.mp3",
+       "content/w02/w02-l05/a/w02-l05-r04_q1.mp3"
+      ],
+      "answer": "content/w02/w02-l05/a/w02-l05-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Please point when you see it.",
+    "examples": [
+     "Please tell me when you see it.",
+     "Please tell me where to stop.",
+     "Please check the pin on your map."
+    ],
+    "explain_vi": "Khi gần tới quán hoặc khách sạn trong hẻm, nói \"Please point when you see it\" để khách phụ nhìn biển hiệu cùng bạn.",
+    "repeat": "Please point when you see it."
+   },
+   "grammar": {
+    "pattern": "Is it on the + hướng / vị trí?",
+    "explain_vi": "Dùng để hỏi nhanh điểm đến nằm bên trái (left), bên phải (right) hay bên kia đường (other side).",
+    "examples": [
+     {
+      "en": "Is it on the left?",
+      "vi": "Nó ở bên trái phải không?",
+      "audio": "content/w02/w02-l05/a/g0.mp3"
+     },
+     {
+      "en": "Is it on the right?",
+      "vi": "Nó ở bên phải phải không?",
+      "audio": "content/w02/w02-l05/a/g1.mp3"
+     },
+     {
+      "en": "Is it on the other side?",
+      "vi": "Nó ở bên kia đường phải không?",
+      "audio": "content/w02/w02-l05/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Is it on the corner?",
+     "vi": "Nó ở ngay góc đường phải không?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w02-l05-c01",
+     "from": "The Grab pin is wrong, I'm at number 58 Pasteur.",
+     "vi": "Điểm ghim Grab bị sai, tôi ở số 58 Pasteur.",
+     "options": [
+      "I'll turn up the AC.",
+      "It's rush hour.",
+      "Got it, number 58 Pasteur."
+     ],
+     "answer": 2,
+     "answer_vi": "Tôi hiểu rồi, số 58 Pasteur ạ."
+    },
+    {
+     "id": "w02-l05-c02",
+     "from": "My hotel is inside a small alley, can cars enter?",
+     "vi": "Khách sạn tôi ở trong hẻm nhỏ, ô tô có vào được không?",
+     "options": [
+      "Yes, it's about thirty minutes.",
+      "Let me check. I'll stop as close as I can.",
+      "No, I don't have water."
+     ],
+     "answer": 1,
+     "answer_vi": "Để tôi xem ạ. Tôi sẽ dừng gần nhất có thể."
+    },
+    {
+     "id": "w02-l05-c03",
+     "from": "Please follow Google Maps, it's more accurate.",
+     "vi": "Anh đi theo Google Maps nhé, chính xác hơn.",
+     "options": [
+      "Okay, I'll use Google Maps.",
+      "Your flight is at seven.",
+      "Please close the window."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ, tôi sẽ dùng Google Maps."
+    }
+   ],
+   "video": "content/w02/w02-l05/video.mp4",
+   "subs": {
+    "en": "content/w02/w02-l05/subs.en.vtt",
+    "vi": "content/w02/w02-l05/subs.vi.vtt"
+   },
+   "listen": "content/w02/w02-l05/listen.mp3",
+   "dialogue_audio": [
+    "content/w02/w02-l05/a/d0.mp3",
+    "content/w02/w02-l05/a/d1.mp3",
+    "content/w02/w02-l05/a/d2.mp3",
+    "content/w02/w02-l05/a/d3.mp3",
+    "content/w02/w02-l05/a/d4.mp3",
+    "content/w02/w02-l05/a/d5.mp3",
+    "content/w02/w02-l05/a/d6.mp3",
+    "content/w02/w02-l05/a/d7.mp3"
+   ]
+  }
+ ],
+ "files": [
+  "content/w02/img/w02-l01.png",
+  "content/w02/img/w02-l02.png",
+  "content/w02/img/w02-l03.png",
+  "content/w02/img/w02-l04.png",
+  "content/w02/img/w02-l05.png",
+  "content/w02/w02-l01/a/d0.mp3",
+  "content/w02/w02-l01/a/d1.mp3",
+  "content/w02/w02-l01/a/d2.mp3",
+  "content/w02/w02-l01/a/d3.mp3",
+  "content/w02/w02-l01/a/d4.mp3",
+  "content/w02/w02-l01/a/d5.mp3",
+  "content/w02/w02-l01/a/d6.mp3",
+  "content/w02/w02-l01/a/d7.mp3",
+  "content/w02/w02-l01/a/g0.mp3",
+  "content/w02/w02-l01/a/g1.mp3",
+  "content/w02/w02-l01/a/g2.mp3",
+  "content/w02/w02-l01/a/w02-l01-p01_normal.mp3",
+  "content/w02/w02-l01/a/w02-l01-p01_slow.mp3",
+  "content/w02/w02-l01/a/w02-l01-p02_normal.mp3",
+  "content/w02/w02-l01/a/w02-l01-p02_slow.mp3",
+  "content/w02/w02-l01/a/w02-l01-p03_normal.mp3",
+  "content/w02/w02-l01/a/w02-l01-p03_slow.mp3",
+  "content/w02/w02-l01/a/w02-l01-p04_normal.mp3",
+  "content/w02/w02-l01/a/w02-l01-p04_slow.mp3",
+  "content/w02/w02-l01/a/w02-l01-p05_normal.mp3",
+  "content/w02/w02-l01/a/w02-l01-p05_slow.mp3",
+  "content/w02/w02-l01/a/w02-l01-p06_normal.mp3",
+  "content/w02/w02-l01/a/w02-l01-p06_slow.mp3",
+  "content/w02/w02-l01/a/w02-l01-p07_normal.mp3",
+  "content/w02/w02-l01/a/w02-l01-p07_slow.mp3",
+  "content/w02/w02-l01/a/w02-l01-p08_normal.mp3",
+  "content/w02/w02-l01/a/w02-l01-p08_slow.mp3",
+  "content/w02/w02-l01/a/w02-l01-p09_normal.mp3",
+  "content/w02/w02-l01/a/w02-l01-p09_slow.mp3",
+  "content/w02/w02-l01/a/w02-l01-r01_a.mp3",
+  "content/w02/w02-l01/a/w02-l01-r01_q0.mp3",
+  "content/w02/w02-l01/a/w02-l01-r01_q1.mp3",
+  "content/w02/w02-l01/a/w02-l01-r02_a.mp3",
+  "content/w02/w02-l01/a/w02-l01-r02_q0.mp3",
+  "content/w02/w02-l01/a/w02-l01-r02_q1.mp3",
+  "content/w02/w02-l01/a/w02-l01-r03_a.mp3",
+  "content/w02/w02-l01/a/w02-l01-r03_q0.mp3",
+  "content/w02/w02-l01/a/w02-l01-r03_q1.mp3",
+  "content/w02/w02-l01/a/w02-l01-r04_a.mp3",
+  "content/w02/w02-l01/a/w02-l01-r04_q0.mp3",
+  "content/w02/w02-l01/a/w02-l01-r04_q1.mp3",
+  "content/w02/w02-l01/listen.mp3",
+  "content/w02/w02-l01/subs.en.vtt",
+  "content/w02/w02-l01/subs.vi.vtt",
+  "content/w02/w02-l01/video.mp4",
+  "content/w02/w02-l02/a/d0.mp3",
+  "content/w02/w02-l02/a/d1.mp3",
+  "content/w02/w02-l02/a/d2.mp3",
+  "content/w02/w02-l02/a/d3.mp3",
+  "content/w02/w02-l02/a/d4.mp3",
+  "content/w02/w02-l02/a/d5.mp3",
+  "content/w02/w02-l02/a/d6.mp3",
+  "content/w02/w02-l02/a/d7.mp3",
+  "content/w02/w02-l02/a/g0.mp3",
+  "content/w02/w02-l02/a/g1.mp3",
+  "content/w02/w02-l02/a/g2.mp3",
+  "content/w02/w02-l02/a/w02-l02-p01_normal.mp3",
+  "content/w02/w02-l02/a/w02-l02-p01_slow.mp3",
+  "content/w02/w02-l02/a/w02-l02-p02_normal.mp3",
+  "content/w02/w02-l02/a/w02-l02-p02_slow.mp3",
+  "content/w02/w02-l02/a/w02-l02-p03_normal.mp3",
+  "content/w02/w02-l02/a/w02-l02-p03_slow.mp3",
+  "content/w02/w02-l02/a/w02-l02-p04_normal.mp3",
+  "content/w02/w02-l02/a/w02-l02-p04_slow.mp3",
+  "content/w02/w02-l02/a/w02-l02-p05_normal.mp3",
+  "content/w02/w02-l02/a/w02-l02-p05_slow.mp3",
+  "content/w02/w02-l02/a/w02-l02-p06_normal.mp3",
+  "content/w02/w02-l02/a/w02-l02-p06_slow.mp3",
+  "content/w02/w02-l02/a/w02-l02-p07_normal.mp3",
+  "content/w02/w02-l02/a/w02-l02-p07_slow.mp3",
+  "content/w02/w02-l02/a/w02-l02-p08_normal.mp3",
+  "content/w02/w02-l02/a/w02-l02-p08_slow.mp3",
+  "content/w02/w02-l02/a/w02-l02-p09_normal.mp3",
+  "content/w02/w02-l02/a/w02-l02-p09_slow.mp3",
+  "content/w02/w02-l02/a/w02-l02-r01_a.mp3",
+  "content/w02/w02-l02/a/w02-l02-r01_q0.mp3",
+  "content/w02/w02-l02/a/w02-l02-r01_q1.mp3",
+  "content/w02/w02-l02/a/w02-l02-r02_a.mp3",
+  "content/w02/w02-l02/a/w02-l02-r02_q0.mp3",
+  "content/w02/w02-l02/a/w02-l02-r02_q1.mp3",
+  "content/w02/w02-l02/a/w02-l02-r03_a.mp3",
+  "content/w02/w02-l02/a/w02-l02-r03_q0.mp3",
+  "content/w02/w02-l02/a/w02-l02-r03_q1.mp3",
+  "content/w02/w02-l02/a/w02-l02-r04_a.mp3",
+  "content/w02/w02-l02/a/w02-l02-r04_q0.mp3",
+  "content/w02/w02-l02/a/w02-l02-r04_q1.mp3",
+  "content/w02/w02-l02/listen.mp3",
+  "content/w02/w02-l02/subs.en.vtt",
+  "content/w02/w02-l02/subs.vi.vtt",
+  "content/w02/w02-l02/video.mp4",
+  "content/w02/w02-l03/a/d0.mp3",
+  "content/w02/w02-l03/a/d1.mp3",
+  "content/w02/w02-l03/a/d2.mp3",
+  "content/w02/w02-l03/a/d3.mp3",
+  "content/w02/w02-l03/a/d4.mp3",
+  "content/w02/w02-l03/a/d5.mp3",
+  "content/w02/w02-l03/a/d6.mp3",
+  "content/w02/w02-l03/a/d7.mp3",
+  "content/w02/w02-l03/a/g0.mp3",
+  "content/w02/w02-l03/a/g1.mp3",
+  "content/w02/w02-l03/a/g2.mp3",
+  "content/w02/w02-l03/a/w02-l03-p01_normal.mp3",
+  "content/w02/w02-l03/a/w02-l03-p01_slow.mp3",
+  "content/w02/w02-l03/a/w02-l03-p02_normal.mp3",
+  "content/w02/w02-l03/a/w02-l03-p02_slow.mp3",
+  "content/w02/w02-l03/a/w02-l03-p03_normal.mp3",
+  "content/w02/w02-l03/a/w02-l03-p03_slow.mp3",
+  "content/w02/w02-l03/a/w02-l03-p04_normal.mp3",
+  "content/w02/w02-l03/a/w02-l03-p04_slow.mp3",
+  "content/w02/w02-l03/a/w02-l03-p05_normal.mp3",
+  "content/w02/w02-l03/a/w02-l03-p05_slow.mp3",
+  "content/w02/w02-l03/a/w02-l03-p06_normal.mp3",
+  "content/w02/w02-l03/a/w02-l03-p06_slow.mp3",
+  "content/w02/w02-l03/a/w02-l03-p07_normal.mp3",
+  "content/w02/w02-l03/a/w02-l03-p07_slow.mp3",
+  "content/w02/w02-l03/a/w02-l03-p08_normal.mp3",
+  "content/w02/w02-l03/a/w02-l03-p08_slow.mp3",
+  "content/w02/w02-l03/a/w02-l03-p09_normal.mp3",
+  "content/w02/w02-l03/a/w02-l03-p09_slow.mp3",
+  "content/w02/w02-l03/a/w02-l03-r01_a.mp3",
+  "content/w02/w02-l03/a/w02-l03-r01_q0.mp3",
+  "content/w02/w02-l03/a/w02-l03-r01_q1.mp3",
+  "content/w02/w02-l03/a/w02-l03-r02_a.mp3",
+  "content/w02/w02-l03/a/w02-l03-r02_q0.mp3",
+  "content/w02/w02-l03/a/w02-l03-r02_q1.mp3",
+  "content/w02/w02-l03/a/w02-l03-r03_a.mp3",
+  "content/w02/w02-l03/a/w02-l03-r03_q0.mp3",
+  "content/w02/w02-l03/a/w02-l03-r03_q1.mp3",
+  "content/w02/w02-l03/a/w02-l03-r04_a.mp3",
+  "content/w02/w02-l03/a/w02-l03-r04_q0.mp3",
+  "content/w02/w02-l03/a/w02-l03-r04_q1.mp3",
+  "content/w02/w02-l03/listen.mp3",
+  "content/w02/w02-l03/subs.en.vtt",
+  "content/w02/w02-l03/subs.vi.vtt",
+  "content/w02/w02-l03/video.mp4",
+  "content/w02/w02-l04/a/d0.mp3",
+  "content/w02/w02-l04/a/d1.mp3",
+  "content/w02/w02-l04/a/d2.mp3",
+  "content/w02/w02-l04/a/d3.mp3",
+  "content/w02/w02-l04/a/d4.mp3",
+  "content/w02/w02-l04/a/d5.mp3",
+  "content/w02/w02-l04/a/d6.mp3",
+  "content/w02/w02-l04/a/d7.mp3",
+  "content/w02/w02-l04/a/g0.mp3",
+  "content/w02/w02-l04/a/g1.mp3",
+  "content/w02/w02-l04/a/g2.mp3",
+  "content/w02/w02-l04/a/w02-l04-p01_normal.mp3",
+  "content/w02/w02-l04/a/w02-l04-p01_slow.mp3",
+  "content/w02/w02-l04/a/w02-l04-p02_normal.mp3",
+  "content/w02/w02-l04/a/w02-l04-p02_slow.mp3",
+  "content/w02/w02-l04/a/w02-l04-p03_normal.mp3",
+  "content/w02/w02-l04/a/w02-l04-p03_slow.mp3",
+  "content/w02/w02-l04/a/w02-l04-p04_normal.mp3",
+  "content/w02/w02-l04/a/w02-l04-p04_slow.mp3",
+  "content/w02/w02-l04/a/w02-l04-p05_normal.mp3",
+  "content/w02/w02-l04/a/w02-l04-p05_slow.mp3",
+  "content/w02/w02-l04/a/w02-l04-p06_normal.mp3",
+  "content/w02/w02-l04/a/w02-l04-p06_slow.mp3",
+  "content/w02/w02-l04/a/w02-l04-p07_normal.mp3",
+  "content/w02/w02-l04/a/w02-l04-p07_slow.mp3",
+  "content/w02/w02-l04/a/w02-l04-p08_normal.mp3",
+  "content/w02/w02-l04/a/w02-l04-p08_slow.mp3",
+  "content/w02/w02-l04/a/w02-l04-p09_normal.mp3",
+  "content/w02/w02-l04/a/w02-l04-p09_slow.mp3",
+  "content/w02/w02-l04/a/w02-l04-r01_a.mp3",
+  "content/w02/w02-l04/a/w02-l04-r01_q0.mp3",
+  "content/w02/w02-l04/a/w02-l04-r01_q1.mp3",
+  "content/w02/w02-l04/a/w02-l04-r02_a.mp3",
+  "content/w02/w02-l04/a/w02-l04-r02_q0.mp3",
+  "content/w02/w02-l04/a/w02-l04-r02_q1.mp3",
+  "content/w02/w02-l04/a/w02-l04-r03_a.mp3",
+  "content/w02/w02-l04/a/w02-l04-r03_q0.mp3",
+  "content/w02/w02-l04/a/w02-l04-r03_q1.mp3",
+  "content/w02/w02-l04/a/w02-l04-r04_a.mp3",
+  "content/w02/w02-l04/a/w02-l04-r04_q0.mp3",
+  "content/w02/w02-l04/a/w02-l04-r04_q1.mp3",
+  "content/w02/w02-l04/listen.mp3",
+  "content/w02/w02-l04/subs.en.vtt",
+  "content/w02/w02-l04/subs.vi.vtt",
+  "content/w02/w02-l04/video.mp4",
+  "content/w02/w02-l05/a/d0.mp3",
+  "content/w02/w02-l05/a/d1.mp3",
+  "content/w02/w02-l05/a/d2.mp3",
+  "content/w02/w02-l05/a/d3.mp3",
+  "content/w02/w02-l05/a/d4.mp3",
+  "content/w02/w02-l05/a/d5.mp3",
+  "content/w02/w02-l05/a/d6.mp3",
+  "content/w02/w02-l05/a/d7.mp3",
+  "content/w02/w02-l05/a/g0.mp3",
+  "content/w02/w02-l05/a/g1.mp3",
+  "content/w02/w02-l05/a/g2.mp3",
+  "content/w02/w02-l05/a/w02-l05-p01_normal.mp3",
+  "content/w02/w02-l05/a/w02-l05-p01_slow.mp3",
+  "content/w02/w02-l05/a/w02-l05-p02_normal.mp3",
+  "content/w02/w02-l05/a/w02-l05-p02_slow.mp3",
+  "content/w02/w02-l05/a/w02-l05-p03_normal.mp3",
+  "content/w02/w02-l05/a/w02-l05-p03_slow.mp3",
+  "content/w02/w02-l05/a/w02-l05-p04_normal.mp3",
+  "content/w02/w02-l05/a/w02-l05-p04_slow.mp3",
+  "content/w02/w02-l05/a/w02-l05-p05_normal.mp3",
+  "content/w02/w02-l05/a/w02-l05-p05_slow.mp3",
+  "content/w02/w02-l05/a/w02-l05-p06_normal.mp3",
+  "content/w02/w02-l05/a/w02-l05-p06_slow.mp3",
+  "content/w02/w02-l05/a/w02-l05-p07_normal.mp3",
+  "content/w02/w02-l05/a/w02-l05-p07_slow.mp3",
+  "content/w02/w02-l05/a/w02-l05-p08_normal.mp3",
+  "content/w02/w02-l05/a/w02-l05-p08_slow.mp3",
+  "content/w02/w02-l05/a/w02-l05-p09_normal.mp3",
+  "content/w02/w02-l05/a/w02-l05-p09_slow.mp3",
+  "content/w02/w02-l05/a/w02-l05-r01_a.mp3",
+  "content/w02/w02-l05/a/w02-l05-r01_q0.mp3",
+  "content/w02/w02-l05/a/w02-l05-r01_q1.mp3",
+  "content/w02/w02-l05/a/w02-l05-r02_a.mp3",
+  "content/w02/w02-l05/a/w02-l05-r02_q0.mp3",
+  "content/w02/w02-l05/a/w02-l05-r02_q1.mp3",
+  "content/w02/w02-l05/a/w02-l05-r03_a.mp3",
+  "content/w02/w02-l05/a/w02-l05-r03_q0.mp3",
+  "content/w02/w02-l05/a/w02-l05-r03_q1.mp3",
+  "content/w02/w02-l05/a/w02-l05-r04_a.mp3",
+  "content/w02/w02-l05/a/w02-l05-r04_q0.mp3",
+  "content/w02/w02-l05/a/w02-l05-r04_q1.mp3",
+  "content/w02/w02-l05/listen.mp3",
+  "content/w02/w02-l05/subs.en.vtt",
+  "content/w02/w02-l05/subs.vi.vtt",
+  "content/w02/w02-l05/video.mp4"
+ ]
+}

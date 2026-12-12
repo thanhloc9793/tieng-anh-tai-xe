@@ -1,0 +1,544 @@
+{
+ "comprehension": {
+  "pass_ratio": 0.7,
+  "story": [
+   {
+    "emoji": "☀️👦🐶",
+    "text": "It is a sunny morning. The boy and the dog are happy."
+   },
+   {
+    "emoji": "👟🧢🏠",
+    "text": "Mom is in the kitchen. \"Put on your shoes and hat!\""
+   },
+   {
+    "emoji": "⚽💧🎒",
+    "text": "They put a blue ball and some water in a bag."
+   },
+   {
+    "emoji": "🌳🏞️🚶",
+    "text": "First, mom, the boy, and the dog walk to the park."
+   },
+   {
+    "emoji": "⚽🏃🐶",
+    "text": "At the park, they play a game. \"Catch the ball!\""
+   },
+   {
+    "emoji": "💨⚽🌳",
+    "text": "The boy can throw fast. The ball can roll very far."
+   },
+   {
+    "emoji": "😟❓👀",
+    "text": "Suddenly, they lose the ball! \"Where is it?\""
+   },
+   {
+    "emoji": "😢🐶💬",
+    "text": "The boy is sad. \"Don't worry, we can find it!\""
+   },
+   {
+    "emoji": "🔎🌼🌿",
+    "text": "They look near the yellow flower. No, it is not there."
+   },
+   {
+    "emoji": "🔎🪨🦆",
+    "text": "Next, they look behind a big rock. Only a little duck is there."
+   },
+   {
+    "emoji": "🐶🏃🌳",
+    "text": "Then the dog can run fast to a tall tree."
+   },
+   {
+    "emoji": "🐇⚽🌳",
+    "text": "Look! A white rabbit is under the tree with the blue ball!"
+   },
+   {
+    "emoji": "😄🎉🐶",
+    "text": "\"Good dog! Good job!\" The boy and mom laugh."
+   },
+   {
+    "emoji": "☁️💨🏃",
+    "text": "Soon, a dark cloud is in the sky. \"Time to go home!\""
+   },
+   {
+    "emoji": "🏠🧼🍪",
+    "text": "At home, they wash hands and eat a sweet cookie."
+   },
+   {
+    "emoji": "🛋️👦🐶",
+    "text": "Finally, the boy and the dog rest on the couch. So happy!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the weather in the morning?",
+    "choices": [
+     {
+      "emoji": "☀️",
+      "text": "It's sunny",
+      "gloss_vi": "Trời nắng"
+     },
+     {
+      "emoji": "❄️",
+      "text": "It's snowy",
+      "gloss_vi": "Trời có tuyết"
+     },
+     {
+      "emoji": "💨",
+      "text": "It's windy",
+      "gloss_vi": "Trời có gió"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where do they walk first?",
+    "choices": [
+     {
+      "emoji": "🏫",
+      "text": "To school",
+      "gloss_vi": "Đến trường"
+     },
+     {
+      "emoji": "🏞️",
+      "text": "To the park",
+      "gloss_vi": "Đến công viên"
+     },
+     {
+      "emoji": "🏖️",
+      "text": "To the beach",
+      "gloss_vi": "Đến bãi biển"
+     }
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What color is the ball?",
+    "choices": [
+     {
+      "emoji": "🔴",
+      "text": "Red",
+      "gloss_vi": "Màu đỏ"
+     },
+     {
+      "emoji": "🟡",
+      "text": "Yellow",
+      "gloss_vi": "Màu vàng"
+     },
+     {
+      "emoji": "🔵",
+      "text": "Blue",
+      "gloss_vi": "Màu xanh dương"
+     }
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the problem at the park?",
+    "choices": [
+     {
+      "emoji": "⚽",
+      "text": "They lose the ball",
+      "gloss_vi": "Họ làm mất quả bóng"
+     },
+     {
+      "emoji": "🚲",
+      "text": "They lose a bike",
+      "gloss_vi": "Họ làm mất chiếc xe đạp"
+     },
+     {
+      "emoji": "🔑",
+      "text": "They lose a key",
+      "gloss_vi": "Họ làm mất chìa khóa"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the boy feel when they lose the ball?",
+    "choices": [
+     {
+      "emoji": "😴",
+      "text": "Sleepy",
+      "gloss_vi": "Buồn ngủ"
+     },
+     {
+      "emoji": "😢",
+      "text": "Sad",
+      "gloss_vi": "Buồn"
+     },
+     {
+      "emoji": "😠",
+      "text": "Angry",
+      "gloss_vi": "Tức giận"
+     }
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is behind the big rock?",
+    "choices": [
+     {
+      "emoji": "🐸",
+      "text": "A frog",
+      "gloss_vi": "Một con ếch"
+     },
+     {
+      "emoji": "🐱",
+      "text": "A cat",
+      "gloss_vi": "Một con mèo"
+     },
+     {
+      "emoji": "🦆",
+      "text": "A little duck",
+      "gloss_vi": "Một chú vịt nhỏ"
+     }
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who is under the tree with the ball?",
+    "choices": [
+     {
+      "emoji": "🐇",
+      "text": "A white rabbit",
+      "gloss_vi": "Một chú thỏ trắng"
+     },
+     {
+      "emoji": "🐻",
+      "text": "A big bear",
+      "gloss_vi": "Một con gấu to"
+     },
+     {
+      "emoji": "🐦",
+      "text": "A little bird",
+      "gloss_vi": "Một chú chim nhỏ"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do they go home?",
+    "choices": [
+     {
+      "emoji": "🌙",
+      "text": "It is night",
+      "gloss_vi": "Trời đã tối"
+     },
+     {
+      "emoji": "☁️",
+      "text": "A dark cloud is in the sky",
+      "gloss_vi": "Một đám mây đen trên bầu trời"
+     },
+     {
+      "emoji": "🤒",
+      "text": "The boy is sick",
+      "gloss_vi": "Cậu bé bị ốm"
+     }
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do they eat at home?",
+    "choices": [
+     {
+      "emoji": "🍕",
+      "text": "Pizza",
+      "gloss_vi": "Bánh pizza"
+     },
+     {
+      "emoji": "🍎",
+      "text": "An apple",
+      "gloss_vi": "Một quả táo"
+     },
+     {
+      "emoji": "🍪",
+      "text": "A sweet cookie",
+      "gloss_vi": "Một chiếc bánh quy ngọt"
+     }
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where do the boy and the dog rest last?",
+    "choices": [
+     {
+      "emoji": "🛋️",
+      "text": "On the couch",
+      "gloss_vi": "Trên ghế sofa"
+     },
+     {
+      "emoji": "🛏️",
+      "text": "In the bedroom",
+      "gloss_vi": "Trong phòng ngủ"
+     },
+     {
+      "emoji": "🪑",
+      "text": "On a chair",
+      "gloss_vi": "Trên ghế"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "qa": {
+  "pass_ratio": 0.7,
+  "items": [
+   {
+    "id": "xq-1",
+    "q": "How are you today?",
+    "emoji": "👋😊",
+    "answers": [
+     "I'm fine",
+     "I'm good",
+     "I'm great",
+     "Not bad",
+     "I'm okay"
+    ],
+    "keys": [
+     "I'm fine",
+     "I'm good"
+    ],
+    "model": "I'm fine, thank you."
+   },
+   {
+    "id": "xq-2",
+    "q": "Do you want some tea or coffee?",
+    "emoji": "🍵☕",
+    "answers": [
+     "Coffee, please",
+     "Tea, please",
+     "Some tea",
+     "Water, please",
+     "No, thank you"
+    ],
+    "keys": [
+     "tea",
+     "coffee"
+    ],
+    "model": "Coffee, please."
+   },
+   {
+    "id": "xq-3",
+    "q": "What do you eat for breakfast?",
+    "emoji": "🍳🍞",
+    "answers": [
+     "Bread and egg",
+     "Rice",
+     "Soup",
+     "Banana",
+     "A snack"
+    ],
+    "keys": [
+     "bread",
+     "egg"
+    ],
+    "model": "Bread and egg."
+   },
+   {
+    "id": "xq-4",
+    "q": "What is your favorite color?",
+    "emoji": "🎨🌈",
+    "answers": [
+     "Blue",
+     "Red",
+     "Green",
+     "Black",
+     "White",
+     "Purple"
+    ],
+    "keys": [
+     "blue",
+     "my favorite"
+    ],
+    "model": "It's blue."
+   },
+   {
+    "id": "xq-5",
+    "q": "What do you wear when it's cold?",
+    "emoji": "🧥🧣",
+    "answers": [
+     "A coat",
+     "A sweater",
+     "A scarf",
+     "Gloves",
+     "A warm coat"
+    ],
+    "keys": [
+     "coat",
+     "sweater"
+    ],
+    "model": "A warm coat."
+   },
+   {
+    "id": "xq-6",
+    "q": "How do you go to work?",
+    "emoji": "🚌🚗",
+    "answers": [
+     "On the bus",
+     "In the car",
+     "On the train",
+     "I ride a bike",
+     "I walk"
+    ],
+    "keys": [
+     "on the bus",
+     "in the car"
+    ],
+    "model": "On the bus."
+   },
+   {
+    "id": "xq-7",
+    "q": "When do you wake up?",
+    "emoji": "⏰🌅",
+    "answers": [
+     "At six",
+     "At seven",
+     "Early",
+     "In the morning",
+     "Late"
+    ],
+    "keys": [
+     "at seven",
+     "in the morning"
+    ],
+    "model": "At seven."
+   },
+   {
+    "id": "xq-8",
+    "q": "What do you do when you feel sick?",
+    "emoji": "🤒💊",
+    "answers": [
+     "Take medicine",
+     "See a doctor",
+     "Take a rest",
+     "Drink water",
+     "Go to bed"
+    ],
+    "keys": [
+     "take medicine",
+     "see a doctor"
+    ],
+    "model": "I take medicine."
+   },
+   {
+    "id": "xq-9",
+    "q": "Do you pay with cash or card?",
+    "emoji": "💵💳",
+    "answers": [
+     "Cash",
+     "Card",
+     "With cash",
+     "With card",
+     "Cash, please"
+    ],
+    "keys": [
+     "cash",
+     "card"
+    ],
+    "model": "With card, please."
+   },
+   {
+    "id": "xq-10",
+    "q": "Where is your phone right now?",
+    "emoji": "📱📍",
+    "answers": [
+     "Right here",
+     "On the table",
+     "In my bag",
+     "Next to me",
+     "I don't know"
+    ],
+    "keys": [
+     "right here",
+     "on the table"
+    ],
+    "model": "On the table."
+   },
+   {
+    "id": "xq-11",
+    "q": "Can you help me, please?",
+    "emoji": "🤝🙋",
+    "answers": [
+     "Sure",
+     "Of course",
+     "No problem",
+     "Yes, I can",
+     "I can help"
+    ],
+    "keys": [
+     "sure",
+     "of course"
+    ],
+    "model": "Sure, no problem!"
+   },
+   {
+    "id": "xq-12",
+    "q": "Do you understand the story?",
+    "emoji": "📖💡",
+    "answers": [
+     "Yes, I do",
+     "I understand",
+     "Not really",
+     "A little",
+     "Maybe"
+    ],
+    "keys": [
+     "I understand",
+     "yes, I do"
+    ],
+    "model": "Yes, I understand."
+   },
+   {
+    "id": "xq-13",
+    "q": "Is it hot or cold today?",
+    "emoji": "🌡️🌤️",
+    "answers": [
+     "It's hot",
+     "It's cold",
+     "It's warm",
+     "It's cool",
+     "Nice weather"
+    ],
+    "keys": [
+     "it's hot",
+     "it's cold"
+    ],
+    "model": "It's warm today."
+   },
+   {
+    "id": "xq-14",
+    "q": "How many people are in your family?",
+    "emoji": "👨‍👩‍👧‍👦🔢",
+    "answers": [
+     "Three",
+     "Four",
+     "Five",
+     "Six",
+     "Two"
+    ],
+    "keys": [
+     "four",
+     "three"
+    ],
+    "model": "Four people."
+   },
+   {
+    "id": "xq-15",
+    "q": "Do you like spicy food?",
+    "emoji": "🌶️🍜",
+    "answers": [
+     "Yes, I love it",
+     "I like it",
+     "Not really",
+     "No, I don't",
+     "A little"
+    ],
+    "keys": [
+     "I like it",
+     "not really"
+    ],
+    "model": "Yes, I like it."
+   }
+  ]
+ }
+}

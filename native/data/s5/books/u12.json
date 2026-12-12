@@ -1,0 +1,594 @@
+{
+ "unit": 12,
+ "title": "The Bell Behind the Curtain",
+ "kind": "Mystery",
+ "names": [
+  "Mina",
+  "Leo",
+  "Rosa"
+ ],
+ "keys": [
+  "Mina's turn to ring",
+  "The missing brass bell",
+  "Mina suspects Leo",
+  "A blue chalk trail",
+  "Red yarn and scarf",
+  "Rosa's boat play",
+  "Note under the table",
+  "Mina rings twice"
+ ],
+ "journal": [
+  "Why does Mina suspect Leo? What does he say to her?",
+  "Write about a sound that tells you to slow down when you drive for work in your city.",
+  "Which clue behind the curtain would make you stop and look? Why?",
+  "Write a short message you could send if a busy street made you late for a pickup at work."
+ ],
+ "opinion": [
+  "Do you think Mina was fair to Leo? Why?",
+  "Do you think the blue line was a better clue than the red yarn at first? Why?",
+  "Do you think Mina should go behind the curtain right away? Why?",
+  "Do you think leaving a note was enough? Why?"
+ ],
+ "summary_prompt": "Retell the whole mystery from the empty table to the last ring of the bell.",
+ "model_summary": "Mina was going to ring the brass bell to open the evening fair, but it was gone. She thought Leo might have moved it because he hated the noise. Leo helped her follow a line of blue chalk to a cart. Behind the stage curtain, they found Rosa and the bell. Rosa had wrapped it in her red scarf so it would stay quiet on the cart. She needed it to practice her play. The wind had blown her note under the table. Mina said sorry to Leo. She rang the bell to open the fair, then rang it again to guide a lost boat home in Rosa's play.",
+ "chapters": [
+  {
+   "id": "s5-u12-c1",
+   "n": 1,
+   "title": "Where Is the Bell?",
+   "pages": [
+    {
+     "text": "Mina had been waiting all summer to make the loudest sound in town.\nAt sunset, she would stand on the front steps of the town hall and ring the old brass bell. Everyone would know the evening fair was open. People would leave their front steps and come down the street. The little kids would run. Mina knew that part for sure. She used to be one of them.\nShe had practiced at home with a cup and a spoon. One night, her mother called from the next room, \"Mina, are we opening the fair or having soup?\"\n\"I'm working on my two rings,\" Mina called back.\n\"Well, come eat before you get to twenty.\"\nNow the day was here. Mina had time to practice with the real bell before supper. She walked past people carrying boxes into the yard and went up the hall steps two at a time.\nAt the top, she stopped. She could see the table through the open door.\nYesterday, the bell had been right in the middle of it.\nToday, the table was empty."
+    },
+    {
+     "text": "Mina went inside. A round mark on the table showed where the bell had been. She put her hand over the mark. The bell was so wide at the bottom that there was room for another hand next to hers.\nShe looked under the table, then behind the door. She even looked in a box by the wall, though the box was too small to hold the bell.\nWhen she turned back, she saw a short piece of red yarn caught on one corner of the table. She pulled it free. It was just long enough to go around one of her fingers.\n\"What did you drop?\" someone asked.\nMina stood up so fast she hit her arm on the table.\nLeo was sitting in a chair by the wall with one shoe off. He shook the shoe over the floor. A little stone fell out.\n\"Where's the bell?\" Mina asked.\nLeo looked at the table. \"I thought you had it.\"\nMina closed her hand around the yarn. She had just remembered what Leo said yesterday.\nThey had both been in the hall when someone rang the bell to try it out. Mina had felt the sound right down to her feet. She had wanted to hear it again."
+    },
+    {
+     "text": "Leo had put both hands over his ears.\n\"That's too loud,\" he'd said. He'd gone outside before the sound died away.\nNow he put his shoe back on. \"Did you ask anyone out in the yard?\"\n\"I just got here,\" Mina said. \"How long have you been in here?\"\n\"Long enough to get a rock out of my shoe. Why?\"\nMina walked around to the other side of the table. From there she could see the front steps where she was meant to stand that evening. She tried to picture herself there with nothing in her hands.\n\"Maybe someone put it away,\" Leo said.\n\"You said it was too loud yesterday.\"\n\"It was. I could still hear it after I got outside.\"\nFor a moment Mina hoped he would say more. If he had moved the bell, he could just tell her where it was, and she could go and get it.\nLeo bent down to tie his shoe. Mina watched him pull the ends tight.\n\"I thought maybe you moved it,\" she said at last. \"So nobody would ring it tonight.\""
+    },
+    {
+     "text": "Leo looked up. \"I don't like the noise, but I know how much you wanted to ring it.\"\nMina looked down at her hand. A little red end of the yarn stuck out between her fingers.\n\"You could hear it from your house,\" she said. She knew as soon as she said it that she was still trying to make her idea fit.\n\"I know,\" Leo said. \"You told me that in June. You told me again in July. Then you came over with a cup and a spoon to show me how you were going to do it.\"\nMina had forgotten about the cup and spoon at Leo's house. He had been eating an apple. When she asked if it sounded like a real bell, he'd taken another bite and said, \"It sounds like you want me to say yes.\"\nShe almost smiled. Then someone outside called, \"We'll need the lights up before sunset!\"\nMina looked at the empty table again.\nLeo got up and came over to the table. \"What's in your hand?\"\nMina opened it. \"This was caught on the corner.\""
+    },
+    {
+     "text": "Leo leaned in to look. \"Was it there yesterday?\"\n\"I don't think so.\" Mina pointed to the corner. \"I stood right here when they rang the bell. I kept putting my hand on the table because I wanted to feel it shake.\"\nShe put her hand in the same place now. It felt strange to stand there in such a quiet room when so much was going on outside. Through the open door she could hear people calling to each other. There was a bang as somebody set down a box.\n\"Would you help me look?\" she asked.\n\"Sure,\" Leo said. He walked around the table, looking at the floor.\nMina took one step toward the front door. She was going to ask the people in the yard if they'd seen the bell.\n\"Wait,\" Leo said. \"Come stand where I am.\"\nMina slipped the red yarn into her pocket and went back."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sunset",
+     "def": "The time in the evening when the sun goes down."
+    },
+    {
+     "word": "brass",
+     "def": "A yellow kind of metal."
+    },
+    {
+     "word": "fair",
+     "def": "An event where people come to play games, eat, or buy things."
+    },
+    {
+     "word": "hall",
+     "def": "A large room or building where people can meet."
+    },
+    {
+     "word": "yarn",
+     "def": "A soft string used to make things like hats and socks."
+    }
+   ],
+   "read_aloud": "Mina went inside. A round mark on the table showed where the bell had been. She put her hand over the mark. The bell was so wide at the bottom that there was room for another hand next to hers.",
+   "questions": [
+    {
+     "q": "Why has Mina been waiting all summer?",
+     "choices": [
+      "She wants to hang the lights.",
+      "She wants to ring the bell.",
+      "She wants to sell food.",
+      "She wants to win a game."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mina find caught on the table?",
+     "choices": [
+      "A little stone",
+      "A piece of paper",
+      "A metal spoon",
+      "A piece of red yarn"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Leo do when the bell rang yesterday?",
+     "choices": [
+      "He covered his ears.",
+      "He ran to the table.",
+      "He rang it again.",
+      "He called for Mina."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mina think Leo might have done?",
+     "choices": [
+      "Taken her cup",
+      "Broken the table",
+      "Moved the bell",
+      "Left a box outside"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mina ask Leo to do near the end?",
+     "choices": [
+      "Help her look",
+      "Ring the bell",
+      "Go home for supper",
+      "Bring in the boxes"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Mina's turn to ring",
+    "The empty table",
+    "Red yarn caught",
+    "Leo hated the noise",
+    "Mina shares her guess",
+    "Leo helps her look"
+   ],
+   "dictation": [
+    "She had practiced at home with a cup and a spoon.",
+    "A round mark on the table showed where the bell had been.",
+    "Mina slipped the red yarn into her pocket and went back."
+   ]
+  },
+  {
+   "id": "s5-u12-c2",
+   "n": 2,
+   "title": "The Blue Line",
+   "pages": [
+    {
+     "text": "Mina looked at the empty table. She had been waiting all summer to ring the bell, and now she had a piece of red yarn in her hand instead.\nShe wished she could take back the look she had given Leo. He had said the bell was too loud, and somehow she had turned that into a whole story in her head.\n“Come here a minute,” Leo said.\nShe thought he was going to tell her to leave him alone. But he was down on one knee beside the table, looking at the floor.\n“See that?” He pointed to a thin blue line. It started beside one leg of the table and went almost straight across the hall.\n“Was that here when you came in?” Mina asked.\n“I don't know. I was looking at the table, same as you.”\nMina bent down and touched the line with one finger. When she pulled her hand away, the end of her finger was blue.\nShe stood up. Now that she knew where to look, she could see that the line went all the way to the back door."
+    },
+    {
+     "text": "Leo held the door open. Mina looked down, ready to follow the line right out of the hall. But on the ground outside, there was no line to follow.\nThere was a little wooden cart by the wall. It had a long handle and four black wheels. Well, three black wheels, Mina saw as she got closer. One had a coat of blue dust around its edge.\n“Leo, look at this.”\nHe came over and put his finger next to hers. They both had blue fingers now.\n“Here's where it got the blue,” he said.\nA big chalk fish lay across the path. Someone had given it red lips and a blue tail. A thin, dark mark went right through the tail. On the other side of the fish, the mark pointed toward the back door.\nMina put one foot on each side of the mark. From there she could see the door in front of her and the cart behind her.\n“If you wanted to get that cart into the hall,” she said, “this is the way you'd go.”"
+    },
+    {
+     "text": "Mina went back to the cart and took hold of the handle. She pulled it away from the wall, then walked around and gave it a push. She could hear her shoes on the ground, but the wheels hardly made a sound.\n“You've been here most of the afternoon, right?” she asked.\n“Since lunch,” Leo said. “I was by the front door for a while, folding paper for the fair.”\n“What if someone came in the back way and took the bell while you were folding?”\nLeo looked down at the cart. “I guess I might miss that going by.”\nMina pushed the cart up to the back door. Leo opened it again for her. She gave the cart one more push and watched the blue wheel turn on the hall floor. It left a short blue mark next to the old one.\n“Same color,” she said.\nLeo took a few steps into the hall. “Do that again.”\nShe pulled the cart back and pushed it past him.\n“I heard your shoes,” he said. “And that was about it.”\nMina looked at the empty cart. She tried to picture the brass bell sitting in it. When she had picked up the bell last week, the little piece of metal inside had hit the side before she even had it off the table."
+    },
+    {
+     "text": "“Wait here,” she said.\nShe went to the front of the hall. A metal cup sat beside a jug of water. Mina tipped the cup to see if it was empty, then carried it back to the cart.\n“That's a very small bell,” Leo said.\n“It's what we've got.”\nShe set the cup in the middle of the cart. Leo went back to the front door, where he had been folding paper. He sat down and picked up a sheet. Mina waited until she heard the paper move. Then she pushed.\nThe cup jumped on the wooden boards. It hit the bottom of the cart, then rolled over and hit the side. Bang!\nMina stopped the cart. The cup rolled back the other way with a little rattle. At the front of the hall, Leo had his eyes closed and his hand up.\n“You can open your eyes,” Mina called.\nLeo put the paper down and came over. “I heard it before it hit the side. Do you want me to push it so you can hear?”\nMina took his place by the front door. She picked up the paper and folded one corner down. From the other end of the hall came a thin, sharp bang. Her head went up before she had finished the fold."
+    },
+    {
+     "text": "“All right,” she said. “I heard it.”\nLeo brought the cart back to the table. Mina took the cup out and set it on the floor. She wanted the table to be empty when she came back with the bell. She wanted to put the bell down right where it had always been.\nLeo ran one finger along the side of the cart. “The bell would be louder than that cup,” he said.\n“Oh, much louder.” Mina could almost hear the first ring she had been saving up all summer.\nLeo looked from the cart to the front door.\n“Then why didn't I hear the bell?” he asked."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cart",
+     "def": "Something with wheels that you push or pull to carry things."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick you can use to draw on the ground or write on a board."
+    },
+    {
+     "word": "handle",
+     "def": "The part of something that you hold to open, lift, or move it."
+    },
+    {
+     "word": "jug",
+     "def": "Something with a handle that holds water or another drink and lets you pour it."
+    },
+    {
+     "word": "rattle",
+     "def": "A quick set of little sounds made when hard things hit each other."
+    }
+   ],
+   "read_aloud": "A big chalk fish lay across the path. Someone had given it red lips and a blue tail. A thin, dark mark went right through the tail. On the other side of the fish, the mark pointed toward the back door.",
+   "questions": [
+    {
+     "q": "Where did the blue line start?",
+     "choices": [
+      "By the front door",
+      "Beside the empty table",
+      "Under the cart",
+      "Beside the water jug"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What part of the chalk fish did the cart roll through?",
+     "choices": [
+      "Its eye",
+      "Its mouth",
+      "Its head",
+      "Its tail"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Leo hear when Mina pushed the empty cart past him?",
+     "choices": [
+      "Mina's shoes",
+      "A metal cup",
+      "The bell",
+      "The back door"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Mina put the cup in the cart?",
+     "choices": [
+      "To bring Leo a drink",
+      "To leave a blue mark",
+      "To see how loud it was",
+      "To carry it outside"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Leo wonder at the end?",
+     "choices": [
+      "Who drew the fish",
+      "Why he missed the sound of the bell",
+      "Where Mina got the cup",
+      "Why Mina wanted to ring the bell"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Line beside the table",
+    "Blue dust on wheel",
+    "Mark through fish tail",
+    "Quiet empty cart",
+    "Cup jumps and bangs",
+    "Leo's question about bell"
+   ],
+   "dictation": [
+    "It started beside one leg of the table and went almost straight across the hall.",
+    "A big chalk fish lay across the path.",
+    "The cup rolled back the other way with a little rattle."
+   ]
+  },
+  {
+   "id": "s5-u12-c3",
+   "n": 3,
+   "title": "A Sound from the Stage",
+   "pages": [
+    {
+     "text": "Outside the back door, a woman stood on a chair and hung a string of lights. A man on the ground held the other end. Mina could see where the lights would go, all the way across the yard. Soon people would come through the gate and wait for her to ring the bell.\nShe looked down at the cart. The metal cup sat on its side where she had left it. She gave the cart one last push. The cup jumped and hit the side with a bang.\nLeo put his hands over his ears. “I heard it that time.”\nMina took the cup out. “What if there was a way to keep the bell quiet?”\nLeo looked into the cart. “Then someone could have taken it right past me.”\n“Or someone brought it back inside through another door.” Mina pointed to a door across the yard. It was open a little.\n“That goes to the rooms by the stage,” Leo said. “I went that way last year to get some chairs.”\nMina put the cup down by the back door. “Show me.”"
+    },
+    {
+     "text": "The first room was full of chairs. Mina got down low so she could see under them. There was a paper plate, a pencil, and one small shoe.\n“Find anything?” Leo asked.\n“Do you know anyone with one cold foot?”\nLeo looked down at his own feet. Then he saw the shoe in her hand and laughed. Mina set it on a chair by the door, where someone might see it.\nThe next room had two long tables. A woman was putting paper flowers into jars. Mina looked under the tables while Leo asked the woman if she had seen the bell.\n“I've been here since lunch,” the woman said. “All I've seen come through that door is flowers. Well, flowers and you two.”\nAt the end of the hall, a door stood open. Through it, Mina saw a set of wooden steps. Before she could ask Leo where they went, she heard someone speak.\n“The little boat went on and on,” said a voice. “There was no land in sight.”\nMina took her hand off the door. She knew that voice."
+    },
+    {
+     "text": "“That's Rosa,” Mina said.\nThey stood at the foot of the steps. At the top, a dark curtain hung all the way down to the floor. Rosa's voice came from somewhere behind it.\n“The boy in the boat held up his light. The fog was so thick he could hardly see his own hand. He called to his sister on the beach. Then he sat very still and waited. He knew she was out there somewhere. If only he could hear her.”\nMina had heard Rosa tell stories before. At lunch one day, she had told a story about a cat that got into a school. By the end, even the biggest kids at the next table had stopped talking to listen.\nNow Rosa spoke so softly that Mina took a step up to hear her better. The wood made a little sound under her foot. She stopped, but Rosa went right on.\n“His sister was standing on the beach with her feet in the water. She called as loud as she could. ‘Listen for the bell.’”\nThere was a soft tap. It was so small that Mina might have missed it if Rosa had still been talking. Then something red slid out under the curtain and hung over the top step."
+    },
+    {
+     "text": "Mina went up the last two steps. She picked it up. It was a red scarf, soft and warm in her hands.\n“Did you hear that?” Leo asked from below.\nMina nodded. “What did it sound like to you?”\n“Like when you touch a cup with the end of a spoon.” He came up beside her. “Do you think it was the bell?”\nMina had been waiting all summer to hear that bell ring. She knew how its sound filled the hall and went right out into the yard. This sound would hardly have made it past the door.\nShe looked down at the scarf again. One end looked fine. At the other end, a loose bit of red yarn hung from a place where some of the yarn had pulled away. Mina held that end up to the light.\n“Wait a minute,” Mina said. She put one hand in her pocket and took out the short piece of yarn from the corner of the empty table. It stuck to her finger for a second. Then she laid it across the end of the scarf."
+    },
+    {
+     "text": "Leo put his hand out flat, and Mina let the end of the scarf rest on it. In the light from the open door, she could see both pieces of yarn. They were the same bright red. They were the same size around, too.\n“Did you see this scarf in the hall?” she asked.\nLeo shook his head. He looked at the yarn again. “It could have been there before I came in.”\nOut in the yard, someone called, “Try the lights now!” A second later, people began to clap. Mina had wanted to see the lights come on, but she stayed where she was.\nBehind the curtain, Rosa said, “From the beginning, one more time.”\nMina held the scarf a little tighter. “Rosa? Can we ask you something?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stage",
+     "def": "A place where people stand to tell stories, sing, or put on a show."
+    },
+    {
+     "word": "curtain",
+     "def": "A piece of cloth that hangs down to cover a window or hide part of a room."
+    },
+    {
+     "word": "fog",
+     "def": "A cloud close to the ground or water that makes it hard to see."
+    },
+    {
+     "word": "tap",
+     "def": "A short, light sound made when one thing hits another."
+    },
+    {
+     "word": "scarf",
+     "def": "A long piece of cloth you can wear around your neck."
+    },
+    {
+     "word": "loose",
+     "def": "Free to move because it is not held tightly in place."
+    }
+   ],
+   "read_aloud": "The boy in the boat held up his light. The fog was so thick he could hardly see his own hand. He called to his sister on the beach. Then he sat very still and waited. He knew she was out there somewhere. If only he could hear her.",
+   "questions": [
+    {
+     "q": "What are the workers putting up outside?",
+     "choices": [
+      "Paper flowers",
+      "A string of lights",
+      "A new door",
+      "Wooden steps"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mina find under the chairs?",
+     "choices": [
+      "A red scarf",
+      "A metal cup",
+      "A string of lights",
+      "One small shoe"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who is telling the story behind the curtain?",
+     "choices": [
+      "Rosa",
+      "Mina",
+      "Leo",
+      "The woman with the flowers"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do Mina and Leo hear after Rosa says to listen for the bell?",
+     "choices": [
+      "A loud ring",
+      "A call from outside",
+      "A soft tap",
+      "A cup falling"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the same bright red as the yarn on the scarf?",
+     "choices": [
+      "The little boat",
+      "The yarn from the table",
+      "The small shoe",
+      "The flowers in the jars"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Workers hang lights",
+    "Mina checks two rooms",
+    "Rosa tells a story",
+    "A soft tap",
+    "A red scarf slides out",
+    "The two reds match"
+   ],
+   "dictation": [
+    "The metal cup sat on its side where she had left it.",
+    "He called to his sister on the beach.",
+    "Outside the back door, a woman stood on a chair and hung a string of lights."
+   ]
+  },
+  {
+   "id": "s5-u12-c4",
+   "n": 4,
+   "title": "The Note on the Floor",
+   "pages": [
+    {
+     "text": "Mina held up the red scarf. “Rosa? Did you drop this?”\nThe curtain moved, and Rosa looked out. “Oh, good. I thought it fell into the boat.”\n“There’s a boat back there?” Leo asked.\n“Come and see.” Rosa held the curtain open.\nThe boat was made from a big brown box. It had two blue seats, both made from smaller boxes. Beside it, on a chair, sat the old brass bell.\nMina stopped so fast that Leo walked into her.\n“There it is,” she said.\nRosa looked from Mina to the bell. “Were you looking for it?”\n“All over.” Mina went to the chair and put her hand on the bell. She had spent the whole summer waiting for her turn to ring it. This morning, she had started to think she might never get that turn.\n“I need it to open the fair,” she said. “Did you borrow it for the play?”\n“Yes,” Rosa said. “The boat gets lost in the fog, and the people in it hear a bell. I wanted to find out how a real one would sound from back here.”"
+    },
+    {
+     "text": "“But I only heard a tap,” Leo said.\n“That was my finger on the chair. I was working out when the bell should ring.” Rosa tapped the side of the chair again. “I’d just taken the scarf off the bell. I put it down, and it fell right under the curtain.”\nMina held up one end of the scarf. A bit of red yarn hung from it. “This was our best clue. We found a piece just like it on the bell table.”\n“Oh!” Rosa took the scarf and looked at the end. “It caught on the corner when I picked up the bell. I thought I’d pulled it free.”\n“You put the bell on the cart?” Leo asked. “We tried that with a cup. It made a terrible noise.”\n“Did you wrap the cup in anything?”\nLeo shook his head.\nRosa put the scarf around the bell and held it out to him. “Here. Give it a little shake.”\nLeo did. Mina leaned in close enough to see the bell move inside the scarf. She couldn't hear a thing."
+    },
+    {
+     "text": "“That takes care of the cart,” Leo said. “And the blue line.”\n“What blue line?” Rosa asked.\n“The one from the table to the back door. There’s blue chalk on one of the wheels.”\nRosa laughed. “I thought I could get past that chalk picture without going over it. I only got three wheels past.”\nMina looked at the bell in Leo’s hands. They had found it, and now they knew how it had got here. But she still wanted to know one thing.\n“Why didn’t you tell anyone where you were taking it?” she asked.\n“I left a note,” Rosa said. “Right in the middle of the table.”\n“There wasn’t a note when I got there.”\n“Maybe someone picked it up,” Leo said.\n“Then why didn’t they tell us?” Mina asked.\nRosa took the bell from Leo. “Let’s go back and look. Maybe I remember it wrong, but I can see the note in my head. I wrote it on the back of a picture of the boat. It had a big blue seat, like that one.”"
+    },
+    {
+     "text": "Back in the hall, a cool wind came in through the open window. It blew right across the table where the bell had been. Leo put a hand on the table and bent down to look. Mina got down on her knees. At first, all she could see under the table was one of Leo’s shoes.\n“Move your foot a little,” she said.\nHe did, and Mina saw a piece of paper against the wall. She reached under the table and pulled it out. On one side was a picture of a boat with a big blue seat. She turned it over.\n“I borrowed the bell for my play,” Mina read. “It’s behind the curtain. Rosa.”\n“That’s it!” Rosa said.\nMina set the note in the middle of the table. A corner lifted in the wind. Then the whole paper slid toward the edge. Leo caught it just before it fell.\n“Well,” he said, “we know how it got down there.”\nRosa set the bell on the note. This time, the paper stayed right where it was."
+    },
+    {
+     "text": "Rosa kept one hand on the bell. “I should have asked you first,” she said. “I knew you needed it tonight. I didn’t think you’d come in to practice this morning.”\n“I wanted to get it right,” Mina said. “I even practiced what I was going to say to everyone.”\n“What are you going to say?” Leo asked.\nMina looked at him. She could still hear herself asking him if he had taken the bell just because he didn’t like the noise.\n“First, I’m going to say I’m sorry I blamed you,” she said.\nLeo looked down at the note under the bell. “Next time, can we look under the table before we look all over the fair?”\nMina laughed. “Yes. Even if the thing we’re looking for is a boat.”\nOutside, someone called for help with the lights. Rosa went to the door, then turned back. “Do you think we could still use the bell in the play?”\n“After I open the fair,” Mina said. She picked up the bell with both hands. “What if I come back and ring it for you?”\nRosa smiled. “I’ll show you when.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "borrow",
+     "def": "Take and use something that belongs to someone else, then give it back."
+    },
+    {
+     "word": "clue",
+     "def": "Something that helps you find out what happened."
+    },
+    {
+     "word": "wrap",
+     "def": "Put paper or cloth around something to cover it."
+    },
+    {
+     "word": "edge",
+     "def": "The place where the top or side of something ends."
+    },
+    {
+     "word": "blame",
+     "def": "Say or think that someone did something wrong or caused a problem."
+    }
+   ],
+   "read_aloud": "Back in the hall, a cool wind came in through the open window. It blew right across the table where the bell had been. Leo put a hand on the table and bent down to look. Mina got down on her knees. At first, all she could see under the table was one of Leo’s shoes.",
+   "questions": [
+    {
+     "q": "Why did Rosa take the bell?",
+     "choices": [
+      "To open the fair",
+      "To practice her play",
+      "To show Leo the bell",
+      "To sell it"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Rosa keep the bell quiet on the cart?",
+     "choices": [
+      "She pushed very slowly.",
+      "She held it in her lap.",
+      "She put it in a box.",
+      "She put her scarf around it."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What made the soft tap behind the curtain?",
+     "choices": [
+      "Rosa’s finger on the chair",
+      "A bell in the boat",
+      "A cup on the cart",
+      "Leo’s shoe on the floor"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the note end up under the table?",
+     "choices": [
+      "Rosa dropped it there.",
+      "Leo kicked it there.",
+      "The wind blew it off.",
+      "Mina knocked it off."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Mina say sorry to Leo?",
+     "choices": [
+      "She lost his note.",
+      "She thought he took the bell.",
+      "She broke his cup.",
+      "She forgot his turn."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Bell behind the curtain",
+    "Rosa’s play practice",
+    "Scarf keeps bell quiet",
+    "Note under the table",
+    "Wind from the window",
+    "Mina says sorry"
+   ],
+   "dictation": [
+    "Beside it, on a chair, sat the old brass bell.",
+    "She reached under the table and pulled it out.",
+    "She picked up the bell with both hands."
+   ]
+  },
+  {
+   "id": "s5-u12-c5",
+   "n": 5,
+   "title": "Two Rings",
+   "pages": [
+    {
+     "text": "At sunset, Mina picked up the brass bell with both hands. She had been waiting all summer to carry it out of the hall. Now that it was time, she stood at the door and looked down at her shoes.\nRosa stopped beside her. \"Are you going out?\"\n\"My feet are thinking about it.\"\n\"Tell them there's cake out there.\"\nMina laughed, and her feet took her through the door.\nLights hung in long lines above the fair. A little boy ran past with one shoe on. His dad came after him with the other one. People were still talking and finding places to sit. In a moment, they would all turn to look at her.\nMina had spent the summer thinking about how the bell would sound. She had never thought about how quiet it might get just before she rang it.\n\"Where's Leo?\" she asked.\nRosa pointed to a bench on the far side of the yard. Leo stood beside it, with both hands in his pockets. When he saw Mina looking, he pulled one hand out and gave her a great big wave."
+    },
+    {
+     "text": "Mina waved back. She and Leo had tried two places before they found the bench. He could see her from there, and the bell would sound softer that far away.\nA woman by the door raised her hand. One by one, the people in the yard stopped talking. Even the boy with one shoe stood still, though his dad still had to hold his foot to get the other shoe on.\nMina took a breath. She lifted the bell by its handle and gave it one good swing.\nThe bell rang out over the yard. A bird flew up from the roof. For a moment, Mina could still feel the sound in her hand. Then people began to clap, and the boy in two shoes ran straight for the cake.\nLeo came across the yard as the people went to the tables.\n\"How was it over there?\" Mina asked.\n\"I heard it just fine,\" he said. \"I could still hear the woman next to me ask where she left her cup. It was in her hand.\"\nMina laughed. Then she saw Rosa by the hall door, holding up two fingers. They had two minutes to get to the stage."
+    },
+    {
+     "text": "Mina carried the bell back into the hall. She held the little piece of metal inside it so it stayed quiet. This time, she and Rosa had left a note right in the middle of the table. Leo had set a heavy cup on it so it would stay there.\nBehind the curtain, a paper boat sat on a long blue cloth. Leo hurried in after Mina and lay down beside it. Only his hand would show when he moved the boat.\n\"Which way is home?\" he whispered.\nRosa pointed to a small house made from a box. A yellow light shone in its window.\n\"That way. But let the boat go the wrong way first. And wait for the bell before you turn it.\"\nLeo moved the boat a little to the left. It fell over.\n\"That's a very lost boat,\" Mina said.\nLeo set it back up. \"It's having a hard day.\"\nOut in front, chairs scraped across the floor. A girl asked if there would be a real boat. Someone told her to wait and see. Rosa took one last look at Mina, then stepped out through the curtain."
+    },
+    {
+     "text": "Mina sat on a low stool behind the curtain. From there, she could see just a bit of the blue cloth and the little house at the end of it. Rosa began her story.\n\"The boat had been out all day. When the sun went down, the girl in the boat looked for the light in her window. But the fog was so thick she couldn't even see her own feet.\"\nLeo pushed the boat past the house. A child in front called, \"You went too far!\"\n\"The girl thought she heard someone,\" Rosa said. \"She stopped and listened.\"\nMina almost rang the bell then. Her hand was ready, but she remembered the words Rosa had told her to wait for. She held the bell still.\n\"Is anyone out there?\" Rosa called.\nMina rang the bell once. She moved it just enough to make a clear, soft sound. On the blue cloth, the little boat stopped. Then it turned, slowly at first, until its front was pointing right at the light in the window.\n\"That way!\" said the child who had called out before. This time, the boat kept going."
+    },
+    {
+     "text": "When the boat reached the house, Leo let go of it. Mina could see his hand slide back under the curtain. Rosa told the people that the girl tied up her boat and went inside. Her brother had kept her dinner warm.\n\"What was for dinner?\" someone called.\nRosa had already started to take a bow. She stood up again. \"Soup,\" she said. \"And she had two bowls.\"\nAfter the play, the girl who had asked about a real boat came up to the stage. Leo let her push the paper boat across the cloth. She took it straight to the house, then sent it out again so it could get lost one more time.\nRosa helped Mina carry the bell back to its table. The note was still under the cup. Mina took the cup off and turned the note over. On the back she wrote, The bell is back. Then she set the bell right on top of the note.\nLeo waited for them by the door. He had three pieces of cake on a plate.\n\"I got the last ones,\" he said. \"One has a little paper boat on it.\"\nRosa looked at Mina. Mina looked at Leo.\n\"Cut that one in three,\" Mina said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bench",
+     "def": "A long seat for two or more people."
+    },
+    {
+     "word": "roof",
+     "def": "The top of a building that keeps out the rain."
+    },
+    {
+     "word": "whispered",
+     "def": "Spoke very softly so few people could hear."
+    },
+    {
+     "word": "scraped",
+     "def": "Made a rough sound while moving against something."
+    },
+    {
+     "word": "stool",
+     "def": "A small seat with no back."
+    },
+    {
+     "word": "bow",
+     "def": "A move where you bend forward to thank people after a show."
+    }
+   ],
+   "read_aloud": "Mina rang the bell once. She moved it just enough to make a clear, soft sound. On the blue cloth, the little boat stopped. Then it turned, slowly at first, until its front was pointing right at the light in the window.",
+   "questions": [
+    {
+     "q": "Why did Leo stand by the bench?",
+     "choices": [
+      "He was looking for his cup.",
+      "The bell sounded softer there.",
+      "He was saving a seat for Rosa.",
+      "The cake was next to it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What held down the note while the bell was at the stage?",
+     "choices": [
+      "A shoe",
+      "A paper boat",
+      "A small box",
+      "A heavy cup"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who moved the paper boat during the play?",
+     "choices": [
+      "Leo",
+      "Mina",
+      "Rosa",
+      "A girl in the crowd"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Rosa say just before Mina rang the bell in the play?",
+     "choices": [
+      "Which way is home?",
+      "You went too far!",
+      "Is anyone out there?",
+      "Listen for the bell."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where did the boat go after the bell rang?",
+     "choices": [
+      "Past the chairs",
+      "Toward the little house",
+      "Under the table",
+      "Back into the fog"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Bell at sunset",
+    "Leo by the bench",
+    "Mina opens the fair",
+    "Boat lost in fog",
+    "One soft ring",
+    "Boat turns toward home"
+   ],
+   "dictation": [
+    "Leo stood beside it, with both hands in his pockets.",
+    "Leo had set a heavy cup on it so it would stay there.",
+    "Rosa helped Mina carry the bell back to its table."
+   ]
+  }
+ ]
+}

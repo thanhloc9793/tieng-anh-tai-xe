@@ -1,0 +1,127 @@
+{
+ "reading": {
+  "pass_ratio": 0.8,
+  "min_score": 70,
+  "words": [
+   "claim",
+   "blim",
+   "breed",
+   "chab",
+   "joint",
+   "vesk",
+   "proof",
+   "shump",
+   "born",
+   "thod",
+   "verb",
+   "drell",
+   "depth",
+   "quib",
+   "brand",
+   "skarn",
+   "crop",
+   "foid",
+   "film",
+   "jeek",
+   "spend",
+   "zort",
+   "plot",
+   "plurk",
+   "bond",
+   "goam",
+   "gain",
+   "dairn",
+   "trend",
+   "yowk"
+  ]
+ },
+ "retell": {
+  "pass_ratio": 0.5,
+  "min_sentences": 4,
+  "story": {
+   "title": "Rex and the Storm",
+   "pages": [
+    {
+     "emoji": "🏞️☀️",
+     "text": "It was a hot morning in the park."
+    },
+    {
+     "emoji": "👦🐕",
+     "text": "Jack and his dog Rex ran on the grass."
+    },
+    {
+     "emoji": "🪵",
+     "text": "Jack had a big stick. He let Rex get it."
+    },
+    {
+     "emoji": "🐕🪵",
+     "text": "Rex ran fast and got the stick."
+    },
+    {
+     "emoji": "☁️",
+     "text": "Then it got dark."
+    },
+    {
+     "emoji": "🌧️👦",
+     "text": "Rain fell on the park. Jack got wet."
+    },
+    {
+     "emoji": "⚡😨",
+     "text": "Bang! A big storm hit the town."
+    },
+    {
+     "emoji": "🐕💨",
+     "text": "Rex did not like the storm. He ran off!"
+    },
+    {
+     "emoji": "😢👦",
+     "text": "Jack was sad. He did not see Rex."
+    },
+    {
+     "emoji": "🔦",
+     "text": "He got a torch and went to look for him."
+    },
+    {
+     "emoji": "🌳",
+     "text": "He went to the big oak tree."
+    },
+    {
+     "emoji": "🦉",
+     "text": "An owl sat on a branch, but no Rex."
+    },
+    {
+     "emoji": "🦆",
+     "text": "He went down to the pond. No Rex."
+    },
+    {
+     "emoji": "🚜",
+     "text": "Jack went back to the farm."
+    },
+    {
+     "emoji": "🐕🛖",
+     "text": "And there was Rex, in the barn!"
+    },
+    {
+     "emoji": "🐕",
+     "text": "Rex was wet, but he was not hurt."
+    },
+    {
+     "emoji": "🤗",
+     "text": "Jack had a big hug for Rex."
+    },
+    {
+     "emoji": "☀️",
+     "text": "Then the sun was out again."
+    }
+   ]
+  },
+  "retell_keys": [
+   "big stick",
+   "storm",
+   "Rex ran off",
+   "torch",
+   "pond",
+   "in the barn"
+  ]
+ }
+}

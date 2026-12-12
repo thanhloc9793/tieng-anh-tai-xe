@@ -1,0 +1,680 @@
+{
+ "unit": 41,
+ "title": "The Last Box of Rice",
+ "kind": "Short story",
+ "names": [
+  "Linh",
+  "Mai",
+  "Huy"
+ ],
+ "keys": [
+  "Dinner at the kitchen",
+  "The van breaks down",
+  "Linh asks for help",
+  "Mai brings another van",
+  "The last rice box",
+  "Dinner for forty people",
+  "Linh's full work hours",
+  "A seat at home"
+ ],
+ "journal": [
+  "Why does Linh want to get home by six? What might she be looking forward to?",
+  "Write about a time you had to call for help while driving for work in your city. What did you say?",
+  "How do two people help Linh while she waits by the van? Which kind of help would you want?",
+  "Think of a place you drive to for work in your city. What can someone there do to make your job easier?"
+ ],
+ "opinion": [
+  "Do you think Linh was right to tell her daughter she'd be home by six? Why?",
+  "Do you think Linh should have called Mai after the first click? Why?",
+  "Do you think checking the boxes was worth the time when they were already late? Why?",
+  "Do you think Linh was right to stay and help set the tables? Why?"
+ ],
+ "summary_prompt": "Retell the whole story in your own words, from Linh's promise at breakfast to the seat waiting for her at home.",
+ "model_summary": "Linh tells her daughter she will be home by six. At work, she has to take rice and beans to a kitchen that is making dinner for forty people. After her first delivery, her van will not start. Linh calls Mai for help and tells Huy at the kitchen that she will be late. Mai brings another van. As they move the boxes, Mai sees that one box of rice is missing. Linh finds it behind her seat. She gets to the kitchen late, but Huy puts the rice on right away. Linh puts out bowls, and dinner is almost ready when people arrive. Back at the shop, Linh and Mai fix her work hours on the sheet. At home, her daughter has already eaten, but she has saved Linh a seat.",
+ "chapters": [
+  {
+   "id": "s5-u41-c1",
+   "n": 1,
+   "title": "Home by Six",
+   "pages": [
+    {
+     "text": "Linh was putting on her shoes when her daughter came into the kitchen with a piece of paper in her hand.\n\"How many tomatoes do I need?\" her daughter asked.\n\"For what?\"\n\"For the eggs. I'm making dinner. I told you last night.\"\nLinh stopped with one shoe on. She did remember. Her daughter had stood beside her at the stove and asked why Linh always cut the tomatoes before she broke the eggs. Then she had watched Linh make the whole dish without asking another question.\n\"Two,\" Linh said. \"The small ones.\"\nHer daughter wrote down the number. \"What if it doesn't taste like yours?\"\n\"Then I get to find out how yours tastes.\"\nHer daughter looked down at the paper, but Linh could see her smile.\nThe clock over the kitchen door said it was time to go. Linh put on her other shoe and picked up her bag.\n\"Save me a seat. I'll be home by six.\"\n\"I'll save you the good chair,\" her daughter said.\n\"We only have one good chair.\"\n\"I know. That's why you have to get here first.\""
+    },
+    {
+     "text": "At the shop, Mai was out back with a cart full of boxes. She had one foot against a wheel to keep the cart from rolling while she looked at a piece of paper.\n\"Can you hold this a second?\" she asked.\nLinh put a hand on the cart. \"The paper or the whole thing?\"\n\"The whole thing. The paper's the easy part.\"\nLinh leaned against the cart while Mai moved an empty box out of the way. Then they pushed it over to the van together. The last few feet went up a little hill, and Linh felt the weight of the boxes in her arms.\n\"What's in all these?\" she asked.\n\"Rice and beans in the big ones. There are a few small orders, too. I'll show you where they go.\"\nLinh opened the back doors and climbed in. Mai lifted the first box high enough for Linh to take it. They had done this so many times that Mai knew when to let go without Linh having to say a word.\nMai showed Linh the boxes for the neighborhood kitchen. Each one had a big blue K on the side. One of the rice boxes was small enough for Linh to lift with one hand, but the big ones took both of them."
+    },
+    {
+     "text": "\"Huy needs all of these by four,\" Mai said.\n\"I thought dinner was at six.\"\n\"It is. He's cooking for forty people. He wants time to get the rice on and see if he has enough of everything.\"\nLinh looked at the boxes again. She knew what two cups of dry rice looked like in a pot at home. She tried to picture the pot Huy would need.\n\"Forty,\" she said. \"Do they all come at once?\"\n\"Some come straight from work. Some get there early and help put out the bowls. Last week a man showed up at three and asked if he could wash something. Huy gave him a chair and a pile of beans to look through.\"\n\"Did he come back this week?\"\n\"He was there when I called this morning.\"\nThey finished the load with the small orders near the back doors. Linh pulled the strap tight across the big boxes and gave one of them a push. It stayed where it was.\nMai handed her the work sheet. The first delivery was to a flower shop on Bell Street. The woman there had ordered paper bags and two boxes of small glass cups. Linh remembered watching her put a flower in each cup the last time she was there."
+    },
+    {
+     "text": "\"Can I park in front now?\" Linh asked. The street had been closed the week before while people worked on a water pipe.\n\"Yes. She called this morning. She said there's room by the curb, right by her door.\"\nLinh put the sheet on the seat next to her bag. She liked to keep it where she could find it without looking. At each stop, someone had to sign next to the order.\nMai shut the back doors. \"Got your water?\"\nLinh held up her bottle.\n\"Good,\" Mai said. \"I left mine at home again.\"\nThere was still a cool place on the driver's seat where the sun had not reached it. Linh sat there for a moment with the door open. She looked over the three small orders. If each stop went well, she could get to Huy's kitchen before four. She might even have time to eat the sandwich in her bag while it was still cold.\nAs she reached for the key, she remembered one thing she hadn't told her daughter. The eggs would keep cooking a little after the stove was off. If her daughter waited for them to look just right in the pan, they might be hard by the time she ate them."
+    },
+    {
+     "text": "Linh took out her phone and started to write a message. Then she saw how long it was getting. Her daughter had watched her turn off the stove. She could see how the eggs felt with a fork, the way Linh did.\nLinh put the phone back in her bag and started the van. Mai stood by the open shop door and lifted a hand as Linh drove out.\nThe woman at the flower shop was outside with a bucket of water when Linh pulled up. She held the door open with her foot while she set the bucket down inside.\n\"You found a place,\" she said.\n\"Right where you said it would be.\"\n\"I stood out here for ten minutes so nobody would take it. Then I went in for water and a car pulled up. I thought, well, there goes my morning. But the man only wanted to ask where the post office was.\"\nLinh laughed and opened the back of the van. The box of paper bags was light. The glass cups were heavier than they looked, and she made two trips so she could hold each box with both hands."
+    },
+    {
+     "text": "Inside, she put the last box on the table. The woman opened it and took out a cup. It was small enough to fit in her hand. She poured in a little water from the bucket, then cut a short piece from a plant on the table and put it in the cup.\n\"That's for my front window,\" she said.\nThe woman went to get a pen. Linh stood by the front window and looked at the little cup. There was just one leaf in it. In the sun, she could see a thin line of green running down the middle of the leaf. She had walked past plants like this all summer. She had never stopped to look at one leaf before.\n\"Here we go,\" the woman said, coming back. She signed next to the first order and asked Linh to wait while she counted the boxes.\n\"One, two, three. Good. Last time I signed before I looked. I spent half the day sure somebody had taken a box. It was under my own table.\"\nLinh put the sheet under her arm. \"As long as it turned up.\""
+    },
+    {
+     "text": "The woman picked up the glass cup and moved it a little to the left. \"Better there, don't you think?\"\nFrom where Linh stood, the green leaf was now right in the light.\n\"Yes,\" she said. \"I'd leave it there.\"\nShe carried the signed sheet back to the van.\nOutside, the air had grown warm enough that Linh took off her light jacket. She folded it over her arm and walked around to the driver's door. A man on the other side of the street was carrying two cups of coffee. She watched him stop at a door and try to open it with his elbow. Someone inside saw him and opened it for him.\nLinh climbed into the van and put her jacket on the seat beside her. The first order was done. She slid the work sheet under her bag so it would stay flat, then took a drink of water. The next stop was close, just two streets over. She knew a way to get there without waiting at the long light.\nShe put the key in and turned it. There was a small click.\nHer hand stayed on the key. Any second now she expected to hear the engine and feel the seat move a little under her, the way it always did when the van started.\nThe street was full of sound. Inside the van, there was nothing."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cart",
+     "def": "Something with wheels that you push to carry things."
+    },
+    {
+     "word": "van",
+     "def": "A road vehicle with a lot of room inside for people or things."
+    },
+    {
+     "word": "neighborhood",
+     "def": "The area near the place where you live."
+    },
+    {
+     "word": "load",
+     "def": "The things someone puts in a vehicle to carry."
+    },
+    {
+     "word": "strap",
+     "def": "A long, narrow piece of material used to hold things in place."
+    },
+    {
+     "word": "delivery",
+     "def": "Taking something to the person or place it is meant for."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the street and the place where people walk."
+    },
+    {
+     "word": "engine",
+     "def": "The part of a vehicle that gives it the power to move."
+    }
+   ],
+   "read_aloud": "There was still a cool place on the driver's seat where the sun had not reached it. Linh sat there for a moment with the door open. She looked over the three small orders. If each stop went well, she could get to Huy's kitchen before four.",
+   "questions": [
+    {
+     "q": "What does Linh's daughter plan to make for dinner?",
+     "choices": [
+      "Rice and beans",
+      "A sandwich",
+      "Eggs with tomatoes",
+      "Soup with rice"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Linh tell her daughter to save for her?",
+     "choices": [
+      "A seat",
+      "A cup",
+      "A tomato",
+      "A piece of paper"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Huy need the rice and beans by four?",
+     "choices": [
+      "He closes the kitchen at four.",
+      "He needs to take them home.",
+      "He wants to sell them.",
+      "He needs time to cook dinner for forty people."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where does Linh make her first delivery?",
+     "choices": [
+      "At the kitchen",
+      "At a flower shop",
+      "At the post office",
+      "At a coffee shop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens when Linh turns the key after her first delivery?",
+     "choices": [
+      "The van starts right away.",
+      "The horn makes a sound.",
+      "She hears a click and the engine stays off.",
+      "The back doors open."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Eggs for dinner",
+    "Home by six",
+    "Loading with Mai",
+    "Food for forty",
+    "Flower shop delivery",
+    "Van won't start"
+   ],
+   "dictation": [
+    "Her daughter looked down at the paper, but Linh could see her smile.",
+    "Mai showed Linh the boxes for the neighborhood kitchen.",
+    "She put the key in and turned it."
+   ]
+  },
+  {
+   "id": "s5-u41-c2",
+   "n": 2,
+   "title": "The Call",
+   "pages": [
+    {
+     "text": "Linh put her foot on the brake and turned the key again. She heard the same little click. She kept her hand on the key for a second. It was hard to believe such a small sound could stop her whole day.\nShe took the key out and put it in again. Then she stopped. She had already tried three times. She let go of the key and looked at the clock on her phone. It was a little after two. She had made one delivery. The rest were still in the van.\nThrough the front window, Linh could see a man walking out of the shop with a bag of bread. He put it on the seat of his car and drove away. A minute ago she had been sure she would do the same thing. Get in. Drive away. Go to the next place on the list.\nHer phone was warm in her hand. She found Mai's name and held her thumb over it. She knew the first thing she wanted to say. I'm running a few minutes late."
+    },
+    {
+     "text": "Linh called. Mai picked up on the second ring.\n“Did they get their bread?” Mai asked.\n“Yes. I left it with the woman at the front.”\n“Good. She called twice this morning to ask about it.”\nLinh looked down at her list. She could tell Mai she was a few minutes late. Then she could try the key one more time, and if the van started, there would be nothing more to say. For a moment she liked that idea so much that she almost said it.\n“Linh? Are you there?”\nLinh took a breath. “The van won't start. I need help.”\n“All right,” Mai said. “Where are you now?”\n“Still outside the first shop.”\n“Are you in the road?”\n“No. I'm in one of the spaces in front.”\n“Good. What happens when you turn the key?”\n“Just a click.”\n“Then leave it for now. I'll get someone to look at it.” Linh could hear Mai moving papers. “Have you got your list?”\nLinh pulled it off the seat beside her. “Right here.”\n“Tell me what still needs to go out,” Mai said."
+    },
+    {
+     "text": "Linh ran her finger down the page. “Two small boxes for the store on King Street. A bag for the woman on Lake Road. Then the rice and beans for the kitchen.”\n“What time does Huy need them?”\n“Four. He said he's cooking for forty.” Linh looked at the time again. “I was going to get there early.”\n“Well, let's see what we can do with the time we have.” Mai asked Linh to wait while she spoke to someone. Linh heard a chair move, then voices. She couldn't make out what they said. She pulled at a loose thread on her sleeve until it came away in her hand.\nMai came back. “I'm sending another driver for the small deliveries. He's leaving now. Can you have those bags and boxes ready for him?”\n“Yes. What about the kitchen?”\n“I can bring the spare van when it gets back. It's out on a job now. I'll call as soon as I know when I can leave.”\nLinh pressed the list flat against her leg. “I'll call Huy.”\nHuy's number was at the bottom of the page. Linh had to wipe her hands on her pants before she could get her phone to do what she wanted."
+    },
+    {
+     "text": "A door shut at Huy's end of the call. “Linh? Are you here already?”\n“No, I'm still across town. My van broke down. Mai's bringing another one when she can.”\n“How long do you think it'll be?”\n“I don't know yet,” Linh said. She looked through the window again. The space next to hers was empty now. “You asked for the rice by four. I wanted to tell you now in case I can't make it.”\n“I'm glad you called,” Huy said. “Hang on while I see what I've got.”\nLinh heard his shoes on the kitchen floor. Something hit the floor, and Huy said, “Oh, come on.”\n“What was that?”\n“A lid. Every time I take one down, another one wants to come with it.”\nLinh laughed a little. She had been holding the phone so close that it hurt her ear. She moved it away and turned the sound up.\n“I've got a little rice on the shelf,” Huy said. “Enough for the people in this room. There are three of us.”\n“I wish I could hand you a box through the phone,” Linh said."
+    },
+    {
+     "text": "“I'd take it. Let's see. I've got onions. I've got some greens I can wash. And I can put a big pot of water on while I wait.”\n“Will that help?”\n“It'll save me a few minutes when you get here. Can you call me again when you're on your way?”\n“I will.”\n“All right. I'd better get that pot down before I lose another lid.”\nWhen the call ended, Linh wrote Huy's name on the back of her list. Under it she wrote CALL WHEN I LEAVE. She knew she could remember that much. Still, it felt good to have it on the page where she could see it.\nShe thought about sending a message to her daughter. At breakfast, she'd told her to save a seat at the table. Six was still a long way off. Linh put the phone down without writing anything.\nLinh got out and opened the back of the van. The air inside was even warmer than the air in the street. She brought the two small boxes to the back doors and set the bag next to them. The name on the bag was written so lightly that she had to bend close to read it. She went over the letters with her pen."
+    },
+    {
+     "text": "A white van pulled in beside her. The other driver got out with half an apple in his hand.\n“King Street and Lake Road?” he asked.\n“That's right. The woman on Lake Road asked us to ring the bell. She can't hear a knock from the back room.”\n“Ring the bell,” he said. “Got it.”\nHe finished his apple and took the two boxes. Linh brought the bag over and set it beside them. With both doors open, she could feel a little air move between the vans.\n“Thanks for coming,” she said.\n“Sure. I was just about to go out anyway.” He shut his doors and gave her a wave. In a moment the little boxes and the bag were gone.\nLinh drew a line through King Street and another through Lake Road. She left the kitchen alone. Its name took up nearly the whole line because she had written it in big letters that morning.\nHer phone rang as she was putting the pen away.\n“He got everything?” Mai asked.\n“Yes. He just left.”\n“Good. The spare van is on its way back. I'll call when I have the keys in my hand.”"
+    },
+    {
+     "text": "“Thanks,” Linh said. “Huy's putting water on.”\n“Then he's started, too.”\nLinh looked at the line with the kitchen's name. She thought of Huy filling a pot at the sink. He'd have to stand there for a while if it was the big one. She could almost hear the water hitting the bottom.\nAfter Mai hung up, Linh put the list where she could reach it and closed the back doors. She checked the time once more. She wanted to hear the phone ring again right away. Across the street, a woman walked up to a door and took out her keys. Linh slipped her own key into her pocket and went to stand in the thin bit of shade beside the van."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "brake",
+     "def": "the part you press with your foot to slow or stop a car"
+    },
+    {
+     "word": "click",
+     "def": "a short, sharp sound, like the sound a pen can make"
+    },
+    {
+     "word": "thumb",
+     "def": "the short, thick part at the side of your hand that helps you hold things"
+    },
+    {
+     "word": "thread",
+     "def": "a very thin piece of string used to make or fix clothes"
+    },
+    {
+     "word": "sleeve",
+     "def": "the part of a shirt or coat that covers your arm"
+    },
+    {
+     "word": "spare",
+     "def": "extra and ready to use if you need it"
+    },
+    {
+     "word": "lid",
+     "def": "a cover that fits over the top of a pot, box, or other thing"
+    },
+    {
+     "word": "shelf",
+     "def": "a flat place on a wall or in a piece of furniture where you put things"
+    },
+    {
+     "word": "shade",
+     "def": "a place where something keeps the sun from reaching you"
+    }
+   ],
+   "read_aloud": "Linh put her foot on the brake and turned the key again. She heard the same little click. She kept her hand on the key for a second. It was hard to believe such a small sound could stop her whole day.",
+   "questions": [
+    {
+     "q": "What does Linh hear when she turns the key?",
+     "choices": [
+      "A bell",
+      "A little click",
+      "Music",
+      "A loud knock"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Linh almost tell Mai?",
+     "choices": [
+      "The rice is gone.",
+      "Huy is here.",
+      "The van is ready.",
+      "I'm a few minutes late."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the other driver take?",
+     "choices": [
+      "The small deliveries",
+      "The rice and beans",
+      "The van keys",
+      "Linh's phone"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When can Mai bring the spare van?",
+     "choices": [
+      "At six",
+      "After dinner",
+      "When it gets back",
+      "The next morning"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What can Huy do while he waits?",
+     "choices": [
+      "Serve the rice",
+      "Put water on",
+      "Fix the van",
+      "Pick up the beans"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The same little click",
+    "Linh asks for help",
+    "Another driver comes",
+    "Mai waits for a van",
+    "Huy checks his rice",
+    "Water on the stove"
+   ],
+   "dictation": [
+    "Linh put her foot on the brake and turned the key again.",
+    "Huy's number was at the bottom of the page.",
+    "Linh drew a line through King Street and another through Lake Road."
+   ]
+  },
+  {
+   "id": "s5-u41-c3",
+   "n": 3,
+   "title": "Count Them Again",
+   "pages": [
+    {
+     "text": "Linh sat in the van with both doors open. She had hoped some air would move through it, but the air outside felt as hot as the air inside. When she put her hand on the door to get out, the metal was hot enough to make her pull away.\nShe stood on the pavement and looked up the street. A white van came around the corner. She took a step toward it before she saw that there were two men inside. The driver looked right at her as he went by. She wondered if he thought she was waiting to cross.\nThe woman from the shop next door came out with a glass of water. There were two pieces of ice in it, already half gone.\n“Here,” she said. “You’ve been out here a long time.”\n“Is it that easy to see?” Linh asked.\nThe woman looked down at Linh’s feet. “You’ve been standing in the same little bit of shade since I went to lunch.”\nLinh looked down too. The shade was so small that only one of her feet was still in it."
+    },
+    {
+     "text": "The woman went back inside and brought out a chair. She put it by the shop door, where Linh could see the van.\n“Sit here,” she said. “I keep that chair for when my feet hurt. They’re fine right now.”\n“Are you sure?”\n“Ask me again at five.”\nLinh sat. She held the cold glass against her face for a second before she took a drink. Then she drank half the water without stopping. The ice touched her top lip. She hadn’t known how thirsty she was until she started drinking.\n“What happened to the van?” the woman asked.\n“It started fine this morning. Then I turned the key after my first stop and got one little click.”\n“My old car used to do that. I always asked it nicely the second time.”\n“Did that work?”\n“Once. I talked to it for two more years because of that one time.”\nSomeone called from inside the shop. The woman put a small towel on the empty chair beside Linh so she would have a place to set the glass. Then she went in to help."
+    },
+    {
+     "text": "From the chair, Linh could see the open back of the van and the boxes just inside it. That morning, Mai had put a little mark on each of the boxes for the kitchen. Linh could see one of the marks from where she sat. There was a crease in the top of that box where she had put her hand on it as she moved it.\nShe thought about Huy and the pot of water he had put on. She had never cooked for forty people. When she made rice at home, her daughter sometimes lifted the lid to see if it was ready. Linh always told her to leave it alone. Now she wished she had a lid to lift, just to see something change.\nShe took out her phone to check the time. It was almost ten to four. A message from her daughter was waiting for her.\n“I put your blue cup out.”\nLinh typed, “Thanks. Keep it there for me.” She read the two lines again before she put the phone away.\nA few minutes later, a white van came up the street with Mai at the wheel. Linh knew the spare van by the long scratch on its door. She stood so fast that she nearly took the glass with her. She set it back on the towel, leaving a damp ring."
+    },
+    {
+     "text": "Mai pulled in behind the old van and got out. “How are you doing?” she asked.\n“Better now that you’re here. Can you open the back?”\nMai went around with the key. By the time she got the doors open, Linh was there with a box against her chest. She set it down and went straight back for another.\nThe boxes were heavier than they had felt that morning. Linh put the smaller boxes in a stack beside the big ones. She heard one scrape across the floor as it went in. Four trips, and it was done. She wiped her hands on her pants and reached for the open door.\n“Wait a second,” Mai said. She had the order in one hand and was looking into the back of the spare van. “How many did you bring over?”\n“Four,” Linh said. She could still feel the weight of the last box in her arms.\nMai looked down at the order. “Two boxes of beans. I see those. And one, two boxes of rice.” She ran her finger down the page. “There should be three. Where’s the last box of rice?”"
+    },
+    {
+     "text": "Linh went to the back of the old van. She looked all the way in, though she could see the floor was empty. For a second she wondered if she’d taken a box into the first shop by mistake. She tried to remember what the man there had signed for. Then she remembered standing by the driver’s door that morning with a box she didn’t want sliding around in the back.\n“Behind my seat,” she said.\nShe walked around to the front and pulled the driver’s seat forward. There it was, right where she’d put it, with Mai’s little mark on the top. It hadn’t moved an inch all day.\n“I put it here to keep it from sliding,” she called. “Then I got out on the other side when the van wouldn’t start.”\nThe box fit so well behind the seat that Linh could hardly get her hands around it. She pulled one end up, and the other end caught on the seat.\n“Let it tilt toward me a little,” Mai said from the door. “I can get my hand under it.”"
+    },
+    {
+     "text": "Linh moved her fingers out of the way. Mai lifted from below, and the box came free. They held it steady between them as they walked to the other van. Linh could hear the rice move inside when they put it down.\nThis time she counted out loud. She touched each box as she said its number. Three rice, two beans. Then she looked at the order in Mai’s hand and counted them once more.\n“All there?” Mai asked.\n“All there.” Linh closed one door, then the other. “I was so glad to see you that I just started carrying things.”\n“I was glad to see you too,” Mai said. “I drove right past the shop the first time. I had to go around the block.”\nLinh laughed. “I was looking the other way.”\nLinh went back for the glass. All the ice had melted, but the last of the water was still cool. She finished it and stood at the shop door until the woman looked up.\n“Can I leave this here?” Linh asked, holding up the glass."
+    },
+    {
+     "text": "“Sure. Did you get everything?”\n“Almost left a box behind. We’ve got it now.”\nThe woman came over and took the glass from her. “Good. I was starting to think I’d have to make you something to eat.”\nLinh smiled. “If I sit down again, you might have to.”\nMai was waiting by the spare van with the keys. “I’ll stay with this one,” she said, looking back at the old van. “You take the food.”\nLinh sent Huy a short message before she got in. “I have all five boxes. I’m on my way.”\nShe put her phone down and turned the key. The engine started right away. After a whole afternoon of wanting to hear that sound, she sat for a second with both hands on the wheel and listened. Then she checked for cars and pulled out."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "pavement",
+     "def": "The hard surface of a road or a path."
+    },
+    {
+     "word": "towel",
+     "def": "A piece of cloth used to dry things."
+    },
+    {
+     "word": "crease",
+     "def": "A line left when paper or cloth is bent."
+    },
+    {
+     "word": "scratch",
+     "def": "A thin mark made when something hard rubs against a surface."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things with each one on top of another."
+    },
+    {
+     "word": "scrape",
+     "def": "To rub against a hard surface, often making a rough sound."
+    },
+    {
+     "word": "tilt",
+     "def": "To move so that one side is higher than the other."
+    },
+    {
+     "word": "steady",
+     "def": "Still and firmly held in place."
+    },
+    {
+     "word": "melted",
+     "def": "Changed from ice into water."
+    }
+   ],
+   "read_aloud": "Linh sat. She held the cold glass against her face for a second before she took a drink. Then she drank half the water without stopping. The ice touched her top lip. She hadn’t known how thirsty she was until she started drinking.",
+   "questions": [
+    {
+     "q": "What did the woman from the shop bring Linh to drink?",
+     "choices": [
+      "Hot tea",
+      "Cold water",
+      "Orange juice",
+      "Coffee"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Linh know it was the spare van?",
+     "choices": [
+      "It had a blue door.",
+      "Its lights were on.",
+      "It had a box inside.",
+      "It had a long scratch."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How many boxes did Linh move before Mai checked the order?",
+     "choices": [
+      "Four",
+      "Two",
+      "Three",
+      "Five"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Linh find the last box of rice?",
+     "choices": [
+      "Inside the shop",
+      "Under the chair",
+      "Behind the driver’s seat",
+      "Beside the beans"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why had Linh put the last box there that morning?",
+     "choices": [
+      "To keep it cool",
+      "To keep it from sliding",
+      "To make room for Mai",
+      "To open it later"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Cold water from next door",
+    "Mai brings the spare van",
+    "Linh moves four boxes",
+    "Mai checks the order",
+    "Rice behind the seat",
+    "Linh leaves with five"
+   ],
+   "dictation": [
+    "She stood on the pavement and looked up the street.",
+    "The boxes were heavier than they had felt that morning.",
+    "She touched each box as she said its number."
+   ]
+  },
+  {
+   "id": "s5-u41-c4",
+   "n": 4,
+   "title": "Put It Here",
+   "pages": [
+    {
+     "text": "The clock on the front of the kitchen said twelve past four. Linh checked the clock in the van anyway. It said the same thing.\nShe had thought of what to say to Huy on the way over. She would tell him about the little click the van had made. She would tell him how Mai had come with the spare van. She would tell him about the box behind the seat, too. That part was her fault, and she wanted to say so before he asked.\nShe took the last box of rice from the van. It was the first box she carried to the door.\n“Huy, I'm sorry. The van wouldn't start, and then I—”\nHuy stood in the open door with a big pot in both hands. He pushed a chair out of the way with his foot.\n“Put the rice right here,” he said.\nLinh set the box down and took a step back. Huy put the pot on the floor beside it.\n“Can you open that for me?” he asked. “My hands are wet.”\nLinh pulled the top of the box open. Inside were four bags of rice. Huy took two and looked into the box again."
+    },
+    {
+     "text": "“Is this all of it?” he asked.\n“There's more in the van.” Linh almost added that she and Mai had counted it twice. Instead, she said, “I'll get it.”\n“Thanks. I called the woman who opens the room. She'll be here a little before five. We can still do this.”\nThrough the door, Linh could see a smaller pot on the stove. A little steam came out from under its lid.\n“Is that the water you put on when I called?”\n“Some of it,” Huy said. “I made tea with the rest. Want a cup?”\nLinh looked back at the van. “In a minute.”\n“That's what I said half an hour ago.” He pointed to a full cup by the stove. “Look how well that worked.”\nShe laughed. It came out louder than she meant it to. Huy picked up the big pot and took it to the sink.\nOn her next trip, Linh brought in the rest of the rice. Then she went back for the beans. She had carried boxes all day, and now her arms hurt even when she held nothing. She took one box of beans at a time."
+    },
+    {
+     "text": "“How many boxes of beans did you get?” Huy called.\n“Three. This one's the last.”\n“Good. Put one by the stove and the other two under that table.”\nHuy began to rinse the rice. The water in the pot turned white. He poured it out, ran more water from the tap, and moved his hand through the rice again. By the time Linh had put the bean boxes away, he had the rice on the stove. He set a small timer beside it.\n“Can I open the beans?” she asked.\n“Please. There's a can opener by the sink.”\nLinh took out the first can. There was a small round mark on her hand from the bottom of the box. She rubbed it with her thumb, then picked up the can opener.\nHuy took the open cans and put the beans in another pot. Linh reached for the next can, but he shook his head.\n“That's enough for this pot. Can you put bowls on the tables? There are forty on the shelf by the door.”\nIn the front room, five tables stood in a long line. Linh put eight bowls on the first table, four on each side. At one place there was a bowl, but no chair. She went back for the chair Huy had moved and carried it out with both hands."
+    },
+    {
+     "text": "The room looked different with bowls on the tables. When she came in, it had looked like a room where people had left their chairs after a meeting. Now it looked like someone was coming to dinner.\nLinh put her hand on the back of the chair. That morning she had told her daughter to save her a seat. It was still early enough to get home by six if she left soon. She looked at the empty tables and took out her phone.\nHer daughter picked up on the second ring. “Are you outside?”\n“I'm still at the kitchen. I think I'll be late.”\n“How late?”\n“I don't know yet. Have you started dinner?”\n“I'm cutting the eggs. One of them fell apart.”\n“You can eat that one.”\n“I did.”\nLinh leaned against the back of the chair. She could hear a plate move on the other end of the call. She could almost see her daughter standing at the kitchen table with the phone between her ear and her shoulder.\n“Go ahead and eat when you're ready,” Linh said."
+    },
+    {
+     "text": "“Even the good egg?”\n“Even the good egg.”\nWhen she put the phone away, Huy was at the door with a tray of spoons. He had a blue apron on now. There was a wet spot across the front where he had leaned over the sink.\n“Take the spoons,” he said. “I'll get you that tea.”\n“Is it cold?”\n“By now? Yes.”\n“Good,” Linh said. “That's how I want it.”\nWhile Linh drank her tea, Huy signed the paper for the boxes. He wrote the time he had opened the door for her.\n“Twelve past four,” he said. “That's what I had on my clock.”\n“That's what I had, too.”\nShe folded the paper and put it in her pocket. She was going to tell him about the box behind the seat now, while they both had a moment. Then the timer rang.\nHuy went to the stove and lifted the lid just a little. Linh could smell the rice from where she stood. He put the lid down again and turned the stove off.\n“Is it done?” she asked."
+    },
+    {
+     "text": "“Almost. It can sit for a few minutes while I finish the beans.”\nFrom the front room came the sound of a key in the lock. A woman opened the door and held it for a man with a bag in each hand. He set his bags under a chair and asked the woman if she needed help. She gave him a cloth and showed him a wet place on one of the tables.\nTwo more people came in. One asked if there was room for her friend, who was still on the bus.\n“Of course,” Linh said. “You can save her a chair.”\nThe woman put her hand on the seat beside her. “This one, then. She likes to sit where she can see the door.”\nLinh was setting down cups when she heard Huy call from the kitchen.\n“Give me five minutes.”\nOn the road, Linh had watched five minutes go by without getting one step closer to the kitchen. Now she looked around. The bowls were out. People were taking their seats. From the kitchen came the sound of Huy moving a ladle through the beans. She knew there was enough time."
+    },
+    {
+     "text": "“Five minutes,” she told the people at the first table.\nThe man who had wiped the table took a drink of water. “Good,” he said. “I just sat down.”\nLinh took the last cup from the tray. The chair by the door was still empty, and she set the cup in front of it.\nWhen Huy brought out the first bowls, Linh held the kitchen door for him. One of the bowls had a little more rice than the others.\n“Where does that one go?” she asked.\n“Wherever you put it,” he said. “There's more in the pot if anyone wants it.”\nShe took two bowls and followed him to the first table. The woman with the empty chair stood up. Her friend had just come in, and she was waving her over. Linh set a bowl at each place.\nBack by the stove, Huy held up a clean bowl. “Have you eaten?”\n“Not yet. I've got eggs waiting at home.”\n“Then you'd better go before somebody eats them.”\n“Somebody already started.”\nShe picked up her keys. At the door, she remembered what she had wanted to tell him.\n“The last box was behind my seat,” she said. “We nearly left it there.”\nHuy looked down at the bowl in his hand. “I'm glad you looked.”\n“So am I,” Linh said. Then she went out to the van."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "steam",
+     "def": "What rises from very hot water and looks like a thin white cloud."
+    },
+    {
+     "word": "sink",
+     "def": "A deep place where you wash your hands or dishes."
+    },
+    {
+     "word": "rinse",
+     "def": "To wash something with clean water."
+    },
+    {
+     "word": "tap",
+     "def": "The part you turn or move to let water come out."
+    },
+    {
+     "word": "timer",
+     "def": "A small thing that makes a sound when the time you set is up."
+    },
+    {
+     "word": "can opener",
+     "def": "A tool that takes the top off a metal can."
+    },
+    {
+     "word": "tray",
+     "def": "A flat thing you use to carry food, cups, or plates."
+    },
+    {
+     "word": "apron",
+     "def": "Something you wear over your clothes to keep them clean while you work."
+    },
+    {
+     "word": "ladle",
+     "def": "A large, deep spoon used to take soup or other food out of a pot."
+    }
+   ],
+   "read_aloud": "The room looked different with bowls on the tables. When she came in, it had looked like a room where people had left their chairs after a meeting. Now it looked like someone was coming to dinner.\nLinh put her hand on the back of the chair. That morning she had told her daughter to save her a seat.",
+   "questions": [
+    {
+     "q": "What time did Linh get to the kitchen?",
+     "choices": [
+      "Just before four",
+      "Twelve past four",
+      "Half past four",
+      "Just before five"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Huy move with his foot?",
+     "choices": [
+      "A pot",
+      "A box",
+      "A table",
+      "A chair"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Linh put on the tables while Huy worked on the beans?",
+     "choices": [
+      "Bowls",
+      "Bags of rice",
+      "Pots",
+      "Eggs"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Linh tell her daughter to do?",
+     "choices": [
+      "Bring dinner to the kitchen",
+      "Wait until six to eat",
+      "Eat when she was ready",
+      "Make some tea"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did five minutes feel like enough time at the kitchen?",
+     "choices": [
+      "All the guests had gone home",
+      "The tables were ready and the food was almost done",
+      "Mai was bringing a hot dinner",
+      "The guests were coming the next day"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Twelve past four",
+    "Rice by the door",
+    "Beans and forty bowls",
+    "Call to her daughter",
+    "Five more minutes",
+    "First bowls go out"
+   ],
+   "dictation": [
+    "Huy stood in the open door with a big pot in both hands.",
+    "There was a small round mark on her hand from the bottom of the box.",
+    "Linh could smell the rice from where she stood."
+   ]
+  },
+  {
+   "id": "s5-u41-c5",
+   "n": 5,
+   "title": "A Seat at the Table",
+   "pages": [
+    {
+     "text": "When Linh got back to the shop, Mai was at the front door with her keys in her hand.\n“Did they eat?” Mai asked.\n“They did. Huy told me to get a bowl, too. I said if I sat down, he'd have to drive me home.”\nMai laughed and held the door open. The shop was quiet now. Linh could hear the clock above the door. It was twelve past six.\nShe had called her daughter from the kitchen just before she left. “Go ahead and eat,” she had said. “I've still got to take the van back.”\n“Should I save your chair?” her daughter had asked.\n“Yes, please.”\nNow Linh hung the van key on the wall. She could almost feel the chair under her. At home, she liked to take off her shoes under the table and put one foot on top of the other. She had been thinking about doing that for most of the drive back.\n“Your work sheet is on the desk,” Mai said. “I'll get my bag, and we can go.”\nLinh picked up the sheet. Her name was at the top. At the bottom, it said she had finished work at one forty-seven."
+    },
+    {
+     "text": "Linh read the time again. One forty-seven was when she had called Mai from the van. She could still hear that little click the engine had made.\nMai came back with her bag over her arm. “Ready?”\n“Can you look at this with me?” Linh put one finger on the time. “It says I finished at one forty-seven.”\nMai set her bag down and pulled the sheet closer. “Oh. I wrote that when you called. I meant to write it on the paper for the van.”\n“For a second I thought I'd come back to the shop and gone home without knowing it,” Linh said. “That would have been a much shorter day.”\nMai smiled. “Have you got the paper from the kitchen?”\nLinh checked one pocket and then the other. For a moment she saw herself going all the way back to ask Huy for it. Then she felt a corner of paper inside her bag, under her empty water bottle.\n“Here it is.” She took it out and opened it flat on the desk. Huy had signed for the boxes at four twenty-two. He had written the time by his name in big, clear numbers."
+    },
+    {
+     "text": "Mai put the two papers side by side. “Four twenty-two. Was that when you left the kitchen?”\n“That was when Huy got the food. I stayed to put out the bowls. Then he came out to see if everyone had a seat. I gave him the pen while he was there.”\n“What time did you get back here?”\nLinh looked up at the clock. “Six twelve. That's when I put the key back.”\nMai drew a line through the old time. Then she gave Linh the pen. “Go ahead and put six twelve. That's the end of your shift.”\nLinh wrote it down. She had almost picked up her bag and walked out with the wrong time on the sheet. All she had been able to think about was getting home.\n“Can I have a copy?” she asked.\n“Sure. Give me both sheets. I'll make you a copy of each.”\nWhile Mai went to the back of the shop, Linh sat down. It was the same hard chair she sat in every morning to tie her shoes. She had never been so glad to sit in it."
+    },
+    {
+     "text": "Mai came back with the two copies. Linh folded them together and put them in her bag.\n“Go on,” Mai said. “I'll turn off the lights.”\nOutside, Linh thought about calling home again. Then she saw how close she was to the bus stop and kept walking. She could tell her daughter about the day when she got there. She wanted to hear what her daughter had to say, too. That morning, there had been something about a plant at school, but Linh had been looking for her keys.\nOn the bus, she got a seat by the window. A man across from her had a bag of bread on his knees. Every time the bus stopped, he put both hands on the bag so it would stay in place. Linh thought of the last box of rice behind her seat. She had put it there for just the same reason.\nAt her stop, the air felt cooler. A light was on in the window at home. Through the glass, Linh could see her daughter at the table. She had her head down over a piece of paper."
+    },
+    {
+     "text": "Her daughter looked up when Linh opened the door. She pointed to the empty chair across from her.\n“I saved it, but I ate.”\nLinh laughed. “Good. What did we have?”\n“Eggs and rice. I left you the bigger egg.”\n“How could you tell which one was bigger?”\n“I put them next to each other.” Her daughter held up two fingers, a little way apart. “It was only bigger by that much.”\nLinh left her bag by the door and went to the kitchen. Her plate was in the little cold box, with another plate over it. She warmed up the rice and egg. While she waited, she took two glasses from the shelf.\n“Do you want some water?” she called.\n“Yes, please. I'll get it.”\nHer daughter came in and filled the glasses. She took them to the table, one in each hand. Linh followed with her plate and sat in the chair her daughter had saved. She took off her shoes under the table and put one foot on top of the other.\n“Now,” Linh said, “tell me about your day. What was that about a plant this morning?”"
+    },
+    {
+     "text": "“You heard me?” her daughter asked.\n“I heard the word plant. Then I found my keys.”\nHer daughter turned the piece of paper around. There was a drawing of a small green plant in a cup. Two leaves stuck out on one side, and a third came up from the middle.\n“We each put a bean in a cup last week,” she said. “Mine was the only one that didn't come up. I thought maybe I put it in too deep.”\n“Is this one yours?”\n“Yes! It came up today. I went over to look at it after lunch, and there it was. I wanted to bring it home, but we have to leave the cups by the window at school.”\n“So you brought me a picture.”\nHer daughter nodded. “And now I want to try one here. Can we use one of our cups?”\nLinh took a bite of her egg. It had a little too much salt on it, just the way she liked it.\n“There's an old cup under the sink,” she said. “We can try it tomorrow.”"
+    },
+    {
+     "text": "Her daughter took a drink of water. Then she asked, “Was it hard to cook for forty people?”\n“It was hard to get the rice there. Huy did the cooking.”\n“Did he get mad when you were late?”\n“I thought he might. But he was standing there with a pot when I came in. He just wanted me to put the rice where he could get it.”\n“Where did you put it?”\n“Right by his feet. Then I went back for the beans.”\nLinh ate the last of her rice. Across the table, her daughter yawned and put her head down on her arms. They sat like that for a little while. There was still a glass half full of water by Linh's plate, and she took her time drinking it.\n“Do you want me to wash your plate?” her daughter asked without looking up.\n“In a minute,” Linh said. “I'm still sitting here.”\nHer daughter lifted her head. “Can I show you how tall I think the plant will get?”\nLinh moved her plate out of the way. Her daughter picked up a pencil and drew another line on the paper, a little higher than the top leaf."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sheet",
+     "def": "A piece of paper."
+    },
+    {
+     "word": "signed",
+     "def": "Wrote your name to show you got something or agreed to something."
+    },
+    {
+     "word": "shift",
+     "def": "The hours you work at your job in one part of the day."
+    },
+    {
+     "word": "folded",
+     "def": "Bent something so that one part lay over another."
+    },
+    {
+     "word": "yawned",
+     "def": "Opened your mouth wide and took a deep breath, often because you were tired."
+    }
+   ],
+   "read_aloud": "Linh left her bag by the door and went to the kitchen. Her plate was in the little cold box, with another plate over it. She warmed up the rice and egg. While she waited, she took two glasses from the shelf.",
+   "questions": [
+    {
+     "q": "What had happened at one forty-seven?",
+     "choices": [
+      "Linh had eaten dinner.",
+      "Linh had called Mai from the van.",
+      "Huy had signed for the boxes.",
+      "Mai had locked the shop."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Linh show Mai?",
+     "choices": [
+      "A picture of a plant",
+      "The van key",
+      "Her bus ticket",
+      "The paper Huy signed"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What time did Linh finish work?",
+     "choices": [
+      "Six twelve",
+      "Four twenty-two",
+      "One forty-seven",
+      "Six forty"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Linh's daughter save for her?",
+     "choices": [
+      "A pencil and a cup",
+      "A glass and some bread",
+      "A chair and the bigger egg",
+      "A plant and a bowl"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why was Linh's daughter happy about her bean?",
+     "choices": [
+      "She got to take it home.",
+      "A plant had finally come up.",
+      "It had grown as tall as the window.",
+      "She cooked it for dinner."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Wrong time on sheet",
+    "Paper from Huy",
+    "Six twelve written down",
+    "Chair saved at home",
+    "Rice and egg warmed",
+    "Her daughter's bean plant"
+   ],
+   "dictation": [
+    "Huy had signed for the boxes at four twenty-two.",
+    "Linh left her bag by the door and went to the kitchen.",
+    "Across the table, her daughter yawned and put her head down on her arms."
+   ]
+  }
+ ]
+}

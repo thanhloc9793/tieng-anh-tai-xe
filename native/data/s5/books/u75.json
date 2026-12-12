@@ -1,0 +1,661 @@
+{
+ "unit": 75,
+ "title": "Meet Me at the Blue Chair",
+ "kind": "Podcast interview",
+ "names": [
+  "Mai",
+  "Lan"
+ ],
+ "keys": [
+  "The blue chair",
+  "The rainy evening",
+  "Mai's pot of soup",
+  "Across the street",
+  "Two market gates",
+  "Room to pull over",
+  "A clear pickup message",
+  "The chair's new home"
+ ],
+ "journal": [
+  "Why did drivers like to meet riders at the blue chair?",
+  "Write about a time you had trouble finding someone while driving for work in your city.",
+  "What did Mai finally say that helped Lan find her?",
+  "Write a short message telling someone where to meet you on a busy street in your city."
+ ],
+ "opinion": [
+  "Do you think the blue chair was a good place to meet? Why?",
+  "Do you think Lan was right to drive away from the shop? Why?",
+  "Do you think numbers on gates help people find each other? Why?",
+  "Do you think drivers should choose where to meet their riders? Why?"
+ ],
+ "summary_prompt": "Summarize the whole interview in your own words, from the missing blue chair to the new place to meet.",
+ "model_summary": "Mai talks with Lan, a driver who often picks people up near a busy market. Drivers used to tell riders to wait by a blue chair outside a shoe repair shop. Then the shop closed and the chair was gone.\nOn a rainy evening, Lan tried to pick Mai up. Mai was taking a pot of soup to her father. She waited across the street from the shop, but neither woman saw the other. Lan asked Mai to go to the market gate. There were two gates, and they were thinking of different ones. When Mai read the number above her gate, Lan finally knew where she was.\nThe next morning, Lan went back. She saw that there was room to pull over at one gate, while trucks needed the space at the other. She began sending riders a short message with the gate number and shared it with other drivers. A rider who had never been to the market found her right away. The blue chair went home with the shop owner, who now sits outside with his neighbors.",
+ "chapters": [
+  {
+   "id": "s5-u75-c1",
+   "n": 1,
+   "title": "A Chair Everyone Knew",
+   "pages": [
+    {
+     "text": "Mai: Welcome to Meet Me at the Blue Chair. I'm Mai, and today I'm here with Lan, who drives people all over our city. Lan, when you go to pick someone up on a busy street, what do you look for first?\nLan: A place to stop. Then I look for the person.\nMai: In that order?\nLan: Always. Say I see you beside a fruit shop. You see me, too. You lift your hand. I lift mine. We're both happy for about a second. Then I see three motorbikes where I need to stop, and there's a bus right behind me. I have to keep going.\nMai: And there I am, still holding up my hand.\nLan: Yes. And now you'll stand a little farther out in the street because you think I didn't see you.\nMai: I might do that.\nLan: Most people do. That's why I like to choose a place before I get there. If we both know the place, you can wait on the sidewalk, and I know where to look.\nMai: Did you have a place like that near the market?"
+    },
+    {
+     "text": "Lan: We did. There was a shoe repair shop a few doors down from the market. The owner kept a bright blue chair outside. You could see it even when you couldn't see the sign over his door.\nMai: I know that chair. It was so blue it made everything next to it look gray.\nLan: Yes! And it was right at the end of a line of shops. Just past it, there was room for one car to pull over. So if a rider called from the market and said, \"Where should I go?\" I'd say, \"Meet me at the blue chair.\"\nMai: And people knew what you meant?\nLan: Some said, \"Oh, by the shoe shop.\" Others just said, \"I'm looking at it right now.\" If it was their first time there, I'd tell them which way to walk when they came out of the market.\nMai: That sounds easier than looking for a person you've never met.\nLan: Much easier. The chair never called to tell me it was wearing a different shirt.\nMai: How did the other drivers start using it?"
+    },
+    {
+     "text": "Lan: I heard another driver say it before I ever did. I was waiting for a ride near the market when she called her rider. She said, \"Can you see the blue chair? Good. Stay there.\" I watched a man come out of the crowd with a bag in each hand. He put the bags down beside the chair. She pulled up, opened the back of her car, and helped him put them in. The whole thing took less than a minute.\nMai: So you tried it on your next ride?\nLan: The next time someone needed a ride from that street, yes. I remember she had a little girl with her. When I got there, the girl was sitting in the chair, eating a piece of bread. Her mother said, \"Come on, our car is here.\" The girl asked if she could take the chair.\nMai: What did her mother say?\nLan: She said, \"Ask me again when you can carry it yourself.\" The girl took one more bite of bread and gave it some thought.\nMai: I sat in that chair once. I took a pair of black shoes to the shop. The bottom of one shoe had come loose. Every time I took a step, it made a little sound. I could hear it all the way down the street."
+    },
+    {
+     "text": "Lan: Did he fix it while you waited?\nMai: He said he could. I stood in the door to watch, and after a minute he looked up and said, \"You know, you can sit down. The shoe will still be here.\" So I took my bag outside and sat in the blue chair.\nLan: It's a good place to watch the street.\nMai: It is. I watched a woman buy two oranges. She walked away, and the man who sold them found a third one in his basket. He ran after her to give it to her. By the time she came back past me, she'd already started eating one.\nLan: And your shoe?\nMai: I forgot about it until the owner came out. He set it on the ground in front of me like he was bringing me lunch.\nLan: Did a car stop for you while you sat there?\nMai: One did, just as I was putting my shoe back on. The driver lowered her window and said, \"Are you the one going to the hospital?\" I said, \"Only if I fall off this chair.\" Then a man came out of the shop next door and put up his hand. She was there for him."
+    },
+    {
+     "text": "Lan: You probably looked ready to go, with your bag on your knees.\nMai: I was ready to go. I just lived close enough to walk. Was the owner happy that all those people used his chair?\nLan: He seemed to like having people around. Sometimes he'd ask a rider to move the chair a little so a customer could get through the door. Then he'd go back to work. Once I came by at lunch, and he was sitting in it himself. A woman waiting for my car stood beside him and told him how much she'd paid for fish that morning.\nMai: Did he think she paid too much?\nLan: He asked where she got it. I think he was going to buy some.\nMai: When did you find out the chair was gone?\nLan: One evening when it was raining. It had been dry all day, and then, just as people were leaving work, the rain came down hard. I was dropping a man off a few streets from the market. I waited until he got inside his building, then I took another ride. The rider was near the market, so I sent my usual message about the blue chair."
+    },
+    {
+     "text": "Mai: Before you turned onto the street?\nLan: Before I'd even left the man's building. I thought that would give the rider time to walk over. I put my phone down and drove to the market. The first thing I saw was that the shoe shop had closed. The shop next door was still open, so there was enough light to see the sidewalk. The chair was gone.\nMai: Did you think you'd passed it?\nLan: For a second I did. I looked back and saw the low step in front of the shop. I knew that step. I'd seen the owner sit there to eat when someone else had the chair.\nMai: Could you stop in the usual place?\nLan: For a moment. There was a man pushing a cart ahead of me, so the cars behind me had slowed down. I pulled in as close as I could and looked at the shop again. I thought the owner might have put the chair right up against the door to keep it dry. But I could see the whole door. There was nothing there."
+    },
+    {
+     "text": "Mai: Had you ever seen the shop closed before?\nLan: Plenty of times. The chair was usually outside even when the shop closed. Once I turned up so early that the man selling fruit was still taking his oranges out of a box. The chair was already there. I remember that because I sat in it to finish my coffee. I had five minutes before my rider said she'd be ready.\nMai: So you'd seen it early in the morning and late at night.\nLan: Yes. I'd stopped checking. I used to say \"the blue chair\" as easily as I'd say \"the market.\" That evening I had to pick up the phone and tell someone the place I'd just sent them to had gone.\nMai: What did you say when you called?\nLan: I said, \"I'm outside the shoe shop. Can you see me?\" I still thought the rider might know the shop. And then I heard so much noise on the phone that for a second I couldn't tell if anyone had answered. The rain was loud on the roof of my car, too. I turned the radio off. I should have done that before I called."
+    },
+    {
+     "text": "Mai: I do that when I'm trying to read a house number. I turn the music down so I can see better.\nLan: Yes! I even opened my window a little, as if that would help. Cold water ran down the inside of the door. I shut it again pretty fast.\nMai: When you looked out, could you see people waiting?\nLan: I could see feet. There were people under the roof outside the shop next door. They'd moved so far back to stay dry that I couldn't see their faces from the car. Every few seconds somebody would step out to look up the street. I kept thinking, \"Maybe that's my rider.\"\nMai: What would you have done if the chair had been there?\nLan: I'd have said, \"I'm just past the chair.\" The rider could have looked for it, and then looked for me. I had those words ready. I almost said them anyway.\nMai: Even after you'd seen the empty spot?\nLan: I was looking right at it. Funny how long it takes to change what you're about to say. I could hear that the rider was trying to tell me something, so I took my foot off the gas, held the phone a little closer, and listened."
+    },
+    {
+     "text": "Mai: Before you tell me what she said, I want to go back to the message you sent. Was it just \"Meet me at the blue chair\"?\nLan: That was it. I sent it so often my phone had the next word ready before I did. Sometimes I'd only have to type \"Meet me\" and there it was.\nMai: I think I still have that message.\nLan: You do?\nMai: Let me find it. I remember reading it in the rain."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "motorbikes",
+     "def": "small road vehicles with two wheels and a motor"
+    },
+    {
+     "word": "sidewalk",
+     "def": "the path beside a road where people walk"
+    },
+    {
+     "word": "shoe repair shop",
+     "def": "a shop where someone fixes shoes"
+    },
+    {
+     "word": "pull over",
+     "def": "move a car to the side of the road and stop"
+    },
+    {
+     "word": "cart",
+     "def": "something with wheels that you push to carry things"
+    }
+   ],
+   "read_aloud": "There was a shoe repair shop a few doors down from the market. The owner kept a bright blue chair outside. You could see it even when you couldn't see the sign over his door.\nMai: I know that chair. It was so blue it made everything next to it look gray.",
+   "questions": [
+    {
+     "q": "What does Lan look for first on a busy street?",
+     "choices": [
+      "The rider's bag",
+      "A place to stop",
+      "The shop owner",
+      "A market sign"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did the owner keep the blue chair?",
+     "choices": [
+      "At his home",
+      "Inside the market",
+      "Beside the fruit stand",
+      "Outside his shoe shop"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mai sit in the blue chair?",
+     "choices": [
+      "She was waiting for her shoe.",
+      "She wanted to buy fish.",
+      "She was waiting for a ride.",
+      "She needed to eat lunch."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When did Lan send her usual message that evening?",
+     "choices": [
+      "After the rider called",
+      "After she saw the shop",
+      "Before she drove to the market",
+      "Before she dropped the man off"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Lan see when she got to the shoe shop in the rain?",
+     "choices": [
+      "The owner was eating.",
+      "The chair was gone.",
+      "The door was open.",
+      "Mai was sitting outside."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A place to stop",
+    "The bright blue chair",
+    "Other drivers use it",
+    "Mai waits for her shoe",
+    "Lan sends her message",
+    "The chair is gone"
+   ],
+   "dictation": [
+    "The owner kept a bright blue chair outside.",
+    "The chair was usually outside even when the shop closed.",
+    "The rain was loud on the roof of my car, too."
+   ]
+  },
+  {
+   "id": "s5-u75-c2",
+   "n": 2,
+   "title": "Across the Street",
+   "pages": [
+    {
+     "text": "Mai: Lan, before we took our break, you said you went to the shoe repair shop one rainy evening and the blue chair was gone. I have something to tell you about that night.\nLan: Did you see someone take it?\nMai: No. I was the rider you went there to pick up.\nLan: Wait. The woman who said she had to get home with the soup?\nMai: That was me. I booked the car while I was still talking to my father on the phone. I told him I was on my way. You hadn't even turned onto the street yet.\nLan: I do that with my sister. I say I'm on my way when I'm still looking for my shoes.\nMai: My father knows me too well. He said, “Are you on your way, or are you about to be on your way?”\nLan: What did you tell him?\nMai: I said, “Do you want soup or do you want to ask me more questions?”\nLan: Oh, I hope he laughed.\nMai: He did. Then he asked me to bring bread."
+    },
+    {
+     "text": "Lan: So where were you when you booked the car?\nMai: Outside the little food shop across the street from the shoe repair shop. On my phone, I picked the blue chair as the place to meet. I'd used it before. But that night I looked across and saw that the shoe repair shop was closed. There was no chair outside.\nLan: Did you think about crossing anyway?\nMai: I did. I took one step to the curb, and a motorbike went by so close that water hit my legs. I stepped right back. A woman at the food shop saw me and moved a box so I could stand next to her, under the roof.\nLan: So you decided to wait there until I came.\nMai: Yes. I thought I'd see your car stop, and then I'd cross when I had a chance. Maybe I should have told you which side I was on. But at the time, it seemed so simple. I could see the place where the chair should be.\nLan: I could see that place too. That's what makes me laugh now."
+    },
+    {
+     "text": "Mai: I should tell you about the pot, too. My father had a bad cold. When I called that afternoon, he said he was fine. Then I asked what he'd had for lunch, and he said, “Tea.”\nLan: Oh, Dad. Tea isn't lunch.\nMai: That's what I said. So when I left work, I bought soup. The woman at the food shop let me take it in one of her pots. She said I could bring it back the next day. The lid didn't fit very well, so I had to hold it down with one hand.\nLan: And your phone was in the other hand?\nMai: At first. Then the pot got too hot to hold with one hand. I set it on a low wall and sent you a message. It said, “I'm by the blue chair.”\nLan: By the blue chair that wasn't there.\nMai: On the other side of the street.\nLan: How did we ever find each other?\nMai: Well, let's hear what you saw. I didn't even know you'd reached the shop.\nLan: I came up from the market end of the street. I knew the shop by the light over the door. It was still on, even though the door was closed. I slowed down, and there was nothing under that light. No chair. No one waiting."
+    },
+    {
+     "text": "Mai: Did you look across the street at all?\nLan: I looked to see if any bikes were coming. I didn't look for you there. Your message said you were by the chair, so I looked at the door next to the shoe repair shop. A woman was standing there with a bag.\nMai: What did you do?\nLan: I put my hand up. She looked at me and put her hand up too. So for a second I thought, “Good. That's her.” Then a man came out of the door, took her bag, and went inside with her.\nMai: And she just left you there with your hand up?\nLan: She did. I think she was being nice. If someone puts up a hand to say hello, what else can you do?\nMai: I'd put mine up too.\nMai: I remember seeing a white car slow down. I thought, “That could be Lan.” But a truck was coming the other way, and for a few seconds all I could see was the side of the truck. By the time it passed, I couldn't tell which white car I'd seen."
+    },
+    {
+     "text": "Lan: Mine was gray.\nMai: Well, there's one thing I got wrong. What could you see from inside the car?\nLan: The glass kept getting wet as fast as I could clear it. Every time a car came toward me, its lights shone on the wet street. I could see the shop door because it was close. Across the street, I saw a row of people under a roof. I couldn't see their faces.\nMai: One of those people was me. I remember the woman next to me asked who I was looking for. I said, “A woman in a car.” She looked out at the street for a bit. Then she said, “Well, that could be anyone.”\nLan: I like her.\nMai: You would. She was laughing when she said it.\nLan: Is that when I called you?\nMai: Yes. I heard my phone and went to pick it up. Then I saw steam coming out from under the lid. I'd left the pot right where the water was falling off the roof. So I moved it back first. I thought it had only taken me a second."
+    },
+    {
+     "text": "Lan: I remember thinking you might not pick up. Then you did, and I said, “I'm right here.”\nMai: And I said, “I'm right here.”\nLan: You said it like you could see me.\nMai: I said it like you could see me! I even held up my free hand, just in case.\nLan: You too? That's two women with their hands up, and I still couldn't find my rider.\nMai: [Laughs] At least the other woman was on the right side of the street.\nLan: [Laughs] The best part is, after you said it, I said, “Where?” And then you said, “Here!”\nMai: I wish I could tell you I said something better than that.\nLan: I wish I could tell you I asked a better question.\nMai: Then I heard a horn. It was so loud I took the phone away from my ear. I heard it through the phone first, and then I heard it in the street.\nLan: That was the bus behind me. I had stopped by the shop, but there wasn't room to get the whole car out of the lane. The curb was right there on my right. The bus driver couldn't get past me on my left because cars were coming the other way."
+    },
+    {
+     "text": "Mai: How long had you been there?\nLan: It felt like a long time, but it was only a few seconds. I thought you'd open the door and get in. Then the bus came up behind me, and I saw a man on a motorbike try to go around us. He got as far as my door. Then he had to put both feet down and wait.\nMai: I had no idea all that was going on.\nLan: Well, how could you? All I'd said was “I'm right here.” I hadn't even told you I was in front of the shop.\nMai: When I heard the horn, I thought, “I'd better get across now, or she'll leave.” I picked up the pot and went back to the curb. Then a bus went past, and I stayed where I was. Was that your bus?\nLan: I think so. I put the phone down and started moving as soon as I had room. The bus went by when I got a little farther up the street.\nMai: For a minute, I thought you might have gone to pick up somebody else."
+    },
+    {
+     "text": "Lan: Oh, no. I still had your ride on my phone. I just had to get the car out of the way. Even if I'd seen you then, I'd have had to move. You'd have needed time to cross, and you'd still have had to open the door with that pot in your hands.\nMai: You make it sound like I was trying to bring a whole kitchen into your car.\nLan: From what you've told me about that lid, I would have opened the door for you.\nMai: I would have been very glad to let you.\nLan: Did you go back under the roof when the bus passed?\nMai: Yes. The woman had gone inside, so I had the dry spot to myself. I could still see the light over the shop door. I kept looking right at it, as if that would help you find me.\nLan: I remember hearing you say, “I can see the shop.” That was after I'd started moving. I thought you meant you were walking up to it.\nMai: I meant I'd been looking at it the whole time. I don't think I said “across the street” once."
+    },
+    {
+     "text": "Lan: And I never said which side I was on. I thought the chair had already done that for us. We'd used it so many times. Even when it was gone, there I was, still counting on it.\nMai: Then you called back. I thought you were going to ask me to cross the street.\nLan: By then I wanted us both to go somewhere else.\nMai: Right. You said, “Can you meet me at the market gate?” And I remember thinking, “Of course. I know where that is.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rider",
+     "def": "A person who goes somewhere in a car someone else drives."
+    },
+    {
+     "word": "booked",
+     "def": "Asked ahead of time for something, like a car ride."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge where the street meets the place people walk."
+    },
+    {
+     "word": "lid",
+     "def": "The top that covers a pot or box."
+    },
+    {
+     "word": "steam",
+     "def": "The white cloud you can see rising from very hot water or food."
+    },
+    {
+     "word": "horn",
+     "def": "The part of a car or bus that makes a loud sound to get people's attention."
+    },
+    {
+     "word": "lane",
+     "def": "A part of the road wide enough for one line of cars."
+    }
+   ],
+   "read_aloud": "The glass kept getting wet as fast as I could clear it. Every time a car came toward me, its lights shone on the wet street. I could see the shop door because it was close. Across the street, I saw a row of people under a roof. I couldn't see their faces.",
+   "questions": [
+    {
+     "q": "Who booked the ride that rainy evening?",
+     "choices": [
+      "Mai's father",
+      "Mai",
+      "Lan's sister",
+      "The food shop worker"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Mai wait for the car?",
+     "choices": [
+      "Inside the market",
+      "Beside the blue chair",
+      "Outside the shoe repair shop",
+      "Across from the shoe repair shop"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why was Mai taking soup home?",
+     "choices": [
+      "Her father had a cold",
+      "Lan asked for some",
+      "She wanted to share it at work",
+      "Her sister was coming over"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did both women say on the phone?",
+     "choices": [
+      "I see you",
+      "Wait for me",
+      "I'm right here",
+      "I'm on my way"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Lan drive away from the shop?",
+     "choices": [
+      "She saw Mai get on the bus",
+      "A bus couldn't get past her",
+      "She had another rider",
+      "She wanted to buy bread"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai booked the ride",
+    "Soup for her father",
+    "Waiting across the street",
+    "Lan by the shop",
+    "Both said right here",
+    "Bus made Lan move"
+   ],
+   "dictation": [
+    "I could see the place where the chair should be.",
+    "The lid didn't fit very well, so I had to hold it down with one hand.",
+    "I put the phone down and started moving as soon as I had room."
+   ]
+  },
+  {
+   "id": "s5-u75-c3",
+   "n": 3,
+   "title": "The Wrong Gate",
+   "pages": [
+    {
+     "text": "Mai: So you left the shoe repair shop. I was across the street with my father's soup, and I couldn't tell which car was yours. What made you say we should meet at the market gate?\nLan: I thought we needed a place I could see from the car. The chair was gone. The shop was closed, and all the doors near it looked the same in the rain. But the market gate had a light over it. I knew I could see that light even with the rain on the front window.\nMai: I remember how glad I was when you said that. I could stop looking at every car and trying to see who was inside.\nLan: And I could stop asking what you could see across the street. Every time you named something, I had to look past a bus or a row of motorbikes to find it.\nMai: So when you said, \"Meet me at the market gate,\" I just said, \"Okay.\" I didn't even ask which one.\nLan: And I didn't think to tell you."
+    },
+    {
+     "text": "Mai: The gate I went to was the one I always used. When I buy food after work, I come down the street by the fish shop. That gate is right in front of me. I can get to the woman who sells soup without walking through the whole market.\nLan: So you thought I meant the gate by the fish shop.\nMai: Yes, but I didn't think of it that way then. If you asked me where I got my soup, I'd say, \"At the market.\" If you asked where I went in, I'd say, \"At the gate.\" In my mind, there was only one gate that mattered.\nLan: Did you know there were others?\nMai: Sure. I'd gone out another entrance once when I couldn't find the person I was shopping with. I came out and saw a street I didn't know. I went right back inside and bought some fruit while I waited for her to find me.\nLan: You do know you can call people when you lose them, right?\nMai: I did call her. She said she was right there."
+    },
+    {
+     "text": "Lan: I had a gate I always used, too. When I came from the shoe repair shop in my car, I had to go with the traffic. The road took me past a line of little shops and then past the wide market gate. I'd picked people up there before. It was the first market gate I saw from the car that evening.\nMai: And my gate was the first one I saw on foot.\nLan: Right. You could take a few steps along the sidewalk toward the fish shop. For me to get to that side, I had to drive in a loop around the market. So when you said, \"Okay,\" I thought you were going to walk around to the gate that was on my way.\nMai: I thought you knew I'd go straight to mine. I could see it from where I'd been standing. I even put my phone in my bag, because I thought the hard part was over.\nLan: I did the same thing. I put my phone down and thought, good, now we're going somewhere we both know."
+    },
+    {
+     "text": "Mai: It took me longer to get there than I thought. I had my bag on one arm and both hands under the pot. I was trying so hard to keep the pot flat that I stepped right into water by the drain. I heard the splash before I felt the water in my shoe.\nLan: Did you lose any soup?\nMai: No. I remember thinking, well, at least one of us is still warm. Then I got under the little awning at the gate. There was just enough room for me and a man with two bags of food. I put the pot down between my feet so I could get my phone out.\nLan: That's when you called me again?\nMai: Yes. I could see the road from under the awning. Every time a car slowed down, I thought it was you. One stopped long enough for me to pick up the pot, and then it went on. I put it down again. By the time you picked up the phone, I was ready to let my father eat the soup right there."
+    },
+    {
+     "text": "Lan: I was already stopped near my gate when you called. I remember looking out and thinking there was nowhere for you to hide. The light over the gate was on, and I could see right through to the shops inside.\nMai: You asked me if I could see a man closing a big door. I said yes. There was a man closing a door near me, too.\nLan: And then I said the man at my gate was wearing yellow.\nMai: Mine was wearing blue. I thought, maybe she can only see him from the back. Then you told me you could see a fruit stand. I could see a woman selling fish. That's when I took a step out from under the awning and looked up and down the street.\nLan: Were you looking for my car?\nMai: I was looking for another gate. I thought you might be close enough that I could wave. But from where I stood, I could only see as far as the fish shop. After that, the road turned, and I couldn't see what was around the corner."
+    },
+    {
+     "text": "Lan: I asked you to tell me what was above your head. I meant a shop name or a sign, anything that would give me a better idea of where you were.\nMai: At first I said, \"Rain.\" I was cold, and I thought you were asking me to go out in it again. Then I looked up from where I was. The awning was low, so I had to bend a little to see past it. There was a big white number on a dark blue sign. I said, \"Two. There's a number two above me.\"\nLan: And I remember saying, \"Oh! I'm at Gate One.\" I'd been looking right at the number on my gate the whole time. I'd never needed to say it to anyone before.\nMai: I must have walked under my number a hundred times. I usually look down there because the ground gets wet from the fish shop. That night I finally looked up, and there it was.\nLan: Once you said the number, I knew where you were. I'd driven past Gate Two many times on my way out of the market."
+    },
+    {
+     "text": "Mai: I picked up the pot as soon as you said you knew where I was. I thought you'd tell me to walk to Gate One.\nLan: I heard you move the phone away from your mouth. I said, \"Stay at Gate Two. Wait under the awning, on the side by the fish shop. I'll come to you.\"\nMai: I remember you said the fish shop. That was the first thing either of us said that made me sure we were talking about the same place.\nLan: You said, \"The fish shop with the light still on?\" And I said yes. I'd seen it when I drove past earlier. I told you I'd have to go around the market, so it would take a few minutes.\nMai: That helped. The last time you said you were coming, I started looking for your car right away. This time I put the pot back down. The man with the bags had left, so I moved over a little. A woman came out of the market and stood beside me to get out of the rain."
+    },
+    {
+     "text": "Lan: When I came around the corner, the fish shop was still bright. I saw the blue sign first. Then I saw two people under the awning, and one of them had a pot between her shoes. I thought, that has to be Mai.\nMai: I saw your car slow down. I waited until you stopped. Then you looked right at me and waved, and I knew I could pick up the pot for the last time.\nLan: You opened the back door and put the pot on the seat before you got in. Then you climbed in after it and held it with both hands.\nMai: It had been on the ground so long that I put my bag under it to keep your seat clean. I think I said hello to you after I did all that.\nLan: You did. Then you asked if I could turn the heat on by your feet.\nMai: Just for the one foot! The other shoe was fine.\nLan: I remember thinking you were very calm for someone who'd spent that long in the rain."
+    },
+    {
+     "text": "Mai: I was in a warm car with all the soup I'd started with. I felt pretty good.\nLan: Did your father ask why you were late?\nMai: He opened the door and said, \"What happened to your shoe?\" I told him I'd been waiting at the wrong gate. He asked which gate, and I said, \"The one by the fish shop.\" He said, \"That's the right gate. That's where you get the soup.\"\nLan: I see where you get it from.\nMai: So do I. I told him you were at Gate One and I was at Gate Two. He got two bowls out while I told him the rest. By the time I sat down, he'd already poured me some soup. He'd been waiting to eat with me.\nLan: Did you tell him you nearly ate it at the market?\nMai: I left that part out. But the next time I went for soup, I looked up as soon as I reached the gate. I saw that big white two and thought about you sitting at Gate One, looking for me under a light I couldn't see.\nLan: I still look for the numbers now, even when I'm driving past the market with nobody to pick up."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "gate",
+     "def": "A place in a wall or fence where people can go in or out."
+    },
+    {
+     "word": "entrance",
+     "def": "A place where you can go into a building or other place."
+    },
+    {
+     "word": "loop",
+     "def": "A path that goes around and comes back near where it began."
+    },
+    {
+     "word": "drain",
+     "def": "A hole or pipe that lets water run away."
+    },
+    {
+     "word": "splash",
+     "def": "The sound water makes when something hits it."
+    },
+    {
+     "word": "awning",
+     "def": "A small cover over a door or window that keeps off rain or sun."
+    }
+   ],
+   "read_aloud": "I put the pot down between my feet so I could get my phone out.\nLan: That's when you called me again?\nMai: Yes. I could see the road from under the awning. Every time a car slowed down, I thought it was you. One stopped long enough for me to pick up the pot, and then it went on.",
+   "questions": [
+    {
+     "q": "Why did Lan think the market gate would be easy to see?",
+     "choices": [
+      "It had a blue chair.",
+      "It had a light above it.",
+      "A man was waving.",
+      "The rain had stopped."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Mai go to the gate by the fish shop?",
+     "choices": [
+      "Her father was there.",
+      "She saw Lan's car there.",
+      "She wanted to buy fish.",
+      "She used that gate often."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Mai read out loud from the sign above her?",
+     "choices": [
+      "The number two",
+      "The number one",
+      "The fish shop's name",
+      "The street name"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Lan tell Mai to wait?",
+     "choices": [
+      "Inside the fish shop",
+      "Back at the shoe repair shop",
+      "Under the awning at Gate Two",
+      "Under the light at Gate One"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What had Mai's father been waiting to do?",
+     "choices": [
+      "Call Lan",
+      "Go to the market",
+      "Clean Mai's shoe",
+      "Eat with Mai"
+     ],
+     "answer": 3
+    }
+   ],
+   "retell_keys": [
+    "A light above the gate",
+    "Mai's usual way in",
+    "Lan at Gate One",
+    "The number above Mai",
+    "Wait by the fish shop",
+    "Lan finds Mai"
+   ],
+   "dictation": [
+    "I could see the road from under the awning.",
+    "There was a big white number on a dark blue sign.",
+    "I'd never needed to say it to anyone before."
+   ]
+  },
+  {
+   "id": "s5-u75-c4",
+   "n": 4,
+   "title": "Room to Pull Over",
+   "pages": [
+    {
+     "text": "Mai: So I read the number over the gate, you found me, and my father got his soup. I thought we'd worked it out. From then on, all you had to do was ask for a gate number, right?\nLan: I thought so too. On the way home, I said to myself, Next time, ask for the number first. Think how much time that will save.\nMai: And how much soup it will save. My father took one look at the wet bag and went to get a bowl. He thought the pot was losing soup.\nLan: Was it?\nMai: No. The rain had filled the bottom of the bag. I could have made him a second soup with what was in there.\nLan: I hope you didn't.\nMai: He didn't ask. So when did you change your mind about the numbers?\nLan: The next morning. I had some time before my first ride, so I went back to the market. I wanted to see where I'd been driving the night before. In the rain, I could see the lights over the gates, but I couldn't see much past them."
+    },
+    {
+     "text": "Mai: Which gate did you go to first?\nLan: Gate 1. I left my car on a side street and walked over with a cup of coffee. As I got there, a delivery truck came out of the gate. I was standing well back, and I still took a step back when it turned.\nMai: That street looks wide when there's nothing on it.\nLan: It does. Then you watch a truck turn. The front went almost all the way across the street before the back was clear of the gate. And while that truck was coming out, another one was waiting to go in.\nMai: Before the shops even opened?\nLan: Some of the doors were still down. The people inside were already at work. A man came out carrying two empty boxes. I asked him if trucks came through there every morning. He put his boxes down, looked at the truck waiting in the street, and said, 'You want to get here earlier if you want to count them all.'\nMai: Did you tell him you only needed to see two?"
+    },
+    {
+     "text": "Lan: I asked him where somebody could wait for a ride. He pointed down the street. A woman was loading boxes onto a truck just inside Gate 1. While we stood there, she came out to move a cart. She said she needed the whole space by the gate to get her boxes out.\nMai: What if I was already at Gate 1 and you were only coming to get me? I'd be ready. You'd stop for five seconds.\nLan: I might get lucky. Or the truck might come out just as you reach for the car door. Even if I can stop for five seconds, you still have to see me, walk over, and get in. With your soup, I'd give it ten.\nMai: At least ten. I had to get the pot onto my knees without lifting it by the lid. And that was after you helped me open the door.\nLan: Right. And you were ready when I got there. Some people are still paying for their food when they tell me they're outside.\nMai: I've been outside in my head while waiting for my change."
+    },
+    {
+     "text": "Mai: What did you see at Gate 2 in the morning?\nLan: Just past the gate, there's a low wall. The street is wider along that wall. There's enough room for me to pull over and still leave space for people to drive past. You were standing there the night before, under that little roof.\nMai: I remember the roof. It kept about half of me dry.\nLan: The dry half was holding the soup, I hope.\nMai: Both hands were. I kept turning the pot every time water ran off the roof. I don't think I looked up until you called my name.\nLan: That's the other thing I saw in the morning. From the driver's seat, I could see the wall before I could see anyone under the roof. But if someone waited by the wall, a driver could stop close enough to see them without holding up the cars behind.\nMai: So Gate 2 got us to the same part of the market. The wall got us close enough to see each other.\nLan: And you could stay under the roof until I stopped."
+    },
+    {
+     "text": "Mai: Let's try it. You're driving. I'm at the market. It's raining, and I have one hand free for my phone. What do you send me?\nLan: 'Please meet me at Gate 2.'\nMai: I'm at Gate 1. I can see the number now. Where do I go?\nLan: I'd say, 'Stay on the market side of the street. With Gate 1 behind you, turn right. Walk to Gate 2.'\nMai: I'd have to turn around to get that right. Wait, let me do it here.\nLan: Are you really getting up?\nMai: Yes. This chair is Gate 1. I'm facing it because I just looked up to read the number. Now I turn my back to it. Oh, that's easy. I was going to go the other way.\nLan: And you didn't have to cross the street. That's the part I'd put first. As soon as people hear that their car is somewhere else, some of them step off the sidewalk to get a better look.\nMai: I nearly did that when I thought I saw you near the shoe repair shop. Then a line of motorbikes went past."
+    },
+    {
+     "text": "Lan: All right. You've walked to Gate 2. What do you see?\nMai: A man selling fruit, three people with wet bags, and two cars that could be yours. One of them just gave me a signal with its lights. I don't know if it was for me.\nLan: I wouldn't ask you to guess. I'd say, 'At Gate 2, wait by the low wall under the roof. I'll call when I stop.'\nMai: That I can follow. I don't have to stand in the street and wave. But why the wall? Wouldn't you just say to get under the roof?\nLan: How many roofs can you see from there?\nMai: Oh, right. The fruit man has one, too. And his is bigger. I'd probably go there if you said only 'the roof.'\nLan: The low wall is the landmark I'd use. It's there every day, and you can see it even when the shops are closed.\nMai: And when you say 'under the roof,' I know which end of the wall you mean. The other end is right out in the rain."
+    },
+    {
+     "text": "Mai: Can we do the phone call now? It's loud where I am. Just give me the message the way you would on the street.\nLan: 'Gate 2. Wait by the low wall. I'll call when I stop.'\nMai: I heard 'gate' and 'wall.' A horn went off right when you said the number.\nLan: Did you just make that sound with your mouth?\nMai: I did. It was a very small truck.\nLan: Then I'd say, 'Gate 2. The number is two.' And I'd give you a moment to say it back. If the call was still hard to hear, I'd send the same words in a message. You could read them when you got under the roof.\nMai: That's better than saying the whole thing louder. When I was talking to you in the rain, I kept missing the first word and trying to work it out while you were still talking.\nLan: I do that too. By the time I think I've worked out what you said, you've said two more things. On a street like that, I'd rather get one short answer. 'I'm at Gate 2.' Then I know we heard each other."
+    },
+    {
+     "text": "Mai: Let's say I get to the wall, but there's a big puddle right where I should wait. I move over to the fruit man for shelter. What do I tell you?\nLan: First, can you still see the wall?\nMai: Yes. I'm five steps away. The fruit man has moved his table back, so there's room for me under his roof.\nLan: Then send me, 'I'm at Gate 2. I'm by the fruit table, five steps from the wall.' I can still pull over by the wall, and when I call, you'll know where to look.\nMai: Better than 'I moved a little.'\nLan: I've had that message. While I'm looking to the right, the person who sent it is looking to the left. We're both looking for a car or a face, and neither of us is looking at the same place.\nMai: If I go back to the wall after I send that message, I should tell you, shouldn't I?\nLan: Yes, or call me if I'm already there. But five steps away is fine. You can wait with the fruit man until the car stops."
+    },
+    {
+     "text": "Mai: We started with one question. Would a gate number fix the problem for every rider? Now I'm thinking about that woman with the boxes. If you'd told me to wait at Gate 1 that morning, I'd have done it. I'd have stood right where she needed to work.\nLan: And you could have read me the right number, and I'd still have had to drive past. But at Gate 2, I know where I can pull over. I can give you a place to wait before you even leave the market.\nMai: Let me try being you for a second. 'Meet me at Gate 2. Wait by the low wall under the roof. I'll call when I stop.' How was that?\nLan: Good. Now I'm going to be you. 'I'm at Gate 2. I've got my soup.'\nMai: You forgot to say it's for your father.\nLan: I'll tell you when I get in. I'm saving my dry hand for the phone.\nMai: Fair. Did you start sending that message to people the very next day?\nLan: I tried it myself first. Then I wanted to know what the other drivers would make of it."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "delivery",
+     "def": "Taking things to a person or place."
+    },
+    {
+     "word": "loading",
+     "def": "Putting things into or onto a car, truck, or other thing that carries them."
+    },
+    {
+     "word": "puddle",
+     "def": "A small area of water on the ground."
+    },
+    {
+     "word": "signal",
+     "def": "A sound, light, or move that tells someone something."
+    },
+    {
+     "word": "landmark",
+     "def": "A thing you can see easily that helps you find a place."
+    },
+    {
+     "word": "shelter",
+     "def": "A place that keeps you out of the rain or wind."
+    }
+   ],
+   "read_aloud": "Just past the gate, there's a low wall. The street is wider along that wall. There's enough room for me to pull over and still leave space for people to drive past. You were standing there the night before, under that little roof.",
+   "questions": [
+    {
+     "q": "When did Lan go back to the market to look at the gates?",
+     "choices": [
+      "Later that night",
+      "The next morning",
+      "The next week",
+      "Before she got Mai"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Lan avoid stopping at Gate 1?",
+     "choices": [
+      "The gate is closed.",
+      "There are no lights.",
+      "She can't read the number.",
+      "Trucks need the space."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where does Lan ask Mai to wait at Gate 2?",
+     "choices": [
+      "By the low wall",
+      "Across the street",
+      "Behind a truck",
+      "At the shoe repair shop"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What sound makes Mai miss the gate number in their practice call?",
+     "choices": [
+      "Rain on the roof",
+      "A phone ringing",
+      "A horn",
+      "A cart going past"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In their practice, why does Mai move to the fruit table?",
+     "choices": [
+      "She wants to buy fruit.",
+      "There's a puddle by the wall.",
+      "Lan has already stopped there.",
+      "The fruit man calls her over."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Back the next morning",
+    "Trucks at Gate 1",
+    "Room at Gate 2",
+    "Low wall and roof",
+    "Short calls and messages",
+    "Puddle by the wall"
+   ],
+   "dictation": [
+    "I left my car on a side street and walked over with a cup of coffee.",
+    "I can give you a place to wait before you even leave the market.",
+    "I don't have to stand in the street and wave."
+   ]
+  },
+  {
+   "id": "s5-u75-c5",
+   "n": 5,
+   "title": "One Clear Place",
+   "pages": [
+    {
+     "text": "Mai: Last time, we talked about the two market gates. I was at Gate Two with a pot of soup. You were at Gate One, where you had room to pull over. Tell me you didn't go back the next day just to prove you were right.\nLan: I went back to see what I'd missed. From my car, Gate One seemed like the place anybody would choose. Then I walked through the market. If you buy fish where you buy it, Gate Two is right there when you come out.\nMai: And I always buy fish from the same woman. She starts getting my bag ready before I've said hello.\nLan: So of course you went that way. I needed to tell you which gate before you started walking.\nMai: You tried a few ways to say it. Which one did you keep?\nLan: Meet me outside Gate One, under the big number one. Look for a white car.\nMai: I'd have understood that. I might even have made it there with both shoes dry.\nMai: How did you get the other drivers to use it?"
+    },
+    {
+     "text": "Lan: I sent it to the group where we talk about work. Most days we tell each other things like, 'There's a truck across the road. Go the other way.' So I wrote, 'Here's what I'm sending people at the market now,' and put my message under it.\nMai: Did anyone write back?\nLan: One man said, 'My car's green. Do I have to paint it?'\nMai: I'd have told him yes and waited to see what he said.\nLan: I told him I'd pay for the first can. Then a woman asked if she could keep the words on her phone. I said that was what I did. I only had to change the color if I was driving another car.\nMai: Did you tell them how you'd come up with it?\nLan: I said I'd spent ten minutes looking for a woman with a pot of soup.\nMai: You could have told them she was quite nice once you got her in the car.\nLan: A few days later, I got a ride request from the market. I sent the message and got one back right away. The woman said, 'Okay, I'll look up.'"
+    },
+    {
+     "text": "Mai: That's a good answer.\nLan: It was. I could tell she knew what to look for. I drove up and there was a woman under the one, holding a bag in each hand. She looked at my car and lifted one bag a little. I put my hand up so she knew I'd seen her.\nMai: And that was it?\nLan: That was it. When I opened the back door for her, she said, 'I'm glad they put those numbers up high. I could see the one over everybody's heads.'\nMai: Had she ever been there before?\nLan: First time. Her sister had told her there was a woman inside who sold good rice. She found the rice, bought more than she meant to, and found me on the first try.\nMai: I go there twice a week and it took me two tries.\nMai: What did you say when she told you it was her first time?\nLan: I said, 'Oh, I thought you knew the market.' She said, 'I know the rice woman now. She said I should bring a bag with wheels next time.'"
+    },
+    {
+     "text": "Mai: How much rice did she buy?\nLan: Enough that she asked me to leave the bags on the floor. She didn't want one to fall off the seat and land on her foot.\nMai: I'd do the same. Did you tell the drivers about her?\nLan: Yes. I wrote that a woman who'd never been there found the car without a phone call. Later that day, another driver said he'd tried it too. His rider was already under the number when he got there.\nMai: You must have been pleased.\nLan: I was. I used to send 'I'm here' as soon as I could see the market. Then I'd sit in the car with the phone in my hand. That day I put the phone down and just watched for her.\nMai: I still want to know what happened to the blue chair. I thought someone might have carried it inside when the rain started.\nLan: So did I. The next time I saw the shop open, I went over. The owner was sitting on a low stool with a shoe in his lap. Someone had used chalk to draw a little flower on the sidewalk, right where the chair used to be."
+    },
+    {
+     "text": "Mai: And you asked him where it was?\nLan: I asked if the rain had done something to it. He put the shoe down and said, 'What do you mean? It's at my house.' He'd taken it home before the rain started.\nMai: Did he know how many people met there?\nLan: He knew people sat in it. He said once a man sat down with a cup of coffee and stayed so long that people started bringing their shoes to him.\nMai: What did the man do?\nLan: He sent them inside. He was very good for business that morning.\nMai: Why did he take it home that day?\nLan: He said that after dinner, people on his street come out to sit and talk. The woman next door brings tea in a thermos. Somebody always has an extra cup. They used to call to him to come out, and he'd stand there talking until his feet hurt.\nMai: He fixes shoes all day. You'd think he'd have something to say about that.\nLan: He did. He said, 'My shoes are fine. I've just got old feet.' So now he puts the blue chair by his front door. He says he can sit down with his tea and stay until the neighbors run out of things to say."
+    },
+    {
+     "text": "Mai: And when is that?\nLan: He says it hasn't happened yet.\nMai: Did you tell him you'd been looking for the chair in the rain?\nLan: I told him I'd been looking for you. He said, 'Well, if I'd known about the soup, I might have waited too.'\nMai: My father would have given him a bowl.\nLan: How was the soup, by the way? After all that, I never asked.\nMai: Still warm. My father took one look at my wet legs and went to get me a towel. When he came back, I was trying to pull a bit of wet tape off the lid. I'd put it there to keep the lid on my pot. In the end he got it open with the end of a spoon.\nLan: Did he ask why you were late?\nMai: Yes, but he was already eating by the time I got to the second gate. I told him about the chair the next day. He said, 'That blue one? I've sat in it.'\nLan: Of course he had.\nMai: He remembers the owner coming out to move the chair a little to the left so he could stay in the shade. Dad was waiting for me to finish buying fish."
+    },
+    {
+     "text": "Lan: How long did that take?\nMai: Long enough for him to know the owner's name when I came back.\nMai: All right, before we finish, I'd like to book another ride. Just pretend. I've come out of the market and I'm looking down at my phone. I write, 'I'm at the gate.'\nLan: I'd write, 'Can you see a number above you?'\nMai: Hang on, I have to get my eyes off my phone. Yes. It's a two.\nLan: Then I'd know where you were. I'd say, 'Can you walk to Gate One? I have room to stop there.'\nMai: I can today. I've only got a little bag. If I had that full pot again, I might ask if there was somewhere closer.\nLan: And I'd ask what you could see near you. We could see if there was another place I could stop. Today you've got your little bag, so let's use Gate One.\nMai: All right. I'm walking. Don't go anywhere.\nLan: I'm sitting here with you. Where would I go?\nMai: I'm trying to give the people listening a sense of the street, Lan. At least make a little car sound."
+    },
+    {
+     "text": "Lan: You'll have to do your own car sound. Ready for my message? Meet me outside Gate One, under the big number one. Look for a white car.\nMai: Wait. I'm inside the market. When I get to the number, do I go through the gate?\nLan: Yes. Go through the gate to the street, then wait on the sidewalk. I'll pull over on your side.\nMai: Good. There are white cars on the other side too. I'd rather stay where I am than try to read all their plates.\nLan: Stay there. I'll stop close enough for you to read mine without stepping into the street.\nMai: Okay, I'm outside Gate One, under the big number one. I'm still on the market side of the street.\nLan: That's where I'm coming. Outside Gate One, on the market side. White car.\nMai: I know where to stand, and you know where I'll be. That feels good. I'm going to put my phone in my bag now.\nLan: Make sure you can still hear it.\nMai: It's a very small bag."
+    },
+    {
+     "text": "Lan: Okay, I've pulled over. What do you do when you see my white car?\nMai: I check the plate. Then I come to the back door and say, 'Lan?'\nLan: And I say, 'Mai? Have you got soup today?'\nMai: No soup today. But now that you've asked me twice, I'll bring you some next time.\nLan: I'll hold you to that. Where shall I pick you up?\nMai: Outside Gate One, under the big number one. I'll be on the sidewalk on the market side. You'll be in the white car.\nLan: Right. See you there.\nMai: Listen to us. We got all the way through that without either of us saying 'I'm right here.'\nLan: You wanted to, though. I could see it on your face.\nMai: I did. I also wanted to ask if I could sit down while I waited.\nLan: There's a bench just inside the market. Call me when you're ready to come out.\nMai: There you go. Thanks for coming to talk with me, Lan. And thanks for the ride home."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stool",
+     "def": "A seat with no back."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick you can use to write or draw."
+    },
+    {
+     "word": "thermos",
+     "def": "A bottle that keeps a drink hot or cold."
+    },
+    {
+     "word": "tape",
+     "def": "A thin strip that sticks to things and can hold them together."
+    },
+    {
+     "word": "bench",
+     "def": "A long seat for two or more people."
+    }
+   ],
+   "read_aloud": "First time. Her sister had told her there was a woman inside who sold good rice. She found the rice, bought more than she meant to, and found me on the first try.\nMai: I go there twice a week and it took me two tries.",
+   "questions": [
+    {
+     "q": "How did Lan share her new message with the other drivers?",
+     "choices": [
+      "She left a note on a car.",
+      "She wrote it in their group.",
+      "She read it on the podcast.",
+      "She put it above the gate."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why had the woman come to the market for the first time?",
+     "choices": [
+      "To meet her sister",
+      "To get a shoe fixed",
+      "To buy a pot",
+      "To buy rice"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did the shop owner take the blue chair?",
+     "choices": [
+      "To his home",
+      "To Gate One",
+      "To his neighbor's shop",
+      "To the fish stand"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the shop owner want the chair at home?",
+     "choices": [
+      "He wanted to fix it.",
+      "He needed a place for his shoes.",
+      "He wanted to sit with his neighbors.",
+      "He wanted to give it to Mai."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where do Mai and Lan agree to meet at the end?",
+     "choices": [
+      "Inside Gate Two",
+      "Outside Gate One, on the market side",
+      "Across the street from Gate One",
+      "In front of the shoe repair shop"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lan shares the message",
+    "A first market visit",
+    "A ride without calls",
+    "The chair goes home",
+    "Tea with the neighbors",
+    "One clear meeting place"
+   ],
+   "dictation": [
+    "I needed to tell you which gate before you started walking.",
+    "He'd taken it home before the rain started.",
+    "I'll be on the sidewalk on the market side."
+   ]
+  }
+ ]
+}

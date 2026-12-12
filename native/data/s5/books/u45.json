@@ -1,0 +1,632 @@
+{
+ "unit": 45,
+ "title": "The Long Way Home",
+ "kind": "Realistic fiction",
+ "names": [
+  "Minh",
+  "Lan",
+  "Hoa"
+ ],
+ "keys": [
+  "Tired after being sick",
+  "The missed green light",
+  "Rent due on Friday",
+  "Lan hears the truth",
+  "Hoa drives to market",
+  "More time to pay",
+  "Short mornings at work",
+  "The road by the river"
+ ],
+ "journal": [
+  "What goes through Minh's mind before he turns down the last ride?",
+  "When work and your health both need your time, who can you talk to? Write what you might say.",
+  "Why do you think Hoa tells Minh about the time she needed help with rent?",
+  "Think of a busy street you drive on for work. How does it feel to drive there when you're tired?"
+ ],
+ "opinion": [
+  "Do you think Minh should have gone home as soon as someone honked? Why?",
+  "Do you think it was easier for Minh to talk about money or about the green light? Why?",
+  "Do you think it was a good idea for Minh to call the landlord himself? Why?",
+  "Do you think Minh felt good about turning down the ride across the city? Why?"
+ ],
+ "summary_prompt": "Summarize the whole story in your own words, from the green light to the ride along the river.",
+ "model_summary": "Minh goes back to driving after being sick. He needs money for the rent, but he is so tired that he misses a green light. At home, he tells his wife, Lan, what happened. They count their money and see that they are short. Lan goes to the clinic with him the next morning. A few days later, his friend Hoa drives him to the market and tells him about a time she needed help with rent. Minh asks his landlord for more time to pay, and the landlord says yes. When Minh feels better, he starts driving for short mornings. He turns down a ride across the city when he knows he's had enough for the day. By the next Friday, he has earned the rest of the rent. Then he picks up Hoa, and they take the long way home along the river.",
+ "chapters": [
+  {
+   "id": "s5-u45-c1",
+   "n": 1,
+   "title": "One More Ride",
+   "pages": [
+    {
+     "text": "On Thursday morning, Minh sat on the edge of the bed and put on one shoe. Then he sat there with the other shoe in his hand. From the kitchen came the sound of Lan cutting an apple. He could tell when she got to the hard part in the middle because the knife hit the board twice.\n“You want half?” she called.\n“I'll take it with me.”\nLan came to the door with the apple on a little plate. “Where are you going?”\n“Work.” He pulled on the other shoe. “I feel better today.”\n“You do look better,” she said. She sat down beside him and took a piece of apple for herself.\nIt was the first morning in a week that Minh had wanted to eat breakfast. He had been sick since the weekend. For two days, even a walk from the bed to the kitchen had felt like a long way. Now he could make it to the kitchen and back with a cup full of tea. Surely he could sit in a car and drive.\nOn the kitchen table was a white envelope with RENT written across the front. Minh had put some money in it before he got sick. Lan had added what she could. The rent was due Friday, and last night he had counted the money twice. After the second time, he had put it away before Lan came in to turn off the light."
+    },
+    {
+     "text": "“How long will you be out?” she asked.\n“I'll see how the morning goes.”\n“Take some lunch, then. There's rice in the pot.”\nMinh filled a small box with rice and a piece of chicken. Lan put the rest of the apple in a bag for him. As he picked up his keys, she slipped the bag into his free hand.\n“Call me if you come back for lunch,” she said. “I'll heat up some soup.”\nIn the car, Minh set the food on the seat beside him and opened the app on his phone. A ride came up before he had even started the car. It was a short one, from a house near his own to a shop across town. He took it.\nHis first passenger was a woman with a paper bag that she held in both hands. As she got into the back seat, she said, “Could you go easy around the corners? I've got a cake in here.”\n“I can do that,” Minh said. “Is it someone's birthday?”\n“Mine. If I wait for my sons to get me a cake, I'll be waiting till next year.”"
+    },
+    {
+     "text": "Minh laughed. At the shop, he got out and held the door while she carried the cake inside. She called back to thank him, and he wished her a happy birthday. For a little while, work felt the way it used to.\nHe took two more rides that morning. After the third, he parked by a small park and ate his lunch. A man threw a ball for a dog that brought it back every time but wouldn't let go. Minh watched them for a while. When he looked down, his hand was still holding a bite of chicken over the box. He ate it, shut the box, and closed his eyes for a minute.\nMinh woke when the sun moved across his face. The man and the dog were gone. He checked the time and saw that he had been sitting there for almost half an hour. He drank some water and waited until he felt more awake. Then he took a ride to a street with tall brick buildings.\nAfter he dropped off his passenger, Minh stopped at a red light. He knew this corner well. On Sunday mornings, people bought flowers on one side and hot bread on the other. Today, a man outside the bread shop was moving a chair into the sun. Minh watched him walk back inside."
+    },
+    {
+     "text": "Someone behind him honked. Minh looked up. The light was green. The space in front of him was empty, and he had no idea how long it had been that way. He drove through the light with both hands tight on the wheel.\nAt the next corner, he turned into a quiet street and pulled over to the curb. He put the car in park. His hands stayed on the wheel.\nHis phone rang. It was Lan.\n“Hi,” he said.\n“Can you talk?”\n“Yeah. I'm parked.” He took one hand off the wheel and put it on his leg.\n“Did you eat the chicken?”\n“I did.”\n“Good. I found a piece of paper in the rice pot. I think it was part of the bag.”\nMinh gave a little laugh. “Well, I didn't find any in mine.”\n“Are you coming home soon?”\nHe looked down the street. There was a blue house at the end of it, with a little boy's bike on its side in the grass. Minh could see the front wheel turning in the wind. He almost told Lan about the light. He even opened his mouth to say it."
+    },
+    {
+     "text": "“One more ride, then I'll come home.”\n“Okay,” Lan said. “I'll be here.”\nAfter the call, Minh put the phone down beside the box that had held his lunch. He could hear a woman calling the little boy in for something to eat. The boy yelled that he was coming. A moment later, he ran out to get his bike.\nMinh picked up his phone to see what he had made that day. He looked at the total and tried to picture the money in the envelope at home. He could remember the five-dollar bills at the bottom, but he kept losing his place when he tried to add them to the money from the rides.\nHis phone made a soft sound. A new ride had come in. The person was waiting outside a store just two streets away. They wanted to go all the way to the other side of town. The fare was twenty-eight dollars.\nHe read the number again. Twenty-eight dollars would make a real difference. With that money in the envelope, he could sit down with Lan after dinner and tell her he had had a pretty good first day back. And tomorrow he could go out early, when he felt his best."
+    },
+    {
+     "text": "He moved his finger over the button. He had driven to that part of town more times than he could count. Still, when he tried to picture the way there, he kept seeing the green light.\nThe phone made the sound again. The person at the store might be standing outside with two bags of food, waiting for a car. Minh thought of the woman with the cake and the care he had taken at each corner. That had been this morning. It felt like another day.\nHe looked at the fare a little longer. Then he pressed the button to turn down the ride. The number went away. He closed the app and set the phone on the seat. For a few seconds, he sat so still that he could hear a leaf moving along the side of the car.\nThe boy's bike was gone from the grass. Beyond the blue house, a woman in an upstairs window shook out a white cloth and drew it back inside. Minh took a drink of water. Then he found Lan's number and sent her a short message.\n“I'm coming home now.”\nHe waited for her answer before he started the car. It came while he was putting the top back on his water bottle.\n“Good. The soup's still warm.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "envelope",
+     "def": "A paper cover that holds a letter or money."
+    },
+    {
+     "word": "rent",
+     "def": "Money you pay to live in a place that belongs to someone else."
+    },
+    {
+     "word": "app",
+     "def": "A program on a phone that lets you do something."
+    },
+    {
+     "word": "passenger",
+     "def": "A person riding in a car, bus, or train that someone else drives."
+    },
+    {
+     "word": "honked",
+     "def": "Made a loud sound with a button in the car to get someone's attention."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge of a street where it meets the place people walk."
+    },
+    {
+     "word": "fare",
+     "def": "The money paid for a ride."
+    }
+   ],
+   "read_aloud": "Someone behind him honked. Minh looked up. The light was green. The space in front of him was empty, and he had no idea how long it had been that way. He drove through the light with both hands tight on the wheel.",
+   "questions": [
+    {
+     "q": "Why did Minh go back to work on Thursday?",
+     "choices": [
+      "He wanted to buy a cake.",
+      "He wanted to earn money for the rent.",
+      "He needed to pick up Lan.",
+      "He had to take his car to a shop."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the first passenger ask Minh to do?",
+     "choices": [
+      "Wait outside her house.",
+      "Stop to buy some bread.",
+      "Open the window.",
+      "Go easy around the corners."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What made Minh look up at the green light?",
+     "choices": [
+      "A driver behind him honked.",
+      "Lan called him.",
+      "A man moved a chair.",
+      "His phone made a sound."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Minh tell Lan when she called?",
+     "choices": [
+      "He was already home.",
+      "He wanted her to come get him.",
+      "He would come home after one more ride.",
+      "He had enough money for the rent."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Minh do when the ride for twenty-eight dollars came in?",
+     "choices": [
+      "He took it right away.",
+      "He looked at the fare for a while and turned it down.",
+      "He asked Lan what to do.",
+      "He drove to the store to wait."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Back at work",
+    "Rent due Friday",
+    "A passenger with cake",
+    "The green light",
+    "Lan calls Minh",
+    "Turns down the ride"
+   ],
+   "dictation": [
+    "Minh had put some money in it before he got sick.",
+    "He drove through the light with both hands tight on the wheel.",
+    "He closed the app and set the phone on the seat."
+   ]
+  },
+  {
+   "id": "s5-u45-c2",
+   "n": 2,
+   "title": "The Money on the Table",
+   "pages": [
+    {
+     "text": "Minh put his keys on the table and missed. They fell to the floor.\nFrom the kitchen, Lan said, “That sounds like you.”\n“Who else drops his keys?”\n“You drop them in the same place every time.”\nHe bent to pick them up. For a moment, he stayed down there, one hand flat on the floor. Then he took the keys and sat in the nearest chair.\nLan came in with two bowls of soup. “Did you get that last ride?”\n“One came up. I turned it down.”\nShe set a bowl in front of him. “Was it going far?”\n“I didn't even look where it was going. I just looked at the fare.”\nThe soup was still too hot to eat. He held the bowl with both hands anyway. All day, he had wanted to get home. Now that he was there, he had to tell Lan how little he had made.\n“Let's eat first,” she said. “The money will still be there when we're done.”\nAfter they ate, Lan brought the envelope from the kitchen. Minh moved the bowls to one end of the table. She took the money out and laid the bills down, one at a time, with their corners lined up. Minh added what he had made that day."
+    },
+    {
+     "text": "They counted the money twice and got the same number both times. They had two million six hundred thousand. The rent was three million. On Friday, they would still be four hundred thousand short.\nMinh reached for the smallest pile.\n“I counted those,” Lan said.\n“I know.” He picked them up anyway. Some of the bills were folded in half. He opened each one and pressed it flat with his hand.\n“Still the same?” she asked when he finished.\n“Still the same.”\nRain began to fall outside. A car went by, and its lights moved across the wall above Lan's head. Minh thought of the car behind him at the green light. He put the money down.\n“Something happened today,” he said.\nLan waited for him to go on.\n“I was at the light by the market. I stopped for the red. Then somebody honked.”\n“People honk there all the time.”\n“I know. I thought he wanted me to move before the light changed. I was going to wave at him to wait. Then I looked up, and it was already green.”"
+    },
+    {
+     "text": "“How long had it been green?”\n“I don't know. Long enough for the man to honk again. I drove through, and at the next corner I pulled over.”\n“Is that where you were when I called?”\nHe nodded. “I kept thinking about how I'd been looking right at it. I could see the light. It just took me so long to understand what I was seeing.” He rubbed his hands on his pants. “It scared me, Lan.”\nShe took her hand off the envelope. “I wish you'd told me when I called.”\n“I thought you'd ask me to stay home.”\n“I would have,” she said.\nMinh looked at the money. “Four hundred thousand. I kept doing the math in my head. A few good rides tomorrow, maybe a few more on Friday.”\n“Were you doing the math at the light?”\n“No. I wasn't thinking about anything. That's the part I can't stop thinking about.”\nLan rested her arms on the table. One of her sleeves was wet from washing the bowls. She rolled it up while he talked.\n“When you called, I wanted to tell you,” he said. “Then you asked if I was coming home, and I heard myself say, ‘One more ride.’ Like I'd already decided.”"
+    },
+    {
+     "text": "“You could've called me back.”\n“I could have.”\nRain hit the window harder. Neither of them got up to close it.\n“Will you go to the clinic with me tomorrow?” he asked.\n“Yes.”\n“I don't want to drive there.”\n“We can take the bus.”\nHe slid the money into the envelope. A corner of one bill caught on the paper. Lan held the envelope open while he pushed the last bill in.\nIn the morning, Minh woke up at the time he usually left for work. For a few seconds, he thought he could get dressed and be out the door before the roads got busy. Then he remembered the man who had honked.\nLan was already up. She was at the door in her work shoes, looking down at her phone.\n“My sister can open the shop for me,” she said. “I told her I'd be there later.”\nAt the bus stop there was just one seat. Minh waited for Lan to take it, but she stayed on her feet, so he sat. When the bus arrived, there were seats for both of them. He let Lan have the window."
+    },
+    {
+     "text": "At the light by the market, the bus stopped. Minh watched the red light until it turned green. The bus stayed where it was. He leaned out into the space between the seats. A woman was still crossing the road, holding a little boy's hand. The driver waited until both of them reached the other side.\nAt the clinic, Lan took a number from a woman at the front desk. Their number was twenty-eight. A voice called twenty-one just as they sat down.\n“I should write down what I want to ask,” Minh said.\nLan gave him her phone. He typed, ‘When can I go back to work?’ He read it once, took out the last four words, and put in some new ones. Then he handed the phone back to her.\n“You want me to ask for you?” she said.\n“No. Just show me what I wrote if I get talking and forget.”\nWhen the doctor called his name, Minh got up quickly. By the time he reached the door, he had slowed down enough for Lan to catch up."
+    },
+    {
+     "text": "Inside, the doctor asked when he had been sick and how he felt now. While she checked his pulse at his wrist, he told her he felt pretty good in the mornings. He started to leave it there. Then he told her about the light.\n“Did you feel dizzy?” the doctor asked.\n“No. I felt like I'd been up all night, but I'd slept.”\n“What did you do when you pulled over?”\n“I sat for a while. Then I drove home.”\n“Did you feel better by then?”\nMinh thought about it. “I felt better because I knew where I was going. I don't know if I was really less tired.”\nThe doctor wrote something down. Lan had her phone in her lap, but Minh found he could remember the words he'd put in it.\n“How can I tell when I'm ready to drive again?” he asked.\nThe doctor set down her pen. “For now, I want you to stay off the road while we find out what's making you so tired. Let's talk again in a few days about how you're doing.”"
+    },
+    {
+     "text": "Minh had hoped she might give him a day he could circle on the wall calendar. He almost asked if Friday was possible. Then he looked over at Lan. She had put her phone away.\n“What do we do today?” he asked.\nWhen they came out of the clinic, the rain had stopped. Lan started toward the bus stop, then turned when she saw Minh standing by the door.\n“I can wait here with you,” she said.\n“Won't your sister need you at the shop?”\n“She knows how to sell a shirt without me.”\nThey went as far as the first corner and sat on a low wall in the sun. Across the street, a man was setting a row of yellow chairs outside a small food shop. One chair had a short leg. He tried it in two places before he found a spot where it stood steady.\n“I keep thinking about Friday,” Lan said.\n“Me too.”\n“Do you want to count it again when we get home?”\nMinh smiled. “It might have changed while we were out.”\n“I left it on the table. It can wait till you've had some lunch.”\nTheir bus went by while they sat there. Minh watched it go past the corner.\n“Let's take the next one,” he said.\nLan moved a little closer to him on the wall."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "clinic",
+     "def": "A place where you can go to see a doctor."
+    },
+    {
+     "word": "dizzy",
+     "def": "Feeling like you or the room is going around, even when you are still."
+    },
+    {
+     "word": "pulse",
+     "def": "The beat you can feel in your body each time your heart moves."
+    },
+    {
+     "word": "wrist",
+     "def": "The part of your body between your hand and your arm."
+    },
+    {
+     "word": "steady",
+     "def": "Firm in one place, without moving from side to side."
+    }
+   ],
+   "read_aloud": "“I should write down what I want to ask,” Minh said. Lan gave him her phone. He typed, ‘When can I go back to work?’ He read it once, took out the last four words, and put in some new ones.",
+   "questions": [
+    {
+     "q": "How much more money did Minh and Lan need for the rent?",
+     "choices": [
+      "Three million",
+      "Two million",
+      "Four hundred thousand",
+      "One hundred thousand"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What scared Minh about the green light?",
+     "choices": [
+      "He took too long to understand what he saw.",
+      "The light went out while he was driving.",
+      "A car hit him from behind.",
+      "Someone ran across the road."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why didn't Minh tell Lan what happened when she called?",
+     "choices": [
+      "He wanted her to count the money first.",
+      "He had forgotten what happened.",
+      "He thought she was already asleep.",
+      "He thought she would ask him to stay home."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Minh and Lan get to the clinic?",
+     "choices": [
+      "They walked.",
+      "They took the bus.",
+      "Minh drove.",
+      "Lan drove."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Minh ask the doctor?",
+     "choices": [
+      "How much does the visit cost?",
+      "Why do people honk at the market?",
+      "How can I tell when I'm ready to drive again?",
+      "Can Lan go back to work now?"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Count the rent money",
+    "Tell Lan what happened",
+    "Afraid to stay home",
+    "Take the bus",
+    "Ask about driving again",
+    "Wait for the next bus"
+   ],
+   "dictation": [
+    "The soup was still too hot to eat.",
+    "A car went by, and its lights moved across the wall above Lan's head.",
+    "Their bus went by while they sat there."
+   ]
+  },
+  {
+   "id": "s5-u45-c3",
+   "n": 3,
+   "title": "The Passenger Seat",
+   "pages": [
+    {
+     "text": "On Thursday morning, Minh stood at the kitchen window and watched people go to work. A man ran down the street with his shirt half open. A woman stopped to take a stone out of her shoe. Minh could hear his car keys when he put his hand in his pocket. He had put them there after breakfast without thinking.\nHis phone rang. It was Hoa.\n\"I'm going to the market,\" she said. \"Want to come?\"\n\"I think I can walk that far today.\"\n\"I was offering you a ride. You can do your walking when we get there.\"\nMinh looked down at the street again. He did feel better. He had made breakfast, washed the cups, and stood at the window for a good ten minutes. Yesterday, after he and Lan came back from the clinic, he had gone straight to bed.\n\"All right,\" he said. \"Give me five minutes.\"\nHe went to get a bag for the market. On his way out, he took the car keys from his pocket and set them on the kitchen table.\nHoa reached over to open the door for him. There was a blue bag at his feet, with a long green leaf coming out of the top."
+    },
+    {
+     "text": "\"What's that?\" Minh asked.\n\"Something my sister left in my car. I'm taking it to her before it dies.\"\n\"How long has it been there?\"\n\"Long enough for you to mind your own business.\"\nMinh laughed. It felt good to laugh without getting tired halfway through. Hoa waited while he moved the bag and put on his seat belt. Then she pulled out into the street.\nAt the first corner, Minh almost told her to turn left. He took that street when he was working because there was usually less traffic. But Hoa went straight, and Minh let his hand fall back into his lap. They had all morning.\nAt a red light, he looked out at a man washing the pavement in front of his shop. The water ran around the man's feet and down to the corner. Minh had waited at that light a hundred times. He had never seen the man.\nA little farther on, Hoa slowed down to let a woman cross the street. Minh saw a small bakery on the other side. Its shutters were open, and a woman inside was setting out little round cakes. Each one had a dark brown top."
+    },
+    {
+     "text": "\"Lan loves those,\" he said.\n\"The sweet ones with the soft middle?\"\n\"Yes. When she buys two, she tells me one is for me. Then she asks for a bite of mine.\"\n\"How big a bite?\"\n\"Big enough that I ought to ask for a bite of hers first.\"\nHoa laughed and started the car again. Minh turned his head to get one more look at the shop. He knew the narrow street beside it. He knew the tree out front and the place where water stood in the road after it rained.\n\"How long has that shop been there?\" he asked.\n\"Years. My sister used to buy cakes there when her boy was little. He's taller than me now.\"\nMinh had driven past that shop for years. From the passenger seat, he could look long enough to see what was in the window.\nAt the market, Hoa went to find her sister. Minh took his bag and walked down the first row of tables. He bought eggs and some greens for dinner. The woman who sold him the eggs gave him a small receipt. He put it in his pocket with his change."
+    },
+    {
+     "text": "He had planned to go all the way to the fish tables. But halfway there, he began to feel the weight of the bag in his hand. There were only six eggs and some greens in it. He moved the bag to his other hand and sat down on a low wall near the door.\nFor a moment he was angry. That morning, standing at the window, he had felt almost like himself. He wanted the feeling back. He watched a man carry two full bags out of the market, one in each hand. Then he set his own bag between his feet.\nWhen Hoa found him, she sat beside him. She had a brown paper bag and two cold bottles of water.\n\"Did you get what you came for?\" she asked.\nMinh looked down at the greens. \"Enough for dinner.\"\nHoa handed him a bottle. For a while they sat and watched people come and go. Then she opened her paper bag and took out two small oranges.\n\"My sister always gives me something when I go over,\" she said. \"Even when I go there to give her something.\""
+    },
+    {
+     "text": "\"Did she want the plant back?\"\n\"She said it looked better when she left it with me.\" Hoa began to open an orange with her fingers. \"There was a month when I had to ask her for help with the rent. I went over to her place twice before I got the words out. The first time I washed all her dishes and went home.\"\nMinh turned his bottle in his hands. \"What did she say when you asked?\"\n\"She asked how much I needed. I'd spent two days trying to think of what to say, and that was her first question. I had the number right there in my head.\"\nShe held out half the orange. Minh took it. He ate one piece slowly and wiped his hands on his pants.\n\"Friday's tomorrow,\" he said. \"I'm still short.\"\nHoa waited until he looked up. \"Have you told your landlord?\"\n\"I keep thinking I'll have the money by the time I talk to him.\"\n\"Do you think you'll have it tomorrow?\"\nMinh looked at the people walking past them. A woman had stopped to count her change. She counted it again, then closed her hand around it."
+    },
+    {
+     "text": "\"I don't see how,\" he said. \"I thought I'd be back at work by now.\"\nHoa stayed beside him until he finished his water. When they got up, Minh picked up his own bag. It felt lighter after he had been sitting for a while. He and Hoa walked back to the car at the same slow speed.\nOn the way home they passed the bakery again. A man came out with a small white box. Minh watched him carry it with both hands. Then he looked up at the shop sign and said the name once to himself so he could remember it.\nWhen Hoa stopped in front of his building, Minh thanked her and reached for the door. Then he sat back and told her how much he was short.\nThat evening, Lan came into the kitchen and found Minh looking at his phone. The eggs were cooking. He had washed the greens and left them by the sink.\n\"I saw where they sell those cakes you like,\" he said.\n\"By the market? I've told you about that place.\""
+    },
+    {
+     "text": "\"You have?\"\n\"You were driving both times. The second time you said, 'Tell me when we get home.' So I ate the cake I had in my bag.\"\n\"You had one in your bag?\"\n\"I was going to give you half.\"\nMinh smiled. Lan turned the heat down under the eggs and sat across from him. He slid the paper with their numbers on it toward her. They had counted the money again before dinner. He could see exactly how much they still needed.\n\"I'm going to call him before we eat,\" he said.\n\"Want me to sit here?\"\n\"Yes. Just give me a minute if I get stuck.\"\nHe had almost called twice that afternoon. Both times he had set the phone down before it could ring. This time, he put it to his ear and listened all the way to the third ring.\nTheir landlord picked up. Minh could hear dishes and voices in the room with him.\n\"Is this a bad time?\" Minh asked.\n\"I've got a minute. What's going on?\"\nMinh looked down at the paper. \"I can pay most of the rent tomorrow. I was sick, and I went back to work too soon. Can I pay the rest next week?\""
+    },
+    {
+     "text": "There was a short wait. Someone near the landlord asked where the big bowls were. Minh heard him say, \"By the stove,\" and then he was back.\n\"How much can you pay tomorrow?\" he asked.\nMinh read the number from the paper.\n\"All right. Bring that tomorrow. Can you bring the rest next Friday?\"\n\"Yes,\" Minh said. \"Thank you.\"\nAfter the call, he wrote down both days and the amount for each. Lan got up and brought the eggs to the table. Minh went for two bowls. He put them down and sat, then remembered the greens.\n\"Leave them for a minute,\" Lan said. She put a piece of egg in his bowl. \"Eat while it's hot.\"\nSo he did."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "pavement",
+     "def": "The hard ground people walk on beside a road."
+    },
+    {
+     "word": "bakery",
+     "def": "A shop that makes or sells bread and cakes."
+    },
+    {
+     "word": "shutters",
+     "def": "Covers that open and close over a window."
+    },
+    {
+     "word": "receipt",
+     "def": "A piece of paper that shows what you paid for."
+    },
+    {
+     "word": "landlord",
+     "def": "A person you pay to live in a place they own."
+    }
+   ],
+   "read_aloud": "When she buys two, she tells me one is for me. Then she asks for a bite of mine.\" \"How big a bite?\" \"Big enough that I ought to ask for a bite of hers first.\" Hoa laughed and started the car again.",
+   "questions": [
+    {
+     "q": "Who drives Minh to the market?",
+     "choices": [
+      "Lan",
+      "Hoa",
+      "Hoa's sister",
+      "His landlord"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Minh see in the shop window?",
+     "choices": [
+      "Green plants",
+      "White bowls",
+      "Fresh fish",
+      "Little round cakes"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Minh sit down near the market door?",
+     "choices": [
+      "His bag starts to feel heavy",
+      "He is eating lunch",
+      "He drops an egg",
+      "The market is closing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who helped Hoa with her rent?",
+     "choices": [
+      "Her son",
+      "Minh",
+      "Her sister",
+      "Lan"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When does the landlord say Minh can pay the rest?",
+     "choices": [
+      "Next Friday",
+      "That evening",
+      "The next morning",
+      "Next month"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Hoa offers a ride",
+    "Lan's favorite cakes",
+    "A rest at the market",
+    "Hoa shares her story",
+    "Minh calls the landlord",
+    "The rest next Friday"
+   ],
+   "dictation": [
+    "Hoa reached over to open the door for him.",
+    "He bought eggs and some greens for dinner.",
+    "After the call, he wrote down both days and the amount for each."
+   ]
+  },
+  {
+   "id": "s5-u45-c4",
+   "n": 4,
+   "title": "Home Before Dark",
+   "pages": [
+    {
+     "text": "On Monday morning, Minh put his car keys next to his bowl. Lan looked at the keys, then at the clock.\n“Are you going out already?” she asked.\n“After breakfast,” he said. “I want to try a short morning.”\nFor the last few days, he had felt a little better each day. On Saturday, he had walked to the market and come home with enough energy to make lunch. The day before, he had gone back to the clinic. The doctor had asked how he felt after doing things, as well as how he felt while he was doing them. Minh had needed a moment to think about that.\n“What time do you think you'll be back?” Lan asked.\n“Before eleven. I'll start with one ride and see how I feel.”\nLan picked up her cup. “Should I make rice for two at lunch?”\n“Yes,” he said.\nHis phone was next to the keys. On a good morning before he got sick, he would have turned on the app while he ate. Today he left the phone where it was and finished his soup while it was still hot."
+    },
+    {
+     "text": "Minh sat in the car for a moment before he started it. He moved the rearview mirror a little and pressed his foot down on the brake. It felt good to sit in his own car again. He had missed the small sound the door made when it shut.\nThe first ride took him to a woman outside a tall building. She got into the back seat with a bag on her knees. Long green leaves came out of the top.\n“East Street, right?” Minh asked.\n“Yes, the front entrance. My daughter's meeting me there.”\nThey had gone about two blocks when her phone rang.\n“What do you mean, the back?” she said into it. Then she leaned forward. “Can we go to the back? It's on Hill Street.”\n“Sure,” Minh said. “I'll turn at the next light.”\nHe knew the streets around the building well. He had taken people there plenty of times. Still, he switched off the radio so he could hear her and keep his mind on the road. At the next light, he waited for a man with a bike to cross."
+    },
+    {
+     "text": "When they reached Hill Street, a delivery truck stood across the way in. The woman called her daughter again. Minh heard a voice from the phone, quick and high, but he couldn't make out the words.\n“She's coming around to the front now,” the woman said. “Can you take me there after all?”\n“Yes. We'll have to go around the block.”\nAt the corner, Minh stopped for a red light. He watched it turn green. Then he looked both ways and drove on. It felt good to be ready when the light changed. By the next corner, though, he was glad he no longer had to think about where to go.\n“There she is,” the woman said at last.\nA young woman stood by the front steps, waving with both hands. Minh pulled over. His passenger opened the door, then looked down at her bag.\n“Could you hold this for a second?” she asked her daughter. “I've got my foot through the handle again.”\nMinh watched them both laugh as they got the bag free. Before she shut the door, the woman bent down to thank him for going around."
+    },
+    {
+     "text": "Minh drove to a quiet place where he could park. When he took his hands off the wheel, he saw that they had left red marks on his skin. He opened and closed his hands a few times. He could still hear the woman saying, “Can we go to the back?”\nHe had spent much of the ride keeping track of two things at once. There was the road in front of him, and there was the voice behind him, asking him to change his plans. He had done both. Now he wanted a few minutes without anyone talking to him.\nHe drank some water and looked at the time. The whole ride had taken less than half an hour. He had once driven for three hours before thinking about a break.\nWhen he felt ready to move again, he picked up his phone to turn off the app. Just then, a new ride came up. It went to the other side of the city. Minh looked at the fare, then looked again. It would cover a good part of the rent he still owed."
+    },
+    {
+     "text": "On his phone, the ride looked simple. One line ran from a street nearby to the far side of the city. He knew some of the road in between. At this time of day, cars often sat through two or three green lights without getting through. And once he got there, he'd still have to drive all the way back.\nHe had told Lan he'd be home for lunch. If he took this ride, he would probably tell himself that one more ride on the way back made sense. He knew how that could go. He'd said “one more” so many times that Lan sometimes put his dinner in the fridge before she called.\nHis finger hung above the screen for a moment. Then he turned down the ride and closed the app.\nA bus went by, and the driver lifted a hand to a man at the corner. Minh watched the man lift his hand back. He stayed where he was for another minute. Then he put his phone away and started the car. On the way home, he knew one place he wanted to stop."
+    },
+    {
+     "text": "There was room to park outside the bakery Hoa had shown him. From the driver's seat, he could see why he had missed it all those years. The sign was small, and from the road a tree covered half of it. On foot, he could smell the cakes before he reached the door.\n“Two of those, please,” he said, pointing.\nThe woman behind the counter picked up one cake and then reached for a second.\n“Same kind?” she asked.\n“Yes. My wife likes the ones with the sweet beans inside.”\nThe woman put each cake in its own paper wrapper. One was a little darker than the other. Minh decided to give that one to Lan. She liked the brown edges best.\nAt home, he set the cakes on the table and called out. Lan came from the back room with a shirt she had been folding.\n“I heard a car,” she said. “I thought it was the man next door.”\n“How early am I?”\n“Early enough to help me with the rice.”\nMinh pulled out a chair and sat down. “Can I help in five minutes?”"
+    },
+    {
+     "text": "Lan set the shirt down and sat across from him. Minh told her about Hill Street and the woman with her foot through the bag. When he showed Lan how the woman had tried to lift her foot, Lan laughed and told him to move his chair before he fell off it.\n“Then a ride came up that paid pretty well,” he said. “I almost took it.”\n“What did you do?”\n“Bought cakes.”\n“I see that.” Her hand was already on the paper.\n“Wait,” Minh said. “That one's yours. See how brown it is?”\nLan opened it, took a knife from the kitchen, and cut the cake in half. She gave him one half and put the second cake away for tomorrow.\n“You'll get some of the brown part today, too,” she said.\nThey ate right there at the table. The cake was still a little warm in the middle. While Lan picked up the crumbs with her finger, Minh got up to wash the rice. It was still morning, and there was time to let it cook slowly."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rearview",
+     "def": "For seeing what is behind you."
+    },
+    {
+     "word": "brake",
+     "def": "The part you press with your foot to slow or stop a car."
+    },
+    {
+     "word": "entrance",
+     "def": "The place where you go in."
+    },
+    {
+     "word": "delivery",
+     "def": "Taking things to a person or place."
+    },
+    {
+     "word": "wrapper",
+     "def": "Paper or other thin stuff put around something."
+    },
+    {
+     "word": "crumbs",
+     "def": "Very small pieces of food that break off."
+    }
+   ],
+   "read_aloud": "Lan opened it, took a knife from the kitchen, and cut the cake in half. She gave him one half and put the second cake away for tomorrow.\n“You'll get some of the brown part today, too,” she said.\nThey ate right there at the table. The cake was still a little warm in the middle.",
+   "questions": [
+    {
+     "q": "What does Minh plan to do after breakfast?",
+     "choices": [
+      "Walk to the market",
+      "Try one ride first",
+      "Go back to the clinic",
+      "Make lunch for Lan"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the woman first ask to go to Hill Street?",
+     "choices": [
+      "She wants to buy a cake.",
+      "She sees a truck ahead.",
+      "She left her bag there.",
+      "Her daughter tells her to go to the back."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How does Minh feel after he drops the woman off?",
+     "choices": [
+      "He needs some quiet.",
+      "He wants to turn up the radio.",
+      "He is ready to drive for hours.",
+      "He is angry with her daughter."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What makes the ride across the city hard to turn down?",
+     "choices": [
+      "It passes the market.",
+      "It takes him near home.",
+      "It pays well.",
+      "It comes from a friend."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Lan do with the second cake?",
+     "choices": [
+      "She gives it to Hoa.",
+      "She puts it away for tomorrow.",
+      "She eats it at lunch.",
+      "She cuts it into four pieces."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A short morning",
+    "The woman changes plans",
+    "A quiet break",
+    "A ride turned down",
+    "Two sweet cakes",
+    "One saved for tomorrow"
+   ],
+   "dictation": [
+    "At the corner, Minh stopped for a red light.",
+    "The cake was still a little warm in the middle.",
+    "It felt good to sit in his own car again."
+   ]
+  },
+  {
+   "id": "s5-u45-c5",
+   "n": 5,
+   "title": "A Little Farther",
+   "pages": [
+    {
+     "text": "On Monday morning, Minh woke up before the alarm. He lay still for a while and listened to Lan moving around in the kitchen. For the first time in days, he wanted to get up before he had to.\nIn the kitchen, Lan was trying to get the last bit of rice out of a pot. She held it up to show him.\n“You got here just in time to wash it,” she said.\n“I thought I got here just in time to eat.”\n“Both can be true.”\nMinh took two bowls down from the shelf. While they ate, he told her he was going to drive for part of the morning. He put enough water in his bag to last until lunch. Then he put an apple in, too.\n“Are you coming home for lunch?” Lan asked.\n“That's the idea.”\nIt was still strange to say when he was coming home. Before he got sick, he used to wait and see how much money he'd made.\nMinh took two rides that morning. The second passenger was a man with a bag of fish on his feet. Every time Minh turned a corner, the man held the bag with both hands. When they got to his street, he looked down at his dry shoes and said, “Well, that's one thing that went right today.”"
+    },
+    {
+     "text": "Minh laughed. He was still smiling when he pulled up in front of his own house. After he parked, he took the apple out of his bag and ate it with the car door open. His legs were a little stiff, so he took his time getting out.\nTuesday went well, too. That evening, he and Lan sat at the kitchen table and counted the money for Friday. Minh put it in the envelope and left the top open. There was still room for a few more bills.\nLan put her hand over his as he reached for the envelope again.\n“It's the same amount as it was a minute ago,” she said.\n“I know,” he said. He let her put it away.\nOn Wednesday it rained. Minh's first passenger got out at the market and had to take a long step over a puddle. When she reached the other side, she turned back to wave. Minh lifted his hand, then let it fall into his lap. His arm felt heavy. All he wanted to do was close his eyes."
+    },
+    {
+     "text": "He parked and sat for a while. When he felt awake enough to go home, he turned off the app and called Lan.\n“Can you put some water on for tea?” he asked.\n“Right now?”\n“If you want some, too. I'm coming home.”\nBy the time he opened the front door, Lan had put his cup on the table. He sat down in his wet shoes.\n“I only did one ride,” he said.\n“Was it a long one?”\n“Ten minutes.” He looked down at his feet. “It felt like all morning.”\nLan went to get a dry cloth for the floor. When she came back, she put it under his feet, and they finished their tea before he took his shoes off.\nOn Thursday morning, Minh stayed home. He had told himself he could see how he felt after breakfast. After breakfast, he went back to bed and slept until someone next door dropped a pot. It was almost eleven.\nHe went out to sit by the door, where the sun had reached the step. Hoa called just as he was thinking about lunch."
+    },
+    {
+     "text": "“Would you give me a ride tomorrow?” she asked. “The mechanic says he needs my car for another day.”\n“Where are you going?”\n“Home. It takes two buses from the shop where I work. I did it yesterday and bought a bag of oranges while I waited. If I do it again, I'll have to buy more oranges.”\n“Ask me again after lunch tomorrow,” Minh said. “Yesterday I thought I had a whole morning in me. I had ten minutes.”\n“All right,” Hoa said. “I'll call after lunch.”\nA little later he got a message from her. It was a picture of six oranges in a bowl. Under it she'd written, “This is how long I waited.”\nOn Friday, Minh woke up hungry. He ate a good breakfast and went out for two rides. When the second one was over, he had enough to add the last bills to the envelope. He counted the money once at the kitchen table and walked it over to the landlord's house.\nThe landlord came to the door with his lunch in one hand. Minh held out the envelope."
+    },
+    {
+     "text": "“Here's the rest,” he said. “Thanks for giving me the week.”\n“Hang on. I'll write you a receipt.”\nMinh waited while a little dog came out and smelled both his shoes. When the landlord came back, Minh folded the receipt and put it in his pocket. He called Lan on the walk home.\n“It's paid,” he said.\n“Oh, good.” He heard her let out a long breath. “Come home and eat. There are eggs.”\n“Did you save me two?”\n“I saved you one. You can talk me out of the other one when you get here.”\nAfter lunch, Hoa called. Minh had just washed both their plates. He stood by the sink for a moment, then told her he'd be there when she got off work.\nHoa was waiting outside her shop when Minh pulled up that evening. She opened the back door and put a bag on the seat.\n“Am I sitting back here, too?” she asked.\n“Only if the oranges want to sit up front.”\nHoa got in beside him. She pulled an orange out of her coat pocket and set it between them."
+    },
+    {
+     "text": "“This one's for Lan,” she said. “She's the only person I know who can get the skin off in one piece.”\nAt the corner by the market, Minh stopped at a red light. He could see the bakery from there. A woman came out with a little white box, holding it flat in both hands.\n“Do you still know the long way home along the river?” Hoa asked.\n“Of course,” Minh said.\nHe rolled down the windows so they could feel the evening air. Hoa pushed her hair out of her eyes. When the light changed, Minh turned toward the river. A few blocks later, Hoa rested her arm by the open window and held her hand out in the wind.\nAt the first bend in the river, two boys stood by the railing. One of them threw a stick into the water, and the other ran along the road, trying to get ahead of it. The stick turned in the ripples and went on down the river. By the next bend, both boys had stopped running.\n“My dad used to take us this way on hot nights,” Hoa said. “We'd all fight over who got to sit by a window.”"
+    },
+    {
+     "text": "“Who won?”\n“My little sister. She could cry before the car even started.”\nMinh laughed, and the sound went right out the open window.\nWhen they got to Hoa's house, she took her bag from the back seat and left the orange where it was. She waited on the porch until he'd turned the car around. Then she raised a hand, and he raised his.\nMinh took the river road back. There was still a little light on the water. At home, Lan was sitting on the step, and he could see there was room beside her. He parked, took the orange inside for a plate, and came back out to sit with her."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stiff",
+     "def": "Hard to move or bend."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "mechanic",
+     "def": "A person whose job is to fix cars or other machines."
+    },
+    {
+     "word": "railing",
+     "def": "A bar along an edge that keeps people from falling."
+    },
+    {
+     "word": "ripples",
+     "def": "Small waves on top of water."
+    },
+    {
+     "word": "porch",
+     "def": "A place just outside a door, often with a roof over it."
+    }
+   ],
+   "read_aloud": "He rolled down the windows so they could feel the evening air. Hoa pushed her hair out of her eyes. When the light changed, Minh turned toward the river. A few blocks later, Hoa rested her arm by the open window and held her hand out in the wind.",
+   "questions": [
+    {
+     "q": "Why did Minh go home after his first ride on Wednesday?",
+     "choices": [
+      "He felt very tired.",
+      "He had no water.",
+      "The market was closed.",
+      "His car needed gas."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Hoa ask Minh to do on Friday?",
+     "choices": [
+      "Buy some oranges.",
+      "Take her to the market.",
+      "Give her a ride home.",
+      "Fix her car."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When did Minh pay the rest of the rent?",
+     "choices": [
+      "On Monday.",
+      "On Friday.",
+      "On Thursday.",
+      "On Wednesday."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who asked to take the river road?",
+     "choices": [
+      "Lan",
+      "Minh",
+      "The landlord",
+      "Hoa"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Hoa leave in Minh's car for Lan?",
+     "choices": [
+      "An orange.",
+      "A white box.",
+      "An apple.",
+      "A sweet cake."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Two good mornings",
+    "Home after one ride",
+    "A morning of rest",
+    "Friday's rent paid",
+    "Hoa needs a ride",
+    "The river road home"
+   ],
+   "dictation": [
+    "Minh put it in the envelope and left the top open.",
+    "By the time he opened the front door, Lan had put his cup on the table.",
+    "He rolled down the windows so they could feel the evening air."
+   ]
+  }
+ ]
+}

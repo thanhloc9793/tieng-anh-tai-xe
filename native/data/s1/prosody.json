@@ -1,0 +1,210 @@
+{
+  "stress": [
+    {
+      "text": "a tiger",
+      "mark": "a TI-ger",
+      "note_vi": "Nghe âm tiết đầu cao và rõ hơn âm tiết sau."
+    },
+    {
+      "text": "banana",
+      "mark": "ba-NA-na",
+      "note_vi": "Nghe âm tiết giữa bật cao và kéo dài hơn hai âm còn lại."
+    },
+    {
+      "text": "a massage",
+      "mark": "a ma-SSAGE",
+      "note_vi": "Trọng âm rơi vào âm tiết thứ hai, kéo dài và nặng hơn âm đầu."
+    },
+    {
+      "text": "a violin",
+      "mark": "a vi-o-LIN",
+      "note_vi": "Hai âm đầu nhẹ và nhanh, nhấn mạnh vào âm cuối."
+    },
+    {
+      "text": "explosion",
+      "mark": "ex-PLO-sion",
+      "note_vi": "Nghe âm giữa bật mạnh hơn hẳn âm đầu và âm cuối."
+    },
+    {
+      "text": "a rabbit",
+      "mark": "a RAB-bit",
+      "note_vi": "Nhấn ngay âm tiết đầu rồi thả nhẹ xuống âm sau."
+    },
+    {
+      "text": "television",
+      "mark": "TE-le-vi-sion",
+      "note_vi": "Âm tiết đầu tiên mạnh nhất, ba âm sau lướt nhẹ dần."
+    },
+    {
+      "text": "a panda",
+      "mark": "a PAN-da",
+      "note_vi": "Nghe âm đầu vang và rõ, âm cuối hạ thấp giọng."
+    },
+    {
+      "text": "a window",
+      "mark": "a WIN-dow",
+      "note_vi": "Âm tiết đầu được nhấn rõ hơn, âm sau buông nhẹ."
+    },
+    {
+      "text": "yellow",
+      "mark": "YEL-low",
+      "note_vi": "Nghe giọng lên cao ở âm đầu rồi xuống nhẹ ở âm cuối."
+    }
+  ],
+  "schwa": [
+    {
+      "text": "a cup of tea",
+      "mark": "[a] cup [of] tea",
+      "note_vi": "Nghe hai từ nhỏ được đọc rất ngắn và nhẹ giữa 'cup' và 'tea'."
+    },
+    {
+      "text": "a bag of rice",
+      "mark": "[a] bag [of] rice",
+      "note_vi": "Hai từ trong ngoặc lướt rất nhanh, chỉ 'bag' và 'rice' rõ."
+    },
+    {
+      "text": "a box of soap",
+      "mark": "[a] box [of] soap",
+      "note_vi": "Nghe 'box' và 'soap' nổi bật, còn các từ nối mờ và nhẹ."
+    },
+    {
+      "text": "a cat and a dog",
+      "mark": "[a] cat [and] [a] dog",
+      "note_vi": "Từ nối ở giữa đọc gọn như tiếng thở nhẹ, không tách rời."
+    },
+    {
+      "text": "tea and a cookie",
+      "mark": "tea [and] [a] cookie",
+      "note_vi": "Hai từ ngắn giữa cụm hòa nhẹ vào nhau, không nhấn giọng."
+    },
+    {
+      "text": "a toy for the boy",
+      "mark": "[a] toy [for] [the] boy",
+      "note_vi": "Nghe các từ trong ngoặc lướt nhẹ, chỉ 'toy' và 'boy' rõ."
+    },
+    {
+      "text": "a hat for the man",
+      "mark": "[a] hat [for] [the] man",
+      "note_vi": "Ba từ nhỏ đọc rất gọn và nhẹ để nhường chỗ cho 'hat' và 'man'."
+    },
+    {
+      "text": "the road to the park",
+      "mark": "[the] road [to] [the] park",
+      "note_vi": "Nghe ba từ nối lướt nhanh và mờ, trọng tâm rơi vào 'road' và 'park'."
+    },
+    {
+      "text": "the bus to the beach",
+      "mark": "[the] bus [to] [the] beach",
+      "note_vi": "Nghe nhịp câu đều khi các từ nhỏ đều giảm âm thật nhẹ."
+    },
+    {
+      "text": "a dog at the door",
+      "mark": "[a] dog [at] [the] door",
+      "note_vi": "Từ chỉ vị trí ở giữa đọc rất nhẹ và ngắn, không nhấn mạnh."
+    }
+  ],
+  "linking": [
+    {
+      "text": "an apple",
+      "mark": "an‿apple",
+      "note_vi": "Nghe âm cuối của 'an' nối liền sang đầu từ 'apple' như một cụm."
+    },
+    {
+      "text": "look at it",
+      "mark": "look‿at‿it",
+      "note_vi": "Nghe ba từ dính liền thành một mạch, âm cuối từ trước nối sang từ sau."
+    },
+    {
+      "text": "keep it up",
+      "mark": "keep‿it‿up",
+      "note_vi": "Âm cuối của 'keep' và 'it' kéo liền sang nguyên âm đứng ngay sau."
+    },
+    {
+      "text": "fill it up",
+      "mark": "fill‿it‿up",
+      "note_vi": "Nghe âm cuối của 'fill' trượt thẳng sang 'it' rồi nối tiếp sang 'up'."
+    },
+    {
+      "text": "pull it up",
+      "mark": "pull‿it‿up",
+      "note_vi": "Ba từ đọc liền hơi không ngắt quãng, nghe như một từ dài."
+    },
+    {
+      "text": "pass it on",
+      "mark": "pass‿it‿on",
+      "note_vi": "Nghe âm xì cuối từ 'pass' nối mượt sang 'it' rồi sang 'on'."
+    },
+    {
+      "text": "cut an apple",
+      "mark": "cut‿an‿apple",
+      "note_vi": "Âm cuối mỗi từ ghép liền vào đầu từ sau, không dừng giữa chừng."
+    },
+    {
+      "text": "find an egg",
+      "mark": "find‿an‿egg",
+      "note_vi": "Nghe âm cuối của 'find' nối sang 'an' và kéo tiếp sang 'egg'."
+    },
+    {
+      "text": "sit on a chair",
+      "mark": "sit‿on‿a chair",
+      "note_vi": "Ba từ đầu nối liền nhau trước khi tách nhẹ sang 'chair'."
+    },
+    {
+      "text": "leave it in the box",
+      "mark": "leave‿it‿in the box",
+      "note_vi": "Nghe ba từ đầu dính liền thành một nhịp, không ngắt giữa chúng."
+    }
+  ],
+  "intonation": [
+    {
+      "text": "Is it a cat?",
+      "mark": "up",
+      "note_vi": "Nghe giọng đi lên rõ rệt ở cuối câu hỏi có không."
+    },
+    {
+      "text": "Can you see it?",
+      "mark": "up",
+      "note_vi": "Chú ý giọng nâng cao lên ở từ cuối để hỏi xác nhận."
+    },
+    {
+      "text": "Is the tea hot?",
+      "mark": "up",
+      "note_vi": "Nghe cao độ đi lên ở từ 'hot' cuối câu hỏi."
+    },
+    {
+      "text": "Do you see a dog?",
+      "mark": "up",
+      "note_vi": "Giọng nhấc lên ở cuối câu vì đây là câu hỏi có hay không."
+    },
+    {
+      "text": "Can we sit on the sofa?",
+      "mark": "up",
+      "note_vi": "Nghe giọng uốn lên cao ở cuối từ 'sofa'."
+    },
+    {
+      "text": "It is a cat.",
+      "mark": "down",
+      "note_vi": "Câu kể nên giọng hạ thấp xuống gọn gàng ở từ cuối."
+    },
+    {
+      "text": "The tea is hot.",
+      "mark": "down",
+      "note_vi": "Nghe giọng rơi xuống thấp ở cuối câu để báo hết ý."
+    },
+    {
+      "text": "Where is the key?",
+      "mark": "down",
+      "note_vi": "Câu hỏi bắt đầu bằng 'where' có giọng đi xuống ở cuối."
+    },
+    {
+      "text": "What is in the box?",
+      "mark": "down",
+      "note_vi": "Nghe giọng hạ xuống ở từ 'box' dù đây là câu hỏi."
+    },
+    {
+      "text": "He can bake a cake.",
+      "mark": "down",
+      "note_vi": "Giọng trầm xuống ở cuối từ 'cake' để khép lại câu kể."
+    }
+  ]
+}

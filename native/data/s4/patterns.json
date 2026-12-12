@@ -1,0 +1,697 @@
+{
+ "items": [
+  {
+   "id": "p4-ing",
+   "unit": 24,
+   "hint_vi": "Đang làm gì: is / are / am + từ có -ing. Ví dụ: Sam is running.",
+   "examples": [
+    {
+     "text": "Sam and Meg were eating at last.",
+     "marks": [
+      "eating"
+     ]
+    },
+    {
+     "text": "Ben and Kim were cooking bean stew for lunch.",
+     "marks": [
+      "cooking"
+     ]
+    },
+    {
+     "text": "Sam was holding the bag shut.",
+     "marks": [
+      "holding"
+     ]
+    },
+    {
+     "text": "At the end of the play, Jill was singing and Tom was waiting.",
+     "marks": [
+      "singing"
+     ]
+    },
+    {
+     "text": "Tom was looking at her hand.",
+     "marks": [
+      "looking"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Fred was ___ up at the roof.",
+     "choices": [
+      "looking",
+      "look"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Ben was ___ water to the pot when Kim came back.",
+     "choices": [
+      "adding",
+      "add"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Fred was ___ the pots off the shelf when she came back.",
+     "choices": [
+      "lift",
+      "lifting"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p4-ed",
+   "unit": 25,
+   "hint_vi": "Việc đã xảy ra: thêm -ed (jump → jumped). Đọc /t/, /d/ hoặc /ɪd/.",
+   "examples": [
+    {
+     "text": "When Nan got back inside, she looked at the counter and cried out.",
+     "marks": [
+      "looked"
+     ]
+    },
+    {
+     "text": "Rex jumped out and rolled on it.",
+     "marks": [
+      "jumped"
+     ]
+    },
+    {
+     "text": "Kim pressed it again.",
+     "marks": [
+      "pressed"
+     ]
+    },
+    {
+     "text": "It crashed into a block and tipped on its side.",
+     "marks": [
+      "crashed"
+     ]
+    },
+    {
+     "text": "Pat looked at the spoon and laughed.",
+     "marks": [
+      "looked"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Rex ___ in and splashed Kim.",
+     "choices": [
+      "jump",
+      "jumped"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Ben ___ at the jam pot.",
+     "choices": [
+      "look",
+      "looked"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Sam ___ down the dim path, but he saw no one at all.",
+     "choices": [
+      "looked",
+      "look"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p4-ly",
+   "unit": 33,
+   "hint_vi": "Làm việc thế nào: thêm -ly (slow → slowly).",
+   "examples": [
+    {
+     "text": "Jill went slowly past the pots, with the tray flat in her hands.",
+     "marks": [
+      "slowly"
+     ]
+    },
+    {
+     "text": "Meg looked at it sadly.",
+     "marks": [
+      "sadly"
+     ]
+    },
+    {
+     "text": "Jill set the dirt back in the tray and patted it softly.",
+     "marks": [
+      "softly"
+     ]
+    },
+    {
+     "text": "Then he got up quickly to get the pass out for the ride.",
+     "marks": [
+      "quickly"
+     ]
+    },
+    {
+     "text": "It got cloudy and windy very quickly!",
+     "marks": [
+      "quickly"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Pat looked ___ at the cake on the plate.",
+     "choices": [
+      "sadly",
+      "sad"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Bob ___ ran to grab his hat.",
+     "choices": [
+      "quickly",
+      "quick"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Ben ran ___ to the stop.",
+     "choices": [
+      "quick",
+      "quickly"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p4-poss",
+   "unit": 39,
+   "hint_vi": "Của ai: tên + 's (Sam's hat = mũ của Sam).",
+   "examples": [
+    {
+     "text": "That blue bag is Dad's bag.",
+     "marks": [
+      "Dad's"
+     ]
+    },
+    {
+     "text": "Today was Jill's birthday!",
+     "marks": [
+      "Jill's"
+     ]
+    },
+    {
+     "text": "Next, Rex ran to Meg's little shed and barked loudly.",
+     "marks": [
+      "Meg's"
+     ]
+    },
+    {
+     "text": "Sam's hat is my hen's new bed!",
+     "marks": [
+      "Sam's"
+     ]
+    },
+    {
+     "text": "Suddenly, a loud ring sounded near Fred's duck pond!",
+     "marks": [
+      "Fred's"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Who stepped on ___ birthday cake?",
+     "choices": [
+      "Jill",
+      "Jill's"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Where is ___ kite?",
+     "choices": [
+      "Kim",
+      "Kim's"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "___ mom smiled and waved.",
+     "choices": [
+      "Kim's",
+      "Kim"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p4-nt",
+   "unit": 40,
+   "hint_vi": "Viết gọn của not: do not → don't, is not → isn't. Nhớ dấu ' thay cho chữ o.",
+   "examples": [
+    {
+     "text": "Isn't that where you get off too?",
+     "marks": [
+      "Isn't"
+     ]
+    },
+    {
+     "text": "Don't dip the whole jar.",
+     "marks": [
+      "Don't"
+     ]
+    },
+    {
+     "text": "And this isn't my bag!",
+     "marks": [
+      "isn't"
+     ]
+    },
+    {
+     "text": "At least the toast isn't stuck.",
+     "marks": [
+      "isn't"
+     ]
+    },
+    {
+     "text": "I bet this isn't my bag.",
+     "marks": [
+      "isn't"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "It ___ a bed.",
+     "choices": [
+      "isn't",
+      "isnt"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "___ set that lid back on too tight!",
+     "choices": [
+      "Dont",
+      "Don't"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "This ___ a drum.",
+     "choices": [
+      "isnt",
+      "isn't"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "p4-did",
+   "unit": 45,
+   "hint_vi": "Hỏi về việc đã xảy ra: Did + người + động từ (không -ed)? Did Sam run?",
+   "examples": [
+    {
+     "text": "Did I miss the tea?",
+     "marks": [
+      "Did"
+     ]
+    },
+    {
+     "text": "Did you use a foot to tap the step?",
+     "marks": [
+      "Did"
+     ]
+    },
+    {
+     "text": "Did a haunt get into the shed?",
+     "marks": [
+      "Did"
+     ]
+    },
+    {
+     "text": "Did that hit the stand?",
+     "marks": [
+      "Did"
+     ]
+    },
+    {
+     "text": "Did you spot it?",
+     "marks": [
+      "Did"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "___ I spill water when I fed Gus?",
+     "choices": [
+      "Did",
+      "Does"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "___ it drop in?",
+     "choices": [
+      "Did",
+      "Does"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "___ the ant get a bit?",
+     "choices": [
+      "Did",
+      "Does"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p4-will",
+   "unit": 50,
+   "hint_vi": "Việc sắp làm: will + động từ (không -ed, không -ing): I will go.",
+   "examples": [
+    {
+     "text": "Tim will hit a big red drum with a wood stick.",
+     "marks": [
+      "hit"
+     ]
+    },
+    {
+     "text": "They will go on a fun trip to the zoo this afternoon.",
+     "marks": [
+      "go"
+     ]
+    },
+    {
+     "text": "Pete is an athlete who will leap and spin on a big mat.",
+     "marks": [
+      "leap"
+     ]
+    },
+    {
+     "text": "How will they see it?",
+     "marks": [
+      "they"
+     ]
+    },
+    {
+     "text": "We will join you and help!",
+     "marks": [
+      "join"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "I will ___ it back!",
+     "choices": [
+      "bring",
+      "brings"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "The town show will ___ at six.",
+     "choices": [
+      "start",
+      "starts"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "We will ___ near the chair and under the tent.",
+     "choices": [
+      "look",
+      "looks"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p4-plural",
+   "unit": 55,
+   "hint_vi": "Nhiều cái: thêm -s hoặc -es (cat → cats, box → boxes).",
+   "examples": [
+    {
+     "text": "It has two pairs of feet, and it hit mine.",
+     "marks": [
+      "pairs"
+     ]
+    },
+    {
+     "text": "Liz and Fred made two boats from bits of wood.",
+     "marks": [
+      "boats"
+     ]
+    },
+    {
+     "text": "Then she took three steps back.",
+     "marks": [
+      "steps"
+     ]
+    },
+    {
+     "text": "They set two pots in the shed and went back for the next two.",
+     "marks": [
+      "pots"
+     ]
+    },
+    {
+     "text": "The duck slid in, and the two chicks went in too.",
+     "marks": [
+      "chicks"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "She had ten ___ to tell.",
+     "choices": [
+      "pal",
+      "pals"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Liz set down two ___.",
+     "choices": [
+      "spoons",
+      "spoon"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "She had six ___ on a tray at her shop.",
+     "choices": [
+      "buns",
+      "bun"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p4-est",
+   "unit": 60,
+   "hint_vi": "Nhất trong nhóm: the + -est (big → the biggest).",
+   "examples": [
+    {
+     "text": "That is the biggest sign in the park.",
+     "marks": [
+      "biggest"
+     ]
+    },
+    {
+     "text": "He set his spoon on the biggest rock.",
+     "marks": [
+      "biggest"
+     ]
+    },
+    {
+     "text": "Was that the slowest dog in the race?",
+     "marks": [
+      "slowest"
+     ]
+    },
+    {
+     "text": "Meg slid the cake on the thinnest tray.",
+     "marks": [
+      "thinnest"
+     ]
+    },
+    {
+     "text": "He used the ripest peach in the bag.",
+     "marks": [
+      "ripest"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "It was the ___ in the end.",
+     "choices": [
+      "fast",
+      "fastest"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "It is the ___ way to the picnic.",
+     "choices": [
+      "shortest",
+      "short"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "He looked at the plants and picked the one with the ___ stem.",
+     "choices": [
+      "thickest",
+      "thick"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p4-ing2",
+   "unit": 65,
+   "hint_vi": "Ôn: is / are / was + -ing cho việc đang diễn ra.",
+   "examples": [
+    {
+     "text": "He was lifting it when it got stuck in the grass.",
+     "marks": [
+      "lifting"
+     ]
+    },
+    {
+     "text": "A duck was swimming up to it.",
+     "marks": [
+      "swimming"
+     ]
+    },
+    {
+     "text": "Jen and Ben were meeting for lunch in the park.",
+     "marks": [
+      "meeting"
+     ]
+    },
+    {
+     "text": "It was raining hard.",
+     "marks": [
+      "raining"
+     ]
+    },
+    {
+     "text": "When he got there, the note from the gap was missing too.",
+     "marks": [
+      "missing"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "I am ___ for my hat.",
+     "choices": [
+      "fish",
+      "fishing"
+     ],
+     "answer": 1
+    },
+    {
+     "text": "Tom was ___ at her hand.",
+     "choices": [
+      "looking",
+      "look"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "And I was ___ for that book this morning.",
+     "choices": [
+      "looking",
+      "look"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "p4-ed2",
+   "unit": 70,
+   "hint_vi": "Ôn: -ed cho việc đã xảy ra, cả ba cách đọc.",
+   "examples": [
+    {
+     "text": "Jill smiled at Jack.",
+     "marks": [
+      "smiled"
+     ]
+    },
+    {
+     "text": "The cat stretched, jumped down, and went on past the bin.",
+     "marks": [
+      "stretched"
+     ]
+    },
+    {
+     "text": "She pushed it right into the grass on the far bank.",
+     "marks": [
+      "pushed"
+     ]
+    },
+    {
+     "text": "She looked into her tool kit and found a smooth wooden wheel.",
+     "marks": [
+      "looked"
+     ]
+    },
+    {
+     "text": "She lifted the pan slowly.",
+     "marks": [
+      "lifted"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "text": "Both wheels ___ up on the boards.",
+     "choices": [
+      "rolled",
+      "roll"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "First, they ___ Bob's big drum bag.",
+     "choices": [
+      "checked",
+      "check"
+     ],
+     "answer": 0
+    },
+    {
+     "text": "Meg ___ to him and put her thumb to her lips.",
+     "choices": [
+      "wave",
+      "waved"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

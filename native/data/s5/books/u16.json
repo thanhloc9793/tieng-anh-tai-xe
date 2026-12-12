@@ -1,0 +1,624 @@
+{
+ "unit": 16,
+ "title": "The Last Dry Hill",
+ "kind": "Adventure",
+ "names": [
+  "Mia",
+  "Ben",
+  "Pickle",
+  "Aunt Rosa"
+ ],
+ "keys": [
+  "Glove stolen by Pickle",
+  "Flooded wooden bridge",
+  "Climb to high ground",
+  "Pickle's trapped rope",
+  "Ben's red raincoat",
+  "Fallen tree blocks boat",
+  "Old stone steps",
+  "Apple gets Pickle aboard"
+ ],
+ "journal": [
+  "Why do Mia and Ben stay on the island at the end of chapter 1? Write what they see.",
+  "Write about a time when heavy rain changed your route while you were driving for work in your city.",
+  "Tell how Ben gets Aunt Rosa to look toward the hill.",
+  "Think of a small street in your city that helps you get around a busy road when you drive for work. Write about when you use it."
+ ],
+ "opinion": [
+  "Do you think Mia and Ben should have stopped looking for Pickle as soon as it began to rain? Why?",
+  "Do you think Ben was right to listen to Mia at the bridge? Why?",
+  "Do you think waving the red coat was worth getting wet? Why?",
+  "Do you think Aunt Rosa made a good choice when she went around to the old steps? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from the trip to get Pickle to the ride home.",
+ "model_summary": "Mia and Ben go to an island to bring home their goat, Pickle. He runs off with Ben's glove. While they look for him, heavy rain floods the bridge. They climb the hill and find Pickle with his rope caught under a stone. After they free him, Ben waves his red raincoat until Aunt Rosa sees them from her boat. A fallen tree blocks her way, but Mia remembers some old stone steps on the other side of the hill. Aunt Rosa meets them there. Pickle is afraid to jump into the boat, so Ben holds out a piece of apple. Pickle jumps in, and they all get home safely.",
+ "chapters": [
+  {
+   "id": "s5-u16-c1",
+   "n": 1,
+   "title": "Across the Bridge",
+   "pages": [
+    {
+     "text": "The first thing Mia saw when she opened the back door was a goat on the wrong side of the river.\n\"Ben,\" she called. \"Guess who's on the island again.\"\nHer little brother came to the door with a piece of bread in his mouth. He took it out to speak.\n\"Maybe Pickle lives there now.\"\nAcross the river, Pickle stood under a tree and reached for a leaf. He got hold of it and pulled so hard that his front feet came off the ground.\nAunt Rosa came up behind them. \"Can you two bring him home? Looks like rain.\"\nMia looked up. There was only one dark cloud, but it was a big one. It hung over the trees at the far end of the island.\nBen put the last of his bread in his mouth and reached for his red raincoat.\n\"Take your gloves, too,\" Aunt Rosa said. \"Pickle's rope might be wet.\"\n\"I'll get him this time,\" Ben said. \"He listens to me.\"\nMia held the door open for him. \"What did you tell him yesterday?\""
+    },
+    {
+     "text": "\"To stay home.\"\nThe wooden bridge was so low that Mia could see little fish in the water between the boards. She stopped to watch one turn beneath her feet.\n\"Don't stop in the middle,\" Ben said behind her. \"I want to see, too.\"\nMia laughed and moved over. The fish was gone by the time Ben looked down.\nThey crossed the rest of the bridge and stepped onto the island. Pickle was still under the tree. The end of his rope lay in the grass.\n\"Watch this,\" Ben said.\nHe walked up to Pickle with both hands behind his back. Pickle looked up and made a soft sound.\n\"That's how he says hello,\" Ben told Mia.\n\"That's how he asks for breakfast.\"\nBen took off one glove. He dug in his pocket and found a small piece of apple. Pickle ate it right out of his hand.\n\"See?\" Ben said. \"We're friends.\"\nHe reached down for the rope. Pickle put his nose right next to Ben's other hand. Then he took the empty glove between his teeth and ran."
+    },
+    {
+     "text": "\"Hey! I need that!\" Ben ran after him.\nPickle went straight between two trees, with the fingers of the glove hanging from his mouth. His rope jumped over the roots behind him. Mia got her foot on the end for half a second, but the rope slid away under her shoe.\n\"Wait,\" she called to Ben. \"If you run, he'll run.\"\nBen stopped so fast that Mia almost ran into him. Ahead of them, Pickle stopped, too. One ear turned back toward the children.\n\"Have you got any more apple?\" Mia asked.\nBen felt in his pocket. \"I've got a bit of bread.\"\n\"I thought you ate it all.\"\n\"So did I.\" He held up a piece no bigger than the end of his finger. There was a long bit of blue thread stuck to it.\nPickle took one step toward them. Ben held his hand very still. A fat drop of rain hit the back of his hand. Another hit a leaf beside Mia's head.\nThen the rain came down so hard that neither of them heard Pickle run."
+    },
+    {
+     "text": "Mia pulled up her hood. The rain hit it so hard that it sounded like someone tapping on her head with ten fingers.\n\"Pickle!\" Ben shouted.\nMia could just see the next tree through the rain. Beyond it, all the trees seemed to run together. She reached out and found Ben's arm.\n\"Let's go home,\" she said. \"Aunt Rosa can help us find him.\"\n\"But we came to get him.\"\n\"I know. Come on.\"\nBen opened his hand. The bread had turned into a wet lump. He set it on a root where Pickle might find it. Then he took Mia's hand, and they started back.\nThe path was already muddy. Ben's shoe stuck, and when he pulled his foot free, he nearly left the shoe behind. He bent to push it back on. Mia held his shoulder so he wouldn't fall.\n\"Can you hear that?\" he asked.\nUnder the sound of the rain, there was a low, steady roar. It came from the direction of their house.\nThey hurried toward the bridge.\nAt the last tree, Mia put out an arm and stopped Ben."
+    },
+    {
+     "text": "Brown water was rushing over the wooden bridge. A little branch spun past the place where Mia had stood to watch the fish. She knew it was the same place because she could see the top of one bridge post. All the boards were under water.\nBen took a step to the side. \"Where's the grass?\"\nMia looked down. The water had already covered the grass where Pickle had been standing. It was coming up around the tree where he'd pulled at the leaf.\nAcross the river, the kitchen window shone yellow through the rain. Mia could see the back door and the two steps below it. In the morning she'd sat on the bottom step to tie her shoes. It had felt so close then, just a short walk from the island.\n\"Aunt Rosa!\" Ben yelled.\nMia waited for the door to open. She counted to five, then to ten. The door stayed shut. Beside her, Ben raised his bare hand to his mouth and called again."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "glove",
+     "def": "something you wear over your hand to keep it warm or safe"
+    },
+    {
+     "word": "raincoat",
+     "def": "a coat that keeps rain off your clothes"
+    },
+    {
+     "word": "rope",
+     "def": "a long, thick piece of strong string used to tie or pull things"
+    },
+    {
+     "word": "thread",
+     "def": "very thin string used to make or fix clothes"
+    },
+    {
+     "word": "hood",
+     "def": "the part of a coat that you can pull over your head"
+    },
+    {
+     "word": "lump",
+     "def": "a small, thick piece of something with no clear shape"
+    },
+    {
+     "word": "muddy",
+     "def": "covered with wet dirt"
+    },
+    {
+     "word": "roar",
+     "def": "a loud, deep sound"
+    },
+    {
+     "word": "bare",
+     "def": "with nothing covering it"
+    }
+   ],
+   "read_aloud": "Pickle took one step toward them. Ben held his hand very still. A fat drop of rain hit the back of his hand. Another hit a leaf beside Mia's head.\nThen the rain came down so hard that neither of them heard Pickle run.",
+   "questions": [
+    {
+     "q": "Why do Mia and Ben cross the bridge?",
+     "choices": [
+      "To watch the fish",
+      "To bring Pickle home",
+      "To look for Aunt Rosa",
+      "To find some apples"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Pickle take from Ben?",
+     "choices": [
+      "His shoe",
+      "His raincoat",
+      "His bread",
+      "His glove"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where does Pickle run with the glove?",
+     "choices": [
+      "Between the trees",
+      "Across the bridge",
+      "Up the back steps",
+      "Into the river"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Mia decide to go home when the rain gets hard?",
+     "choices": [
+      "She wants more bread.",
+      "She needs dry shoes.",
+      "She wants Aunt Rosa's help.",
+      "She sees Pickle at the house."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do the children find when they get back to the bridge?",
+     "choices": [
+      "Aunt Rosa is waiting.",
+      "Water is rushing over it.",
+      "Pickle is standing on it.",
+      "Ben's glove is on a board."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Pickle on the island",
+    "Across the wooden bridge",
+    "Pickle takes Ben's glove",
+    "After him into trees",
+    "The rain comes hard",
+    "Water over the bridge"
+   ],
+   "dictation": [
+    "Pickle ate it right out of his hand.",
+    "A fat drop of rain hit the back of his hand.",
+    "Brown water was rushing over the wooden bridge."
+   ]
+  },
+  {
+   "id": "s5-u16-c2",
+   "n": 2,
+   "title": "Up the Hill",
+   "pages": [
+    {
+     "text": "Ben stood at the end of the bridge with one hand out in the rain.\n\"I can see our house,\" he said.\nMia could see it, too. There was a light in the kitchen. She could almost see herself sitting at the table with a hot drink between her hands. But brown water was running right over the bridge. Every time she thought she saw a board, it was gone again.\n\"I know where to put my feet,\" Ben said. \"I've been over it a hundred times.\"\nHe put one foot out.\n\"Look at that log,\" Mia said.\nA fat log came rushing down the river. It hit the side of the bridge with a sound that made Mia jump. One end rose out of the water. Then the whole log turned and shot away down the river.\nBen stepped back so fast that he bumped into Mia. She caught his arm to keep them both on their feet.\nFor a little while they just stood there, holding on to each other.\n\"I thought it would stop when it hit the bridge,\" Ben said at last."
+    },
+    {
+     "text": "\"So did I.\"\nBen looked across the river again. \"Do you think Aunt Rosa can see us from the kitchen?\"\nMia looked at the little yellow light. She waved both arms, just in case. The rain came down so hard that the light was gone by the time she put her arms down.\nBehind them, the water had reached a tree at the edge of the path. Mia remembered walking past that tree on the way to get Pickle. She and Ben had been able to walk side by side there.\n\"We need to get up the hill,\" she said.\n\"But Pickle might come back to the bridge.\"\n\"Would he come back here in this rain?\"\nBen thought about it. \"He hates getting his feet wet. He won't even step in his own water bowl.\"\n\"Then let's look for him where it's dry.\"\nBen pushed his wet hair out of his eyes. \"There'd better be room for all three of us up there.\"\nThe path went up between two trees. Water ran down it in a thin brown line. Mia took a step and slid right back to where she had started."
+    },
+    {
+     "text": "\"Try over here,\" Ben said. He had one foot in the grass and one hand on a low branch. He pulled himself up and held the branch down for Mia.\nThey climbed that way for a while. Ben went first, and Mia put her feet where he had put his. When the slope got a little less steep, Ben stopped to listen.\n\"Pickle!\" he called. \"I've got your dinner!\"\nMia looked at his empty hands.\n\"He doesn't know that,\" Ben said.\nThey waited. All Mia could hear was the rain on the leaves and the river below. Then came a short, angry cry from somewhere up the hill.\nBen turned to her. \"That's him. He sounds just like that when I shut the barn door.\"\nHe started up again, so fast that Mia had to tell him to slow down. This time she didn't want to lose anyone in the trees.\nThe trees grew farther apart as they climbed. Mia could see an old stone wall through the rain. It was low enough for her to look over, and there was grass growing between the stones."
+    },
+    {
+     "text": "\"Pickle?\" Ben called.\nA wet white head came up on the other side of the wall. Something dark hung from Pickle's mouth.\n\"You still have my glove!\" Ben said.\nPickle dropped it and took a step toward him. Then he stopped. He tried again, and his head went down all at once.\n\"What's he doing?\" Ben asked.\nMia went around the end of the wall. On that side, several stones had fallen into the grass. She could see Pickle's rope on the ground. It went from his neck to a flat stone at the foot of the wall. When he pulled, the rope just made a little wet sound against the stone.\nMia put one hand on his back. His hair felt cold under her fingers.\n\"We found you,\" she said.\nPickle leaned against her so hard she had to put a hand on the wall.\nBen came around the wall and picked up his glove. He held it out, and Pickle put his nose right into it.\n\"Now you want me to hold it for you?\" Ben asked.\nMia knelt by the flat stone. The end of the rope stuck out on one side, with just enough room for her to get two fingers around it. She gave it a pull. It didn't move."
+    },
+    {
+     "text": "\"Can we push the stone?\" Ben asked.\nMia put her hand on it. The stone was loose, and when she pressed down on one end, the other end came up a little.\nPickle felt the rope move and tried to walk away. The stone fell back into place.\n\"Easy,\" Ben said. He rubbed the spot between Pickle's ears. The goat stood still and shut his eyes.\nMia got both hands under the edge of the stone. It was heavier than it looked.\n\"Can you get the rope if I lift this?\" she asked.\nBen tucked the glove into his pocket. Then he knelt beside her in the wet grass and took hold of the rope."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "log",
+     "def": "A thick piece of wood from a tree."
+    },
+    {
+     "word": "slid",
+     "def": "Moved along a smooth or wet place without taking a step."
+    },
+    {
+     "word": "slope",
+     "def": "Ground that goes up or down."
+    },
+    {
+     "word": "knelt",
+     "def": "Went down on one or both knees."
+    },
+    {
+     "word": "loose",
+     "def": "Free to move a little."
+    }
+   ],
+   "read_aloud": "A fat log came rushing down the river. It hit the side of the bridge with a sound that made Mia jump. One end rose out of the water. Then the whole log turned and shot away down the river.\nBen stepped back so fast that he bumped into Mia. She caught his arm to keep them both on their feet.",
+   "questions": [
+    {
+     "q": "Why does Ben want to try the bridge?",
+     "choices": [
+      "He hears Pickle.",
+      "He can see their house.",
+      "Aunt Rosa calls him.",
+      "He sees his glove."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What makes Ben step back?",
+     "choices": [
+      "A branch falls.",
+      "Mia pulls his coat.",
+      "Pickle runs past him.",
+      "A log hits the bridge."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How do the children know which way to look for Pickle?",
+     "choices": [
+      "They hear him cry.",
+      "They see his rope.",
+      "They find the glove.",
+      "They see him running."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why can't Pickle walk over to Ben?",
+     "choices": [
+      "The wall is too high.",
+      "His foot is hurt.",
+      "His rope is under a stone.",
+      "Ben is across the river."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mia ask Ben to do at the end?",
+     "choices": [
+      "Pick up his glove.",
+      "Take hold of the rope while she lifts the stone.",
+      "Go back to the bridge.",
+      "Look over the wall."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Ben sees their house",
+    "Log hits the bridge",
+    "They climb the hill",
+    "They hear Pickle cry",
+    "Rope under a stone",
+    "Mia and Ben get ready"
+   ],
+   "dictation": [
+    "Ben stood at the end of the bridge with one hand out in the rain.",
+    "Water ran down it in a thin brown line.",
+    "Mia could see an old stone wall through the rain."
+   ]
+  },
+  {
+   "id": "s5-u16-c3",
+   "n": 3,
+   "title": "The Red Coat",
+   "pages": [
+    {
+     "text": "Pickle gave one more pull. The stone moved a little, then fell back on the rope.\n“Stop helping,” Ben told him.\nPickle looked up at Ben. The wet glove hung from his mouth.\nMia stood with one foot on each side of the rope. She put her fingers under the edge of the stone. It was cold and rough, and the rain ran down her arms.\n“I can lift it a little,” she said. “You pull when I say go.”\nBen took hold of the rope with both hands. Pickle took a step toward him, and the rope went soft between them.\n“Good, Pickle,” Ben said. “Stay right there.”\nMia lifted the stone. For a second she thought she had it. Then one hand slipped, and she had to set it down again.\n“Did I pull too soon?” Ben asked.\n“You didn't pull at all.”\n“Oh. Good.”\nThat made Mia laugh, even though her fingers hurt. She found a better grip and tried again.\n“Go!”\nBen gave the rope a hard tug. It came free so fast that he sat down in the wet grass. Mia took her hands away, and the stone dropped back into its place."
+    },
+    {
+     "text": "Pickle walked over to Ben and put his nose right up to Ben's face. The glove touched Ben's chin.\n“You could at least give that back,” Ben said.\nPickle turned his head away.\n“Come on,” Mia said. “Let's see what's at the top.”\nThey followed the wall until it ended. From there they could see a big tree higher up, with grass all around it. Mia went first and put her feet where the grass was thick. Ben came next, holding the rope. This time Pickle went where Ben went. When Ben stopped to get a better hold on the rope, Pickle stopped too.\nAt the top, Ben leaned against the tree to catch his breath. Pickle stood close enough to touch his knee. Mia walked a few steps out from under the tree. She could see all the way down to the bridge.\nOnly the ends of the bridge showed now. Between them, the river looked like one long brown road. Mia watched for the big log they had seen before. It was gone.\nThen something moved near the other side of the river. At first Mia saw only a dark shape. It came past a tree, and she saw a woman in a small boat. She knew the way that woman sat, with her back straight and her feet set wide."
+    },
+    {
+     "text": "“Ben! It's Aunt Rosa!”\nBen came running. Pickle ran right behind him.\nAunt Rosa's boat was moving slowly along the far bank. She kept turning her head to look at the place where the bridge met the land.\n“She thinks we're down there,” Ben said.\nMia put her hands around her mouth. “Aunt Rosa!”\nBen called too, so loud his voice broke on the last word. Pickle let out a short cry of his own.\nAunt Rosa was too far away to hear them over the water.\nThe boat passed the end of the bridge. For a moment Aunt Rosa looked across the river, but her eyes stayed on the trees near the water.\n“Up here!” Mia shouted.\nBen looked down at his arms. “My coat.”\nHe put the rope in Mia's hand and pulled off his bright red raincoat. One arm got stuck inside. He shook it free, and his wet hair fell into his eyes.\n“Can you see me from there?” he asked.\nMia had only moved a few steps, but she knew what he meant. The tree was behind him, and its low branches hung over his head."
+    },
+    {
+     "text": "“A little this way,” she said. “Stay up on the flat part.”\nBen moved out into the open. He held the coat high in both hands, as wide as he could. The wind made it flap so hard that he nearly lost it.\n“Hold on tight,” Mia said.\n“I am!”\nHe held it by one arm and swung it over his head. Red went up against the gray sky, fell, and went up again.\nMia watched the boat. It was still going past the bridge, and for a few seconds she thought Aunt Rosa might go right on by. Ben made a small sound each time he swung the coat. His arms were getting tired.\nThen Aunt Rosa looked up. She looked straight at the hill. One hand went high in the air.\n“She saw us!” Mia cried.\n“Are you sure?” Ben kept swinging the coat.\nThe front of the boat turned away from the far bank. Slowly it came around until it pointed toward the hill.\n“I'm sure,” Mia said. “Look.”\nBen let the coat drop to his side. He took a deep breath and watched the boat come closer. Then he lifted his free hand and waved once more. Aunt Rosa raised hers again.\nPickle pushed his nose into the wet coat. Out fell the glove.\n“Now you give it back?” Ben picked it up and pushed it into his pocket. Then he put his coat back on. His shirt was wet, and the coat felt cold inside, but he was smiling when he looked out at the water again."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rough",
+     "def": "Not smooth when you touch it."
+    },
+    {
+     "word": "grip",
+     "def": "The way you hold on to something with your hand."
+    },
+    {
+     "word": "tug",
+     "def": "A quick, hard pull."
+    },
+    {
+     "word": "leaned",
+     "def": "Let something hold up part of your body."
+    },
+    {
+     "word": "bank",
+     "def": "The land along the side of a river."
+    },
+    {
+     "word": "flap",
+     "def": "Move back and forth quickly, like a shirt in the wind."
+    }
+   ],
+   "read_aloud": "Then Aunt Rosa looked up. She looked straight at the hill. One hand went high in the air.\n“She saw us!” Mia cried.\n“Are you sure?” Ben kept swinging the coat.\nThe front of the boat turned away from the far bank. Slowly it came around until it pointed toward the hill.",
+   "questions": [
+    {
+     "q": "Who lifted the stone?",
+     "choices": [
+      "Ben",
+      "Aunt Rosa",
+      "Mia",
+      "Pickle"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happened when Ben pulled the rope free?",
+     "choices": [
+      "He sat down in the grass.",
+      "He dropped his coat.",
+      "He hit the wall.",
+      "He lost a shoe."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where was Aunt Rosa looking at first?",
+     "choices": [
+      "Up at the hill",
+      "Under her seat",
+      "At the big tree",
+      "Near the bridge"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Ben get Aunt Rosa to look up?",
+     "choices": [
+      "He rang a bell.",
+      "He waved his red coat.",
+      "He threw a stick.",
+      "He shook a branch."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Aunt Rosa do after she saw the children?",
+     "choices": [
+      "She went under the bridge.",
+      "She got out of the boat.",
+      "She turned the boat toward the hill.",
+      "She went back to the far bank."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Mia lifts the stone",
+    "Ben frees the rope",
+    "Pickle follows them uphill",
+    "Aunt Rosa looks near the bridge",
+    "Ben waves his coat",
+    "The boat turns toward them"
+   ],
+   "dictation": [
+    "Ben took hold of the rope with both hands.",
+    "Pickle stood close enough to touch his knee.",
+    "The front of the boat turned away from the far bank."
+   ]
+  },
+  {
+   "id": "s5-u16-c4",
+   "n": 4,
+   "title": "The Old Steps",
+   "pages": [
+    {
+     "text": "Aunt Rosa had seen them at last. Ben stopped waving his red coat and held it against his chest. The boat turned toward the hill, and for a moment Mia thought Aunt Rosa would come right up to the place where they stood.\nThen she saw the tree.\nIt had fallen with its top in the river. Long branches lay across the water in front of the boat. Some were under the brown water. Mia could see their leaves come up and go down again.\nAunt Rosa tried to go around the end of the tree. The current pushed her back toward the branches. She pulled hard on one oar, and the boat swung away.\n“Come this way!” Ben called. “A little more!”\nAunt Rosa shook her head. “There's a branch right under me!”\nBen took a step down the hill. Mia caught his arm.\n“She can see us,” Mia said. “Stay up here with me.”\nPickle put his nose into Ben's wet coat. Ben moved it away. “You already have my glove,” he told him.\nMia looked along the water. There were trees as far as she could see, and the river had come up around the bottoms of all of them. How could a boat get in anywhere?"
+    },
+    {
+     "text": "Then she thought of a hot day last summer. She and Ben had come to the island with Aunt Rosa. Mia had sat on a stone step with her feet in the cool water. Ben had tried to catch a little fish with both hands. All he had caught was one wet leaf.\n“The steps!” Mia said.\nBen turned. “What steps?”\n“Where you tried to catch that fish.”\n“Oh,” Ben said. “He was fast.”\nThe old stone steps were on the far side of the hill. There was a wide ledge at the top where Aunt Rosa had left their shoes that day. If the water had reached the lower steps, the boat might come right up to one of the higher ones.\nMia put her hands around her mouth. “Aunt Rosa! Can you go around to the old steps?”\nAunt Rosa looked past the fallen tree. “The ones where we go in to swim?”\n“Yes!” Mia called. “We'll meet you there!”\n“All right! Stay high until you see me.”\nAunt Rosa turned the boat and went out into open water. At first she seemed to be going the wrong way. Then Mia saw how far the branches reached. Aunt Rosa had to go well out before she could turn and go downstream, around the end of the hill."
+    },
+    {
+     "text": "Ben was putting on his coat. His soaked shirt stuck to his arms, and one hand would not go through the end of his sleeve. Mia held the coat for him until his hand came out.\n“Will she get there before us?” he asked.\n“Maybe,” Mia said. “She knows where to look now.”\nMia took Pickle's rope and started along the top of the hill. Ben walked behind the goat. After a few steps, Mia looked back. She could still see Aunt Rosa out past the tree, and Aunt Rosa raised one hand. Mia raised hers, too.\nFrom the top of the hill, Mia could see water through the trees on both sides. She kept to the middle, where the ground was high. Last summer she had walked this way in dry shoes. Today each step made a little wet sound.\nA long stick lay across their way. Mia stepped over it. Pickle put one foot on it, felt it wobble, and pulled back so fast that Mia had to stop.\n“It's just a stick,” Ben said.\nPickle looked at him and stayed where he was."
+    },
+    {
+     "text": "Mia walked around the end of the stick. This time Pickle followed her. Ben stepped over it and came up beside them.\n“Do you think he knows we're going home?” he asked.\n“I think he knows there's grass up here.”\nPickle had stopped to take a bite. Ben waited for him to finish. Then he picked a little grass and held it out as he walked. Pickle went right after him, and for the next few steps Ben was the one showing them the way.\nAt the far end of the hill, the ground went down between two trees. Mia knew this place. In summer, she had run down here so fast that Aunt Rosa had called for her to slow down. Now Mia stopped where the ground was still flat.\n“There,” she said.\nBelow them was the wide stone ledge. Water covered most of the steps, but the top two were still clear. A little green leaf went past the steps so fast that Ben turned his head to watch it go.\n“I don't see the boat,” he said."
+    },
+    {
+     "text": "Mia listened. For a while she could hear only rain hitting the leaves above her. Then came a small splash, and another a moment later. The front of the boat came into view between the trees.\n“You found them!” Aunt Rosa called.\n“So did you!” Ben called back.\nAunt Rosa gave one more pull on the oar. The boat came slowly toward the steps. Mia held Pickle's rope with both hands, and Ben stood close enough that his shoulder touched hers."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "branches",
+     "def": "parts of a tree that grow out from its sides"
+    },
+    {
+     "word": "current",
+     "def": "water moving in one direction"
+    },
+    {
+     "word": "oar",
+     "def": "a long piece of wood with a flat end, used to move a boat"
+    },
+    {
+     "word": "ledge",
+     "def": "a flat place that sticks out from the side of something"
+    },
+    {
+     "word": "downstream",
+     "def": "in the same direction the river is moving"
+    },
+    {
+     "word": "soaked",
+     "def": "very wet all the way through"
+    },
+    {
+     "word": "sleeve",
+     "def": "the part of a shirt or coat that covers your arm"
+    },
+    {
+     "word": "wobble",
+     "def": "to move from side to side as if about to fall"
+    }
+   ],
+   "read_aloud": "Mia listened. For a while she could hear only rain hitting the leaves above her. Then came a small splash, and another a moment later. The front of the boat came into view between the trees.\n“You found them!” Aunt Rosa called.\n“So did you!” Ben called back.",
+   "questions": [
+    {
+     "q": "What keeps Aunt Rosa's boat from reaching the children at first?",
+     "choices": [
+      "A fallen tree",
+      "An old bridge",
+      "A stone wall",
+      "A loose rope"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mia remember doing at the old steps?",
+     "choices": [
+      "Looking for a glove",
+      "Feeding Pickle",
+      "Putting her feet in the water",
+      "Waving a red coat"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does Aunt Rosa get past the fallen tree?",
+     "choices": [
+      "She pushes it away",
+      "She goes out into open water",
+      "She goes under the branches",
+      "She pulls the boat up the hill"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Ben hold out to Pickle as he walks?",
+     "choices": [
+      "A wet leaf",
+      "A piece of apple",
+      "His red coat",
+      "A little grass"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How many steps can Mia still see above the water?",
+     "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Fallen tree blocks boat",
+    "Mia remembers old steps",
+    "Aunt Rosa goes around",
+    "Children keep to high ground",
+    "Pickle follows the grass",
+    "Boat nears the steps"
+   ],
+   "dictation": [
+    "Long branches lay across the water in front of the boat.",
+    "Mia took Pickle's rope and started along the top of the hill.",
+    "The front of the boat came into view between the trees."
+   ]
+  },
+  {
+   "id": "s5-u16-c5",
+   "n": 5,
+   "title": "Room for One More",
+   "pages": [
+    {
+     "text": "Mia heard the boat before she saw it. There was a soft knock, then Aunt Rosa said, “Well, hello, tree. I was hoping to find you.”\nMia looked down. Aunt Rosa was standing in the boat with one hand on a tree beside the old stone steps. She passed a rope around the tree and tied it. The boat moved away a little, then came back and gave the tree another knock.\n“Is that for us?” Ben called.\n“You, your sister, and anybody with four feet,” Aunt Rosa called back.\nPickle put his front feet on the first stone step. Water was running down it. He took his feet off again.\n“See that step with the white stone in it?” Aunt Rosa said. “I can reach you from there. Come down one at a time.”\nBen looked for the white stone. “I see it.”\n“You go first,” Mia said. She knew he would ask her to go first if she waited. So she added, “I need you to show Pickle how easy it is.”\nBen looked at Pickle. “You watching?”"
+    },
+    {
+     "text": "Ben turned sideways and put one foot on the wet step. He went down slowly, with a hand on the hill beside him. At the white stone, he stopped. The rim of the boat was so close he could touch it, but the floor looked a long way down.\n“Here’s my hand,” Aunt Rosa said. “Sit on the step first. That’s it. Now feet in, and I’ve got you.”\nBen sat down hard in the boat. He looked up at Mia with wide eyes. Then he smiled. “That was easy, Pickle.”\nMia came next. Pickle followed close behind her, his nose at the back of her leg. She sat on the white stone, and Aunt Rosa helped her into the boat. Now both children were inside, and Pickle stood on the very last step above the water.\nMia held his rope. “Come on, Pickle.”\nThe goat put his snout over the boat. Just then it moved a little, and he pulled his head back.\n“He thinks the floor might go away,” Ben said.\n“I thought so too,” said Mia."
+    },
+    {
+     "text": "Ben put a hand in his coat pocket. He felt something round and wet and pulled it out. It was the apple he had brought to eat on the way home. There was a soft brown spot on one side, but the other side still looked good.\n“I forgot I had this,” he said. He took a big bite. Mia looked at him. “What? I’m hungry too.”\nHe broke off a piece and held it out. Pickle put his nose over the boat again. His lips moved, but the apple was just too far away.\n“Keep it low,” Aunt Rosa said. “And give him room.”\nBen moved his feet. Mia moved hers. For a moment, nobody moved at all except Pickle. He looked at the apple. He looked at the floor. Then he jumped.\nHis four feet hit the boat with one great bang. Ben fell back against Mia, and cold water came over the side onto both their shoes. Pickle was already eating the apple.\n“Oh, good,” said Ben. “I was worried your feet might get wet.”\nAunt Rosa waited for the boat to settle. Then she reached for the tree and pulled the end of the rope free. Mia sat with one arm around Pickle. She could feel his heart going fast under her hand."
+    },
+    {
+     "text": "Ben gave a little shiver. “Can we go past the bridge?”\n“We’ll go straight to the house,” Aunt Rosa said.\n“I wanted to see if my glove was there.”\n“Which glove?”\n“The one he took.” Ben pointed at Pickle, who was looking for more apple between Ben’s shoes.\nMia thought of Ben standing on the hill in the rain, waving his red coat with both hands. She had been so glad to see Aunt Rosa turn the boat that she had forgotten all about the glove.\n“You can use one of mine when we get back,” she said.\n“What will you do?”\n“Keep one hand in my pocket.”\nBen put his cold hand in Mia’s pocket right then. She made room for it. While Aunt Rosa rowed, the two of them sat with their hands in the same pocket and watched the yellow light in their kitchen window get bigger.\nAt home, Aunt Rosa came to the kitchen table with three bowls of hot soup. Ben was wrapped in a blanket, and his hair was still wet enough to drip into his bowl."
+    },
+    {
+     "text": "“Pickle’s in the barn,” Aunt Rosa said. “I gave him some dry straw. Eat first if you want to go see him.”\nThe soup had potatoes in it. Ben ate every one before he got up. Then he took the blanket with him, and Mia went along to lift the latch on the barn door.\nInside, Pickle lay on his side in the straw. His eyes were closed, and there beside his head was Ben’s muddy glove.\n“Did you put that there?” Ben whispered.\nMia shook her head. “Maybe Aunt Rosa found it when she took off his rope.”\nBen reached for it, but Pickle let out a long breath and put his chin right on top of it.\n“I can get it in the morning,” Ben said.\nHe and Mia stood there for another minute. They could hear the last of the rain on the roof and the small, warm sound of Pickle breathing."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rim",
+     "def": "The top edge of something, like a cup or a boat."
+    },
+    {
+     "word": "snout",
+     "def": "The part of an animal's face that comes out in front and has its nose and mouth."
+    },
+    {
+     "word": "shiver",
+     "def": "A small shake of your body when you are cold or afraid."
+    },
+    {
+     "word": "rowed",
+     "def": "Moved a boat by pulling long pieces of wood through the water."
+    },
+    {
+     "word": "drip",
+     "def": "To fall one small drop at a time."
+    },
+    {
+     "word": "straw",
+     "def": "Dry plant parts that farm animals can sleep on."
+    },
+    {
+     "word": "latch",
+     "def": "A small piece that holds a door shut."
+    }
+   ],
+   "read_aloud": "Ben put a hand in his coat pocket. He felt something round and wet and pulled it out. It was the apple he had brought to eat on the way home. There was a soft brown spot on one side, but the other side still looked good.",
+   "questions": [
+    {
+     "q": "What does Aunt Rosa tie the boat to?",
+     "choices": [
+      "A stone",
+      "A tree",
+      "The bridge",
+      "The barn door"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who gets into the boat first after Aunt Rosa reaches the steps?",
+     "choices": [
+      "Mia",
+      "Pickle",
+      "Ben",
+      "Mia and Ben together"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What makes Pickle jump into the boat?",
+     "choices": [
+      "A piece of apple",
+      "A red coat",
+      "A bowl of soup",
+      "A loud knock"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Ben want to go past the bridge?",
+     "choices": [
+      "To look for his coat",
+      "To get more apples",
+      "To see the old steps",
+      "To look for his glove"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where do the children find Ben’s glove?",
+     "choices": [
+      "In the boat",
+      "Beside Pickle’s head",
+      "On the kitchen table",
+      "In Mia’s pocket"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Boat tied to tree",
+    "Ben and Mia aboard",
+    "Pickle stops short",
+    "Apple brings Pickle aboard",
+    "Hot soup at home",
+    "Pickle sleeps beside glove"
+   ],
+   "dictation": [
+    "Pickle put his nose over the boat again.",
+    "He went down slowly, with a hand on the hill beside him.",
+    "He felt something round and wet and pulled it out."
+   ]
+  }
+ ]
+}

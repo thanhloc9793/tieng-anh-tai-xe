@@ -1,0 +1,640 @@
+{
+ "unit": 59,
+ "title": "The Long Way Back",
+ "kind": "Short story",
+ "names": [
+  "Linh",
+  "Mai",
+  "Huy"
+ ],
+ "keys": [
+  "A fall on wet stairs",
+  "Huy takes the ride",
+  "A broken wrist",
+  "Worry about the rent",
+  "Asking Mai for help",
+  "Finding the market gate",
+  "More time to heal",
+  "First ride with Mai"
+ ],
+ "journal": [
+  "What makes it hard for Linh to call Huy in Chapter 1?",
+  "If you had to stop driving for a week in your city, what would worry you most?",
+  "How does Linh figure out where the man is waiting in Chapter 3?",
+  "Think of a day when you were tired or in pain while driving for work. What did you do?"
+ ],
+ "opinion": [
+  "Do you think Linh made the right choice when she called Huy? Why?",
+  "Do you think Mai should have offered to open the soup right away? Why?",
+  "Do you think Linh is good at helping drivers over the phone? Why?",
+  "Do you think opening the jar was a big moment for Linh? Why?"
+ ],
+ "summary_prompt": "In your own words, tell the story from Linh's fall to her first day back at work.",
+ "model_summary": "Linh drives people around the city for work. One morning, she slips on the wet stairs and hurts her wrist. She calls Huy to pick up her first customer and goes to the clinic with Mai, her sister. The doctor tells her that her wrist is broken. At home, Linh worries about paying the rent. She even has trouble opening a bowl of soup, so she asks Mai for help. Huy pays Linh to take calls and find rides for people. One day, she helps him find a man at the market because she knows where an old broken clock is. Linh wants to get back to driving, but her wrist needs more time. She feels better when she can finally open a jar by herself. When the doctor says she can drive again, Linh takes Mai to the market first. That evening, she brings Mai some soup and asks her to stay and eat with her.",
+ "chapters": [
+  {
+   "id": "s5-u59-c1",
+   "n": 1,
+   "title": "One Step Too Fast",
+   "pages": [
+    {
+     "text": "At six in the morning, Linh stood by the kitchen window and watched the rain stop. Across the street, a man in a white shirt held a bag over his head. He took it down, looked up, and put it back over his head. Linh laughed into her cup.\nHer phone rang. It was the woman she was going to pick up at seven.\n“Are you still coming?” the woman asked.\n“Yes. I'll be right outside your door.”\n“The back door, okay? That's where my son left my bag. If you come to the front, I'll have to go all the way around.”\n“The back door,” Linh said. “I remember.”\nShe had driven the woman twice before. The first time, the woman had opened a paper bag in the back seat and offered Linh a warm egg. Linh had said she was full. The woman had left the egg beside the door anyway. It was still warm when Linh ate it between rides.\nNow Linh drank the last of her coffee. She put her keys in her coat pocket and checked the time. If she left now, she could get there a little early."
+    },
+    {
+     "text": "Linh shared the top floor of a small house with her sister, Mai. From their front door, a set of stairs went down the outside of the house. Linh could see her car from the top step. There was a white bag under one of the wheels. She would have to move it before she drove away.\nShe shut the door softly. Mai had come home late from work, and Linh wanted her to sleep.\nOn the first step, Linh held the rail. On the next, she let go to put her phone in her pocket. Her right foot went out in front of her. For a second she could see the bottom of her shoe. Then she came down hard on her left hand and slid to the last step.\nShe sat there with her feet on the ground. All she could hear was water falling from the roof. Then a bus went by, close enough for her to feel it.\nShe looked down at her hand. Her fingers moved when she asked them to, but the pain in her wrist made her stop before she could close her hand."
+    },
+    {
+     "text": "Linh sat still for a while. The step was wet under her, and she could feel the water coming through her pants. She wanted Mai. She even opened her mouth to call her. Then she saw the car again. It was only a few steps away.\nShe put her right hand on the rail and pulled herself up. Her legs held her. One knee hurt a little, but she could walk. She crossed the short space between the stairs and the car and took the keys from her pocket.\nInside the car, Linh set her left hand in her lap. She put the key in with her right hand and started to turn it. A sharp pain went up her left arm even though she was using her other hand. She had pushed down on her sore hand without thinking. She tried again, holding it up against her coat. The key moved a little. She let it go.\nAcross the street, the man with the bag was gone. Linh could see the bus stop where he had been standing. The woman waiting for her ride would be standing outside soon too."
+    },
+    {
+     "text": "Linh took out her phone. She started to call the woman, then stopped. What could she tell her? She could say she had fallen. That would leave the woman at the back door with her bag.\nShe called Huy. He drove the same streets she did, and sometimes they met for lunch when neither of them had a passenger. He answered on the second ring.\n“Are you working yet?” she asked.\n“I'm getting bread. Do you want some?”\n“Can you take my first ride?”\n“Sure. Where?”\nLinh gave him the street and the house number. “Go to the back door. You'll see a green chair. She'll be there with a bag.”\n“Where's she going?”\n“To the station. I told her it would be eight dollars.”\n“Okay. The same fare, then.” There was a little silence. “Are you all right?”\n“I fell on the stairs. My wrist hurts.”\n“How bad?”\nLinh looked at the key. It was still hanging where she'd left it. “I can't drive,” she said.\n“All right,” Huy said. “I'll go straight there. Give her my number in case she comes out early.”"
+    },
+    {
+     "text": "When Huy hung up, Linh called the woman. She picked up so fast that Linh thought she must have been holding the phone.\n“I'm at the back,” the woman said.\n“I had a fall. My friend Huy is coming to get you. He knows where you are.”\n“Oh, dear. Are you hurt?”\n“My hand. I think I'll need someone to look at it.”\n“Have you called someone for that?”\nLinh looked up at the kitchen window. From the car she could see the bottom of the cup she'd left there. “I'm going to call my sister,” she said.\n“Good. I'll sit down till your friend gets here. I don't know why I came out so early. The chair's wet.”\n“Is there a dry one inside?”\n“There is,” the woman said. “And there's a door I can keep open. Listen to me. I could have done that ten minutes ago.”\nLinh smiled. She sent the woman Huy's number and put the phone on her lap. A car passed slowly, its wheels sending water over the curb. She waited until the street was quiet again before she called Mai."
+    },
+    {
+     "text": "Mai answered with a low, sleepy sound.\n“It's me,” Linh said.\n“I know it's you. Did you forget your lunch?”\n“I'm in the car. I fell down the stairs.”\nMai was quiet for a second. “Did you hit your head?”\n“I don't think so. I put my hand out.”\n“Stay there. I'm coming.”\nLinh heard a door open above her. She looked up. Mai stood at the top of the stairs in the old blue shirt she slept in, with a pair of shoes in one hand. She bent to put them on. One shoe fell and went down three steps.\n“Hold the rail,” Linh called through the open car door.\nMai looked down at her. Then she picked up the shoe and sat on a step to put it on.\nLinh's phone lit up. Huy had sent her a message. The woman was in his car. They were on their way to the station. Linh read the message twice. Then she leaned her head back and let her eyes close. For the first time since the fall, she could hear birds in the tree beside the house."
+    },
+    {
+     "text": "Mai came down the last few stairs slowly. She walked around to the open car door and bent to look in. Her hair was flat on one side from sleep.\n“Let me see,” she said.\nLinh moved her right hand away. Her left wrist was bigger than it had been a few minutes before. Mai looked at it for a moment.\n“We'll go to the clinic,” she said. “Do you have your phone?”\n“On my lap.”\nMai took it and put it in her shirt pocket. As she did, her eyes went to the key.\n“You got all the way into the car?”\n“I thought I could make the ride.”\n“Did you call the woman?”\n“Huy has her. They're on their way.”\n“Good,” Mai said. She reached in and took the key out. Linh heard the small sound it made against the other keys. She heard that sound every morning. Most days, she could find the right key with her eyes closed.\nMai held out an empty hand. “Can you stand?”\nLinh looked at her sister's hand. “I can stand. It's everything else I can't do.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rail",
+     "def": "A long bar you can hold as you go up or down stairs."
+    },
+    {
+     "word": "wrist",
+     "def": "The part of your body where your hand joins your arm."
+    },
+    {
+     "word": "passenger",
+     "def": "A person who rides in a car, bus, or other vehicle without driving it."
+    },
+    {
+     "word": "fare",
+     "def": "The money you pay for a ride."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge of the street beside the place where people walk."
+    },
+    {
+     "word": "clinic",
+     "def": "A place where you go to see a doctor or get help when you are sick or hurt."
+    }
+   ],
+   "read_aloud": "Linh took out her phone. She started to call the woman, then stopped. What could she tell her? She could say she had fallen. That would leave the woman at the back door with her bag.\nShe called Huy. He drove the same streets she did, and sometimes they met for lunch when neither of them had a passenger.",
+   "questions": [
+    {
+     "q": "Where did the woman ask Linh to pick her up?",
+     "choices": [
+      "At the station",
+      "At the back door",
+      "At the bus stop",
+      "At the front door"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was Linh doing when her foot slipped?",
+     "choices": [
+      "Closing the front door",
+      "Picking up a white bag",
+      "Calling her sister",
+      "Putting away her phone"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Which hand did Linh land on?",
+     "choices": [
+      "Her left hand",
+      "Her right hand",
+      "Both hands",
+      "Neither hand"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Linh find out that Huy had picked up the woman?",
+     "choices": [
+      "She saw his car pass",
+      "The woman called her",
+      "Huy sent a message",
+      "Mai told her"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where did Mai say they would go?",
+     "choices": [
+      "To the station",
+      "To the clinic",
+      "To the market",
+      "To the bus stop"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The first ride",
+    "A fall on wet stairs",
+    "Pain at the wheel",
+    "Huy takes the ride",
+    "Mai comes down",
+    "Linh needs help"
+   ],
+   "dictation": [
+    "Linh could see her car from the top step.",
+    "She put the key in with her right hand and started to turn it.",
+    "Mai came down the last few stairs slowly."
+   ]
+  },
+  {
+   "id": "s5-u59-c2",
+   "n": 2,
+   "title": "A Bowl of Soup",
+   "pages": [
+    {
+     "text": "At the clinic, Mai took the car key from Linh's good hand.\n“You can stop holding that now,” she said.\nLinh looked down. The key had left a little red mark in her hand. She had held on to it all the way from the stairs to the car and all the way here, even though Mai had used her own key to drive.\n“I keep thinking I have to go,” Linh said.\n“Where?”\n“To work. Anywhere. I don't know.”\nHer phone rang in her bag. Mai held the bag open so Linh could reach inside. It was Huy.\n“I got her there,” he said. “She asked about you.”\n“What did you tell her?”\n“That you fell.”\n“Oh.”\n“What did you want me to say?”\nLinh thought about it. “That I had a flat tire.”\nHuy laughed. “She said to tell you she hopes you feel better.”\nAfter they hung up, Linh set the phone on her knee. The woman had made it to work. Linh had spent the whole ride to the clinic worrying about that, and now she could just sit here. She wished she had one more thing to worry about before the doctor called her name."
+    },
+    {
+     "text": "The doctor put a picture of Linh's wrist up on a screen. Linh could see two white bones. One of them had a thin dark line near the end.\n“Is that it?” she asked.\n“Yes,” the doctor said. “It's broken right there.”\nLinh had hoped he would tell her she could go home and put some ice on it. She stared at the little line. It was shorter than her smallest finger.\n“How long before I can drive?”\n“It'll be weeks,” he said. “We'll see how it's doing when you come back.”\n“Weeks?” She waited for him to give her a number. He pulled his chair a little closer.\n“What kind of driving do you do?”\n“I take people to work. To the market. Wherever they need to go.”\n“Then you know how fast things can happen on the road. You'll need to be able to turn the wheel quickly and with both hands.”\nLinh did know. Last week a dog had run out between two cars. She remembered the pull of the wheel in her hands and the sound her passenger had made. She looked down at the hand she could hardly move."
+    },
+    {
+     "text": "A woman put a hard white cast around Linh's wrist. When she was done, she asked Linh to move her fingers. Linh watched them go up and down. She was glad they could still do that much.\nOn the way home, Mai took a corner a little too fast. Linh's good hand went straight to the door.\n“I saw that,” Mai said.\n“I didn't say anything.”\n“You didn't have to.”\nAt the next corner, Mai slowed down so much that a man on a bike went past them. Linh looked over and caught her sister smiling.\nThe rain had stopped by the time they got home, but the stairs were still wet. Mai went up one step ahead of Linh and waited at the top. Linh held the rail with her good hand. At the step where she had fallen, she stopped. She could see a little black mark where her shoe must have gone sideways.\nFrom the top, Mai said, “I've got your bag.”\nLinh hadn't even noticed Mai had taken it. She looked up at her sister, then put her foot on the next step."
+    },
+    {
+     "text": "Inside, Linh went straight to the shelf above her bed. The blue tin at the back used to hold cookies. Now it held the money for her rent. She put it on the bed and held it still with her knee while she worked the top loose with her good hand.\nShe laid the money out in a line. Every Friday, when she got home from her last ride, she put some money into the tin. This Friday she had planned to put in enough to pay the rent. She counted what was there, then counted it again, starting at the other end.\nIt came to the same amount both times.\nFrom the kitchen, Mai called, “Did you have breakfast?”\nLinh had put a piece of bread on a plate before she left that morning. She could see it from where she sat, with one bite gone.\n“A little,” she called back.\n“I'll heat up some soup.”\nLinh wanted to say she could do it herself. She looked at the money spread across the bed. “All right,” she said. She put it back in the tin and pushed the tin into its place on the shelf."
+    },
+    {
+     "text": "Mai set a bowl of soup on the kitchen table. It had a lid that fit tight all the way around. Some mornings Linh took that same bowl in the car and ate between rides. Mai put a spoon next to it.\n“I have to get back to work,” Mai said. “Do you need anything before I go?”\nLinh had just tried to lift the lid with her good hand. The bowl came up with it. She set it down before Mai turned around.\n“I'll eat later,” Linh said.\n“You sure? I can sit with you for a minute.”\n“Go. You've already missed half the morning.”\nMai picked up her bag. “Call me if you need me.”\nAfter the door shut, Linh tried again. She put her good hand flat on top of the lid, then tried to get one finger under the edge. The bowl slid across the table. She stopped it with her arm just before it reached the edge.\nShe could smell chicken and onions, even with the lid on. There was bread on the other side of the room. She could get up and eat that. She stayed where she was."
+    },
+    {
+     "text": "Linh heard Mai's feet on the stairs again. For a second she thought her sister had come back to check on her. Then she saw the wet umbrella by the door.\nMai opened the door and reached for it. “I'd get all the way to work without my head if it wasn't part of me,” she said.\nLinh smiled, but Mai was already turning to go. Linh looked at her own hand on top of the bowl. She moved it away so there would be room for Mai's.\n“Wait. Can you open this for me?”\nMai put the umbrella back by the door and came over. She held the bowl down with one hand and pulled up one corner of the lid with the other. A little water ran off the lid onto her finger.\n“Good thing I came back,” she said. “I cut the chicken up small. There'd be nothing left of it by dinner.”\nLinh could see plenty of chicken. She took a piece with her spoon and blew on it. Mai was halfway to the door when Linh said, “Thanks.”"
+    },
+    {
+     "text": "Mai looked back. “I heard you,” she said, and smiled.\nThe soup was still hot enough to make Linh wait between bites. She ate slowly. Outside, a car started. For a moment she thought it was hers. Then the sound went away down the street.\nHer phone rang again. This time she got it out of her bag by herself. It took a while, and she almost missed the call.\n“Did they look at your wrist?” Huy asked.\n“It's broken. I won't be driving for weeks.”\nThere was a little space before he spoke again. “Do you want me to take your ride tomorrow morning?”\nLinh had been giving the same man a ride on Thursdays for almost a year. He always came out with his shirt half done up and asked if they had time to stop for coffee.\n“Yes, please,” she said. “And if he tells you the coffee will only take a minute, he's wrong.”\nHuy laughed. “What time do I pick him up?”\nLinh told him, and he said he'd write it down. After they hung up, she took another bite of soup. Then she sent Mai a short message. Next time, make two bowls."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sideways",
+     "def": "Toward one side."
+    },
+    {
+     "word": "cast",
+     "def": "A hard cover that keeps a broken bone still while it gets better."
+    },
+    {
+     "word": "shelf",
+     "def": "A flat place on a wall or in a cupboard where you put things."
+    },
+    {
+     "word": "tin",
+     "def": "A small metal box or can for keeping things in."
+    },
+    {
+     "word": "lid",
+     "def": "The part that covers the top of a box, jar, or bowl."
+    },
+    {
+     "word": "umbrella",
+     "def": "Something you open and hold over your head to keep off the rain."
+    }
+   ],
+   "read_aloud": "Linh looked down. The key had left a little red mark in her hand. She had held on to it all the way from the stairs to the car and all the way here, even though Mai had used her own key to drive.",
+   "questions": [
+    {
+     "q": "Who took Linh's customer to work?",
+     "choices": [
+      "Mai",
+      "Linh",
+      "Huy",
+      "The doctor"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the doctor say about driving?",
+     "choices": [
+      "Linh will have to wait weeks.",
+      "Linh can drive home.",
+      "Linh can drive tomorrow.",
+      "Linh can drive with one hand."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Linh count the money in the tin?",
+     "choices": [
+      "She wants to buy lunch.",
+      "She needs gas for her car.",
+      "She wants to pay Huy.",
+      "She needs to pay the rent."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Mai come back after leaving?",
+     "choices": [
+      "She wants some soup.",
+      "She forgot her umbrella.",
+      "She heard the phone.",
+      "She forgot her bag."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Linh ask Mai to do?",
+     "choices": [
+      "Open the soup bowl.",
+      "Bring her some bread.",
+      "Call the doctor.",
+      "Count the money."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Huy takes the customer",
+    "A broken wrist",
+    "Weeks away from driving",
+    "Counting the rent money",
+    "Mai forgets her umbrella",
+    "Linh asks for help"
+   ],
+   "dictation": [
+    "The doctor put a picture of Linh's wrist up on a screen.",
+    "The rain had stopped by the time they got home, but the stairs were still wet.",
+    "One of them had a thin dark line near the end."
+   ]
+  },
+  {
+   "id": "s5-u59-c3",
+   "n": 3,
+   "title": "A Voice on the Phone",
+   "pages": [
+    {
+     "text": "Huy called just as Linh was trying to cut an apple. She put down the knife and looked at the apple. It had one small cut in it. That was all she had to show for five minutes of work.\n\"How's your hand?\" he asked.\n\"It has a lot to say about this apple.\"\nHuy laughed. \"Well, I have a job you can do without cutting anything.\"\nThere were four drivers in their little group, and they took their own calls. When they were busy, people called the next driver, and then the next. Some people gave up before they got a ride.\n\"What if you took the calls?\" Huy said. \"You could find out where people need to go and send one of us. We'd each put in a little money to pay you. We talked about it this morning.\"\nLinh moved the apple away from the edge of the table. \"Are you sure they all want to pay me?\"\n\"One of them had his phone ring in his shirt pocket six times while he was driving yesterday. He wants to pay you the most.\""
+    },
+    {
+     "text": "That evening Huy came by with a sheet of paper. He had written down what they could pay and when each driver could work. Linh read the part about the money twice. It would cover some of the rent by the end of the week. She had enough in the tin for the rest if she was careful about food.\n\"What do I say when all four of you are busy?\" she asked.\n\"Tell people how long the wait is. We'll let you know when we're free.\"\n\"You'd better. You always think five minutes is enough to get across town.\"\n\"Now you can tell me that all day.\"\nBefore he left, Huy showed her how to put the phone on the table and turn up the sound so she could write while she talked. She could still write with her left hand, but she had to hold the page down with something. She tried a cup first. It got in the way, so she used the rent tin.\nWhen Huy called from the bottom of the stairs to try it out, she could hear him as well as if he were still in the room."
+    },
+    {
+     "text": "The next morning, Linh set a cup of tea where she could reach it and drew a line down the middle of a clean page. On one side she wrote the names of the people who needed rides. On the other side she wrote the names of the drivers she sent. For a while, there were no names on either side.\nThen a woman called for a ride to work, and Linh sent the driver who lived near her. The woman wanted to know how much the ride would cost. Linh knew the fare because she had made the same trip on Monday mornings for months. After the call, she took a drink of tea. She had been so busy listening that she hadn't had time to be afraid of getting it wrong.\nThe second caller was a man who wanted to go home from the market. He had two heavy bags. He told her the name of his street and said he was at the gate.\n\"Which gate?\" Linh asked.\n\"The one I came out of,\" he said. Then he let out a sigh. \"That doesn't help you much, does it?\""
+    },
+    {
+     "text": "Linh knew the market had several gates. Two opened onto the same street, and one was so far around the corner that it was easy to miss. She almost asked the man to walk to the main gate. Then she thought about his bags. She knew how long a short walk could feel when you were carrying something that hurt to hold.\n\"Set your bags down for a minute,\" she said. \"What can you see from where you are?\"\n\"People. A lot of people.\"\n\"Look up a little. Is there a sign or a window?\"\nThe man was quiet for a moment. Linh could hear someone near him calling out the price of fish.\n\"There's a clock above a fish stall,\" he said. \"It says ten past four. That can't be right. I haven't even had lunch.\"\nLinh smiled. She used to wait by that gate on hot days because there was a tree wide enough to keep the sun off her car. The clock had said ten past four every time she looked at it.\n\"I know where you are,\" she said. \"Stay right there.\""
+    },
+    {
+     "text": "Linh called Huy. He had just dropped someone off near the market.\n\"Go to the gate on the narrow street, by the fish stall with the broken clock,\" she said. \"Come in from the end with the big tree. A man with two heavy bags is waiting.\"\n\"I can be there in five minutes.\"\nLinh got ready to laugh at him. Then she looked at the street he had just left. She knew how close it was. \"This time I believe you.\"\nShe called the man back so he would know who was coming. He asked if he had time to buy a cold drink. Before she could answer, he said, \"Oh, there's a car stopping. Is that him?\"\nIn the background she heard Huy say, \"Which bag do you want me to take?\"\n\"Both, if you really mean it,\" the man said.\nLinh waited until he told her he was in the car. Then she wrote Huy's name next to the man's. Her letters leaned all over the page, and the last one went right through the line she had drawn. She could read it just fine."
+    },
+    {
+     "text": "By the end of the day, there was a little tea left in the cup and no room for another name on the page. One driver had called to say she needed to stop for lunch, and Linh had said, \"Good idea.\" Then she'd put the phone down long enough to have lunch herself. It was the first time all week she'd eaten before she got so hungry that her head hurt.\nHuy came up after his last ride and put her pay on the table. There were a few bills and some coins. Linh moved the tin off her page and put the money inside. A coin hit the bottom with a clear little ring. She hadn't heard that sound since before the fall.\n\"Your man from the market asked me how you knew about the clock,\" Huy said. \"I told him you know that part of town better than I do.\"\n\"What did he say?\"\n\"He asked if he could call you again next week. I said yes, but I guess I should have asked you.\"\nLinh looked down at the full page. \"Yes,\" she said. \"He can call me.\""
+    },
+    {
+     "text": "After Huy left, Linh called Mai. Her sister picked up on the third ring.\n\"Can I call you back?\" Mai said. \"I'm just putting away the food I bought.\"\n\"Were you at the market?\"\n\"Yes. Why? Do you need something?\"\n\"Do you know the clock over the fish stall? The one that always says ten past four?\"\n\"Of course. I looked at it today and thought I was late. I do that every time.\"\nLinh laughed and told her about the man with the heavy bags. She told her how glad she'd been to hear Huy's voice on the other end of the call. Then she told Mai about the money in the rent tin.\nFor a moment she could hear Mai putting things away. A drawer opened, then closed. \"You sound like you do when you come home from work,\" Mai said.\nLinh looked at her car keys. They were in the same spot she'd left them the day she fell. She still wanted to pick them up and go somewhere. But she had a first ride to set up at seven the next morning, and she was already thinking about who to send."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sigh",
+     "def": "A long breath that you let out when you are tired, sad, or glad."
+    },
+    {
+     "word": "stall",
+     "def": "A small place in a market where someone sells things."
+    },
+    {
+     "word": "coins",
+     "def": "Small, round pieces of money made of metal."
+    },
+    {
+     "word": "bills",
+     "def": "Pieces of paper money."
+    },
+    {
+     "word": "drawer",
+     "def": "A box in a table or other piece of furniture that you pull out to put things in."
+    }
+   ],
+   "read_aloud": "Linh knew the market had several gates. Two opened onto the same street, and one was so far around the corner that it was easy to miss. She almost asked the man to walk to the main gate. Then she thought about his bags. She knew how long a short walk could feel when you were carrying something that hurt to hold.",
+   "questions": [
+    {
+     "q": "What does Huy offer to pay Linh to do?",
+     "choices": [
+      "Drive to the market",
+      "Take calls and set up rides",
+      "Make lunch for the drivers",
+      "Help people carry bags"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Linh use to hold down her page?",
+     "choices": [
+      "Her phone",
+      "A cup of tea",
+      "Her car keys",
+      "The rent tin"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What helps Linh find the right market gate?",
+     "choices": [
+      "A broken clock",
+      "The man's street name",
+      "The price of fish",
+      "A cold drink"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Huy tell Linh about the man from the market?",
+     "choices": [
+      "He lost one of his bags",
+      "He bought a new clock",
+      "He wants to call her again",
+      "He left his money at home"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who does Linh call after she puts her pay away?",
+     "choices": [
+      "Huy",
+      "Mai",
+      "The man from the market",
+      "The woman going to work"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Huy offers paid work",
+    "Linh takes ride calls",
+    "Man at the market",
+    "Clock above the fish",
+    "Huy picks him up",
+    "Pay and a call"
+   ],
+   "dictation": [
+    "Huy called just as Linh was trying to cut an apple.",
+    "Linh could hear someone near him calling out the price of fish.",
+    "Linh waited until he told her he was in the car."
+   ]
+  },
+  {
+   "id": "s5-u59-c4",
+   "n": 4,
+   "title": "Give It Another Week",
+   "pages": [
+    {
+     "text": "The morning of her checkup, Linh put her car key in her pocket. She had taken it out of the drawer the night before and set it beside her phone. The cast was off now, and she could hold a cup with her right hand again. She knew a cup and a car were two different things. Still, she liked the feel of that key in her pocket.\nIt had rained in the night. At the top of the stairs, Linh put her left hand on the rail. She took the stairs one at a time. When she reached the step where she had fallen, she stopped. That morning, she had been so busy looking for her key that she hadn't looked down at all.\nMai was waiting at the bottom with her umbrella closed.\n\"You can open that if you want,\" Linh said. \"I could be a while.\"\n\"I know. That's why I brought it.\"\nLinh laughed and took the last two steps. \"This time tomorrow, I'll be out in the car. I might even get up early.\"\n\"Now that I'd like to see,\" Mai said."
+    },
+    {
+     "text": "Huy picked them up at the end of the street. As soon as Linh sat down, she saw a little red ball under the seat in front of her.\n\"You had a boy in here yesterday,\" she said.\nHuy looked at her in the mirror. \"I had three boys in here yesterday. Why?\"\n\"One of them left you a ball.\"\n\"Put it up here. I'll ask when I take them home from school.\"\nLinh reached for it with her right hand. Just as she closed her fingers, the ball rolled away. On her second try she got it and dropped it into Huy's open hand.\n\"Want me to wait at the clinic?\" he asked.\n\"Go on. You've got that woman at ten, the one who goes to the market on Fridays.\"\n\"I thought that was next week.\"\n\"It's both weeks. She told me she has a lot to buy.\"\nHuy looked down at the list by his seat. \"There she is. Good thing I've got you.\"\nLinh smiled. She had spent weeks waiting to get back to her old work. It felt good to hear she was doing this work well."
+    },
+    {
+     "text": "At the clinic, the doctor asked Linh to turn her hand over. She could do it, though her wrist felt stiff. Then he asked her to grip his fingers. She did as well as she could, but when he asked if it hurt, she had to say yes.\n\"It's healing well,\" he said. \"How does it feel at home?\"\n\"Fine most of the time. Sometimes it aches when I've been using it a lot.\" Linh sat up a little straighter. \"Do you think I can drive this afternoon?\"\nThe doctor set her hand back on the table. \"Give it another week. Then we'll have another look.\"\n\"Even if I just do one short ride?\"\n\"Even then. If someone steps out in front of you, you'll need both hands to work right away.\"\nLinh looked at her hand. A few weeks ago, she couldn't hold a spoon with it. She had been so glad to be able to do that again.\n\"A week,\" she said, and stood up. The key in her pocket hit the side of the chair as she moved. She had almost forgotten she'd brought it."
+    },
+    {
+     "text": "Mai was waiting by the door. She took one look at Linh and held out her umbrella. It was a big one, with room for both of them if they walked close.\n\"Another week,\" Linh said as they went outside. \"I put a clean towel in the car last night. I even filled my water bottle.\"\n\"The towel can wait. What about the water?\"\n\"I drank it before I left. I was too worried to eat.\"\nMai took a piece of bread out of her bag. She broke it in half and gave Linh the bigger piece. They walked down the street, eating and trying to stay under the umbrella. At a corner, a car passed them slowly. A woman in the back seat said something, and the driver threw his head back and laughed.\n\"That's what I miss,\" Linh said.\n\"What is?\"\n\"Hearing somebody laugh in the back seat. Sometimes you spend the whole ride looking at the road and thinking about how late you are. Then somebody laughs, and you find yourself laughing too. You don't even know what was funny.\""
+    },
+    {
+     "text": "Mai moved the umbrella closer to Linh. Rain was running down the back of her own arm.\n\"Do you remember when I called about the clock?\" Linh asked.\n\"Of course. I was in the middle of buying eggs. I had to put them down because you said, 'You'll never guess what I found.' I thought you'd found money.\"\n\"I found a man. Well, Huy found him after I told him where to go. That man must have walked past the clock a hundred times. He never looked up until I asked what he could see.\"\n\"And now every time I buy fish, I look up too,\" Mai said.\nWhen they reached home, Linh could see her car from the bottom of the stairs. She took the key from her pocket. For a moment she thought about going over to sit inside. She could open the window and listen to the rain on the roof. She had done that often between rides.\nThen her phone rang. The woman Huy had taken to the market was ready to go home. She had bought more than she could carry to the gate. Linh asked what she could see from where she was standing. It was a fruit shop, and Linh knew Huy could stop right outside."
+    },
+    {
+     "text": "That evening, Mai made rice and eggs. Linh got the plates down and set them out. She was just about to sit when she remembered the jar of sweet onions on the shelf. Mai had bought them the day before. They were the small white ones Linh liked with eggs.\n\"I'll get the water,\" Mai said, and went into the next room.\nLinh set the jar on the table. She put one hand around the glass and the other on the lid. She tried to twist it, but her hand slipped. For a moment she was back at this same table with a bowl of soup she couldn't open. She could still remember how quietly she'd said, 'Wait,' when Mai was going out the door.\nShe was about to call for Mai now. Then she saw that the lid was wet where she had just washed her hands. She took a dry towel and wiped it. She sat down and held the jar close. This time, when she turned the lid, it moved a little. She stopped, took a breath, and turned it again. The lid came off in her hand."
+    },
+    {
+     "text": "Linh sat still for a second, holding the lid. The onions smelled so strong that her eyes began to water. She hadn't even put one on her plate yet.\n\"Come here. I need you to see this.\"\nMai came in with two glasses of water. \"What's wrong?\"\nLinh held up the lid. \"I opened it.\"\nMai put the glasses down and leaned over to look into the jar.\n\"You know what this means?\" she said.\nLinh waited.\n\"I get the first onion. I've been thinking about them since yesterday.\"\nLinh laughed. She could hear herself all the way out in the hall. \"Get a fork, then. I was thinking about them too.\"\nMai came back with two forks and sat down. Linh lifted an onion from the jar and put it on her sister's plate. Then she took one for herself. It was so sharp and sweet that she wanted another before she'd even finished the first.\nHer phone lit up beside her plate. Huy had sent her the first two rides for the morning. She read his message and turned the phone over. The eggs were still hot, and Mai had just started telling her about her day."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "checkup",
+     "def": "A visit where a doctor sees how you are doing."
+    },
+    {
+     "word": "stiff",
+     "def": "Hard to move or bend."
+    },
+    {
+     "word": "grip",
+     "def": "To hold something firmly in your hand."
+    },
+    {
+     "word": "aches",
+     "def": "Keeps hurting a little."
+    },
+    {
+     "word": "jar",
+     "def": "A glass or plastic pot with a lid, often used for food."
+    },
+    {
+     "word": "twist",
+     "def": "To turn something with your hand."
+    }
+   ],
+   "read_aloud": "Linh sat still for a second, holding the lid. The onions smelled so strong that her eyes began to water. She hadn't even put one on her plate yet.\n\"Come here. I need you to see this.\"\nMai came in with two glasses of water. \"What's wrong?\"\nLinh held up the lid. \"I opened it.\"",
+   "questions": [
+    {
+     "q": "Why did Linh put her car key in her pocket?",
+     "choices": [
+      "She wanted to give it to Mai.",
+      "She thought she would drive again that day.",
+      "She wanted the doctor to fix it.",
+      "She needed to open the front door."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the doctor ask Linh to do before driving again?",
+     "choices": [
+      "Take one short ride.",
+      "Buy a new towel.",
+      "Drive with Mai beside her.",
+      "Wait another week."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What little thing did Linh miss about driving?",
+     "choices": [
+      "Hearing a passenger laugh.",
+      "Drinking water in the car.",
+      "Looking for her keys.",
+      "Driving past the school."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where was the woman when she called from the market?",
+     "choices": [
+      "Beside the broken clock.",
+      "At the fish stall.",
+      "By a fruit shop.",
+      "At the front gate."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Linh call Mai into the room that evening?",
+     "choices": [
+      "She wanted Mai to answer the phone.",
+      "She wanted to show Mai the open jar.",
+      "She wanted Mai to cook the eggs.",
+      "She wanted Mai to bring the towel."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Down the wet stairs",
+    "Huy drives them",
+    "One more week",
+    "Laughter in the car",
+    "A call for a ride",
+    "The lid comes off"
+   ],
+   "dictation": [
+    "The morning of her checkup, Linh put her car key in her pocket.",
+    "She took a dry towel and wiped it.",
+    "Linh lifted an onion from the jar and put it on her sister's plate."
+   ]
+  },
+  {
+   "id": "s5-u59-c5",
+   "n": 5,
+   "title": "The First Ride Back",
+   "pages": [
+    {
+     "text": "At her next checkup, Linh put her car key on the table beside her. She had put it in her pocket that morning without thinking. Now she kept looking at it while the doctor asked her to move her wrist.\n“Does that hurt?” he asked.\n“No,” she said. She did it again, just to be sure.\nHe had her turn her hand, then press against his. When they were done, he sat back and said, “You can drive again.”\nLinh picked up the key. “Today?”\n“If you want to.”\nShe had planned to call Huy as soon as she got the news. He would have a ride for her before she even got home. But when she stepped outside, she called Mai first.\n“What time do you get off work?” she asked.\n“Noon. Why?”\n“I thought you might need a ride.”\nFor a moment, all Linh could hear was the noise of the street.\n“Are you smiling?” Mai asked at last.\n“Yes.”\n“I could hear it. Pick me up by the side door. I'll be the one with the big empty market bag.”"
+    },
+    {
+     "text": "Before noon, Linh went out to the car. It was warm inside, and the seat felt familiar under her. She set both hands on the wheel and sat there for a while. Then she turned the key. The sound was the same as it had always been. She was glad the windows were up, because she laughed out loud.\nShe drove around the block once. At the first corner her hands felt a little too tight on the wheel. By the time she came back past her own front door, they felt steady. An old man was out with his little white dog. He lifted a hand, and Linh lifted hers.\nMai was waiting at the side door with her bag under one arm. She opened the back door and got in.\n“You know you can sit up here,” Linh said.\n“I know.” Mai pulled the belt across her and heard the buckle click. “But you've been going on about missing people in the back seat. So here I am.”\nLinh looked at her in the mirror. “Where to?”\n“The market, please. I've got all day.”"
+    },
+    {
+     "text": "At the next light, Linh could have turned right and reached the market in five minutes. When the light changed, she went straight. The road took them past the river, where a man in a blue shirt was eating his lunch with his feet over the side of the wall.\n“So,” Mai said, “the woman with the oranges came in again today.”\n“What woman with the oranges?”\n“The one who comes in to get her hair cut every Friday. She always brings a bag of oranges. Today I told her she could come in without them.”\n“What did she say?”\n“She said, ‘I know. The oranges are for the days I don't come in.’ Then she left me to work out what that meant.”\n“And did you?”\n“Yes. I ate one at lunch.”\nMai laughed, and Linh caught her eye in the mirror. A bus went by with its windows open. For a little while neither of them said anything. Then the road curved, and there was the market, with the broken clock over the fish stall. It still said twenty past six."
+    },
+    {
+     "text": "Linh pulled up near the market gate. Mai had her hand on the door when Linh pointed to the clock.\n“That's the one I told you about.”\nMai looked up. “The man on the phone could see it from here?”\n“Yes. He kept saying he was at the front gate, but every gate looks like the front when you're standing in it. Once he told me about the clock, I knew where he was.”\nMai looked from the clock to the door of the car. “So you were sitting at our kitchen table, and you brought Huy right here.”\n“Right here,” Linh said. There was barely room at the curb for one car. She remembered Huy calling to tell her the man had been so glad to see him that he had tried to get in before Huy had come to a full stop.\nMai took her bag and got out. Then she bent down to the open window.\n“How much do I owe you?”\n“You can pay me in oranges.”\n“Good,” Mai said. “I've got five at home that I was going to give you anyway.”"
+    },
+    {
+     "text": "While Mai went to buy food, Linh called Huy. He answered on the second ring.\n“Can you put me down for two rides this afternoon?” she asked.\nThere was a pause. Then he said, “Are you in the car right now?”\n“Yes. By the clock.”\n“That thing's still broken?”\n“It had better be. People know where it is.”\nHer first paid ride was for a woman with a small table to take home. They got it into the back of the car together. The woman kept looking over her shoulder at it, and halfway home she told Linh she'd been eating dinner on the floor since she moved into her new place. Tonight she was having a friend over.\n“What are you making?” Linh asked.\n“Eggs,” the woman said. “I spent all my money on the table.”\nAt the end of the ride, the woman paid and took one end of the table. Linh helped her carry it to the door. Through the open door Linh could see two chairs by the window, with a space between them just the right size."
+    },
+    {
+     "text": "The second ride took Linh across town with a man who fell asleep almost as soon as he sat down. At a red light, she heard him start to talk. She turned her head a little, ready to answer, but all he said was, “Leave some for me.” His eyes were still shut.\nWhen she stopped outside his building, he woke up and looked out the window. “Already?” he asked. He rubbed his face with both hands. “Best part of my day,” he said, and paid her.\nHuy called just after the man went inside. He had one more ride if Linh wanted it.\nShe looked at the money beside her key. A few weeks ago, she would have taken the ride before asking where it went. Now she looked up at the sky. There was still light on the roofs.\n“I think I'll go home,” she said.\n“Good to have you back,” Huy said.\nAt home, there was still light on every step. Linh took the stairs slowly, her hand resting on the rail. Upstairs she put the money from both rides in the rent tin. She counted it once."
+    },
+    {
+     "text": "Mai's market bag was on the kitchen floor, with the tops of some green onions sticking out. From the next room came the soft sound of the radio. Linh took the soup they'd made the night before out of the fridge and warmed it on the stove. She took a little broth on a spoon to see if it was hot enough.\nShe filled two bowls. Then she carried one to Mai, who was sitting with her shoes off and her feet up on a spare chair.\n“Do you have time to sit and eat this with me?” Linh asked.\nMai looked down at her feet. “I think I can move some things around.”\nIn the kitchen, Mai turned off the radio, and Linh went back for her own bowl. The window was open. Someone downstairs was calling a child in for dinner, and the child kept asking for two more minutes.\nMai took a spoonful of soup. “Same time next Friday?”\n“For soup or for a ride?” Linh asked.\nMai thought about it. “How much soup is left?”\nLinh got up to look."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "familiar",
+     "def": "Easy to know because you have seen or felt it before."
+    },
+    {
+     "word": "steady",
+     "def": "Firm and still, without shaking."
+    },
+    {
+     "word": "buckle",
+     "def": "The part that holds the ends of a belt together."
+    },
+    {
+     "word": "curved",
+     "def": "Turned gently to one side."
+    },
+    {
+     "word": "barely",
+     "def": "Only just."
+    },
+    {
+     "word": "pause",
+     "def": "A short stop before something goes on."
+    },
+    {
+     "word": "broth",
+     "def": "The part of soup you can drink."
+    },
+    {
+     "word": "spare",
+     "def": "Extra and ready to use."
+    }
+   ],
+   "read_aloud": "She looked at the money beside her key. A few weeks ago, she would have taken the ride before asking where it went. Now she looked up at the sky. There was still light on the roofs.\n“I think I'll go home,” she said.",
+   "questions": [
+    {
+     "q": "What does the doctor tell Linh at her checkup?",
+     "choices": [
+      "She needs a new cast.",
+      "She can drive again.",
+      "She should come back tomorrow.",
+      "She needs more time."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Mai sit in the back seat?",
+     "choices": [
+      "Her bag is on the front seat.",
+      "She wants to sleep.",
+      "She wants to hide the oranges.",
+      "Linh missed having people back there."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What time does the broken clock show?",
+     "choices": [
+      "Twenty past six.",
+      "Five past six.",
+      "Six o'clock.",
+      "Twelve o'clock."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the woman on the first paid ride take home?",
+     "choices": [
+      "Two chairs.",
+      "A bag of fish.",
+      "A small table.",
+      "A bowl of soup."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Linh ask Mai to do at the end?",
+     "choices": [
+      "Count the money with her.",
+      "Sit and eat soup with her.",
+      "Go back to the market.",
+      "Call Huy for a ride."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Cleared to drive",
+    "Mai's first ride",
+    "Oranges and laughter",
+    "The broken clock",
+    "Two paid rides",
+    "Soup with Mai"
+   ],
+   "dictation": [
+    "Before noon, Linh went out to the car.",
+    "At home, there was still light on every step.",
+    "Upstairs she put the money from both rides in the rent tin."
+   ]
+  }
+ ]
+}

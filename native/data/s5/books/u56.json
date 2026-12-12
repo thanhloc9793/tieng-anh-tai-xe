@@ -1,0 +1,648 @@
+{
+ "unit": 56,
+ "title": "Dinner Around the Corner",
+ "kind": "City fiction",
+ "names": [
+  "Mai",
+  "Linh",
+  "Ben"
+ ],
+ "keys": [
+  "After-work bowl of soup",
+  "Road closes for repairs",
+  "Ben offers his yard",
+  "Customers miss the sign",
+  "One more evening",
+  "Clear directions bring customers",
+  "Space for bikes",
+  "A place for dinner"
+ ],
+ "journal": [
+  "How does Mai learn that Linh may have to stop selling soup? Write about what she sees and hears.",
+  "Think of a place you often stop while driving for work in your city. What makes it a good place to stop?",
+  "Imagine you are Linh at the end of the first evening in the yard. Write a short note about what happened and how you feel.",
+  "Write about a time when road work changed your route in your city. How did you find a way around it?"
+ ],
+ "opinion": [
+  "Do you think Mai should offer to help Linh? Why?",
+  "Do you think Linh is right to worry about selling soup in the yard? Why?",
+  "Do you think one slow evening is enough to decide whether to leave the yard? Why?",
+  "Do you think a friend's directions are more helpful than a sign? Why?"
+ ],
+ "summary_prompt": "Summarize the whole story and explain how Linh finds a place to sell dinner again.",
+ "model_summary": "Mai drives a delivery van in a big city. After work, she often buys soup from Linh's cart. One night, she learns that the street will close for road work. Linh has nowhere to sell dinner, so Mai looks for a place near the old spot. Ben fixes bikes around the corner, and he lets Linh try selling soup in the yard behind his shop. On the first evening, almost nobody comes. One customer says he walked right past the door. Ben gives Linh another evening to try. Linh puts a bigger sign in the shop window, and Mai tells people where to go. This time, enough people come to form a line. Mai and Linh turn the tables so the line runs along the wall and Ben can still move bikes through the gate. Linh gives Ben the last bowl of soup. They agree she can use the yard on weeknights until the street opens again.",
+ "chapters": [
+  {
+   "id": "s5-u56-c1",
+   "n": 1,
+   "title": "The Last Night on This Street",
+   "pages": [
+    {
+     "text": "By the time Mai finished work, she had said, \"Have a good evening,\" twenty-three times. She knew because there had been twenty-three boxes in the back of her van that morning. The last one had gone to a man on the sixth floor of a building with no lift. He had opened the door in his socks and said, \"Oh, good. I was just about to go out.\"\nMai had smiled. She had wanted to ask him how it felt to go down all those stairs with nothing in his hands.\nNow she drove back toward the office. At a red light, she could see people through the windows of the bus next to her. A woman had her eyes closed. A man was eating bread right out of a bag. Mai had eaten her lunch at eleven, and the sight of that bread made her reach for the last piece of apple in her bag. All she found was a spoon.\nMai left the van at work and walked two blocks to Linh's food cart. The street was full of people going home. They came out of the train station in groups and went off in all directions. Some took their food with them. Others sat at the little tables by the curb, eating with their coats on."
+    },
+    {
+     "text": "Linh usually saw Mai coming before Mai saw her. She would lift a bowl and call, \"The usual?\" Sometimes Mai said she was thinking about trying something new. Linh always waited a second before she said, \"So, the usual.\"\nThere was already a bowl on the counter when Mai got there. Linh was standing with her back to the cart, reading a white sign tied to a post. She had one hand on the post and the other deep in her coat pocket.\n\"Did they finally put up a street map?\" Mai asked.\nLinh turned around. \"I could use one,\" she said. \"Come and look at this.\"\nThe words at the top of the sign were big enough to read from across the street.\nSTREET CLOSED FROM 7 A.M. TOMORROW\nFarther down, in smaller letters, the sign said there would be road work for several weeks. It showed a line from the train station to the next big crossing. Linh's cart stood right in the middle of that line.\n\"When did this go up?\" Mai asked.\n\"While I was cutting onions. A man came and tied it to the post. I thought it was about parking.\""
+    },
+    {
+     "text": "\"Did you talk to him?\"\n\"I asked if I could stay on this side of the street. He said they needed the whole street for the work. Then he got in his truck and left. I still had half an onion in my hand.\"\nA bus pulled away, and for a moment Mai could hear water running under the street. Then the light changed. Cars filled the space again, and Linh went back to her pot.\nLinh lifted the lid. Steam rose between them, and Mai could smell chicken and onions. Linh put noodles in the bowl, then filled her ladle with hot broth. She gave Mai an extra piece of chicken. She did that on days when Mai looked tired.\nMai carried her bowl to the table nearest the cart. One leg was shorter than the others. She put her foot against it the way she always did, and the table stopped moving. The first bite was too hot, but she took a second one anyway.\n\"You know that big delivery I told you about?\" Mai said. \"Six floors. No lift.\""
+    },
+    {
+     "text": "\"How big was the box?\"\nMai held her hands out as far as they would go.\n\"What was in it?\"\n\"I don't know. I had plenty of time to think about it, though. By the fifth floor I was sure it was a box of smaller boxes, all full of rocks.\"\nLinh laughed. \"You should have made him carry it the last few steps.\"\nA man in a blue coat came up to the cart and asked for two bowls to take home. While Linh filled them, he noticed the sign.\n\"Does that mean you'll be somewhere else tomorrow?\" he asked.\n\"I'll be somewhere,\" Linh said. She put the lids on his bowls and slid them into a bag. \"Hold it from the bottom. That broth is hot.\"\n\"My wife will ask where you went. She sends me here on the nights she works late.\"\nLinh looked up. \"Tell her I saved her the last of the green onions.\"\nThe man looked down at the bag and smiled. He held it with both hands as he walked away.\nMai had seen him at the cart for months. This was the first time she had heard him say more than his order. She watched him stop at the crossing. When the people beside him moved forward to get a better look at the light, he stayed back, making room for a woman with a small child."
+    },
+    {
+     "text": "The dinner crowd began to thin. At the train station, the lights above the steps came on. A young woman stood under one of them, eating soup and talking on her phone. She kept saying, \"Yes, Mom. I'm eating right now.\"\nMai finished her soup and took the bowl back to the cart. Linh had pulled an empty box out from under the counter. She set it on the ground and started putting clean bowls inside it, one at a time.\n\"You usually leave those on the cart,\" Mai said.\n\"I have to take it over the curb tonight. The last time I did that, I broke three bowls.\"\nMai held the sides of the box while Linh set another bowl inside. There was room for one more small bowl at the top. Linh tried it there, then took it out again and wrapped it in a clean cloth.\nAcross the street, someone turned off the lights in a shop. Mai could see her own face in the dark window.\n\"What about that empty shop by the station?\" Mai asked. She nodded toward a door with a sheet of brown paper over the glass. \"There's room in front of it.\""
+    },
+    {
+     "text": "\"I asked about it last summer. The owner wanted more rent for that little bit of space than I make in a week.\"\nMai looked down the other end of the street. Past the crossing, there was a long wall and then a car park. She drove by there on her way to work. Hardly anyone walked along that wall, even at six, when people were out looking for dinner.\n\"People come here because they can see the cart from the steps,\" Linh said. She put both hands on the edge of the box. \"Some of them have ten minutes before their bus. They won't go far.\"\nMai thought about her delivery route. She drove through half the city most days. She knew where to leave a van for three minutes, where to find a bathroom, and which doors stuck in the rain. A place for a cart was a different thing to look for.\nLinh folded one of the little tables and stood it against the cart. Mai picked up the other one. It was lighter than she had expected. All those nights she had sat at it, keeping the short leg still with her foot, she had never had a reason to lift it."
+    },
+    {
+     "text": "\"Here?\" she asked.\n\"Right next to mine. Thanks.\"\nThey stood for a moment beside the cart. A train had just come in, and people were still coming up the steps. Mai saw a woman look toward them, then turn to catch up with the person beside her. Tomorrow she might come up those same steps and look this way again.\n\"What time do you have to be here to move it?\" Mai asked.\n\"I'll move it tonight. My brother's coming to help after work. He gets off at nine.\"\nMai put her hands in her pockets. She had been asking about tables and bowls and what time Linh's brother got off work. There was one thing she still hadn't asked.\n\"Where will you sell dinner tomorrow?\"\nLinh looked down at the box of bowls. \"I wish I knew.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "van",
+     "def": "a road vehicle with a big space inside for carrying things or people"
+    },
+    {
+     "word": "cart",
+     "def": "a small thing on wheels that you push to carry things"
+    },
+    {
+     "word": "curb",
+     "def": "the raised edge between the street and the place where people walk"
+    },
+    {
+     "word": "steam",
+     "def": "water in the air that rises from something hot"
+    },
+    {
+     "word": "ladle",
+     "def": "a large, deep spoon used to put soup into bowls"
+    },
+    {
+     "word": "broth",
+     "def": "the liquid part of soup"
+    },
+    {
+     "word": "route",
+     "def": "the way you go from one place to another"
+    }
+   ],
+   "read_aloud": "Linh lifted the lid. Steam rose between them, and Mai could smell chicken and onions. Linh put noodles in the bowl, then filled her ladle with hot broth. She gave Mai an extra piece of chicken. She did that on days when Mai looked tired.",
+   "questions": [
+    {
+     "q": "What had Mai been doing all day?",
+     "choices": [
+      "Making soup",
+      "Taking boxes to people",
+      "Putting up signs",
+      "Driving a bus"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why will the street close the next morning?",
+     "choices": [
+      "A train will stop there",
+      "Shops will open early",
+      "There will be a street party",
+      "Workers will work on the road"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did the man in the blue coat buy two bowls?",
+     "choices": [
+      "To take home",
+      "To give to Mai",
+      "To eat on the bus",
+      "To leave at the shop"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Linh put the bowls in a box?",
+     "choices": [
+      "She wants to sell them",
+      "She needs to wash them at home",
+      "They could break when she moves the cart",
+      "Her brother needs them for dinner"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Linh say when Mai asks where she will sell dinner tomorrow?",
+     "choices": [
+      "By the empty shop",
+      "I wish I knew",
+      "Across from the station",
+      "At my brother's place"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai's long workday",
+    "A new street sign",
+    "Road work tomorrow",
+    "Mai's usual soup",
+    "Linh packs her bowls",
+    "Nowhere to sell tomorrow"
+   ],
+   "dictation": [
+    "The street was full of people going home.",
+    "She gave Mai an extra piece of chicken.",
+    "Mai held the sides of the box while Linh set another bowl inside."
+   ]
+  },
+  {
+   "id": "s5-u56-c2",
+   "n": 2,
+   "title": "Room for a Cart",
+   "pages": [
+    {
+     "text": "By eight the next morning, the street where Linh sold soup was closed. Mai could see the men at work from the next corner. One held a sign while another broke up the street. Every time his machine came down, Mai felt it in the floor of her van.\nShe had half a minute before the light changed. She looked at the place where Linh usually stood. The little tree was there, and so was the dark window behind it. Last night, Linh had put the last clean bowl in a box and said, “I wish I knew.” In the morning light, Mai could still hear her say it.\nThe light turned green. A driver behind Mai made sure she knew.\n“All right, all right,” she said, and turned.\nHer first delivery was only two blocks away. She knew this part of the city well enough to find a door in the dark. Finding room for a cart was a different thing.\nAt her first stop, Mai carried a box of paper into a print shop. A woman held the door open for her. Behind the woman was a wide, dry space under a shop window."
+    },
+    {
+     "text": "“Does anyone use that space at night?” Mai asked.\n“Which space?”\n“Right here by your window. My friend sells soup. The street where she works is closed.”\nThe woman looked down at the ground as if she had never seen it before. “Our paper comes in at six. A whole truck full. Sorry.”\nMai looked at the box in her arms. “Where do you want this little bit of it?”\nThe woman laughed and pointed to a table.\nAt her next stop, Mai saw a fine empty space beside a flower shop. Then a city bus pulled up. Its doors opened, and a dozen people stepped right into the space. Mai watched a man step over a bag and nearly fall into a woman with flowers. She kept walking.\nJust before lunch, Mai turned the corner by the closed street and saw Ben outside his bike shop. He was pushing a blue bike through a gate beside the shop. The front wheel went in. The back wheel hit the gate.\n“Good morning to you, too,” Ben said to the bike."
+    },
+    {
+     "text": "Mai held the gate while he tried again. Beyond it was a small yard with a brick wall on three sides. Two bikes stood by the back door, but the rest of the yard was empty. A little tree grew out of a big red pot.\n“Do you keep bikes out here at night?” Mai asked.\n“Some nights. Why?”\nMai told him about Linh and the soup. Ben knew who she meant. He had bought a bowl from her once when he had worked late. He remembered having to eat it with one hand because the other was still black from fixing a bike.\n“I could use a bowl right now,” he said.\nBen leaned the blue bike against the wall and looked around the yard. He moved a wooden chair out of the way with his foot.\n“She can use the yard this evening,” he said. “Just for tonight, to see how it goes. I need a clear path from the gate to my back door. People come after work to pick up their bikes.”\nMai stood where she thought the cart could go. Ben walked his bike from the back door to the gate. There was room, even when Mai held her arms out to show how wide the cart was."
+    },
+    {
+     "text": "“Are you sure it’s that big?” he asked.\n“No,” Mai said. “I’ve mostly seen it from the soup side.”\nBen smiled. “Bring her by. We can look at it together.”\nMai stepped back onto the sidewalk. She could see much of the closed street from there. Then she took three steps toward the corner and looked back. From there, the yard had already disappeared behind the shop wall.\nMai called Linh from the van. Linh picked up on the fourth ring. In the background, a pot lid hit the floor.\n“Did I catch you at a bad time?” Mai asked.\n“The lid’s fine. I dropped the same one yesterday. What’s up?”\nMai told her about Ben and the yard.\n“Behind the bike shop?” Linh said. “I didn’t even know there was a yard.”\nMai looked back at the gate. A man walked past it with his lunch in a bag. He never turned his head.\n“It’s close,” Mai said. “I can walk there from your old spot in less than a minute.”\n“You know where to turn,” said Linh. “My customers come down the main street. They look for me by the tree. If the cart’s gone, they’ll keep walking.”"
+    },
+    {
+     "text": "Mai could hear water running now. She wondered what Linh was washing. Then she heard the lid again, this time settling onto a pot.\n“Are you making soup?” Mai asked.\n“I started the broth before I knew where it was going,” Linh said.\nMai asked Linh to meet her at the shop on her lunch break. She had ten minutes left when Linh came around the corner, still tying back her hair.\n“I stood by my tree first,” Linh said. “You really can’t see the gate from there.”\n“I know,” said Mai. “I walked back to check.”\nBen came out and showed Linh where the bikes went. She walked the path with him. Then she stood by the wall and held her hands out, just as Mai had done.\n“The cart fits here,” Linh said. “I can stand on this side and keep the bowls close. Where would people wait?”\nMai pointed to the wall. “Maybe along here. The first person can stand by the cart.”\nLinh looked toward the gate. “All this room,” she said, “and I’m worried it’ll stay empty.”"
+    },
+    {
+     "text": "A phone rang inside the shop. Ben went to get it, leaving the gate open. Out on the sidewalk, two people stopped to let a man pass with a bike. Then all three went on.\n“You know the man who always asks for two spoons?” Mai said.\n“He takes a bowl home to his wife. They share it.”\n“I saw him yesterday. He asked if I knew how long the road work would take. If I see him today, I can tell him where you are.”\nLinh rubbed a dark mark on the brick with her thumb. “That’s one bowl.”\n“It is,” Mai said. “And we can put a sign by Ben’s door, so people know to turn in.”\n“A sign by the door,” Linh said slowly. She went out to the sidewalk and looked back at the door. Mai stayed in the yard. She could see only one of Linh’s shoes.\n“Can you see me?” Mai called.\n“Only when you lean forward,” Linh said. She stepped back through the gate. “You’re having dinner here if I do this, right?”"
+    },
+    {
+     "text": "“Of course.”\n“You say that like you’ve already got a spoon in your hand.”\n“I was thinking about asking for two,” Mai said.\nLinh laughed. Then she looked around the yard once more. She picked up the wooden chair Ben had moved and set it near the wall.\n“I could sit there between bowls,” she said. “On the main street, somebody always wanted to lean on my chair.”\nBen came back with a cloth in his hand. “Well?” he said.\n“I’ll try it tonight,” Linh said. “I’ll keep the path clear. And when you’re ready to close, tell me. I know what it’s like to want to go home.”\nBen said he could leave the gate open for her at five. Linh took out her phone to check the time and made a little sound.\n“The soup?” Mai asked.\n“The soup’s fine. I left the clean bowls in a box under my kitchen table. If I don’t take them out now, I’ll sit down for lunch and forget they’re there.”\nThey walked out together. At the corner, Linh stopped and turned back to look at the shop door. Then she held up five fingers to Mai and headed home."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "delivery",
+     "def": "Something you bring to a person or place."
+    },
+    {
+     "word": "dozen",
+     "def": "A group of twelve."
+    },
+    {
+     "word": "brick",
+     "def": "A hard block used to build a wall."
+    },
+    {
+     "word": "lean",
+     "def": "To move or rest at an angle."
+    },
+    {
+     "word": "sidewalk",
+     "def": "The part beside a street where people walk."
+    },
+    {
+     "word": "lid",
+     "def": "The top that covers a pot or box."
+    },
+    {
+     "word": "settle",
+     "def": "To come to rest in one place."
+    },
+    {
+     "word": "thumb",
+     "def": "The short, thick part at the side of your hand that helps you hold things."
+    }
+   ],
+   "read_aloud": "Mai stood where she thought the cart could go. Ben walked his bike from the back door to the gate. There was room, even when Mai held her arms out to show how wide the cart was.\n“Are you sure it’s that big?” he asked.\n“No,” Mai said. “I’ve mostly seen it from the soup side.”",
+   "questions": [
+    {
+     "q": "Why was Linh’s usual street closed?",
+     "choices": [
+      "A bus broke down.",
+      "Men were working on it.",
+      "A shop was on fire.",
+      "A bike race was starting."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Ben offer to let Linh sell soup?",
+     "choices": [
+      "Beside the flower shop",
+      "Inside the print shop",
+      "At the bus stop",
+      "Behind his bike shop"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Ben need Linh to leave clear?",
+     "choices": [
+      "The path for bikes",
+      "The shop window",
+      "The space by the tree",
+      "The front step"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Linh worry about using the yard?",
+     "choices": [
+      "Her soup might get cold.",
+      "She had too few bowls.",
+      "Her customers might walk past.",
+      "The cart might be too wide."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Linh agree to do?",
+     "choices": [
+      "Wait for the street to open",
+      "Try the yard that evening",
+      "Sell soup at lunch",
+      "Move to the next block"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Street closed for work",
+    "Mai looks for space",
+    "Ben offers his yard",
+    "Clear path for bikes",
+    "Linh worries about customers",
+    "One evening to try"
+   ],
+   "dictation": [
+    "Her first delivery was only two blocks away.",
+    "Ben walked his bike from the back door to the gate.",
+    "Ben said he could leave the gate open for her at five."
+   ]
+  },
+  {
+   "id": "s5-u56-c3",
+   "n": 3,
+   "title": "Too Much Soup",
+   "pages": [
+    {
+     "text": "The first thing Linh did in Ben's yard was count the bowls. Mai was still holding the box when Linh took out the last one.\n\"Twenty-four,\" Linh said. \"I left six at home. Then I went back for them.\"\n\"What made you go back?\"\n\"Last week a man came all the way from the bus stop for soup, and I'd just sold the last bowl. You should have seen his face.\"\nBen came out the back door with a bike. Mai moved the box out of his way, but one end of the cart still stuck out. The bike's handlebar caught on it.\n\"Let's try the other wall,\" Mai said.\nShe and Linh pushed the cart across the yard. This time Ben walked the bike all the way to the gate without turning it to one side.\n\"I can even get out with my coat on,\" he said.\nHe went back inside for it. A moment later he came out again, held both arms wide, and walked past the cart. Linh laughed.\nFrom the yard, Mai could hear the city going home. A bus stopped at the corner. People got off and called to one another. She could hear their feet on the sidewalk, but all she could see through the open gate was the wall across the narrow street."
+    },
+    {
+     "text": "\"I used to know which bus had just come in by who asked for soup,\" Linh said. \"There was one woman who always called to me before she got off. She wanted me to save her a bowl.\"\n\"Maybe she'll smell it,\" Mai said.\nLinh lifted the lid. Mai bent over the pot and closed her eyes for a second.\n\"Well?\" Linh said.\n\"I'd get off a bus for that.\"\nMai went out through the gate and stood by the bike shop door. From there she could just see someone in a blue coat pass the end of the street. She waited to see if the person would turn. The blue coat went straight on.\nMai went back to the yard. \"We need a sign.\"\nBen found a piece of wood about the size of a bowl. He had used it to tell people when the shop was closed. He rubbed the old words off with a wet cloth and gave Mai a piece of white chalk.\nMai wrote SOUP in big letters. Under the word she drew an arrow to show people which way to go. She set the little sign beside the bike shop door."
+    },
+    {
+     "text": "Linh came out and looked down at it. \"Is it pointing at the gate or at that door?\"\nMai turned the sign a little. \"Now look where the arrow ends.\"\n\"At the drain.\"\nThey both laughed. Mai moved the sign closer to the wall. From where she stood, the arrow pointed right down the street to the yard gate.\nHer phone rang. It was time for her last delivery.\n\"Go,\" Linh said. \"I'll save you a bowl.\"\nMai looked at the high stack on the cart. \"I think you can spare one.\"\nMai's last stop was on the other side of the closed street. She could have walked there in five minutes. In the van, she had to go six blocks around. By the time she got there, the man waiting for the box had come down from his room twice to see if she was there.\n\"I can hear every van on this street from my window,\" he said as he took the box. \"I thought one of them had to be you.\"\nMai could think of a woman in a yard who was probably listening just as hard. She hoped someone had already asked Linh for a bowl."
+    },
+    {
+     "text": "On the way back, Mai stopped at a red light. A woman came out of a shop, carrying dinner in a paper bag. The woman opened the bag a little, looked inside, and smiled. Mai felt how hungry she was then. She had eaten lunch in the van with one hand on a sandwich and the other on a map. Tonight she wanted to sit down to eat.\nThe light was on over Ben's back door when Mai came into the yard. Linh was sitting with her hands in the pockets of her apron. She looked up when Mai came in and stood right away.\n\"How's dinner going?\" Mai asked.\n\"Two bowls.\"\nMai looked at the pot. \"Two left?\"\n\"Two sold. One to Ben. The other to a man who came to get his bike.\"\nLinh lifted the lid. Steam rose into the cold air. She put the lid back on and wiped a ring of water off the top of the cart. Then she wiped the same place again.\n\"It's still hot,\" she said.\nMai pulled up a chair. It was the middle of the dinner hour. Back on the old street, Linh would have been asking people to wait while she washed bowls. Here, every time someone walked by, Mai could hear the sound of their steps get louder and then softer."
+    },
+    {
+     "text": "\"Did Ben like it?\" Mai asked.\n\"He brought his bowl back so clean I could see my face in it.\"\n\"I'll have mine now,\" Mai said.\nLinh reached for a bowl. \"You don't have to buy one just because you helped me get here.\"\n\"I've been thinking about it since lunch. Ask my sandwich.\"\nThat got a little smile out of Linh. She filled the bowl, then took the bowl back before Mai could touch it. She put another piece of chicken in it.\n\"I saw that,\" Mai said.\n\"You'll eat it anyway.\"\nMai took her first bite standing up, then remembered how much she'd wanted to sit down. She carried her bowl to the chair by the wall. From there, she could see the whole path from the gate to Ben's back door. There was room for a bike and someone carrying a full bowl to pass each other. They'd worked that out so carefully.\nLinh sat beside her. For a while, neither of them spoke. Then Linh said, \"When it was cold last month, that woman from the bus brought me an extra pair of socks. I never even told her my feet were cold.\""
+    },
+    {
+     "text": "Mai ate the last piece of chicken. Out front, a bus let people off. Linh turned her head at the sound of its doors, and this time Mai did too. A few people talked at the corner. One of them said good night. Then their voices went different ways.\nBen opened his back door and brought out three cups of hot water. He gave one to Linh and put another beside Mai's empty bowl.\n\"How long do you usually stay out?\" he asked.\n\"Until the pot's empty,\" Linh said. She looked at the pot. \"We could be here in the morning.\"\nBen took the third cup inside when he heard the shop door open. A moment later, Mai heard him say, \"Sure, bring it through.\"\nA woman walked her bike across the yard. Linh stood up, but the woman was talking on her phone. She went out the gate without looking around.\nLinh sat down again. Mai moved her chair a little closer to Linh's. Their cups were still warm enough to hold with both hands.\nA few minutes later, someone stopped just outside the gate. Mai could see a shoe and the bottom of a blue coat. She thought of the person she had watched go straight past the corner. Then the woman stepped into the light, and Linh stood up so fast that she almost dropped her cup."
+    },
+    {
+     "text": "\"I went to your old spot first,\" the woman said. \"I stood there looking at that fence like you'd be on the other side of it.\"\n\"I was there this morning,\" Linh said. \"I did the same thing.\"\nThe woman laughed and rubbed one foot against the back of her leg. \"I was about to go home. Then I saw the light back here. Is there any chicken left?\"\nLinh put her cup down and reached for a bowl. \"How hungry are you?\"\n\"I missed lunch.\"\n\"Then sit down. I've got plenty.\"\nThe woman came closer. Only then did Mai see what she was holding against her coat. It was the little sign. She turned it so Mai and Linh could see the white arrow.\n\"I walked past this door twice.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "handlebar",
+     "def": "The part of a bike you hold to make it turn."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick you can use to write or draw."
+    },
+    {
+     "word": "arrow",
+     "def": "A mark with a point at one end that shows which way to go."
+    },
+    {
+     "word": "drain",
+     "def": "A hole that water runs into."
+    },
+    {
+     "word": "apron",
+     "def": "Something you wear over the front of your clothes to keep them clean."
+    }
+   ],
+   "read_aloud": "Mai ate the last piece of chicken. Out front, a bus let people off. Linh turned her head at the sound of its doors, and this time Mai did too. A few people talked at the corner. One of them said good night. Then their voices went different ways.",
+   "questions": [
+    {
+     "q": "Why do Mai and Linh move the cart to the other wall?",
+     "choices": [
+      "To keep the soup hot",
+      "To make room for bikes",
+      "To see the bus stop",
+      "To get out of the rain"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mai draw under the word SOUP?",
+     "choices": [
+      "A bowl",
+      "A bike",
+      "A bus",
+      "An arrow"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Mai leave the yard after putting up the sign?",
+     "choices": [
+      "She has one more delivery",
+      "She needs more bowls",
+      "She has to move the cart",
+      "She wants to buy chicken"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many bowls has Linh sold when Mai comes back?",
+     "choices": [
+      "None",
+      "One",
+      "Two",
+      "Six"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the woman bring into the yard at the end?",
+     "choices": [
+      "A paper bag",
+      "The little sign",
+      "An empty bowl",
+      "A pair of socks"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Room for bikes",
+    "A little soup sign",
+    "Mai's last delivery",
+    "Only two bowls sold",
+    "Mai sits for dinner",
+    "A woman brings the sign"
+   ],
+   "dictation": [
+    "Mai went out through the gate and stood by the bike shop door.",
+    "Ben found a piece of wood about the size of a bowl.",
+    "Ben opened his back door and brought out three cups of hot water."
+   ]
+  },
+  {
+   "id": "s5-u56-c4",
+   "n": 4,
+   "title": "Tell Them Where to Turn",
+   "pages": [
+    {
+     "text": "After the man with the little sign finished his soup, he set his bowl down and looked around the yard.\n\"Nice back here,\" he said. \"Now that I know where it is.\"\nLinh smiled. When he left, she took the sign off his table and put it in the box with her bowls.\n\"I think I'm done, Mai.\"\nMai looked at the big pot. \"For tonight?\"\n\"For as long as the road is closed.\" Linh put the lid on the pot. \"My feet hurt just as much after selling three bowls as they do after selling fifty. Did you know that?\"\nMai pulled out a chair with her foot. Linh sat down in it.\nBen came into the yard with his shop keys in his hand. \"How did it go?\"\nLinh held up three fingers.\n\"Three left?\" he asked.\n\"Three sold.\"\nA bus went by on the main street. For a moment they could hear people talking at the bus stop. Then the bus doors closed, and the yard was quiet again.\n\"You can have the yard again tomorrow,\" Ben said."
+    },
+    {
+     "text": "Linh looked up. \"I thought you said one night.\"\n\"I did. I'm saying two now.\" He picked up the little sign. \"How about putting a bigger one in my window? I've got a piece of white board in the shop. It's about as wide as this table.\"\n\"What about the bikes in the window?\"\n\"I'll move one. People can look at soup for a day.\"\nLinh laughed. Then she opened the box and took out one of the bowls she had just put away. She turned it slowly in her hands.\n\"I don't want to make another whole pot and sit here listening to it get cold.\"\n\"Make what you'd be happy to sell,\" Mai said. \"I've got two stops on this street tomorrow. I can tell people where you are.\"\nLinh looked down at the bowl. \"Will one of those people be you?\"\n\"Just try keeping me away.\"\nLinh put the bowl back in the box. \"All right. One more evening.\"\nThe next morning, Mai had ten minutes before her first delivery. She stopped at the bike shop and found Linh at Ben's desk with the white board across her knees."
+    },
+    {
+     "text": "At the top, Linh had written DINNER TONIGHT in big black letters. Under that she had written SOUP IN THE YARD.\n\"Which yard?\" Mai asked.\nLinh looked at the sign. \"Ours.\"\n\"Walk me there. I'm coming from the bus stop.\"\nLinh put down her pen. \"Well, you turn at the corner. Then you walk to the bike shop. The gate's just past the shop door.\"\n\"That's what I'd want to know.\"\nLinh picked up her pen again. She rubbed out the second line with a wet cloth and wrote TURN AT THE CORNER. FIND THE BIKE SHOP. COME IN THE GATE JUST PAST THE SHOP DOOR.\n\"And put 'soup' back in,\" Mai said. \"You had me thinking about dinner at nine in the morning.\"\nLinh added HOT SOUP just under the first line. Ben moved a bike and helped her tape the sign inside the window.\nAt noon Mai took a box to a shop on the main street. The woman at the desk signed for it and asked if Mai knew what had happened to the soup cart.\n\"It's around the corner tonight,\" Mai said. \"In the yard behind the bike shop. Go in the gate just past the shop door.\""
+    },
+    {
+     "text": "\"I know that shop,\" the woman said. \"Ben fixed my son's bike. I never knew he had a yard.\"\n\"You'll see a big sign in his window.\"\nThe woman called to a man who was opening a box at the back of the shop. \"Dan, we can get soup after work. Tell the others.\"\nBack in her van, Mai ate half a sandwich and saved the other half for later. At her next stop she saw a man she often stood behind in Linh's line. He asked her to wait while he took out his phone.\n\"Say the directions again,\" he said. \"My wife gets off the bus right there. I'll send her a message so she knows where to meet me.\"\nWhen Mai got back to the bike shop after her last delivery, she parked and walked from the bus stop just as a customer would. She turned the corner and saw HOT SOUP in the window before she could read the smaller words. By the time she reached the sign, she could hear Linh setting bowls on a table."
+    },
+    {
+     "text": "The gate stood open. From the street Mai could see a little of the cart and the light above it. She could smell dinner, too. She went through the gate and found Linh cutting green onions.\n\"Did you read the whole sign?\" Linh asked.\n\"Every word. I even came in through the right door.\"\n\"Gate,\" Linh said, and smiled.\nBen came out with a bike and stopped to let Mai step to one side. There was a wide gap between the two tables. A man eating at one of them pulled his chair in a little, and Ben walked the bike right through.\nLinh set down her knife. \"That's five bowls, Mai. And you're early.\"\nMai had just sat down with her soup when she heard the woman from the shop.\n\"There she is! I told you she'd be here.\"\nThe woman came in with Dan and two other people. Behind them were the man with the phone and his wife. His wife was still in her blue work shirt. She took one look at the pot and said, \"I hoped I could smell it from the street.\""
+    },
+    {
+     "text": "Linh asked who was first. The woman from the shop looked behind her and said, \"You two go. We're still working out who's paying.\"\nWhile they talked, three more people came in. The end of the line reached the gate. Mai moved her chair to let a woman pass, but the woman had nowhere to go.\nBen came around the corner, walking a bike with a little yellow seat on the back. He stopped just outside the gate.\n\"Can I get this through?\" he asked.\nEveryone tried to move at once. The people at the back took a step out onto the street, and the people at the front came right up against the cart.\nLinh set a full bowl down on the cart. She looked from Ben to the wall, then wiped her hands on her apron.\n\"Mai, help me turn the tables. If we put one end of this one by the wall, people can line up right along it.\"\nMai put her bowl on an empty chair. The man who was eating picked up his bowl, too, and held it while she and Linh each took an end of his table. One leg caught on a brick. They lifted it a little higher and set the table down at a new angle."
+    },
+    {
+     "text": "\"Like this?\" Mai asked.\nLinh stood where the first person in line would stand and looked back at the gate. \"A little closer to the wall. There. Now the other one.\"\nDan slid the chairs aside, and Mai and Linh turned the second table. Linh pointed to the wall. \"Could everyone come this way? You were first, right?\"\nThe man with the phone nodded. His wife put a hand on his arm and led him toward the wall. The others followed.\nMai stood by the gate while Ben brought the bike in. The little yellow seat went past her, then past the end of the table. There was room for Ben to walk beside the bike the whole way.\n\"How's that?\" Linh called.\nBen looked back. One of the customers had left a bag on the ground. She picked it up when she saw him looking.\n\"I could bring another one through right now,\" he said. \"And I think I will.\"\nMai went back for her soup. It was still warm. The man at the next table moved his chair so she could sit beside him.\n\"I used to eat standing up by the curb,\" he said. \"I could get used to this.\"\nAt the gate, a woman stopped and looked from the line to the tables. Before Mai could get up, the woman in the blue work shirt called to her.\n\"Come along the wall. The end's right over here.\"\nLinh looked up long enough to smile at the woman. Then she reached for another bowl."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "gate",
+     "def": "A door you go through to get into a yard or other place outside."
+    },
+    {
+     "word": "tape",
+     "def": "To put something in place with a thin strip that sticks."
+    },
+    {
+     "word": "directions",
+     "def": "Words that tell you how to get somewhere."
+    },
+    {
+     "word": "gap",
+     "def": "An open space between two things."
+    },
+    {
+     "word": "angle",
+     "def": "The way something is turned."
+    }
+   ],
+   "read_aloud": "When Mai got back to the bike shop after her last delivery, she parked and walked from the bus stop just as a customer would. She turned the corner and saw HOT SOUP in the window before she could read the smaller words. By the time she reached the sign, she could hear Linh setting bowls on a table.",
+   "questions": [
+    {
+     "q": "How many bowls did Linh sell on her first night in the yard?",
+     "choices": [
+      "Two",
+      "Three",
+      "Five",
+      "Fifty"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Ben help Linh put the bigger sign?",
+     "choices": [
+      "At the bus stop",
+      "On the gate",
+      "On the cart",
+      "In his shop window"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Mai help people find the soup during her workday?",
+     "choices": [
+      "She told them where to turn.",
+      "She drew a map for them.",
+      "She drove them to the yard.",
+      "She gave them a bowl of soup."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Ben stop outside the gate with a bike?",
+     "choices": [
+      "The gate was locked.",
+      "He wanted to read the sign.",
+      "The line was in his way.",
+      "He was waiting for his soup."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Linh ask Mai to do when the gate got crowded?",
+     "choices": [
+      "Turn the tables",
+      "Close the gate",
+      "Move the cart",
+      "Take down the sign"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Only three bowls sold",
+    "Ben offers another evening",
+    "Clear directions in writing",
+    "Mai spreads the word",
+    "The line blocks the gate",
+    "Tables turn, bikes pass"
+   ],
+   "dictation": [
+    "Ben came into the yard with his shop keys in his hand.",
+    "There was room for Ben to walk beside the bike the whole way.",
+    "Linh looked up long enough to smile at the woman."
+   ]
+  },
+  {
+   "id": "s5-u56-c5",
+   "n": 5,
+   "title": "A Bowl for Ben",
+   "pages": [
+    {
+     "text": "The next time Ben came through the gate with a bike, Mai almost called out, \"Make room!\" Then she saw that he already had room. The line went along the wall now. A woman near the front took one small step back, and Ben walked right past her.\n\"That's the fourth one since we moved the tables,\" Mai said when he came back.\n\"Fifth,\" said Ben. \"You missed the little red one.\"\nAt the cart, Linh was trying to hand a bowl to a man who had both hands full. He had a bag of rice in one arm and a tired little girl in the other.\n\"Put it down over here,\" Mai said. She pulled out a chair with her foot.\nThe man sat with the girl on his knee. She opened one eye when Linh set the soup down.\n\"Is it too hot?\" she asked.\n\"For you, yes,\" her father said. \"For me, let's find out.\"\nShe put her hand over his spoon. \"We can wait together.\"\nA bus stopped out on the main street and let off a few people. Mai could hear it from the yard. All day, that sound had meant move a little, stop a little, and watch the time. Now it meant that more people might be coming to dinner."
+    },
+    {
+     "text": "One of them was a woman in a blue coat. Mai knew her face. At the old spot, she used to ask for extra green onions and then eat them first.\n\"I saw your sign in the window,\" the woman told Linh. \"Yesterday I went home and made eggs.\"\n\"How were the eggs?\"\n\"They were eggs. Give me some onions.\"\nLinh laughed and reached for the little bowl of onions. It was empty. She found a few more in a box under the cart and cut them up while the woman waited.\nMai looked down the line. There were only three people left, but one of them was already on the phone.\n\"Yes, she's here,\" he said. \"Come now if you want some.\"\nWhen the man on the phone got to the front, he asked for two bowls. Linh filled the first one and looked down into the pot. She drew the ladle through the soup again, slowly this time.\n\"Who are you buying the other one for?\" she asked.\n\"My brother. He gets off the bus in a minute.\""
+    },
+    {
+     "text": "\"Tell him to walk fast.\"\nThe brother came through the gate just as Linh set his bowl on the table. He was still wearing his work shirt. He sat down without taking off his bag and ate three spoonfuls before he said hello.\nAfter the brothers left, Mai carried their bowls back to the cart. Linh put them on top of a stack of empty bowls. Then she tipped the big pot a little so Mai could see.\n\"One bowl left,\" she said.\nMai remembered how heavy the pot had been the night before, even after they had eaten. She put both hands under it now, ready to help.\nLinh shook her head. \"Leave it here a minute.\"\nBen was inside his shop, wiping his hands on a rag. Mai stood by the door while Linh held it open.\n\"Have you eaten?\" Linh asked him.\n\"I had half an apple.\"\n\"What happened to the other half?\"\nHe looked over at his work table. The other half was sitting beside a bike wheel.\n\"Come outside,\" Linh said. \"I've got a bowl for you.\""
+    },
+    {
+     "text": "Ben reached into his pocket, but Linh was already walking back to the cart. She set the bowl in front of the chair nearest the shop. Ben sat down and took one bite. Then he took another. Linh stayed beside the table, holding the ladle.\n\"Well?\" she said at last.\n\"I was trying to think of something to say besides 'good.'\"\n\"Good is fine.\"\n\"Then it's good. Can I have a little more of that green stuff?\"\nLinh looked at the empty onion bowl and laughed. She sat down on a low stool by the cart and stretched her legs out in front of her.\nFor a while, Ben ate and Linh watched the street through the open gate. In the light from the shop, Mai could see wet marks on the ground where people had walked in. Almost all the marks went close to the wall.\n\"Did we get in your way much?\" Linh asked.\nBen put down his spoon. \"Once. Before you moved the tables. After that, I could get every bike through.\"\nLinh pushed herself up from the stool. It wobbled a little under her."
+    },
+    {
+     "text": "\"I can take the cart out tonight,\" she said. \"I just need to know if I should bring it back tomorrow.\"\n\"Tomorrow works,\" Ben said. He took another bite. \"How about weeknights until the road opens again?\"\nLinh stood with one hand on the cart. \"You mean every weeknight?\"\n\"If you want. I close early on Saturdays.\"\n\"I could leave the cart here between dinners. That would save me a long walk.\"\nBen looked at the space beside the back door. \"Will it fit there?\"\n\"Let's try it when you finish.\"\nThe cart fit beside the back door with a little room to spare. Ben opened the door all the way to make sure. There was a small squeak, and he opened it again just to hear where the sound came from.\n\"I'll fix that tomorrow,\" he said.\n\"You said that yesterday,\" Mai said.\n\"I'll fix it one of the days I call tomorrow.\"\nLinh took the pot off the cart and set it on the table. She said she would bring water to wash the tables each night and make sure the gate was clear when she left. Ben said she could use the water in the shop. He showed her where to turn it on."
+    },
+    {
+     "text": "Mai went out to take down the little sign by the door. From there she could see the big one in the window. Linh had put the words TURN HERE high enough for people to read over the bikes.\n\"Leave that one up,\" Ben called from inside. \"People will want to know where to come tomorrow.\"\nOn the way home, Mai drove past the street where Linh used to sell soup. She had to slow down for a truck coming out of the closed part of the road. Behind it, under a bright light, she could see a deep hole where cars used to wait for the light to change.\nHer phone rang after she parked. It was Linh.\n\"How many bowls would you make tomorrow?\" Linh asked.\n\"About what you made today. Why?\"\n\"I was thinking a few more. The man with the little girl said he'd bring his wife.\"\n\"A few more, then. Did the little girl eat any?\"\n\"Half of his bowl. He asked for a second spoon.\"\nMai smiled. She could hear water running at Linh's end of the call."
+    },
+    {
+     "text": "\"Are you washing the pot already?\"\n\"I'm cutting onions. I ran out twice, you know.\"\nMai had seen her cut the last few. She hadn't seen her run out the second time.\n\"Save some for Ben,\" she said.\nThe next evening, Mai pulled up after work just as the lights came on in the bike shop. She turned off the van and reached for the door. Then she saw the woman in the blue coat at the corner. The woman had stopped beside someone who was looking down at his phone.\n\"Are you looking for the soup?\" the woman asked.\n\"I thought it was on this street.\"\n\"It was. See the bikes in that window? Go past them and turn in at the gate.\"\nShe pointed with her whole arm. The man put his phone away and followed her around the corner.\nMai got out and walked after them. By the time she reached the yard, the woman was at the cart, asking for onions. Ben held the gate open for Mai with one hand. In the other he had an empty bowl.\n\"You're early,\" Mai said.\n\"I missed lunch.\"\nLinh looked up from the pot. \"Get yourself a spoon, Ben. Mai, you too.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "extra",
+     "def": "More than you usually get or need."
+    },
+    {
+     "word": "spoonfuls",
+     "def": "The amounts of food a spoon holds each time you fill it."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things with each one on top of another."
+    },
+    {
+     "word": "rag",
+     "def": "A piece of old cloth used for cleaning."
+    },
+    {
+     "word": "stool",
+     "def": "A seat with legs and no back."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved a little from side to side."
+    },
+    {
+     "word": "weeknights",
+     "def": "The evenings from Monday to Friday."
+    },
+    {
+     "word": "squeak",
+     "def": "A short, high sound a door or a mouse can make."
+    }
+   ],
+   "read_aloud": "She pointed with her whole arm. The man put his phone away and followed her around the corner.\nMai got out and walked after them. By the time she reached the yard, the woman was at the cart, asking for onions. Ben held the gate open for Mai with one hand. In the other he had an empty bowl.",
+   "questions": [
+    {
+     "q": "What helped Ben get the bikes through the gate?",
+     "choices": [
+      "He closed the shop early.",
+      "The line moved along the wall.",
+      "Mai carried the bikes.",
+      "Linh opened another gate."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the woman in the blue coat make the night before?",
+     "choices": [
+      "Rice",
+      "Soup",
+      "Bread",
+      "Eggs"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who got the last bowl of soup?",
+     "choices": [
+      "Ben",
+      "Mai",
+      "The little girl",
+      "The man with the phone"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How long did Ben say Linh could use the yard on weeknights?",
+     "choices": [
+      "Until Friday",
+      "For one more night",
+      "Until the road opened again",
+      "For one month"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai see the woman in the blue coat do the next evening?",
+     "choices": [
+      "Hang up a sign",
+      "Show a man where to turn",
+      "Help Ben with a bike",
+      "Bring onions for Linh"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Line along the wall",
+    "Old customers find Linh",
+    "One bowl left",
+    "Ben eats dinner",
+    "Yard on weeknights",
+    "Customer shows the way"
+   ],
+   "dictation": [
+    "The cart fit beside the back door with a little room to spare.",
+    "The man put his phone away and followed her around the corner.",
+    "She put both hands under it now, ready to help."
+   ]
+  }
+ ]
+}

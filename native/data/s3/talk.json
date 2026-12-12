@@ -1,0 +1,6714 @@
+{
+ "items": [
+  {
+   "id": "t1-0",
+   "unit": 1,
+   "emoji": "☕🌅",
+   "q": "What do you drink in the morning?",
+   "answers": [
+    "I drink hot coffee.",
+    "I drink warm tea.",
+    "I drink cold water.",
+    "I like iced coffee."
+   ],
+   "keys": [
+    "coffee",
+    "tea"
+   ],
+   "model": "I drink hot coffee."
+  },
+  {
+   "id": "t1-1",
+   "unit": 1,
+   "emoji": "🌧️☂️",
+   "q": "What do you take in the rain?",
+   "answers": [
+    "I take my umbrella.",
+    "I wear a raincoat.",
+    "I bring an umbrella."
+   ],
+   "keys": [
+    "umbrella",
+    "raincoat"
+   ],
+   "model": "I take my umbrella."
+  },
+  {
+   "id": "t1-2",
+   "unit": 1,
+   "emoji": "🍜🥢",
+   "q": "What do you want for lunch?",
+   "answers": [
+    "I want hot noodles.",
+    "I want fried rice.",
+    "I want chicken soup.",
+    "I want a sandwich."
+   ],
+   "keys": [
+    "noodles",
+    "rice"
+   ],
+   "model": "I want hot noodles."
+  },
+  {
+   "id": "t1-3",
+   "unit": 1,
+   "emoji": "🚌🏙️",
+   "q": "How do you go to work?",
+   "answers": [
+    "I take the bus.",
+    "I ride my bike.",
+    "I drive my car.",
+    "I walk to work."
+   ],
+   "keys": [
+    "bus",
+    "drive"
+   ],
+   "model": "I take the bus."
+  },
+  {
+   "id": "t1-4",
+   "unit": 1,
+   "emoji": "🐶🏞️",
+   "q": "What is the dog doing?",
+   "answers": [
+    "The dog is running.",
+    "The dog is playing.",
+    "The dog is happy."
+   ],
+   "keys": [
+    "dog",
+    "running"
+   ],
+   "model": "The dog is running."
+  },
+  {
+   "id": "t1-5",
+   "unit": 1,
+   "emoji": "🛒🍎",
+   "q": "What do you buy at the shop?",
+   "answers": [
+    "I buy fresh apples.",
+    "I buy some fruit.",
+    "I buy bread and milk."
+   ],
+   "keys": [
+    "buy",
+    "apples"
+   ],
+   "model": "I buy fresh apples."
+  },
+  {
+   "id": "t1-6",
+   "unit": 1,
+   "emoji": "😴🛏️",
+   "q": "What do you do at night?",
+   "answers": [
+    "I go to sleep.",
+    "I rest in bed.",
+    "I read a book."
+   ],
+   "keys": [
+    "sleep",
+    "bed"
+   ],
+   "model": "I go to sleep."
+  },
+  {
+   "id": "t1-7",
+   "unit": 1,
+   "emoji": "☀️🕶️",
+   "q": "How is the weather today?",
+   "answers": [
+    "It is very sunny.",
+    "It is hot today.",
+    "The sun is bright."
+   ],
+   "keys": [
+    "sunny",
+    "hot"
+   ],
+   "model": "It is very sunny."
+  },
+  {
+   "id": "t2-8",
+   "unit": 2,
+   "emoji": "🗺️🚗",
+   "q": "Why is he looking at a map?",
+   "answers": [
+    "He needs to find home.",
+    "He is lost now.",
+    "He plans a trip."
+   ],
+   "keys": [
+    "map",
+    "lost"
+   ],
+   "model": "He needs to find home."
+  },
+  {
+   "id": "t2-9",
+   "unit": 2,
+   "emoji": "🏖️🌊",
+   "q": "What do you like at the beach?",
+   "answers": [
+    "I like the warm sand.",
+    "I like to swim.",
+    "I watch the blue sea."
+   ],
+   "keys": [
+    "sand",
+    "swim"
+   ],
+   "model": "I like the warm sand."
+  },
+  {
+   "id": "t2-10",
+   "unit": 2,
+   "emoji": "🍳🔥",
+   "q": "What is she cooking in the pan?",
+   "answers": [
+    "She is frying eggs.",
+    "She is cooking dinner.",
+    "She makes hot food."
+   ],
+   "keys": [
+    "cooking",
+    "eggs"
+   ],
+   "model": "She is frying eggs."
+  },
+  {
+   "id": "t2-11",
+   "unit": 2,
+   "emoji": "🛋️😴",
+   "q": "Why is he taking a nap?",
+   "answers": [
+    "He is very tired.",
+    "He worked all day.",
+    "He needs some rest."
+   ],
+   "keys": [
+    "tired",
+    "rest"
+   ],
+   "model": "He is very tired."
+  },
+  {
+   "id": "t2-12",
+   "unit": 2,
+   "emoji": "✂️📄",
+   "q": "What is she doing with the scissors?",
+   "answers": [
+    "She cuts the paper.",
+    "She is making art.",
+    "She trims the edge."
+   ],
+   "keys": [
+    "cuts",
+    "paper"
+   ],
+   "model": "She cuts the paper."
+  },
+  {
+   "id": "t2-13",
+   "unit": 2,
+   "emoji": "💧🚰",
+   "q": "What do you do at the sink?",
+   "answers": [
+    "I wash my hands.",
+    "I clean the cups.",
+    "I get cold water."
+   ],
+   "keys": [
+    "wash",
+    "hands"
+   ],
+   "model": "I wash my hands."
+  },
+  {
+   "id": "t2-14",
+   "unit": 2,
+   "emoji": "👖🛍️",
+   "q": "What color are the new pants?",
+   "answers": [
+    "They are dark blue.",
+    "The pants are tan.",
+    "They are light brown."
+   ],
+   "keys": [
+    "pants",
+    "blue"
+   ],
+   "model": "They are dark blue."
+  },
+  {
+   "id": "t2-15",
+   "unit": 2,
+   "emoji": "😠📞",
+   "q": "Why does the man look mad?",
+   "answers": [
+    "He got bad news.",
+    "He missed his bus.",
+    "His phone is dead."
+   ],
+   "keys": [
+    "bad news",
+    "mad"
+   ],
+   "model": "He got bad news."
+  },
+  {
+   "id": "t3-16",
+   "unit": 3,
+   "emoji": "🧹🏠",
+   "q": "What are you doing in the kitchen?",
+   "answers": [
+    "I am mopping the floor.",
+    "I clean the mess.",
+    "I wash the room."
+   ],
+   "keys": [
+    "mopping",
+    "clean"
+   ],
+   "model": "I am mopping the floor."
+  },
+  {
+   "id": "t3-17",
+   "unit": 3,
+   "emoji": "🐷🌿",
+   "q": "Where does the pig live?",
+   "answers": [
+    "It lives on a farm.",
+    "It stays in the yard.",
+    "It lives near a pond."
+   ],
+   "keys": [
+    "farm",
+    "pond"
+   ],
+   "model": "It lives on a farm."
+  },
+  {
+   "id": "t3-18",
+   "unit": 3,
+   "emoji": "🍲🥣",
+   "q": "What is inside the big pot?",
+   "answers": [
+    "Hot soup is inside.",
+    "Rice is in the pot.",
+    "There is warm stew."
+   ],
+   "keys": [
+    "soup",
+    "inside"
+   ],
+   "model": "Hot soup is inside."
+  },
+  {
+   "id": "t3-19",
+   "unit": 3,
+   "emoji": "🛑🚶",
+   "q": "Why did everyone stop walking?",
+   "answers": [
+    "The light is red.",
+    "A car is coming.",
+    "They wait to cross."
+   ],
+   "keys": [
+    "red",
+    "wait"
+   ],
+   "model": "The light is red."
+  },
+  {
+   "id": "t3-20",
+   "unit": 3,
+   "emoji": "🐶🕳️",
+   "q": "What is the dog digging for?",
+   "answers": [
+    "It looks for a bone.",
+    "It hides a toy.",
+    "It digs a cool hole."
+   ],
+   "keys": [
+    "bone",
+    "digs"
+   ],
+   "model": "It looks for a bone."
+  },
+  {
+   "id": "t3-21",
+   "unit": 3,
+   "emoji": "🌊🦆",
+   "q": "What can you see at the pond?",
+   "answers": [
+    "I see green trees.",
+    "I see a small duck.",
+    "I see clean water."
+   ],
+   "keys": [
+    "duck",
+    "water"
+   ],
+   "model": "I see a small duck."
+  },
+  {
+   "id": "t3-22",
+   "unit": 3,
+   "emoji": "🏷️👕",
+   "q": "What is on the shirt tag?",
+   "answers": [
+    "It shows the price.",
+    "It shows the size.",
+    "It tells the brand."
+   ],
+   "keys": [
+    "price",
+    "size"
+   ],
+   "model": "It shows the price."
+  },
+  {
+   "id": "t3-23",
+   "unit": 3,
+   "emoji": "🎈💥",
+   "q": "What happened to the red balloon?",
+   "answers": [
+    "The red balloon popped.",
+    "It hit a sharp pin.",
+    "It made a loud pop."
+   ],
+   "keys": [
+    "popped",
+    "balloon"
+   ],
+   "model": "The red balloon popped."
+  },
+  {
+   "id": "t4-24",
+   "unit": 4,
+   "emoji": "🧺🌳",
+   "q": "What do you bring to a picnic?",
+   "answers": [
+    "I bring fruit and bread.",
+    "I bring cold drinks.",
+    "I bring a big mat."
+   ],
+   "keys": [
+    "fruit",
+    "drinks"
+   ],
+   "model": "I bring fruit and bread."
+  },
+  {
+   "id": "t4-25",
+   "unit": 4,
+   "emoji": "🤒🍵",
+   "q": "What do you do when you feel sick?",
+   "answers": [
+    "I drink warm tea.",
+    "I rest at home.",
+    "I see a doctor."
+   ],
+   "keys": [
+    "rest",
+    "doctor"
+   ],
+   "model": "I rest at home."
+  },
+  {
+   "id": "t4-26",
+   "unit": 4,
+   "emoji": "🎒✈️",
+   "q": "What do you pack for a trip?",
+   "answers": [
+    "I pack clean clothes.",
+    "I pack my toothbrush.",
+    "I pack extra socks."
+   ],
+   "keys": [
+    "pack",
+    "clothes"
+   ],
+   "model": "I pack clean clothes."
+  },
+  {
+   "id": "t4-27",
+   "unit": 4,
+   "emoji": "🎣🚤",
+   "q": "What are they doing at the dock?",
+   "answers": [
+    "They are catching fish.",
+    "They sit by the boat.",
+    "They watch the calm water."
+   ],
+   "keys": [
+    "fish",
+    "boat"
+   ],
+   "model": "They are catching fish."
+  },
+  {
+   "id": "t4-28",
+   "unit": 4,
+   "emoji": "🧦❓",
+   "q": "Where is the other sock?",
+   "answers": [
+    "It is under the bed.",
+    "It is in the wash.",
+    "The dog took it."
+   ],
+   "keys": [
+    "under",
+    "bed"
+   ],
+   "model": "It is under the bed."
+  },
+  {
+   "id": "t4-29",
+   "unit": 4,
+   "emoji": "🐱🛋️",
+   "q": "What does the cat like to do?",
+   "answers": [
+    "It likes to sleep.",
+    "It plays with string.",
+    "It sits in the sun."
+   ],
+   "keys": [
+    "sleep",
+    "sits"
+   ],
+   "model": "It likes to sleep."
+  },
+  {
+   "id": "t4-30",
+   "unit": 4,
+   "emoji": "👮‍♂️🚦",
+   "q": "How does the police officer help?",
+   "answers": [
+    "He directs the cars.",
+    "He keeps people safe.",
+    "He stops fast traffic."
+   ],
+   "keys": [
+    "safe",
+    "traffic"
+   ],
+   "model": "He keeps people safe."
+  },
+  {
+   "id": "t4-31",
+   "unit": 4,
+   "emoji": "🍿🎬",
+   "q": "What snack do you like at night?",
+   "answers": [
+    "I like salty popcorn.",
+    "I eat sweet fruit.",
+    "I like crunchy nuts."
+   ],
+   "keys": [
+    "popcorn",
+    "snack"
+   ],
+   "model": "I like salty popcorn."
+  },
+  {
+   "id": "t5-32",
+   "unit": 5,
+   "emoji": "⛺🌲",
+   "q": "Where do you sleep when camping?",
+   "answers": [
+    "I sleep in a tent.",
+    "I use a sleeping bag.",
+    "I sleep under the stars."
+   ],
+   "keys": [
+    "tent",
+    "sleep"
+   ],
+   "model": "I sleep in a tent."
+  },
+  {
+   "id": "t5-33",
+   "unit": 5,
+   "emoji": "🌅🌊",
+   "q": "What do you see at sunset?",
+   "answers": [
+    "The sky turns orange.",
+    "The sun goes down.",
+    "The clouds look pink."
+   ],
+   "keys": [
+    "sky",
+    "sun"
+   ],
+   "model": "The sky turns orange."
+  },
+  {
+   "id": "t5-34",
+   "unit": 5,
+   "emoji": "🐶🛁",
+   "q": "Why does the puppy need a bath?",
+   "answers": [
+    "It played in mud.",
+    "Its paws are dirty.",
+    "It smells like dirt."
+   ],
+   "keys": [
+    "mud",
+    "dirty"
+   ],
+   "model": "It played in mud."
+  },
+  {
+   "id": "t5-35",
+   "unit": 5,
+   "emoji": "🥚🍳",
+   "q": "How do you like your eggs?",
+   "answers": [
+    "I like fried eggs.",
+    "I like boiled eggs.",
+    "I like scrambled eggs."
+   ],
+   "keys": [
+    "fried",
+    "boiled"
+   ],
+   "model": "I like fried eggs."
+  },
+  {
+   "id": "t5-36",
+   "unit": 5,
+   "emoji": "📝📚",
+   "q": "How do you prepare for a test?",
+   "answers": [
+    "I study every night.",
+    "I read my notes.",
+    "I practice with friends."
+   ],
+   "keys": [
+    "study",
+    "notes"
+   ],
+   "model": "I study every night."
+  },
+  {
+   "id": "t5-37",
+   "unit": 5,
+   "emoji": "🦆🪺",
+   "q": "Why is the duck sitting on the nest?",
+   "answers": [
+    "She keeps the eggs warm.",
+    "She protects her eggs.",
+    "She waits for chicks."
+   ],
+   "keys": [
+    "eggs",
+    "warm"
+   ],
+   "model": "She keeps the eggs warm."
+  },
+  {
+   "id": "t5-38",
+   "unit": 5,
+   "emoji": "🖥️✏️",
+   "q": "What is on your work desk?",
+   "answers": [
+    "I keep a notebook there.",
+    "My laptop and pen.",
+    "A mug of hot tea."
+   ],
+   "keys": [
+    "laptop",
+    "mug"
+   ],
+   "model": "My laptop and pen."
+  },
+  {
+   "id": "t5-39",
+   "unit": 5,
+   "emoji": "🥜☕",
+   "q": "What is on the table now?",
+   "answers": [
+    "A mug and some nuts.",
+    "Hot coffee and a snack.",
+    "A cup of warm tea."
+   ],
+   "keys": [
+    "mug",
+    "nuts"
+   ],
+   "model": "A mug and some nuts."
+  },
+  {
+   "id": "t6-40",
+   "unit": 6,
+   "emoji": "🎩☀️",
+   "q": "Why do you wear a hat in the sun?",
+   "answers": [
+    "It keeps my head cool.",
+    "It blocks the hot sun.",
+    "It protects my face.",
+    "To stay cool outside."
+   ],
+   "keys": [
+    "blocks the sun",
+    "keeps head cool"
+   ],
+   "model": "It blocks the hot sun."
+  },
+  {
+   "id": "t6-41",
+   "unit": 6,
+   "emoji": "🐕🏃",
+   "q": "What is the happy dog doing?",
+   "answers": [
+    "The dog is running fast.",
+    "It is chasing a ball.",
+    "The dog is playing outside.",
+    "It is running to me."
+   ],
+   "keys": [
+    "dog is running",
+    "playing outside"
+   ],
+   "model": "The dog is running fast."
+  },
+  {
+   "id": "t6-42",
+   "unit": 6,
+   "emoji": "⛺🌅",
+   "q": "What do you see at the camp?",
+   "answers": [
+    "I see a tent at sunset.",
+    "There is a warm campfire.",
+    "A tent is on the grass.",
+    "I see a nice sunset."
+   ],
+   "keys": [
+    "tent at sunset",
+    "a tent"
+   ],
+   "model": "I see a tent at sunset."
+  },
+  {
+   "id": "t6-43",
+   "unit": 6,
+   "emoji": "🧺🦆",
+   "q": "What happens at a park picnic?",
+   "answers": [
+    "We eat snacks on a mat.",
+    "Ducks come for some food.",
+    "We sit and talk outside.",
+    "We share food with friends."
+   ],
+   "keys": [
+    "eat snacks",
+    "sit outside"
+   ],
+   "model": "We eat snacks on a mat."
+  },
+  {
+   "id": "t6-44",
+   "unit": 6,
+   "emoji": "🥾🟤",
+   "q": "What happened to your shoe?",
+   "answers": [
+    "My shoe stepped in mud.",
+    "It got very dirty outside.",
+    "My shoe is stuck in mud.",
+    "I need to wash it."
+   ],
+   "keys": [
+    "stepped in mud",
+    "dirty shoe"
+   ],
+   "model": "My shoe stepped in mud."
+  },
+  {
+   "id": "t6-45",
+   "unit": 6,
+   "emoji": "🐔💧",
+   "q": "What does the thirsty hen need?",
+   "answers": [
+    "The hen needs fresh water.",
+    "It wants a cool drink.",
+    "It needs water and shade.",
+    "Give it a pan of water."
+   ],
+   "keys": [
+    "needs water",
+    "cool drink"
+   ],
+   "model": "The hen needs fresh water."
+  },
+  {
+   "id": "t6-46",
+   "unit": 6,
+   "emoji": "🧹🏠",
+   "q": "How do you clean a dirty floor?",
+   "answers": [
+    "I sweep and mop it.",
+    "I use a wet mop.",
+    "I wipe it with a rag.",
+    "I clean up the dust."
+   ],
+   "keys": [
+    "mop the floor",
+    "clean up"
+   ],
+   "model": "I sweep and mop it."
+  },
+  {
+   "id": "t6-47",
+   "unit": 6,
+   "emoji": "☕😴",
+   "q": "What do you do when you are tired?",
+   "answers": [
+    "I take a short nap.",
+    "I sit down and rest.",
+    "I drink a warm cup.",
+    "I go to bed early."
+   ],
+   "keys": [
+    "take a nap",
+    "sit and rest"
+   ],
+   "model": "I take a short nap."
+  },
+  {
+   "id": "t7-48",
+   "unit": 7,
+   "emoji": "🚌🏃‍♂️",
+   "q": "Why is the man running fast?",
+   "answers": [
+    "He wants to catch the bus.",
+    "He is late for the bus.",
+    "The bus is leaving now.",
+    "He missed his morning bus."
+   ],
+   "keys": [
+    "catch the bus",
+    "late for bus"
+   ],
+   "model": "He wants to catch the bus."
+  },
+  {
+   "id": "t7-49",
+   "unit": 7,
+   "emoji": "🐇🍌",
+   "q": "What is the rabbit eating?",
+   "answers": [
+    "The rabbit eats a banana.",
+    "It is having a sweet snack.",
+    "It eats fruit on the rug.",
+    "The pet rabbit is hungry."
+   ],
+   "keys": [
+    "eats a banana",
+    "sweet snack"
+   ],
+   "model": "The rabbit eats a banana."
+  },
+  {
+   "id": "t7-50",
+   "unit": 7,
+   "emoji": "🎁😊",
+   "q": "How do you feel when you get a gift?",
+   "answers": [
+    "I feel very happy today.",
+    "I am excited to open it.",
+    "I say thank you warmly.",
+    "I love getting nice gifts."
+   ],
+   "keys": [
+    "feel happy",
+    "say thank you"
+   ],
+   "model": "I feel very happy today."
+  },
+  {
+   "id": "t7-51",
+   "unit": 7,
+   "emoji": "🐸🌊",
+   "q": "Where does a frog like to live?",
+   "answers": [
+    "A frog lives near a pond.",
+    "It likes wet grass and water.",
+    "It sits on a wet rock.",
+    "Frogs live in a green pond."
+   ],
+   "keys": [
+    "near a pond",
+    "in water"
+   ],
+   "model": "A frog lives near a pond."
+  },
+  {
+   "id": "t7-52",
+   "unit": 7,
+   "emoji": "🦀🏖️",
+   "q": "What can you find on the beach?",
+   "answers": [
+    "I see a crab on sand.",
+    "There are shells and warm sand.",
+    "I see waves and red crabs.",
+    "We walk on the soft sand."
+   ],
+   "keys": [
+    "crab on sand",
+    "on the beach"
+   ],
+   "model": "I see a crab on sand."
+  },
+  {
+   "id": "t7-53",
+   "unit": 7,
+   "emoji": "💨🛏️",
+   "q": "Why do you turn on a fan?",
+   "answers": [
+    "The room is too hot.",
+    "I want some cool air.",
+    "It helps me sleep well.",
+    "To cool down the bedroom."
+   ],
+   "keys": [
+    "room is hot",
+    "cool air"
+   ],
+   "model": "The room is too hot."
+  },
+  {
+   "id": "t7-54",
+   "unit": 7,
+   "emoji": "🎒📚",
+   "q": "What do you put in your backpack?",
+   "answers": [
+    "I pack my books and water.",
+    "I put my lunch inside.",
+    "I carry keys and a notebook.",
+    "I pack things for work."
+   ],
+   "keys": [
+    "pack my books",
+    "put lunch inside"
+   ],
+   "model": "I pack my books and water."
+  },
+  {
+   "id": "t7-55",
+   "unit": 7,
+   "emoji": "🐛🥛",
+   "q": "What should you do with a bug inside?",
+   "answers": [
+    "Catch it in a cup.",
+    "Put it safely back outside.",
+    "Carry it out to the garden.",
+    "Do not hurt the little bug."
+   ],
+   "keys": [
+    "put it outside",
+    "catch in cup"
+   ],
+   "model": "Put it safely back outside."
+  },
+  {
+   "id": "t8-56",
+   "unit": 8,
+   "emoji": "👓😟",
+   "q": "What is the woman looking for?",
+   "answers": [
+    "She lost her reading glasses.",
+    "She cannot find her glasses.",
+    "She needs glasses to read.",
+    "She is searching the room."
+   ],
+   "keys": [
+    "lost her glasses",
+    "find her glasses"
+   ],
+   "model": "She lost her reading glasses."
+  },
+  {
+   "id": "t8-57",
+   "unit": 8,
+   "emoji": "🥛🧹",
+   "q": "What do you do if milk spills?",
+   "answers": [
+    "Wipe it up with a rag.",
+    "Clean the table right away.",
+    "Get a mop to clean it.",
+    "Ask a friend to help."
+   ],
+   "keys": [
+    "wipe it up",
+    "clean the mess"
+   ],
+   "model": "Wipe it up with a rag."
+  },
+  {
+   "id": "t8-58",
+   "unit": 8,
+   "emoji": "⛰️🚩",
+   "q": "How do you feel at the top of a hill?",
+   "answers": [
+    "I feel proud and happy.",
+    "I am tired but glad.",
+    "The view is very nice.",
+    "I want to sit and rest."
+   ],
+   "keys": [
+    "proud and happy",
+    "nice view"
+   ],
+   "model": "I feel proud and happy."
+  },
+  {
+   "id": "t8-59",
+   "unit": 8,
+   "emoji": "🤒🍋",
+   "q": "What helps when you feel sick?",
+   "answers": [
+    "Drink hot tea with lemon.",
+    "Stay in bed and rest.",
+    "Take medicine and drink water.",
+    "Sleep well until you recover."
+   ],
+   "keys": [
+    "hot tea",
+    "rest in bed"
+   ],
+   "model": "Stay in bed and rest."
+  },
+  {
+   "id": "t8-60",
+   "unit": 8,
+   "emoji": "🔔🏫",
+   "q": "What does the school bell mean?",
+   "answers": [
+    "It is time for class.",
+    "Class is starting right now.",
+    "Time to take a break.",
+    "Everyone walks to the room."
+   ],
+   "keys": [
+    "time for class",
+    "class is starting"
+   ],
+   "model": "It is time for class."
+  },
+  {
+   "id": "t8-61",
+   "unit": 8,
+   "emoji": "💡📖",
+   "q": "Why do you turn on a lamp?",
+   "answers": [
+    "The room is too dark.",
+    "I need light to read.",
+    "I cannot see my book.",
+    "It is night time now."
+   ],
+   "keys": [
+    "too dark",
+    "light to read"
+   ],
+   "model": "I need light to read."
+  },
+  {
+   "id": "t8-62",
+   "unit": 8,
+   "emoji": "🤝😊",
+   "q": "What do you say when someone helps you?",
+   "answers": [
+    "Thank you for your help.",
+    "You are a great friend.",
+    "I am so glad you helped.",
+    "Thanks a lot for helping."
+   ],
+   "keys": [
+    "thank you",
+    "great friend"
+   ],
+   "model": "Thank you for your help."
+  },
+  {
+   "id": "t8-63",
+   "unit": 8,
+   "emoji": "⏰🏃",
+   "q": "Why do you check the clock?",
+   "answers": [
+    "I do not want to be late.",
+    "I check the time for work.",
+    "I need to catch my bus.",
+    "To see what time it is."
+   ],
+   "keys": [
+    "check the time",
+    "not be late"
+   ],
+   "model": "I do not want to be late."
+  },
+  {
+   "id": "t9-64",
+   "unit": 9,
+   "emoji": "🍓🍞",
+   "q": "What do you like on your bread?",
+   "answers": [
+    "I like sweet red jam.",
+    "I put butter and jam on.",
+    "I like strawberry jam for breakfast.",
+    "Just a little jam please."
+   ],
+   "keys": [
+    "red jam",
+    "like jam"
+   ],
+   "model": "I like sweet red jam."
+  },
+  {
+   "id": "t9-65",
+   "unit": 9,
+   "emoji": "🩺🐶",
+   "q": "Where do you take a sick pet?",
+   "answers": [
+    "I take it to the vet.",
+    "We drive to the animal clinic.",
+    "The vet can help my dog.",
+    "A vet checks sick animals."
+   ],
+   "keys": [
+    "to the vet",
+    "help my dog"
+   ],
+   "model": "I take it to the vet."
+  },
+  {
+   "id": "t9-66",
+   "unit": 9,
+   "emoji": "🏃‍♀️🌳",
+   "q": "Why do people jog in the morning?",
+   "answers": [
+    "It keeps them strong and fit.",
+    "They like fresh morning air.",
+    "Jogging is good for health.",
+    "It wakes them up early."
+   ],
+   "keys": [
+    "good for health",
+    "strong and fit"
+   ],
+   "model": "Jogging is good for health."
+  },
+  {
+   "id": "t9-67",
+   "unit": 9,
+   "emoji": "🚐🏕️",
+   "q": "What is fun about a van trip?",
+   "answers": [
+    "We can camp near nature.",
+    "We see many new places.",
+    "We sleep inside the big van.",
+    "We travel together with friends."
+   ],
+   "keys": [
+    "camp near nature",
+    "new places"
+   ],
+   "model": "We can camp near nature."
+  },
+  {
+   "id": "t9-68",
+   "unit": 9,
+   "emoji": "🌙😴",
+   "q": "What do you wear to bed?",
+   "answers": [
+    "I wear soft warm pajamas.",
+    "I put on clean pajamas.",
+    "I wear light clothes at night.",
+    "Pajamas help me sleep well."
+   ],
+   "keys": [
+    "wear pajamas",
+    "sleep well"
+   ],
+   "model": "I wear soft warm pajamas."
+  },
+  {
+   "id": "t9-69",
+   "unit": 9,
+   "emoji": "✈️☁️",
+   "q": "Where would you fly on a jet?",
+   "answers": [
+    "I would fly to the sea.",
+    "I want to visit another city.",
+    "I would visit my family.",
+    "I want to see the mountains."
+   ],
+   "keys": [
+    "visit family",
+    "fly to"
+   ],
+   "model": "I want to visit another city."
+  },
+  {
+   "id": "t9-70",
+   "unit": 9,
+   "emoji": "🛁🐶",
+   "q": "Why does the dog need a bath?",
+   "answers": [
+    "The dog is very dirty.",
+    "It has mud on its fur.",
+    "It made a big mess.",
+    "To make it clean again."
+   ],
+   "keys": [
+    "very dirty",
+    "make it clean"
+   ],
+   "model": "The dog is very dirty."
+  },
+  {
+   "id": "t9-71",
+   "unit": 9,
+   "emoji": "🏺💧",
+   "q": "What do you do when you are thirsty?",
+   "answers": [
+    "I pour water from a jug.",
+    "I drink a cold glass.",
+    "I sip some fresh water.",
+    "I need a drink right now."
+   ],
+   "keys": [
+    "drink water",
+    "from a jug"
+   ],
+   "model": "I pour water from a jug."
+  },
+  {
+   "id": "t10-72",
+   "unit": 10,
+   "emoji": "🚐🔧",
+   "q": "What do you do with a flat tire?",
+   "answers": [
+    "I fix the flat tire.",
+    "I call someone for help.",
+    "I change it with a spare.",
+    "I use tools from the box."
+   ],
+   "keys": [
+    "fix the tire",
+    "change it"
+   ],
+   "model": "I fix the flat tire."
+  },
+  {
+   "id": "t10-73",
+   "unit": 10,
+   "emoji": "🏊☀️",
+   "q": "When do you like to swim?",
+   "answers": [
+    "I swim on a hot day.",
+    "I like swimming in summer.",
+    "I swim when the sun shines.",
+    "I go swimming on weekends."
+   ],
+   "keys": [
+    "hot day",
+    "in summer"
+   ],
+   "model": "I swim on a hot day."
+  },
+  {
+   "id": "t10-74",
+   "unit": 10,
+   "emoji": "🌬️🧢",
+   "q": "What happens on a very windy day?",
+   "answers": [
+    "The wind blows my hat off.",
+    "Leaves fly in the air.",
+    "It feels cool and breezy.",
+    "Trees bend in the strong wind."
+   ],
+   "keys": [
+    "wind blows",
+    "hat off"
+   ],
+   "model": "The wind blows my hat off."
+  },
+  {
+   "id": "t10-75",
+   "unit": 10,
+   "emoji": "🥚🥣",
+   "q": "What are they making in the kitchen?",
+   "answers": [
+    "They are mixing cake batter.",
+    "They are baking fresh buns.",
+    "They mix eggs and milk.",
+    "They are cooking breakfast together."
+   ],
+   "keys": [
+    "mixing batter",
+    "baking buns"
+   ],
+   "model": "They are baking fresh buns."
+  },
+  {
+   "id": "t10-76",
+   "unit": 10,
+   "emoji": "🦊🌧️",
+   "q": "Why is the fox hiding in a box?",
+   "answers": [
+    "It wants to stay dry.",
+    "It is cold and wet outside.",
+    "The box is warm and safe.",
+    "It is resting from the rain."
+   ],
+   "keys": [
+    "stay dry",
+    "warm and safe"
+   ],
+   "model": "It wants to stay dry."
+  },
+  {
+   "id": "t10-77",
+   "unit": 10,
+   "emoji": "📦🏠",
+   "q": "What do you use big boxes for?",
+   "answers": [
+    "I pack things to move house.",
+    "I store old clothes in them.",
+    "I put books in big boxes.",
+    "They keep my room neat."
+   ],
+   "keys": [
+    "pack things",
+    "store clothes"
+   ],
+   "model": "I pack things to move house."
+  },
+  {
+   "id": "t10-78",
+   "unit": 10,
+   "emoji": "📱💬",
+   "q": "Who do you send a text to?",
+   "answers": [
+    "I text my family every day.",
+    "I send messages to my friends.",
+    "I text my boss about work.",
+    "I text when I am late."
+   ],
+   "keys": [
+    "text my family",
+    "send messages"
+   ],
+   "model": "I text my family every day."
+  },
+  {
+   "id": "t10-79",
+   "unit": 10,
+   "emoji": "🏆😄",
+   "q": "How do you feel when you win?",
+   "answers": [
+    "I feel happy and proud.",
+    "I smile and celebrate with friends.",
+    "Hard work helped me win.",
+    "It feels great to win."
+   ],
+   "keys": [
+    "happy and proud",
+    "feels great"
+   ],
+   "model": "I feel happy and proud."
+  },
+  {
+   "id": "t11-80",
+   "unit": 11,
+   "emoji": "🧺🥤🐝",
+   "q": "What happened to the drink at the picnic?",
+   "answers": [
+    "A bug landed on it.",
+    "The drink fell on grass.",
+    "Red soda spilled on rocks.",
+    "A bug sat on soda."
+   ],
+   "keys": [
+    "bug",
+    "spilled"
+   ],
+   "model": "A bug landed on the soda."
+  },
+  {
+   "id": "t11-81",
+   "unit": 11,
+   "emoji": "🎒🔧",
+   "q": "Why is the boy upset with his bag?",
+   "answers": [
+    "The zipper will not close.",
+    "His bag zipper is stuck.",
+    "He cannot zip his bag.",
+    "The backpack zip is broken."
+   ],
+   "keys": [
+    "zipper",
+    "stuck"
+   ],
+   "model": "His backpack zipper is stuck."
+  },
+  {
+   "id": "t11-82",
+   "unit": 11,
+   "emoji": "🐶🐃",
+   "q": "What is the little dog doing?",
+   "answers": [
+    "The dog is barking loud.",
+    "It is yapping at yak.",
+    "The pup barks at yak.",
+    "He is barking at animal."
+   ],
+   "keys": [
+    "barking",
+    "yak"
+   ],
+   "model": "The dog is barking at yak."
+  },
+  {
+   "id": "t11-83",
+   "unit": 11,
+   "emoji": "🎷🥁💡",
+   "q": "What are they doing at the club?",
+   "answers": [
+    "They are playing jazz music.",
+    "The band plays loud drums.",
+    "People clap to the jazz.",
+    "They play music on stage."
+   ],
+   "keys": [
+    "playing jazz",
+    "music"
+   ],
+   "model": "They are playing jazz music."
+  },
+  {
+   "id": "t11-84",
+   "unit": 11,
+   "emoji": "🌧️🧦💧",
+   "q": "What happened when she stepped in mud?",
+   "answers": [
+    "Her socks got very wet.",
+    "Mud got on her socks.",
+    "She got dirty wet socks.",
+    "Her feet got muddy wet."
+   ],
+   "keys": [
+    "wet socks",
+    "mud"
+   ],
+   "model": "Her socks got wet and muddy."
+  },
+  {
+   "id": "t11-85",
+   "unit": 11,
+   "emoji": "🚌🏃‍♂️",
+   "q": "Why is he running so fast?",
+   "answers": [
+    "He wants to catch bus.",
+    "He is late for bus.",
+    "The bus is leaving now.",
+    "He cannot miss his bus."
+   ],
+   "keys": [
+    "catch bus",
+    "late"
+   ],
+   "model": "He is running to catch bus."
+  },
+  {
+   "id": "t11-86",
+   "unit": 11,
+   "emoji": "🍋🥤",
+   "q": "What kind of drink is this?",
+   "answers": [
+    "It is a lemon drink.",
+    "That is cold yellow lemonade.",
+    "A fresh cup of lemon.",
+    "It is sweet lemon juice."
+   ],
+   "keys": [
+    "lemon",
+    "drink"
+   ],
+   "model": "It is a fresh lemon drink."
+  },
+  {
+   "id": "t11-87",
+   "unit": 11,
+   "emoji": "🐶🐾🏠",
+   "q": "How do you clean a muddy dog?",
+   "answers": [
+    "Put him in the tub.",
+    "Wash him with warm water.",
+    "Give the dog a bath.",
+    "Rub the mud off first."
+   ],
+   "keys": [
+    "bath",
+    "wash"
+   ],
+   "model": "Give the dog a warm bath."
+  },
+  {
+   "id": "t12-88",
+   "unit": 12,
+   "emoji": "🦆🍟",
+   "q": "What did the hungry duck take?",
+   "answers": [
+    "The duck took a chip.",
+    "It grabbed a big fry.",
+    "The duck stole his lunch.",
+    "It ran with the chip."
+   ],
+   "keys": [
+    "duck",
+    "chip"
+   ],
+   "model": "The duck took a big chip."
+  },
+  {
+   "id": "t12-89",
+   "unit": 12,
+   "emoji": "📝😰",
+   "q": "How does she feel before the quiz?",
+   "answers": [
+    "She feels very nervous now.",
+    "She is worried about quiz.",
+    "She looks stressed and sad.",
+    "She thinks it is hard."
+   ],
+   "keys": [
+    "nervous",
+    "worried"
+   ],
+   "model": "She feels nervous about the quiz."
+  },
+  {
+   "id": "t12-90",
+   "unit": 12,
+   "emoji": "🏖️📦🔒",
+   "q": "What did they find on the beach?",
+   "answers": [
+    "They found a locked chest.",
+    "There is a big box.",
+    "A wooden chest on sand.",
+    "They see a treasure box."
+   ],
+   "keys": [
+    "locked chest",
+    "sand"
+   ],
+   "model": "They found a locked chest."
+  },
+  {
+   "id": "t12-91",
+   "unit": 12,
+   "emoji": "🌳🚐",
+   "q": "Why did the red van stop?",
+   "answers": [
+    "A branch blocks the road.",
+    "A tree fell on road.",
+    "The van cannot get past.",
+    "A big branch is there."
+   ],
+   "keys": [
+    "branch",
+    "blocks"
+   ],
+   "model": "A big branch blocks the road."
+  },
+  {
+   "id": "t12-92",
+   "unit": 12,
+   "emoji": "🍻🍗🗣️",
+   "q": "What are the friends doing here?",
+   "answers": [
+    "They are chatting at lunch.",
+    "They eat chicken and talk.",
+    "Two friends share a meal.",
+    "They are laughing and eating."
+   ],
+   "keys": [
+    "chatting",
+    "eating"
+   ],
+   "model": "They are chatting over lunch."
+  },
+  {
+   "id": "t12-93",
+   "unit": 12,
+   "emoji": "🪓🪵",
+   "q": "How can they move the heavy branch?",
+   "answers": [
+    "They can chop it up.",
+    "Cut it into small pieces.",
+    "Chop it and drag away.",
+    "Use an axe to chop."
+   ],
+   "keys": [
+    "chop",
+    "cut"
+   ],
+   "model": "They can chop it into pieces."
+  },
+  {
+   "id": "t12-94",
+   "unit": 12,
+   "emoji": "🏆📝😄",
+   "q": "Why is the student smiling now?",
+   "answers": [
+    "She got a top score.",
+    "She passed the big quiz.",
+    "She did a great job.",
+    "Her test score is ten."
+   ],
+   "keys": [
+    "top score",
+    "passed"
+   ],
+   "model": "She got a top quiz score."
+  },
+  {
+   "id": "t12-95",
+   "unit": 12,
+   "emoji": "🍗🍞🥤",
+   "q": "What would you like for lunch?",
+   "answers": [
+    "I want chicken and bread.",
+    "Hot chicken with a bun.",
+    "I would like some chicken.",
+    "Chicken, a bun, and drink."
+   ],
+   "keys": [
+    "chicken",
+    "bun"
+   ],
+   "model": "I would like hot chicken."
+  },
+  {
+   "id": "t13-96",
+   "unit": 13,
+   "emoji": "🐟🏪",
+   "q": "Where are they buying dinner?",
+   "answers": [
+    "At the fresh fish shop.",
+    "They are at a market.",
+    "In a small fish store.",
+    "They buy fish at shop."
+   ],
+   "keys": [
+    "fish shop",
+    "market"
+   ],
+   "model": "They are at the fish shop."
+  },
+  {
+   "id": "t13-97",
+   "unit": 13,
+   "emoji": "💸🕳️",
+   "q": "What happened to his cash?",
+   "answers": [
+    "It fell in a gap.",
+    "He dropped his paper money.",
+    "His cash slipped down there.",
+    "The money fell under shelf."
+   ],
+   "keys": [
+    "dropped",
+    "gap"
+   ],
+   "model": "His cash fell in a gap."
+  },
+  {
+   "id": "t13-98",
+   "unit": 13,
+   "emoji": "🐶🛁💦",
+   "q": "Does the dog like his bath?",
+   "answers": [
+    "No, he wants to jump.",
+    "He does not like water.",
+    "The dog makes a splash.",
+    "No, he hates the tub."
+   ],
+   "keys": [
+    "no",
+    "bath"
+   ],
+   "model": "No, he does not like baths."
+  },
+  {
+   "id": "t13-99",
+   "unit": 13,
+   "emoji": "🦋💡",
+   "q": "Why is the moth near the lamp?",
+   "answers": [
+    "Moths like bright warm lights.",
+    "It flies to the lamp.",
+    "The light attracts the moth.",
+    "It spins around the lamp."
+   ],
+   "keys": [
+    "light",
+    "moth"
+   ],
+   "model": "Moths fly toward bright lights."
+  },
+  {
+   "id": "t13-100",
+   "unit": 13,
+   "emoji": "🏖️🗑️🛍️",
+   "q": "What are they doing on the beach?",
+   "answers": [
+    "They are picking up trash.",
+    "They clean the sandy beach.",
+    "Putting trash in a bag.",
+    "They help keep beach clean."
+   ],
+   "keys": [
+    "picking up",
+    "trash"
+   ],
+   "model": "They are picking up beach trash."
+  },
+  {
+   "id": "t13-101",
+   "unit": 13,
+   "emoji": "🐚🚢",
+   "q": "What can you see by the water?",
+   "answers": [
+    "A shell and big ship.",
+    "I see a large ship.",
+    "There is a pretty shell.",
+    "A ship at the dock."
+   ],
+   "keys": [
+    "shell",
+    "ship"
+   ],
+   "model": "I see a shell and ship."
+  },
+  {
+   "id": "t13-102",
+   "unit": 13,
+   "emoji": "🍱🚌🏃‍♂️",
+   "q": "Why did his friend run back?",
+   "answers": [
+    "He forgot his lunch box.",
+    "To grab the forgotten lunch.",
+    "His lunch was on shelf.",
+    "He left his food home."
+   ],
+   "keys": [
+    "forgot",
+    "lunch"
+   ],
+   "model": "He ran back for the lunch."
+  },
+  {
+   "id": "t13-103",
+   "unit": 13,
+   "emoji": "🪥🐕✨",
+   "q": "How does the dog look now?",
+   "answers": [
+    "He looks clean and fresh.",
+    "The dog is very clean.",
+    "All the mud is gone.",
+    "He is happy and clean."
+   ],
+   "keys": [
+    "clean",
+    "fresh"
+   ],
+   "model": "The dog looks clean and fresh."
+  },
+  {
+   "id": "t14-104",
+   "unit": 14,
+   "emoji": "🌧️🚉",
+   "q": "What is the weather like at the station?",
+   "answers": [
+    "It is raining very hard.",
+    "The station is wet today.",
+    "Rain is falling on tracks.",
+    "It is cold and rainy."
+   ],
+   "keys": [
+    "raining",
+    "wet"
+   ],
+   "model": "It is raining at the station."
+  },
+  {
+   "id": "t14-105",
+   "unit": 14,
+   "emoji": "🚆🔔",
+   "q": "What do you hear before a train arrives?",
+   "answers": [
+    "You hear a loud bell.",
+    "A warning bell rings loud.",
+    "The train bell is ringing.",
+    "I hear a ringing sound."
+   ],
+   "keys": [
+    "bell",
+    "rings"
+   ],
+   "model": "You hear a loud ringing bell."
+  },
+  {
+   "id": "t14-106",
+   "unit": 14,
+   "emoji": "🎨👖😱",
+   "q": "What happened while they were painting?",
+   "answers": [
+    "Red paint spilled on pants.",
+    "She got a paint stain.",
+    "They bumped the paint can.",
+    "Her pants got red paint."
+   ],
+   "keys": [
+    "paint",
+    "stain"
+   ],
+   "model": "Red paint spilled on her pants."
+  },
+  {
+   "id": "t14-107",
+   "unit": 14,
+   "emoji": "⛵💨",
+   "q": "What makes the boat move fast?",
+   "answers": [
+    "The strong wind pushes it.",
+    "Wind fills the big sail.",
+    "Strong wind blows the sail.",
+    "It moves with the wind."
+   ],
+   "keys": [
+    "strong wind",
+    "sail"
+   ],
+   "model": "Strong wind pushes the sail."
+  },
+  {
+   "id": "t14-108",
+   "unit": 14,
+   "emoji": "🛍️📝",
+   "q": "Why do people take a list when shopping?",
+   "answers": [
+    "So they remember every item.",
+    "To not forget anything needed.",
+    "It helps them buy faster.",
+    "They check what to buy."
+   ],
+   "keys": [
+    "remember",
+    "not forget"
+   ],
+   "model": "So they do not forget items."
+  },
+  {
+   "id": "t14-109",
+   "unit": 14,
+   "emoji": "🐕🕳️💍",
+   "q": "What did the dog dig up?",
+   "answers": [
+    "He dug up a ring.",
+    "The dog found a ring.",
+    "A lost ring in mud.",
+    "He found someone's shiny ring."
+   ],
+   "keys": [
+    "dog",
+    "ring"
+   ],
+   "model": "The dog dug up a ring."
+  },
+  {
+   "id": "t14-110",
+   "unit": 14,
+   "emoji": "🎵🌧️😄",
+   "q": "How do they pass the boring wait?",
+   "answers": [
+    "They sing a fun song.",
+    "They are singing in rain.",
+    "Singing makes the wait fun.",
+    "They smile and sing together."
+   ],
+   "keys": [
+    "sing",
+    "song"
+   ],
+   "model": "They sing a fun song."
+  },
+  {
+   "id": "t14-111",
+   "unit": 14,
+   "emoji": "✉️🏪",
+   "q": "What did Nan leave at the shop?",
+   "answers": [
+    "She left her mail bag.",
+    "Her mail bag on desk.",
+    "She forgot her mail there.",
+    "She left a bag behind."
+   ],
+   "keys": [
+    "left",
+    "mail bag"
+   ],
+   "model": "She left her mail bag."
+  },
+  {
+   "id": "t15-112",
+   "unit": 15,
+   "emoji": "🌳🐝☕",
+   "q": "Why is she scared under the tree?",
+   "answers": [
+    "A bee is near her.",
+    "A bee flew by cheek.",
+    "She sees a buzzing bee.",
+    "A bee wants her food."
+   ],
+   "keys": [
+    "bee",
+    "near"
+   ],
+   "model": "A bee is buzzing near her."
+  },
+  {
+   "id": "t15-113",
+   "unit": 15,
+   "emoji": "⛺🌙🔦",
+   "q": "What did they see outside the tent?",
+   "answers": [
+    "They saw a bright light.",
+    "A flashlight in the dark.",
+    "Dad holding a bright lamp.",
+    "A light shining at night."
+   ],
+   "keys": [
+    "bright light",
+    "night"
+   ],
+   "model": "They saw a bright light."
+  },
+  {
+   "id": "t15-114",
+   "unit": 15,
+   "emoji": "🐑🐑🐑🚗",
+   "q": "Why is traffic stopped on the street?",
+   "answers": [
+    "Three sheep are in road.",
+    "Sheep are blocking the street.",
+    "Fat sheep sit on street.",
+    "The cars wait for sheep."
+   ],
+   "keys": [
+    "sheep",
+    "street"
+   ],
+   "model": "Three sheep are blocking the street."
+  },
+  {
+   "id": "t15-115",
+   "unit": 15,
+   "emoji": "🧹🌱🏚️",
+   "q": "What happened inside the dusty shed?",
+   "answers": [
+    "A seed bag split open.",
+    "Seeds spilled on the floor.",
+    "They have to sweep seeds.",
+    "The bag ripped and spilled."
+   ],
+   "keys": [
+    "seed bag",
+    "spilled"
+   ],
+   "model": "A seed bag split open."
+  },
+  {
+   "id": "t15-116",
+   "unit": 15,
+   "emoji": "☕📱😕",
+   "q": "Why is she checking her phone screen?",
+   "answers": [
+    "Her friend is not there.",
+    "She reads a text message.",
+    "She went to wrong shop.",
+    "She is waiting for Tim."
+   ],
+   "keys": [
+    "text",
+    "waiting"
+   ],
+   "model": "She is reading a text message."
+  },
+  {
+   "id": "t15-117",
+   "unit": 15,
+   "emoji": "🌿🐑⛰️",
+   "q": "How did they move the sheep safely?",
+   "answers": [
+    "They used fresh green grass.",
+    "They led them with grass.",
+    "Sheep followed the sweet grass.",
+    "They fed them up hill."
+   ],
+   "keys": [
+    "green grass",
+    "led"
+   ],
+   "model": "They led them with fresh grass."
+  },
+  {
+   "id": "t15-118",
+   "unit": 15,
+   "emoji": "🥛⛺😴",
+   "q": "What helps them sleep at night?",
+   "answers": [
+    "A cup of warm milk.",
+    "Drinking sweet milk in tent.",
+    "Hot milk makes them sleepy.",
+    "They sip sweet warm milk."
+   ],
+   "keys": [
+    "warm milk",
+    "sleep"
+   ],
+   "model": "A cup of sweet warm milk."
+  },
+  {
+   "id": "t15-119",
+   "unit": 15,
+   "emoji": "☕👋😄",
+   "q": "How do they feel when they finally meet?",
+   "answers": [
+    "They feel happy to meet.",
+    "They hug and smile wide.",
+    "Glad to have coffee together.",
+    "They are smiling and chatting."
+   ],
+   "keys": [
+    "happy",
+    "hug"
+   ],
+   "model": "They are happy to finally meet."
+  },
+  {
+   "id": "t16-120",
+   "unit": 16,
+   "emoji": "🛶🌊",
+   "q": "What is on the water?",
+   "answers": [
+    "A little red boat",
+    "There is a red boat",
+    "A boat on the lake",
+    "I see a red boat"
+   ],
+   "keys": [
+    "red boat",
+    "boat on water"
+   ],
+   "model": "There is a red boat."
+  },
+  {
+   "id": "t16-121",
+   "unit": 16,
+   "emoji": "🧥🌧️",
+   "q": "What should you wear in the rain?",
+   "answers": [
+    "Wear a warm coat",
+    "Put on your coat",
+    "I wear a rain coat",
+    "A coat and boots"
+   ],
+   "keys": [
+    "wear a coat",
+    "rain coat"
+   ],
+   "model": "Put on a rain coat."
+  },
+  {
+   "id": "t16-122",
+   "unit": 16,
+   "emoji": "🐐🌾",
+   "q": "What animal do you see?",
+   "answers": [
+    "I see a goat",
+    "That is a white goat",
+    "A goat on the grass",
+    "It is a farm goat"
+   ],
+   "keys": [
+    "a goat",
+    "see a goat"
+   ],
+   "model": "I see a farm goat."
+  },
+  {
+   "id": "t16-123",
+   "unit": 16,
+   "emoji": "📖🛋️",
+   "q": "What is she doing?",
+   "answers": [
+    "She is reading a book",
+    "Reading a good book",
+    "She reads on the sofa",
+    "Reading a book now"
+   ],
+   "keys": [
+    "reading a book"
+   ],
+   "model": "She is reading a book."
+  },
+  {
+   "id": "t16-124",
+   "unit": 16,
+   "emoji": "🍳🥘",
+   "q": "What is he doing in the kitchen?",
+   "answers": [
+    "He is cooking food",
+    "He cooks hot food",
+    "Cooking a good meal",
+    "Making food to eat"
+   ],
+   "keys": [
+    "cooking food",
+    "cooks food"
+   ],
+   "model": "He is cooking hot food."
+  },
+  {
+   "id": "t16-125",
+   "unit": 16,
+   "emoji": "🌕🌃",
+   "q": "What is bright in the night sky?",
+   "answers": [
+    "The full moon is bright",
+    "I see the moon",
+    "A big bright moon",
+    "The moon is out"
+   ],
+   "keys": [
+    "the moon",
+    "bright moon"
+   ],
+   "model": "The full moon is bright."
+  },
+  {
+   "id": "t16-126",
+   "unit": 16,
+   "emoji": "🧼🙌",
+   "q": "How do you wash your hands?",
+   "answers": [
+    "Wash them with soap",
+    "I use soap and water",
+    "Use soap to wash",
+    "Rub hands with soap"
+   ],
+   "keys": [
+    "with soap",
+    "use soap"
+   ],
+   "model": "Wash your hands with soap."
+  },
+  {
+   "id": "t16-127",
+   "unit": 16,
+   "emoji": "🦁🦒",
+   "q": "Where can you see these animals?",
+   "answers": [
+    "At the city zoo",
+    "We see them at zoo",
+    "You go to the zoo",
+    "They live at the zoo"
+   ],
+   "keys": [
+    "at the zoo",
+    "the zoo"
+   ],
+   "model": "You can see them at the zoo."
+  },
+  {
+   "id": "t17-128",
+   "unit": 17,
+   "emoji": "🚗🛣️",
+   "q": "How are they going to work?",
+   "answers": [
+    "They go by car",
+    "Driving a red car",
+    "In a red car",
+    "They drive their car"
+   ],
+   "keys": [
+    "by car",
+    "red car"
+   ],
+   "model": "They go by car."
+  },
+  {
+   "id": "t17-129",
+   "unit": 17,
+   "emoji": "🌾🚜",
+   "q": "Where does food grow?",
+   "answers": [
+    "Food grows on a farm",
+    "On a big farm",
+    "At the farm outside",
+    "Farmers grow it on farms"
+   ],
+   "keys": [
+    "on a farm",
+    "a farm"
+   ],
+   "model": "Food grows on a farm."
+  },
+  {
+   "id": "t17-130",
+   "unit": 17,
+   "emoji": "🌳🛝",
+   "q": "Where do kids like to play?",
+   "answers": [
+    "They play at the park",
+    "In the green park",
+    "At a big park",
+    "Kids go to the park"
+   ],
+   "keys": [
+    "at the park",
+    "the park"
+   ],
+   "model": "They play at the park."
+  },
+  {
+   "id": "t17-131",
+   "unit": 17,
+   "emoji": "⛈️🌧️",
+   "q": "What is the weather like?",
+   "answers": [
+    "There is a big storm",
+    "It is a dark storm",
+    "A storm is coming",
+    "Bad storm with rain"
+   ],
+   "keys": [
+    "a storm",
+    "big storm"
+   ],
+   "model": "There is a big storm."
+  },
+  {
+   "id": "t17-132",
+   "unit": 17,
+   "emoji": "🌽🍽️",
+   "q": "What vegetable is on the plate?",
+   "answers": [
+    "Sweet yellow corn",
+    "There is fresh corn",
+    "I see sweet corn",
+    "It is hot corn"
+   ],
+   "keys": [
+    "sweet corn",
+    "corn"
+   ],
+   "model": "There is sweet yellow corn."
+  },
+  {
+   "id": "t17-133",
+   "unit": 17,
+   "emoji": "⭐🌃",
+   "q": "What shines in the dark sky?",
+   "answers": [
+    "A bright star shines",
+    "I see a star",
+    "Stars in the dark",
+    "Bright stars at night"
+   ],
+   "keys": [
+    "a star",
+    "bright star"
+   ],
+   "model": "A bright star shines."
+  },
+  {
+   "id": "t17-134",
+   "unit": 17,
+   "emoji": "🧣❄️",
+   "q": "What keeps your neck warm?",
+   "answers": [
+    "A warm red scarf",
+    "Wear a soft scarf",
+    "A scarf keeps me warm",
+    "Put on a scarf"
+   ],
+   "keys": [
+    "a scarf",
+    "warm scarf"
+   ],
+   "model": "Wear a warm red scarf."
+  },
+  {
+   "id": "t17-135",
+   "unit": 17,
+   "emoji": "🥕🛒",
+   "q": "Where do you buy fresh food?",
+   "answers": [
+    "At the local market",
+    "I shop at the market",
+    "Buy food at market",
+    "Go to the market"
+   ],
+   "keys": [
+    "at the market",
+    "the market"
+   ],
+   "model": "Buy food at the market."
+  },
+  {
+   "id": "t18-136",
+   "unit": 18,
+   "emoji": "🐄🥛",
+   "q": "What animal gives us milk?",
+   "answers": [
+    "A brown cow does",
+    "A cow gives milk",
+    "The farm cow",
+    "Cows give us milk"
+   ],
+   "keys": [
+    "a cow",
+    "brown cow"
+   ],
+   "model": "A cow gives us milk."
+  },
+  {
+   "id": "t18-137",
+   "unit": 18,
+   "emoji": "🦉🌳",
+   "q": "What bird is in the tree?",
+   "answers": [
+    "A brown owl",
+    "There is an owl",
+    "An owl in the tree",
+    "I see an owl"
+   ],
+   "keys": [
+    "an owl",
+    "brown owl"
+   ],
+   "model": "There is a brown owl."
+  },
+  {
+   "id": "t18-138",
+   "unit": 18,
+   "emoji": "🏘️🚶",
+   "q": "Where are these shops and homes?",
+   "answers": [
+    "In a little town",
+    "They are in town",
+    "A busy small town",
+    "In the town center"
+   ],
+   "keys": [
+    "in town",
+    "small town"
+   ],
+   "model": "They are in a small town."
+  },
+  {
+   "id": "t18-139",
+   "unit": 18,
+   "emoji": "🔥🍞",
+   "q": "What happened to the toast?",
+   "answers": [
+    "The toast did burn",
+    "It is burnt black",
+    "The bread burned",
+    "It burned too much"
+   ],
+   "keys": [
+    "burned",
+    "did burn"
+   ],
+   "model": "The toast got burned."
+  },
+  {
+   "id": "t18-140",
+   "unit": 18,
+   "emoji": "👑✨",
+   "q": "What is on the king's head?",
+   "answers": [
+    "A bright gold crown",
+    "He wears a crown",
+    "There is a crown",
+    "A shiny crown"
+   ],
+   "keys": [
+    "a crown",
+    "gold crown"
+   ],
+   "model": "He wears a gold crown."
+  },
+  {
+   "id": "t18-141",
+   "unit": 18,
+   "emoji": "🏄🌊",
+   "q": "What sport is he doing?",
+   "answers": [
+    "He is surfing waves",
+    "He likes to surf",
+    "Surfing at the beach",
+    "He goes to surf"
+   ],
+   "keys": [
+    "surfing",
+    "surf"
+   ],
+   "model": "He is surfing the waves."
+  },
+  {
+   "id": "t18-142",
+   "unit": 18,
+   "emoji": "🤕🩹",
+   "q": "What happened to his knee?",
+   "answers": [
+    "His knee hurts now",
+    "He hurt his knee",
+    "He got hurt today",
+    "It hurts a lot"
+   ],
+   "keys": [
+    "hurt",
+    "hurts"
+   ],
+   "model": "He hurt his knee."
+  },
+  {
+   "id": "t18-143",
+   "unit": 18,
+   "emoji": "🎈💥",
+   "q": "What happened to the balloon?",
+   "answers": [
+    "The balloon burst loud",
+    "It burst with pop",
+    "The red balloon popped",
+    "It just burst"
+   ],
+   "keys": [
+    "balloon burst",
+    "burst"
+   ],
+   "model": "The balloon just burst."
+  },
+  {
+   "id": "t19-144",
+   "unit": 19,
+   "emoji": "🪙✋",
+   "q": "What is in her hand?",
+   "answers": [
+    "A shiny gold coin",
+    "She holds a coin",
+    "There is a coin",
+    "One bright coin"
+   ],
+   "keys": [
+    "a coin",
+    "gold coin"
+   ],
+   "model": "She holds a gold coin."
+  },
+  {
+   "id": "t19-145",
+   "unit": 19,
+   "emoji": "🌱🪴",
+   "q": "Where do plants grow their roots?",
+   "answers": [
+    "In dark brown soil",
+    "Plants grow in soil",
+    "Under the wet soil",
+    "In the garden soil"
+   ],
+   "keys": [
+    "in soil",
+    "garden soil"
+   ],
+   "model": "Plants grow in brown soil."
+  },
+  {
+   "id": "t19-146",
+   "unit": 19,
+   "emoji": "🍲💨",
+   "q": "What is the water in the pot doing?",
+   "answers": [
+    "The water is boiling",
+    "It starts to boil",
+    "Hot water boils now",
+    "The pot is boiling"
+   ],
+   "keys": [
+    "boiling",
+    "boil"
+   ],
+   "model": "The water is boiling hot."
+  },
+  {
+   "id": "t19-147",
+   "unit": 19,
+   "emoji": "👂🎵",
+   "q": "What do you use to listen to music?",
+   "answers": [
+    "I use my ears",
+    "Listen with your ears",
+    "You hear with ears",
+    "My two ears"
+   ],
+   "keys": [
+    "my ears",
+    "ears"
+   ],
+   "model": "You listen with your ears."
+  },
+  {
+   "id": "t19-148",
+   "unit": 19,
+   "emoji": "😢💧",
+   "q": "What is on his cheek?",
+   "answers": [
+    "A little wet tear",
+    "There is a tear",
+    "He has a tear",
+    "A tear from crying"
+   ],
+   "keys": [
+    "a tear",
+    "wet tear"
+   ],
+   "model": "There is a little tear."
+  },
+  {
+   "id": "t19-149",
+   "unit": 19,
+   "emoji": "🛢️🍳",
+   "q": "What do you put in the pan before frying?",
+   "answers": [
+    "Put some cooking oil",
+    "Add a little oil",
+    "Use oil in pan",
+    "Pour in some oil"
+   ],
+   "keys": [
+    "cooking oil",
+    "some oil"
+   ],
+   "model": "Put some oil in the pan."
+  },
+  {
+   "id": "t19-150",
+   "unit": 19,
+   "emoji": "👉🗺️",
+   "q": "What is he doing with his finger?",
+   "answers": [
+    "He points at map",
+    "Pointing at the map",
+    "He is pointing there",
+    "Pointing to the way"
+   ],
+   "keys": [
+    "pointing",
+    "points"
+   ],
+   "model": "He is pointing at the map."
+  },
+  {
+   "id": "t19-151",
+   "unit": 19,
+   "emoji": "📅🎉",
+   "q": "What do we celebrate on January first?",
+   "answers": [
+    "A brand new year",
+    "The start of year",
+    "Happy new year",
+    "Another new year"
+   ],
+   "keys": [
+    "new year",
+    "a year"
+   ],
+   "model": "We celebrate a new year."
+  },
+  {
+   "id": "t20-152",
+   "unit": 20,
+   "emoji": "🪑🏠",
+   "q": "What can you sit on in this room?",
+   "answers": [
+    "Sit on the chair",
+    "A soft brown chair",
+    "There is a chair",
+    "Sit on a wood chair"
+   ],
+   "keys": [
+    "the chair",
+    "a chair"
+   ],
+   "model": "Sit on the wood chair."
+  },
+  {
+   "id": "t20-153",
+   "unit": 20,
+   "emoji": "🧈🍞",
+   "q": "What do you spread on warm bread?",
+   "answers": [
+    "Spread soft butter on",
+    "I like fresh butter",
+    "Put butter on bread",
+    "Warm bread with butter"
+   ],
+   "keys": [
+    "butter",
+    "soft butter"
+   ],
+   "model": "Spread soft butter on bread."
+  },
+  {
+   "id": "t20-154",
+   "unit": 20,
+   "emoji": "🌸🐝",
+   "q": "What is the bee sitting on?",
+   "answers": [
+    "A bright pink flower",
+    "On a pretty flower",
+    "A sweet garden flower",
+    "The bee likes flowers"
+   ],
+   "keys": [
+    "a flower",
+    "pink flower"
+   ],
+   "model": "A bright pink flower."
+  },
+  {
+   "id": "t20-155",
+   "unit": 20,
+   "emoji": "🔨🪵",
+   "q": "What tool hits a nail into wood?",
+   "answers": [
+    "Use a heavy hammer",
+    "A hammer hits nails",
+    "Hit it with hammer",
+    "That is a hammer"
+   ],
+   "keys": [
+    "a hammer",
+    "hammer"
+   ],
+   "model": "A hammer hits a nail."
+  },
+  {
+   "id": "t20-156",
+   "unit": 20,
+   "emoji": "✉️📬",
+   "q": "What did the mailman bring today?",
+   "answers": [
+    "He brought a letter",
+    "A letter in mail",
+    "I got a letter",
+    "There is a letter"
+   ],
+   "keys": [
+    "a letter",
+    "letter"
+   ],
+   "model": "He brought a letter today."
+  },
+  {
+   "id": "t20-157",
+   "unit": 20,
+   "emoji": "🏞️🚣",
+   "q": "Where is the boat floating?",
+   "answers": [
+    "On the wide river",
+    "Down the cool river",
+    "In a blue river",
+    "Floating on the river"
+   ],
+   "keys": [
+    "the river",
+    "on river"
+   ],
+   "model": "Floating on the wide river."
+  },
+  {
+   "id": "t20-158",
+   "unit": 20,
+   "emoji": "🚿🧼",
+   "q": "How do you get clean in the morning?",
+   "answers": [
+    "Take a warm shower",
+    "I take a shower",
+    "Have a quick shower",
+    "Wash in the shower"
+   ],
+   "keys": [
+    "a shower",
+    "take a shower"
+   ],
+   "model": "I take a warm shower."
+  },
+  {
+   "id": "t20-159",
+   "unit": 20,
+   "emoji": "🍽️🌙",
+   "q": "What meal do you eat in the evening?",
+   "answers": [
+    "We eat dinner then",
+    "Have a hot dinner",
+    "Dinner with my family",
+    "Eat a good dinner"
+   ],
+   "keys": [
+    "dinner",
+    "eat dinner"
+   ],
+   "model": "We eat dinner together."
+  },
+  {
+   "id": "t21-160",
+   "unit": 21,
+   "emoji": "🐕🛁🫧",
+   "q": "What is happening to the dog?",
+   "answers": [
+    "The dog is getting a bath.",
+    "Someone is washing the dirty dog.",
+    "The dog is in the tub."
+   ],
+   "keys": [
+    "getting a bath",
+    "washing the dog"
+   ],
+   "model": "The dog is getting a bath."
+  },
+  {
+   "id": "t21-161",
+   "unit": 21,
+   "emoji": "🧢💨🌳",
+   "q": "What happened to the hat?",
+   "answers": [
+    "The wind blew the hat away.",
+    "The hat flew into a tree.",
+    "A strong wind took the hat."
+   ],
+   "keys": [
+    "wind blew",
+    "hat flew"
+   ],
+   "model": "The wind blew the hat away."
+  },
+  {
+   "id": "t21-162",
+   "unit": 21,
+   "emoji": "🧺🌳🐸",
+   "q": "What do you see at the picnic?",
+   "answers": [
+    "A frog is at the picnic.",
+    "There is a picnic near trees.",
+    "A green frog joined the picnic."
+   ],
+   "keys": [
+    "picnic",
+    "frog"
+   ],
+   "model": "A frog is at the picnic."
+  },
+  {
+   "id": "t21-163",
+   "unit": 21,
+   "emoji": "🥁🔔🎶",
+   "q": "What are they doing here?",
+   "answers": [
+    "They are playing in a band.",
+    "They are making music together.",
+    "They are playing drums and bells."
+   ],
+   "keys": [
+    "playing music",
+    "in a band"
+   ],
+   "model": "They are playing in a band."
+  },
+  {
+   "id": "t21-164",
+   "unit": 21,
+   "emoji": "⛺☕🌲",
+   "q": "Where are these people?",
+   "answers": [
+    "They are camping in the woods.",
+    "They are having coffee at camp.",
+    "They are camping near the trees."
+   ],
+   "keys": [
+    "camping",
+    "coffee"
+   ],
+   "model": "They are camping in the woods."
+  },
+  {
+   "id": "t21-165",
+   "unit": 21,
+   "emoji": "☀️🏃‍♂️🌳",
+   "q": "What is the man doing in the park?",
+   "answers": [
+    "He is jogging in the park.",
+    "He is running on a sunny day.",
+    "He is exercising outside today."
+   ],
+   "keys": [
+    "jogging",
+    "running"
+   ],
+   "model": "He is jogging in the park."
+  },
+  {
+   "id": "t21-166",
+   "unit": 21,
+   "emoji": "🍳☕🌅",
+   "q": "What time of day is it?",
+   "answers": [
+    "It is early in the morning.",
+    "It is time for breakfast.",
+    "The sun is rising for morning."
+   ],
+   "keys": [
+    "morning",
+    "breakfast"
+   ],
+   "model": "It is time for breakfast."
+  },
+  {
+   "id": "t21-167",
+   "unit": 21,
+   "emoji": "🛒🍎🍌",
+   "q": "Where is this person going?",
+   "answers": [
+    "They are shopping for fruit.",
+    "They are at the grocery store.",
+    "They are buying apples and bananas."
+   ],
+   "keys": [
+    "shopping",
+    "fruit"
+   ],
+   "model": "They are shopping for fruit."
+  },
+  {
+   "id": "t22-168",
+   "unit": 22,
+   "emoji": "🌧️🐱🏠",
+   "q": "Why is the cat at the door?",
+   "answers": [
+    "The cat is wet from rain.",
+    "The cat wants to come inside.",
+    "It is raining on the cat."
+   ],
+   "keys": [
+    "wet from rain",
+    "come inside"
+   ],
+   "model": "The cat wants to come inside."
+  },
+  {
+   "id": "t22-169",
+   "unit": 22,
+   "emoji": "🎣🐟🌊",
+   "q": "What is happening on the dock?",
+   "answers": [
+    "Someone is catching a big fish.",
+    "They are fishing in the water.",
+    "A fish bit the fishing hook."
+   ],
+   "keys": [
+    "fishing",
+    "catching a fish"
+   ],
+   "model": "Someone is catching a big fish."
+  },
+  {
+   "id": "t22-170",
+   "unit": 22,
+   "emoji": "👓🗺️🔍",
+   "q": "Why does he need his glasses?",
+   "answers": [
+    "He wants to read the map.",
+    "He cannot see the map clearly.",
+    "He is looking at a map."
+   ],
+   "keys": [
+    "read the map",
+    "see the map"
+   ],
+   "model": "He wants to read the map."
+  },
+  {
+   "id": "t22-171",
+   "unit": 22,
+   "emoji": "🎈🌳👦",
+   "q": "What is the boy's problem?",
+   "answers": [
+    "His balloon is stuck in trees.",
+    "The red balloon flew up high.",
+    "He lost his red balloon."
+   ],
+   "keys": [
+    "balloon is stuck",
+    "flew up"
+   ],
+   "model": "His balloon is stuck in a tree."
+  },
+  {
+   "id": "t22-172",
+   "unit": 22,
+   "emoji": "🐖🌻🌽",
+   "q": "What is the pig doing?",
+   "answers": [
+    "The pig is in the garden.",
+    "The pig is eating the corn.",
+    "The pig got into the plants."
+   ],
+   "keys": [
+    "in the garden",
+    "eating corn"
+   ],
+   "model": "The pig is in the garden."
+  },
+  {
+   "id": "t22-173",
+   "unit": 22,
+   "emoji": "🏖️☀️🕶️",
+   "q": "What is the weather like here?",
+   "answers": [
+    "It is hot and sunny today.",
+    "It is a bright beach day.",
+    "The sun is shining at the beach."
+   ],
+   "keys": [
+    "hot and sunny",
+    "beach day"
+   ],
+   "model": "It is hot and sunny today."
+  },
+  {
+   "id": "t22-174",
+   "unit": 22,
+   "emoji": "🥖☕🏪",
+   "q": "What can you buy at this shop?",
+   "answers": [
+    "You can buy bread and coffee.",
+    "They sell fresh bread and drinks.",
+    "I can get a warm snack."
+   ],
+   "keys": [
+    "bread",
+    "coffee"
+   ],
+   "model": "You can buy bread and coffee."
+  },
+  {
+   "id": "t22-175",
+   "unit": 22,
+   "emoji": "📚🪑🤫",
+   "q": "Where are these people sitting?",
+   "answers": [
+    "They are reading in the library.",
+    "They are studying at a desk.",
+    "They are reading quiet books."
+   ],
+   "keys": [
+    "library",
+    "reading"
+   ],
+   "model": "They are reading in the library."
+  },
+  {
+   "id": "t23-176",
+   "unit": 23,
+   "emoji": "🐔🥚🏡",
+   "q": "What did the hen leave in the nest?",
+   "answers": [
+    "The hen laid a fresh egg.",
+    "There is an egg at the farm.",
+    "A red hen made an egg."
+   ],
+   "keys": [
+    "fresh egg",
+    "hen laid"
+   ],
+   "model": "The hen laid a fresh egg."
+  },
+  {
+   "id": "t23-177",
+   "unit": 23,
+   "emoji": "📝✏️🏫",
+   "q": "What is the student doing?",
+   "answers": [
+    "She is taking a spelling test.",
+    "She is writing at her desk.",
+    "She is doing her class work."
+   ],
+   "keys": [
+    "taking a test",
+    "writing"
+   ],
+   "model": "She is taking a spelling test."
+  },
+  {
+   "id": "t23-178",
+   "unit": 23,
+   "emoji": "⛺🌧️🧰",
+   "q": "Why do they need a tool kit?",
+   "answers": [
+    "They need to fix the tent.",
+    "The tent has a rip inside.",
+    "Rain is coming into the tent."
+   ],
+   "keys": [
+    "fix the tent",
+    "rip"
+   ],
+   "model": "They need to fix the tent."
+  },
+  {
+   "id": "t23-179",
+   "unit": 23,
+   "emoji": "🎁🎈🎂",
+   "q": "What are they celebrating?",
+   "answers": [
+    "They are having a birthday party.",
+    "It is time to open gifts.",
+    "They are celebrating with cake."
+   ],
+   "keys": [
+    "party",
+    "gifts"
+   ],
+   "model": "They are having a birthday party."
+  },
+  {
+   "id": "t23-180",
+   "unit": 23,
+   "emoji": "🏊‍♂️🏆🏁",
+   "q": "Who won the race?",
+   "answers": [
+    "The swimmer won the gold trophy.",
+    "He finished first in the pool.",
+    "He won the big swim meet."
+   ],
+   "keys": [
+    "won",
+    "swimmer"
+   ],
+   "model": "He won the big swim meet."
+  },
+  {
+   "id": "t23-181",
+   "unit": 23,
+   "emoji": "🏥👨‍⚕️🐶",
+   "q": "Where is the sick dog?",
+   "answers": [
+    "The dog is at the vet.",
+    "A doctor is checking the dog.",
+    "The vet is helping the pet."
+   ],
+   "keys": [
+    "at the vet",
+    "checking the dog"
+   ],
+   "model": "The dog is at the vet."
+  },
+  {
+   "id": "t23-182",
+   "unit": 23,
+   "emoji": "🎸🎤🌟",
+   "q": "What is on the stage?",
+   "answers": [
+    "A band is singing a song.",
+    "Someone is playing guitar and singing.",
+    "There is a fun music show."
+   ],
+   "keys": [
+    "singing",
+    "music show"
+   ],
+   "model": "Someone is playing guitar and singing."
+  },
+  {
+   "id": "t23-183",
+   "unit": 23,
+   "emoji": "🥗🥪🍎",
+   "q": "What is ready for lunch?",
+   "answers": [
+    "There is a healthy lunch ready.",
+    "We have salad, sandwiches, and apples.",
+    "Lunch looks fresh and tasty."
+   ],
+   "keys": [
+    "lunch",
+    "healthy"
+   ],
+   "model": "We have salad, sandwiches, and apples."
+  },
+  {
+   "id": "t24-184",
+   "unit": 24,
+   "emoji": "🚌🌧️🚜",
+   "q": "How is the truck helping the bus?",
+   "answers": [
+    "The truck is pulling the bus.",
+    "The truck helps in the rain.",
+    "It is towing the stuck bus."
+   ],
+   "keys": [
+    "pulling the bus",
+    "towing"
+   ],
+   "model": "The truck is pulling the bus."
+  },
+  {
+   "id": "t24-185",
+   "unit": 24,
+   "emoji": "🍲🔥💨",
+   "q": "What is wrong with the pot?",
+   "answers": [
+    "The pot is boiling over now.",
+    "The food is too hot inside.",
+    "Steam is coming from the pot."
+   ],
+   "keys": [
+    "boiling over",
+    "too hot"
+   ],
+   "model": "The pot is boiling over now."
+  },
+  {
+   "id": "t24-186",
+   "unit": 24,
+   "emoji": "🦆🐸🌊",
+   "q": "What animals live at the pond?",
+   "answers": [
+    "A duck and a frog live here.",
+    "Ducks and frogs swim in ponds.",
+    "I see a duck and frog."
+   ],
+   "keys": [
+    "duck",
+    "frog"
+   ],
+   "model": "A duck and a frog live here."
+  },
+  {
+   "id": "t24-187",
+   "unit": 24,
+   "emoji": "🕰️🦋🔧",
+   "q": "Why did the clock stop?",
+   "answers": [
+    "A moth got inside the clock.",
+    "The clock needs to be fixed.",
+    "A bug stopped the clock gears."
+   ],
+   "keys": [
+    "moth",
+    "fixed"
+   ],
+   "model": "A moth got inside the clock."
+  },
+  {
+   "id": "t24-188",
+   "unit": 24,
+   "emoji": "⛵🌊🐕",
+   "q": "What is the dog doing in the water?",
+   "answers": [
+    "The dog is swimming to a boat.",
+    "The dog is fetching the boat.",
+    "The dog jumped into the pond."
+   ],
+   "keys": [
+    "swimming",
+    "boat"
+   ],
+   "model": "The dog is swimming to a boat."
+  },
+  {
+   "id": "t24-189",
+   "unit": 24,
+   "emoji": "🦊🦉🦁",
+   "q": "Where can you see these animals?",
+   "answers": [
+    "You can see them at the zoo.",
+    "These animals live at the zoo.",
+    "We saw them on a zoo trip."
+   ],
+   "keys": [
+    "at the zoo",
+    "animals"
+   ],
+   "model": "You can see them at the zoo."
+  },
+  {
+   "id": "t24-190",
+   "unit": 24,
+   "emoji": "☕🍰🪑",
+   "q": "What are they having at the cafe?",
+   "answers": [
+    "They are having coffee and cake.",
+    "She ordered a hot coffee drink.",
+    "It is time for a sweet snack."
+   ],
+   "keys": [
+    "coffee",
+    "cake"
+   ],
+   "model": "They are having coffee and cake."
+  },
+  {
+   "id": "t24-191",
+   "unit": 24,
+   "emoji": "🌽🍗🍽️",
+   "q": "What is on the table for dinner?",
+   "answers": [
+    "There is corn and chicken tonight.",
+    "Dinner is hot corn and chicken.",
+    "We are eating chicken for dinner."
+   ],
+   "keys": [
+    "corn and chicken",
+    "dinner"
+   ],
+   "model": "There is corn and chicken tonight."
+  },
+  {
+   "id": "t25-192",
+   "unit": 25,
+   "emoji": "🎒🧦🧥",
+   "q": "What are you packing for the trip?",
+   "answers": [
+    "I am packing socks and a coat.",
+    "We need warm clothes for camping.",
+    "My backpack has socks and clothes."
+   ],
+   "keys": [
+    "packing",
+    "socks and a coat"
+   ],
+   "model": "I am packing socks and a coat."
+  },
+  {
+   "id": "t25-193",
+   "unit": 25,
+   "emoji": "🦀🐚🏖️",
+   "q": "What did you find on the beach?",
+   "answers": [
+    "I found a crab and shell.",
+    "A little crab is on the sand.",
+    "There is a crab near shells."
+   ],
+   "keys": [
+    "crab",
+    "shell"
+   ],
+   "model": "I found a crab and a shell."
+  },
+  {
+   "id": "t25-194",
+   "unit": 25,
+   "emoji": "🏃‍♀️⏱️🏟️",
+   "q": "What is she doing on the track?",
+   "answers": [
+    "She is running a fast race.",
+    "She is practicing on the track.",
+    "Someone is timing her fast run."
+   ],
+   "keys": [
+    "running",
+    "track"
+   ],
+   "model": "She is running a fast race."
+  },
+  {
+   "id": "t25-195",
+   "unit": 25,
+   "emoji": "👑🐱📦",
+   "q": "Where was the crown hiding?",
+   "answers": [
+    "The crown was in the box.",
+    "A cat sat with the crown.",
+    "The cat hid the crown inside."
+   ],
+   "keys": [
+    "in the box",
+    "cat"
+   ],
+   "model": "The crown was in the box."
+  },
+  {
+   "id": "t25-196",
+   "unit": 25,
+   "emoji": "🚚🌽🏪",
+   "q": "Where is the truck taking the corn?",
+   "answers": [
+    "The truck goes to the market.",
+    "They are bringing corn to sell.",
+    "Fresh corn goes to the shop."
+   ],
+   "keys": [
+    "to the market",
+    "corn"
+   ],
+   "model": "The truck goes to the market."
+  },
+  {
+   "id": "t25-197",
+   "unit": 25,
+   "emoji": "🚲🌳☀️",
+   "q": "How is he getting to the park?",
+   "answers": [
+    "He is riding his bike there.",
+    "He rides a bike in sunshine.",
+    "He is biking through the park."
+   ],
+   "keys": [
+    "riding his bike",
+    "park"
+   ],
+   "model": "He is riding his bike there."
+  },
+  {
+   "id": "t25-198",
+   "unit": 25,
+   "emoji": "☔🥾🌧️",
+   "q": "What should you wear in the rain?",
+   "answers": [
+    "You should wear boots and a coat.",
+    "Take an umbrella and rain boots.",
+    "Wear boots to keep feet dry."
+   ],
+   "keys": [
+    "boots",
+    "umbrella"
+   ],
+   "model": "Take an umbrella and rain boots."
+  },
+  {
+   "id": "t25-199",
+   "unit": 25,
+   "emoji": "🎬🍿🛋️",
+   "q": "What are they doing tonight?",
+   "answers": [
+    "They are watching a movie together.",
+    "They are eating popcorn on the couch.",
+    "It is movie night at home."
+   ],
+   "keys": [
+    "watching a movie",
+    "popcorn"
+   ],
+   "model": "They are watching a movie together."
+  },
+  {
+   "id": "t26-200",
+   "unit": 26,
+   "emoji": "🐟🏪",
+   "q": "What does this shop sell?",
+   "answers": [
+    "It sells fresh fish.",
+    "This shop sells fish.",
+    "You can buy fresh fish.",
+    "They sell fish here."
+   ],
+   "keys": [
+    "fish",
+    "sell"
+   ],
+   "model": "It sells fresh fish."
+  },
+  {
+   "id": "t26-201",
+   "unit": 26,
+   "emoji": "🍗🍋🍽️",
+   "q": "What is on the plate for lunch?",
+   "answers": [
+    "Chicken and lemon for lunch.",
+    "There is chicken with lemon.",
+    "It is a chicken lunch.",
+    "I see chicken and lemon."
+   ],
+   "keys": [
+    "chicken",
+    "lemon"
+   ],
+   "model": "There is chicken with lemon."
+  },
+  {
+   "id": "t26-202",
+   "unit": 26,
+   "emoji": "⛈️🏠💧",
+   "q": "Why is the floor getting wet?",
+   "answers": [
+    "The roof has a leak.",
+    "Rain is coming through the roof.",
+    "The storm broke the roof.",
+    "Rain drops through a crack."
+   ],
+   "keys": [
+    "rain",
+    "roof"
+   ],
+   "model": "Rain is coming through the roof."
+  },
+  {
+   "id": "t26-203",
+   "unit": 26,
+   "emoji": "🏖️🐚🔍",
+   "q": "What are they looking for on the beach?",
+   "answers": [
+    "They look for a shell.",
+    "They lost a shell charm.",
+    "They are finding a shell.",
+    "They search the sand for shells."
+   ],
+   "keys": [
+    "shell",
+    "sand"
+   ],
+   "model": "They are looking for a shell."
+  },
+  {
+   "id": "t26-204",
+   "unit": 26,
+   "emoji": "🏃‍♂️🏁👏",
+   "q": "What did the runner just do?",
+   "answers": [
+    "He finished the long race.",
+    "He crossed the finish line.",
+    "The runner won the race.",
+    "He finished running the track."
+   ],
+   "keys": [
+    "finish",
+    "race"
+   ],
+   "model": "He finished the long race."
+  },
+  {
+   "id": "t26-205",
+   "unit": 26,
+   "emoji": "🚿🔥😱",
+   "q": "What is wrong with the shower?",
+   "answers": [
+    "The shower is too hot.",
+    "The hot water will not stop.",
+    "The shower tap is stuck.",
+    "It is way too hot."
+   ],
+   "keys": [
+    "too hot",
+    "shower"
+   ],
+   "model": "The shower is too hot."
+  },
+  {
+   "id": "t26-206",
+   "unit": 26,
+   "emoji": "🐈🪑🐟",
+   "q": "Where is the cat hiding?",
+   "answers": [
+    "The cat is under the chair.",
+    "It hides under a chair.",
+    "Under the chair with a fish.",
+    "It is hiding under the chair."
+   ],
+   "keys": [
+    "under",
+    "chair"
+   ],
+   "model": "The cat is under the chair."
+  },
+  {
+   "id": "t26-207",
+   "unit": 26,
+   "emoji": "☕🥐🌅",
+   "q": "When do people usually have this meal?",
+   "answers": [
+    "People eat this in the morning.",
+    "They have it for breakfast.",
+    "Usually in the early morning.",
+    "This is a morning meal."
+   ],
+   "keys": [
+    "morning",
+    "breakfast"
+   ],
+   "model": "People eat this in the morning."
+  },
+  {
+   "id": "t27-208",
+   "unit": 27,
+   "emoji": "🛁🦋",
+   "q": "What is in the bath?",
+   "answers": [
+    "There is a moth.",
+    "A moth is in the bath.",
+    "A brown moth sits there.",
+    "I see a big moth."
+   ],
+   "keys": [
+    "a moth",
+    "in the bath"
+   ],
+   "model": "A moth is in the bath."
+  },
+  {
+   "id": "t27-209",
+   "unit": 27,
+   "emoji": "🦷😬",
+   "q": "What is wrong with him?",
+   "answers": [
+    "His tooth hurts him.",
+    "He has a bad tooth.",
+    "His little tooth hurts.",
+    "He has a toothache."
+   ],
+   "keys": [
+    "tooth hurts",
+    "bad tooth"
+   ],
+   "model": "He has a bad tooth."
+  },
+  {
+   "id": "t27-210",
+   "unit": 27,
+   "emoji": "🌫️🗺️",
+   "q": "Why did they stop walking?",
+   "answers": [
+    "The fog is too thick.",
+    "They lost their map.",
+    "They cannot see the path.",
+    "It is very foggy."
+   ],
+   "keys": [
+    "thick fog",
+    "lost their map"
+   ],
+   "model": "The fog is too thick."
+  },
+  {
+   "id": "t27-211",
+   "unit": 27,
+   "emoji": "🪵🚗",
+   "q": "Why is the shelf outside?",
+   "answers": [
+    "It is too long.",
+    "It does not fit.",
+    "The wood is too long.",
+    "The car is too small."
+   ],
+   "keys": [
+    "too long",
+    "not fit"
+   ],
+   "model": "The wood is too long."
+  },
+  {
+   "id": "t27-212",
+   "unit": 27,
+   "emoji": "🍋☕",
+   "q": "What helps a sore throat?",
+   "answers": [
+    "Hot lemon tea helps.",
+    "Drink some hot lemon.",
+    "A hot drink helps.",
+    "Rest and hot lemon."
+   ],
+   "keys": [
+    "hot lemon",
+    "rest"
+   ],
+   "model": "Drink some hot lemon."
+  },
+  {
+   "id": "t27-213",
+   "unit": 27,
+   "emoji": "🧺🌳",
+   "q": "What are they doing today?",
+   "answers": [
+    "They are having a picnic.",
+    "They sit on the grass.",
+    "They eat lunch outside.",
+    "They have a park picnic."
+   ],
+   "keys": [
+    "having a picnic",
+    "park picnic"
+   ],
+   "model": "They are having a picnic."
+  },
+  {
+   "id": "t27-214",
+   "unit": 27,
+   "emoji": "🥁🎶",
+   "q": "What is the band doing?",
+   "answers": [
+    "They are singing a song.",
+    "They play jazz music.",
+    "The band sings together.",
+    "They play at sunset."
+   ],
+   "keys": [
+    "singing a song",
+    "sings together"
+   ],
+   "model": "The band sings together."
+  },
+  {
+   "id": "t27-215",
+   "unit": 27,
+   "emoji": "🐕🧼",
+   "q": "What did the dog do?",
+   "answers": [
+    "The dog slipped on soap.",
+    "The dog made a mess.",
+    "The dog bumped the tub.",
+    "He slipped on the mat."
+   ],
+   "keys": [
+    "slipped",
+    "made a mess"
+   ],
+   "model": "The dog slipped on soap."
+  },
+  {
+   "id": "t28-216",
+   "unit": 28,
+   "emoji": "🌅 ☕ 🍞",
+   "q": "What do you do in the morning?",
+   "answers": [
+    "I drink coffee in the morning.",
+    "I eat bread and drink tea.",
+    "I wake up and make coffee.",
+    "I have breakfast every morning."
+   ],
+   "keys": [
+    "in the morning",
+    "drink coffee"
+   ],
+   "model": "I drink coffee in the morning."
+  },
+  {
+   "id": "t28-217",
+   "unit": 28,
+   "emoji": "🛍️ 🌽 🥛",
+   "q": "What are you buying at the market?",
+   "answers": [
+    "I am buying milk and corn.",
+    "I need fresh food for dinner.",
+    "I am shopping for dinner.",
+    "I want milk, butter, and fruit."
+   ],
+   "keys": [
+    "buying milk",
+    "fresh food"
+   ],
+   "model": "I am buying milk and corn."
+  },
+  {
+   "id": "t28-218",
+   "unit": 28,
+   "emoji": "🌧️ 🧥 ☂️",
+   "q": "What do you wear in the rain?",
+   "answers": [
+    "I wear a coat and boots.",
+    "I bring my umbrella in rain.",
+    "I put on a rain coat.",
+    "I wear a warm dry coat."
+   ],
+   "keys": [
+    "wear a coat",
+    "rain boots"
+   ],
+   "model": "I wear a coat and boots."
+  },
+  {
+   "id": "t28-219",
+   "unit": 28,
+   "emoji": "🎸 🥁 🎤",
+   "q": "What is the band doing now?",
+   "answers": [
+    "They are playing a song.",
+    "The band is singing together.",
+    "They play drums and sing.",
+    "They are making good music."
+   ],
+   "keys": [
+    "playing a song",
+    "singing together"
+   ],
+   "model": "The band is singing together."
+  },
+  {
+   "id": "t28-220",
+   "unit": 28,
+   "emoji": "🌳 🧺 🐕",
+   "q": "What are they doing in the park?",
+   "answers": [
+    "They are having a picnic.",
+    "They sit on the green grass.",
+    "They play with a brown dog.",
+    "They eat lunch under a tree."
+   ],
+   "keys": [
+    "having a picnic",
+    "in the park"
+   ],
+   "model": "They are having a picnic."
+  },
+  {
+   "id": "t28-221",
+   "unit": 28,
+   "emoji": "💍 🔎 😟",
+   "q": "Why does the man look sad?",
+   "answers": [
+    "He lost his bright ring.",
+    "He cannot find his ring.",
+    "His ring slipped off his hand.",
+    "He is looking for a ring."
+   ],
+   "keys": [
+    "lost his ring",
+    "cannot find"
+   ],
+   "model": "He lost his bright ring."
+  },
+  {
+   "id": "t28-222",
+   "unit": 28,
+   "emoji": "🦆 🩹 🩺",
+   "q": "Who is helping the little duck?",
+   "answers": [
+    "The vet is checking its wing.",
+    "The vet helps the hurt duck.",
+    "A kind vet is helping it.",
+    "The vet looks at the wing."
+   ],
+   "keys": [
+    "the vet",
+    "hurt wing"
+   ],
+   "model": "The vet is checking its wing."
+  },
+  {
+   "id": "t28-223",
+   "unit": 28,
+   "emoji": "🌳 ⛓️ 😄",
+   "q": "Why is the new swing better?",
+   "answers": [
+    "The steel chain is very strong.",
+    "It will not snap or break.",
+    "The chain holds the wood block.",
+    "It is safe and very strong."
+   ],
+   "keys": [
+    "very strong",
+    "steel chain"
+   ],
+   "model": "The steel chain is very strong."
+  },
+  {
+   "id": "t29-224",
+   "unit": 29,
+   "emoji": "🚆🌧️",
+   "q": "What are you waiting for?",
+   "answers": [
+    "I wait for the train.",
+    "Waiting for the next train.",
+    "The train in the rain.",
+    "I need the morning train."
+   ],
+   "keys": [
+    "train",
+    "rain"
+   ],
+   "model": "Waiting for the next train."
+  },
+  {
+   "id": "t29-225",
+   "unit": 29,
+   "emoji": "🐝🌸",
+   "q": "What is the bee doing?",
+   "answers": [
+    "The bee sits on flowers.",
+    "It lands on a flower.",
+    "A bee is eating nectar.",
+    "The bee buzzes near flowers."
+   ],
+   "keys": [
+    "bee",
+    "flower"
+   ],
+   "model": "It lands on a flower."
+  },
+  {
+   "id": "t29-226",
+   "unit": 29,
+   "emoji": "🪑🎨",
+   "q": "What color is the chair?",
+   "answers": [
+    "The chair is bright green.",
+    "It is a green chair.",
+    "They paint the chair green.",
+    "A nice green wood chair."
+   ],
+   "keys": [
+    "green",
+    "chair"
+   ],
+   "model": "The chair is bright green."
+  },
+  {
+   "id": "t29-227",
+   "unit": 29,
+   "emoji": "🐑🌾",
+   "q": "What do the sheep eat?",
+   "answers": [
+    "The sheep eat fresh grain.",
+    "They are eating sweet grain.",
+    "Sheep like to eat grain.",
+    "They eat grass and grain."
+   ],
+   "keys": [
+    "sheep",
+    "grain"
+   ],
+   "model": "The sheep eat fresh grain."
+  },
+  {
+   "id": "t29-228",
+   "unit": 29,
+   "emoji": "⛵💨",
+   "q": "Where is the little boat?",
+   "answers": [
+    "It sails on the pond.",
+    "The boat is on water.",
+    "It floats in the pond.",
+    "The sail boat floats away."
+   ],
+   "keys": [
+    "boat",
+    "pond"
+   ],
+   "model": "It sails on the pond."
+  },
+  {
+   "id": "t29-229",
+   "unit": 29,
+   "emoji": "☕🥐",
+   "q": "What do you want today?",
+   "answers": [
+    "I want hot coffee please.",
+    "Hot coffee and a bun.",
+    "A cup of hot coffee.",
+    "Coffee and a sweet bun."
+   ],
+   "keys": [
+    "coffee",
+    "bun"
+   ],
+   "model": "Hot coffee and a bun."
+  },
+  {
+   "id": "t29-230",
+   "unit": 29,
+   "emoji": "🦉🌙",
+   "q": "What do you see outside?",
+   "answers": [
+    "I see a brown owl.",
+    "An owl in the tree.",
+    "A little owl at night.",
+    "An owl under the moon."
+   ],
+   "keys": [
+    "owl",
+    "night"
+   ],
+   "model": "I see a brown owl."
+  },
+  {
+   "id": "t29-231",
+   "unit": 29,
+   "emoji": "🌳🧺",
+   "q": "Where will you have lunch?",
+   "answers": [
+    "Under a big green tree.",
+    "We eat in the park.",
+    "A picnic on the grass.",
+    "Lunch under the park tree."
+   ],
+   "keys": [
+    "tree",
+    "picnic"
+   ],
+   "model": "Under a big green tree."
+  },
+  {
+   "id": "t30-232",
+   "unit": 30,
+   "emoji": "⛵🌅",
+   "q": "What do you see on the water?",
+   "answers": [
+    "A boat on the water",
+    "I see a red boat",
+    "A boat at sunset",
+    "The boat is floating"
+   ],
+   "keys": [
+    "boat",
+    "water"
+   ],
+   "model": "I see a boat at sunset"
+  },
+  {
+   "id": "t30-233",
+   "unit": 30,
+   "emoji": "🦉🌙",
+   "q": "What animal is awake at night?",
+   "answers": [
+    "An owl is awake",
+    "I see a brown owl",
+    "The owl flies at night",
+    "An owl under the moon"
+   ],
+   "keys": [
+    "owl",
+    "at night"
+   ],
+   "model": "An owl flies at night"
+  },
+  {
+   "id": "t30-234",
+   "unit": 30,
+   "emoji": "🧥🌧️",
+   "q": "What should you wear in the rain?",
+   "answers": [
+    "Wear a warm coat",
+    "Put on a rain coat",
+    "I wear my rain coat",
+    "You need a coat"
+   ],
+   "keys": [
+    "wear",
+    "coat"
+   ],
+   "model": "Put on a rain coat"
+  },
+  {
+   "id": "t30-235",
+   "unit": 30,
+   "emoji": "⚽🥅",
+   "q": "What happens when the ball goes in?",
+   "answers": [
+    "You score a goal",
+    "It is a big goal",
+    "The team wins a point",
+    "They get a goal"
+   ],
+   "keys": [
+    "score",
+    "goal"
+   ],
+   "model": "You score a goal"
+  },
+  {
+   "id": "t30-236",
+   "unit": 30,
+   "emoji": "🧼🐶",
+   "q": "What does the muddy dog need?",
+   "answers": [
+    "The dog needs a bath",
+    "It needs soap and water",
+    "Give the dog a bath",
+    "Wash the dog with soap"
+   ],
+   "keys": [
+    "bath",
+    "soap"
+   ],
+   "model": "The dog needs a bath"
+  },
+  {
+   "id": "t30-237",
+   "unit": 30,
+   "emoji": "🔦⛺",
+   "q": "Why do campers use a flashlight?",
+   "answers": [
+    "To see in the dark",
+    "They need a bright light",
+    "It lights up the tent",
+    "To see at night"
+   ],
+   "keys": [
+    "see",
+    "dark"
+   ],
+   "model": "To see in the dark"
+  },
+  {
+   "id": "t30-238",
+   "unit": 30,
+   "emoji": "🐐🌿",
+   "q": "What is the goat eating?",
+   "answers": [
+    "The goat is eating grass",
+    "It eats green grass",
+    "The goat eats fresh leaves",
+    "It is chewing green grass"
+   ],
+   "keys": [
+    "eating",
+    "grass"
+   ],
+   "model": "The goat is eating grass"
+  },
+  {
+   "id": "t30-239",
+   "unit": 30,
+   "emoji": "🚂💨",
+   "q": "How do you travel on a track?",
+   "answers": [
+    "You ride on a train",
+    "I take the fast train",
+    "We go by train",
+    "People ride a train"
+   ],
+   "keys": [
+    "ride",
+    "train"
+   ],
+   "model": "You ride on a train"
+  },
+  {
+   "id": "t31-240",
+   "unit": 31,
+   "emoji": "👢🌧️",
+   "q": "Why is he wearing boots today?",
+   "answers": [
+    "It is raining outside today.",
+    "He wants dry feet today.",
+    "There is rain and mud.",
+    "He is walking in rain."
+   ],
+   "keys": [
+    "raining",
+    "boots"
+   ],
+   "model": "It is raining outside today."
+  },
+  {
+   "id": "t31-241",
+   "unit": 31,
+   "emoji": "🍲🥄",
+   "q": "What is she using to stir the soup?",
+   "answers": [
+    "She uses a wooden spoon.",
+    "A big wooden spoon.",
+    "She stirs with a spoon.",
+    "She has a wood spoon."
+   ],
+   "keys": [
+    "wooden spoon",
+    "spoon"
+   ],
+   "model": "She uses a wooden spoon."
+  },
+  {
+   "id": "t31-242",
+   "unit": 31,
+   "emoji": "🦁🦒🦓",
+   "q": "Where can you see these animals?",
+   "answers": [
+    "They are at the zoo.",
+    "You see them at zoos.",
+    "At the big city zoo.",
+    "We visit them at zoos."
+   ],
+   "keys": [
+    "at the zoo",
+    "zoo"
+   ],
+   "model": "They are at the zoo."
+  },
+  {
+   "id": "t31-243",
+   "unit": 31,
+   "emoji": "🌕🌌",
+   "q": "What can you see in the night sky?",
+   "answers": [
+    "I see a bright moon.",
+    "The moon is very bright.",
+    "There is a full moon.",
+    "A bright moon and stars."
+   ],
+   "keys": [
+    "bright moon",
+    "full moon"
+   ],
+   "model": "I see a bright moon."
+  },
+  {
+   "id": "t31-244",
+   "unit": 31,
+   "emoji": "🏊‍♂️☀️",
+   "q": "What is he doing on this hot afternoon?",
+   "answers": [
+    "He is swimming in the pool.",
+    "He swims to stay cool.",
+    "He is in the pool.",
+    "He likes the cool pool."
+   ],
+   "keys": [
+    "swimming",
+    "cool pool"
+   ],
+   "model": "He is swimming in the pool."
+  },
+  {
+   "id": "t31-245",
+   "unit": 31,
+   "emoji": "📖🛋️",
+   "q": "What is she doing in her room?",
+   "answers": [
+    "She is reading a good book.",
+    "She reads on the sofa.",
+    "She is enjoying a book.",
+    "She has a good book."
+   ],
+   "keys": [
+    "reading",
+    "good book"
+   ],
+   "model": "She is reading a good book."
+  },
+  {
+   "id": "t31-246",
+   "unit": 31,
+   "emoji": "🎈🌳",
+   "q": "Where did the red balloon get stuck?",
+   "answers": [
+    "It is in the tree.",
+    "It stuck on a branch.",
+    "The balloon is up high.",
+    "It caught in the tree."
+   ],
+   "keys": [
+    "in the tree",
+    "branch"
+   ],
+   "model": "It is in the tree."
+  },
+  {
+   "id": "t31-247",
+   "unit": 31,
+   "emoji": "🧹🏠",
+   "q": "Why is he cleaning the room?",
+   "answers": [
+    "The room is very messy.",
+    "He wants a clean room.",
+    "Guests are coming soon.",
+    "He is tidying his bedroom."
+   ],
+   "keys": [
+    "clean room",
+    "messy"
+   ],
+   "model": "He wants a clean room."
+  },
+  {
+   "id": "t32-248",
+   "unit": 32,
+   "emoji": "🚗🌳🏞️",
+   "q": "Where are they going in the car?",
+   "answers": [
+    "They are going to the park.",
+    "They drive to the park.",
+    "To the park for a picnic.",
+    "They go to the green park."
+   ],
+   "keys": [
+    "to the park",
+    "in the car"
+   ],
+   "model": "They are going to the park."
+  },
+  {
+   "id": "t32-249",
+   "unit": 32,
+   "emoji": "🐕🧣😱",
+   "q": "What is the dog doing with the scarf?",
+   "answers": [
+    "The dog is pulling the scarf.",
+    "The dog is biting the scarf.",
+    "It is tugging on the scarf.",
+    "The dog grabbed the red scarf."
+   ],
+   "keys": [
+    "pulling the scarf",
+    "dog"
+   ],
+   "model": "The dog is pulling the scarf."
+  },
+  {
+   "id": "t32-250",
+   "unit": 32,
+   "emoji": "⛈️🚜🌽",
+   "q": "What is happening on the corn farm?",
+   "answers": [
+    "A big storm hit the farm.",
+    "It is raining on the farm.",
+    "A storm came to the farm.",
+    "Rain is falling on the corn."
+   ],
+   "keys": [
+    "storm",
+    "on the farm"
+   ],
+   "model": "A big storm hit the farm."
+  },
+  {
+   "id": "t32-251",
+   "unit": 32,
+   "emoji": "🎨🖌️🦀",
+   "q": "What is she painting on the card?",
+   "answers": [
+    "She is painting a red crab.",
+    "She paints a crab on it.",
+    "A funny little red crab.",
+    "She is making a crab card."
+   ],
+   "keys": [
+    "painting a crab",
+    "red crab"
+   ],
+   "model": "She is painting a red crab."
+  },
+  {
+   "id": "t32-252",
+   "unit": 32,
+   "emoji": "🦆🍴💨",
+   "q": "Why is the duck running away?",
+   "answers": [
+    "It took the shiny fork.",
+    "The duck stole a fork.",
+    "It has a fork to keep.",
+    "The duck grabbed the steel fork."
+   ],
+   "keys": [
+    "took the fork",
+    "duck"
+   ],
+   "model": "The duck stole a fork."
+  },
+  {
+   "id": "t32-253",
+   "unit": 32,
+   "emoji": "⛵🐟🍳",
+   "q": "What will they cook for dinner?",
+   "answers": [
+    "They will cook fresh fish.",
+    "They are cooking a big fish.",
+    "Fresh fish in a hot pan.",
+    "They will fry the fresh fish."
+   ],
+   "keys": [
+    "cook fresh fish",
+    "fresh fish"
+   ],
+   "model": "They will cook fresh fish."
+  },
+  {
+   "id": "t32-254",
+   "unit": 32,
+   "emoji": "🌙🔦🐸",
+   "q": "What did they find in the dark grass?",
+   "answers": [
+    "They found a little green frog.",
+    "A green frog in the grass.",
+    "They spotted a small frog.",
+    "There is a green frog there."
+   ],
+   "keys": [
+    "green frog",
+    "in the grass"
+   ],
+   "model": "They found a little green frog."
+  },
+  {
+   "id": "t32-255",
+   "unit": 32,
+   "emoji": "🌅☕🧣",
+   "q": "What are they drinking in the cool morning?",
+   "answers": [
+    "They are drinking hot coffee.",
+    "They sip warm morning coffee.",
+    "Hot coffee in the cool morning.",
+    "They have cups of hot coffee."
+   ],
+   "keys": [
+    "hot coffee",
+    "drinking coffee"
+   ],
+   "model": "They are drinking hot coffee."
+  },
+  {
+   "id": "t33-256",
+   "unit": 33,
+   "emoji": "🍳🔥💨",
+   "q": "What is happening in the pan?",
+   "answers": [
+    "The butter is burning.",
+    "The food is burning.",
+    "Smoke comes from the pan.",
+    "Something is burning right now."
+   ],
+   "keys": [
+    "burning",
+    "pan"
+   ],
+   "model": "The butter is burning."
+  },
+  {
+   "id": "t33-257",
+   "unit": 33,
+   "emoji": "🏄‍♂️🌊☀️",
+   "q": "What is the man doing at the beach?",
+   "answers": [
+    "He is surfing a wave.",
+    "The man is surfing.",
+    "He is surfing the ocean.",
+    "He is surfing very fast."
+   ],
+   "keys": [
+    "surfing"
+   ],
+   "model": "He is surfing a wave."
+  },
+  {
+   "id": "t33-258",
+   "unit": 33,
+   "emoji": "🐶😴🧢",
+   "q": "Where is the dog sleeping?",
+   "answers": [
+    "The dog sleeps on a hat.",
+    "It naps on the fur hat.",
+    "He rests on a fur hat.",
+    "The dog found a warm hat."
+   ],
+   "keys": [
+    "sleeping",
+    "hat"
+   ],
+   "model": "The dog sleeps on a hat."
+  },
+  {
+   "id": "t33-259",
+   "unit": 33,
+   "emoji": "📬✉️🌧️",
+   "q": "Why is she holding a letter in the rain?",
+   "answers": [
+    "She is returning a letter.",
+    "She got the wrong mail.",
+    "She is delivering a letter.",
+    "She found someone else's letter."
+   ],
+   "keys": [
+    "letter",
+    "mail"
+   ],
+   "model": "She is returning a letter."
+  },
+  {
+   "id": "t33-260",
+   "unit": 33,
+   "emoji": "🔨🪵✋",
+   "q": "What happened to his hand?",
+   "answers": [
+    "He hit his hand.",
+    "He hurt his hand.",
+    "His hand hurts a lot.",
+    "The hammer hit his hand."
+   ],
+   "keys": [
+    "hurt",
+    "hand"
+   ],
+   "model": "He hit his hand."
+  },
+  {
+   "id": "t33-261",
+   "unit": 33,
+   "emoji": "☕🥐🏡",
+   "q": "What are they having together?",
+   "answers": [
+    "They are having coffee and buns.",
+    "Hot coffee and a fresh bun.",
+    "They are drinking hot coffee.",
+    "Coffee and a sweet bun."
+   ],
+   "keys": [
+    "coffee",
+    "bun"
+   ],
+   "model": "They are having coffee and buns."
+  },
+  {
+   "id": "t33-262",
+   "unit": 33,
+   "emoji": "🌻🌧️🌈",
+   "q": "What happens after a summer shower?",
+   "answers": [
+    "A rainbow comes out.",
+    "The sun comes back out.",
+    "Flowers grow after the rain.",
+    "The sky turns bright again."
+   ],
+   "keys": [
+    "rainbow",
+    "sun"
+   ],
+   "model": "A rainbow comes out."
+  },
+  {
+   "id": "t33-263",
+   "unit": 33,
+   "emoji": "👩‍⚕️🏥🤕",
+   "q": "Who helps you when you get hurt?",
+   "answers": [
+    "A nurse or a doctor.",
+    "A nurse helps at the hospital.",
+    "A doctor helps hurt people.",
+    "Someone at the hospital helps."
+   ],
+   "keys": [
+    "nurse",
+    "doctor"
+   ],
+   "model": "A nurse or a doctor."
+  },
+  {
+   "id": "t34-264",
+   "unit": 34,
+   "emoji": "🏙️☕",
+   "q": "Where are you going this morning?",
+   "answers": [
+    "I am going to town.",
+    "To the coffee shop.",
+    "I need some fresh coffee.",
+    "Into town for a bun."
+   ],
+   "keys": [
+    "going to town",
+    "coffee shop"
+   ],
+   "model": "I am going to town."
+  },
+  {
+   "id": "t34-265",
+   "unit": 34,
+   "emoji": "🪙🔍",
+   "q": "What are you looking for on the ground?",
+   "answers": [
+    "I dropped my coin.",
+    "I lost a bright coin.",
+    "Looking for my lost coin.",
+    "My coin fell down here."
+   ],
+   "keys": [
+    "dropped my coin",
+    "lost coin"
+   ],
+   "model": "I dropped my coin."
+  },
+  {
+   "id": "t34-266",
+   "unit": 34,
+   "emoji": "🐄🚿",
+   "q": "Why does the brown cow need a shower?",
+   "answers": [
+    "She is covered in mud.",
+    "She sat in the mud.",
+    "The cow is very muddy.",
+    "She got mud on her."
+   ],
+   "keys": [
+    "in mud",
+    "very muddy"
+   ],
+   "model": "She is covered in mud."
+  },
+  {
+   "id": "t34-267",
+   "unit": 34,
+   "emoji": "🦉🌳",
+   "q": "What do you see up in that tree?",
+   "answers": [
+    "I see a brown owl.",
+    "There is an owl up there.",
+    "A big owl on a branch.",
+    "An owl is sitting there."
+   ],
+   "keys": [
+    "brown owl",
+    "an owl"
+   ],
+   "model": "I see a brown owl."
+  },
+  {
+   "id": "t34-268",
+   "unit": 34,
+   "emoji": "🍲🔥",
+   "q": "What is happening to the pot on the stove?",
+   "answers": [
+    "The pot is boiling over.",
+    "It is boiling too fast.",
+    "The soup is boiling up.",
+    "Turn down the hot stove."
+   ],
+   "keys": [
+    "boiling over",
+    "boiling too fast"
+   ],
+   "model": "The pot is boiling over."
+  },
+  {
+   "id": "t34-269",
+   "unit": 34,
+   "emoji": "🌺🌱",
+   "q": "What are you planting in the garden?",
+   "answers": [
+    "I am planting a flower.",
+    "A bright red flower.",
+    "I am planting red flowers.",
+    "We are planting in soil."
+   ],
+   "keys": [
+    "planting a flower",
+    "red flower"
+   ],
+   "model": "I am planting a flower."
+  },
+  {
+   "id": "t34-270",
+   "unit": 34,
+   "emoji": "🐶🧦",
+   "q": "What is that brown puppy doing now?",
+   "answers": [
+    "He is chasing a sock.",
+    "The pup is running fast.",
+    "He took a red sock.",
+    "The puppy is playing outside."
+   ],
+   "keys": [
+    "chasing a sock",
+    "running fast"
+   ],
+   "model": "He is chasing a sock."
+  },
+  {
+   "id": "t34-271",
+   "unit": 34,
+   "emoji": "🌧️☂️",
+   "q": "How is the weather outside right now?",
+   "answers": [
+    "It is a light shower.",
+    "It is raining outside now.",
+    "There is a rain shower.",
+    "It is wet and rainy."
+   ],
+   "keys": [
+    "light shower",
+    "raining outside"
+   ],
+   "model": "It is a light shower."
+  },
+  {
+   "id": "t35-272",
+   "unit": 35,
+   "emoji": "🎡🎵",
+   "q": "What do you hear at the fair?",
+   "answers": [
+    "I hear a loud band.",
+    "We hear music and drums.",
+    "I hear people cheering.",
+    "There is a jazz band."
+   ],
+   "keys": [
+    "hear",
+    "band"
+   ],
+   "model": "I hear a loud band."
+  },
+  {
+   "id": "t35-273",
+   "unit": 35,
+   "emoji": "🪑🪜",
+   "q": "Where is the heavy wooden chair?",
+   "answers": [
+    "It is on the stairs.",
+    "The chair is blocking the stairs.",
+    "It is stuck on the stairs.",
+    "The chair is near the top."
+   ],
+   "keys": [
+    "chair",
+    "stairs"
+   ],
+   "model": "It is on the stairs."
+  },
+  {
+   "id": "t35-274",
+   "unit": 35,
+   "emoji": "🌬️💇‍♀️",
+   "q": "What did the wind do to her hair?",
+   "answers": [
+    "It made her hair messy.",
+    "The wind blew her hair.",
+    "Her hair is a mess.",
+    "It messed up her hair."
+   ],
+   "keys": [
+    "wind",
+    "hair"
+   ],
+   "model": "The wind blew her hair."
+  },
+  {
+   "id": "t35-275",
+   "unit": 35,
+   "emoji": "🐶👓",
+   "q": "What did the little pup find?",
+   "answers": [
+    "It found a pair of glasses.",
+    "The pup found her glasses.",
+    "It found the lost glasses.",
+    "The dog found a pair."
+   ],
+   "keys": [
+    "found",
+    "glasses"
+   ],
+   "model": "The pup found her glasses."
+  },
+  {
+   "id": "t35-276",
+   "unit": 35,
+   "emoji": "⛺🌲",
+   "q": "How is the air near the river?",
+   "answers": [
+    "The air is fresh and clear.",
+    "It is cool and fresh.",
+    "The air feels very clean.",
+    "It is fresh and cool."
+   ],
+   "keys": [
+    "air",
+    "fresh"
+   ],
+   "model": "The air is fresh and clear."
+  },
+  {
+   "id": "t35-277",
+   "unit": 35,
+   "emoji": "🐸🥾",
+   "q": "What popped out of the mud boot?",
+   "answers": [
+    "A fat green frog popped out.",
+    "A little green frog jumped out.",
+    "There was a frog inside.",
+    "A green frog came out."
+   ],
+   "keys": [
+    "green frog",
+    "boot"
+   ],
+   "model": "A fat green frog popped out."
+  },
+  {
+   "id": "t35-278",
+   "unit": 35,
+   "emoji": "🌧️🏚️",
+   "q": "Why did they run into the shed?",
+   "answers": [
+    "A fast storm hit the park.",
+    "They wanted to escape the rain.",
+    "It started to rain hard.",
+    "They ran out of the rain."
+   ],
+   "keys": [
+    "rain",
+    "storm"
+   ],
+   "model": "It started to rain hard."
+  },
+  {
+   "id": "t35-279",
+   "unit": 35,
+   "emoji": "🎒🍲",
+   "q": "What do they need to cook supper?",
+   "answers": [
+    "They need the camp gear bag.",
+    "They need a pot and pan.",
+    "They need the right gear bag.",
+    "They need their cooking gear."
+   ],
+   "keys": [
+    "gear bag",
+    "pot"
+   ],
+   "model": "They need the camp gear bag."
+  },
+  {
+   "id": "t36-280",
+   "unit": 36,
+   "emoji": "🦊🧺🏞️",
+   "q": "What is the fox taking from the picnic?",
+   "answers": [
+    "The fox takes the box.",
+    "It is taking the picnic box.",
+    "The fox steals the food.",
+    "It grabs the picnic basket."
+   ],
+   "keys": [
+    "picnic box",
+    "the fox"
+   ],
+   "model": "The fox is taking the box."
+  },
+  {
+   "id": "t36-281",
+   "unit": 36,
+   "emoji": "🐂🧰🏠",
+   "q": "Why can they not open the tool box?",
+   "answers": [
+    "An ox sits on it.",
+    "A big ox blocks the box.",
+    "The ox is on top.",
+    "The heavy ox will not move."
+   ],
+   "keys": [
+    "ox on box",
+    "big ox"
+   ],
+   "model": "A big ox sits on it."
+  },
+  {
+   "id": "t36-282",
+   "unit": 36,
+   "emoji": "🏫🔔⏱️",
+   "q": "What are the students doing in class?",
+   "answers": [
+    "They are doing a quiz.",
+    "They play a fast quiz.",
+    "They answer questions on time.",
+    "They ring the quiz bell."
+   ],
+   "keys": [
+    "a quiz",
+    "in class"
+   ],
+   "model": "They are doing a quiz."
+  },
+  {
+   "id": "t36-283",
+   "unit": 36,
+   "emoji": "🥣🍋💥",
+   "q": "What happened in the kitchen?",
+   "answers": [
+    "They made a big mess.",
+    "The mix spilled all over.",
+    "Food splashed on the floor.",
+    "They spilled the lemon mix."
+   ],
+   "keys": [
+    "big mess",
+    "spilled"
+   ],
+   "model": "They made a big mess."
+  },
+  {
+   "id": "t36-284",
+   "unit": 36,
+   "emoji": "🎁🦊🏪",
+   "q": "What gift is inside the red box?",
+   "answers": [
+    "A soft red fox doll.",
+    "There is a fox toy.",
+    "It is a red fox.",
+    "A little fox is inside."
+   ],
+   "keys": [
+    "fox doll",
+    "red fox"
+   ],
+   "model": "There is a red fox doll."
+  },
+  {
+   "id": "t36-285",
+   "unit": 36,
+   "emoji": "🦆🍞🏞️",
+   "q": "What are they doing at the pond?",
+   "answers": [
+    "They are feeding the duck.",
+    "They give the duck snacks.",
+    "They watch a duck swim.",
+    "They sit near the pond."
+   ],
+   "keys": [
+    "feed the duck",
+    "at the pond"
+   ],
+   "model": "They are feeding the duck."
+  },
+  {
+   "id": "t36-286",
+   "unit": 36,
+   "emoji": "🛠️🪜🏠",
+   "q": "What is he fixing today?",
+   "answers": [
+    "He is fixing the roof.",
+    "He repairs the shed roof.",
+    "He fixes a roof crack.",
+    "He uses tools on it."
+   ],
+   "keys": [
+    "fix the roof",
+    "shed roof"
+   ],
+   "model": "He is fixing the roof."
+  },
+  {
+   "id": "t36-287",
+   "unit": 36,
+   "emoji": "🧹🧼🪣",
+   "q": "What do you need to clean a spill?",
+   "answers": [
+    "I need a wet mop.",
+    "You need soap and water.",
+    "Get a mop and rag.",
+    "A mop cleans it fast."
+   ],
+   "keys": [
+    "mop",
+    "soap"
+   ],
+   "model": "You need soap and a mop."
+  },
+  {
+   "id": "t37-288",
+   "unit": 37,
+   "emoji": "☕🥐🏪",
+   "q": "Where is she going this morning?",
+   "answers": [
+    "To the coffee shop.",
+    "She is going for coffee.",
+    "To buy coffee and bread.",
+    "To a local cafe."
+   ],
+   "keys": [
+    "coffee shop"
+   ],
+   "model": "To the coffee shop."
+  },
+  {
+   "id": "t37-289",
+   "unit": 37,
+   "emoji": "👗🐾🌧️",
+   "q": "What happened to her red dress?",
+   "answers": [
+    "Her dog got it muddy.",
+    "It got mud on it.",
+    "The dog made a mess.",
+    "Her dress is very dirty."
+   ],
+   "keys": [
+    "mud",
+    "mess"
+   ],
+   "model": "Her dog got it muddy."
+  },
+  {
+   "id": "t37-290",
+   "unit": 37,
+   "emoji": "🏖️🦀🐚",
+   "q": "What is walking on the sand?",
+   "answers": [
+    "A little crab is walking.",
+    "A crab with a shell.",
+    "A small red beach crab.",
+    "A crab is on sand."
+   ],
+   "keys": [
+    "crab",
+    "shell"
+   ],
+   "model": "A crab with a shell."
+  },
+  {
+   "id": "t37-291",
+   "unit": 37,
+   "emoji": "🤒🛏️🍋",
+   "q": "How is the man feeling today?",
+   "answers": [
+    "He is sick in bed.",
+    "He has a sore throat.",
+    "He is not feeling well.",
+    "He needs to rest today."
+   ],
+   "keys": [
+    "sick",
+    "in bed"
+   ],
+   "model": "He is sick in bed."
+  },
+  {
+   "id": "t37-292",
+   "unit": 37,
+   "emoji": "🧹🫧🏠",
+   "q": "What is he doing right now?",
+   "answers": [
+    "He is mopping the floor.",
+    "He is cleaning a mess.",
+    "He is wiping up water.",
+    "He is cleaning the room."
+   ],
+   "keys": [
+    "cleaning",
+    "mopping"
+   ],
+   "model": "He is mopping the floor."
+  },
+  {
+   "id": "t37-293",
+   "unit": 37,
+   "emoji": "⛺🌲🔥",
+   "q": "What are they doing this weekend?",
+   "answers": [
+    "They are going camping.",
+    "They are sleeping in tents.",
+    "They are having a trip.",
+    "They are camping outside."
+   ],
+   "keys": [
+    "camping"
+   ],
+   "model": "They are going camping."
+  },
+  {
+   "id": "t37-294",
+   "unit": 37,
+   "emoji": "🔔🛍️😊",
+   "q": "Why is the shop bell ringing?",
+   "answers": [
+    "A customer just walked in.",
+    "Someone opened the shop door.",
+    "New people came to shop.",
+    "A guest entered the store."
+   ],
+   "keys": [
+    "customer",
+    "walked in"
+   ],
+   "model": "A customer just walked in."
+  },
+  {
+   "id": "t37-295",
+   "unit": 37,
+   "emoji": "🧺🌳☀️",
+   "q": "Where are they eating their lunch?",
+   "answers": [
+    "At a picnic on grass.",
+    "Outside in the sunny park.",
+    "On a hill with friends.",
+    "They are having a picnic."
+   ],
+   "keys": [
+    "picnic",
+    "outside"
+   ],
+   "model": "They are having a picnic."
+  },
+  {
+   "id": "t38-296",
+   "unit": 38,
+   "emoji": "☕🥐🌅",
+   "q": "What do you like for breakfast?",
+   "answers": [
+    "I like coffee and bread.",
+    "Hot coffee and a bun.",
+    "I drink coffee every morning.",
+    "I like eggs and coffee."
+   ],
+   "keys": [
+    "coffee",
+    "breakfast"
+   ],
+   "model": "I like coffee and a bun."
+  },
+  {
+   "id": "t38-297",
+   "unit": 38,
+   "emoji": "🌧️☂️🚶",
+   "q": "What do you do when it rains?",
+   "answers": [
+    "I take my big umbrella.",
+    "I stay inside and read.",
+    "I put on my coat.",
+    "I drink hot tea inside."
+   ],
+   "keys": [
+    "umbrella",
+    "stay inside"
+   ],
+   "model": "I take my big umbrella."
+  },
+  {
+   "id": "t38-298",
+   "unit": 38,
+   "emoji": "🛒🥕🍎",
+   "q": "Where do you buy fresh food?",
+   "answers": [
+    "I go to the market.",
+    "At the little corner shop.",
+    "I shop at the market.",
+    "I buy fruit near home."
+   ],
+   "keys": [
+    "market",
+    "corner shop"
+   ],
+   "model": "I go to the market."
+  },
+  {
+   "id": "t38-299",
+   "unit": 38,
+   "emoji": "🐕🏞️🎾",
+   "q": "What is the dog doing in the park?",
+   "answers": [
+    "The dog is running fast.",
+    "It is chasing a ball.",
+    "The dog jumps on grass.",
+    "The dog plays with friends."
+   ],
+   "keys": [
+    "running",
+    "chasing a ball"
+   ],
+   "model": "The dog is running fast."
+  },
+  {
+   "id": "t38-300",
+   "unit": 38,
+   "emoji": "🎶🥁🎷",
+   "q": "What kind of music do you like?",
+   "answers": [
+    "I like smooth jazz music.",
+    "I love soft pop songs.",
+    "I listen to jazz bands.",
+    "I like fast drum music."
+   ],
+   "keys": [
+    "jazz music",
+    "soft songs"
+   ],
+   "model": "I like smooth jazz music."
+  },
+  {
+   "id": "t38-301",
+   "unit": 38,
+   "emoji": "🚌🏙️⏰",
+   "q": "How do you get to work?",
+   "answers": [
+    "I take the morning bus.",
+    "I ride the fast train.",
+    "I drive my car there.",
+    "I walk down the street."
+   ],
+   "keys": [
+    "morning bus",
+    "ride the train"
+   ],
+   "model": "I take the morning bus."
+  },
+  {
+   "id": "t38-302",
+   "unit": 38,
+   "emoji": "🍳🥗🍽️",
+   "q": "What are you cooking for dinner?",
+   "answers": [
+    "I am making hot soup.",
+    "We are cooking fresh fish.",
+    "I cook rice and chicken.",
+    "We are making a salad."
+   ],
+   "keys": [
+    "making soup",
+    "cooking dinner"
+   ],
+   "model": "We are cooking fresh fish."
+  },
+  {
+   "id": "t38-303",
+   "unit": 38,
+   "emoji": "🏖️☀️🌊",
+   "q": "What do you do on a sunny weekend?",
+   "answers": [
+    "I swim at the beach.",
+    "We have a park picnic.",
+    "I rest in the sun.",
+    "We walk by the sea."
+   ],
+   "keys": [
+    "beach",
+    "park picnic"
+   ],
+   "model": "We have a park picnic."
+  },
+  {
+   "id": "t39-304",
+   "unit": 39,
+   "emoji": "🚐🌧️☂️",
+   "q": "What is happening to the van in the rain?",
+   "answers": [
+    "The van is getting wet.",
+    "Rain is falling on the van.",
+    "The red van is in rain.",
+    "It is raining on the van."
+   ],
+   "keys": [
+    "van",
+    "rain"
+   ],
+   "model": "The van is getting wet."
+  },
+  {
+   "id": "t39-305",
+   "unit": 39,
+   "emoji": "🐕🏥👩‍⚕️",
+   "q": "Where are they taking the dog?",
+   "answers": [
+    "They are at the vet.",
+    "The dog sees the vet.",
+    "They visit the animal doctor.",
+    "The vet checks the dog."
+   ],
+   "keys": [
+    "vet",
+    "dog"
+   ],
+   "model": "They are at the vet."
+  },
+  {
+   "id": "t39-306",
+   "unit": 39,
+   "emoji": "💨👒🏃‍♀️",
+   "q": "Why is she running down the street?",
+   "answers": [
+    "The wind blew her hat.",
+    "She is chasing her hat.",
+    "Her hat blew away.",
+    "She wants to catch it."
+   ],
+   "keys": [
+    "wind",
+    "hat"
+   ],
+   "model": "She is chasing her hat."
+  },
+  {
+   "id": "t39-307",
+   "unit": 39,
+   "emoji": "🏞️🧺☕",
+   "q": "What are they doing by the river?",
+   "answers": [
+    "They are having a picnic.",
+    "They drink coffee by the river.",
+    "They sit near the river.",
+    "They enjoy a river picnic."
+   ],
+   "keys": [
+    "picnic",
+    "river"
+   ],
+   "model": "They are having a picnic."
+  },
+  {
+   "id": "t39-308",
+   "unit": 39,
+   "emoji": "🍲🍓🥄",
+   "q": "What is cooking in the big pot?",
+   "answers": [
+    "Sweet fruit jam is cooking.",
+    "They are making fresh jam.",
+    "Hot jam is in the pot.",
+    "Someone is cooking red jam."
+   ],
+   "keys": [
+    "jam",
+    "cooking"
+   ],
+   "model": "They are making fresh jam."
+  },
+  {
+   "id": "t39-309",
+   "unit": 39,
+   "emoji": "🏊‍♂️☀️🏖️",
+   "q": "What do you like to do in summer?",
+   "answers": [
+    "I like to go swimming.",
+    "I swim in the cool river.",
+    "I relax on the sand.",
+    "I go to the beach."
+   ],
+   "keys": [
+    "swim",
+    "summer"
+   ],
+   "model": "I like to go swimming."
+  },
+  {
+   "id": "t39-310",
+   "unit": 39,
+   "emoji": "🛒🍌🥖",
+   "q": "What are you buying at the market?",
+   "answers": [
+    "I am buying fresh bread.",
+    "I need bananas and bread.",
+    "I buy fruit at the market.",
+    "I want some fresh food."
+   ],
+   "keys": [
+    "buying",
+    "market"
+   ],
+   "model": "I need bananas and bread."
+  },
+  {
+   "id": "t39-311",
+   "unit": 39,
+   "emoji": "🌅🪑🍵",
+   "q": "How do you spend a quiet evening?",
+   "answers": [
+    "I drink hot tea outside.",
+    "I watch the sunset quietly.",
+    "I sit and rest outside.",
+    "I enjoy a warm drink."
+   ],
+   "keys": [
+    "sunset",
+    "tea"
+   ],
+   "model": "I watch the sunset quietly."
+  },
+  {
+   "id": "t40-312",
+   "unit": 40,
+   "emoji": "☕🥐",
+   "q": "What do you have for breakfast?",
+   "answers": [
+    "I have coffee and bread.",
+    "Coffee and a warm bun.",
+    "I drink hot black coffee.",
+    "Just coffee and some fruit."
+   ],
+   "keys": [
+    "coffee",
+    "breakfast"
+   ],
+   "model": "I have coffee and bread."
+  },
+  {
+   "id": "t40-313",
+   "unit": 40,
+   "emoji": "🌧️☂️",
+   "q": "What is the weather like today?",
+   "answers": [
+    "It is raining hard today.",
+    "It is wet and rainy.",
+    "Rain is falling outside now.",
+    "It is a rainy day."
+   ],
+   "keys": [
+    "rain",
+    "wet"
+   ],
+   "model": "It is raining hard today."
+  },
+  {
+   "id": "t40-314",
+   "unit": 40,
+   "emoji": "🐕🏞️",
+   "q": "What is the dog doing?",
+   "answers": [
+    "The dog is running outside.",
+    "It is playing in the park.",
+    "The brown dog is walking.",
+    "The dog is very happy."
+   ],
+   "keys": [
+    "dog",
+    "park"
+   ],
+   "model": "It is playing in the park."
+  },
+  {
+   "id": "t40-315",
+   "unit": 40,
+   "emoji": "🛒🥕",
+   "q": "Where are you going now?",
+   "answers": [
+    "I am going food shopping.",
+    "To the market for vegetables.",
+    "I need to buy groceries.",
+    "Going to the local shop."
+   ],
+   "keys": [
+    "shopping",
+    "market"
+   ],
+   "model": "I am going food shopping."
+  },
+  {
+   "id": "t40-316",
+   "unit": 40,
+   "emoji": "🚌🏙️",
+   "q": "How do you go to work?",
+   "answers": [
+    "I take the morning bus.",
+    "I go by city bus.",
+    "I ride the bus downtown.",
+    "Usually by bus every day."
+   ],
+   "keys": [
+    "bus",
+    "work"
+   ],
+   "model": "I take the morning bus."
+  },
+  {
+   "id": "t40-317",
+   "unit": 40,
+   "emoji": "🛠️🪑",
+   "q": "What are you fixing there?",
+   "answers": [
+    "I am fixing a chair.",
+    "Fixing this broken wood chair.",
+    "I need to repair it.",
+    "The chair leg is loose."
+   ],
+   "keys": [
+    "fixing",
+    "chair"
+   ],
+   "model": "I am fixing a chair."
+  },
+  {
+   "id": "t40-318",
+   "unit": 40,
+   "emoji": "🍝🍽️",
+   "q": "What are you cooking for dinner?",
+   "answers": [
+    "I am making hot pasta.",
+    "We are having pasta tonight.",
+    "Just a simple pasta dish.",
+    "Cooking dinner for my family."
+   ],
+   "keys": [
+    "pasta",
+    "dinner"
+   ],
+   "model": "I am making hot pasta."
+  },
+  {
+   "id": "t40-319",
+   "unit": 40,
+   "emoji": "🛌🌙",
+   "q": "Why are you going to bed?",
+   "answers": [
+    "I am very tired tonight.",
+    "It is late at night.",
+    "I need a good sleep.",
+    "I have work early tomorrow."
+   ],
+   "keys": [
+    "tired",
+    "sleep"
+   ],
+   "model": "I am very tired tonight."
+  },
+  {
+   "id": "t41-320",
+   "unit": 41,
+   "emoji": "🧺🌳☀️",
+   "q": "What are they doing in the park?",
+   "answers": [
+    "They are having a picnic.",
+    "They eat lunch on the grass.",
+    "They are sitting in the park.",
+    "They enjoy food outside together."
+   ],
+   "keys": [
+    "having a picnic",
+    "in the park"
+   ],
+   "model": "They are having a picnic."
+  },
+  {
+   "id": "t41-321",
+   "unit": 41,
+   "emoji": "🌬️🎩🌳",
+   "q": "What happened to the man's hat?",
+   "answers": [
+    "The wind blew his hat away.",
+    "His hat flew into a tree.",
+    "The hat landed on a branch.",
+    "The strong wind took his hat."
+   ],
+   "keys": [
+    "blew his hat",
+    "into a tree"
+   ],
+   "model": "The wind blew his hat away."
+  },
+  {
+   "id": "t41-322",
+   "unit": 41,
+   "emoji": "🖌️🏡💚",
+   "q": "What is she doing to the shed?",
+   "answers": [
+    "She is painting the shed green.",
+    "She paints the little garden shed.",
+    "She is putting green paint on.",
+    "She is fixing up the shed."
+   ],
+   "keys": [
+    "painting the shed",
+    "green paint"
+   ],
+   "model": "She is painting the shed green."
+  },
+  {
+   "id": "t41-323",
+   "unit": 41,
+   "emoji": "⛺🌧️🔦",
+   "q": "How is the weather at the camp?",
+   "answers": [
+    "It is dark and raining hard.",
+    "A rain storm hit the camp.",
+    "It is wet and rainy outside.",
+    "The weather is rainy and dark."
+   ],
+   "keys": [
+    "raining hard",
+    "dark and raining"
+   ],
+   "model": "It is dark and raining hard."
+  },
+  {
+   "id": "t41-324",
+   "unit": 41,
+   "emoji": "🐇🍌🌿",
+   "q": "What is the little rabbit eating?",
+   "answers": [
+    "The rabbit is eating a banana.",
+    "It eats fresh grass and banana.",
+    "The rabbit enjoys a sweet snack.",
+    "It is eating in the garden."
+   ],
+   "keys": [
+    "eating a banana",
+    "fresh grass"
+   ],
+   "model": "The rabbit is eating a banana."
+  },
+  {
+   "id": "t41-325",
+   "unit": 41,
+   "emoji": "☕🍞🌅",
+   "q": "What do you see on the table?",
+   "answers": [
+    "I see hot coffee and bread.",
+    "There is coffee for breakfast.",
+    "A warm cup and fresh toast.",
+    "It is coffee and morning food."
+   ],
+   "keys": [
+    "hot coffee",
+    "coffee and bread"
+   ],
+   "model": "I see hot coffee and bread."
+  },
+  {
+   "id": "t41-326",
+   "unit": 41,
+   "emoji": "🥾🌧️🛍️",
+   "q": "Why is he buying rain boots?",
+   "answers": [
+    "He needs boots for the rain.",
+    "He wants to keep feet dry.",
+    "It is wet and muddy outside.",
+    "He is getting ready for rain."
+   ],
+   "keys": [
+    "for the rain",
+    "keep feet dry"
+   ],
+   "model": "He needs boots for the rain."
+  },
+  {
+   "id": "t41-327",
+   "unit": 41,
+   "emoji": "🚂🎒🗺️",
+   "q": "Where do you think they are going?",
+   "answers": [
+    "They are going on a trip.",
+    "They are taking a train ride.",
+    "They travel to a new town.",
+    "They are starting a weekend trip."
+   ],
+   "keys": [
+    "going on a trip",
+    "taking a train"
+   ],
+   "model": "They are going on a trip."
+  },
+  {
+   "id": "t42-328",
+   "unit": 42,
+   "emoji": "☕🥐🌅",
+   "q": "What is on the table?",
+   "answers": [
+    "Coffee and a warm croissant.",
+    "A hot coffee and pastry.",
+    "Coffee and bread for breakfast.",
+    "A cup of hot coffee."
+   ],
+   "keys": [
+    "coffee",
+    "croissant"
+   ],
+   "model": "Coffee and a warm croissant."
+  },
+  {
+   "id": "t42-329",
+   "unit": 42,
+   "emoji": "🚌🏃‍♂️💨",
+   "q": "Why is the man running?",
+   "answers": [
+    "He is catching the bus.",
+    "He is late for work.",
+    "He wants to catch it.",
+    "The bus is leaving now."
+   ],
+   "keys": [
+    "catching the bus",
+    "late"
+   ],
+   "model": "He is catching the bus."
+  },
+  {
+   "id": "t42-330",
+   "unit": 42,
+   "emoji": "🌧️☂️🚶‍♀️",
+   "q": "What is the weather like?",
+   "answers": [
+    "It is raining outside today.",
+    "It is wet and rainy.",
+    "Rain is falling right now.",
+    "She needs an umbrella today."
+   ],
+   "keys": [
+    "raining",
+    "wet"
+   ],
+   "model": "It is wet and rainy."
+  },
+  {
+   "id": "t42-331",
+   "unit": 42,
+   "emoji": "🛒🥕🍅",
+   "q": "Where are they shopping today?",
+   "answers": [
+    "At the local food market.",
+    "They are at the supermarket.",
+    "They are buying fresh vegetables.",
+    "At a busy grocery store."
+   ],
+   "keys": [
+    "supermarket",
+    "fresh vegetables"
+   ],
+   "model": "They are at the supermarket."
+  },
+  {
+   "id": "t42-332",
+   "unit": 42,
+   "emoji": "🐕🎾🌳",
+   "q": "What is the dog doing?",
+   "answers": [
+    "The dog is catching a ball.",
+    "Playing fetch in the park.",
+    "The dog runs for a ball.",
+    "Chasing a ball on grass."
+   ],
+   "keys": [
+    "catching a ball",
+    "park"
+   ],
+   "model": "The dog is catching a ball."
+  },
+  {
+   "id": "t42-333",
+   "unit": 42,
+   "emoji": "🍳👨‍🍳🔥",
+   "q": "What is he making for dinner?",
+   "answers": [
+    "He is frying an egg.",
+    "He is cooking hot eggs.",
+    "Making eggs in a pan.",
+    "He is cooking in a pan."
+   ],
+   "keys": [
+    "cooking",
+    "egg"
+   ],
+   "model": "He is frying an egg."
+  },
+  {
+   "id": "t42-334",
+   "unit": 42,
+   "emoji": "🏕️🔥🌙",
+   "q": "What are they doing tonight?",
+   "answers": [
+    "They are camping at night.",
+    "Sitting by a warm fire.",
+    "Sleeping in a tent tonight.",
+    "Enjoying a quiet camp night."
+   ],
+   "keys": [
+    "camping",
+    "fire"
+   ],
+   "model": "They are camping at night."
+  },
+  {
+   "id": "t42-335",
+   "unit": 42,
+   "emoji": "📚🛋️😴",
+   "q": "How does this person feel?",
+   "answers": [
+    "Very tired after reading books.",
+    "They feel very sleepy now.",
+    "Ready for a long nap.",
+    "Resting quietly on the sofa."
+   ],
+   "keys": [
+    "sleepy",
+    "tired"
+   ],
+   "model": "They feel very sleepy now."
+  },
+  {
+   "id": "t43-336",
+   "unit": 43,
+   "emoji": "🏖️🐚",
+   "q": "What is on the sand?",
+   "answers": [
+    "A shell is on the sand.",
+    "I see a red shell.",
+    "There is a big shell.",
+    "A shiny shell is there."
+   ],
+   "keys": [
+    "shell",
+    "on the sand"
+   ],
+   "model": "A shell is on the sand."
+  },
+  {
+   "id": "t43-337",
+   "unit": 43,
+   "emoji": "🛒🏪",
+   "q": "Where are you going today?",
+   "answers": [
+    "I am going to the shop.",
+    "Going to the food shop.",
+    "To the little corner shop.",
+    "I will visit the shop."
+   ],
+   "keys": [
+    "to the shop"
+   ],
+   "model": "I am going to the shop."
+  },
+  {
+   "id": "t43-338",
+   "unit": 43,
+   "emoji": "🌧️☔",
+   "q": "How is the weather outside?",
+   "answers": [
+    "It is raining hard outside.",
+    "There is a rain shower.",
+    "It is wet and rainy.",
+    "A big storm is coming."
+   ],
+   "keys": [
+    "rain",
+    "rain shower"
+   ],
+   "model": "There is a rain shower."
+  },
+  {
+   "id": "t43-339",
+   "unit": 43,
+   "emoji": "🍳🐟",
+   "q": "What is cooking in the pan?",
+   "answers": [
+    "Fresh fish is cooking now.",
+    "A big fish for supper.",
+    "I am cooking fresh fish.",
+    "There is fish in it."
+   ],
+   "keys": [
+    "fresh fish",
+    "cooking"
+   ],
+   "model": "I am cooking fresh fish."
+  },
+  {
+   "id": "t43-340",
+   "unit": 43,
+   "emoji": "🐑🌾",
+   "q": "What animal is on the farm?",
+   "answers": [
+    "A soft sheep is there.",
+    "I see a white sheep.",
+    "There is a farm sheep.",
+    "A little sheep on grass."
+   ],
+   "keys": [
+    "sheep"
+   ],
+   "model": "There is a farm sheep."
+  },
+  {
+   "id": "t43-341",
+   "unit": 43,
+   "emoji": "🧼🍽️",
+   "q": "What do you need to do?",
+   "answers": [
+    "Wash the dish with soap.",
+    "Clean the mess with soap.",
+    "I must wash the dish.",
+    "Scrub the dirty dish now."
+   ],
+   "keys": [
+    "wash the dish",
+    "soap"
+   ],
+   "model": "I must wash the dish."
+  },
+  {
+   "id": "t43-342",
+   "unit": 43,
+   "emoji": "🐶🧦",
+   "q": "What does the dog have?",
+   "answers": [
+    "The dog has my sock.",
+    "He took a red sock.",
+    "The pup has a sock.",
+    "The dog has one sock."
+   ],
+   "keys": [
+    "my sock",
+    "has a sock"
+   ],
+   "model": "The dog has my sock."
+  },
+  {
+   "id": "t43-343",
+   "unit": 43,
+   "emoji": "🚌🏃",
+   "q": "Why are they running so fast?",
+   "answers": [
+    "They must catch the bus.",
+    "To get to the bus.",
+    "They are rushing to it.",
+    "The bus is leaving soon."
+   ],
+   "keys": [
+    "catch the bus",
+    "the bus"
+   ],
+   "model": "They must catch the bus."
+  },
+  {
+   "id": "t44-344",
+   "unit": 44,
+   "emoji": "⛺🌲🔦",
+   "q": "What do you see at camp?",
+   "answers": [
+    "I see a tent",
+    "There is a tent",
+    "A tent in the trees",
+    "They are camping at night"
+   ],
+   "keys": [
+    "tent",
+    "trees"
+   ],
+   "model": "There is a tent"
+  },
+  {
+   "id": "t44-345",
+   "unit": 44,
+   "emoji": "🪥😁🛁",
+   "q": "What do you do before bed?",
+   "answers": [
+    "I brush my teeth",
+    "I take a bath",
+    "Brush teeth before bed",
+    "I wash up at night"
+   ],
+   "keys": [
+    "brush",
+    "teeth"
+   ],
+   "model": "I brush my teeth"
+  },
+  {
+   "id": "t44-346",
+   "unit": 44,
+   "emoji": "🌧️🧥🥾",
+   "q": "What should you wear in rain?",
+   "answers": [
+    "Wear a warm coat",
+    "Put on rain boots",
+    "I wear boots and a coat",
+    "Bring a coat for rain"
+   ],
+   "keys": [
+    "coat",
+    "boots"
+   ],
+   "model": "I wear boots and a coat"
+  },
+  {
+   "id": "t44-347",
+   "unit": 44,
+   "emoji": "🚂🎟️🕒",
+   "q": "How are they going to town?",
+   "answers": [
+    "They take the train",
+    "By train to town",
+    "They ride the train",
+    "They are taking a train"
+   ],
+   "keys": [
+    "train"
+   ],
+   "model": "They take the train"
+  },
+  {
+   "id": "t44-348",
+   "unit": 44,
+   "emoji": "☕🥐🌅",
+   "q": "What is on the table this morning?",
+   "answers": [
+    "Hot coffee and bread",
+    "There is hot coffee",
+    "I see coffee and a bun",
+    "Breakfast is on the table"
+   ],
+   "keys": [
+    "coffee"
+   ],
+   "model": "There is hot coffee"
+  },
+  {
+   "id": "t44-349",
+   "unit": 44,
+   "emoji": "🐶🎾🌳",
+   "q": "What is the dog doing outside?",
+   "answers": [
+    "The dog is playing",
+    "It runs with a ball",
+    "The dog chases the ball",
+    "Playing in the park"
+   ],
+   "keys": [
+    "dog",
+    "ball"
+   ],
+   "model": "The dog chases the ball"
+  },
+  {
+   "id": "t44-350",
+   "unit": 44,
+   "emoji": "👓🔍😅",
+   "q": "What is the man looking for?",
+   "answers": [
+    "He lost his glasses",
+    "Looking for his glasses",
+    "He needs his glasses",
+    "He cannot find his glasses"
+   ],
+   "keys": [
+    "glasses"
+   ],
+   "model": "He lost his glasses"
+  },
+  {
+   "id": "t44-351",
+   "unit": 44,
+   "emoji": "🧺🌳🍎",
+   "q": "Where are they having lunch today?",
+   "answers": [
+    "In the green park",
+    "They have a picnic",
+    "Lunch under a tree",
+    "They eat in the park"
+   ],
+   "keys": [
+    "picnic",
+    "park"
+   ],
+   "model": "They have a picnic"
+  },
+  {
+   "id": "t45-352",
+   "unit": 45,
+   "emoji": "🌧️☂️",
+   "q": "What do you need in the rain?",
+   "answers": [
+    "I need a big umbrella",
+    "You need a rain coat",
+    "I take my umbrella out",
+    "I wear my rain boots"
+   ],
+   "keys": [
+    "umbrella",
+    "rain coat"
+   ],
+   "model": "I need a big umbrella"
+  },
+  {
+   "id": "t45-353",
+   "unit": 45,
+   "emoji": "🏮🛏️",
+   "q": "Where is the red lamp?",
+   "answers": [
+    "It is by the bed",
+    "The lamp is in the bedroom",
+    "It is next to the bed",
+    "The red lamp is on"
+   ],
+   "keys": [
+    "next to the bed",
+    "in the bedroom"
+   ],
+   "model": "It is next to the bed"
+  },
+  {
+   "id": "t45-354",
+   "unit": 45,
+   "emoji": "🐸🏊",
+   "q": "What is in the swimming pool?",
+   "answers": [
+    "A green frog is there",
+    "A little frog is swimming",
+    "There is a green frog",
+    "A frog sits on the float"
+   ],
+   "keys": [
+    "green frog",
+    "little frog"
+   ],
+   "model": "There is a green frog"
+  },
+  {
+   "id": "t45-355",
+   "unit": 45,
+   "emoji": "🧺🌳",
+   "q": "Where are they having a picnic?",
+   "answers": [
+    "They are in the park",
+    "Under a big green tree",
+    "They sit on the grass",
+    "On top of the hill"
+   ],
+   "keys": [
+    "in the park",
+    "under a tree"
+   ],
+   "model": "They are in the park"
+  },
+  {
+   "id": "t45-356",
+   "unit": 45,
+   "emoji": "🥁🎵",
+   "q": "What is she playing in the band?",
+   "answers": [
+    "She plays a red drum",
+    "She is playing the drum",
+    "She hits the big drum",
+    "She plays in the band"
+   ],
+   "keys": [
+    "red drum",
+    "the drum"
+   ],
+   "model": "She is playing the drum"
+  },
+  {
+   "id": "t45-357",
+   "unit": 45,
+   "emoji": "⛵🏞️",
+   "q": "Where is the little boat sailing?",
+   "answers": [
+    "It sails on the river",
+    "It is on the water",
+    "Down the deep blue river",
+    "The boat is on the river"
+   ],
+   "keys": [
+    "on the river",
+    "down the river"
+   ],
+   "model": "It sails on the river"
+  },
+  {
+   "id": "t45-358",
+   "unit": 45,
+   "emoji": "🛒🍌",
+   "q": "What are you buying at the market?",
+   "answers": [
+    "I am buying fresh fruit",
+    "I want some sweet bananas",
+    "I will buy some food",
+    "Some bananas and fresh bread"
+   ],
+   "keys": [
+    "fresh fruit",
+    "sweet bananas"
+   ],
+   "model": "I want some sweet bananas"
+  },
+  {
+   "id": "t45-359",
+   "unit": 45,
+   "emoji": "🐕🏃",
+   "q": "What is the brown dog doing?",
+   "answers": [
+    "The dog is running fast",
+    "It is running down the hill",
+    "The brown dog runs fast",
+    "It is chasing a ball"
+   ],
+   "keys": [
+    "running fast",
+    "brown dog"
+   ],
+   "model": "The dog is running fast"
+  },
+  {
+   "id": "t46-360",
+   "unit": 46,
+   "emoji": "☕🥐🐝",
+   "q": "What is happening at the cafe?",
+   "answers": [
+    "A bee is on the bun.",
+    "A bee landed on his food.",
+    "There is a bee near coffee.",
+    "He sees a big green bee."
+   ],
+   "keys": [
+    "bee",
+    "bun"
+   ],
+   "model": "A bee is on the bun."
+  },
+  {
+   "id": "t46-361",
+   "unit": 46,
+   "emoji": "🐑🚌🛑",
+   "q": "Why did the bus stop?",
+   "answers": [
+    "Sheep are in the street.",
+    "Three sheep crossed the road.",
+    "The sheep blocked the bus.",
+    "There are sheep on the road."
+   ],
+   "keys": [
+    "sheep",
+    "street"
+   ],
+   "model": "Sheep are in the street."
+  },
+  {
+   "id": "t46-362",
+   "unit": 46,
+   "emoji": "🎣🥾💧",
+   "q": "What did he catch in the pond?",
+   "answers": [
+    "He caught a wet boot.",
+    "He pulled up a brown boot.",
+    "He got his boot back.",
+    "He hooked an old boot."
+   ],
+   "keys": [
+    "wet boot"
+   ],
+   "model": "He caught a wet boot."
+  },
+  {
+   "id": "t46-363",
+   "unit": 46,
+   "emoji": "🐶🧦🌿",
+   "q": "What does the puppy have?",
+   "answers": [
+    "The puppy has a green sock.",
+    "He took her lost sock.",
+    "The dog is holding a sock.",
+    "A puppy stole a muddy sock."
+   ],
+   "keys": [
+    "puppy",
+    "sock"
+   ],
+   "model": "The puppy has a green sock."
+  },
+  {
+   "id": "t46-364",
+   "unit": 46,
+   "emoji": "🧺⛈️🏃",
+   "q": "Why are they running from the hill?",
+   "answers": [
+    "A big storm is coming.",
+    "It started to rain hard.",
+    "Their picnic is getting wet.",
+    "They need to find shelter."
+   ],
+   "keys": [
+    "storm",
+    "rain"
+   ],
+   "model": "It started to rain hard."
+  },
+  {
+   "id": "t46-365",
+   "unit": 46,
+   "emoji": "🦷🪥🪞",
+   "q": "What is she doing before bed?",
+   "answers": [
+    "She is brushing her teeth.",
+    "She brushes her teeth at night.",
+    "She cleans her teeth before sleep.",
+    "She is using a toothbrush."
+   ],
+   "keys": [
+    "brushing",
+    "teeth"
+   ],
+   "model": "She is brushing her teeth."
+  },
+  {
+   "id": "t46-366",
+   "unit": 46,
+   "emoji": "🌱💧🌻",
+   "q": "How do you grow a flower?",
+   "answers": [
+    "Plant a seed and water it.",
+    "Put the seed in soft soil.",
+    "Give the plant sun and water.",
+    "Water the little green seed."
+   ],
+   "keys": [
+    "seed",
+    "water"
+   ],
+   "model": "Plant a seed and water it."
+  },
+  {
+   "id": "t46-367",
+   "unit": 46,
+   "emoji": "🛒🍌🥛",
+   "q": "What is in the shopping basket?",
+   "answers": [
+    "There is milk and a banana.",
+    "She bought bananas and fresh milk.",
+    "Some milk and sweet bananas.",
+    "I see milk and a banana."
+   ],
+   "keys": [
+    "milk",
+    "banana"
+   ],
+   "model": "I see milk and a banana."
+  },
+  {
+   "id": "t47-368",
+   "unit": 47,
+   "emoji": "👨‍🍳🍲",
+   "q": "What is the man doing?",
+   "answers": [
+    "He is cooking hot food.",
+    "The cook stirs the pot.",
+    "He is making warm supper.",
+    "A man cooks some soup."
+   ],
+   "keys": [
+    "cooking",
+    "pot"
+   ],
+   "model": "He is cooking hot food."
+  },
+  {
+   "id": "t47-369",
+   "unit": 47,
+   "emoji": "🌧️🥾",
+   "q": "Why is she wearing boots?",
+   "answers": [
+    "It is raining outside today.",
+    "The path is wet mud.",
+    "She walks in the rain.",
+    "There is mud and rain."
+   ],
+   "keys": [
+    "rain",
+    "mud"
+   ],
+   "model": "It is raining outside today."
+  },
+  {
+   "id": "t47-370",
+   "unit": 47,
+   "emoji": "⛺📚",
+   "q": "Where are they reading books?",
+   "answers": [
+    "They are inside a tent.",
+    "They read in a tent.",
+    "In a little garden tent.",
+    "They sit in the tent."
+   ],
+   "keys": [
+    "tent",
+    "read"
+   ],
+   "model": "They read in a tent."
+  },
+  {
+   "id": "t47-371",
+   "unit": 47,
+   "emoji": "🏊‍♂️☀️",
+   "q": "What do you do here?",
+   "answers": [
+    "You swim in the pool.",
+    "I like to swim here.",
+    "We swim on hot days.",
+    "People swim in cool water."
+   ],
+   "keys": [
+    "swim",
+    "pool"
+   ],
+   "model": "You swim in the pool."
+  },
+  {
+   "id": "t47-372",
+   "unit": 47,
+   "emoji": "🥁🎵",
+   "q": "What is the boy playing?",
+   "answers": [
+    "He is playing a drum.",
+    "The boy hits a drum.",
+    "He plays loud drum music.",
+    "He is banging the drum."
+   ],
+   "keys": [
+    "drum",
+    "playing"
+   ],
+   "model": "He is playing a drum."
+  },
+  {
+   "id": "t47-373",
+   "unit": 47,
+   "emoji": "🚌🦁",
+   "q": "Where is the bus going?",
+   "answers": [
+    "It goes to the zoo.",
+    "Going to the city zoo.",
+    "They are visiting the zoo.",
+    "It is a zoo bus."
+   ],
+   "keys": [
+    "zoo",
+    "bus"
+   ],
+   "model": "It goes to the zoo."
+  },
+  {
+   "id": "t47-374",
+   "unit": 47,
+   "emoji": "☕🥐",
+   "q": "What is on the table?",
+   "answers": [
+    "Hot coffee and a bun.",
+    "A cup of hot coffee.",
+    "There is coffee and bread.",
+    "Coffee and a sweet snack."
+   ],
+   "keys": [
+    "coffee",
+    "snack"
+   ],
+   "model": "Hot coffee and a bun."
+  },
+  {
+   "id": "t47-375",
+   "unit": 47,
+   "emoji": "😴🌙",
+   "q": "Why is he in bed?",
+   "answers": [
+    "He is tired and sleeping.",
+    "It is late at night.",
+    "He needs a good nap.",
+    "He is going to sleep."
+   ],
+   "keys": [
+    "sleep",
+    "night"
+   ],
+   "model": "He is going to sleep."
+  },
+  {
+   "id": "t48-376",
+   "unit": 48,
+   "emoji": "🌧️🚶☂️",
+   "q": "What is the weather like today?",
+   "answers": [
+    "It is raining outside.",
+    "It is a rainy day.",
+    "The person needs an umbrella.",
+    "It is wet and rainy."
+   ],
+   "keys": [
+    "raining",
+    "rainy day"
+   ],
+   "model": "It is a rainy day."
+  },
+  {
+   "id": "t48-377",
+   "unit": 48,
+   "emoji": "🚆⏰🏃",
+   "q": "Why is the man running fast?",
+   "answers": [
+    "He is late for the train.",
+    "He wants to catch the train.",
+    "The train is leaving soon.",
+    "He might miss his train."
+   ],
+   "keys": [
+    "catch the train",
+    "late"
+   ],
+   "model": "He wants to catch the train."
+  },
+  {
+   "id": "t48-378",
+   "unit": 48,
+   "emoji": "🪑🎨🖌️",
+   "q": "What are they doing to the chair?",
+   "answers": [
+    "They are painting the chair.",
+    "They are painting a wooden chair.",
+    "Someone is painting the chair.",
+    "They paint the old chair."
+   ],
+   "keys": [
+    "painting",
+    "the chair"
+   ],
+   "model": "They are painting the chair."
+  },
+  {
+   "id": "t48-379",
+   "unit": 48,
+   "emoji": "📬✉️🐶",
+   "q": "What is the dog holding?",
+   "answers": [
+    "The dog has a letter.",
+    "The dog is holding the mail.",
+    "It is carrying a letter.",
+    "The dog holds a letter."
+   ],
+   "keys": [
+    "a letter",
+    "the mail"
+   ],
+   "model": "The dog is holding the mail."
+  },
+  {
+   "id": "t48-380",
+   "unit": 48,
+   "emoji": "⛵🌬️🌊",
+   "q": "What is moving the little boat?",
+   "answers": [
+    "The wind moves the boat.",
+    "The wind is pushing the sail.",
+    "Wind blows the sailboat.",
+    "A strong wind moves it."
+   ],
+   "keys": [
+    "the wind",
+    "the sail"
+   ],
+   "model": "The wind is pushing the sail."
+  },
+  {
+   "id": "t48-381",
+   "unit": 48,
+   "emoji": "🎡🔔🔨",
+   "q": "What game is at the fair?",
+   "answers": [
+    "Hit the bell with a hammer.",
+    "You ring the high bell.",
+    "It is a strength test game.",
+    "People try to ring the bell."
+   ],
+   "keys": [
+    "ring the bell",
+    "hammer"
+   ],
+   "model": "People try to ring the bell."
+  },
+  {
+   "id": "t48-382",
+   "unit": 48,
+   "emoji": "☕🥐🪑",
+   "q": "What is on the table for breakfast?",
+   "answers": [
+    "Coffee and a sweet bun.",
+    "There is hot coffee and bread.",
+    "A cup of coffee and pastry.",
+    "Hot coffee and a warm bun."
+   ],
+   "keys": [
+    "coffee",
+    "bun"
+   ],
+   "model": "There is hot coffee and bread."
+  },
+  {
+   "id": "t48-383",
+   "unit": 48,
+   "emoji": "🧺🌿☀️",
+   "q": "Where are they having their lunch?",
+   "answers": [
+    "They are having a picnic.",
+    "They eat on the grass.",
+    "They are in the sunny park.",
+    "They have lunch outdoors."
+   ],
+   "keys": [
+    "picnic",
+    "in the park"
+   ],
+   "model": "They are having a picnic."
+  },
+  {
+   "id": "t49-384",
+   "unit": 49,
+   "emoji": "🌧️☂️",
+   "q": "What is the weather like today?",
+   "answers": [
+    "It is raining hard today.",
+    "It is wet and rainy.",
+    "Rain is falling outside.",
+    "It is a rainy day."
+   ],
+   "keys": [
+    "raining",
+    "rainy"
+   ],
+   "model": "It is a rainy day."
+  },
+  {
+   "id": "t49-385",
+   "unit": 49,
+   "emoji": "🚌🏃",
+   "q": "Why is the man running?",
+   "answers": [
+    "He wants to catch the bus.",
+    "He is late for the bus.",
+    "He is running for the bus.",
+    "The bus is leaving now."
+   ],
+   "keys": [
+    "catch the bus",
+    "late"
+   ],
+   "model": "He wants to catch the bus."
+  },
+  {
+   "id": "t49-386",
+   "unit": 49,
+   "emoji": "🍳🔥",
+   "q": "What is she doing in the kitchen?",
+   "answers": [
+    "She is cooking hot dinner.",
+    "She is frying an egg.",
+    "She is making some food.",
+    "She is cooking in a pan."
+   ],
+   "keys": [
+    "cooking",
+    "making food"
+   ],
+   "model": "She is cooking hot dinner."
+  },
+  {
+   "id": "t49-387",
+   "unit": 49,
+   "emoji": "🐕🦴",
+   "q": "What does the dog have?",
+   "answers": [
+    "The dog has a big bone.",
+    "It has a bone to chew.",
+    "He is holding a bone.",
+    "The dog found a bone."
+   ],
+   "keys": [
+    "a bone"
+   ],
+   "model": "The dog has a big bone."
+  },
+  {
+   "id": "t49-388",
+   "unit": 49,
+   "emoji": "☕🥐",
+   "q": "What would you like for breakfast?",
+   "answers": [
+    "I want coffee and bread.",
+    "Coffee and a warm roll.",
+    "I would like hot coffee.",
+    "A cup of coffee, please."
+   ],
+   "keys": [
+    "coffee"
+   ],
+   "model": "I want coffee and bread."
+  },
+  {
+   "id": "t49-389",
+   "unit": 49,
+   "emoji": "👓🔍",
+   "q": "What is he looking for?",
+   "answers": [
+    "He is looking for his glasses.",
+    "He lost his reading glasses.",
+    "He cannot find his glasses.",
+    "He needs to find his glasses."
+   ],
+   "keys": [
+    "his glasses",
+    "glasses"
+   ],
+   "model": "He is looking for his glasses."
+  },
+  {
+   "id": "t49-390",
+   "unit": 49,
+   "emoji": "🎸🥁",
+   "q": "What are the friends doing?",
+   "answers": [
+    "They are playing music together.",
+    "They are in a band.",
+    "They are playing guitar and drums.",
+    "The friends are making music."
+   ],
+   "keys": [
+    "playing music",
+    "band"
+   ],
+   "model": "They are playing music together."
+  },
+  {
+   "id": "t49-391",
+   "unit": 49,
+   "emoji": "🛒🍎",
+   "q": "Where are they going now?",
+   "answers": [
+    "They are shopping at the market.",
+    "They are buying fresh apples.",
+    "They are at the food shop.",
+    "They are getting fresh fruit."
+   ],
+   "keys": [
+    "shopping",
+    "fresh apples"
+   ],
+   "model": "They are shopping at the market."
+  },
+  {
+   "id": "t50-392",
+   "unit": 50,
+   "emoji": "🚌🌧️☂️",
+   "q": "What are you waiting for?",
+   "answers": [
+    "I am waiting for the bus.",
+    "Waiting for the morning bus.",
+    "I need to catch the bus.",
+    "The bus in the rain."
+   ],
+   "keys": [
+    "waiting for the bus",
+    "catch the bus"
+   ],
+   "model": "I am waiting for the bus."
+  },
+  {
+   "id": "t50-393",
+   "unit": 50,
+   "emoji": "🐶🛁🫧",
+   "q": "What is happening to the dog?",
+   "answers": [
+    "The dog is having a bath.",
+    "He is getting a bath.",
+    "They are washing the muddy dog.",
+    "The dog gets a warm bath."
+   ],
+   "keys": [
+    "having a bath",
+    "washing the dog"
+   ],
+   "model": "The dog is having a bath."
+  },
+  {
+   "id": "t50-394",
+   "unit": 50,
+   "emoji": "🍳☕🍞",
+   "q": "What is on the breakfast table?",
+   "answers": [
+    "Eggs, toast, and hot coffee.",
+    "There is coffee and an egg.",
+    "A hot egg and some toast.",
+    "Warm breakfast with hot coffee."
+   ],
+   "keys": [
+    "eggs and toast",
+    "hot coffee"
+   ],
+   "model": "Eggs, toast, and hot coffee."
+  },
+  {
+   "id": "t50-395",
+   "unit": 50,
+   "emoji": "🧦🔍🛏️",
+   "q": "Why is he looking under the bed?",
+   "answers": [
+    "He lost his other sock.",
+    "He is looking for a sock.",
+    "Looking for a missing sock.",
+    "His red sock is lost."
+   ],
+   "keys": [
+    "lost his sock",
+    "looking for a sock"
+   ],
+   "model": "He is looking for a sock."
+  },
+  {
+   "id": "t50-396",
+   "unit": 50,
+   "emoji": "🚣‍♂️🐸🏞️",
+   "q": "Where is the green frog sitting?",
+   "answers": [
+    "The frog is on the boat.",
+    "Sitting right on the little boat.",
+    "On the boat in the pond.",
+    "It jumped onto the boat."
+   ],
+   "keys": [
+    "on the boat"
+   ],
+   "model": "The frog is on the boat."
+  },
+  {
+   "id": "t50-397",
+   "unit": 50,
+   "emoji": "🥁🎶😊",
+   "q": "What are the friends doing together?",
+   "answers": [
+    "They are playing music together.",
+    "Playing drums in a band.",
+    "They are singing a fun song.",
+    "Making music with a drum."
+   ],
+   "keys": [
+    "playing music",
+    "playing drums"
+   ],
+   "model": "They are playing music together."
+  },
+  {
+   "id": "t50-398",
+   "unit": 50,
+   "emoji": "🧺🌳☀️",
+   "q": "Where are they eating lunch today?",
+   "answers": [
+    "Eating lunch in the park.",
+    "They have a picnic outside.",
+    "Having a picnic on the grass.",
+    "They are eating at the park."
+   ],
+   "keys": [
+    "in the park",
+    "have a picnic"
+   ],
+   "model": "Eating lunch in the park."
+  },
+  {
+   "id": "t50-399",
+   "unit": 50,
+   "emoji": "🔥🍲😮",
+   "q": "What went wrong with dinner?",
+   "answers": [
+    "The food burned in the pot.",
+    "Dinner burned on the stove.",
+    "The hot pot burned the food.",
+    "They forgot the pot of food."
+   ],
+   "keys": [
+    "food burned",
+    "burned in the pot"
+   ],
+   "model": "The food burned in the pot."
+  }
+ ]
+}

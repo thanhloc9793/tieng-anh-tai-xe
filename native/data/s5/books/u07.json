@@ -1,0 +1,610 @@
+{
+ "unit": 7,
+ "title": "The Missing Market Bell",
+ "kind": "Mystery",
+ "names": [
+  "Mai",
+  "Linh",
+  "Bao"
+ ],
+ "keys": [
+  "Mai's turn to ring",
+  "The empty hook",
+  "The missing bell piece",
+  "The flower cart tracks",
+  "Bao's torn blue sleeve",
+  "Bell in the shed",
+  "Bao tells his grandpa",
+  "They ring it together"
+ ],
+ "journal": [
+  "What would you say to Linh if you found the bell piece with her?",
+  "Write about a time you had to take a different street while driving for work. What made you change your route?",
+  "What do you think Bao was feeling when Mai asked about his sleeve?",
+  "Think of a time something went wrong while you were driving for work. Who did you tell, and what did you say?"
+ ],
+ "opinion": [
+  "Do you think Mai should tell someone about the missing bell right away? Why?",
+  "Do you think following the wheel tracks was a good idea? Why?",
+  "Do you think Mai was right to ask Bao about his sleeve? Why?",
+  "Do you think Bao should have asked his grandpa for help as soon as he dropped the bell? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from the empty hook to the moment the bell rings.",
+ "model_summary": "Mai is ready to ring the bell at the Saturday market, but it is gone. She and Linh find a piece of the bell on the ground. They follow wheel tracks, but the tracks come from a flower cart. Then they find blue cloth on the hook and see a tear in Bao's sleeve. They find Bao with the bell in his grandpa's shed. He dropped it when he tried to ring it early. Bao tells his grandpa what happened, and his grandpa helps him fix the bell. Mai and Bao ring it together to open the market.",
+ "chapters": [
+  {
+   "id": "s5-u7-c1",
+   "n": 1,
+   "title": "The Empty Hook",
+   "pages": [
+    {
+     "text": "On Saturday morning, Mai put her shoes on the wrong feet. She made it all the way to the front door before she looked down.\n\"Your feet have to wait their turn too,\" Mom said from the kitchen.\n\"They've been waiting a whole year,\" Mai said. She sat down to change her shoes.\nLast year, Mai had been too small to reach the market bell. She had stood under it and tried anyway. A girl had gone up on her toes and rung it right over Mai's head. The sound had been so loud that Mai had put both hands over her ears. Then she had laughed because the girl had done the same thing.\nAfter that, the man who opened the market had asked, \"Do you want a turn when you're tall enough?\"\nMai had said yes before he could finish asking. Last Saturday, he had waved her over and said, \"Next week, it's you.\"\nNow Mai could reach the bell with both feet flat on the ground. She knew because she had tried on Tuesday, when the market was closed. She had touched the bell with one finger and kept it still."
+    },
+    {
+     "text": "Linh was waiting at the end of the street with something blue in her hand.\n\"Hold still,\" she said.\n\"Why?\"\n\"Because I'm trying to put this in your hair.\"\nLinh tied a blue ribbon around Mai's hair. Then she stood back to look at it. \"Now I can find you when everybody comes in.\"\n\"I'll be the one with the bell,\" Mai said.\n\"And the ribbon. Come on. I want to hear you from the gate.\"\nThey walked down the hill together. The closer they got, the more they could hear. A radio played inside the bread stand. Someone called for help with a table. A woman at the next stand was cutting open a bag of oranges. She held up two small ones when she saw the girls.\n\"Can we come back for them?\" Mai called.\n\"I'll save them for you.\"\nNear the gate, Linh stepped aside to let Bao pass with a box. Mai went on ahead. From there she could see the big wooden post where the bell hung. She looked up, ready to see its round bottom against the sky."
+    },
+    {
+     "text": "The hook was empty.\nMai stopped so fast that Linh walked right into her.\n\"What are you doing?\" Linh asked.\nMai pointed up. She could see the whole hook now, even the part that usually sat inside the handle of the bell. A drop of water hung from the end of it.\n\"Maybe he took it down for you,\" Linh said. \"So you'd have an easier time reaching it.\"\nThe man who opened the gate usually kept a chair beside the post. Mai looked on the seat and under it. There was a paper cup under the chair, with a little rainwater in it from the night before.\n\"Maybe he's got it with him,\" Mai said. She hoped Linh would say yes right away.\nLinh looked through the gate. Across the market, the man was helping two people lift a long table. He had one end of it in both hands.\n\"He could have put it down somewhere safe,\" Linh said.\nMai looked up again. Without the bell, the hook looked much smaller than she remembered.\nA boy and his dad stopped by the gate. The boy had a bag with a picture of a fish on it. He pulled on his dad's hand and pointed at the bread stand."
+    },
+    {
+     "text": "\"In a minute,\" his dad said. \"We have to wait for the bell.\"\nMai turned away before they could see her face. When she had thought about this morning at home, she had wondered how many people would turn their heads at the sound. She had never thought about how many people would stand there waiting if there was no sound at all.\n\"Let's look by the post again,\" Linh said. She bent to look behind the chair while Mai got down next to the post. The ground was soft from the rain. A wet leaf lay against the wood. Mai lifted it by the end and saw something dark in the mud.\nAt first she thought it was a small stone. Then she touched it. It was smooth and cold, and when she moved it a little, the clean part caught the light.\n\"Linh,\" she said. \"Come look at this.\"\nLinh came around the chair and got down beside her. She picked up the little piece of metal, then rubbed the mud off it with her thumb. One end was round, and the other had a small hole in it."
+    },
+    {
+     "text": "\"I've seen that before,\" Mai said.\n\"Where?\"\n\"Inside the bell. On Tuesday I looked up into it. That part hangs in the middle. When you move the bell, it hits the sides. That's what makes the sound.\"\nLinh held the piece by its thin end and moved it from side to side. It was so quiet that Mai could hear the woman at the orange stand drop an orange into a bag.\nMai looked at the hook and then at the mud. If the whole bell had fallen, it should be right there where she'd found the piece. There was hardly room under the chair for a cat, and she had already looked there twice.\nLinh opened her hand. The little piece lay across her fingers.\n\"Who would take a bell that can't ring?\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "market",
+     "def": "A place where people come to buy and sell things."
+    },
+    {
+     "word": "ribbon",
+     "def": "A long, thin piece of cloth you can tie around something."
+    },
+    {
+     "word": "gate",
+     "def": "A door in a wall or fence outside."
+    },
+    {
+     "word": "stand",
+     "def": "A small place where someone sells things."
+    },
+    {
+     "word": "hook",
+     "def": "A bent piece used to hang something up."
+    },
+    {
+     "word": "metal",
+     "def": "A hard material that things like keys and bells are often made of."
+    }
+   ],
+   "read_aloud": "Linh came around the chair and got down beside her. She picked up the little piece of metal, then rubbed the mud off it with her thumb. One end was round, and the other had a small hole in it.",
+   "questions": [
+    {
+     "q": "What has Mai waited a whole year to do?",
+     "choices": [
+      "Sell oranges",
+      "Ring the market bell",
+      "Carry a box",
+      "Buy a fish"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Linh tie around Mai's hair?",
+     "choices": [
+      "A red cloth",
+      "A long string",
+      "A green leaf",
+      "A blue ribbon"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai see when she looks up at the post?",
+     "choices": [
+      "An empty hook",
+      "A paper cup",
+      "A blue box",
+      "A little bird"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Mai find the piece of metal?",
+     "choices": [
+      "On the chair",
+      "Inside a box",
+      "In the mud",
+      "By the bread stand"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the little piece do inside the bell?",
+     "choices": [
+      "It holds the handle up.",
+      "It hits the sides.",
+      "It keeps rain out.",
+      "It makes the bell heavier."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai's long wait",
+    "Linh's blue ribbon",
+    "The empty hook",
+    "People waiting outside",
+    "Metal in the mud",
+    "Linh's last question"
+   ],
+   "dictation": [
+    "On Saturday morning, Mai put her shoes on the wrong feet.",
+    "A drop of water hung from the end of it.",
+    "Mai looked at the hook and then at the mud."
+   ]
+  },
+  {
+   "id": "s5-u7-c2",
+   "n": 2,
+   "title": "Tracks in the Mud",
+   "pages": [
+    {
+     "text": "Mai looked down at the little metal piece in Linh's hand. It was hard to believe that something so small could make a sound that carried all the way to the end of the street.\n“Maybe whoever took the bell didn't know this fell out,” Mai said.\nLinh put the piece in her pocket. “Then they might come back for it.”\nMai looked up at the empty hook. She had dreamed about standing here while everybody waited to hear her ring the bell. Now she wasn't sure what they were waiting for.\nShe took a step back. Her shoe pressed into the mud. When she lifted her foot, she saw two thin lines next to the mark her shoe had made. The lines started right under the hook and went side by side toward the street.\n“Wheel tracks,” she said. “Look how close they are together.”\n“A little cart could make those,” said Linh.\n“And a little cart could carry a bell.” Mai stepped over the lines. “Come on. Let's see where they go.”\nThey walked on either side of the tracks so their shoes wouldn't cover them. At the end of the path, Mai held out her arm to stop Linh. A man carrying a box of eggs came past. He held it so high that all they could see of his face was his nose."
+    },
+    {
+     "text": "“You can go now,” he said. “I think. Is there anyone behind me?”\n“Only three people and a dog,” Linh said.\n“Oh, good,” said the man. “I thought it was four people.”\nAt the street, the tracks grew harder to see. A few steps farther on, they lost them where people had walked through the mud. Mai went back to the last place where she could see both lines. She bent down and looked along them.\n“Over there,” she said.\nAcross the street, a woman was putting yellow flowers in a bucket. A small cart stood beside her flower stand. Both wheels were brown with mud. As Mai watched, a bit of mud dropped off one wheel and landed in the street.\nMai crossed the street with Linh close behind her. The woman set a second bucket beside the first and moved back to see how the flowers looked together.\n“Could I ask you about your cart?” Mai said.\n“Of course,” the woman said. “Do you need to borrow it?”\nMai shook her head. “Did you take it past the bell this morning?”"
+    },
+    {
+     "text": "“Right under it. Why?”\n“The bell's gone,” said Mai. It still felt strange to say it out loud. “And we found wheel tracks under the hook.”\nThe woman looked down at her wheels. “Well, those could be mine. I usually come down the main path, but there were boxes all across it this morning. I had to go around.” She took hold of the cart. “Here, I'll show you what I did.”\nShe pushed the cart forward, then pulled one side back toward her. One wheel hardly moved while the other went around it. The cart ended up facing the other way.\n“I made that turn right under the hook,” she said. “The bell was still there then.”\n“You're sure?” Mai asked.\n“Oh, yes. I looked up because I thought the flowers might touch it.” The woman held her hand above the tallest flowers in the cart. “They had plenty of room, but I pushed them down a little anyway.”\n“Did you see anyone near the bell?” Linh asked.\n“I was watching those flowers the whole time,” the woman said. “I nearly lost a bucket on that turn.”"
+    },
+    {
+     "text": "The woman had left two fresh lines in a soft patch of mud beside the stand. Mai looked at them. They were just as close together as the ones under the hook, and one curved around the end of the other.\n“Thank you for showing us,” she said.\nAs they crossed the street again, Linh said, “We did find out one thing. The bell was there when she came through.”\nMai looked back at the yellow flowers. A girl was trying to pick one, and her dad was holding up two for her to choose from. All around them, Saturday was going on as usual. Mai wished she could ask it to slow down.\nBack at the hook, Mai looked down at the mud again. Now that she knew how the cart had turned, she could see where one wheel had made a little half circle. She had been so busy looking for the lines that went to the street that she had missed it.\nLinh took the metal piece out of her pocket. “Where was this when you found it?”"
+    },
+    {
+     "text": "Mai pointed near the end of the half circle. “Right there. I only saw it because I looked down after I saw the empty hook.”\nLinh followed Mai's finger, then looked up. “Wait. What's that blue thing?”\nMai moved closer. At first all she could see was the hook. Then she saw a tiny bit of blue cloth caught on the end. It was so small that when she took a step to the side, it seemed to go away.\nLinh stood on her toes, but the cloth was too high for her to reach. She came back down and rubbed her own sleeve between her fingers.\nMai looked around at the people passing by. How many of them had come to the market wearing blue?"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wheel",
+     "def": "a round part that turns and lets something move along the ground"
+    },
+    {
+     "word": "tracks",
+     "def": "marks left on the ground by something that moved over it"
+    },
+    {
+     "word": "mud",
+     "def": "soft, wet dirt"
+    },
+    {
+     "word": "cart",
+     "def": "something with wheels that you push or pull to carry things"
+    },
+    {
+     "word": "cloth",
+     "def": "what shirts and other clothes are made of"
+    },
+    {
+     "word": "sleeve",
+     "def": "the part of a shirt or coat that covers all or part of your arm"
+    }
+   ],
+   "read_aloud": "At the street, the tracks grew harder to see. A few steps farther on, they lost them where people had walked through the mud. Mai went back to the last place where she could see both lines. She bent down and looked along them.\n“Over there,” she said.",
+   "questions": [
+    {
+     "q": "Where did the two thin tracks start?",
+     "choices": [
+      "By the eggs",
+      "Under the hook",
+      "At the flower stand",
+      "Across the street"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was on both wheels of the flower seller's cart?",
+     "choices": [
+      "Blue cloth",
+      "Flower leaves",
+      "Bits of paper",
+      "Mud"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did the flower seller go around the main path?",
+     "choices": [
+      "Boxes were in the way.",
+      "A dog was in the way.",
+      "The path was closed.",
+      "She dropped a bucket."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the woman say was still there when she turned her cart?",
+     "choices": [
+      "A man with eggs",
+      "A blue shirt",
+      "The bell",
+      "The metal piece"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Linh spot when they got back to the hook?",
+     "choices": [
+      "A bit of blue cloth",
+      "A yellow flower",
+      "A loose wheel",
+      "An empty bucket"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Two thin wheel tracks",
+    "Muddy flower cart",
+    "Boxes blocked the path",
+    "Cart turned under hook",
+    "Bell still there then",
+    "Blue cloth on hook"
+   ],
+   "dictation": [
+    "Mai looked down at the little metal piece in Linh's hand.",
+    "Mai looked around at the people passing by.",
+    "They walked on either side of the tracks so their shoes wouldn't cover them."
+   ]
+  },
+  {
+   "id": "s5-u7-c3",
+   "n": 3,
+   "title": "The Torn Sleeve",
+   "pages": [
+    {
+     "text": "Linh stood on her toes and took the bit of blue cloth off the hook. It was no bigger than Mai's little finger.\n\"That looks like Bao's jacket,\" Linh said.\nMai looked from the cloth to the empty hook. \"Did you see him here?\"\n\"I saw him when we came in. He was holding the gate open for a woman with a bag in each hand. I remember that jacket because the sleeves came down over his hands.\"\nAcross the path, a stack of boxes moved past a table. For a second, all Mai could see of the person carrying them was a pair of shoes. Then the boxes went down, and there was Bao, in a white shirt.\n\"Where's his jacket now?\" Mai asked.\nLinh slipped the cloth into her pocket with the little metal piece from the bell. \"Maybe he got hot. I'd get hot carrying all that.\"\nBao wiped his face with the back of his hand and went back for another box. Mai watched him go. She had passed him at the gate that morning without even saying hello. She'd been in such a hurry to ring the bell."
+    },
+    {
+     "text": "There was one box left by the gate. Bao got his hands under it, but as soon as he lifted it, something rolled inside. He set it down again.\n\"Want some help?\" Mai asked.\nBao looked up. \"It's heavier than it looks.\"\n\"Good thing there are three of us, then,\" said Linh.\nMai took one end and Bao took the other. Linh put both hands under the middle, where the bottom of the box was starting to open.\n\"What's in here?\" Linh asked as they walked.\n\"Apples.\"\n\"Well, one of them's trying to get out. Can we go a little faster?\"\nThey took three quick steps and set the box on the table. Linh pulled her hands away just in time. An apple fell out and rolled toward the edge. Bao caught it and held it out to her.\n\"Here. You saved all the others.\"\nLinh took a bite. Mai reached for a chair to sit down. A blue jacket lay across the seat, with one sleeve hanging almost to the ground.\nShe let go of the chair. \"Is this yours, Bao?\""
+    },
+    {
+     "text": "Bao put the apple box on top of the others. \"The jacket? Yeah.\"\nThe sleeve had a fresh tear near the end. A few blue threads still hung from it. Mai wanted to hold the little piece of cloth next to the hole and see if it fit. But the cloth was in Linh's pocket, and Bao was already reaching for the jacket.\n\"How did you tear your sleeve?\" Mai asked.\nBao looked down at the tear as if he had only just seen it. Then he pulled the jacket on. The torn sleeve caught on his thumb, and he shook his hand until it came out.\n\"It caught on something. I have to go.\"\nHe walked off so quickly that Mai had no time to ask him what it had caught on.\nLinh still had the apple in her hand. She waited until Bao was past the flower stand, then said, \"You saw those threads, right?\"\nMai nodded. \"I wish he'd let us look at it.\"\nAt the end of the row of tables, Bao turned down a narrow path. Linh touched Mai's arm."
+    },
+    {
+     "text": "\"That's the way to his grandpa's work shed.\"\nFrom where they stood, the girls could see the shed at the end of the path. Bao looked back once. Mai almost lifted her hand to wave, but he turned away and went inside. The door shut behind him.\n\"Come on,\" Mai said.\nThey walked past the last table. The sounds of the market grew softer with every step. Near the shed, someone had left a cup of water on a low wall. A bee landed on the side of the cup. Mai stopped to let it fly away.\nTap.\nThe sound came from inside the shed. It was a single, dull tap, the kind you might hear if you hit a piece of wood with the back of a spoon. Mai waited for another one. All she heard was Linh taking one last bite of her apple.\n\"Does Bao come here a lot?\" Mai whispered.\n\"Sometimes he helps his grandpa. I've seen them fix a chair in there.\"\nMai looked at the door. If Bao was just fixing a chair, she could ask him about the jacket and be back at the gate before anyone missed her."
+    },
+    {
+     "text": "Then again, the gate was still waiting for its bell.\nLinh set the rest of her apple on the low wall and reached into her pocket. She pulled out the blue cloth first. Then she opened her other hand. The little metal piece lay across her fingers.\n\"We could ask him if he knows what this is,\" she said.\nMai looked at it. All year, she'd known what she wanted to do when her turn came. She'd stand just inside the gate and give the bell three good rings. On the third ring, she'd look for her mother in the crowd. Her mother had promised to wave, even if she had a bag in each hand.\nSomeone laughed back at the market. The sound carried right down the path to the shed.\n\"Maybe he really does have to go somewhere,\" Linh said. \"We can be quick.\"\nMai took one more step. There was a thin line of light under the door. For a moment, a shadow crossed it. Bao was still there.\nMai glanced at Linh. Linh closed her hand around the little piece and came to stand beside her.\nMai raised her hand to knock."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stack",
+     "def": "a group of things set one on top of another"
+    },
+    {
+     "word": "tear",
+     "def": "a hole made when something is pulled apart"
+    },
+    {
+     "word": "threads",
+     "def": "very thin pieces like string that make up cloth"
+    },
+    {
+     "word": "thumb",
+     "def": "the short, wide finger at the side of your hand"
+    },
+    {
+     "word": "shed",
+     "def": "a small building where people keep things or do work"
+    },
+    {
+     "word": "dull",
+     "def": "low and soft, when talking about a sound"
+    }
+   ],
+   "read_aloud": "The sleeve had a fresh tear near the end. A few blue threads still hung from it. Mai wanted to hold the little piece of cloth next to the hole and see if it fit. But the cloth was in Linh's pocket, and Bao was already reaching for the jacket.",
+   "questions": [
+    {
+     "q": "What was Bao doing when Linh first saw him in his blue jacket?",
+     "choices": [
+      "Eating an apple",
+      "Holding the gate open",
+      "Fixing a chair",
+      "Carrying flowers"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was inside the last box?",
+     "choices": [
+      "Cups",
+      "Bags",
+      "Shoes",
+      "Apples"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Mai see on the jacket?",
+     "choices": [
+      "A fresh tear",
+      "A wet spot",
+      "A lost button",
+      "An apple mark"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Bao go after putting on his jacket?",
+     "choices": [
+      "Back to the gate",
+      "To the flower stand",
+      "To his grandpa's shed",
+      "Out to the street"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the girls hear from inside the shed?",
+     "choices": [
+      "A bell ring",
+      "One dull tap",
+      "An apple fall",
+      "Bao laugh"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh remembers Bao's jacket",
+    "The girls help Bao",
+    "Mai sees the tear",
+    "Bao leaves in a hurry",
+    "A tap inside",
+    "Mai gets ready to knock"
+   ],
+   "dictation": [
+    "There was one box left by the gate.",
+    "A few blue threads still hung from it.",
+    "The sound carried right down the path to the shed."
+   ]
+  },
+  {
+   "id": "s5-u7-c4",
+   "n": 4,
+   "title": "Behind the Shed Door",
+   "pages": [
+    {
+     "text": "Mai put her hand on the shed door. Before she could knock, she heard another tap. Then everything went quiet.\nShe knocked twice. “Bao? It's me.”\nFor a moment, she thought he might wait for her to go away. Then the door opened just wide enough for Bao to put his head out.\n“Did you need help with another box?” he asked.\n“No,” said Mai. “What made that sound?”\nBao looked down at his feet. As he did, the door moved a little. Behind him, a line of light from the window fell across a table. In that line of light was the market bell.\nMai knew it from the two small leaves on its side. When she was little, her mother used to lift her up so she could touch them. Now there was a dent just below one of the leaves.\nFor one silly second, Mai wanted to reach past Bao, grab the bell, and run back to the market. Then she remembered the little metal piece in Linh's pocket.\n“Can we come in?” she asked.\nBao looked back at the table. Then he stepped aside."
+    },
+    {
+     "text": "There was a chair by the door and a shelf above the table. A small hammer lay on the shelf. Mai wondered if that was what she'd heard.\nBao saw her looking up. “I didn't hit it,” he said. “That was the bell. I was trying to turn it over, and it hit the table. It's heavier than it looks.”\n“Where did you find it?” Mai asked.\nBao put his hands deep in his pockets. “I didn't find it.”\nOut in the street, someone called for more boxes. Inside the shed, nobody said a word. Mai could hear the soft scrape of Linh's shoe on the floor.\nAt last Bao said, “I took it off the hook. I wanted to ring it once before anybody came.”\n“You knew it was my turn,” said Mai.\n“Yeah.” Bao looked at her then. “You told me yesterday. I was going to put it back before you got there. I thought I'd ring it so early that nobody would even hear.”\nMai looked at the dent again. “What happened?”\n“I lifted it off the hook,” Bao said. “I only had one hand on it. It slipped before I could get my other hand under it. When it hit the ground, something rolled out.”"
+    },
+    {
+     "text": "“The piece from inside,” said Linh.\nBao nodded. “I got down to pick up the bell, and my sleeve caught on the end of the hook. I pulled away too fast.” He held up his arm. The tear opened when he moved his hand. “I looked all over for the piece. Then I heard people coming up the street, so I brought the bell here.”\n“You could have told us when we helped you with the box,” Mai said.\n“I almost did. Then you asked about my sleeve, and I just wanted to get away.” Bao ran one finger over the dent. “I thought I could fix it before you got here.”\nMai put her hand on the table. She had spent all week thinking about how the bell would sound when she rang it. It hadn't crossed her mind that she might have to open the market without a sound at all.\nLinh reached into her pocket and held out the little piece. Bao put his hand under hers, and she let it drop into his open hand.\n“You found it,” he said."
+    },
+    {
+     "text": "“Right under the hook,” said Linh. “We went all the way to the flower stand before we saw the blue cloth up there.”\nBao looked at his sleeve. “My grandpa will see that tear as soon as I get back.”\n“We should tell him about the bell first,” Mai said. “Will you come back with us and tell him what happened?”\nBao closed his hand around the piece. “Can't I see if I can mend it first?”\nMai bent down so she could see inside the bell. A little bit of metal at the top looked crooked. She couldn't see how the loose piece went in.\n“Do you know how?” she asked.\nBao bent down beside her. After a while, he shook his head.\n“Your grandpa might,” Mai said. “And he needs to know where the bell is. He'll be looking for it soon.”\n“He might be looking for it now,” said Linh.\nBao set the little piece down beside the bell. “What if he asks why I took it?”\nMai remembered the day his grandpa had told her it was her turn. She'd wanted to ask to ring it right then, even though it was the middle of the afternoon and the market was already open. She'd kept her mouth shut, but she'd thought about it all the way home."
+    },
+    {
+     "text": "“Tell him what you told me,” she said.\nBao picked up the piece again. “Will you stay while I tell him?”\n“Yes,” Mai said.\nBao reached for the bell with one hand. Then he put the little piece in his pocket so he could use both hands. The bell began to wobble as he lifted it, and he held it close to his chest.\nLinh opened the door wide. On the other side of the street, people were already waiting by the market gate. Through a space between two tall boxes, Mai could see Bao's grandpa looking up at the empty hook.\nBao saw him, too. He took one long breath and stepped outside."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "dent",
+     "def": "a place pushed in when something hits it"
+    },
+    {
+     "word": "shelf",
+     "def": "a flat board you put things on"
+    },
+    {
+     "word": "hammer",
+     "def": "a tool with a hard head used to hit things"
+    },
+    {
+     "word": "scrape",
+     "def": "a rough sound made when one thing moves against another"
+    },
+    {
+     "word": "mend",
+     "def": "fix something that is broken or torn"
+    },
+    {
+     "word": "crooked",
+     "def": "bent or turned to one side"
+    },
+    {
+     "word": "wobble",
+     "def": "move from side to side as if you might fall"
+    }
+   ],
+   "read_aloud": "Bao looked down at his feet. As he did, the door moved a little. Behind him, a line of light from the window fell across a table. In that line of light was the market bell.\nMai knew it from the two small leaves on its side.",
+   "questions": [
+    {
+     "q": "Where does Mai see the bell?",
+     "choices": [
+      "Under the hook",
+      "On the shed table",
+      "By the market gate",
+      "On the shelf"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Bao take the bell off the hook?",
+     "choices": [
+      "He wanted to clean it.",
+      "He needed to move the hook.",
+      "He saw a dent in it.",
+      "He wanted to ring it early."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Bao tear his sleeve?",
+     "choices": [
+      "It caught on the hook.",
+      "It caught on a box.",
+      "It caught on the shed door.",
+      "It caught on the bell."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Linh give Bao?",
+     "choices": [
+      "A small hammer",
+      "A bit of blue cloth",
+      "The missing piece",
+      "His blue jacket"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Bao ask Mai to do at the end?",
+     "choices": [
+      "Carry the bell for him",
+      "Stay while he tells Grandpa",
+      "Open the market gate",
+      "Help him move the boxes"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai knocks twice",
+    "Bell on the table",
+    "Bao drops the bell",
+    "Sleeve catches on hook",
+    "Linh returns the piece",
+    "Bao goes to tell Grandpa"
+   ],
+   "dictation": [
+    "In that line of light was the market bell.",
+    "The tear opened when he moved his hand.",
+    "Bao set the little piece down beside the bell."
+   ]
+  },
+  {
+   "id": "s5-u7-c5",
+   "n": 5,
+   "title": "One Good Ring",
+   "pages": [
+    {
+     "text": "By the time they got back to the market, people were waiting at the gate. A little boy stood on his toes to look at the empty hook.\n“Is it time yet?” he asked.\n“Almost,” Mai said. She hoped that was true.\nBao's grandpa was tying his apron. When he saw the bell in Bao's hands, he stopped with one end of the string still in his hand.\n“Grandpa,” Bao said, “I took the bell.”\nHis grandpa let go of the string. “What happened?”\nBao looked down at his shoes. “I wanted to ring it before Mai did. Just once, to see how loud it was. But it fell, and a piece came out. I tore my sleeve getting it off the ground.” He took a quick breath. “I was going to fix it and put it back before anyone saw.”\nLinh opened her hand. The little metal piece lay across her fingers.\n“We found this under the hook,” she said.\nGrandpa took the piece and turned it over in his hand. Then he looked at Bao. “All right,” he said. “Let's see if we can make it ring again.”"
+    },
+    {
+     "text": "Grandpa lifted the latch, and they went back into the shed. Bao set the bell on the table. There was a small dent near the open end. Mai could see it now that she knew where to look.\n“Will it still sound the same?” she asked.\n“We'll have to listen and see,” Grandpa said. He held up the piece Linh had found. “This is called the clapper. It's the part that hits the bell from the inside.”\nHe turned the bell on its side so they could look in. Then he took a little metal pin from a box on the shelf.\n“See that loop at the top of the clapper, Bao? Hold it up here while I show you where the pin goes.”\nBao held it as still as he could. Grandpa started the pin through the loop, and Bao pushed it the rest of the way. Then Grandpa used his pliers to bend the end of the pin so it would stay in place.\nBao touched the clapper with one finger. It swung away and came right back."
+    },
+    {
+     "text": "“Can I try it?” he asked. Then he looked at Mai.\nMai looked at the bell. All year, she'd pictured herself standing at the gate while everyone waited to hear her ring it. Even in the middle of winter, when Saturday seemed a long way off, she'd sometimes gone to look at it on its hook.\n“I want the first ring to be at the gate,” she said.\nBao pulled his hand back. “Right. It's your turn.”\nGrandpa gave the clapper one last push with his finger. “It moves just fine,” he said. “I think we can wait till we get there.”\nOutside the shed, Bao walked next to Mai. For a few steps all she could hear was the sound of their shoes on the road.\n“I'm sorry I tried to go first,” he said.\nMai looked over at him. “I thought someone had taken it away for good.”\n“For good?” Bao said. “Even if I'd fixed it, I don't think I could have reached the hook to put it back.”\nMai had seen him try to reach the top of the gate before. He always jumped, even though he was too short to reach it. She almost smiled. “You didn't think very far ahead, did you?”"
+    },
+    {
+     "text": "“About as far as one ring,” Bao said.\nWhen they reached the gate, Grandpa put the bell in Mai's hands. It was heavier than she had expected. She could feel the clapper move inside as she lifted it.\nThe little boy was still there. This time he didn't ask if it was time. He saw the bell and grabbed the hand of the woman next to him.\nLinh stood by the gate, ready to open it. Grandpa stepped back to give Mai room. Bao started to step back with him.\n“Wait,” Mai said.\nBao stopped.\nMai held the bell out to him. “You hold it with me, and we'll ring it together.”\nBao looked at her, then put his hand beside hers. His fingers were cold. She could feel them shake a little.\n“Ready?” she asked.\nHe nodded. For a second, neither of them moved. Mai could hear someone set a box down behind the gate. Then she and Bao swung the bell once. It rang so loud that people at the far end of the street turned their heads. The little boy let go of the woman's hand and clapped."
+    },
+    {
+     "text": "Linh opened the gate, and people began to walk past them. The little boy pulled the woman toward the flower stand. The flower seller was already holding out a yellow flower for him to smell.\nMai could still hear the ring in her ears. Bao was looking down into the bell again.\n“Did the pin come out?” she asked.\nBao shook his head. “I just wanted to see it move.”\nHe tipped the bell a little and let Mai look. The clapper swung close to the side and stopped just short of it.\nGrandpa came over and held out his hand. “Ready to put it back?”\nMai passed him the bell. He lifted it onto the hook, and Bao reached up to give it one last touch. His hand stopped a few inches below it. He looked at Mai, and this time she did smile.\nLinh called to them from the flower stand. The little boy had asked for a flower almost as tall as he was, and the flower seller was showing him how to carry it. Mai and Bao ran over to see if he could get it home without dragging it on the ground."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "apron",
+     "def": "Something you wear over the front of your clothes to keep them clean."
+    },
+    {
+     "word": "latch",
+     "def": "A small piece that holds a door shut."
+    },
+    {
+     "word": "clapper",
+     "def": "The piece inside a bell that hits the side and makes it ring."
+    },
+    {
+     "word": "pin",
+     "def": "A short, thin piece of metal that holds things together."
+    },
+    {
+     "word": "loop",
+     "def": "A part shaped like a ring that something can go through."
+    },
+    {
+     "word": "pliers",
+     "def": "A hand tool for holding or bending small things."
+    }
+   ],
+   "read_aloud": "He nodded. For a second, neither of them moved. Mai could hear someone set a box down behind the gate. Then she and Bao swung the bell once. It rang so loud that people at the far end of the street turned their heads. The little boy let go of the woman's hand and clapped.",
+   "questions": [
+    {
+     "q": "Why did Bao take the bell?",
+     "choices": [
+      "To clean it",
+      "To ring it first",
+      "To bring it to Mai",
+      "To show Linh the dent"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who gave Grandpa the piece from inside the bell?",
+     "choices": [
+      "Mai",
+      "Bao",
+      "The little boy",
+      "Linh"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Grandpa use to bend the end of the pin?",
+     "choices": [
+      "His pliers",
+      "A hammer",
+      "The hook",
+      "A box"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Mai want the first ring to be?",
+     "choices": [
+      "At the flower stand",
+      "In the shed",
+      "At the market gate",
+      "At the end of the street"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did people at the far end of the street do when the bell rang?",
+     "choices": [
+      "They waved",
+      "They turned their heads",
+      "They ran to the shed",
+      "They closed the gate"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Bao tells the truth",
+    "Linh hands over the clapper",
+    "Grandpa helps fix it",
+    "Bao says sorry",
+    "Mai and Bao ring together",
+    "Linh opens the gate"
+   ],
+   "dictation": [
+    "A little boy stood on his toes to look at the empty hook.",
+    "Grandpa lifted the latch, and they went back into the shed.",
+    "Then she and Bao swung the bell once."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+:root {
+  --bg: #0f1a2e;
+  --card: #18263f;
+  --line: #2a3b5c;
+  --text: #eef2f8;
+  --muted: #9aa8c0;
+  --accent: #2fbf71;
+  --accent-text: #06210f;
+  --warn: #ffb547;
+  --bad: #ff7a7a;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-size: 17px; line-height: 1.45; }
+main { max-width: 480px; margin: 0 auto; padding: 16px 16px 48px; }
+h1 { font-size: 21px; margin: 0; }
+h2 { font-size: 19px; margin: 4px 0 10px; }
+h3 { font-size: 17px; margin: 0 0 8px; }
+p { margin: 6px 0; }
+a { color: #8cc4ff; }
+ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 6px 0; }
+.muted { color: var(--muted); font-size: 15px; }
+.lookup { color: var(--muted); font-size: 13px; font-family: ui-monospace, monospace; margin: 2px 0 8px; }
+.warn { color: var(--warn); font-weight: 600; }
+.bad { color: var(--bad); }
+.good { color: var(--accent); }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 12px 0; }
+button, a.primary {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #22355a;
+  padding: 10px 14px;
+  min-height: 44px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+button:disabled { opacity: .45; cursor: default; }
+button.primary, a.primary {
+  width: 100%;
+  min-height: 52px;
+  background: var(--accent);
+  color: var(--accent-text);
+  border: 0;
+  font-weight: 800;
+  font-size: 18px;
+  margin-top: 8px;
+}
+button.secondary { width: 100%; margin: 6px 0; }
+.row {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.row:first-of-type { border-top: 0; }
+.row-head { display: flex; align-items: center; gap: 10px; }
+.row-check { width: 22px; text-align: center; font-weight: 700; color: var(--muted); }
+.row.done .row-check { color: var(--accent); }
+.row-label { flex: 1; }
+.row-min { color: var(--muted); font-size: 15px; white-space: nowrap; }
+.row .bar { height: 5px; border-radius: 3px; background: var(--line); margin-top: 6px; overflow: hidden; }
+.row .bar span { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.menu { text-align: center; margin-top: 18px; }
+.menu a { display: inline-block; padding: 12px 16px; min-height: 44px; }
+.note { border-left: 3px solid var(--warn); padding-left: 10px; color: #ffe2b0; font-size: 15px; margin-top: 10px; }
+.field { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+.field input[type=text], .field input[type=password] {
+  width: 100%;
+  font: inherit;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: #0b1324;
+  color: var(--text);
+}
+.filebtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #22355a;
+  padding: 10px 14px;
+  margin: 6px 0;
+  cursor: pointer;
+}
+.filebtn input[type=file] { display: none; }
+.guide h1 { font-size: 1.3rem; }
+.guide h2 { font-size: 1.1rem; margin-top: 20px; }
+.guide table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.guide th, .guide td { border-top: 1px solid var(--line); padding: 6px 4px; text-align: left; vertical-align: top; }
+.guide code { background: var(--line); padding: 0 4px; border-radius: 4px; }
+.chip { display: inline-block; min-height: 36px; padding: 6px 14px; border-radius: 18px; border: 1px solid var(--line); background: var(--card); color: inherit; font-size: 15px; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0; }
+.choices button { min-height: 110px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); }
+.choices button.right { border-color: var(--accent); }
+.choices button.wrong { border-color: var(--bad); }
+.choices img { width: 72px; height: 72px; }
+.btnrow { display: flex; gap: 8px; margin: 8px 0; }
+.btnrow > * { flex: 1; }

@@ -1,0 +1,2318 @@
+{
+ "units": [
+  {
+   "n": 1,
+   "new": [
+    {
+     "grapheme": "ay",
+     "ipa": [
+      "eɪ"
+     ],
+     "key": "cake",
+     "words": [
+      "day",
+      "play",
+      "say",
+      "way",
+      "stay",
+      "tray"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "oh",
+    "their",
+    "of",
+    "from"
+   ],
+   "focus_vi": "ay: day, play. Cùng âm với ai trong rain.",
+   "review": []
+  },
+  {
+   "n": 2,
+   "new": [
+    {
+     "grapheme": "ou",
+     "ipa": [
+      "aʊ"
+     ],
+     "key": "house",
+     "words": [
+      "out",
+      "cloud",
+      "shout",
+      "found",
+      "sound",
+      "round"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "people",
+    "Mr"
+   ],
+   "focus_vi": "ou: out, cloud. Cùng âm với ow trong cow.",
+   "review": []
+  },
+  {
+   "n": 3,
+   "new": [
+    {
+     "grapheme": "ie",
+     "ipa": [
+      "aɪ"
+     ],
+     "key": "bike",
+     "words": [
+      "pie",
+      "tie",
+      "lie",
+      "cried",
+      "tried"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "Mrs",
+    "looked"
+   ],
+   "focus_vi": "ie: pie, tie. Cùng âm với igh trong night.",
+   "review": []
+  },
+  {
+   "n": 4,
+   "new": [
+    {
+     "grapheme": "ea",
+     "ipa": [
+      "i"
+     ],
+     "key": "sheep",
+     "words": [
+      "eat",
+      "sea",
+      "tea",
+      "dream",
+      "read",
+      "clean"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "called",
+    "asked"
+   ],
+   "focus_vi": "ea: eat, sea. Cùng âm với ee trong see.",
+   "review": []
+  },
+  {
+   "n": 5,
+   "new": [
+    {
+     "grapheme": "oy",
+     "ipa": [
+      "ɔɪ"
+     ],
+     "key": "boy",
+     "words": [
+      "boy",
+      "toy",
+      "joy",
+      "enjoy"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "could",
+    "would"
+   ],
+   "focus_vi": "oy: boy, toy. Cùng âm với oi trong coin.",
+   "review": []
+  },
+  {
+   "n": 6,
+   "new": [
+    {
+     "grapheme": "ir",
+     "ipa": [
+      "ɚ"
+     ],
+     "key": "bird",
+     "words": [
+      "bird",
+      "girl",
+      "first",
+      "shirt",
+      "third"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "should",
+    "water"
+   ],
+   "focus_vi": "ir: bird, girl. Cùng âm với ur và er.",
+   "review": []
+  },
+  {
+   "n": 7,
+   "new": [
+    {
+     "grapheme": "ue",
+     "ipa": [
+      "u"
+     ],
+     "key": "spoon",
+     "words": [
+      "blue",
+      "clue",
+      "glue",
+      "true"
+     ]
+    },
+    {
+     "grapheme": "ew",
+     "ipa": [
+      "u"
+     ],
+     "key": "spoon",
+     "words": [
+      "new",
+      "grew",
+      "flew",
+      "chew",
+      "drew"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "where",
+    "who"
+   ],
+   "focus_vi": "ue và ew: blue, new. Cùng âm với oo trong moon.",
+   "review": []
+  },
+  {
+   "n": 8,
+   "new": [
+    {
+     "grapheme": "aw",
+     "ipa": [
+      "ɔ",
+      "ɑ"
+     ],
+     "key": "saw",
+     "words": [
+      "saw",
+      "paw",
+      "draw",
+      "claw",
+      "yawn"
+     ]
+    },
+    {
+     "grapheme": "au",
+     "ipa": [
+      "ɔ",
+      "ɑ"
+     ],
+     "key": "saw",
+     "words": [
+      "haul",
+      "launch",
+      "fault",
+      "haunt"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "again",
+    "thought"
+   ],
+   "focus_vi": "aw và au: saw, launch.",
+   "review": []
+  },
+  {
+   "n": 9,
+   "new": [
+    {
+     "grapheme": "wh",
+     "ipa": [
+      "w"
+     ],
+     "key": "wolf",
+     "words": [
+      "when",
+      "which",
+      "wheel",
+      "whisk"
+     ]
+    },
+    {
+     "grapheme": "ph",
+     "ipa": [
+      "f"
+     ],
+     "key": "fish",
+     "words": [
+      "graph",
+      "dolphin",
+      "elephant",
+      "phantom"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "through",
+    "work"
+   ],
+   "focus_vi": "wh đọc như w; ph đọc như f.",
+   "review": []
+  },
+  {
+   "n": 10,
+   "new": [
+    {
+     "grapheme": "ey",
+     "ipa": [
+      "i"
+     ],
+     "key": "sheep",
+     "words": [
+      "key",
+      "turkey",
+      "hockey",
+      "chimney"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "mouse",
+    "many"
+   ],
+   "focus_vi": "ey cuối từ: key, monkey.",
+   "review": []
+  },
+  {
+   "n": 11,
+   "new": [
+    {
+     "grapheme": "a-e",
+     "ipa": [
+      "eɪ"
+     ],
+     "key": "cake",
+     "words": [
+      "make",
+      "cake",
+      "game",
+      "name",
+      "late",
+      "gave"
+     ],
+     "split": true
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "laughed",
+    "because"
+   ],
+   "focus_vi": "a-e: chữ e cuối làm a đọc thành /eɪ/: cap → cape.",
+   "review": []
+  },
+  {
+   "n": 12,
+   "new": [
+    {
+     "grapheme": "e-e",
+     "ipa": [
+      "i"
+     ],
+     "key": "sheep",
+     "words": [
+      "these",
+      "theme",
+      "Pete",
+      "complete"
+     ],
+     "split": true
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "different",
+    "any"
+   ],
+   "focus_vi": "e-e: these, theme.",
+   "review": []
+  },
+  {
+   "n": 13,
+   "new": [
+    {
+     "grapheme": "i-e",
+     "ipa": [
+      "aɪ"
+     ],
+     "key": "bike",
+     "words": [
+      "like",
+      "time",
+      "bike",
+      "ride",
+      "five",
+      "line"
+     ],
+     "split": true
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "eyes",
+    "friends"
+   ],
+   "focus_vi": "i-e: like, time. Chữ e cuối làm i đọc thành /aɪ/: kit → kite.",
+   "review": []
+  },
+  {
+   "n": 14,
+   "new": [
+    {
+     "grapheme": "o-e",
+     "ipa": [
+      "oʊ"
+     ],
+     "key": "boat",
+     "words": [
+      "home",
+      "bone",
+      "nose",
+      "hope",
+      "rope",
+      "note"
+     ],
+     "split": true
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "once",
+    "please"
+   ],
+   "focus_vi": "o-e: home, bone: hop → hope.",
+   "review": []
+  },
+  {
+   "n": 15,
+   "new": [
+    {
+     "grapheme": "u-e",
+     "ipa": [
+      "u",
+      "j u"
+     ],
+     "key": "spoon",
+     "words": [
+      "rule",
+      "flute",
+      "June",
+      "tube",
+      "prune"
+     ],
+     "split": true
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "two",
+    "school"
+   ],
+   "focus_vi": "u-e: rule, June.",
+   "review": []
+  },
+  {
+   "n": 16,
+   "new": [
+    {
+     "grapheme": "y",
+     "ipa": [
+      "i"
+     ],
+     "key": "sheep",
+     "words": [
+      "happy",
+      "funny",
+      "sunny",
+      "puppy",
+      "jelly"
+     ],
+     "final": true
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "great",
+    "beautiful"
+   ],
+   "focus_vi": "y cuối từ hai âm tiết đọc /i/: happy, funny.",
+   "review": []
+  },
+  {
+   "n": 17,
+   "new": [
+    {
+     "grapheme": "y",
+     "ipa": [
+      "aɪ"
+     ],
+     "key": "bike",
+     "words": [
+      "my",
+      "by",
+      "fly",
+      "try",
+      "cry",
+      "sky"
+     ],
+     "final": true
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "any",
+    "busy"
+   ],
+   "focus_vi": "y cuối từ một âm tiết đọc /aɪ/: my, fly.",
+   "review": []
+  },
+  {
+   "n": 18,
+   "new": [
+    {
+     "grapheme": "o",
+     "ipa": [
+      "oʊ"
+     ],
+     "key": "boat",
+     "words": [
+      "go",
+      "no",
+      "so",
+      "open",
+      "over",
+      "cold",
+      "most"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "pretty",
+    "eye"
+   ],
+   "focus_vi": "o có khi đọc /oʊ/: go, cold.",
+   "review": []
+  },
+  {
+   "n": 19,
+   "new": [
+    {
+     "grapheme": "ow",
+     "ipa": [
+      "oʊ"
+     ],
+     "key": "boat",
+     "words": [
+      "snow",
+      "grow",
+      "show",
+      "slow",
+      "yellow",
+      "window"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "whole",
+    "answer"
+   ],
+   "focus_vi": "ow có hai cách đọc: cow và snow.",
+   "review": []
+  },
+  {
+   "n": 20,
+   "new": [
+    {
+     "grapheme": "ea",
+     "ipa": [
+      "ɛ"
+     ],
+     "key": "bed",
+     "words": [
+      "bread",
+      "head",
+      "dead",
+      "ready",
+      "heavy"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "sure",
+    "busy"
+   ],
+   "focus_vi": "ea có khi đọc /ɛ/: bread, head.",
+   "review": []
+  },
+  {
+   "n": 21,
+   "new": [
+    {
+     "grapheme": "c",
+     "ipa": [
+      "s"
+     ],
+     "key": "sun",
+     "words": [
+      "city",
+      "cent",
+      "face",
+      "nice",
+      "race",
+      "pencil"
+     ]
+    },
+    {
+     "grapheme": "g",
+     "ipa": [
+      "dʒ"
+     ],
+     "key": "juice",
+     "words": [
+      "gem",
+      "page",
+      "cage",
+      "stage",
+      "magic"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "move",
+    "prove"
+   ],
+   "focus_vi": "c trước e, i, y đọc /s/; g trước e, i có khi đọc /dʒ/.",
+   "review": []
+  },
+  {
+   "n": 22,
+   "new": [
+    {
+     "grapheme": "ch",
+     "ipa": [
+      "k"
+     ],
+     "key": "key",
+     "words": [
+      "school",
+      "Chris",
+      "echo",
+      "chemist"
+     ]
+    },
+    {
+     "grapheme": "ou",
+     "ipa": [
+      "u"
+     ],
+     "key": "spoon",
+     "words": [
+      "you",
+      "soup",
+      "group",
+      "youth"
+     ]
+    },
+    {
+     "grapheme": "ie",
+     "ipa": [
+      "i"
+     ],
+     "key": "sheep",
+     "words": [
+      "field",
+      "chief",
+      "shield",
+      "thief"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "half",
+    "whose"
+   ],
+   "focus_vi": "ch đọc /k/ (school), ou đọc /u/ (soup), ie đọc /i/ (field).",
+   "review": []
+  },
+  {
+   "n": 23,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-s",
+     "words": [
+      [
+       "cat",
+       "cats"
+      ],
+      [
+       "dog",
+       "dogs"
+      ],
+      [
+       "bus",
+       "buses"
+      ],
+      [
+       "fox",
+       "foxes"
+      ]
+     ],
+     "ipa": [
+      [
+       "s"
+      ],
+      [
+       "z"
+      ],
+      [
+       "ɪ",
+       "z"
+      ]
+     ],
+     "rule": "thêm -es sau s, x, sh, ch"
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "Nhiều cái: thêm -s hoặc -es.",
+   "review": []
+  },
+  {
+   "n": 24,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-ing",
+     "words": [
+      [
+       "jump",
+       "jumping"
+      ],
+      [
+       "play",
+       "playing"
+      ],
+      [
+       "read",
+       "reading"
+      ],
+      [
+       "sing",
+       "singing"
+      ]
+     ],
+     "ipa": [
+      [
+       "ɪ",
+       "ŋ"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-ing: việc đang làm.",
+   "review": []
+  },
+  {
+   "n": 25,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-ed",
+     "words": [
+      [
+       "jump",
+       "jumped"
+      ],
+      [
+       "play",
+       "played"
+      ],
+      [
+       "plant",
+       "planted"
+      ],
+      [
+       "look",
+       "looked"
+      ]
+     ],
+     "ipa": [
+      [
+       "t"
+      ],
+      [
+       "d"
+      ],
+      [
+       "ɪ",
+       "d"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-ed: việc đã xảy ra. Ba cách đọc: /t/ jumped, /d/ played, /ɪd/ wanted.",
+   "review": []
+  },
+  {
+   "n": 26,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-ing",
+     "words": [
+      [
+       "hop",
+       "hopping"
+      ],
+      [
+       "run",
+       "running"
+      ],
+      [
+       "sit",
+       "sitting"
+      ],
+      [
+       "swim",
+       "swimming"
+      ]
+     ],
+     "ipa": [
+      [
+       "ɪ",
+       "ŋ"
+      ]
+     ],
+     "rule": "double"
+    },
+    {
+     "affix": "-ed",
+     "words": [
+      [
+       "hop",
+       "hopped"
+      ],
+      [
+       "stop",
+       "stopped"
+      ],
+      [
+       "drop",
+       "dropped"
+      ]
+     ],
+     "ipa": [
+      [
+       "t"
+      ],
+      [
+       "d"
+      ],
+      [
+       "ɪ",
+       "d"
+      ]
+     ],
+     "rule": "double"
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "Từ ngắn kết thúc 1 nguyên âm + 1 phụ âm: gấp đôi phụ âm trước -ing, -ed.",
+   "review": []
+  },
+  {
+   "n": 27,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-ing",
+     "words": [
+      [
+       "make",
+       "making"
+      ],
+      [
+       "ride",
+       "riding"
+      ],
+      [
+       "hope",
+       "hoping"
+      ]
+     ],
+     "ipa": [
+      [
+       "ɪ",
+       "ŋ"
+      ]
+     ],
+     "rule": "drop_e"
+    },
+    {
+     "affix": "-ed",
+     "words": [
+      [
+       "like",
+       "liked"
+      ],
+      [
+       "smile",
+       "smiled"
+      ],
+      [
+       "hope",
+       "hoped"
+      ]
+     ],
+     "ipa": [
+      [
+       "t"
+      ],
+      [
+       "d"
+      ],
+      [
+       "ɪ",
+       "d"
+      ]
+     ],
+     "rule": "drop_e"
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "Từ kết thúc bằng e: bỏ e trước -ing, -ed.",
+   "review": []
+  },
+  {
+   "n": 28,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-ed",
+     "words": [
+      [
+       "cry",
+       "cried"
+      ],
+      [
+       "try",
+       "tried"
+      ],
+      [
+       "carry",
+       "carried"
+      ]
+     ],
+     "ipa": [
+      [
+       "d"
+      ]
+     ],
+     "rule": "y_to_i"
+    },
+    {
+     "affix": "-es",
+     "words": [
+      [
+       "puppy",
+       "puppies"
+      ],
+      [
+       "fly",
+       "flies"
+      ],
+      [
+       "try",
+       "tries"
+      ]
+     ],
+     "ipa": [
+      [
+       "z"
+      ]
+     ],
+     "rule": "y_to_i"
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "Phụ âm + y: đổi y thành i trước -ed, -es.",
+   "review": []
+  },
+  {
+   "n": 29,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-er",
+     "words": [
+      [
+       "fast",
+       "faster"
+      ],
+      [
+       "short",
+       "shorter"
+      ],
+      [
+       "big",
+       "bigger"
+      ]
+     ],
+     "ipa": [
+      [
+       "ɚ"
+      ]
+     ],
+     "rule": "double"
+    },
+    {
+     "affix": "-est",
+     "words": [
+      [
+       "fast",
+       "fastest"
+      ],
+      [
+       "short",
+       "shortest"
+      ],
+      [
+       "big",
+       "biggest"
+      ]
+     ],
+     "ipa": [
+      [
+       "ə",
+       "s",
+       "t"
+      ],
+      [
+       "ɪ",
+       "s",
+       "t"
+      ]
+     ],
+     "rule": "double"
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-er, -est: so sánh. big → bigger → biggest.",
+   "review": []
+  },
+  {
+   "n": 30,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-er",
+     "words": [
+      [
+       "teach",
+       "teacher"
+      ],
+      [
+       "farm",
+       "farmer"
+      ],
+      [
+       "play",
+       "player"
+      ]
+     ],
+     "ipa": [
+      [
+       "ɚ"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-er: người làm việc đó: teacher, farmer.",
+   "review": []
+  },
+  {
+   "n": 31,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-ful",
+     "words": [
+      [
+       "help",
+       "helpful"
+      ],
+      [
+       "hope",
+       "hopeful"
+      ],
+      [
+       "play",
+       "playful"
+      ]
+     ],
+     "ipa": [
+      [
+       "f",
+       "ə",
+       "l"
+      ],
+      [
+       "f",
+       "ʊ",
+       "l"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-ful: đầy, có nhiều.",
+   "review": []
+  },
+  {
+   "n": 32,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-less",
+     "words": [
+      [
+       "help",
+       "helpless"
+      ],
+      [
+       "fear",
+       "fearless"
+      ],
+      [
+       "home",
+       "homeless"
+      ]
+     ],
+     "ipa": [
+      [
+       "l",
+       "ə",
+       "s"
+      ],
+      [
+       "l",
+       "ɪ",
+       "s"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-less: không có.",
+   "review": []
+  },
+  {
+   "n": 33,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-ly",
+     "words": [
+      [
+       "slow",
+       "slowly"
+      ],
+      [
+       "quick",
+       "quickly"
+      ],
+      [
+       "sad",
+       "sadly"
+      ]
+     ],
+     "ipa": [
+      [
+       "l",
+       "i"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-ly: cách làm: slowly, quickly.",
+   "review": []
+  },
+  {
+   "n": 34,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-ness",
+     "words": [
+      [
+       "fit",
+       "fitness"
+      ],
+      [
+       "dark",
+       "darkness"
+      ],
+      [
+       "sad",
+       "sadness"
+      ]
+     ],
+     "ipa": [
+      [
+       "n",
+       "ə",
+       "s"
+      ],
+      [
+       "n",
+       "ɪ",
+       "s"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-ness: sad → sadness.",
+   "review": []
+  },
+  {
+   "n": 35,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-ment",
+     "words": [
+      [
+       "pay",
+       "payment"
+      ],
+      [
+       "move",
+       "movement"
+      ],
+      [
+       "enjoy",
+       "enjoyment"
+      ]
+     ],
+     "ipa": [
+      [
+       "m",
+       "ə",
+       "n",
+       "t"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-ment: move → movement.",
+   "review": []
+  },
+  {
+   "n": 36,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "un-",
+     "words": [
+      [
+       "happy",
+       "unhappy"
+      ],
+      [
+       "lock",
+       "unlock"
+      ],
+      [
+       "well",
+       "unwell"
+      ],
+      [
+       "pack",
+       "unpack"
+      ]
+     ],
+     "ipa": [
+      [
+       "ʌ",
+       "n"
+      ],
+      [
+       "ə",
+       "n"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "un-: ngược lại.",
+   "review": []
+  },
+  {
+   "n": 37,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "re-",
+     "words": [
+      [
+       "play",
+       "replay"
+      ],
+      [
+       "read",
+       "reread"
+      ],
+      [
+       "fill",
+       "refill"
+      ],
+      [
+       "heat",
+       "reheat"
+      ]
+     ],
+     "ipa": [
+      [
+       "r",
+       "i"
+      ],
+      [
+       "r",
+       "ɪ"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "re-: làm lại.",
+   "review": []
+  },
+  {
+   "n": 38,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "-y",
+     "words": [
+      [
+       "rain",
+       "rainy"
+      ],
+      [
+       "sun",
+       "sunny"
+      ],
+      [
+       "mess",
+       "messy"
+      ]
+     ],
+     "ipa": [
+      [
+       "i"
+      ]
+     ],
+     "rule": "double"
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "-y: rain → rainy, sun → sunny.",
+   "review": []
+  },
+  {
+   "n": 39,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "'s",
+     "words": [
+      [
+       "Sam",
+       "Sam's"
+      ],
+      [
+       "dog",
+       "dog's"
+      ],
+      [
+       "cat",
+       "cat's"
+      ]
+     ],
+     "ipa": [
+      [
+       "z"
+      ],
+      [
+       "s"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "'s: của ai: Sam's hat.",
+   "review": []
+  },
+  {
+   "n": 40,
+   "new": [],
+   "affixes": [
+    {
+     "affix": "n't",
+     "words": [
+      [
+       "do",
+       "don't"
+      ],
+      [
+       "can",
+       "can't"
+      ],
+      [
+       "is",
+       "isn't"
+      ],
+      [
+       "did",
+       "didn't"
+      ]
+     ],
+     "ipa": [
+      [
+       "n",
+       "t"
+      ]
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "Viết gọn: do not → don't, is not → isn't.",
+   "review": []
+  },
+  {
+   "n": 41,
+   "new": [
+    {
+     "grapheme": "nk",
+     "ipa": [
+      "ŋ k"
+     ],
+     "key": "pink",
+     "words": [
+      "think",
+      "thank",
+      "pink",
+      "sank",
+      "drink"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [
+    "your",
+    "I'm",
+    "eye",
+    "sign"
+   ],
+   "focus_vi": "Cách viết mới: nk. Ôn và đọc trôi: ay, a-e, ai.",
+   "review": [
+    "ay",
+    "a-e",
+    "ai"
+   ]
+  },
+  {
+   "n": 42,
+   "new": [
+    {
+     "grapheme": "tch",
+     "ipa": [
+      "tʃ"
+     ],
+     "key": "catch",
+     "words": [
+      "catch",
+      "match",
+      "fetch",
+      "patch",
+      "witch"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: tch. Ôn và đọc trôi: ea, ee, e-e, ey.",
+   "review": [
+    "ea",
+    "ee",
+    "e-e",
+    "ey"
+   ]
+  },
+  {
+   "n": 43,
+   "new": [
+    {
+     "grapheme": "dge",
+     "ipa": [
+      "dʒ"
+     ],
+     "key": "bridge",
+     "words": [
+      "bridge",
+      "edge",
+      "badge",
+      "fudge",
+      "hedge"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: dge. Ôn và đọc trôi: ie, i-e, igh, y.",
+   "review": [
+    "ie",
+    "i-e",
+    "igh",
+    "y"
+   ]
+  },
+  {
+   "n": 44,
+   "new": [
+    {
+     "grapheme": "ore",
+     "ipa": [
+      "ɔr"
+     ],
+     "key": "more",
+     "words": [
+      "more",
+      "store",
+      "shore",
+      "score",
+      "snore"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: ore. Ôn và đọc trôi: oa, ow, o-e, o.",
+   "review": [
+    "oa",
+    "ow",
+    "o-e",
+    "o"
+   ]
+  },
+  {
+   "n": 45,
+   "new": [
+    {
+     "grapheme": "le",
+     "ipa": [
+      "ə l"
+     ],
+     "key": "candle",
+     "words": [
+      "candle",
+      "handle",
+      "simple",
+      "little",
+      "gentle"
+     ],
+     "final": true
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: le cuối từ. Ôn và đọc trôi: oo, ue, ew, u-e.",
+   "review": [
+    "oo",
+    "ue",
+    "ew",
+    "u-e"
+   ]
+  },
+  {
+   "n": 46,
+   "new": [
+    {
+     "grapheme": "al",
+     "ipa": [
+      "ɑ"
+     ],
+     "key": "talk",
+     "words": [
+      "talk",
+      "walk",
+      "chalk",
+      "stalk"
+     ]
+    },
+    {
+     "grapheme": "all",
+     "ipa": [
+      "ɑ l"
+     ],
+     "key": "ball",
+     "words": [
+      "ball",
+      "tall",
+      "wall",
+      "call",
+      "small"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: al, all. Ôn và đọc trôi: ir, ur, er.",
+   "review": [
+    "ir",
+    "ur",
+    "er"
+   ]
+  },
+  {
+   "n": 47,
+   "new": [
+    {
+     "grapheme": "u",
+     "ipa": [
+      "ʊ"
+     ],
+     "key": "push",
+     "words": [
+      "bush",
+      "push",
+      "put",
+      "pull",
+      "full"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: u đọc /ʊ/. Ôn và đọc trôi: aw, au.",
+   "review": [
+    "aw",
+    "au"
+   ]
+  },
+  {
+   "n": 48,
+   "new": [
+    {
+     "grapheme": "o",
+     "ipa": [
+      "ʌ"
+     ],
+     "key": "son",
+     "words": [
+      "son",
+      "front",
+      "month",
+      "money",
+      "won"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: o đọc /ʌ/. Ôn và đọc trôi: ou, ow.",
+   "review": [
+    "ou",
+    "ow"
+   ]
+  },
+  {
+   "n": 49,
+   "new": [
+    {
+     "grapheme": "or",
+     "ipa": [
+      "ɚ"
+     ],
+     "key": "word",
+     "words": [
+      "word",
+      "work",
+      "world",
+      "worm"
+     ]
+    },
+    {
+     "grapheme": "ear",
+     "ipa": [
+      "ɚ"
+     ],
+     "key": "heard",
+     "words": [
+      "heard",
+      "learn",
+      "earth",
+      "early"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: or, ear đọc /ɚ/. Ôn và đọc trôi: oi, oy.",
+   "review": [
+    "oi",
+    "oy"
+   ]
+  },
+  {
+   "n": 50,
+   "new": [
+    {
+     "grapheme": "ere",
+     "ipa": [
+      "ɪr"
+     ],
+     "key": "here",
+     "words": [
+      "here",
+      "mere",
+      "sphere"
+     ],
+     "final": true
+    },
+    {
+     "grapheme": "eer",
+     "ipa": [
+      "ɪr"
+     ],
+     "key": "deer",
+     "words": [
+      "deer",
+      "cheer",
+      "steer",
+      "peer"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: ere, eer. Ôn và đọc trôi: -ed.",
+   "review": [
+    "-ed"
+   ]
+  },
+  {
+   "n": 51,
+   "new": [
+    {
+     "grapheme": "kn",
+     "ipa": [
+      "n"
+     ],
+     "key": "knee",
+     "words": [
+      "knee",
+      "knot",
+      "knife",
+      "know",
+      "knock"
+     ]
+    },
+    {
+     "grapheme": "wr",
+     "ipa": [
+      "r"
+     ],
+     "key": "write",
+     "words": [
+      "write",
+      "wrong",
+      "wrap",
+      "wrote",
+      "wrist"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: kn, wr (k, w câm). Ôn và đọc trôi: -ing.",
+   "review": [
+    "-ing"
+   ]
+  },
+  {
+   "n": 52,
+   "new": [
+    {
+     "grapheme": "are",
+     "ipa": [
+      "ɛr"
+     ],
+     "key": "share",
+     "words": [
+      "share",
+      "care",
+      "bare",
+      "spare",
+      "scare"
+     ],
+     "final": true
+    },
+    {
+     "grapheme": "ear",
+     "ipa": [
+      "ɛr"
+     ],
+     "key": "bear",
+     "words": [
+      "bear",
+      "pear",
+      "wear",
+      "tear",
+      "swear"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: are, ear đọc /ɛr/. Ôn và đọc trôi: -s.",
+   "review": [
+    "-s"
+   ]
+  },
+  {
+   "n": 53,
+   "new": [
+    {
+     "grapheme": "oor",
+     "ipa": [
+      "ɔr"
+     ],
+     "key": "door",
+     "words": [
+      "door",
+      "floor",
+      "poor"
+     ]
+    },
+    {
+     "grapheme": "our",
+     "ipa": [
+      "ɔr"
+     ],
+     "key": "four",
+     "words": [
+      "four",
+      "pour",
+      "your",
+      "court",
+      "mourn"
+     ]
+    },
+    {
+     "grapheme": "oar",
+     "ipa": [
+      "ɔr"
+     ],
+     "key": "board",
+     "words": [
+      "board",
+      "roar",
+      "soar",
+      "boar"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: oor, our, oar đọc /ɔr/. Ôn và đọc trôi: -er, -est.",
+   "review": [
+    "-er",
+    "-est"
+   ]
+  },
+  {
+   "n": 54,
+   "new": [
+    {
+     "grapheme": "wa",
+     "ipa": [
+      "w ɑ"
+     ],
+     "key": "want",
+     "words": [
+      "want",
+      "wash",
+      "watch",
+      "swap",
+      "wasp"
+     ]
+    },
+    {
+     "grapheme": "war",
+     "ipa": [
+      "w ɔr"
+     ],
+     "key": "warm",
+     "words": [
+      "warm",
+      "war",
+      "ward",
+      "swarm"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: wa, war (want, warm). Ôn và đọc trôi: -ful, -less, -ly.",
+   "review": [
+    "-ful",
+    "-less",
+    "-ly"
+   ]
+  },
+  {
+   "n": 55,
+   "new": [
+    {
+     "grapheme": "ce",
+     "ipa": [
+      "s"
+     ],
+     "key": "fence",
+     "words": [
+      "fence",
+      "dance",
+      "piece",
+      "voice",
+      "since"
+     ],
+     "final": true
+    },
+    {
+     "grapheme": "se",
+     "ipa": [
+      "s",
+      "z"
+     ],
+     "key": "house",
+     "words": [
+      "house",
+      "loose",
+      "goose",
+      "nurse",
+      "cheese"
+     ],
+     "final": true
+    },
+    {
+     "grapheme": "ve",
+     "ipa": [
+      "v"
+     ],
+     "key": "give",
+     "words": [
+      "give",
+      "have",
+      "glove",
+      "leave",
+      "live"
+     ],
+     "final": true
+    },
+    {
+     "grapheme": "ge",
+     "ipa": [
+      "dʒ"
+     ],
+     "key": "large",
+     "words": [
+      "large",
+      "hinge",
+      "charge",
+      "barge",
+      "plunge"
+     ],
+     "final": true
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: ce, se, ve, ge cuối từ. Ôn và đọc trôi: c, g.",
+   "review": [
+    "c",
+    "g"
+   ]
+  },
+  {
+   "n": 56,
+   "new": [
+    {
+     "grapheme": "i",
+     "ipa": [
+      "aɪ"
+     ],
+     "key": "find",
+     "words": [
+      "find",
+      "kind",
+      "mind",
+      "wild",
+      "behind"
+     ]
+    },
+    {
+     "grapheme": "a",
+     "ipa": [
+      "eɪ"
+     ],
+     "key": "table",
+     "words": [
+      "table",
+      "paper",
+      "baby",
+      "lazy",
+      "bacon"
+     ]
+    },
+    {
+     "grapheme": "e",
+     "ipa": [
+      "i"
+     ],
+     "key": "even",
+     "words": [
+      "even",
+      "be",
+      "me",
+      "she",
+      "secret"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: i, a, e, o đọc như tên chữ (find, table, even, go). Ôn và đọc trôi: wh, ph.",
+   "review": [
+    "wh",
+    "ph"
+   ]
+  },
+  {
+   "n": 57,
+   "new": [
+    {
+     "grapheme": "mb",
+     "ipa": [
+      "m"
+     ],
+     "key": "thumb",
+     "words": [
+      "thumb",
+      "crumb",
+      "lamb",
+      "climb",
+      "comb"
+     ]
+    },
+    {
+     "grapheme": "augh",
+     "ipa": [
+      "ɔ",
+      "ɑ"
+     ],
+     "key": "caught",
+     "words": [
+      "caught",
+      "taught",
+      "daughter",
+      "naughty"
+     ]
+    },
+    {
+     "grapheme": "ew",
+     "ipa": [
+      "j u"
+     ],
+     "key": "few",
+     "words": [
+      "few",
+      "new",
+      "nephew"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: mb, augh, ew /ju/. Ôn và đọc trôi: ay, a-e, ai.",
+   "review": [
+    "ay",
+    "a-e",
+    "ai"
+   ]
+  },
+  {
+   "n": 58,
+   "new": [
+    {
+     "grapheme": "o",
+     "ipa": [
+      "u"
+     ],
+     "key": "do",
+     "words": [
+      "do",
+      "to",
+      "into",
+      "onto",
+      "move"
+     ]
+    },
+    {
+     "grapheme": "oe",
+     "ipa": [
+      "u"
+     ],
+     "key": "shoe",
+     "words": [
+      "shoe",
+      "shoes",
+      "canoe"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: o, oe đọc /u/ (do, shoe). Ôn và đọc trôi: ea, ee, e-e, ey.",
+   "review": [
+    "ea",
+    "ee",
+    "e-e",
+    "ey"
+   ]
+  },
+  {
+   "n": 59,
+   "new": [
+    {
+     "grapheme": "ui",
+     "ipa": [
+      "u"
+     ],
+     "key": "fruit",
+     "words": [
+      "fruit",
+      "juice",
+      "suit",
+      "bruise"
+     ]
+    },
+    {
+     "grapheme": "eigh",
+     "ipa": [
+      "eɪ"
+     ],
+     "key": "eight",
+     "words": [
+      "eight",
+      "weigh",
+      "neighbor",
+      "sleigh"
+     ]
+    }
+   ],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Cách viết mới: ui, eigh. Ôn và đọc trôi: ie, i-e, igh, y.",
+   "review": [
+    "ie",
+    "i-e",
+    "igh",
+    "y"
+   ]
+  },
+  {
+   "n": 60,
+   "new": [],
+   "affixes": [],
+   "tricky": [
+    "been",
+    "break",
+    "buy",
+    "done",
+    "folks",
+    "gone",
+    "guard",
+    "guest",
+    "height",
+    "idea",
+    "salt",
+    "scene",
+    "sew",
+    "straight",
+    "taste",
+    "toe",
+    "wolf"
+   ],
+   "focus_vi": "Ôn và đọc trôi: oa, ow, o-e, o.",
+   "review": [
+    "oa",
+    "ow",
+    "o-e",
+    "o"
+   ]
+  },
+  {
+   "n": 61,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: oo, ue, ew, u-e.",
+   "review": [
+    "oo",
+    "ue",
+    "ew",
+    "u-e"
+   ]
+  },
+  {
+   "n": 62,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ir, ur, er.",
+   "review": [
+    "ir",
+    "ur",
+    "er"
+   ]
+  },
+  {
+   "n": 63,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: aw, au.",
+   "review": [
+    "aw",
+    "au"
+   ]
+  },
+  {
+   "n": 64,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ou, ow.",
+   "review": [
+    "ou",
+    "ow"
+   ]
+  },
+  {
+   "n": 65,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: oi, oy.",
+   "review": [
+    "oi",
+    "oy"
+   ]
+  },
+  {
+   "n": 66,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: -ed.",
+   "review": [
+    "-ed"
+   ]
+  },
+  {
+   "n": 67,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: -ing.",
+   "review": [
+    "-ing"
+   ]
+  },
+  {
+   "n": 68,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: -s.",
+   "review": [
+    "-s"
+   ]
+  },
+  {
+   "n": 69,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: -er, -est.",
+   "review": [
+    "-er",
+    "-est"
+   ]
+  },
+  {
+   "n": 70,
+   "new": [],
+   "affixes": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: -ful, -less, -ly.",
+   "review": [
+    "-ful",
+    "-less",
+    "-ly"
+   ]
+  }
+ ]
+}

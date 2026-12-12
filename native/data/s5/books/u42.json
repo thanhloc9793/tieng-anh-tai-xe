@@ -1,0 +1,653 @@
+{
+ "unit": 42,
+ "title": "The Long Way Home",
+ "kind": "City fiction",
+ "names": [
+  "Mai",
+  "Lan",
+  "An",
+  "River Street"
+ ],
+ "keys": [
+  "Mai's city driving job",
+  "Lan's forgotten cloth bag",
+  "Lan's long walk home",
+  "A paying ride first",
+  "The ride in rain",
+  "An honest talk",
+  "Three people share",
+  "Money for new tires"
+ ],
+ "journal": [
+  "Why do you think Mai waits while Lan looks for her key?",
+  "Think of a time a customer left something in your vehicle. What did you do, or what would you do if it happened?",
+  "How does Mai feel when she has to choose between a paying ride and picking up Lan?",
+  "When someone asks you for a cheaper ride in your city, what do you say?"
+ ],
+ "opinion": [
+  "Do you think it was kind of Mai to wait while Lan looked for her key? Why?",
+  "Do you think Mai was right to open the bag to find out whose it was? Why?",
+  "Do you think Mai was right to take the paying ride first? Why?",
+  "Do you think Lan and the people she works with should all pay the same amount? Why?"
+ ],
+ "summary_prompt": "Summarize the whole story in your own words, from the bag Mai finds to the ride she and Lan work out.",
+ "model_summary": "Mai drives people around a big city. One night, she takes Lan home and later finds Lan's cloth bag under the back seat. When Mai brings it back, she meets Lan's daughter, An. Mai learns that Lan often has a long walk home after work. She offers Lan a ride the next night. It rains hard, and Mai takes a paying customer across town first because she needs money for new tires. She still comes back for Lan and takes her home for free. Lan wants more rides, but she can only pay what she usually spends on the bus. Mai explains what the drive costs her. Lan finds two people at work who live near her, and they share the ride and the cost. Mai makes enough to finish paying for her tires, and all three riders book another ride for the next Friday.",
+ "chapters": [
+  {
+   "id": "s5-u42-c1",
+   "n": 1,
+   "title": "The Last Ride",
+   "pages": [
+    {
+     "text": "At the end of a long day, Mai liked to get paid to go home.\nShe drove people around the city. All day, she went where they wanted to go. A man took her across town to buy a chair. Two women took her back across town to have lunch. By seven, Mai had been over the same bridge four times, and she could see the lights on it from where she sat in traffic.\nShe had one rule for her last ride. It had to take her close to home. If someone wanted to go past the airport, she would let another driver take them. She had done that ride once at the end of the day. By the time she got home, it was too late to eat. She had stood in front of the open fridge, eaten two pieces of cold chicken, and gone to bed.\nTonight she had rice and soup at home. All she had to do was warm them up.\nMai stopped beside a store and took a drink of water. Across the street, a man was closing a shop. He had one hand on the door and a phone in the other."
+    },
+    {
+     "text": "“Tell him I'm coming,” he said. “And tell him to leave me some cake this time.”\nMai smiled. She looked at the map on her phone. From here, it would take twenty minutes to get home. She could go now and be there in time to call her sister before her sister put the kids to bed. Or she could wait five more minutes and see if there was one last ride.\nShe decided to wait. She had paid for gas that morning. It had cost more than she thought it would.\nA woman on the sidewalk put down two large bags. She looked at her phone, then up at Mai's car. Mai's phone lit up with a new ride. The woman was right outside her window, and she wanted to go to River Street. Mai took the ride.\nThe woman opened the back door and lifted one bag onto the seat. The other bag was still on the ground. She looked down at it for a second, as if she had hoped it might get into the car on its own."
+    },
+    {
+     "text": "“Let me get that one,” Mai said.\n“Oh, thanks. Can you hold it from the bottom? The handle's about to go.”\nThe bag was heavier than it looked. Mai lifted it with both hands. Something inside made a soft sound when she set it down.\n“That's the rice,” the woman said. “My daughter said we only needed a small bag. Then I saw the price of the big one.”\nMai shut the door and got back in. Her phone showed the passenger's name. “Lan?”\n“That's me. River Street, please. The end by the river, where the road gets narrow.”\n“I know it. I live a few streets over.”\n“Oh, good,” Lan said. “I always feel bad when I take someone far from home at this hour.”\n“Tonight you're taking me almost all the way there.”\nFor the first few minutes, neither of them said much. Mai moved forward a little, then stopped. The next time she looked in the mirror, Lan had her head back and her eyes closed. Mai turned the radio down. She knew what it was like to sit down after a long day and feel how tired you were all at once."
+    },
+    {
+     "text": "At a red light, the smell of warm bread came in through the window. A man walked past with a paper bag against his chest. Mai had been thinking about her soup all evening. Now she wished she had some bread to eat with it.\n“Are we near the bridge?” Lan asked.\n“One more light.”\n“I thought so. I could smell the bread.”\n“You know the way with your eyes closed.”\n“Only this part.” Lan sat up. “I used to buy bread there on Fridays. One day my daughter asked why I always came home with half a piece.”\n“What did you tell her?”\n“That she should try walking home with warm bread and see how much she had left.”\nBy the time they reached River Street, Lan was sitting forward with a hand on each bag. She pointed to a blue door with a light above it.\n“Right there, if you can get close to the curb.”\nMai pulled in beside the door. There was just enough room for another car to get past. Lan opened her bag and moved a few things around. She took out a phone, a little book, and a pair of glasses. She set them all on her knees."
+    },
+    {
+     "text": "“Could you wait until I find my key?”\n“Sure,” Mai said.\n“I had it this morning. I remember because I had to come back for my phone.”\nMai put the car in park and took her foot off the brake. Lan opened a small pocket on the side of the bag. The zipper caught on something. She pulled it one way and then the other, but it would only move a little.\n“Here,” Mai said. She turned on the light inside the car. “Now you can see what's in the way.”\nA piece of paper was stuck in the zipper. Lan pulled it free, opened the pocket, and put two fingers inside. When she took them out again, she was holding a single key.\n“Found it,” she said. “I was about to call my daughter, but she's had a long day too.”\nLan got out of the car and carried the first bag to the door. Mai brought the second one. It was only a few steps, but she was glad Lan hadn't tried to carry both at once. There was a loose stone just before the door. It moved under Mai's shoe."
+    },
+    {
+     "text": "“Watch that,” Lan said, a little too late. “I keep saying I'll fix it.”\n“I have a step like that at my place.”\n“Did you fix yours?”\n“No,” said Mai. “I got good at stepping over it.”\nLan laughed and put the key in the door. “Thanks for waiting. Go get your dinner.”\nMai went back to the car. As she drove away, she saw the blue door close in her mirror.\nMai's own street was quiet. A few windows were open above the little stores, and someone was washing dishes. She could hear the plates touch as she parked. The sound made her think of evenings when she was a girl and her mother let the dishes sit in the sink until the TV show was over.\nShe sent her sister a short message. “Just got home. Are the kids still up?”\nThe answer came as she reached for her coat. “One is. He says he's too tired to sleep.”\n“Tell him I know the feeling.”\nMai got out and opened the back door to check the seat. She did that every night. People often left things behind. Most days it was an empty water bottle or a piece of paper with a phone number on it. Once she had found one small red shoe. A father had called about it before she even got home. He said his little girl wouldn't take off the other one until he found it."
+    },
+    {
+     "text": "There were a few grains of rice on the back seat. Mai picked them up and dropped them into her hand. When she bent down to see if any had fallen on the floor, she saw something under the seat. She reached in and pulled out a small cloth bag.\nIt was dark blue, with a short handle. Mai had cleaned the floor while she waited for a ride just before Lan's, and the bag hadn't been there then. She looked at the empty seat. She could still see Lan leaning forward, feeling for her key with one hand while she held her glasses in the other.\nMai thought about driving back. It would only take a few minutes. But Lan might be eating by now, or standing under a hot shower with the door shut. Mai put the bag on top of her coat and carried both inside.\nShe set it on the kitchen table, where she would see it in the morning. Then she got out a bowl for her soup."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "traffic",
+     "def": "Cars, buses, and trucks on the road."
+    },
+    {
+     "word": "sidewalk",
+     "def": "A path for people to walk on beside a road."
+    },
+    {
+     "word": "passenger",
+     "def": "Someone who rides in a car, bus, or train while someone else drives."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between a road and the path beside it."
+    },
+    {
+     "word": "zipper",
+     "def": "A part of a bag or coat that you pull to open or close it."
+    },
+    {
+     "word": "grains",
+     "def": "Small pieces like the ones in a bag of rice."
+    },
+    {
+     "word": "cloth",
+     "def": "Soft material used to make things like shirts and bags."
+    }
+   ],
+   "read_aloud": "For the first few minutes, neither of them said much. Mai moved forward a little, then stopped. The next time she looked in the mirror, Lan had her head back and her eyes closed. Mai turned the radio down. She knew what it was like to sit down after a long day and feel how tired you were all at once.",
+   "questions": [
+    {
+     "q": "What does Mai look for in her last ride of the day?",
+     "choices": [
+      "A ride across the bridge",
+      "A ride to the airport",
+      "A ride that takes her near home",
+      "A ride with two people"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Lan buy the big bag of rice?",
+     "choices": [
+      "She likes the price.",
+      "Her daughter asks for it.",
+      "She plans to give it to Mai.",
+      "The small bags are gone."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What tells Lan that they are near the bridge?",
+     "choices": [
+      "The lights on the bridge",
+      "A song on the radio",
+      "The sound of the river",
+      "The smell of warm bread"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Lan ask Mai to wait at the blue door?",
+     "choices": [
+      "She wants to call her daughter.",
+      "She needs to find her key.",
+      "She wants to fix a loose stone.",
+      "She needs to find her phone."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mai find under the seat after she gets home?",
+     "choices": [
+      "A pair of glasses",
+      "A small cloth bag",
+      "A single red shoe",
+      "A piece of paper"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "One last ride",
+    "Lan's two heavy bags",
+    "Warm bread near the bridge",
+    "The blue door",
+    "Lan finds her key",
+    "Bag under the seat"
+   ],
+   "dictation": [
+    "Lan got out of the car and carried the first bag to the door.",
+    "It was dark blue, with a short handle.",
+    "It had to take her close to home."
+   ]
+  },
+  {
+   "id": "s5-u42-c2",
+   "n": 2,
+   "title": "The Bag Under the Seat",
+   "pages": [
+    {
+     "text": "Mai took her coffee out to the car the next morning. A man was washing the front steps across the street. Every time he sent water down the steps, the little brown dog at his feet jumped back. The man said, \"You do this every morning. When are you going to learn?\"\nMai smiled and opened the back door of her car. The night before, she had found a small cloth bag under the seat. She had been too tired to do more than set it on the seat and shut the door. Now she had a few minutes before her first ride.\nShe put her coffee on the roof and opened the bag. Inside was a blue lunch box with a white lid. There was a dark stain on one corner of the lid. Mai turned the box over to look for a name. Under the box, at the bottom of the bag, she found a photo.\nIt took Mai a second to know the woman in the photo. It was Lan, the woman she had driven to River Street the night before. In the car, Lan had looked tired. In the photo, she was laughing so hard that her eyes were almost shut. A young woman beside her was holding a cake with both hands. The young woman looked as if she was trying very hard to laugh without dropping it."
+    },
+    {
+     "text": "Mai turned the photo over. Someone had written, \"Mom, I made it all the way up the stairs with this cake. You could at least look at the camera.\"\nMai read the words twice and laughed. Then her phone rang. A man wanted a ride to the train station. She put the photo back under the lunch box and set the bag on the front seat, where she could see it. She was halfway into the driver's seat when she remembered her coffee.\nThe man going to the station wanted to know if they could get there in ten minutes. Mai told him they could try. At the first red light, he called someone and said he would be there in five. At the next red light, he called again and said ten.\nThey got there in twelve. He thanked her and ran toward the doors, then came back for the book he had left next to him.\n\"I do this all the time,\" he said.\n\"People do,\" Mai said. She touched the cloth bag on the front seat."
+    },
+    {
+     "text": "Two rides later, a woman asked Mai to drop her off near River Street. Mai had planned to stop for lunch, but there was time to go by Lan's place first. She knew the door by the small white chair beside it. The night before, Lan had set both heavy bags on that chair to look for her key. Now there was a pair of wet shoes on it. Mai took the bag from the car and knocked.\nThe young woman from the photo opened the door. She had one shoe on and one in her hand.\n\"Is Lan home?\" Mai asked.\n\"She's at work. I'm her daughter, An.\" She looked down at the bag in Mai's hand. \"Oh, you found it. Were you the one who drove her home?\"\nMai said she was. An stepped back to let her in and put her shoe down by the door.\n\"She takes that lunch box every day,\" An said, picking up the bag from the kitchen table. \"This morning she spent ten minutes looking for it. I told her she could take my green one. She said the lid comes off.\""
+    },
+    {
+     "text": "\"Does it?\"\n\"Once. Three years ago. And only because I sat on it.\"\nAn took out the blue box. When she saw the photo, she held it by the edges. \"I wondered where this went. That's my first cake. See how I'm holding it? One side was coming down the whole time.\"\nAn set the photo on the counter, next to a cup with a broken handle. Above it hung a clean apron on a hook. An said Lan worked in the kitchen at a place that sold hot meals. Some days she made soup. On busy days she did whatever needed doing. Tonight she would be there until the kitchen closed.\n\"Was that why she had so much to carry last night?\" Mai asked.\n\"She stopped at the store on the way home. I told her I'd go today, but she saw fruit on sale.\" An opened the door of the fridge. There were oranges on two shelves. \"She said she only bought a few.\"\nMai looked at the oranges. \"Did she walk to the store with both bags?\""
+    },
+    {
+     "text": "\"She got a bus part of the way last night. If she works the late shift, she walks the whole way home. The last bus leaves ten minutes before she gets out.\"\n\"How long a walk is it?\"\n\"About forty-five minutes. A little more when her feet hurt.\"\nMai knew the place where Lan worked. She had picked up someone there once and had to go a long way past it just to turn the car around. On foot there was a bridge you could cross, but that still left a lot of city on the other side.\n\"I used to meet her by the bridge,\" An said. \"We'd walk the rest together. Now I start work at six in the morning. If I leave the hall light on, she turns it off when she comes in. Some nights that's how I know she's home. I wake up and the light's gone.\"\nA bus went by outside, and the cups on the counter shook a little. Mai thought about the night before. Lan had asked her to wait while she looked for her key. She had asked so softly that Mai had almost missed it."
+    },
+    {
+     "text": "\"Does she work late tomorrow too?\" Mai asked.\nAn nodded. \"She's off at eleven twenty. Why?\"\n\"I could pick her up tomorrow night,\" Mai said. \"I live close to here. I can make hers my last ride.\"\nAn put her hand on the back of a chair. \"She'll say it's too much trouble.\"\n\"She can tell me that herself. Is she free for a minute now?\"\nAn looked at the clock and took her phone out of her pocket. \"If she hasn't started making the soup.\"\nLan answered on the third ring. An told her about the bag and then handed the phone to Mai. In the kitchen where Lan worked, someone called out for more bowls.\n\"You came all that way for my lunch box?\" Lan said.\n\"I had a ride near here. An tells me you get out at eleven twenty tomorrow. I can pick you up.\"\n\"Oh, Mai. I'll be fine. I know the way.\"\n\"I'm sure you do. Where should I wait?\"\nFor a moment Mai heard only the sound of dishes. Then Lan said, \"There's a side door. I'll leave the light on over it so you can see me.\""
+    },
+    {
+     "text": "Lan gave Mai her number. Before she hung up, she called, \"An? Ask her if she wants an orange.\"\n\"I can hear you, Mom,\" An called back. She put two oranges into a paper bag and folded the top down. \"One for now and one for when you find out how good the first one was.\"\nOn the steps, Mai opened the paper bag and took one out. Across River Street, a man was standing at the bus stop with a bunch of flowers held flat across his hands. A bus pulled up, and he turned the flowers sideways to get them safely through the door.\nMai had time to eat the orange before her next ride. She sat in the car with the window open and peeled it slowly. It was sweet, and a drop of juice ran down to her wrist. She put the other orange on the front seat, in the spot where Lan's bag had been. Then she set a note on her phone for the next night. Eleven twenty. Side door."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stain",
+     "def": "A mark that is hard to wash off."
+    },
+    {
+     "word": "counter",
+     "def": "A long, high place in a kitchen where you put things or make food."
+    },
+    {
+     "word": "apron",
+     "def": "Something you wear over the front of your clothes to keep them clean."
+    },
+    {
+     "word": "shift",
+     "def": "The hours a person works in a day or night."
+    },
+    {
+     "word": "folded",
+     "def": "Bent one part over another."
+    },
+    {
+     "word": "peeled",
+     "def": "Took off the outside skin of a fruit or other food."
+    }
+   ],
+   "read_aloud": "Mai had time to eat the orange before her next ride. She sat in the car with the window open and peeled it slowly. It was sweet, and a drop of juice ran down to her wrist. She put the other orange on the front seat, in the spot where Lan's bag had been.",
+   "questions": [
+    {
+     "q": "What does Mai find inside the cloth bag?",
+     "choices": [
+      "A key and a phone",
+      "A lunch box and a photo",
+      "Two oranges and a cup",
+      "A book and a photo"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who opens the door on River Street?",
+     "choices": [
+      "Lan's sister",
+      "The man with the flowers",
+      "Lan",
+      "Lan's daughter"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Lan walk all the way home after a late shift?",
+     "choices": [
+      "The last bus leaves before she gets out.",
+      "She wants to buy fruit on the way.",
+      "An waits for her at the bus stop.",
+      "She lives next to the kitchen."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When does Mai offer to pick Lan up?",
+     "choices": [
+      "That afternoon",
+      "That night",
+      "The next night",
+      "The next morning"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Lan tell Mai to wait?",
+     "choices": [
+      "By the bridge",
+      "At the side door",
+      "At the bus stop",
+      "By the white chair"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai opens the bag",
+    "Lan in the photo",
+    "Back to River Street",
+    "An answers the door",
+    "Lan's long walk home",
+    "A ride tomorrow night"
+   ],
+   "dictation": [
+    "Mai took her coffee out to the car the next morning.",
+    "An set the photo on the counter, next to a cup with a broken handle.",
+    "Mai had time to eat the orange before her next ride."
+   ]
+  },
+  {
+   "id": "s5-u42-c3",
+   "n": 3,
+   "title": "In the Rain",
+   "pages": [
+    {
+     "text": "Mai had just finished her last ride for the day. She was two streets from the place where Lan worked. The clock on the car showed nine twenty. Lan would come out at nine thirty, and Mai meant to be there when she opened the door.\nThen the rain came down so hard that Mai could hardly see the red lights of the car in front of her. She turned the wipers all the way up. The cars moved a little, stopped, and moved a little more.\nMai looked at the clock again. She had gone half a street in six minutes.\nHer phone lit up. A man a block away was asking for a ride across town. Mai could see how much the trip would pay. In the rain, it might take an hour.\nThat morning, a man at the car shop had shown her the front tires. He had run his finger over one of them and said, \"See how smooth that is? I'd get new ones soon.\"\nMai had put some money away for the tires, but she still needed more. She looked at what the ride would pay, then at the line of cars between her and Lan's work. She took the ride."
+    },
+    {
+     "text": "She pulled into an empty space and called Lan. She heard people talking and dishes being put away. Then a door shut, and the voices went soft.\n\"Mai? I'm almost done.\"\n\"I'm going to be late,\" Mai said. \"I've got a ride to the other side of town. I should have called you before I took it.\"\n\"How late?\"\nMai looked at the rain running down the side of her window. \"Maybe an hour. I'm sorry.\"\nLan took a moment to answer. \"Go on home when you're done. I'll see about the bus.\"\n\"Are you sure?\"\n\"I've been getting home from here for eleven years,\" Lan said. \"I think I can make it twelve.\"\nMai could hear the smile in her voice. She almost asked Lan to call when she got home. Then someone knocked on the car window.\nThe man who had asked for the ride was holding a paper bag against his chest. Mai opened the door for him from inside. He got in and set the bag on his knees.\n\"It's a cake,\" he said. \"My daughter's birthday was yesterday. She told me she'd give me one more day.\""
+    },
+    {
+     "text": "\"How old is she?\"\n\"Thirty.\" He looked down at the bag. \"She said I could leave it at her door if I got there after ten. I think she'd still come down.\"\nThey went two blocks in ten minutes. At the next corner, a van sent water up over the window. The man held the bag a little higher, even though the water was outside. Mai saw him do it and kept her eyes on the road so he wouldn't see her laugh.\nA few blocks later they came to a wide puddle. The car ahead went through it, and the water came up past the bottom of its doors.\n\"I'm going around,\" Mai said. She turned right. The man looked at his phone, then put it away.\nThe smaller streets were slow too. At one light they waited while two people in work clothes carried a box of food across the street. One held a coat over the box. The other had both hands under it.\n\"That'll be me in a minute,\" the man said.\nIt was ten fifteen when they got to his daughter's building. A woman in slippers stood just inside the glass door. The man saw her and got out so fast he left the cake on the seat."
+    },
+    {
+     "text": "Mai rolled down the window. \"How do you feel about going back for it next year?\"\nHe turned, saw what she was holding up, and ran back. This time he held the bag over his own head. His daughter laughed and opened the door wide for him.\nMai pulled over under a streetlight. The trip had paid what she had hoped it would. She took a moment to look at the number on her phone. Then she saw a message from An. It had come in twenty minutes earlier.\n\"Is Mom with you?\"\nMai called Lan first. Lan picked up after two rings.\n\"Did you get on the bus?\" Mai asked.\n\"I got as far as the stop. A man there said the street by the bridge is flooded. The buses have stopped coming this way.\"\n\"Where are you now?\"\n\"Back at work. Outside. The doors are locked.\"\nMai looked down the street. If she took a left at the next light, she could be home in ten minutes. She could almost feel the dry shirt she would put on when she got there."
+    },
+    {
+     "text": "\"I'm coming back for you,\" she said.\n\"Mai, you're all the way across town.\"\n\"I know. Are you anywhere dry?\"\n\"There's an awning over the door. It's good if I stand close to the wall.\"\nMai remembered the high water at the corner. She asked Lan which streets she could still get through. Lan told her to take the road by the hospital. One of the people from work had just gone home that way.\nBefore she pulled out, Mai sent An a message. \"I found her. I'm on my way.\"\nThe road by the hospital was open, but a line of cars stretched past the front doors. Mai waited behind a bus with no one on it. Its lights made two long red lines in the water on the road.\nThe rain was lighter by the time Mai reached Lan's work. She almost drove past. The lights were off, and Lan was standing so close to the wall that Mai saw the two heavy bags at her feet first.\nLan lifted one bag. Mai got out and took the other."
+    },
+    {
+     "text": "\"What's in here?\" Mai asked. \"The big pot from work?\"\n\"Two cabbages. They were cheap. They were also a lot lighter before I had to carry them to the bus stop and back.\"\nLan got in the front this time. She set her bags between her feet. Then she pulled the little cloth bag out of one of them and held it up.\n\"Look,\" she said. \"I can learn.\"\nMai laughed, and Lan put the bag on her knees, where she could keep one hand on it.\nFor a while, neither of them said much. Lan held her hands up to the warm air coming from the car. At a red light, Mai moved the bottle of water between the seats so Lan would have a place to set her lunch box if she wanted to.\n\"Did An call you?\" Lan asked.\n\"She sent me a message.\"\n\"She calls if I'm five minutes late. When she was fifteen, she used to come home at any hour she liked. If I asked where she'd been, she'd say, 'Out.'\"\n\"What do you tell her when she asks now?\""
+    },
+    {
+     "text": "Lan took her phone out. \"I tell her everything. It drives her crazy.\"\nMai heard Lan start to leave a voice message. \"I'm with Mai. We're on the road by the hospital. I've got both cabbages. One of them is for you, so don't tell me you have no room in the fridge.\"\nShe put the phone back in her bag. A moment later it rang. She looked at Mai and said, \"See? She has room.\" Then she picked up.\nAt the end of the call, Lan told An to leave the light on by the front door. Then she put her phone away and looked out the window.\n\"Do you always work this late?\" she asked.\n\"Most nights I'm home by now. I try to end up on my side of town. Tonight I got pretty close once.\"\nLan looked over at her. \"By the hospital?\"\n\"Just before I came back for you.\"\nThey passed a man standing under a shop light, shaking water out of his shoes. Farther on, a woman opened the door of a small store and brought in a chair that had been sitting out in the rain. Mai knew they were close to River Street when she saw the trees along the road. Last night she had come from the other end, and she couldn't remember which corner to take.\nLan reached into her bag again. This time she brought out her wallet. \"What do I owe you?\"\nMai slowed down at the next corner. \"Tonight, just tell me where to turn.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wipers",
+     "def": "The long parts that move across a car's front window to clear away rain."
+    },
+    {
+     "word": "tires",
+     "def": "The thick black rings around the wheels of a car."
+    },
+    {
+     "word": "puddle",
+     "def": "A pool of water on the ground, often left by rain."
+    },
+    {
+     "word": "slippers",
+     "def": "Soft shoes people often wear inside their homes."
+    },
+    {
+     "word": "flooded",
+     "def": "Covered with water where there is usually dry ground."
+    },
+    {
+     "word": "awning",
+     "def": "A cover that sticks out over a door or window to keep off rain or sun."
+    },
+    {
+     "word": "cabbages",
+     "def": "Round plants with many leaves that people eat."
+    },
+    {
+     "word": "fridge",
+     "def": "A place in the kitchen that keeps food cold."
+    },
+    {
+     "word": "wallet",
+     "def": "A small case people carry money and cards in."
+    }
+   ],
+   "read_aloud": "For a while, neither of them said much. Lan held her hands up to the warm air coming from the car. At a red light, Mai moved the bottle of water between the seats so Lan would have a place to set her lunch box if she wanted to.",
+   "questions": [
+    {
+     "q": "Why did Mai take the long ride across town?",
+     "choices": [
+      "She wanted to buy a cake.",
+      "She needed money for new tires.",
+      "She lived near the man's daughter.",
+      "She had finished driving Lan home."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the man leave on the back seat when he first got out?",
+     "choices": [
+      "His phone",
+      "His coat",
+      "His wallet",
+      "His daughter's cake"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why had the buses stopped coming near Lan's work?",
+     "choices": [
+      "The street by the bridge was flooded.",
+      "A car was blocking the hospital doors.",
+      "The drivers were eating dinner.",
+      "The buses were all full."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where was Lan when Mai came back for her?",
+     "choices": [
+      "At the bus stop",
+      "Inside the hospital",
+      "Outside her work",
+      "At home with An"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai ask Lan to do instead of paying that night?",
+     "choices": [
+      "Give her a cabbage",
+      "Tell her where to turn",
+      "Bring her a lunch box",
+      "Call the car shop"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rain slows the cars",
+    "Money for new tires",
+    "A ride across town",
+    "No bus for Lan",
+    "Mai comes back",
+    "Lan shows the way"
+   ],
+   "dictation": [
+    "The man who had asked for the ride was holding a paper bag against his chest.",
+    "The rain was lighter by the time Mai reached Lan's work.",
+    "Mai remembered the high water at the corner."
+   ]
+  },
+  {
+   "id": "s5-u42-c4",
+   "n": 4,
+   "title": "What a Ride Costs",
+   "pages": [
+    {
+     "text": "“Left here,” Lan said. “The big tree is on the corner. You can just see it.”\nMai turned onto River Street. The rain was soft now, but water still ran along the side of the road. A paper cup went past the car as fast as a little boat.\n“There goes somebody's dinner,” Lan said.\n“Just the cup, I hope.”\nThey both laughed. Then Mai pulled up in front of Lan's building and put the car in park. One light was on above the door. An had left it on for her mother.\nLan put her hand on the door but did not open it. “Can I ask you something before I go in?”\n“Sure.”\n“Could you pick me up after every late shift? I could give you what I spend on the bus. I know you said I didn't owe you anything tonight, but I can't keep getting in your car and saying thank you.”\nMai left both hands on the wheel.\nThe word yes was right there. Mai could almost hear herself say it. Then Lan would get out and go up to a warm room, and Mai could go home and take off her wet shoes. It would be such an easy thing to say."
+    },
+    {
+     "text": "“How often do you work late?” she asked.\n“Three nights most weeks. Sometimes four. Friday is the worst. The last bus leaves before we finish.”\n“And what's the bus fare?”\n“Two dollars.” Lan rubbed a spot on the knee of her pants. “I know it sounds small when I say it out loud.”\n“Two dollars buys you a ride on the bus,” Mai said. “It makes sense that you'd start there.”\n“I could have it ready in my hand. You wouldn't have to wait while I look for it.”\nMai smiled. “You really hate making people wait, don't you?”\n“Only people with cars. When An takes too long to get out the door, I make sure she hears about it.”\nMai looked at the clock on the dash. She had been ready to go home nearly an hour ago. Some of that time was because of the rain. But even on a dry night, the trip would take her well out of her way.\n“From my place to your work is about twenty minutes,” she said. “Then it's another fifteen to River Street, and ten more before I get home. That's if all the lights are good to me.”"
+    },
+    {
+     "text": "“Forty-five minutes,” Lan said.\n“About that. And I use nearly three dollars in gas for the whole trip.”\nLan turned to look out the window. Across the street a man in a white shirt bent down to clear wet leaves from a drain. He pulled out one dark handful and then another. The water began to move.\nMai let the quiet stay between them. She wanted to say they could forget about the gas. Then she thought of the receipt for the money she'd already paid toward her new tires. The rest was due when the tires came in.\nThe man across the street went inside. Lan was still looking at the place where he'd been.\n“Well, I can't pay for all that by myself.”\n“I know,” Mai said.\n“I could give you more than two once in a while. But three nights a week is twelve nights in a month. And then there are the weeks when it's four.”\nMai took her hands off the wheel. “What do you do on Fridays now?”\n“I walk. I take the bus route as far as the bridge. Then I cut through the streets behind the market.”"
+    },
+    {
+     "text": "“That's a long walk after you've been on your feet all night.”\n“It goes faster when I have someone to talk to. Binh walks with me as far as the bridge sometimes. He works with me. He keeps telling his wife he'll get home before she falls asleep.”\n“Does he live near here?”\n“Two streets over. He could come all the way with me, but he says the road by the river is shorter. He's probably right.”\n“Would Binh pay for a ride?” Mai asked.\nLan turned back from the window. “He might. You should hear him when his shoes get wet. You'd think the rain had come just for him.”\nMai laughed. “Do you know anyone else who comes this way?”\n“Thu does. She lives above the little food store at the far end of River Street. Her son picks her up when he can. When he can't, she waits at work for him to call. Last week she was still there when I left.”\n“So that's three of you, all going to the same part of town.”\nLan looked over her shoulder at the back seat. “There are three belts back there, right?”"
+    },
+    {
+     "text": "“Yes, but ask them if they want to come first. I don't want Binh to get in and find out you've spent his money for him.”\n“Oh, he'd tell me soon enough.” Lan reached into her bag for her phone, then looked at the time. “I'll ask them when I see them at work.”\nLan put her phone back. “How much would you need from the three of us?”\nMai looked down at her hands. Saying her own price felt different from reading a price someone else had set. She counted the money for gas first. Then she thought about the time and what she could earn on another ride.\n“Nine dollars for the trip,” she said at last. “That's three each, if all three of you come. I can do that if I'm dropping you all near here.”\n“Three each.” Lan said it again, a little louder. “That's one more than the bus. Binh might pay that just to keep his feet dry.”\n“And I'd need to know before I head over,” Mai said. “If someone has to stay late or gets another ride, call me. We can talk about what to do before I leave.”"
+    },
+    {
+     "text": "Lan nodded. “Sometimes Thu's son doesn't call until we're washing up. I'll ask her if she can tell him the plan that morning.”\nThe light above the door went out. A second later it came back on, and An stood in the doorway in her slippers. She hugged her arms to her chest and looked down the street. Lan waved through the window. An saw her and went back inside, leaving the door open a little.\n“I should go,” Lan said. “She'll be standing there in the cold.” But she still did not open the car door. “I thought you'd say yes when I asked. Then when you started counting the minutes, I thought you'd say no.”\n“I almost said yes.”\n“What stopped you?”\nMai looked down at the clock again. “I could say yes tonight and mean it. I wasn't sure how I'd feel on the fourth night.”\nLan sat with that for a moment. “I'd rather hear it now than stand outside work wondering if you're coming.”\nMai looked over at her. “If I tell you I'm coming, I'll come. You may have time to finish a cup of tea first, though.”"
+    },
+    {
+     "text": "“After tonight,” Lan said, “I'd make two cups.”\n“I'll ask them about Friday first,” Lan said. “We all finish at the same time that night. Well, we finish when the last pan is clean. That's close enough.”\n“Friday could work. Tell me what they say.”\nLan opened the door. Cool air came in, and Mai heard someone upstairs shut a window. Lan got out with her bag and stood with one hand on the open door.\n“Thanks for coming back for me tonight,” she said.\n“I'm glad you were still there.”\n“Where else was I going to go?” Lan said, and laughed as she shut the door.\nMai watched her go up the steps. An's hand came through the gap and pulled the door wide. For a moment Mai could see the two of them in the warm light, Lan taking off one wet shoe while An held her bag.\nThen Mai pulled away. At the corner she turned toward home. The streets were quiet enough that she could hear the water running under the bridge."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "dash",
+     "def": "the part in front of the driver where the car shows its speed and other things"
+    },
+    {
+     "word": "fare",
+     "def": "the money you pay for a ride"
+    },
+    {
+     "word": "drain",
+     "def": "a hole or pipe that lets water run away"
+    },
+    {
+     "word": "receipt",
+     "def": "a piece of paper that shows you paid for something"
+    },
+    {
+     "word": "route",
+     "def": "the way you go to get from one place to another"
+    }
+   ],
+   "read_aloud": "Lan opened the door. Cool air came in, and Mai heard someone upstairs shut a window. Lan got out with her bag and stood with one hand on the open door.\n“Thanks for coming back for me tonight,” she said.\n“I'm glad you were still there.”\n“Where else was I going to go?” Lan said, and laughed as she shut the door.",
+   "questions": [
+    {
+     "q": "What does Lan ask Mai to do?",
+     "choices": [
+      "Drive her to work",
+      "Pick her up after late shifts",
+      "Help her find her bag",
+      "Wait for the bus with her"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much does Lan usually pay for the bus?",
+     "choices": [
+      "Three dollars",
+      "Five dollars",
+      "Nine dollars",
+      "Two dollars"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "About how long would the whole trip take Mai?",
+     "choices": [
+      "Forty-five minutes",
+      "Twenty minutes",
+      "Fifteen minutes",
+      "Ten minutes"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who might share the ride with Lan?",
+     "choices": [
+      "An and Binh",
+      "An and Thu",
+      "Binh and Thu",
+      "Thu and her son"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What will Lan ask Binh and Thu about first?",
+     "choices": [
+      "Taking the bus on Friday",
+      "Sharing a ride on Friday",
+      "Working later on Friday",
+      "Walking to the market on Friday"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lan asks for rides",
+    "Two dollars for the bus",
+    "Mai counts time and gas",
+    "Too much for Lan",
+    "Binh and Thu live nearby",
+    "Three dollars each"
+   ],
+   "dictation": [
+    "But even on a dry night, the trip would take her well out of her way.",
+    "Lan got out with her bag and stood with one hand on the open door.",
+    "Then she thought about the time and what she could earn on another ride."
+   ]
+  },
+  {
+   "id": "s5-u42-c5",
+   "n": 5,
+   "title": "Room for Three",
+   "pages": [
+    {
+     "text": "On Friday, Mai ate dinner at her kitchen table with the money for her new tires beside her plate. She counted it once before she ate and once after, as if something might change while she was eating. She was still eight dollars short.\nAt ten thirty, she took her keys and went down to the car. A man waved to her from in front of the building. She had driven him home a few times.\n\"Are you free?\" he asked.\n\"I've got a ride at eleven. Where are you going?\"\nHe named a place on the other side of the river. On a good night she could get there and back in half an hour. On a Friday, she knew better.\n\"I can't get you there tonight,\" she said.\n\"Next time, then.\" He put his hands in his pockets and walked toward the main road.\nMai sat in the car for a moment. It was one thing to say no when she already had someone in the back seat. It felt different when all the seats were empty.\nMai got to Lan's work just as the last bus was pulling away. She watched it stop at the corner. One man ran up and got on, holding his dinner in a paper bag. Then the bus turned, and its red lights were gone."
+    },
+    {
+     "text": "Through the wide front window, Mai could see Lan and two other people still at work. One was a woman with short hair. The other was a man who kept lifting his glasses to rub his eyes. Lan saw the car and held up both hands to show that she still had work to do. Mai held up her cup of tea.\nAt eleven, the three of them came out together. Lan had her cloth bag under one arm and a coat over the other.\n\"Mai, this is Hoa, and that's Huy,\" she said. \"They both live near me. I told them six dollars each.\"\n\"The bus is five,\" Huy said.\n\"You're right,\" said Mai.\nHuy looked down the road where the bus had gone. \"And here I am arguing with the one person who still has a car out here. Six is fine.\"\nLan opened the back door. Hoa started to get in, then looked at Mai through the open door.\n\"Can I sit in front?\" she asked. \"I feel sick in the back sometimes.\"\n\"Of course,\" Mai said. She moved her cup so Hoa could put her water beside it."
+    },
+    {
+     "text": "Huy took the seat behind Mai. When Lan got in next to him, something began to rattle. Mai waited a second. The car was still standing in front of the building.\n\"That's me,\" Lan said. She took the lunch box out of her bag and opened it. There was a spoon inside. She put the spoon in her coat pocket and shut the box again.\n\"You keep a spare spoon at work, don't you?\" Hoa said.\n\"I used to. Somebody took it home.\"\nHuy turned to look out the window.\n\"You can bring it back on Monday,\" Lan told him.\n\"I was going to,\" he said.\nMai pulled out into the street. Behind her, Lan laughed so hard that the lunch box started making noise again.\nThe street in front of the building was quiet, but two blocks away, people were still coming out of places where they'd had dinner. A man stepped into the road with his phone in his hand. Mai put her foot on the brake. He looked up, gave her a little wave, and went right on walking."
+    },
+    {
+     "text": "\"That's my son every time he comes to meet me,\" Hoa said. \"I can see him from half a block away, and he can't see me when I'm right in front of him.\"\n\"Is he meeting you tonight?\" Mai asked.\n\"He offered. He has work early, so I told him to go to bed. Then he asked me to call when I got home.\"\n\"An does that too,\" Lan said. \"I tell her the same thing I told her when she was ten. Go to sleep. I'll be home soon.\"\nMai heard Lan's phone ring in the back seat. Lan answered it and said, \"Yes, I'm in the car. No, I don't know what there is to eat. Open the fridge and tell me.\"\nAt the next red light, Huy leaned forward. \"Where do you want to drop us off?\"\nMai asked where they lived. Hoa was a block past Lan, and Huy was half a block the other way. Mai had planned to stop at Lan's door. She looked at the clock. If she went to all three doors, she would have to turn the car around twice on narrow streets. She had spent enough nights waiting for someone to move a car so she could get out again."
+    },
+    {
+     "text": "\"How about the corner of River Street?\" she asked. \"The one with the light by the little food store.\"\n\"That's closer for me,\" Huy said.\nHoa said she could walk from there. Lan looked down at the cloth bag on her knees. One side of the seam had come open, and she pushed a corner of the lunch box back through the hole.\n\"As long as I make it home before this gives up,\" she said.\n\"Put the box in your coat,\" Huy told her. \"It can keep the spoon company.\"\nMai turned onto River Street and stopped under the light. The food store was closed, but the owner had left a light on inside. Mai could see a row of apples that someone had set out for the morning.\nHoa gave Mai six dollars. Huy had a ten, so Mai gave him four back. Lan waited until the others had paid, then passed her money between the front seats. Mai put the eighteen dollars in the small envelope she kept by her seat. There was enough to cover the gas and pay her for the time she'd spent on the ride. She could do this again."
+    },
+    {
+     "text": "Lan got out last. She shut the door, then bent down to the open front window. She held up her cloth bag with both hands.\n\"I've got it this time.\"\nMai smiled. \"I was going to look under the seat.\"\n\"Go ahead. You might find another spoon.\"\nHuy had already started down the street. \"Monday!\" he called back, and Lan waved the bag at him.\nHoa took two steps toward home, then came back to the car. \"Could we do this next Friday too?\"\n\"I can do Fridays at eleven,\" Mai said.\n\"Some weeks they'll ask us to work overtime,\" Hoa said. \"Can we let you know before dinner if we're staying late?\"\n\"Yes. If I know by six, I can plan my evening,\" Mai said.\nHuy came back when he heard them talking about Friday. He wanted a seat too. Lan already had her phone out. She asked Hoa and Huy to send her their numbers so she could put the four of them in one group. Then she sent a message while they were all still standing beside the car."
+    },
+    {
+     "text": "Mai's phone lit up. Lan had written, \"Friday at eleven. Three seats, please.\"\n\"You can answer when you get home,\" Lan said, putting the phone back in her coat.\n\"I'm already here.\" Mai picked up her phone. She wrote, \"See you Friday,\" and waited until she saw Lan read it. Then she drove off with all three rides booked for next Friday.\nOn the way home, Mai passed the place where she had first picked up Lan. She remembered the two heavy bags and the way Lan had looked through one of them for her key, moving things around in the dark. Tonight Lan had walked away with one small bag, and Mai had watched her turn toward home under the streetlights.\nWhen Mai got back to her building, she sat in the car and counted out eight dollars from the envelope. There was still enough left to put some money back in the car for gas. She took the eight dollars upstairs and set them with the money beside her plate. In the morning, she could go to the shop and finish paying for the new tires.\nJust before she went to bed, her phone lit up again. It was a photo from Lan. The lunch box was on her kitchen table. Next to it lay two spoons.\n\"Had one at home the whole time,\" Lan had written.\nMai set the phone down, then picked it up again. \"You should still make him bring it back,\" she wrote."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rattle",
+     "def": "to make quick little sounds as things hit each other"
+    },
+    {
+     "word": "spare",
+     "def": "extra and ready to use if you need it"
+    },
+    {
+     "word": "brake",
+     "def": "the part of a car you use to slow down or stop"
+    },
+    {
+     "word": "seam",
+     "def": "the line where two pieces of cloth are joined"
+    },
+    {
+     "word": "envelope",
+     "def": "a flat paper cover for a letter or money"
+    },
+    {
+     "word": "overtime",
+     "def": "extra time you spend working after your usual work hours"
+    },
+    {
+     "word": "booked",
+     "def": "set aside for someone to use at a certain time"
+    }
+   ],
+   "read_aloud": "Mai got to Lan's work just as the last bus was pulling away. She watched it stop at the corner. One man ran up and got on, holding his dinner in a paper bag. Then the bus turned, and its red lights were gone.",
+   "questions": [
+    {
+     "q": "Why does Mai turn down the man outside her building?",
+     "choices": [
+      "He has no money.",
+      "She has a ride at eleven.",
+      "He wants to go to River Street.",
+      "She needs to eat dinner."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why do Lan, Hoa, and Huy need a ride on Friday night?",
+     "choices": [
+      "They have heavy bags.",
+      "They have never taken the bus.",
+      "They want to eat together.",
+      "The last bus leaves before they finish work."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Hoa ask to sit in front?",
+     "choices": [
+      "She sometimes feels sick in the back.",
+      "She wants to show Mai the way.",
+      "She needs to call her son.",
+      "She wants to get out first."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How much does each person pay for the ride?",
+     "choices": [
+      "Four dollars",
+      "Five dollars",
+      "Six dollars",
+      "Eight dollars"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What can Mai finish paying for in the morning?",
+     "choices": [
+      "A lunch box",
+      "Her new tires",
+      "Her dinner",
+      "A new phone"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The last bus leaves",
+    "Three people share",
+    "Six dollars each",
+    "Lan remembers her bag",
+    "Three seats next Friday",
+    "Enough for new tires"
+   ],
+   "dictation": [
+    "Mai got to Lan's work just as the last bus was pulling away.",
+    "Mai turned onto River Street and stopped under the light.",
+    "She took the eight dollars upstairs and set them with the money beside her plate."
+   ]
+  }
+ ]
+}

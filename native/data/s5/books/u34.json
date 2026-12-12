@@ -1,0 +1,642 @@
+{
+ "unit": 34,
+ "title": "A City Full of Sound",
+ "kind": "Science",
+ "names": [],
+ "keys": [
+  "Things moving back and forth",
+  "Sound traveling through air",
+  "High and low sounds",
+  "Loud and soft sounds",
+  "Echoes from hard walls",
+  "Ears and the brain",
+  "Sounds that help us",
+  "Making streets quieter"
+ ],
+ "journal": [
+  "Explain how a moving rubber band makes a sound.",
+  "Think about a drive for work. Describe one high sound and one low sound you heard.",
+  "Describe how your voice might sound in an empty room and in a room with rugs.",
+  "Write about a sound that helped you notice something while driving for work. Where did it come from?"
+ ],
+ "opinion": [
+  "Do you think plucking a rubber band is a good way to learn how sound starts? Why?",
+  "Do you think a high sound is easier to notice than a low sound on a busy street? Why?",
+  "Do you think echoes make an empty room more fun? Why?",
+  "Do you think you notice familiar sounds faster than new ones? Why?"
+ ],
+ "summary_prompt": "Summarize the whole book in your own words, from how sounds start to how people can make city streets quieter.",
+ "model_summary": "Sounds begin when things move back and forth. A rubber band does this when you pluck it. The moving band makes the air around it move, and the sound travels to your ears. Faster movement makes higher sounds, and slower movement makes lower sounds. A drum can make a low sound that is loud or soft. When sound hits a far wall and comes back, you may hear an echo. Rugs and curtains can make a room quieter. Your ears send messages to your brain, which helps you tell where a sound comes from. In a busy city, a bicycle bell can help you notice a rider, but loud music can make it hard to hear a friend. Turning the music down can make the street a little quieter.",
+ "chapters": [
+  {
+   "id": "s5-u34-c1",
+   "n": 1,
+   "title": "Why Does the Rubber Band Sing?",
+   "pages": [
+    {
+     "text": "“Can you make a sound without opening your mouth?”\nYour friend has to ask twice. A bus is going by, and a car behind it gives two short cries. You wait for the traffic to die down. Then you tap the table with one finger.\n“Okay,” she says. “I should have seen that coming.”\nShe takes a rubber band out of her bag and lays it on the table between you. It's the kind you might use to hold a few pencils together.\n“Now try it with this.”\nYou press the band against the table. You roll it into a little ball and let it go. The band opens up again, as quiet as before.\nYour friend puts her hands on the table. She holds one end of the band in each hand and pulls just enough to make it straight. The band hangs a little way above the table.\n“Go on,” she says. “Pull the middle a little and let go.”\nYou pluck the band. A short, bright sound cuts through the noise from the street. It sounds like one note of a song."
+    },
+    {
+     "text": "“Do it again,” your friend says. “Watch it this time.”\nYou move your head so there is a white wall behind the band. Now you can see it better. You pull the middle to one side with your finger. When you let go, the band rushes back. It goes right past the place where it started. Then it comes back the other way. It moves so fast that for a moment it looks wider than it really is.\nThat quick movement back and forth is called a vibration. When something moves back and forth like that, we say it vibrates.\nYou pluck the band once more. At first, it moves far enough for you to see it. Then it moves less and less. The sound grows softer, too.\n“Hang on,” you say. “Keep holding it just like that.”\nYou pluck the band and then touch it lightly with your finger. The sound cuts off. You try again and get the same result. Your friend is still holding the band. The only thing you did was stop it from moving back and forth."
+    },
+    {
+     "text": "Your finger was close enough to touch the band. Your ears were much farther away. So how did the sound get to them?\nThe space between the band and your ears is full of air. You can feel that air if you wave your hand in front of your face. You can feel it again if you hold your hand in front of your mouth and blow. You can't see the air, but you can move it. The band can move it, too.\nAs the band moves one way, it pushes the air next to it. That air pushes on the air a little farther away. When the band moves back, the air next to it has a little more room again. This happens over and over while the band vibrates.\nThe air moves a little back and forth, and the pushes pass from one bit of air to the next. This traveling change is a sound wave. Some of that movement reaches your ears. Tiny parts inside them move, and you hear the band.\n“Can you hear it from over there?” your friend asks. You take two steps back. She plucks the band, and you still hear it."
+    },
+    {
+     "text": "Down the block, someone is playing a drum. You can hear it from the table. Your friend drops the band into her bag, and you walk over together.\nWhen the player takes a break, you ask, “What part makes that sound?”\n“Watch the top,” the player says.\nThe round cover is pulled tight across the top of the drum. The player taps it once. The cover moves down a little where the hand hits it. Then it comes back up and keeps moving back and forth for a short time. It moves quickly, just like the band. You can hear the sound even when the movement is too small to see.\nThe player taps the drum again and rests a hand flat on the cover right away. The sound stops sooner. The hand holds the cover down, a lot like your finger held the rubber band still.\n“So the drum does it, too,” your friend says.\nThe cover pushes on the air as it moves. A sound wave travels away from the drum, and anyone close enough can hear it. You heard it before you even saw who was playing."
+    },
+    {
+     "text": "On your way back, your friend asks the question again. “Can you make a sound without opening your mouth?”\nThis time, you close your lips and hum.\n“Oh,” she says. “Now I've got to try that.”\nYou can try it where you are, too. Rest two fingers lightly on the front of your throat and say “mmm” with your lips closed. Can you feel a little buzz under your fingers? Stop making the sound for a moment, then start again. See when the buzz comes back.\nThe sound starts inside your throat. There are two small parts in there called vocal folds. When you hum, air from your lungs passes between them and makes them move back and forth very fast. That movement makes sound. Even with your lips closed, the sound can get out through your nose. Your friend can hear it, and you can feel some of the movement with your fingers.\nNow say “hello” with your fingers still there. You may feel the buzz during parts of the word. Your lips and tongue help shape the sound into words, but the quick movement in your throat gives you a voice to work with."
+    },
+    {
+     "text": "Back at the table, your friend takes the rubber band out again. This time you hold the ends while she plucks it. You can feel a little pull at your fingers just as you hear the note. Then she touches the middle of the band. The pull goes away, and so does the sound.\nA bus goes by, and for a few seconds you can't hear the drum down the block. When the bus turns the corner, the drum comes through again. You can also hear two people talking as they walk past your table. There are sound waves from the drum and from both voices passing through the air around you at the same time.\nThink about the three sounds you tried today. A rubber band moved. The cover of a drum moved. Two small parts in your throat moved. Each time, something moved back and forth and set the air around it moving, too. The sound traveled through the air to your ears.\nYour friend holds up the band. “One more?”\nThis time she plucks it with her eyes closed. You watch the band while she listens."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "traffic",
+     "def": "cars, buses, and other things moving along a road"
+    },
+    {
+     "word": "rubber",
+     "def": "a soft material that can bend or get longer when you pull it"
+    },
+    {
+     "word": "pluck",
+     "def": "to pull a string or band with a finger and let it go quickly"
+    },
+    {
+     "word": "vibration",
+     "def": "a quick movement back and forth"
+    },
+    {
+     "word": "vibrate",
+     "def": "to move back and forth quickly"
+    },
+    {
+     "word": "sound wave",
+     "def": "a change that carries sound through air or other material"
+    },
+    {
+     "word": "hum",
+     "def": "to make a long sound with your voice while keeping your lips closed"
+    },
+    {
+     "word": "buzz",
+     "def": "a sound or feeling like the one a bee makes as it flies"
+    },
+    {
+     "word": "vocal folds",
+     "def": "two small parts in your throat that move quickly to make your voice"
+    },
+    {
+     "word": "lungs",
+     "def": "the two parts inside your chest that fill with air when you breathe in"
+    }
+   ],
+   "read_aloud": "As the band moves one way, it pushes the air next to it. That air pushes on the air a little farther away. When the band moves back, the air next to it has a little more room again. This happens over and over while the band vibrates.",
+   "questions": [
+    {
+     "q": "What makes the rubber band start to vibrate?",
+     "choices": [
+      "You lay it on the table.",
+      "You look at it closely.",
+      "You pull it a little and let go.",
+      "You put it in a bag."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happens when you touch the band while it is making a sound?",
+     "choices": [
+      "The band stops vibrating.",
+      "The band gets longer.",
+      "The sound grows louder.",
+      "The sound lasts longer."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What carries sound from the band to your ears?",
+     "choices": [
+      "The table",
+      "Your fingers",
+      "The wall",
+      "The air"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Which part of the drum vibrates when the player taps it?",
+     "choices": [
+      "The bottom",
+      "The top cover",
+      "The player's hand",
+      "The ground below it"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What moves back and forth inside your throat when you hum?",
+     "choices": [
+      "Your lips",
+      "Your tongue",
+      "Your vocal folds",
+      "Your lungs"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Traffic and a question",
+    "Pluck a rubber band",
+    "Quick back-and-forth movement",
+    "Sound travels through air",
+    "A drum cover moves",
+    "Vocal folds make sound"
+   ],
+   "dictation": [
+    "That quick movement back and forth is called a vibration.",
+    "The space between the band and your ears is full of air.",
+    "The cover pushes on the air as it moves."
+   ]
+  },
+  {
+   "id": "s5-u34-c2",
+   "n": 2,
+   "title": "High, Low, Loud, and Soft",
+   "pages": [
+    {
+     "text": "My friend and I were setting up for a school show. We could hear people talking in the hall. On a table by the door, someone had left a little bell. A big drum stood on the floor next to it.\n“Listen to this,” my friend said. She rang the bell once. A high sound hung in the air for a moment. Then she hit the drum with her hand. It made a low sound that I could almost feel in my feet.\n“Which one sounds higher?” she asked.\n“The bell,” I said. “But the drum was louder.”\nShe rang the bell again, as lightly as she could. I could just hear it over the voices in the hall. It was still high.\nThe little bell made a high, soft sound. The big drum had made a low, loud sound. I could use two words to tell her about each sound. One word told her how high or low it was. The other told her how loud or soft it was. We decided to see if we could make a low, soft sound on the drum."
+    },
+    {
+     "text": "Before we tried the drum again, my friend held up the bell. “What makes this one sound so high?”\nThink back to the rubber band in Chapter 1. When you pluck it, it moves one way and then the other. It does this again and again. The bell moves back and forth too. Its metal moves so little and so fast that you may see nothing at all, even while you can hear it.\nThe top of the drum also moves back and forth when you hit it. On our drum, that movement is slower than the movement that gives the little bell its high sound.\nWhen something moves back and forth faster, it makes a higher sound. When it moves back and forth more slowly, it makes a lower sound. We call how high or low a sound is its pitch.\nThink of the first two notes of a song you know. Is the second one higher or lower than the first? They could even have the same pitch. Try singing them softly to yourself. You can hear how high or low they are even when you sing very softly."
+    },
+    {
+     "text": "My friend put the bell down. I gave the drum a light tap with two fingers. We both leaned in a little. Then I hit the same place with the same two fingers, a little harder this time.\n“That's more like the sound I heard before,” she said.\n“Did it get higher?” I asked.\nShe waited while I played the two sounds again. “They both sound low to me. I can hear the second one better from here.”\nA light tap makes the top of the drum move a little. A harder tap makes it move farther each way. This makes the air near the drum move more, and we hear a louder sound.\nIn our little test, the top of the drum still moved back and forth at about the same rate. It traveled farther each time, so we got a louder sound with about the same low pitch.\nI tried one last tap, so soft that my friend had to stop talking to hear it. Then she did the same thing. We took turns playing low sounds for just the two of us."
+    },
+    {
+     "text": "“Let's try it without the drum,” my friend said. She closed her mouth and began to hum. She picked a note that felt easy to hold. At first, I could hardly hear it. Then she made it a little louder. I could still hear the same note.\nYou can try this where you are. Take a breath and hum one note. Start softly. While you are still on that note, make it a little louder, then go soft again. Use a voice that feels easy. You only need enough sound to hear yourself.\nThe first time I tried, my note went up as I got louder. My friend heard it right away.\n“You went up at the end,” she said.\n“Let me try again.”\nThis time, I listened to the note before I made it louder. Then I let the sound grow just a little. My friend held her hand out flat and kept it there. She moved it up only when my note went higher. After a few tries, I could make the sound louder and softer while her hand stayed in one place."
+    },
+    {
+     "text": "When you hum, the vocal folds in your throat move back and forth. A higher note comes from faster movement. A lower note comes from slower movement. If you hum louder and keep the same note, your vocal folds keep moving back and forth at about the same rate. The sound reaching your ears gets louder.\nMy friend tried something else. She hummed a low note, then a higher one. She kept both of them soft.\n“That sounds like the start of a song,” I said.\n“It is,” she said, and hummed the next few notes. I knew the song before she got to the end of the first line. She was so quiet that I had to lean close, but I could still hear where the notes went up and down.\nThen I hummed the same few notes a little louder. My friend knew the song right away. We could change how loudly we hummed it and still hear the same song. The notes went up and down in the same order both times. We tried it together once more before we went back to setting up."
+    },
+    {
+     "text": "The hall grew quiet. Someone opened the doors, and people started to come in. My friend picked up the little bell and looked at me.\n“One more?” she asked.\nI nodded. She rang it gently. This time I heard the high sound clearly, even though it was soft. I answered with a soft tap on the drum. She bent down and put a hand behind her ear, so I gave it a slightly harder tap. The low sound filled more of the space between us.\nOn my way home that night, I stopped at a corner. A bus went by with a loud, low sound. After it passed, I heard a high sound from above me. There was a bird on a wire. It called twice. Its call was much softer than the sound of the bus, and I could hear it clearly in the quiet that followed.\nNext time you hear a sound that catches your ear, give yourself a moment to listen. Is it high or low? Is it loud or soft? Then see if you can hear what happens as it goes on. The pitch may stay the same even as the sound grows softer."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bell",
+     "def": "A metal thing that makes a clear sound when you hit or shake it."
+    },
+    {
+     "word": "drum",
+     "def": "Something you play by hitting its top with your hands or sticks."
+    },
+    {
+     "word": "pitch",
+     "def": "How high or low a sound is."
+    },
+    {
+     "word": "note",
+     "def": "One sound in music that you can sing or play."
+    },
+    {
+     "word": "tap",
+     "def": "A quick, light hit."
+    },
+    {
+     "word": "rate",
+     "def": "How many times something happens in a set amount of time."
+    }
+   ],
+   "read_aloud": "Then she hit the drum with her hand. It made a low sound that I could almost feel in my feet. “Which one sounds higher?” she asked. “The bell,” I said. “But the drum was louder.” She rang the bell again, as lightly as she could.",
+   "questions": [
+    {
+     "q": "Which sound had the higher pitch at the start?",
+     "choices": [
+      "The drum",
+      "The bell",
+      "The people talking",
+      "The two friends humming"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens to the pitch when something moves back and forth faster?",
+     "choices": [
+      "It gets lower.",
+      "It stays the same.",
+      "It goes away.",
+      "It gets higher."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happened when the same drum was hit a little harder?",
+     "choices": [
+      "It got louder.",
+      "It got much higher.",
+      "It got softer.",
+      "It stopped making sound."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the friends try to keep the same as they hummed louder?",
+     "choices": [
+      "The loudness",
+      "The drum sound",
+      "The note",
+      "The time between taps"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the writer hear after the bus went by?",
+     "choices": [
+      "A soft, high bird call",
+      "A loud, low bird call",
+      "A drum in the hall",
+      "A friend humming"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "High bell sound",
+    "Low drum sound",
+    "Faster movement, higher pitch",
+    "Slower movement, lower pitch",
+    "Harder tap, louder drum",
+    "Same note, louder hum"
+   ],
+   "dictation": [
+    "The little bell made a high, soft sound.",
+    "A light tap makes the top of the drum move a little.",
+    "This time, I listened to the note before I made it louder."
+   ]
+  },
+  {
+   "id": "s5-u34-c3",
+   "n": 3,
+   "title": "When a Wall Answers",
+   "pages": [
+    {
+     "text": "On the way home from school, Mai and her friend Ben took a short cut through an empty yard. At the far end stood a high brick wall. The yard was so quiet that Mai could hear the bottom of Ben’s shoe coming loose as he walked.\n“You’re going to lose that shoe,” she said.\n“Only if I run.” He stopped and looked out across the yard. “Anybody there?”\nA moment later, a voice called back. “Anybody there?”\nMai stopped too. “Who was that?”\n“Me, I think.” Ben looked down at his shoes. “Unless someone over there needs new shoes too.”\nMai turned to face the far wall. “Hello!”\n“Hello!” came the answer. It was softer than her own voice, but it still sounded like her.\nShe had just heard an echo. An echo is a sound that comes back to you after it hits something. In the yard, the sound hit the brick wall. The wall sent some of the sound back across the yard. It came back just late enough for Mai to hear her word a second time."
+    },
+    {
+     "text": "Think about what happened between Mai’s first “Hello!” and the second one. When she called out, she made the air near her mouth move back and forth. The movement passed from one bit of air to the next. That was how her voice traveled across the yard, even though she stayed right where she was.\nWhen the sound reached the wall, some of it turned back. We say the wall reflected the sound. Think of a ball hitting a wall and coming back toward you. Sound can come back from a wall in much the same way. When the sound reached Mai’s ears again, she heard her own voice a second time.\nThe sound had to cross the yard twice before Mai heard the echo. That trip took only a short time, but it was long enough for her to tell the two sounds apart.\nBen walked right up to the wall. “Hello!” he said. This time Mai heard only one hello.\nSound still came back from the wall. But Ben was so close to it that the two sounds reached Mai’s ears almost at the same time. They sounded like one."
+    },
+    {
+     "text": "The next day, Mai and Ben stayed after school to help get a room ready for a teen reading group. It was an old room with a hard floor and a row of big windows. The only things in it were a few chairs and a table.\n“Where should we put this?” Ben asked as they picked up the table.\n“By the door,” Mai said.\n“The far wall?”\n“The door!”\nWhen they set the table down, one leg hit the floor with a bang. Mai heard the sound hang in the room for a short time after the table was still.\nIn that bare room, sound came back from the floor, the windows, and the walls. Some of it came back more than once. Those trips were so short that the sounds often ran together. Mai did not hear a clear second bang. She heard one bang that seemed to last a little longer.\nThat can happen to speech too. A little of the first word can still be in the room when the next word comes out. No wonder Ben had trouble catching what Mai said."
+    },
+    {
+     "text": "The teacher who ran the group came in carrying a box of books. She found Mai and Ben standing by the table.\n“Let’s see how this room sounds once we’ve got the rugs down,” she said. “There’s a big one in the room across the hall.”\nMai and Ben brought it in and spread it across the middle of the floor. Then they helped hang thick curtains in front of the windows. When Ben dropped the last book on the table, it made a short, low thump.\n“Do that again,” said Mai.\nBen picked up the book and let it fall from just above the table. Mai listened. This time she knew what to listen for. She heard the book hit the table, and then the sound was gone.\nRugs and thick curtains can absorb some of the sound that reaches them. As the sound makes the soft cloth move a tiny bit, some of that movement turns into heat. There is too little heat for your hand to feel. With less sound coming back from the floor and windows, the thump died away sooner."
+    },
+    {
+     "text": "By four o’clock, people had filled the room. Two friends near the door were talking about a book. Someone at the table pulled out a chair. A boy near the window laughed so hard that he had to put his book down.\nMai could hear all those sounds. She could also hear Ben, who was sitting on the other side of the table.\n“Want to read this one with me?” he asked. He spoke in his usual voice. Mai caught every word.\nIn a busy room, there may be a new sound before the last one has died away. A chair moves just as someone speaks. A laugh fills the space between two words. If the walls, floor, and windows send much of that sound back, it all adds up. People may start to talk louder so their friends can hear them. Then the room gets louder still.\nThe curtains and rug helped by cutting down the sound that came back. Some sound still came back from the hard parts of the room. But each sound died away sooner, leaving a little more room for the next voice."
+    },
+    {
+     "text": "You can listen for the same thing the next time you walk from a room with a rug into a hall with a hard floor. Say “See you later” in your usual voice in each place. Listen to what happens just after you finish the last word. Does the sound stop quickly, or can you hear a little of it for a moment longer?\nTry to stand about the same distance from a wall each time. One room may be bigger than the other, and it may have more things in it. All those things can change what you hear. Even a row of coats can take in some sound.\nOn the way home that day, Mai and Ben passed the empty yard again. Ben stopped at the gate.\n“Anybody there?” he called.\nMai waited for the wall to answer. Then she said, “Right here.”\nFrom the other end of the yard came a faint “Right here.”\nBen looked from Mai to the wall. “Now there are two of you,” he said.\nMai laughed. A moment later, she heard a little of her laugh come back."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "brick",
+     "def": "A hard block used to build walls."
+    },
+    {
+     "word": "echo",
+     "def": "A sound that comes back after it hits something."
+    },
+    {
+     "word": "reflect",
+     "def": "To send sound or light back when it hits something."
+    },
+    {
+     "word": "bare",
+     "def": "With very little in it or on it."
+    },
+    {
+     "word": "rug",
+     "def": "A thick piece of cloth that covers part of a floor."
+    },
+    {
+     "word": "curtain",
+     "def": "A piece of cloth that hangs in front of a window."
+    },
+    {
+     "word": "thump",
+     "def": "A low sound made when something hits a surface."
+    },
+    {
+     "word": "absorb",
+     "def": "To take something in, such as water or sound."
+    },
+    {
+     "word": "faint",
+     "def": "Hard to hear or see."
+    }
+   ],
+   "read_aloud": "She had just heard an echo. An echo is a sound that comes back to you after it hits something. In the yard, the sound hit the brick wall. The wall sent some of the sound back across the yard. It came back just late enough for Mai to hear her word a second time.",
+   "questions": [
+    {
+     "q": "Whose voice came back after Ben called across the yard?",
+     "choices": [
+      "Mai’s voice",
+      "His own voice",
+      "The teacher’s voice",
+      "A boy’s voice"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What sent Mai’s voice back across the yard?",
+     "choices": [
+      "The hard floor",
+      "The gate",
+      "The table",
+      "The brick wall"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mai hear only one hello when Ben stood close to the wall?",
+     "choices": [
+      "Both sounds came almost together",
+      "Ben spoke too softly",
+      "Ben faced the yard",
+      "The wall took in all the sound"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the bang seem to last longer in the bare room?",
+     "choices": [
+      "Ben called out",
+      "The table kept moving",
+      "The sound came back from hard surfaces",
+      "Someone dropped a book"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did the rug and curtains make it easier to hear Ben?",
+     "choices": [
+      "They made Ben’s voice louder",
+      "They took in some sound",
+      "They kept the chairs still",
+      "They made the room bigger"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A call across the yard",
+    "Sound hits the wall",
+    "An echo comes back",
+    "Sounds mix indoors",
+    "Rugs and curtains absorb sound",
+    "Voices are easier to hear"
+   ],
+   "dictation": [
+    "The wall sent some of the sound back across the yard.",
+    "Two friends near the door were talking about a book.",
+    "With less sound coming back from the floor and windows, the thump died away sooner."
+   ]
+  },
+  {
+   "id": "s5-u34-c4",
+   "n": 4,
+   "title": "Which Way Did That Sound Come From?",
+   "pages": [
+    {
+     "text": "Mai was standing at a street corner with her brother, Ben. They were on their way to the market to get rice and eggs. Ben had just asked her if she remembered to bring a bag when a bell rang. Mai turned to her left. A boy on a bicycle was coming up the street.\n“He's got your attention,” Ben said.\n“I thought you rang it for a second,” said Mai.\n“Then why did you look over there?”\nMai looked back at him. Ben was standing on her right. “I don't know,” she said. “I just did.”\nThe boy rode past them, and the sound of his bicycle grew softer as he went down the street. Mai had known where to look even before she saw the boy. She hadn't had to stop and think, Left or right? By the time Ben asked his question, she had already turned her head.\nThink of the last time someone called your name from the side. You probably looked that way, too. What told you where to look?\nWhen the bell rang, it moved back and forth and made the air around it move. The sound traveled out from the bell. Some of it reached Mai's left ear, and some reached her right ear. Since the bell was on her left, the sound had a shorter way to go to reach her left ear. It got there just a tiny bit sooner."
+    },
+    {
+     "text": "The difference was much too small for Mai to notice on her own. All she heard was one ring. But her brain could pick up that tiny difference in time and use it to work out which way the sound came from. She turned to the left and there was the bicycle.\nThere was another sign her brain could use. Mai's head was between the bell and her right ear. Her head could block some of the sound, so the ring could be a little softer in her right ear.\nIf the boy had rung his bell on her right, which ear would have heard it first? Which way do you think Mai would have turned?\nMai and Ben stopped to wait for the light to change. Mai put a finger on the outside of one ear. “So what happens in there when I hear the bell?” she said.\nThe part she could touch helped sound get into her ear. From there, the sound traveled down a short path to the eardrum. Like the top of a drum, the eardrum is thin and can move back and forth. A sound can make your eardrum move even when it is too soft to make the top of a big drum move enough for you to see."
+    },
+    {
+     "text": "Three tiny bones next to the eardrum moved, too. They passed the movement deeper into Mai's ear, to a place called the inner ear. There, the movement made tiny parts that look like hairs bend. That helped start signals that went from her ear to her brain.\nA signal is like a little message. Mai's brain got signals from both ears. It could use them to tell that there was a sound and that it most likely came from the left.\nOn the next block, a dog barked. Mai stopped again. The bark seemed to come from somewhere in front of her, but she couldn't see a dog.\n“Do you see it?” she asked.\nBen shook his head. “I heard it, though.”\nIf a sound comes from right in front of you, it can reach both ears at almost the same time. A sound from right behind you can do that, too. How can you tell the difference?\nTry turning your head a little. Suppose the dog is right in front of you and you turn your head to the left. Now your right ear is closer to the dog. If the dog is right behind you and you make the same turn, your left ear is closer. When the dog barks again, the change can help your brain tell where the dog is."
+    },
+    {
+     "text": "Mai turned her head. The dog barked again, and she caught sight of its nose under a gate ahead of them.\n“There you are,” she said. The dog pushed its nose a little farther out.\nAt the market, Ben went to buy the rice while Mai stood in front of a table full of eggs. A woman next to her was asking how much the eggs cost. Across the path, a man was calling out the price of his apples. Someone behind Mai was pulling a cart with a noisy wheel.\n“How many?” the woman at the egg table asked Mai.\n“Sorry, what?”\nThe woman held up a box of eggs. “How many eggs do you need?”\nThis time Mai heard her. The cart had gone by, and the man selling apples had stopped to take a drink.\nWhile the cart was going by, the sounds of the wheel and the woman's voice had reached Mai's ears at the same time. Her brain had to pick out the words from all the other sounds. Knowing the direction of the voice could help. So could looking at the woman as she spoke. But when several sounds were loud at once, Mai could still miss what the woman said."
+    },
+    {
+     "text": "“Six, please,” Mai said.\nAs Mai took the eggs, she heard Ben call her name. She looked to her right, where she thought his voice had come from. A man carrying two big bags went by. Then she saw Ben behind him, holding up the bag of rice.\n“Did you get six?” Ben asked.\nMai heard the word six and missed the rest. Two people had stopped between them to talk. She walked a few steps closer to Ben. “Did you ask about the eggs?”\n“Yeah. Did you get six?”\nShe could hear the whole question now. Ben's voice sounded louder when he was closer, even though he hadn't raised his voice. She held up her box so he could see through the holes in the top.\nThey started toward the end of the market. Mai slowed down a little. Now that Ben was beside her, she could hear him telling her about the rice. She could also hear the people behind them, but their words were harder to make out. Then, from somewhere back among the tables, someone else called a name. This time, another girl turned."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bicycle",
+     "def": "Something with two wheels that you ride by pushing with your feet."
+    },
+    {
+     "word": "eardrum",
+     "def": "A thin part inside your ear that moves when sound reaches it."
+    },
+    {
+     "word": "inner ear",
+     "def": "The deep part of your ear that helps send messages about sound to your brain."
+    },
+    {
+     "word": "signal",
+     "def": "Something that carries a message."
+    },
+    {
+     "word": "direction",
+     "def": "The way something comes from, goes, or points."
+    },
+    {
+     "word": "cart",
+     "def": "Something with wheels that you push or pull to carry things."
+    }
+   ],
+   "read_aloud": "When the bell rang, it moved back and forth and made the air around it move. The sound traveled out from the bell. Some of it reached Mai's left ear, and some reached her right ear. Since the bell was on her left, the sound had a shorter way to go to reach her left ear.",
+   "questions": [
+    {
+     "q": "What made Mai turn to her left at the street corner?",
+     "choices": [
+      "Ben's voice",
+      "A dog barking",
+      "A bicycle bell",
+      "A cart going by"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the bell's sound reach Mai's left ear first?",
+     "choices": [
+      "The bell was closer to it.",
+      "That ear was bigger.",
+      "Her right ear was closed.",
+      "Ben stood beside it."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where do the signals from both ears go?",
+     "choices": [
+      "To the eyes",
+      "To the mouth",
+      "To the nose",
+      "To the brain"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Mai do to help find the dog?",
+     "choices": [
+      "She shut her eyes.",
+      "She turned her head.",
+      "She called its name.",
+      "She walked behind the gate."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was it easier for Mai to hear Ben's whole question the second time?",
+     "choices": [
+      "The market closed.",
+      "Ben called her name.",
+      "She moved closer.",
+      "Ben spoke much louder."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "A bell on the left",
+    "Left ear hears first",
+    "Eardrum and bones move",
+    "Signals reach the brain",
+    "Turning toward the dog",
+    "Voices in the market"
+   ],
+   "dictation": [
+    "Mai was standing at a street corner with her brother, Ben.",
+    "Three tiny bones next to the eardrum moved, too.",
+    "The dog pushed its nose a little farther out."
+   ]
+  },
+  {
+   "id": "s5-u34-c5",
+   "n": 5,
+   "title": "Making Room for Quiet",
+   "pages": [
+    {
+     "text": "At seven in the morning, water runs along the side of the street. A man is washing the ground in front of his shop. Each time he pulls his brush back, it makes a soft scrape. A few doors down, someone lifts a metal door. It gives a long rattle, then stops. You can hear both sounds from the corner of the block.\nYour friend comes out of the bread shop with a warm paper bag. You both step toward the road just as a bicycle bell rings behind you.\n“Wait,” your friend says. “Someone’s coming.”\nYou step back. The rider goes by slowly and says, “Thanks!” A moment later, the street is so quiet that you can hear the paper as your friend opens the bag.\n“Want the big half?” she asks.\n“That depends. Which half are you holding?”\nShe laughs and gives you the piece in her left hand. A bus pulls up at the corner. While it’s there, you can hardly hear the man’s brush. When it pulls away, you hear the scrape again. The man has been washing the ground the whole time."
+    },
+    {
+     "text": "By late morning, the front doors of the shops are open. People call to each other across the street. A truck stops to bring boxes to a shop. The driver puts them down one by one. Then music starts playing by the door of the fruit shop. You can hear it from across the street.\n“Did you bring your water?” your friend asks.\n“My brother?”\n“Your water!” She holds up her bottle. Now you know what she means.\nYour friend is close enough for her voice to reach your ears. The music is reaching your ears too. The sound waves from her voice and the sound waves from the music reach you at the same time. Your brain can often pick out a voice from other sounds. Here, the music is loud enough to make some of her words hard to hear.\nYou walk a few steps away from the shop together. The music gets softer as you move away. Your friend is still right beside you, so her voice is easier to hear. This time you don’t even have to look at her to catch what she says."
+    },
+    {
+     "text": "When you pass the fruit shop again, your friend stops to buy two oranges. She has to ask the shopkeeper twice how much they cost. The shopkeeper looks over at the little box by the door. That’s where the music is coming from.\n“Is it that loud out here?” he asks.\n“Come stand where I am,” your friend says.\nHe steps out from behind a table full of fruit. From there, he can hear the music much better. He reaches over and turns it down. Your friend asks the price again. This time he answers right away.\nAt the new level, you can still hear the song when you stand near the door. A little farther down the street, you can hear people talking across a table. A bicycle rider rings her bell as she comes up behind a woman carrying two full bags. The woman turns her head and steps to one side.\nThe rider only needs to be heard for a second or two. The music can play for hours, and anyone who works near that door hears it for as long as it plays."
+    },
+    {
+     "text": "After lunch, a worker comes to repair the steps outside a shop. One step moves a little under your foot. The worker sets down his tools and takes out a drill. The next time you walk past, the drill is making a hard, high sound. Your friend starts to tell you something, stops halfway through, and waits for the worker to lift the drill.\n“I said, watch the step.”\n“Now you tell me,” you say. You’re already standing on it.\nThe shopkeeper brings the worker a glass of water. “How much longer?” she asks.\n“I’ll have it done before four,” he says.\n“Good. The family upstairs has a little boy who goes to bed early.”\nEven inside the home above the shop, people can hear some of the work. When the drill shakes the step, some of that movement can travel through the hard parts of the building. It can make sound in the rooms above. Doing the loud part of the repair in the afternoon gives the family a better chance to have a quiet evening. By four, the step holds still when you put your foot on it."
+    },
+    {
+     "text": "In the evening, you and your friend sit outside her building. People are still coming home. You hear a key turn in a door, followed by a soft click. On the other side of the road, someone sets two bowls on a table. A bus goes by, and for a few seconds you hear mostly the bus. Then you hear the bowls again as someone moves them.\n“Do you think the street is ever really quiet?” your friend asks.\n“Let’s give it a minute.”\nYou sit without talking. First you hear shoes on the ground. Then you hear water running through a pipe. When the person in the room above you turns off the water, you can hear a little more from across the street. Someone is washing those bowls now. One bowl clicks against another.\nAll day, the sounds on this block have come and gone. A few have lasted a long time. Others have been over before you could turn your head. When a loud sound ends, you may begin to hear a soft one that was there all along, like the brush in the morning."
+    },
+    {
+     "text": "Just before you go home, your friend puts her hand on the door. Somewhere above you, a dog gives one short bark. You both look up. As you wait for a second bark, there’s a little tick by your shoe. Then another.\nA drop of water falls from a leaf and lands on the edge of the step. You can see the next drop hanging there for a moment before it falls. All day, you’ve been walking right past that plant. You lean a little closer, and this time you hear the drop land without having to look.\nYou can try the same thing where you live. Pick a place where you can sit or stand safely for a minute. Keep still and listen. When a loud sound passes, listen to what you can hear after it. You might hear a clock in the next room, a shoe on the stairs, or water falling from a leaf. Give yourself a little time. See if you can hear one sound you would usually miss."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "scrape",
+     "def": "A rough sound made when one thing moves hard against another."
+    },
+    {
+     "word": "rattle",
+     "def": "A sound made when hard things hit each other again and again."
+    },
+    {
+     "word": "block",
+     "def": "The part of a street between two roads that cross it."
+    },
+    {
+     "word": "shopkeeper",
+     "def": "A person who owns or takes care of a shop."
+    },
+    {
+     "word": "repair",
+     "def": "To fix something that is broken or does not work well."
+    },
+    {
+     "word": "drill",
+     "def": "A tool that turns a small hard part very fast to make a hole."
+    }
+   ],
+   "read_aloud": "A drop of water falls from a leaf and lands on the edge of the step. You can see the next drop hanging there for a moment before it falls. All day, you’ve been walking right past that plant. You lean a little closer, and this time you hear the drop land without having to look.",
+   "questions": [
+    {
+     "q": "Why do you step back from the road in the morning?",
+     "choices": [
+      "A shop is closing.",
+      "A bicycle is coming.",
+      "A worker drops a tool.",
+      "A truck brings fruit."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is your friend hard to hear near the fruit shop?",
+     "choices": [
+      "She is across the street.",
+      "She is talking into a bag.",
+      "A door is shut.",
+      "The music is loud."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the fruit shopkeeper do after he steps outside?",
+     "choices": [
+      "He turns down the music.",
+      "He rings a bell.",
+      "He fixes the step.",
+      "He closes the shop."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does doing the loud repair in the afternoon help the family upstairs?",
+     "choices": [
+      "They can hear the music better.",
+      "They can wash their bowls sooner.",
+      "They can have a quieter evening.",
+      "They can leave the shop open."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What makes the little sound by your shoe at night?",
+     "choices": [
+      "A key turning.",
+      "A drop of water.",
+      "A plant pot moving.",
+      "A bowl hitting a table."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A morning bicycle bell",
+    "Music covers words",
+    "The shopkeeper turns it down",
+    "The afternoon repair",
+    "Evening sounds come and go",
+    "A drop from a leaf"
+   ],
+   "dictation": [
+    "You can hear both sounds from the corner of the block.",
+    "Your brain can often pick out a voice from other sounds.",
+    "When a loud sound passes, listen to what you can hear after it."
+   ]
+  }
+ ]
+}

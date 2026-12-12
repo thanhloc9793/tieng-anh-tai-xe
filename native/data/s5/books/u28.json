@@ -1,0 +1,614 @@
+{
+ "unit": 28,
+ "title": "Who Tells the Traffic Light to Turn Green?",
+ "kind": "Nonfiction",
+ "names": [],
+ "keys": [
+  "A small computer",
+  "Each street's turn",
+  "Lights on timers",
+  "Sensors detect vehicles",
+  "Crossing button",
+  "Time to finish crossing",
+  "Green lights in order",
+  "Checking a broken sensor"
+ ],
+ "journal": [
+  "Explain how the lights give two streets a turn at the same corner.",
+  "Write about a red light you often wait at while driving for work in your city. What do you notice while you wait?",
+  "Imagine someone at the curb sees the crossing sign start to flash. What would you tell them?",
+  "Think of a busy street you drive along for work. Describe one trip when the timing of the lights helped you or slowed you down."
+ ],
+ "opinion": [
+  "Do you think both streets at a corner should get the same amount of green time? Why?",
+  "Do you think a light should change sooner when one car is waiting and the other street is empty? Why?",
+  "Do you think people should get more time to cross near a school or a market? Why?",
+  "Do you think a busy street should get longer green lights even if drivers on side streets have to wait? Why?"
+ ],
+ "summary_prompt": "Summarize the whole book in your own words, from how one traffic light works to how lights work together and how workers fix them.",
+ "model_summary": "A small computer controls the traffic lights at a corner. It gives each street a turn so cars can go through safely. Some lights change on a timer. Others use sensors to tell when a car is waiting. At some crossings, people push a button to ask for time to cross. A flashing sign can tell people in the road to finish crossing and people at the curb to wait. On a busy street, lights can turn green one after another as a group of cars moves from one corner to the next. If one lane never gets a turn, a worker can check whether the sensor sees the cars. After a repair, the worker watches to see if that lane gets a green light again.",
+ "chapters": [
+  {
+   "id": "s5-u28-c1",
+   "n": 1,
+   "title": "What Happens Inside the Box?",
+   "pages": [
+    {
+     "text": "“I hope we get the green,” said May.\nHer brother Ben took his foot off the gas. “So does she, I bet.”\nHe meant the driver on their right. Her car had just stopped at the red light on Oak Street. Ben and May were on Pine Street, where the light was red too.\nThe space between the two cars was empty. If Ben went straight and the other driver did the same, their paths would cross right in the middle. That space where the streets meet is called an intersection.\nMay looked up at the lights. “Who gets to go first?”\n“Watch,” Ben said. “I think it’s our turn.”\nAcross the street stood a gray metal box. It was about as tall as May’s shoulder. She had walked past it on her way home from school a hundred times. Once she had put her bag on top of it to tie her shoe. She had never thought about what was inside.\nNow the light over Pine Street turned green. The car on Oak Street stayed right where it was. How did the two lights know to do different things?"
+    },
+    {
+     "text": "The gray box by the road has a name. Workers call it a cabinet. Its door stays locked, but we can take a look inside in our minds.\nFirst, picture a small computer. It has a job to do every hour of the day, even when nobody is on the road. This computer is called a controller because it controls the lights. The same computer is in charge of the lights for both streets.\nNow picture the wires inside the box. Some of the wires lead out of the cabinet and up to the lights. The controller uses other parts in the box to send power along those wires. When power goes to the green light over Pine Street, that light comes on. At the same time, the red light on Oak Street gets power so it can stay on.\nRed, yellow, and green are signals. A signal tells people what to do without using words. The driver on Oak Street can see her red light from inside her car. Even with her windows shut and the radio on, she gets the message."
+    },
+    {
+     "text": "Let’s go back to the moment Pine Street got its green light. Ben was first in line. He looked both ways before he started to move.\n“What are you looking for?” May asked.\n“Just making sure everybody’s stopped,” he said.\nThey went straight across Oak Street. A car followed them. Then another car went through. The driver on Oak Street still had a red light. She could see the cars passing right in front of her.\nGreen lasts long enough for more than one car to get through. How long it lasts is part of a plan that workers put into the controller. At this corner, the plan gives Pine Street a longer turn than Oak Street. Pine Street is a bigger road and often has more cars.\nBy now Ben and May were down the block. Their trip through the intersection was over, but Pine Street still had the green. A white car was just coming up to the corner. Behind it was a small truck. The light was about to change, and the two drivers would see the same yellow light from very different spots."
+    },
+    {
+     "text": "The white car was so close to the corner when the light turned yellow that its driver could not stop safely in time. She kept going. The truck was farther back. Its driver had room to slow down and stop before the white line.\nBoth drivers saw the yellow light. Why did one go on while the other stopped? Yellow tells drivers that red is coming. A driver who can stop safely has time to do it. A driver who is already too close can keep going and clear the corner.\nThe yellow light lasts only a few seconds. Then Pine Street gets a red light. At this corner, the controller keeps Oak Street red for a short time too. For a moment, both streets have red lights. The white car has a little extra time to get out of the way before cars on Oak Street start to move.\nFrom the front of the line on Oak Street, the waiting driver watched the white car pass. Then there was a moment when nobody was in the middle of the road at all."
+    },
+    {
+     "text": "The driver on Oak Street finally saw green. She looked across the corner, took her foot off the brake, and went straight through. The truck driver on Pine Street watched her go. Now he was the one at the front of the line, looking up at a red light.\nThink about what had to happen before that driver on Oak Street could go. First, Pine Street had to finish its green. Then came its yellow. Then both streets had red lights for a short time. Only after that did Oak Street get green. The order matters. Imagine the controller giving both streets a green at once. Two drivers could head for the very same spot in the middle of the road.\nOak Street gets its own yellow when its turn is almost over. Then it gets red. Again, there is a short time when both streets have red lights. After that, Pine Street gets green, and the truck can go. By then a few cars are waiting behind it. They get to go through one after another, just as Ben and May did."
+    },
+    {
+     "text": "On the way home, Ben and May came back to the same corner. This time they were on Oak Street. Ben stopped behind a blue car at the red light. May could see the gray cabinet from her window.\n“We were over there before,” she said, pointing toward Pine Street. “Now we’re the ones waiting.”\nA car went past in front of them. Then another one came through. When the red light finally changed, May looked over at Pine Street. The first car in that line had come to a stop.\n“It feels different from this side,” she said. “When we had the green, I didn’t think much about the people who had to wait.”\nAs Ben drove across, May got one last look at the box. From the outside it looked as still as ever. Inside, the little computer was already keeping track of Oak Street’s turn. Soon it would give Oak Street a yellow light, and the driver waiting on Pine Street would see that it was almost time to go."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "intersection",
+     "def": "A place where two or more roads meet."
+    },
+    {
+     "word": "cabinet",
+     "def": "A box with a door that holds things."
+    },
+    {
+     "word": "controller",
+     "def": "A computer or other tool that tells something when to work."
+    },
+    {
+     "word": "signal",
+     "def": "A light, sound, or sign that gives a message."
+    },
+    {
+     "word": "power",
+     "def": "What runs through a wire to make a light come on."
+    },
+    {
+     "word": "brake",
+     "def": "The part of a car you use to slow down or stop."
+    }
+   ],
+   "read_aloud": "Now picture the wires inside the box. Some of the wires lead out of the cabinet and up to the lights. The controller uses other parts in the box to send power along those wires. When power goes to the green light over Pine Street, that light comes on.",
+   "questions": [
+    {
+     "q": "Where is the computer that controls the lights?",
+     "choices": [
+      "Under Ben’s seat",
+      "In the gray box",
+      "Over Oak Street",
+      "Inside the truck"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which street gets the first green light in the story?",
+     "choices": [
+      "Oak Street",
+      "Both streets",
+      "A street down the block",
+      "Pine Street"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does yellow tell the drivers?",
+     "choices": [
+      "Red is coming.",
+      "Both streets can go.",
+      "The light is broken.",
+      "The street is closed."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why are both streets briefly red?",
+     "choices": [
+      "The box has lost power.",
+      "A driver has asked for green.",
+      "Cars need time to clear the corner.",
+      "Pine Street gets another turn."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which street are Ben and May on when they come back?",
+     "choices": [
+      "Pine Street",
+      "Oak Street",
+      "Both streets",
+      "A street with no lights"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Two drivers wait",
+    "Computer inside the box",
+    "Pine Street goes first",
+    "Yellow means red soon",
+    "Both streets briefly red",
+    "Oak Street gets green"
+   ],
+   "dictation": [
+    "The car on Oak Street stayed right where it was.",
+    "The same computer is in charge of the lights for both streets.",
+    "The truck driver on Pine Street watched her go."
+   ]
+  },
+  {
+   "id": "s5-u28-c2",
+   "n": 2,
+   "title": "Does the Light Know You're There?",
+   "pages": [
+    {
+     "text": "It's late. A driver turns onto a short street and pulls up to a red light. She is on her way home. The store on the corner is closed, and the chairs outside it are all turned upside down. She can see a long way down the road in both directions. No cars are coming.\nFor a while, the only sound is the fan inside her car. She turns it down.\n\"Come on. I'm the only one here.\"\nThe light stays red. The street in front of her still has a green light, but there is no one there to use it. If she can see that the road is empty, why can't the light?\nAt some corners, the light would change even if she turned around and went home. At others, her car can help decide when her street gets a turn. The difference is down by her feet, under the road.\nBut first, let's go back to the metal box from Chapter 1. The computer inside can give each street a turn. Where does it get the information it needs?"
+    },
+    {
+     "text": "At some corners, the computer follows a plan that tells it how long each street gets to go. Think about a timer in a kitchen. If you set it for ten minutes, it makes a sound when ten minutes are up. It does the same thing if you take the food out early or walk out of the room.\nA light on a timer can work that way. It gives the main road a green light for a set time. Then it gives the side street a turn, even when no one is there. If you live near a corner like this, you might see the lights go around and around late at night, with no cars in sight.\nAt other corners, the computer can wait until someone comes along. The main road may stay green until a car pulls up on the side street. For that to work, the computer needs a way to find out that a car is there. A tool that gives it this information is called a sensor.\nSo how can a sensor under the road tell when a car is above it?"
+    },
+    {
+     "text": "On some roads, you can see dark lines that make a big box in the road just before the white line where cars stop. The dark lines cover narrow cuts in the road. Down in those cuts is a wire. It goes around the box shape, then another wire runs from it to the box beside the road. A wire that goes around a shape like this is called a loop.\nThe wire in the road uses a little bit of power. When power runs through it, it makes a magnetic field around the loop. You can't see the field. If you've ever felt two magnets pull toward each other before they touch, you've felt what a magnetic field can do.\nWhen a car stops over the loop, the metal in the car changes the field around the wire. The sensor picks up that change and sends a message to the computer. If the box could talk, it might say, \"There's someone waiting on the side street. Give them a turn when you can.\"\nBack at the corner, the driver looks down at the road. From her seat, she can see the whole white line and, behind it, the dark marks that show where the wire is. She left a lot of room in front of her car. The front of her car hasn't even reached the dark marks."
+    },
+    {
+     "text": "\"Oh,\" she says. \"I'm too far back.\"\nShe pulls forward a little and stops just before the white line. Now the front of her car is over the wire. A moment later, the green light on the main road turns yellow.\nIt's easy to think she made the light change the second she moved. What she did was put her car where the sensor could pick it up. The computer still had to finish the main road's turn. If that light had just turned green, the driver might have had to wait longer, even with her car in the right place.\nStopping past the white line can also cause a problem. At some corners, that puts most of the car past the loop. The place to stop is just before the white line.\nThe next evening, the driver comes to the same corner. This time, a person on a bike is waiting just before the white line. He looks up at the light and then back at her. She stops behind him. After a short wait, their light turns green."
+    },
+    {
+     "text": "Did the wire pick up the bike, the car, or both? From inside the car, there's no easy way to tell. Some loops can pick up a bike. A bike usually has much less metal than a car, so where the rider waits over the loop can make a bigger difference. Some roads have a small picture of a bike that shows the rider where to wait.\nThere are other ways for a light to find out that someone is waiting. At some corners, a camera high above the road looks at the place where cars stop. It can tell when a car is in that spot and let the computer know. Standing on the sidewalk, you might be able to see that camera. The wires under the road are harder to spot, especially if the road has been covered with a new layer.\nA few days later, the driver comes back with a friend in the car. A car is already waiting at the white line. She pulls up behind it.\n\"Do we have to be on the wire too?\" her friend asks."
+    },
+    {
+     "text": "\"That car's there already,\" she says. \"It's waiting for the same green we are.\"\nThe computer can give the whole lane a turn once it knows a car is waiting there. When the light goes green, the first car goes and they follow. If a long line of cars is waiting, the light might change again before the last car gets through. The cars still waiting can get another turn.\nOn the way home, they stop at a different corner. This time, the light stays red even though she's right at the white line. A few seconds later, a car comes down the main road and goes by. Then the main road gets a yellow light, and soon her light turns green.\nHer friend looks back at the corner as they drive away. \"Funny,\" he says. \"I used to think the red light was just making us wait.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "timer",
+     "def": "A tool that tells you when a set amount of time has passed."
+    },
+    {
+     "word": "sensor",
+     "def": "A tool that can tell when something is there or when something changes."
+    },
+    {
+     "word": "loop",
+     "def": "Something, like a wire, that goes all the way around a shape."
+    },
+    {
+     "word": "magnetic field",
+     "def": "The space around something where it can pull on some kinds of metal without touching them."
+    },
+    {
+     "word": "lane",
+     "def": "A part of the road wide enough for one line of cars."
+    }
+   ],
+   "read_aloud": "At other corners, the computer can wait until someone comes along. The main road may stay green until a car pulls up on the side street. For that to work, the computer needs a way to find out that a car is there. A tool that gives it this information is called a sensor.",
+   "questions": [
+    {
+     "q": "What can a light on a timer do when the side street is empty?",
+     "choices": [
+      "Turn all the lights off",
+      "Give the side street a turn",
+      "Wait for a car to come",
+      "Show green to both streets"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What changes the field around the wire?",
+     "choices": [
+      "The white line",
+      "The fan in the car",
+      "The green light",
+      "The metal in the car"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why might the wire miss a car that stops too far back?",
+     "choices": [
+      "The car hasn't reached the loop",
+      "The car is too close to the box",
+      "The car is moving too fast",
+      "The car is facing the wrong way"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why might a driver still wait after the sensor picks up the car?",
+     "choices": [
+      "The driver must move back",
+      "A second car must arrive",
+      "The main road may still have time left",
+      "The driver must turn off the fan"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What can a small picture of a bike on the road show a rider?",
+     "choices": [
+      "Which way to turn",
+      "Where to wait",
+      "How fast to ride",
+      "Where to leave the bike"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Red on an empty street",
+    "Turns on a timer",
+    "Wire under the road",
+    "Metal changes the field",
+    "Stop before the line",
+    "The main road finishes"
+   ],
+   "dictation": [
+    "It gives the main road a green light for a set time.",
+    "Now the front of her car is over the wire.",
+    "This time, a person on a bike is waiting just before the white line."
+   ]
+  },
+  {
+   "id": "s5-u28-c3",
+   "n": 3,
+   "title": "Is There Time to Cross?",
+   "pages": [
+    {
+     "text": "Mia and her little brother Ben could see the shop from their side of the street. A man was taking a box of fresh bread out of a car. He carried it inside with both hands, and the door swung shut behind him.\n“If we miss the warm bread, I'm blaming this light,” Ben said.\nMia laughed. “We haven't even asked it for a turn.”\nShe pressed the round button on the pole. It clicked under her thumb. Across the street, a red hand still shone on the sign. The hand was a symbol. It told them to wait without using a single word.\nBen reached for the button. “How about one more?”\n“One push is enough,” Mia said.\nThe button sent a message to the controller, the little computer in the box by the road. The message was simple. Someone on foot wanted to cross. The controller could remember that request while it gave the cars time to finish their turn. Down the street, one last car was coming toward the corner. Mia watched it go by.\nMia and Ben stood back from the curb, the raised edge between the sidewalk and the road. White lines ran from their side of the street to the other. The part of the road between those lines was their crosswalk."
+    },
+    {
+     "text": "The light for the cars on the busy street went from green to yellow. Then it turned red. A driver near the corner stopped. In the quiet that followed, Mia could hear the paper bag Ben had brought for the bread.\n“Now?” he asked.\nMia pointed across the street. The red hand was still there. A moment later, it went dark, and a little white person lit up in its place. The white figure looked as if it were taking a step.\n“Now we can start,” Mia said.\nThey looked both ways. Mia also looked over her shoulder for any car that might turn across the crosswalk. The nearest driver stayed still. Mia stepped down into the road, and Ben came with her. They walked side by side, right between the white lines.\nThey had passed the front of the first car when the little white person went dark. A red hand came on in its place. This time it kept going on and off. The hand was flashing. Next to it, the number 12 lit up.\n“The sign is flashing, but we're only halfway across,” Ben said. His next step was so short that Mia almost got ahead of him."
+    },
+    {
+     "text": "“Keep walking,” she said. “We've already started.”\nOn the far side of the road, a girl with a blue bag had just come up to the curb. She stopped there. Mia and Ben kept walking toward her.\nThe same red hand was giving them different directions. It was telling the girl to wait for the next white figure before she stepped into the road. It was telling Mia and Ben to finish the crossing they had already begun. Mia could see why the girl had stopped. From where the girl stood, she still had the whole street ahead of her. Mia and Ben had already walked across much of it.\nThe 12 became 11, then 10. The numbers showed how many seconds were left to finish crossing. That line of numbers going down is called a countdown. Ben watched the numbers fall as he walked.\n“Does it know we're halfway?” he asked.\n“This one has a set amount of time,” Mia said. “The numbers go down even if nobody is in the road.”\nThink of two streets. One is so narrow that you can cross it in a few steps. The other is wide enough for several lanes of cars. At the wide street, people have more ground to cover. The people who set up the controller can give them more time to get across."
+    },
+    {
+     "text": "They also have to think about how fast people walk. Someone with short legs may take more steps. Someone carrying two heavy bags may take each step more slowly. The time is worked out for people walking across. At Mia's corner, Ben wanted to see the next number, but he had to look down for a moment. He was coming up to the curb.\nMia stepped up onto the sidewalk. Ben stepped up beside her with four seconds left on the sign. The girl with the blue bag moved a little to give them room.\n“Did you have to run?” she asked Ben.\n“I thought we might,” he said. “But we just walked.”\nThey heard a soft sound as a bus pulled up behind the first car. Ben turned around just in time to see the last number go dark. The hand stayed on. Now it was steady. It gave the same message to anyone who came up to the curb. Wait here.\nA moment later, the cars on the busy street got a green light. The first driver rolled through the corner, and the bus went after him. The girl with the blue bag pressed the button on her side. She put one foot back next to the other and waited."
+    },
+    {
+     "text": "Ben looked from her to the sign. “We saw that same hand when we were waiting over there,” he said. “It looked like it would stay red all day.”\nInside the shop, the woman behind the counter put a warm loaf into Ben's paper bag. He held it against his chest. Through the window, he could still see the girl with the blue bag waiting at the corner.\nMia held the door open for him. “Watch her for a second,” she said.\nThe cars on the busy street came to a stop again. The white figure lit up for the girl. She looked both ways and started across. By the time the red hand began to flash, she was well into the road. She walked the rest of the way and stepped up onto the far sidewalk.\nThen a man came to the curb on Mia and Ben's side. He looked at the hand, which was still flashing, and stopped. Ben could see both people at once. One had used the last few seconds to get across, and the other was waiting for his turn to start.\n“Want a piece while we wait?” Ben asked. He opened the bag just enough for Mia to pull off a warm end."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "symbol",
+     "def": "a picture or mark that stands for an idea"
+    },
+    {
+     "word": "curb",
+     "def": "the raised edge between the sidewalk and the road"
+    },
+    {
+     "word": "crosswalk",
+     "def": "a place in the road for people to walk across"
+    },
+    {
+     "word": "flashing",
+     "def": "going on and off again and again"
+    },
+    {
+     "word": "countdown",
+     "def": "numbers going down to show how much time is left"
+    },
+    {
+     "word": "steady",
+     "def": "staying the same without going on and off"
+    },
+    {
+     "word": "loaf",
+     "def": "one whole piece of bread before you cut it"
+    }
+   ],
+   "read_aloud": "The same red hand was giving them different directions. It was telling the girl to wait for the next white figure before she stepped into the road. It was telling Mia and Ben to finish the crossing they had already begun. Mia could see why the girl had stopped.",
+   "questions": [
+    {
+     "q": "What did Mia do to ask for a turn to cross?",
+     "choices": [
+      "She pressed the button.",
+      "She waved at a driver.",
+      "She stepped into the road.",
+      "She called the shop."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mia and Ben wait to see before they started?",
+     "choices": [
+      "A bus",
+      "The white figure",
+      "The number 12",
+      "A flashing hand"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Mia and Ben keep walking when the hand began to flash?",
+     "choices": [
+      "The girl called to them.",
+      "The cars began to move.",
+      "They had already started across.",
+      "The white figure came back."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the numbers next to the flashing hand show?",
+     "choices": [
+      "The number of cars",
+      "The time of day",
+      "The steps left to take",
+      "The seconds left to finish"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why might a wide street need more time for people to cross?",
+     "choices": [
+      "Its lights are brighter.",
+      "People have farther to walk.",
+      "Its cars are louder.",
+      "People push the button twice."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "One push is enough",
+    "White figure lights up",
+    "Look both ways",
+    "Keep walking when flashing",
+    "Numbers show seconds left",
+    "Steady hand means wait"
+   ],
+   "dictation": [
+    "Across the street, a red hand still shone on the sign.",
+    "They walked side by side, right between the white lines.",
+    "Ben stepped up beside her with four seconds left on the sign."
+   ]
+  },
+  {
+   "id": "s5-u28-c4",
+   "n": 4,
+   "title": "Three Green Lights in a Row",
+   "pages": [
+    {
+     "text": "Two boxes of bread sat in the back of a small delivery truck. The driver had to get them to a shop on the other side of town. Her new helper held a list of the places they had to go.\n“Three lights on this street,” he said. “Think we'll catch a red?”\n“We usually catch at least one,” she said.\nUp ahead, five cars were waiting at the first light. It turned green while the truck was still coming down the street. The first car started to move. The others went with it, one after another. By the time the truck reached the corner, it could follow the last car through without stopping.\nThe driver could see the second light from there. It was red. She took her foot off the gas.\n“There's our red,” said the helper.\n“Wait a second,” she said.\nJust before the first car got to the next corner, the light turned green. The whole group went through. So did the truck.\nThe helper looked up the street. “Okay, now do it again.”\nThe third light was red, too. The driver kept going at about the same speed. The third light turned green just before the first car reached it. The truck went through with room to spare."
+    },
+    {
+     "text": "“Three in a row,” the helper said.\n“I didn't even touch the brake,” said the driver. “How did we do that?”\nThink back to the first corner. The second light was still red when the first light turned green. The cars needed time to get from one corner to the next. While they were on their way, the second light could still give the other street a turn.\nThat's part of the plan on many busy streets. People set the lights so each one gives the group time to get there. If the cars take about twenty seconds to reach the next corner, the next light can turn green a little before those twenty seconds are up. Then the first car can keep moving, and the cars behind it can follow.\nAt the third corner, the light gives the group a little more time to get there.\nThe corners don't have to be the same distance apart. On this street, the first two corners are close together. From the second corner to the third, there is a school yard and a long row of houses. That part of the trip takes more time."
+    },
+    {
+     "text": "A traffic crew can watch cars make the trip and see how long it takes. Then they can set the computers at the lights. They leave a short gap between the start of one green and the start of the next if the corners are close. They can leave a longer gap if the corners are farther apart. This is part of the timing of the lights.\nA green light also needs to last long enough for the cars behind the first one. Think of the truck. It was at the back of the group, with five cars ahead of it. If the second light had turned red as soon as the first car went through, the truck would still be waiting back there.\nOn this trip, there was time for all six to get through.\nNow go back to the second corner and look at it from the side road. A woman in a small blue car was waiting there. She had one hand on the wheel and the other on her knee. Her son sat next to her with a ball in his lap."
+    },
+    {
+     "text": "“Can we go after that white car?” he asked.\n“When we get a green,” she said.\nThe white car went by. Then another car went by, and another. The bread truck came last. The boy turned his head to watch it go.\n“Now the street's empty,” he said.\nHis mother could see that, too. Still, she waited. The light stayed green on the main street for a few more seconds. Then it turned yellow and red. A moment later, the light on the side road turned green.\nBy the time she reached the main street, the last car had gone by. She turned right and headed toward the park. Up ahead, the driver of the bread truck was already pulling in at the shop.\nWhile the woman was waiting, it might have looked as if the main street was getting all the time. But she had arrived just as the light for her road was turning yellow. She had to wait through the next green on the main street. Someone who came up behind her near the end of that green would have a much shorter wait."
+    },
+    {
+     "text": "The people who set the lights have to think about both roads. Give the main street too little time, and the back of the group may have to stop. Give it too much time, and cars can start to fill up the side road. At some corners, people on foot also need enough time to cross.\nTraffic can change during the day. In the morning, more cars might be going toward town. Later, more cars might be coming out. Some streets use a different plan for different times of day. The same three lights can help one group in the morning and a group going the other way later on.\nAt the shop, the helper took one box and the driver took the other. A woman held the door for them.\n“That was quick,” she said.\n“We got every green on the way here,” said the helper.\n“Let's see how we do on the way back,” said the driver.\nThey brought the empty boxes out to the truck a few minutes later. On the way back along the same route, they had to stop at the first corner they came to. They watched two cars come out of a side road."
+    },
+    {
+     "text": "“There goes our good luck,” said the helper.\nThe driver smiled. “Looks like it's their turn.”\nEven in the same direction, a trip can go differently. Arrive a few seconds later and the group ahead of you may already be through. A bus that stops to pick someone up may reach the next corner after the light has changed. The plan helps cars that reach each light together. It still leaves time for people coming from other streets.\nWhen the light turned green, the truck went on to the next shop."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "delivery",
+     "def": "Taking something to someone or to a place."
+    },
+    {
+     "word": "crew",
+     "def": "A group of people who work together."
+    },
+    {
+     "word": "gap",
+     "def": "A space or a time between two things."
+    },
+    {
+     "word": "timing",
+     "def": "When things happen and how long they last."
+    },
+    {
+     "word": "route",
+     "def": "The way you go to get from one place to another."
+    }
+   ],
+   "read_aloud": "Think back to the first corner. The second light was still red when the first light turned green. The cars needed time to get from one corner to the next. While they were on their way, the second light could still give the other street a turn.",
+   "questions": [
+    {
+     "q": "Why did the truck get through the first light without stopping?",
+     "choices": [
+      "There were no cars ahead.",
+      "The light stayed red.",
+      "The cars ahead had started moving.",
+      "The truck turned onto a side road."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why might the third light turn green later than the second one?",
+     "choices": [
+      "The cars have farther to go.",
+      "The truck has two boxes.",
+      "The cars are going back.",
+      "The side road is empty."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the green need to last after the first car goes through?",
+     "choices": [
+      "So the first car can turn back.",
+      "So the crew can count the lights.",
+      "So the side road can go first.",
+      "So the cars behind it can get through."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the woman in the blue car wait for?",
+     "choices": [
+      "The bread truck to stop.",
+      "Her light to turn green.",
+      "Her son to open the door.",
+      "The shop to open."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the truck do at the first light on the way back?",
+     "choices": [
+      "It went through on green.",
+      "It turned toward the park.",
+      "It stopped while the side road had a turn.",
+      "It pulled in at the bread shop."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Five cars start moving",
+    "Greens down the street",
+    "Time between corners",
+    "Room for every car",
+    "Side road gets green",
+    "Truck stops going back"
+   ],
+   "dictation": [
+    "The second light was still red when the first light turned green.",
+    "The third light turned green just before the first car reached it.",
+    "By the time she reached the main street, the last car had gone by."
+   ]
+  },
+  {
+   "id": "s5-u28-c5",
+   "n": 5,
+   "title": "The Light That Wouldn't Change",
+   "pages": [
+    {
+     "text": "A traffic worker was taking the first drink of her coffee when the phone rang.\n“Every other lane gets a turn. Ours never does,” a driver said.\n“Where were you trying to go?”\n“Left. I got there before the car next to me. That car went straight, and the next one did too. I was still sitting there.”\n“Did you see a green arrow at all?”\n“No. I know that light can be slow, but I had time to eat my whole sandwich.”\nThe worker wrote down the name of the street and which way the driver was going. At that corner, there was more than one place to wait for a left turn. She wanted to watch the same lane the driver had used.\nShe set her coffee down and picked up her keys. On another day, the trouble might have been a light that had gone out. This driver had seen a red light the whole time. The worker wanted to find out what happened when a car pulled up to it. By the time she reached the corner, she could see a car waiting there."
+    },
+    {
+     "text": "The worker parked away from the corner and walked to a safe spot beside the road. From there, she could see the left-turn lane, the white line where cars stopped, and the light above them.\nA blue car was first in line. Its driver had stopped just behind the white line. In the next lane, a car pulled up to go straight. When the light for that lane turned green, the car went on. The blue car stayed where it was. Cars from the other street got a turn. Then cars going straight beside the blue car got another green.\n“Still here,” the worker said quietly.\nThe blue car was in the right place for the sensor to find it. A second car came up behind it. The worker watched long enough to see the same thing happen again.\nShe could tell from the road that the lane was being missed. But from where she stood, she couldn't tell why. The lights high above the road showed what drivers were allowed to do. She needed to see what the computer knew about the two cars below."
+    },
+    {
+     "text": "The worker went to the metal cabinet beside the road and opened it with a key. Inside, the controller had a small screen. The worker could look at it and see which lanes had cars waiting. A mark on the screen meant that the computer knew a car was there.\nShe looked up. The blue car was still there. She looked down again. There was no mark for its lane.\nThen a car stopped in the next lane. A mark came up for that lane. When the car left, the mark went away. She looked back at the place on the screen for the left-turn lane. It was still empty.\n“So that's what you're seeing,” she said to the computer.\nThis light could skip the left turn when nobody needed it. That gave other cars more time to go. On a normal day, when a car stopped over the sensor, the computer got a message and could give that lane a turn when it was safe. Today, the computer was acting as if the lane were empty. The driver had been waiting for a turn the computer had no reason to give."
+    },
+    {
+     "text": "The worker checked the parts inside the cabinet that carried the message from the sensor to the computer. A plug joined two of those parts. It looked like it was in place, but one side stuck out a little. When she checked it, she found it was loose. The message had to pass through that plug to reach the computer.\nShe called another worker who knew the corner.\n“Can you see a car in the lane?” he asked.\n“Two of them. The screen says nobody's there.”\n“And you found something loose?”\n“Yes. I'm going to check the screen again as soon as it's back in place.”\nShe set the phone down and began the repair. She put the plug back in place and made sure it would stay there. She did the whole job from beside the road. The blue car hadn't moved at all. This time, when she looked down at the screen, there was a mark for its lane.\nA car was still coming from the other way. There was a mark on the screen now, but the arrow above the blue car was still red. The worker kept watching."
+    },
+    {
+     "text": "The car coming from the other way passed through the corner. Its light turned yellow, then red. A moment later, the left arrow turned green. The blue car turned left, and the car behind it followed. The worker watched the last car leave. The mark for the left-turn lane went away.\nShe could have closed the cabinet right then. First, though, she wanted to see what would happen the next time someone came to make that turn. A new car might show up at a different point in the lights' usual order.\nFor a while, the left-turn lane was empty. Cars went straight, and the left arrow stayed red. The screen showed no one waiting to turn. That was what she expected to see with an empty lane.\nThen a white car pulled into the lane. The mark came back as soon as the car stopped. This driver had arrived while the other street had a green light. The worker watched the white car wait. When the other street's turn was over and it was safe to go, the white car got its green arrow and made the turn."
+    },
+    {
+     "text": "The worker stayed for a few more turns. Each time a car stopped in the left-turn lane, she checked the screen. Each time the car left, the mark went away. At last she closed the cabinet and locked it.\nBack in her truck, she called the driver who had reported the trouble.\n“Your lane is getting its turn again,” she said. “I watched several cars go through.”\n“So was the light broken?”\n“A plug was loose. The computer couldn't tell that you were waiting.”\n“I was right in front of it!”\n“You were. I watched another driver stop in the same place. Once the plug was back in place, a car could stop right there and the computer would know.”\nThe worker wrote a short report about what she had found and what she had seen after the repair. Then she picked up her coffee. It was cold by then.\nAs she drove away, a car stopped in the left-turn lane. From her truck she couldn't see the little mark come up on the screen. All she saw was the driver waiting at the red arrow. A little later, that driver would get a turn."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "arrow",
+     "def": "A mark that points which way to go."
+    },
+    {
+     "word": "screen",
+     "def": "The part of a computer where you can see words and pictures."
+    },
+    {
+     "word": "skip",
+     "def": "To leave something out and go on to the next thing."
+    },
+    {
+     "word": "plug",
+     "def": "A part that fits into another part so a machine can get power or send a message."
+    },
+    {
+     "word": "loose",
+     "def": "Able to move when it should stay in place."
+    },
+    {
+     "word": "repair",
+     "def": "Work that makes something work again."
+    },
+    {
+     "word": "report",
+     "def": "Something you write or say to tell what happened."
+    }
+   ],
+   "read_aloud": "The car coming from the other way passed through the corner. Its light turned yellow, then red. A moment later, the left arrow turned green. The blue car turned left, and the car behind it followed. The worker watched the last car leave. The mark for the left-turn lane went away.",
+   "questions": [
+    {
+     "q": "What was the first driver trying to do?",
+     "choices": [
+      "Go straight",
+      "Turn right",
+      "Turn left",
+      "Park"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the screen show for the left-turn lane while the blue car was waiting?",
+     "choices": [
+      "No mark",
+      "Two marks",
+      "A green arrow",
+      "A street name"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What stopped the sensor's message from reaching the computer?",
+     "choices": [
+      "A red light",
+      "A car over the line",
+      "A locked door",
+      "A loose plug"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did the white car still have to wait after its mark came up?",
+     "choices": [
+      "It was in the wrong lane",
+      "The other street had a green light",
+      "The plug came loose again",
+      "The driver missed the arrow"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the worker do before she locked the cabinet?",
+     "choices": [
+      "Moved the white car",
+      "Turned off the lights",
+      "Watched a few more turns",
+      "Called the first driver"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Driver calls about light",
+    "Blue car keeps waiting",
+    "Screen shows no car",
+    "Worker fixes loose plug",
+    "Left arrow turns green",
+    "Worker watches more turns"
+   ],
+   "dictation": [
+    "The worker wanted to find out what happened when a car pulled up to it.",
+    "A new car might show up at a different point in the lights' usual order.",
+    "The worker stayed for a few more turns."
+   ]
+  }
+ ]
+}

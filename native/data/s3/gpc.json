@@ -1,0 +1,1162 @@
+{
+ "units": [
+  {
+   "n": 1,
+   "new": [
+    {
+     "grapheme": "s",
+     "ipa": [
+      "s",
+      "z"
+     ],
+     "key": "sun",
+     "words": [
+      "sat",
+      "as",
+      "pats",
+      "spat"
+     ]
+    },
+    {
+     "grapheme": "a",
+     "ipa": [
+      "æ"
+     ],
+     "key": "cat",
+     "words": [
+      "at",
+      "sat",
+      "tap",
+      "pat"
+     ]
+    },
+    {
+     "grapheme": "t",
+     "ipa": [
+      "t"
+     ],
+     "key": "tiger",
+     "words": [
+      "tap",
+      "pat",
+      "sat",
+      "past"
+     ]
+    },
+    {
+     "grapheme": "p",
+     "ipa": [
+      "p"
+     ],
+     "key": "pen",
+     "words": [
+      "pat",
+      "tap",
+      "sap",
+      "spat"
+     ]
+    }
+   ],
+   "tricky": [
+    "a",
+    "I",
+    "the",
+    "to"
+   ],
+   "focus_vi": "Bốn chữ đầu tiên: s, a, t, p. Ghép ba âm thành từ: s-a-t.",
+   "review": []
+  },
+  {
+   "n": 2,
+   "new": [
+    {
+     "grapheme": "i",
+     "ipa": [
+      "ɪ"
+     ],
+     "key": "fish",
+     "words": [
+      "it",
+      "in",
+      "sit",
+      "pin",
+      "tin",
+      "pit"
+     ]
+    },
+    {
+     "grapheme": "n",
+     "ipa": [
+      "n"
+     ],
+     "key": "nose",
+     "words": [
+      "nap",
+      "pan",
+      "nit",
+      "snip",
+      "tan",
+      "pin"
+     ]
+    },
+    {
+     "grapheme": "m",
+     "ipa": [
+      "m"
+     ],
+     "key": "moon",
+     "words": [
+      "man",
+      "map",
+      "mat",
+      "mad"
+     ]
+    },
+    {
+     "grapheme": "d",
+     "ipa": [
+      "d"
+     ],
+     "key": "dog",
+     "words": [
+      "dad",
+      "dim",
+      "did",
+      "sad",
+      "and"
+     ]
+    }
+   ],
+   "tricky": [
+    "no",
+    "go",
+    "into",
+    "he"
+   ],
+   "focus_vi": "Chữ i, n, m, d.",
+   "review": []
+  },
+  {
+   "n": 3,
+   "new": [
+    {
+     "grapheme": "g",
+     "ipa": [
+      "ɡ"
+     ],
+     "key": "goat",
+     "words": [
+      "got",
+      "dig",
+      "gas",
+      "pig",
+      "tag"
+     ]
+    },
+    {
+     "grapheme": "o",
+     "ipa": [
+      "ɑ",
+      "ɔ"
+     ],
+     "key": "box",
+     "words": [
+      "on",
+      "not",
+      "pot",
+      "top",
+      "dog",
+      "mom"
+     ]
+    }
+   ],
+   "tricky": [
+    "she",
+    "we"
+   ],
+   "focus_vi": "Chữ g và o. Giọng Mỹ đọc o trong hot như a mở.",
+   "review": []
+  },
+  {
+   "n": 4,
+   "new": [
+    {
+     "grapheme": "c",
+     "ipa": [
+      "k"
+     ],
+     "key": "key",
+     "words": [
+      "can",
+      "cat",
+      "cot",
+      "cap"
+     ]
+    },
+    {
+     "grapheme": "k",
+     "ipa": [
+      "k"
+     ],
+     "key": "key",
+     "words": [
+      "kid",
+      "kit",
+      "kin"
+     ]
+    },
+    {
+     "grapheme": "ck",
+     "ipa": [
+      "k"
+     ],
+     "key": "key",
+     "words": [
+      "sock",
+      "sick",
+      "pack",
+      "kick",
+      "dock"
+     ]
+    }
+   ],
+   "tricky": [
+    "me",
+    "be"
+   ],
+   "focus_vi": "Ba cách viết âm k: c, k, ck.",
+   "review": []
+  },
+  {
+   "n": 5,
+   "new": [
+    {
+     "grapheme": "e",
+     "ipa": [
+      "ɛ"
+     ],
+     "key": "bed",
+     "words": [
+      "pet",
+      "ten",
+      "net",
+      "get",
+      "peck"
+     ]
+    },
+    {
+     "grapheme": "u",
+     "ipa": [
+      "ʌ"
+     ],
+     "key": "duck",
+     "words": [
+      "up",
+      "sun",
+      "cup",
+      "mud",
+      "nut"
+     ]
+    }
+   ],
+   "tricky": [
+    "was",
+    "you"
+   ],
+   "focus_vi": "Chữ e và u.",
+   "review": []
+  },
+  {
+   "n": 6,
+   "new": [
+    {
+     "grapheme": "r",
+     "ipa": [
+      "r"
+     ],
+     "key": "rain",
+     "words": [
+      "run",
+      "red",
+      "rat",
+      "rock"
+     ]
+    },
+    {
+     "grapheme": "h",
+     "ipa": [
+      "h"
+     ],
+     "key": "hat",
+     "words": [
+      "hat",
+      "hen",
+      "hot",
+      "hug",
+      "hut"
+     ]
+    }
+   ],
+   "tricky": [
+    "they",
+    "all"
+   ],
+   "focus_vi": "Chữ r và h.",
+   "review": []
+  },
+  {
+   "n": 7,
+   "new": [
+    {
+     "grapheme": "b",
+     "ipa": [
+      "b"
+     ],
+     "key": "ball",
+     "words": [
+      "big",
+      "bus",
+      "bed",
+      "bat",
+      "cab"
+     ]
+    },
+    {
+     "grapheme": "f",
+     "ipa": [
+      "f"
+     ],
+     "key": "fish",
+     "words": [
+      "fun",
+      "fan",
+      "fit",
+      "fog"
+     ]
+    },
+    {
+     "grapheme": "ff",
+     "ipa": [
+      "f"
+     ],
+     "key": "fish",
+     "words": [
+      "off",
+      "puff",
+      "huff",
+      "cuff"
+     ]
+    }
+   ],
+   "tricky": [
+    "are",
+    "my"
+   ],
+   "focus_vi": "Chữ b, f và ff ở cuối từ.",
+   "review": []
+  },
+  {
+   "n": 8,
+   "new": [
+    {
+     "grapheme": "l",
+     "ipa": [
+      "l"
+     ],
+     "key": "lion",
+     "words": [
+      "leg",
+      "lot",
+      "lip",
+      "let"
+     ]
+    },
+    {
+     "grapheme": "ll",
+     "ipa": [
+      "l"
+     ],
+     "key": "lion",
+     "words": [
+      "bell",
+      "doll",
+      "hill",
+      "fill"
+     ]
+    },
+    {
+     "grapheme": "ss",
+     "ipa": [
+      "s"
+     ],
+     "key": "sun",
+     "words": [
+      "kiss",
+      "mess",
+      "less",
+      "boss"
+     ]
+    }
+   ],
+   "tricky": [
+    "her",
+    "said"
+   ],
+   "focus_vi": "Chữ l, ll và ss ở cuối từ.",
+   "review": []
+  },
+  {
+   "n": 9,
+   "new": [
+    {
+     "grapheme": "j",
+     "ipa": [
+      "dʒ"
+     ],
+     "key": "juice",
+     "words": [
+      "jam",
+      "jet",
+      "jog",
+      "jug"
+     ]
+    },
+    {
+     "grapheme": "v",
+     "ipa": [
+      "v"
+     ],
+     "key": "van",
+     "words": [
+      "van",
+      "vet",
+      "vat"
+     ]
+    }
+   ],
+   "tricky": [
+    "have",
+    "like"
+   ],
+   "focus_vi": "Chữ j và v.",
+   "review": []
+  },
+  {
+   "n": 10,
+   "new": [
+    {
+     "grapheme": "w",
+     "ipa": [
+      "w"
+     ],
+     "key": "wolf",
+     "words": [
+      "wet",
+      "win",
+      "web",
+      "wig"
+     ]
+    },
+    {
+     "grapheme": "x",
+     "ipa": [
+      "ks"
+     ],
+     "key": "box",
+     "words": [
+      "box",
+      "fox",
+      "six",
+      "mix",
+      "fix"
+     ]
+    }
+   ],
+   "tricky": [
+    "so",
+    "do"
+   ],
+   "focus_vi": "Chữ w và x (x đọc là k-s).",
+   "review": []
+  },
+  {
+   "n": 11,
+   "new": [
+    {
+     "grapheme": "y",
+     "ipa": [
+      "j"
+     ],
+     "key": "yellow",
+     "words": [
+      "yes",
+      "yet",
+      "yell",
+      "yak"
+     ]
+    },
+    {
+     "grapheme": "z",
+     "ipa": [
+      "z"
+     ],
+     "key": "zero",
+     "words": [
+      "zip",
+      "zap",
+      "zest"
+     ]
+    },
+    {
+     "grapheme": "zz",
+     "ipa": [
+      "z"
+     ],
+     "key": "zero",
+     "words": [
+      "buzz",
+      "fizz",
+      "jazz"
+     ]
+    }
+   ],
+   "tricky": [
+    "some",
+    "come"
+   ],
+   "focus_vi": "Chữ y, z và zz.",
+   "review": []
+  },
+  {
+   "n": 12,
+   "new": [
+    {
+     "grapheme": "qu",
+     "ipa": [
+      "kw"
+     ],
+     "key": "queen",
+     "words": [
+      "quiz",
+      "quit",
+      "quack",
+      "quick"
+     ]
+    },
+    {
+     "grapheme": "ch",
+     "ipa": [
+      "tʃ"
+     ],
+     "key": "chair",
+     "words": [
+      "chip",
+      "chop",
+      "much",
+      "rich",
+      "chin"
+     ]
+    }
+   ],
+   "tricky": [
+    "were",
+    "there"
+   ],
+   "focus_vi": "Hai chữ ghép một âm: qu và ch.",
+   "review": []
+  },
+  {
+   "n": 13,
+   "new": [
+    {
+     "grapheme": "sh",
+     "ipa": [
+      "ʃ"
+     ],
+     "key": "shoe",
+     "words": [
+      "ship",
+      "shop",
+      "fish",
+      "dish",
+      "shed"
+     ]
+    },
+    {
+     "grapheme": "th",
+     "ipa": [
+      "θ",
+      "ð"
+     ],
+     "key": "three",
+     "words": [
+      "thin",
+      "this",
+      "that",
+      "then",
+      "with",
+      "moth"
+     ]
+    }
+   ],
+   "tricky": [
+    "little",
+    "one"
+   ],
+   "focus_vi": "sh và th. th có hai âm: thin và this.",
+   "review": []
+  },
+  {
+   "n": 14,
+   "new": [
+    {
+     "grapheme": "ng",
+     "ipa": [
+      "ŋ"
+     ],
+     "key": "ring",
+     "words": [
+      "ring",
+      "sing",
+      "long",
+      "king",
+      "song"
+     ]
+    },
+    {
+     "grapheme": "ai",
+     "ipa": [
+      "eɪ"
+     ],
+     "key": "cake",
+     "words": [
+      "rain",
+      "tail",
+      "wait",
+      "paid",
+      "sail"
+     ]
+    }
+   ],
+   "tricky": [
+    "when",
+    "out"
+   ],
+   "focus_vi": "ng và ai.",
+   "review": []
+  },
+  {
+   "n": 15,
+   "new": [
+    {
+     "grapheme": "ee",
+     "ipa": [
+      "i"
+     ],
+     "key": "sheep",
+     "words": [
+      "see",
+      "feet",
+      "seed",
+      "keep",
+      "green"
+     ]
+    },
+    {
+     "grapheme": "igh",
+     "ipa": [
+      "aɪ"
+     ],
+     "key": "bike",
+     "words": [
+      "high",
+      "night",
+      "light",
+      "right",
+      "fight"
+     ]
+    }
+   ],
+   "tricky": [
+    "what"
+   ],
+   "focus_vi": "ee và igh.",
+   "review": []
+  },
+  {
+   "n": 16,
+   "new": [
+    {
+     "grapheme": "oa",
+     "ipa": [
+      "oʊ"
+     ],
+     "key": "boat",
+     "words": [
+      "boat",
+      "goat",
+      "coat",
+      "road",
+      "soap"
+     ]
+    },
+    {
+     "grapheme": "oo",
+     "ipa": [
+      "u",
+      "ʊ"
+     ],
+     "key": "spoon",
+     "words": [
+      "moon",
+      "food",
+      "zoo",
+      "book",
+      "look",
+      "good"
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "oa và oo. oo có hai âm: moon và book.",
+   "review": []
+  },
+  {
+   "n": 17,
+   "new": [
+    {
+     "grapheme": "ar",
+     "ipa": [
+      "ɑr"
+     ],
+     "key": "car",
+     "words": [
+      "car",
+      "farm",
+      "park",
+      "star",
+      "dark"
+     ]
+    },
+    {
+     "grapheme": "or",
+     "ipa": [
+      "ɔr"
+     ],
+     "key": "door",
+     "words": [
+      "for",
+      "fork",
+      "born",
+      "short",
+      "corn"
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "ar và or. Giọng Mỹ đọc rõ âm r.",
+   "review": []
+  },
+  {
+   "n": 18,
+   "new": [
+    {
+     "grapheme": "ur",
+     "ipa": [
+      "ɚ"
+     ],
+     "key": "bird",
+     "words": [
+      "fur",
+      "burn",
+      "turn",
+      "hurt",
+      "church"
+     ]
+    },
+    {
+     "grapheme": "ow",
+     "ipa": [
+      "aʊ"
+     ],
+     "key": "house",
+     "words": [
+      "cow",
+      "now",
+      "how",
+      "down",
+      "town"
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "ur và ow (như cow).",
+   "review": []
+  },
+  {
+   "n": 19,
+   "new": [
+    {
+     "grapheme": "oi",
+     "ipa": [
+      "ɔɪ"
+     ],
+     "key": "boy",
+     "words": [
+      "oil",
+      "coin",
+      "boil",
+      "join",
+      "soil"
+     ]
+    },
+    {
+     "grapheme": "ear",
+     "ipa": [
+      "ɪr"
+     ],
+     "key": "ear",
+     "words": [
+      "ear",
+      "hear",
+      "near",
+      "dear",
+      "year"
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "oi và ear.",
+   "review": []
+  },
+  {
+   "n": 20,
+   "new": [
+    {
+     "grapheme": "air",
+     "ipa": [
+      "ɛr"
+     ],
+     "key": "chair",
+     "words": [
+      "air",
+      "hair",
+      "fair",
+      "chair",
+      "pair"
+     ]
+    },
+    {
+     "grapheme": "er",
+     "ipa": [
+      "ɚ"
+     ],
+     "key": "bird",
+     "words": [
+      "her",
+      "better",
+      "letter",
+      "summer",
+      "hammer"
+     ]
+    }
+   ],
+   "tricky": [],
+   "focus_vi": "air và er. er cuối từ đọc nhẹ, cong lưỡi.",
+   "review": []
+  },
+  {
+   "n": 21,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Cụm phụ âm đầu: stop, frog, plan, swim, crab.",
+   "review": []
+  },
+  {
+   "n": 22,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Cụm phụ âm cuối: best, hand, milk, jump, tent.",
+   "review": []
+  },
+  {
+   "n": 23,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: e, i.",
+   "review": [
+    "e",
+    "i"
+   ]
+  },
+  {
+   "n": 24,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: o, u.",
+   "review": [
+    "o",
+    "u"
+   ]
+  },
+  {
+   "n": 25,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ck, c, k.",
+   "review": [
+    "ck",
+    "c",
+    "k"
+   ]
+  },
+  {
+   "n": 26,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: sh, ch.",
+   "review": [
+    "sh",
+    "ch"
+   ]
+  },
+  {
+   "n": 27,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: th.",
+   "review": [
+    "th"
+   ]
+  },
+  {
+   "n": 28,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ng.",
+   "review": [
+    "ng"
+   ]
+  },
+  {
+   "n": 29,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ai, ee.",
+   "review": [
+    "ai",
+    "ee"
+   ]
+  },
+  {
+   "n": 30,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: igh, oa.",
+   "review": [
+    "igh",
+    "oa"
+   ]
+  },
+  {
+   "n": 31,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: oo.",
+   "review": [
+    "oo"
+   ]
+  },
+  {
+   "n": 32,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ar, or.",
+   "review": [
+    "ar",
+    "or"
+   ]
+  },
+  {
+   "n": 33,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ur, er.",
+   "review": [
+    "ur",
+    "er"
+   ]
+  },
+  {
+   "n": 34,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ow, oi.",
+   "review": [
+    "ow",
+    "oi"
+   ]
+  },
+  {
+   "n": 35,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ear, air.",
+   "review": [
+    "ear",
+    "air"
+   ]
+  },
+  {
+   "n": 36,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: qu, x.",
+   "review": [
+    "qu",
+    "x"
+   ]
+  },
+  {
+   "n": 37,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ll, ss, ff.",
+   "review": [
+    "ll",
+    "ss",
+    "ff"
+   ]
+  },
+  {
+   "n": 38,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: j, y.",
+   "review": [
+    "j",
+    "y"
+   ]
+  },
+  {
+   "n": 39,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: v, w.",
+   "review": [
+    "v",
+    "w"
+   ]
+  },
+  {
+   "n": 40,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: b, d.",
+   "review": [
+    "b",
+    "d"
+   ]
+  },
+  {
+   "n": 41,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: p, t.",
+   "review": [
+    "p",
+    "t"
+   ]
+  },
+  {
+   "n": 42,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: a, e.",
+   "review": [
+    "a",
+    "e"
+   ]
+  },
+  {
+   "n": 43,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: sh, s.",
+   "review": [
+    "sh",
+    "s"
+   ]
+  },
+  {
+   "n": 44,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: th, t.",
+   "review": [
+    "th",
+    "t"
+   ]
+  },
+  {
+   "n": 45,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: r, l.",
+   "review": [
+    "r",
+    "l"
+   ]
+  },
+  {
+   "n": 46,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ee, i.",
+   "review": [
+    "ee",
+    "i"
+   ]
+  },
+  {
+   "n": 47,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: oo, u.",
+   "review": [
+    "oo",
+    "u"
+   ]
+  },
+  {
+   "n": 48,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: ai, e.",
+   "review": [
+    "ai",
+    "e"
+   ]
+  },
+  {
+   "n": 49,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: e, i.",
+   "review": [
+    "e",
+    "i"
+   ]
+  },
+  {
+   "n": 50,
+   "new": [],
+   "tricky": [],
+   "focus_vi": "Ôn và đọc trôi: o, u.",
+   "review": [
+    "o",
+    "u"
+   ]
+  }
+ ]
+}

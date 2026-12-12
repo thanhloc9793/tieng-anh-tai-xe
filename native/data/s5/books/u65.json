@@ -1,0 +1,677 @@
+{
+ "unit": 65,
+ "title": "Who Gets the Curb?",
+ "kind": "News features",
+ "names": [
+  "Lan",
+  "Minh",
+  "Hoa",
+  "Binh"
+ ],
+ "keys": [
+  "Crowded market street",
+  "Time lost circling",
+  "Safe bus steps",
+  "Soup cart in rain",
+  "Room to walk",
+  "Two delivery spaces",
+  "One week of notes",
+  "Different delivery times"
+ ],
+ "journal": [
+  "Day 1. Write about what happened while Lan looked for a place to stop.",
+  "Day 2. Write about a spot where you often stop while driving for work in your city. Who else needs that space?",
+  "Day 3. Explain why Hoa tried moving her cart and what made the new spot hard for her.",
+  "Day 4. Write about a stop you make for work in your city. How much time do you usually need there?"
+ ],
+ "opinion": [
+  "Day 1. Do you think the market should set aside space for delivery trucks? Why?",
+  "Day 2. Do you think a bus stop should stay clear even when the next bus is still far away? Why?",
+  "Day 3. Do you think Hoa should be able to keep her cart under the market roof? Why?",
+  "Day 4. Do you think ten minutes is enough time for most deliveries? Why?"
+ ],
+ "summary_prompt": "Summarize all five parts by explaining who needs space at the curb, what the city tries, and what changes.",
+ "model_summary": "On a busy market street, many people need the same small space by the curb. Lan delivers rice, but she often has to drive around the block before she can stop. Every minute she spends looking for space makes her later for the next delivery. Minh drives a bus. When a truck stops in his way, people have to take a bigger step down to the road. Hoa sells soup from her cart. She needs a place where customers can see her, and people walking past need room too. Binh, who works for the city, tries two delivery spaces for one week. Drivers can stop for ten minutes, and the bus stop stays clear. Some deliveries go faster, but trucks still have to wait when they arrive together. Hoa finds a place where customers can see her and people can get by. Some shop owners agree to take their goods later in the morning so fewer trucks have to squeeze into the same space at once.",
+ "chapters": [
+  {
+   "id": "s5-u65-c1",
+   "n": 1,
+   "title": "Eight Minutes at the Market",
+   "pages": [
+    {
+     "text": "At 8:12 in the morning, Lan drives past the man who is waiting for her rice. He stands in the market door with one hand up. She lifts her hand, too, and keeps going.\nA white van stands by the curb in front of him. A small blue car is behind it. Two trucks fill the rest of the space near the door. One driver is taking boxes out of his truck. The other is standing beside his with a piece of paper in his hand.\nLan's phone rings before she reaches the corner. She presses a button on the wheel.\n\"I can see your truck,\" the shop owner says. \"Where are you going?\"\n\"Around the block,\" Lan says. \"Is anyone about to leave?\"\n\"Let me see,\" he says.\nLan has twelve sacks of rice for him. The sacks lie flat in the back of the truck, six on each side. At this hour, the market door is only a few steps from the street. It will take Lan eight minutes to find a place to stop there. After this delivery, she has six more stops."
+    },
+    {
+     "text": "From his door, the shop owner can see most of the street. He can also see the clear bit of floor he made for the rice that morning. He moved two boxes of oil to do it. Now a woman has put her shopping bag down in that space while she looks for her money.\n\"You can leave it there for a minute,\" he tells her. \"I'm waiting for my rice.\"\nShe buys a small bag of rice from the open sack on his table. He puts the money away and looks into the sack. There is enough for a few more bags. When he opens a new sack, he likes to set it on the table while someone is there to help him lift it.\nHe goes back to the door. The blue car is still there. Through its window he can see a child's red shoe on the back seat. The driver's seat is empty. At the white van, a man sets two wooden crates on the ground and goes back for more.\n\"How long do you need?\" the shop owner asks him."
+    },
+    {
+     "text": "\"Three more trips,\" the man says.\nAt 8:14, Lan is on the street behind the market. From here she can see the back of the long market roof. She turns at a place that sells eggs, then stops to let two people cross. One carries a bowl of hot food with both hands. She takes small steps and watches the bowl all the way across.\nWhile she waits, Lan looks at the list beside her. The next stop is a small place that sells lunch. Its owner asked for rice by 8:30. At nine, the woman who helps him in the kitchen goes out to buy fish. Until then, there are two people to carry the rice in and get back to the food.\nLan puts that shop early on her route because the owner has told her how his morning goes. She knows which shop has someone at the door all day and which one has a bell she has to ring twice. On her list, each place gets one line. In the truck, each place takes as long as it takes."
+    },
+    {
+     "text": "At 8:15, Lan comes past the market door again. The shop owner has stepped out far enough for her to see him. He points at the white van and holds up two fingers. The man with the crates has two trips left.\nThere's a little space between the blue car and one of the trucks. It looks wide enough for a person to walk through. Lan would need room for the whole truck, plus space behind it to open the back. She drives on.\nA man on a bike comes up beside her just before the corner. She waits for him to pass before she turns. A car behind her gives one short sound from its horn. By the time she makes the turn, the bike has already gone past the egg shop.\nAt the market door, a woman stops to talk to a friend. Each has a bag in each hand. The shop owner asks them to move a step to one side. One woman looks down the street.\n\"Is your rice coming?\" she asks.\n\"It's been past twice,\" he says."
+    },
+    {
+     "text": "The third time around, Lan slows as she comes near the door. It's 8:17. One of the trucks has gone. A car is already turning into the space it left. The driver pulls up to the curb, gets out, and takes a bag from the back seat. She is inside the market by the time Lan drives past her car.\nThe shop owner catches Lan's eye and points farther down the street. There is an open space by a wall. Lan knows the spot. She has used it before with small bags. From there she would have to carry the twelve sacks past two shop doors and across the street where people turn into the market.\nLan has a small cart in the truck. Even with the cart, she'd need several trips from the wall. That morning there are people coming out of both shops with food in their hands. One door opens right over the walk. Lan looks back at the market door in her mirror. The man at the white van is taking out his last crate. She goes around again."
+    },
+    {
+     "text": "At 8:19, the man at the white van shuts the back doors. The shop owner walks up to him.\n\"Are you leaving now?\"\n\"As soon as I get my paper back,\" the man says. He looks into the market. The person who took the crates has gone inside to sign for them.\nThe shop owner goes back to his door. He moves a low chair out of the way and asks a man with a bag of greens to let people through. For a few seconds there is a clear path from the street to the rice table. Then two children come out, one holding the other's hand, and the shop owner stands back to let them pass.\nFrom the corner, Lan sees the man get into his van. He waits for a woman to cross in front of him, then pulls into the lane. Lan rolls forward and turns in behind him. Through the open window she can hear the shop owner say, \"A little more. There.\"\nThe truck comes to a stop at 8:20. The shop owner is close enough to touch the back door."
+    },
+    {
+     "text": "There's room behind the truck to open both doors. Lan sets the cart on the ground. The shop owner puts a hand under the first sack while she slides it out. They lower it onto the cart and put a second sack on top. He holds the market door while she pushes.\nOn her way out for the next two, Lan meets a woman coming in. The woman moves her bag in front of her body so they can pass. On the next trip, Lan waits with the cart at the door while a man comes through with a box. Once he is out, she goes straight to the rice table.\nThe shop owner counts the sacks as Lan brings them in. He leaves one on the table and makes a low pile with the others. After the last trip, he signs the paper Lan hands him. Then she helps him lift the sack on the table a little farther back so he can open it.\nBy 8:24 the back of the truck is shut. The shop owner is filling a bag from the new sack."
+    },
+    {
+     "text": "At 8:24, Lan has six minutes before the time she gave the owner of the lunch shop. It usually takes her twelve minutes to drive there from the market. She calls him while she's still at the curb.\n\"I'm just leaving the market,\" she says. \"Can someone meet me out front?\"\n\"I'll send her out when you get here,\" he says. \"We've got a big pot on. Give me a call when you turn in.\"\nThe shop is small enough for Lan to see the kitchen from the street. When she gets there at 8:36, the owner looks up from the pot and calls to the woman at the back table. The woman puts down her knife and comes out, drying her hands on a cloth. She holds the door as Lan brings in the rice, then goes back to cutting vegetables.\nLan puts a mark next to the shop on her list. She still has five stops. One is a place where she often has to wait for someone to finish with a customer. Another has someone ready to help her unload as soon as she gets there. Either stop can change the time she reaches the one after it."
+    },
+    {
+     "text": "Back at the market, the space Lan used is already full. Another driver has pulled in with boxes of eggs. He's at the door asking which way to go. The rice seller points inside with the hand he was using to fill a bag. Then he sets the bag on his table and takes money from the woman waiting in front of him.\nWhen Lan talks about the stop later that morning, she remembers seeing the shop owner raise his hand on her first trip past. She had thought the truck in front of the blue car might leave in time for her to pull in. From the street, she'd seen a man standing beside it with a piece of paper. He could have been waiting for someone to sign it. He could have been looking for the right door.\n\"You see someone come out and you think, good, he's leaving,\" she says. \"Then he opens the back again.\"\nThe shop owner could see Lan each time she came around. Lan could see his hand. It was the van's back doors that told her when she might finally get to him."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "curb",
+     "def": "The raised edge where the street meets the place people walk."
+    },
+    {
+     "word": "van",
+     "def": "A large car with room in the back for people or things."
+    },
+    {
+     "word": "sack",
+     "def": "A large, strong bag for things like rice."
+    },
+    {
+     "word": "delivery",
+     "def": "Taking something to a person or place."
+    },
+    {
+     "word": "block",
+     "def": "A group of buildings with streets around it."
+    },
+    {
+     "word": "crates",
+     "def": "Strong boxes used to carry things from one place to another."
+    },
+    {
+     "word": "route",
+     "def": "The way you go from one place to the next."
+    },
+    {
+     "word": "horn",
+     "def": "The part of a car that makes a loud sound when the driver presses it."
+    },
+    {
+     "word": "lane",
+     "def": "A part of the road wide enough for one line of cars."
+    },
+    {
+     "word": "unload",
+     "def": "Take things out of a truck or car."
+    }
+   ],
+   "read_aloud": "From the corner, Lan sees the man get into his van. He waits for a woman to cross in front of him, then pulls into the lane. Lan rolls forward and turns in behind him. Through the open window she can hear the shop owner say, \"A little more. There.\"",
+   "questions": [
+    {
+     "q": "Why does Lan drive past the market door the first time?",
+     "choices": [
+      "She has the wrong rice.",
+      "The spaces near the door are full.",
+      "The shop is still closed.",
+      "She cannot see the owner."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the shop owner trying to keep clear?",
+     "choices": [
+      "A place behind the van",
+      "The bike lane",
+      "The road by the egg shop",
+      "The path to the rice table"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Lan pass up the open space by the wall?",
+     "choices": [
+      "She would have to take the rice farther.",
+      "A white van is parked there.",
+      "The owner asks her to leave.",
+      "Her truck is too tall."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happens just before Lan finally parks?",
+     "choices": [
+      "The blue car backs out.",
+      "The egg truck pulls in.",
+      "The white van leaves.",
+      "The shop owner moves the chair."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How late is Lan when she reaches the lunch shop?",
+     "choices": [
+      "Two minutes",
+      "Six minutes",
+      "Eight minutes",
+      "Twelve minutes"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Full spaces at market",
+    "Shop owner calls",
+    "Another trip around",
+    "Path through the crowd",
+    "Van leaves after eight minutes",
+    "Six more stops"
+   ],
+   "dictation": [
+    "The man with the crates has two trips left.",
+    "The shop owner counts the sacks as Lan brings them in.",
+    "For a few seconds there is a clear path from the street to the rice table."
+   ]
+  },
+  {
+   "id": "s5-u65-c2",
+   "n": 2,
+   "title": "A Place to Step Down",
+   "pages": [
+    {
+     "text": "At nine in the morning, the market doors stand open. A man comes out with two bags of food. He puts them down to move a box out of the way, then picks them up again. Behind him, someone calls, \"Can you hold the door?\" Across the street, a woman at a tea stand sets out three more cups.\nMinh sees the open doors from the front seat of his city bus. He knows this part of the street by the things people carry onto his bus. In the morning, he sees bags of fish and long green leaves. Later in the day, he sees people going home with just enough food for dinner.\nA woman near the front has already put one hand on the rail. She has a shopping bag in her other hand. When she stands, she keeps her left leg almost straight.\nMinh slows down. There is room for the bus to stop beside the market, but a delivery truck is already there. It takes up most of the space by the curb.\nThe truck's back doors are open. One man stands inside, pushing a box toward the doors with his foot. Another man comes out of the market and puts both hands up to take it. There are more boxes behind the first one."
+    },
+    {
+     "text": "Minh looks in his mirror. A car behind the bus moves out to go around him. A man on a bike comes up behind the car. Minh waits for them to pass. He looks at the curb again. There is a little space in front of the truck, but it is too short for his bus.\nHe stops beside the truck, with the front door of the bus just past the front of the truck. From her seat the woman can see the sidewalk. When Minh opens the door, she sees what is between the door and the sidewalk. There is a gap of about two steps, and the road is lower than the curb.\nShe comes to the open door and looks down. She moves her bag to her left hand so she can hold the rail with her right.\n\"Is there a smaller step?\" the woman asks.\nMinh looks past her at the road. The bus can go a little lower. He presses a button, and the front of the bus goes down. The woman watches the door move closer to the road. Then she puts one foot out and brings it back inside."
+    },
+    {
+     "text": "\"It's my knee,\" she says. \"Going down is the hard part.\"\nA passenger behind her puts his hand out. \"Here. I can take your bag.\"\nShe gives it to him. \"Keep it straight, please. There are eggs in there.\"\nHe takes the bag with both hands. She holds the rail and puts her right foot down first. For a second, she has one foot on the road and one foot on the bus. Then she brings her left foot down next to her right. The man steps down after her. He holds the bag while she takes the two short steps to the curb.\nUp on the sidewalk, she takes her bag back and looks inside. \"All right,\" she says. \"Now I just have to get them home.\"\nA man with a small boy is waiting to get on. He has seen the woman get off, so he takes the boy's hand before they leave the curb. The boy puts one foot on the bus step and has to reach up for the rail. His father puts a hand under his arm and helps him up."
+    },
+    {
+     "text": "Minh waits until the boy sits down. Then he shuts the door and looks in his mirror again. The two men at the truck are taking out another box. The woman with the eggs is at the market door now. She stops there to let a man with two bags come out.\nAt the next stop, Minh brings the bus so close to the curb that a woman getting off can put her foot right on the sidewalk. She walks away while she is still putting her phone in her bag.\nAt the market, each person had to watch where they put their feet. Here, the door opens in the same way, and the step inside the bus is the same one. The street below it makes the difference.\nA little after noon, Minh is back on the same street. Another driver has taken the bus for the next trip, and Minh has time for a cup of tea. He crosses to the stand and takes the only open seat. The woman beside him moves her cup to make room for his."
+    },
+    {
+     "text": "It is Lan. Her truck is around the corner. She has come back to the market to pick up money for the rice she brought that morning. The shop owner is with a customer, so Lan has a few minutes to sit down.\nFrom the tea stand, they can see the market door and the place where Minh stopped. There is no truck there now. A man with a bag is standing at the curb, looking up the street.\n\"Are you waiting for the bus too?\" Lan asks.\n\"I drive it,\" Minh says. \"I was here this morning.\"\n\"So was I,\" she says. \"I went past that door three times before I could get near it.\"\nMinh looks at her. \"Three times?\"\n\"My customer called on the second time. He could see me from the door.\"\nLan sets her cup down and holds her hands out as if she is back at the wheel. She shows Minh how she turns her head as she goes past the market doors.\n\"I look for a place I can get into,\" she says. \"Then I look for the person who's supposed to meet me. If he's right by the door, he can take a sack as soon as I get it down. If he's inside, I have to go find him.\""
+    },
+    {
+     "text": "That morning, when she finally found a space, it was past the market door. She carried the first sack back toward the door and had to stop twice on the sidewalk. The first time, two people were talking with bags at their feet. The second time, a man came out carrying a box too wide for them to pass each other.\n\"Where did you put the sack?\" Minh asks.\n\"I kept it in my arms,\" Lan says. \"I knew if I put it down, I'd have to pick it up again.\"\nShe rubs one arm with the other hand. \"I had five more after that.\"\nMinh tells Lan about the woman with the eggs. He points to the market door, then to a place out in the road where the front of his bus had been.\n\"From my seat I could see the truck and the men with the boxes,\" he says. \"I could see I had room to open the door. I thought that would be enough. Then she came up and looked down.\"\nLan leans forward to look at the spot he is pointing to. \"How far was it?\""
+    },
+    {
+     "text": "\"About two steps to the curb. But first she had to get down to the road.\"\nLan looks at her cup for a moment. \"I think more about the back of my truck than the front,\" she says. \"That's where the rice comes out. I can see a bus in my mirror. I can't see the feet of the people getting off.\"\nMinh picks up his tea. \"Most days I don't see their feet either. I look in the mirror to see if anyone else needs to get on. That woman was right beside me, so I saw every step.\"\nA truck turns into the street while they talk. It goes slowly past the market door. The driver looks toward the curb, where a car is about to leave. When the car pulls away, there is room for the truck. The driver moves into the space. There is still enough room behind it for a bus.\nThe driver gets out and walks to the back of the truck. A man from the market comes to meet him. The two of them take hold of a box, one at each end, and walk it to the door. When a woman comes out with a little girl, the men stop and let them pass. Then they carry the box inside."
+    },
+    {
+     "text": "\"That's good,\" Lan says. \"His man was there.\"\nShe looks down the street to where her own truck is parked. When she goes back for her money, she will walk to the market with just her phone in her hand. From the tea stand she can see almost the whole walk. With a sack in her arms, it would look longer.\nThe man waiting at the curb gets up on his toes and looks down the street again. A bus comes around the corner. Minh puts his cup down. From the tea stand, he can see the whole bus turn in toward the curb, first the front, then the back. The truck is far enough ahead for the driver to bring both doors close to the sidewalk.\nAn older man gets off at the back door. He puts one hand on the rail and steps straight onto the sidewalk. At the front, the man who was waiting puts one foot inside and reaches into his pocket as he gets on.\nThen the market owner comes to the door and lifts a hand. Lan stands up. She is already looking past him, toward the place where the next load of rice will go.\nThe bus doors shut, but the driver waits for a bike to pass before pulling away. By the time Lan crosses the street, the bus is gone and the truck is still there. The two men come back out for another box. They have only a few feet to carry it."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rail",
+     "def": "a bar you hold to keep from falling"
+    },
+    {
+     "word": "mirror",
+     "def": "a piece of glass that lets you see yourself or things behind you"
+    },
+    {
+     "word": "sidewalk",
+     "def": "the part beside a street where people walk"
+    },
+    {
+     "word": "gap",
+     "def": "an open space between two things"
+    },
+    {
+     "word": "passenger",
+     "def": "a person riding in a bus, car, or other thing that carries people"
+    }
+   ],
+   "read_aloud": "She holds the rail and puts her right foot down first. For a second, she has one foot on the road and one foot on the bus. Then she brings her left foot down next to her right. The man steps down after her. He holds the bag while she takes the two short steps to the curb.",
+   "questions": [
+    {
+     "q": "Why can't Minh bring the bus close to the curb in the morning?",
+     "choices": [
+      "The door is closed.",
+      "A truck is in the way.",
+      "A boy is in the road.",
+      "He passes the market."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the woman ask for a smaller step?",
+     "choices": [
+      "She can't see the door.",
+      "She has a heavy box.",
+      "Her shoe is loose.",
+      "She has a bad knee."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How does the passenger help the woman?",
+     "choices": [
+      "He holds her bag.",
+      "He moves the truck.",
+      "He takes her arm.",
+      "He opens the door."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where do Minh and Lan meet?",
+     "choices": [
+      "Inside the market",
+      "On the bus",
+      "At the tea stand",
+      "Beside Lan's truck"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why can the later bus get close to the curb?",
+     "choices": [
+      "It has only one door.",
+      "The truck is far enough ahead.",
+      "The market doors are shut.",
+      "Two men stop the bus."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Truck at the curb",
+    "Woman asks about step",
+    "Man holds her eggs",
+    "Tea with Lan",
+    "What each driver sees",
+    "Room for both"
+   ],
+   "dictation": [
+    "Minh sees the open doors from the front seat of his city bus.",
+    "The driver gets out and walks to the back of the truck.",
+    "Another man comes out of the market and puts both hands up to take it."
+   ]
+  },
+  {
+   "id": "s5-u65-c3",
+   "n": 3,
+   "title": "When the Rain Comes",
+   "pages": [
+    {
+     "text": "The first person to buy soup from Hoa that morning paid with wet money. He had put it in his shirt pocket and run across the street with one hand over his head. By the time he reached the cart, water was running off both his arms.\n“Hold this a minute,” he said. He gave Hoa the money and went back out for the bag he had left by the curb.\n“I thought that bag was yours,” she said when he came back. “I was going to ask if it wanted soup, too.”\nHe laughed and stood under the shop's awning with his bowl. It was just after seven. Hoa had been there since six, when the street was dry enough for her to set a stool beside her cart. Now the stool was wet, and the man ate standing up.\nOn dry days, Hoa's customers spread out along the sidewalk. In the rain, they stayed close to the cart. So did everyone else who wanted to keep dry on the way to the market.\nAt the shop next to Hoa, a worker named Mai was bringing bags of beans out to a low table. She had taken three bags out when she saw a woman stop beside the soup cart. A man was coming the other way. Both had umbrellas, and neither could get by without turning sideways."
+    },
+    {
+     "text": "The woman went first. One side of her umbrella caught on the cart, and she had to pull it free. The man put one foot off the curb to let her pass. When he stepped back up, his shoe was dark with water.\n“Could you move the cart a little?” Mai asked Hoa. “People can hardly get through.”\nHoa looked behind her. “Toward your door?”\n“I need that door,” Mai said. She lifted the bag of beans in her arms. “I'll be going in and out all morning.”\nHoa pulled her stool in and put it under the cart. That gave people a little more room. Then a customer stopped to ask what was in the soup, and the next two people had to wait behind him.\nHoa had sold soup on this block for four years. Some people came before work, and others came when they had a few minutes away from their shops. A woman who sold eggs often called from across the street. Hoa knew to fill her bowl before she came over. On busy days the woman had time to eat only half of it before someone called her back."
+    },
+    {
+     "text": "The awning mattered to Hoa, too. Under it, she could open the pot and fill a bowl without rain falling in. She could keep the money dry in a box by her hand. And people coming out of the market could see the steam rising when she lifted the lid.\nMai pointed down the street. “There's a roof around the corner. By the closed shop.”\nHoa could see the corner from where she stood, but she couldn't see the shop. She wiped the handle of her cart with a cloth. Then she set the lid back on the pot.\n“I'll try it,” she said. “If the man with the wet money comes back, tell him where I am.”\nThe wheels made a soft sound as Hoa pushed the cart through the water. At the corner, she stopped to let two people go by. Then she turned, and the market door went out of sight.\nMai had been right about the roof. It was deep enough to keep the whole cart dry. The shutter on the shop was down, and there was room in front of it for Hoa to stand on the other side of her cart. People could pass without coming close to the pot."
+    },
+    {
+     "text": "For the first few minutes, three people walked past. One was on the phone. One was carrying a wet box with both hands. The third stopped to look at the pot, then hurried on when someone called from a truck.\n“Here comes one,” Hoa said to herself when she saw a man slow down. He bent over to tie his shoe. Then he got up and walked away.\nFrom where she stood, Hoa could hear people at the market door. She could even hear Mai call out the price of a bag of beans.\nA woman named Thu came around the corner with a bag of fish. She was heading home when she saw Hoa beside the closed shop.\n“I thought you'd gone home!” she called out.\nHoa picked up her ladle. “I thought about it just now.”\nThu had looked for the soup cart on her way into the market. When she saw the empty space, she bought fish first. She was going to make soup at home, but there was still time for a bowl before her son came back from work."
+    },
+    {
+     "text": "“Can you leave out the green stuff today?” she asked.\n“You said that last time. Then you ate mine.”\n“I only want it when it's yours.”\nHoa put a little on the edge of the bowl. Thu set her bag between her feet and took a drink of the hot broth. A woman with a child went past them under the roof. The child looked back at the pot, but the woman kept walking. There was room for them to walk side by side. Thu didn't have to move her bag.\nWhen Thu finished, she walked back to the corner with Hoa. From there, they watched people come out of the market. Most turned toward the bus stop. A few crossed the street. In five minutes, only one person turned toward the closed shop.\n“You could put a sign here,” Thu said.\n“What would hold it up?”\nThu looked at the water coming off the roof. “On a day like this? I'd have to stand here with it.”\nA little farther along, between the corner and Mai's shop, there was a wide part of the sidewalk. A shop door there sat back from the street, under a roof that reached almost to the curb. Two empty crates stood against the wall. Hoa could see the market door from there, even with people walking past."
+    },
+    {
+     "text": "The woman who worked in that shop came out to take the crates inside. Hoa asked if she could try her cart there. The woman looked down at the wheels and asked Hoa to leave enough room for her to carry a box out with both arms.\nHoa brought the cart back around the corner. She put it close to the wall, just past the shop door. From there she could reach the pot and still see people leaving the market. She set her stool behind the cart and waited to see what would happen when people stopped.\nThe first customer was the woman who sold eggs. She came over after seeing Hoa lift the lid. While Hoa filled her bowl, the woman stood at the end of the cart, close to the curb. A man with an umbrella tried to get around her. He could go past, but only by putting one foot into a puddle.\n“Come stand here a minute,” Hoa said to the woman. She pointed to the space beside her stool.\nThe woman stepped in beside the cart. From there she could still see her eggs across the street. When a customer stopped at her table, she picked up her bowl and went back. This time a man walking toward the market passed her without either of them stopping."
+    },
+    {
+     "text": "An hour later, Mai came over with a bowl from her shop. By then the rain was falling hard again. Hoa filled the bowl while Mai stood where the woman who sold eggs had stood. Across the sidewalk, two people passed under open umbrellas without touching.\n“Can you see me from your door?” Hoa asked.\n“I can see your pot,” Mai said. “And I saw three people come over from the market while I was putting out the beans.”\nThe next customer came from the bus stop. He asked for two bowls to take to work, and a woman came up behind him to order one for herself. Hoa asked the woman to wait beside the cart. Then she handed over the two bowls one at a time so the man could get a good hold on them.\nBy ten, Hoa had sold most of the soup. She looked at the bit left in the pot and set out one more bowl. Across the street, the woman who sold eggs looked up. Hoa held up the ladle, and the woman held up two fingers. She had two people left to help."
+    },
+    {
+     "text": "While Hoa waited, the shop worker came out with a box. She held it against her chest and walked past the cart to a man waiting by the curb. When she came back, Hoa asked how much room she'd had.\n“Enough,” the woman said. “I could see where I was putting my feet.”\nHoa said she would ask again the next morning, when there might be more boxes. She put one hand on the cart and looked toward the market. The rain was getting lighter. People were starting to fold their umbrellas, but there were still drops coming off the roof.\nThe woman who sold eggs came over at last. “Is that for me?” she asked, looking at the bowl.\nHoa lifted the lid. “If you have time to eat it.”\nThe woman looked back at her table. A man had stopped there and was counting the eggs that were left.\n“Give me half,” she said. “I'll come back for the rest.”\nHoa filled the bowl halfway. While the woman took her first slow drink, a girl and her father walked past, holding hands."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "awning",
+     "def": "A cover over a door or window that keeps off sun and rain."
+    },
+    {
+     "word": "stool",
+     "def": "A small seat with no back."
+    },
+    {
+     "word": "steam",
+     "def": "The white cloud you see rising from very hot water."
+    },
+    {
+     "word": "shutter",
+     "def": "A hard cover that closes over a door or window."
+    },
+    {
+     "word": "ladle",
+     "def": "A large, deep spoon used to put soup into bowls."
+    },
+    {
+     "word": "broth",
+     "def": "The thin part of soup that you can drink."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    }
+   ],
+   "read_aloud": "“What would hold it up?” Thu looked at the water coming off the roof. “On a day like this? I'd have to stand here with it.” A little farther along, between the corner and Mai's shop, there was a wide part of the sidewalk.",
+   "questions": [
+    {
+     "q": "Why did Mai ask Hoa to move her cart?",
+     "choices": [
+      "The soup was too hot.",
+      "People could hardly pass.",
+      "A truck needed to park.",
+      "The shop was closing."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Hoa lose when she moved around the corner?",
+     "choices": [
+      "Her stool",
+      "Her money box",
+      "Her pot lid",
+      "A view of the market door"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who found Hoa by the closed shop?",
+     "choices": [
+      "Thu",
+      "Mai",
+      "The woman selling eggs",
+      "The girl and her father"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Hoa ask the woman selling eggs to stand?",
+     "choices": [
+      "Inside the shop",
+      "Across the street",
+      "Beside the stool",
+      "At the bus stop"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the woman selling eggs ask for half a bowl at the end?",
+     "choices": [
+      "The soup had gone cold.",
+      "A man was at her table.",
+      "She wanted to share it.",
+      "She had brought her own bowl."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rain crowds the sidewalk",
+    "Mai asks Hoa to move",
+    "A roof around the corner",
+    "Thu finds the cart",
+    "Hoa tries a wider spot",
+    "People pass the cart"
+   ],
+   "dictation": [
+    "The wheels made a soft sound as Hoa pushed the cart through the water.",
+    "A woman with a child went past them under the roof.",
+    "When she saw the empty space, she bought fish first."
+   ]
+  },
+  {
+   "id": "s5-u65-c4",
+   "n": 4,
+   "title": "Ten Minutes to Unload",
+   "pages": [
+    {
+     "text": "At seven in the morning, Binh stood outside the market with a piece of chalk. He drew a line on the curb and walked a little farther down the street. Then he drew a second line.\nA woman who sold fruit watched him from her door. “What are you doing out there?” she asked.\n“Making room for two trucks,” Binh said.\n“Only two?”\n“Two at a time.”\nBinh worked for the city. He had asked drivers and shop owners on this block to try something for one week. The city had put up two new signs that morning. Each sign marked a place where a driver could stop for ten minutes to unload. Drivers could use either space, and the bus stop had to stay clear.\nThe woman put a box of apples down by her door. She pointed to the new sign closest to her shop. “So if a truck gets there first, my driver has to use the other one?”\n“If it's open,” Binh said.\nShe looked down the street. “Come back at eight,” she said. “That's when everyone wants to be first.”"
+    },
+    {
+     "text": "Lan came around the corner a little before eight. She had four sacks of rice for a shop near the market door. She usually looked at the shop first, hoping to see someone who could come out and help. That morning she looked for the new signs. The first space was full. The second was open.\nLan pulled in and turned off her truck. The shop owner was already at the door with a small cart. He had moved two boxes out of the way so he could roll it right inside.\n“You saw me coming?” Lan asked.\n“I saw the space was still open,” he said. “I got ready in case it was you.”\nLan set two sacks on the cart, and the owner rolled them in. By the time he came back, Lan had the other two ready. She followed him inside to get his name on a piece of paper. Then she came out, shut the back of her truck, and got into her seat.\nBinh looked down at his timer. Six minutes had passed since Lan pulled in. He wrote the time on the paper on his clipboard."
+    },
+    {
+     "text": "“Four minutes left,” Binh called to Lan through her open window.\n“Good,” she said. “The next driver can have them.”\nBinh smiled. Each driver got ten minutes from the time they pulled in. Lan knew that. She was looking at a man in a white truck who had slowed down when he saw her get into her seat. She lifted a hand to show she was leaving. He moved into the space as soon as she pulled out.\nAcross from them, a woman came out of the market with a bag in each hand. She walked to the bus stop and set the bags down by her feet. When the bus arrived, it pulled right up to the curb.\nBinh could see the woman lift her bags and step straight onto the bus. Then the doors closed, and the bus moved on. A man with a box in his arms walked behind the white truck toward a shop. For a moment, everyone on that part of the street had the room they needed.\nThen Binh heard a truck coming up behind him."
+    },
+    {
+     "text": "By eight, both delivery spaces were full. Three more trucks came around the corner close together. The first slowed beside the new sign. The second slowed behind it. The third had to stop before its driver could see what was going on.\nBinh stepped toward the first truck and pointed down the street. There was room to keep going past the two spaces. The driver looked at the bus stop, then back at Binh.\n“Can I wait there if I stay in my seat?” he called.\n“The bus needs that whole space,” Binh said. “You can come around again. One of these trucks is almost done.”\nThe driver looked at the shop where he needed to stop. A worker inside was holding the door open for him. The driver gave her a small wave and drove on. The other two trucks followed.\nBinh wrote down when the three trucks had come. When the first one came back, the space he had hoped to use already had another truck in it. That driver had come from the other end of the street just as the space opened. Binh wrote down that time, too."
+    },
+    {
+     "text": "Later that morning, a driver with a truck full of cooking oil pulled into the space near the fruit shop. He carried one box to the shop next door, but its front door was locked. A light was on inside. He held the box against his chest and knocked with one hand.\nThe woman from the fruit shop leaned out of her door. “Try the back,” she said. “I saw him bring some things in that way.”\nThe driver put the box back in his truck. He went around the corner, found a door behind the shop, and knocked again. A young man opened it and went to get the owner. By the time they all got back to the truck, Binh was standing by the sign.\nThe driver looked down at his watch. “It took ten minutes just to find the shop owner.”\nThe owner looked at the boxes in the truck. “I was here the whole time,” he said. “I didn't hear you out front.”\n“I'll call you next time,” the driver said. “What's your number?”\nThe owner went inside to get a pen."
+    },
+    {
+     "text": "A truck was already coming down the street toward them. The driver with the cooking oil still had all his boxes in the back. Binh asked him to pull out so the next truck could use the space. The driver let out a long breath and climbed back into his seat.\n“I can wait out here now,” the shop owner said when he came back with his pen. He held up a small piece of paper with his phone number on it. The driver reached out of his window to take it.\nWhile the truck went around the block, the owner brought out a cart. When the driver came back, the other delivery space had opened up. It was a little farther from the shop, but the owner was ready for him. He took the first two boxes on the cart while the driver carried a third.\nThey had all the oil inside in less than five minutes. Binh wrote that down beside the time of the first stop. The same truck had used a space twice. On the first visit, every box had stayed in the truck. On the second, every box had come out."
+    },
+    {
+     "text": "For the next few mornings, Binh came back with his clipboard. He watched the two spaces and the bus stop. Sometimes both spaces stood empty long enough for the woman at the fruit shop to come out and talk to him. Then two trucks would come from one end of the street and a third would come from the other.\nOne morning a driver had a stack of empty crates to take away after dropping off some fruit. The crates were in the back of the shop, and the owner had to move a table to get to them. The next day she had the crates by the door when the truck came. Binh saw them go into the truck before the driver even looked at his watch.\nA worker from another shop came out to see what Binh was writing. “My driver comes at eight,” she said. “He's always come at eight.”\n“Do you need what he brings at eight?” Binh asked.\nShe thought about it. “The bread, yes. The paper bags could come at noon. We have enough for the morning.”"
+    },
+    {
+     "text": "On her next trip to the market, Lan saw both spaces in use. She drove past the bus stop and around the block. When she came back, a driver in one of the spaces was closing the doors on his truck. She slowed down. Before he could pull out, a car came up behind her. Lan kept going.\nBinh was still there when she made it back. This time she found an open space. The man from the rice shop came out with his cart, and they got to work.\n“How long did it take today?” Lan asked when she came out of the shop.\n“Seven minutes in the space,” Binh said.\n“And before that?”\nBinh looked back at the times he had written down. He had seen her go by the first time and again on her second trip around. “About twelve minutes before you got in,” he said.\nLan nodded. “That's the part I feel at my next stop.”\nBinh wrote both times next to her name. He put the wait first, in the order it had happened."
+    },
+    {
+     "text": "Near the end of the week, Binh stood with the woman from the fruit shop as she waited for a truck. One space was open, and from her door she could see all the way to the corner.\n“How long do you need when he gets here?” Binh asked.\n“Today? Five minutes, maybe.” She showed him the cart she had set by the door. “Ask me again on the day the big boxes come.”\nA bus passed the corner and pulled up to the curb. Behind it came the truck she was waiting for. The driver put on his turn signal, and she took hold of the cart. By the time he opened the back of the truck, she was there to meet him.\nBinh looked down at his notes from the trial. There were mornings when a driver found a space right away and mornings when a driver saw the same shop door three times before getting to it. On the next page, he wrote down what the worker had told him about the paper bags. Then he went to ask her what time the bread truck came."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "chalk",
+     "def": "A soft stick you can use to write on a hard surface."
+    },
+    {
+     "word": "timer",
+     "def": "A tool that shows how much time has passed."
+    },
+    {
+     "word": "clipboard",
+     "def": "A hard board that holds paper in place while you write."
+    },
+    {
+     "word": "locked",
+     "def": "Shut so that you need a key or another way to open it."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things set one on top of another."
+    },
+    {
+     "word": "turn signal",
+     "def": "A light on a car or truck that shows which way the driver plans to turn."
+    },
+    {
+     "word": "trial",
+     "def": "A short time when people try something to see how well it works."
+    }
+   ],
+   "read_aloud": "They had all the oil inside in less than five minutes. Binh wrote that down beside the time of the first stop. The same truck had used a space twice. On the first visit, every box had stayed in the truck. On the second, every box had come out.",
+   "questions": [
+    {
+     "q": "How long could a driver use one of the new spaces?",
+     "choices": [
+      "Five minutes",
+      "Ten minutes",
+      "Twenty minutes",
+      "One hour"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What helped Lan finish her first stop in six minutes?",
+     "choices": [
+      "She brought one sack.",
+      "Binh carried the rice.",
+      "She left the rice outside.",
+      "The owner had a cart ready."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Binh ask a driver to keep the bus stop clear?",
+     "choices": [
+      "The bus needed the whole space.",
+      "The fruit truck was coming.",
+      "The city was painting the curb.",
+      "The market was about to close."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What took up the oil driver's first ten minutes?",
+     "choices": [
+      "Moving the boxes",
+      "Fixing his truck",
+      "Finding the shop owner",
+      "Waiting for the bus"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Binh write down along with Lan's seven minutes in the space?",
+     "choices": [
+      "The price of the rice",
+      "The time she spent waiting",
+      "The number of sacks",
+      "The shop owner's phone number"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Two ten-minute spaces",
+    "Rice in six minutes",
+    "Bus stop stays clear",
+    "Three trucks arrive together",
+    "Oil driver finds owner",
+    "Binh records the wait"
+   ],
+   "dictation": [
+    "The shop owner was already at the door with a small cart.",
+    "She showed him the cart she had set by the door.",
+    "He went around the corner, found a door behind the shop, and knocked again."
+   ]
+  },
+  {
+   "id": "s5-u65-c5",
+   "n": 5,
+   "title": "What the Week Changed",
+   "pages": [
+    {
+     "text": "On Friday, a little before eight, Binh stood outside the market with his clipboard. Across the street, a man came out of a shop, saw a truck waiting to pull in, and moved two empty boxes out of the way. The driver put up a hand to thank him. A bus came up behind the truck. For a moment, Binh could see the faces of people on the bus looking down at the boxes.\nThen the truck pulled into one of the two new delivery spaces. The bus went past it and came right up to the curb.\nBinh wrote down the time.\nHe had spent part of each morning that week watching the same piece of street. The rules were simple. A driver could stop in either of the two spaces for ten minutes to unload. No one could leave a truck at the bus stop. Now Binh wanted to know how much of a difference those two spaces had made, and what still got in people's way.\nWhen the morning rush was over, Binh took his notes to a table at the tea stand. He turned back to Monday. He had watched between seven thirty and eight thirty, and six delivery drivers had arrived. He had written down when each truck first came down the street and when it got a place to stop. Some had pulled in right away. One had gone around the block twice."
+    },
+    {
+     "text": "On Monday, those six drivers had spent twenty-four minutes waiting in all. That was an average of four minutes each. Six drivers had come in the same hour on Friday. This time they had waited twelve minutes in all, or two minutes each.\nThe longest wait on Friday had still been seven minutes. Binh could remember the truck. He had seen the driver lean forward over the wheel each time she passed the two spaces.\nWhen the woman at the tea stand came to pick up his empty glass, she looked over his shoulder.\n\"Did we pass?\" she asked.\nBinh laughed. \"Come back at eight on Monday and ask me again.\"\nMinh finished his morning work and came back to the market on foot. When Binh asked how the week had gone, Minh took him over to the bus stop. He stood where the front door of his bus usually opened.\n\"See that dark place by your shoe?\" he said. \"That's where the water sits when it rains. If I have to stop out in the road, some people have to step right in it. Or they try to step over it.\""
+    },
+    {
+     "text": "Minh had been able to get his bus close to the curb more often that week. On Wednesday, a woman with two bags of food had stepped on while he was still saying good morning. He remembered her because she usually handed him a bag to hold while she got up the step.\n\"I had my hand out for the bag,\" he said. \"She thought I wanted to shake hands.\"\nThere had been trouble that morning, too. One truck had stopped beside a full delivery space. Minh had to wait for it to move before he could reach the curb.\nHoa had moved her soup cart a few steps down from the market door. It stood beside a shop with a wide front window. The shop owner had agreed to let her stand at one end of the window as long as she left the door clear. From there, Hoa could see people coming out of the market, and they could see her as soon as they turned toward the bus stop.\nWhile Binh was there, two women came out of the market carrying a big bag between them. They walked past the cart without turning to go around it. One stopped a few steps away and called back for two bowls to take home."
+    },
+    {
+     "text": "\"You can put the bag down here while you wait,\" Hoa called. She pointed to the space by her feet.\nHer regulars had started to find her again. One man had gone around the corner three mornings in a row before he learned where she was. On Friday he came straight to the window.\n\"I didn't even have to call his name today,\" she said.\nJust after ten, Binh went to see a shop owner named Thu. A driver had told him earlier in the week that he had spent most of his ten minutes looking for her. Thu sold rice, oil, and eggs from a shop so deep that she could be working at the back and never hear a truck outside. That day she had been helping someone carry food to a car at the other end of the market.\n\"He called the shop,\" she said. \"I could hear the phone when I got back. By the time I picked it up, he was gone.\"\nBinh asked when she needed the rice Lan brought her. Thu looked down at an open sack by the door. She sold rice from that sack a little at a time, and there were two more at the back."
+    },
+    {
+     "text": "\"I tell her to come early because I'm here early,\" Thu said. \"But I can sell from what I have until ten. Most days I could go till lunch.\"\nShe took out her phone and checked the number Lan had left with her.\nAt the next shop, a man was setting out fruit. He said he needed his boxes by seven thirty. People came for fruit on their way to work, and by ten they were already at work. The woman who sold soap next door said her boxes could come at eleven. She had to open a box only when the shelf was getting low.\nSeveral shop owners told Binh that they picked early hours for the same reason Thu did. They were there anyway. Binh asked them to look at next week's schedule and see which trucks could come later. When the times overlapped, even two trucks could fill both spaces before a third driver turned onto the street.\nThe woman who sold soap called her driver while Binh waited. She listened for a while and then covered the phone with her hand."
+    },
+    {
+     "text": "\"He says eleven is when he eats.\"\n\"When is he done eating?\" Binh asked.\nShe went back to the phone. A minute later she wrote down eleven thirty.\nThu called Lan that afternoon. Lan was sitting in her truck with one shoe off, shaking out a grain of rice that had worked its way under her foot.\n\"How late can you come on Monday?\" Thu asked.\nLan put her shoe back on and looked at the list on the seat beside her. She could reach the market at ten fifteen if she went to a small shop by the river first. That shop had asked for an earlier delivery because its owner had to leave at nine to pick up his son.\n\"Ten fifteen works,\" Thu said. \"Call my own phone when you turn onto the street. I'll meet you at the door.\"\n\"Will the door be clear?\" Lan asked. She had once arrived to find three bags of empty bottles where she needed to set the rice.\nThu said she would move the bags before Lan came. Then she read Lan's number back to her, one number at a time. She had got the last one wrong."
+    },
+    {
+     "text": "Binh came back to the market on Monday morning. The man who sold fruit got his boxes at seven twenty-five. At eight, there was a free space beside his shop, but only for a minute or two. A truck pulled in while he was turning the best side of each apple toward the street.\nThe two spaces still filled up. At eight ten, Binh watched a driver go past them slowly and keep going. One truck left a minute later. By the time the first driver came around again, another truck had taken its place. Binh knew that if he had looked up only when the space was free, he might have missed the whole thing.\nAt the bus stop, Minh opened his doors right by the curb. Hoa was already at the window, tying a bag of soup for a customer. A woman walked past with a little boy holding each of her hands. They stayed three across all the way to the market door.\nA little after ten, Binh heard Thu's phone ring inside the rice shop."
+    },
+    {
+     "text": "Lan had called from the corner. By the time she turned onto the street, Thu was out by the door with both hands in the pockets of her coat. One space was open. Lan pulled in and looked at the clock. It was ten fifteen.\nShe carried the first sack in against her chest. Thu had moved the bags of bottles and made a place for the rice just inside the door. She held the door with her foot while Lan went back for the second sack.\n\"How many more stops today?\" Thu asked.\n\"Four,\" Lan said. \"And I know where I'm eating lunch.\"\nShe pointed at Hoa's cart. Hoa was looking the other way, showing a customer how to hold a bag of soup from the bottom.\nLan had planned to take a bowl with her, but while Thu checked the rice, another truck came down the street. The driver looked at Lan, then at the space her truck was in. Lan looked at the clock again. There were four minutes left. She took the paper Thu handed her and went back to the truck."
+    },
+    {
+     "text": "Lan put the paper on the seat and pulled out. She saw the other driver's hand go up as he came into the space behind her. He had boxes for the shop beside Thu's. A young man was already at that door, rolling up his sleeves.\nAt the end of the block, Lan stopped to let the bus turn in. Minh had one hand low on the wheel. He lifted two fingers when he saw her. She lifted two back. From the front of the bus, a woman could see Hoa at the window. She stood up and reached for the bell.\nBinh had written down six minutes beside Lan's name. He stayed to see how long the next driver would need. Across the street, Thu took a small knife from her pocket and cut the top of the first sack. Someone had come in for rice.\nAt the next light, Lan took a quick look at the list on the seat. She could get to her next stop by ten forty. The light changed, and she made the turn."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rush",
+     "def": "a busy time when many people come or go at once"
+    },
+    {
+     "word": "average",
+     "def": "the number you get when you share the total out equally"
+    },
+    {
+     "word": "regulars",
+     "def": "people who often come to the same place"
+    },
+    {
+     "word": "schedule",
+     "def": "a plan that shows when things will happen"
+    },
+    {
+     "word": "overlapped",
+     "def": "took place at the same time for a while"
+    }
+   ],
+   "read_aloud": "Lan had called from the corner. By the time she turned onto the street, Thu was out by the door with both hands in the pockets of her coat. One space was open. Lan pulled in and looked at the clock. It was ten fifteen.",
+   "questions": [
+    {
+     "q": "What did Binh find when he compared the same hour on Monday and Friday?",
+     "choices": [
+      "More trucks came on Friday.",
+      "Drivers waited less on Friday.",
+      "Every driver waited seven minutes.",
+      "The bus came earlier on Monday."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Minh remember the woman with two bags of food?",
+     "choices": [
+      "She left a bag on the bus.",
+      "She asked him to move the truck.",
+      "She bought soup for him.",
+      "She got on without his help."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Hoa find a place for her cart?",
+     "choices": [
+      "Beside a wide shop window",
+      "Inside the rice shop",
+      "Right at the market door",
+      "Across from the tea stand"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why could Thu take her rice later in the morning?",
+     "choices": [
+      "Her shop opened at eleven.",
+      "She sold rice only at lunch.",
+      "She had rice left to sell.",
+      "Her customers came after work."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Lan do when another truck came down the street?",
+     "choices": [
+      "She went to buy soup.",
+      "She left before her time was up.",
+      "She took another sack inside.",
+      "She asked the driver to wait."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Binh checks the waits",
+    "Minh reaches the curb",
+    "Hoa moves her cart",
+    "Shops change delivery times",
+    "Thu meets Lan outside",
+    "Lan frees the space"
+   ],
+   "dictation": [
+    "The longest wait on Friday had still been seven minutes.",
+    "Her regulars had started to find her again.",
+    "At the bus stop, Minh opened his doors right by the curb."
+   ]
+  }
+ ]
+}

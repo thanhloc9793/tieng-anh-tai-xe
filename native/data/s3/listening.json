@@ -1,0 +1,169 @@
+{
+  "bands": [
+    {
+      "from": 500,
+      "to": 700,
+      "mix": {
+        "learner_ci": 0.3,
+        "kids_show": 0.55,
+        "read_aloud": 0.1,
+        "songs": 0.05
+      }
+    },
+    {
+      "from": 700,
+      "to": 1000,
+      "mix": {
+        "learner_ci": 0.15,
+        "kids_show": 0.7,
+        "read_aloud": 0.1,
+        "songs": 0.05
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "ci3-001",
+      "title": "English Comprehensible Input for ESL Beginners",
+      "url": "https://www.youtube.com/@ComprehensibleEnglish",
+      "kind": "learner_ci",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 20.0,
+      "reserved_for_test": false,
+      "note_vi": "Kênh cho người học: chọn video mức trung bình đến khó mà bạn chưa xem, không bật phụ đề."
+    },
+    {
+      "id": "ci3-002",
+      "title": "EnglishSponge",
+      "url": "https://www.youtube.com/@EnglishSpongeCI",
+      "kind": "learner_ci",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 15.0,
+      "reserved_for_test": false,
+      "note_vi": "Kênh cho người học: chọn video mức trung bình đến khó mà bạn chưa xem, không bật phụ đề."
+    },
+    {
+      "id": "ci3-003",
+      "title": "VOA Learning English",
+      "url": "https://www.youtube.com/@voalearningenglish",
+      "kind": "learner_ci",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 40.0,
+      "reserved_for_test": false,
+      "note_vi": "Bản tin và bài học tiếng Anh Mỹ chậm, rõ. Chọn video không có chữ dạy ngữ pháp."
+    },
+    {
+      "id": "kids3-001",
+      "title": "Wild Kratts",
+      "url": "https://www.youtube.com/@WildKratts",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 30.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài hơn và nói nhanh hơn GĐ2: theo dõi câu chuyện, không cần hiểu từng từ."
+    },
+    {
+      "id": "kids3-002",
+      "title": "Arthur",
+      "url": "https://www.youtube.com/@arthur",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 30.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài hơn và nói nhanh hơn GĐ2: theo dõi câu chuyện, không cần hiểu từng từ."
+    },
+    {
+      "id": "kids3-003",
+      "title": "PBS KIDS",
+      "url": "https://www.youtube.com/@PBSKIDS",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 30.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài hơn và nói nhanh hơn GĐ2: theo dõi câu chuyện, không cần hiểu từng từ."
+    },
+    {
+      "id": "kids3-004",
+      "title": "Sesame Street",
+      "url": "https://www.youtube.com/@SesameStreet",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 20.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài hơn và nói nhanh hơn GĐ2: theo dõi câu chuyện, không cần hiểu từng từ."
+    },
+    {
+      "id": "kids3-005",
+      "title": "Curious George Official",
+      "url": "https://www.youtube.com/@CuriousGeorge",
+      "kind": "kids_show",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 20.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài hơn và nói nhanh hơn GĐ2: theo dõi câu chuyện, không cần hiểu từng từ."
+    },
+    {
+      "id": "kids3-006",
+      "title": "Bluey - Official Channel",
+      "url": "https://www.youtube.com/@BlueyOfficialChannel",
+      "kind": "kids_show",
+      "accent": "AU",
+      "level": 3,
+      "est_hours": 15.0,
+      "reserved_for_test": false,
+      "note_vi": "Xem không phụ đề. Phim dài hơn và nói nhanh hơn GĐ2: theo dõi câu chuyện, không cần hiểu từng từ. Giọng Úc: nghe cho quen, không bắt chước."
+    },
+    {
+      "id": "read3-001",
+      "title": "Storyline Online",
+      "url": "https://www.youtube.com/@StorylineOnline",
+      "kind": "read_aloud",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 15.0,
+      "reserved_for_test": false,
+      "note_vi": "Người đọc to sách thiếu nhi, chữ hiện trên trang sách. Nghe và nhìn chữ: nhận ra từ đã học đọc."
+    },
+    {
+      "id": "read3-002",
+      "title": "Brightly Storytime",
+      "url": "https://www.youtube.com/@BrightlyStorytime",
+      "kind": "read_aloud",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 10.0,
+      "reserved_for_test": false,
+      "note_vi": "Người đọc to sách thiếu nhi, chữ hiện trên trang sách. Nghe và nhìn chữ: nhận ra từ đã học đọc."
+    },
+    {
+      "id": "read3-003",
+      "title": "KidTimeStoryTime",
+      "url": "https://www.youtube.com/@KidTimeStoryTime",
+      "kind": "read_aloud",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 15.0,
+      "reserved_for_test": false,
+      "note_vi": "Người đọc to sách thiếu nhi, chữ hiện trên trang sách. Nghe và nhìn chữ: nhận ra từ đã học đọc."
+    },
+    {
+      "id": "songs3-001",
+      "title": "Super Simple Songs",
+      "url": "https://www.youtube.com/@SuperSimpleSongs",
+      "kind": "songs",
+      "accent": "US",
+      "level": 3,
+      "est_hours": 10.0,
+      "reserved_for_test": false,
+      "note_vi": "Bài hát: nghe lúc nghỉ, hát theo được thì tốt."
+    }
+  ]
+}

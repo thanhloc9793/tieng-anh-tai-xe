@@ -1,0 +1,696 @@
+{
+ "unit": 64,
+ "title": "The Last Box",
+ "kind": "Realistic fiction",
+ "names": [
+  "Nam",
+  "Lan",
+  "Mai",
+  "Binh"
+ ],
+ "keys": [
+  "Five boxes to move",
+  "Mai's blue dress",
+  "Names inside the clothes",
+  "A missed paid delivery",
+  "One hour on Friday",
+  "People collect their clothes",
+  "The last box",
+  "Tea with Lan"
+ ],
+ "journal": [
+  "Why do you think Nam offers to move the boxes a few at a time?",
+  "Think of a street you often drive down for work in your city. What do you notice there that someone passing through might miss?",
+  "Write what Nam could say to Lan after she asks why he said he had time.",
+  "Think of a time you were running late while driving for work in your city. Who was waiting, and what did you tell them?"
+ ],
+ "opinion": [
+  "Do you think Nam was right to offer to move the boxes during his workday? Why?",
+  "Do you think Lan and Nam should try to return all the clothes? Why?",
+  "Do you think Lan was right to ask Nam why he said he had time? Why?",
+  "Do you think asking people to come to the shop was a fair plan? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from the five boxes at the shop to the cup of tea at Lan's apartment.",
+ "model_summary": "Nam drives a van for work. His sister Lan asks him to move five boxes out of their mother's old sewing shop before Friday. When Mai comes looking for her blue dress, they find it in a box. They also find other clothes with names on them. Lan calls the people, and Nam starts dropping off clothes while he works. He goes across town to bring someone a jacket, but a broken bus holds him up. He gets to his last paying stop after Binh has gone home. Nam goes back the next day and tells Binh what happened. Binh asks him to call if he is late again. Nam tells Lan he can give her one hour on Friday. They ask people to come to the shop for their clothes. Most people come, and Mai brings warm rolls. Lan takes the last pair of pants home with their mother's sewing tools. After Nam carries in the last box, Lan asks him to stay for tea. He has twenty minutes, so he sits down.",
+ "chapters": [
+  {
+   "id": "s5-u64-c1",
+   "n": 1,
+   "title": "Room for One More",
+   "pages": [
+    {
+     "text": "By one in the afternoon, Nam had crossed the city twice, and his lunch had gone cold. It sat in a paper bag on the seat beside him. At a red light, he took a bite of his egg sandwich. The light turned green before he could take another. He put one hand back on the wheel and held the sandwich in the other.\nMost days, lunch went like that. On a good day, he found a place under a tree and got to finish his sandwich before anyone called.\nToday his phone rang just as he pulled up outside his next stop. It was his sister, Lan.\n“Have you eaten?” she asked.\nNam looked down at the sandwich. A piece of egg had fallen onto his pants.\n“I'm in the middle of it.”\n“Are you sitting at a table?”\n“I'm sitting.”\n“That wasn't what I asked.”\nHe picked up the piece of egg and ate it. “What's going on, Lan?”\n“I'm at Mom's shop,” Lan said. “I thought I'd be done by now. There are still five boxes here.”"
+    },
+    {
+     "text": "“What do you want me to do with them?”\n“Could you bring them to my apartment? The new owner comes on Friday. I need everything out before then.”\nNam looked through the front window of the van. A man at the door was looking back at him. Nam held up one finger to say he would be there in a minute. The man went inside.\n“How big are the boxes?” Nam asked.\n“Well, I can pick up four of them.”\n“At the same time?”\nLan laughed. “Come and see.”\n“I'm going past the shop after my last stop. Will you be there at five?”\n“I'll be here.”\n“Then I'll come in and have a look.”\nHe put away his phone. By the time he got out of the van, the man was back at the door, holding it open for him.\nAt his next stop, Nam brought three boxes of cups into a small place that sold coffee. The woman behind the counter asked him to set them on a table. Then she put a glass of cold water down in front of him."
+    },
+    {
+     "text": "“You look hot,” she said.\n“I am hot.”\n“Then drink it here. I need the glass back.”\nNam sat and drank. The chair felt good under him. Through the window, he could see people walking past his van. A man carrying a bag of oranges stopped to move the bag from one hand to the other. Two women stood talking with their heads close together. For a minute, no one needed Nam to go anywhere.\nThen he saw the time on the wall. He thanked the woman and went back out.\nBefore he started the van, he took the last bite of his sandwich. There was no egg left in it, just bread. He ate it anyway. He wouldn't be home for dinner until seven.\nIt was a little after five when Nam turned onto his mother's street. He knew every shop on it. The man who sold fruit was putting his money away. Across the street, someone was bringing in the chairs that had been outside all day.\nHis mother's shop looked much as it always had from the road. Two white shirts hung behind the glass, where she had put them to keep the sun off the clothes inside. The shirts had been there so long that Nam could see the thin places in the cloth."
+    },
+    {
+     "text": "He parked in front. When he pushed the door open, he waited for the little bell above it to ring. It didn't. He looked up. There was a clean spot on the wall where the bell had been.\n“It's in a box,” Lan called from the back of the shop.\n“How did you know I was looking for it?”\n“You always rang it twice when you came in. I was waiting for the second ring.”\nLan was sitting on the floor with a roll of tape around her wrist. Her hair had come loose on one side. She had five brown boxes in front of her, with just enough room between them for her feet.\n“I brought you something,” she said. She pointed to a bag on the low shelf by the door. “There's a banana in there. It might be your dinner if we take too long.”\nNam took the banana and sat on the little wooden chair by the window. As a boy, he used to sit there after school and talk to his mother while she worked. When he went quiet, she would look up to see if he had fallen asleep."
+    },
+    {
+     "text": "A loose piece of blue thread lay near his shoe. He picked it up. Since his mother died, he had only been inside the shop once. On that visit, Lan had asked him to take home a cup from the back room. He still used it every morning.\n“What's in the heavy one?” Nam asked.\n“Things from under the big table. Some of her sewing tools are in there. I tried to lift it, and the bottom started to open.”\nNam set the banana skin on the bag and got down beside the box. Lan had already put one long piece of tape along the bottom. He held the box on its side while she put on two more.\n“Think that'll hold?” she asked.\nNam put both hands under the box and lifted it a little. Something inside slid from one end to the other. They both stopped and listened. Nothing fell out. He set the box back down and pushed it against the wall with his foot.\n“That'll hold,” he said. “What's in the smaller ones?”\n“Mostly clothes. There were things in the back room I'd never seen before. I put them in as they came off the shelves.”"
+    },
+    {
+     "text": "She picked up a pen to write on the nearest box. Then she looked at the other four and put the pen down.\n“Show me what you've already got in the van,” Lan said.\nNam took her out to the street and opened the back doors. There was a stack of flat boxes on one side and a big bag on the other. He moved the bag toward the front and showed her the open space beside it.\n“I leave from home with more than this most mornings,” he said. “By the time I get here, there'll be room beside my usual deliveries. I can take them a few at a time.”\n“Even the big one?”\n“That can go on the floor. It's the best place for it.”\nLan put a hand on the open door. “I thought you might have to come all the way back after work.”\n“Your place is on my usual route. I go right by it.”\n“You always tell me you go right by it.”\n“I do.”\n“And yet I'm the one who comes to see you.”"
+    },
+    {
+     "text": "Nam laughed. “You can come down and help me carry the boxes. Then we'll both get a visit.”\nBack inside, Lan wrote her name on the first box. She wrote her apartment number under it. Then she did the same thing on the next one.\n“I know where you live,” Nam said.\n“This is for me. Last week I took a bag home from here and left it by the stairs. I walked past it for two days. I thought it was something my neighbor was throwing away.”\n“What was in it?”\n“Three little bowls. I wanted to have one by my door for my keys.”\n“Is it there now?”\n“Yes. My keys are still in my bag.”\nHe held the next box still while she wrote on it. The top went down a little under her hand. On the floor beside it was a short line of little holes. His mother used to stand there to cut cloth on the big table. When she dropped a pin, she would tell him to keep his shoes on until she found it. He ran his finger over the holes while Lan finished writing."
+    },
+    {
+     "text": "The light was going out of the shop. Lan picked up the bag with the banana skin in it and looked around for anything else she could take home that night. She stopped at the window and reached for one of the white shirts.\n“Leave those up for now,” Nam said. “They'll keep the sun off the boxes in the morning.”\nLan let go of the shirt. It moved a little and settled back against the glass.\n“Mom washed those every Sunday,” she said. “I used to ask her why she bothered. She said she had to look at them all week.”\nNam stepped out onto the street. From there he could see how clean the shirts still looked, even with the thin places. He could also see Lan through the space between them. She was taking one last drink from a bottle of water. Then she turned off the light and came out to join him.\nShe pulled the door shut. The bottom caught, as it always did. Nam lifted the door a little so she could turn the key."
+    },
+    {
+     "text": "Lan had just locked the door when Nam heard someone call her name. An older woman was coming toward them with a bag of green onions held against her side. The long green ends moved with every step. She slowed down at the shop and put one hand against the wall while she got her breath.\n“Hello, Mai,” Lan said. “Did you walk all the way from the market?”\n“I missed the bus by about three steps,” Mai said. “I thought I'd beat it home on foot. I've had better ideas.”\nShe smiled at Nam and looked at him for a moment. “You used to sit in that window and eat your bread from the middle. Your mother would find the hard bits on the chair after you'd gone.”\n“I thought I put those in my pocket,” Nam said.\n“Some days you did.”\nMai moved the bag of onions to her other arm. She looked through the glass, past the white shirts, to where the boxes stood in the dark.\n“Is my blue dress still in there?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "van",
+     "def": "a large car with room in the back to carry things"
+    },
+    {
+     "word": "apartment",
+     "def": "a set of rooms to live in inside a larger building"
+    },
+    {
+     "word": "counter",
+     "def": "a high, long table where people in a shop work or take money"
+    },
+    {
+     "word": "cloth",
+     "def": "the soft material used to make clothes"
+    },
+    {
+     "word": "wrist",
+     "def": "the part of your body between your hand and your arm"
+    },
+    {
+     "word": "shelf",
+     "def": "a flat place where you put things to keep them off the floor"
+    },
+    {
+     "word": "thread",
+     "def": "a very thin string used to make or fix clothes"
+    },
+    {
+     "word": "sewing",
+     "def": "making or fixing things out of cloth with thread"
+    },
+    {
+     "word": "stack",
+     "def": "a group of things put one on top of another"
+    },
+    {
+     "word": "deliveries",
+     "def": "things you take to people or places for work"
+    },
+    {
+     "word": "route",
+     "def": "the way you go to reach one or more places"
+    },
+    {
+     "word": "pin",
+     "def": "a small, thin piece of metal with a sharp end that can hold cloth together"
+    }
+   ],
+   "read_aloud": "Nam put both hands under the box and lifted it a little. Something inside slid from one end to the other. They both stopped and listened. Nothing fell out. He set the box back down and pushed it against the wall with his foot.",
+   "questions": [
+    {
+     "q": "Where does Nam eat most of his lunch?",
+     "choices": [
+      "At home",
+      "In his van",
+      "In the sewing shop",
+      "At the market"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Lan need the boxes out before Friday?",
+     "choices": [
+      "She is moving away.",
+      "The street will close.",
+      "The boxes are wet.",
+      "The new owner is coming."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What has Lan already put in a box?",
+     "choices": [
+      "The door bell",
+      "The white shirts",
+      "Her bottle of water",
+      "Nam's keys"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Nam plan to move the boxes?",
+     "choices": [
+      "On foot",
+      "All at once that evening",
+      "A few at a time",
+      "On the bus"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai ask about?",
+     "choices": [
+      "Her blue dress",
+      "The next bus",
+      "A bag of onions",
+      "Two white shirts"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Lunch in the van",
+    "Lan needs help",
+    "Back at Mom's shop",
+    "Five boxes to move",
+    "Room beside the deliveries",
+    "Mai's blue dress"
+   ],
+   "dictation": [
+    "At a red light, he took a bite of his egg sandwich.",
+    "The long green ends moved with every step.",
+    "She smiled at Nam and looked at him for a moment."
+   ]
+  },
+  {
+   "id": "s5-u64-c2",
+   "n": 2,
+   "title": "The Blue Dress",
+   "pages": [
+    {
+     "text": "Nam looked at the five boxes through the shop window. He had been thinking about how to fit them in his van. He had not thought about what might be inside.\n\"Your blue dress?\" Lan asked.\n\"The one your mother was working on.\" Mai put a hand on the glass, as if she could point to it from the street. \"I kept meaning to come by. Then I heard the shop was closing.\"\nLan still had the key in her hand. She looked at Nam.\n\"I've got ten minutes,\" he said.\n\"I can come back,\" Mai said.\n\"Come in while we're here,\" said Lan. She put the key back in the lock. \"Do you remember where Mom kept it?\"\n\"She used to hang it by the mirror. The last time I saw it, she told me to stop pulling in my stomach.\"\nLan gave the door a push. It caught on the floor, as it always did. From the street, Nam watched her lift it a little by the handle. Their mother used to open it that way with a cup of tea in her other hand."
+    },
+    {
+     "text": "Inside, Lan turned on the light over the counter. The mirror was still there, but there was nothing on the hook beside it. Nam picked up the first box and set it on the counter. He pulled off the tape.\n\"Did you pack these?\" he asked.\n\"I packed the things from the front of the shop,\" Lan said. \"Mom filled these herself. I thought it was all cloth she wanted to keep.\"\nThe first thing Nam took out was a white shirt. He held it by the shoulders. There was a small piece of paper inside the neck with a name and a phone number on it.\n\"Mr. Phu,\" Lan read. \"He used to come in on his way home. He always had an egg in his shirt pocket.\"\n\"An egg?\"\n\"A boiled egg. He ate it at the bus stop. Mom gave him a little bag for the shells.\"\nNam looked at the pocket. He could put his whole hand in it. There was room for two eggs, easy.\nUnder the shirt, they found some folded cloth and a pair of brown pants. The dress was not there."
+    },
+    {
+     "text": "The second box was heavier. Nam moved it over to the light and opened it. On top lay a dark jacket. He reached under it and touched something soft.\n\"Is this blue enough?\" he asked.\nMai moved so fast that her chair made a sound against the floor. Then she stopped just short of the counter.\n\"Let me see the bottom,\" she said.\nNam lifted the dress. Along the hem, where the cloth was folded at the bottom, there was a row of small white flowers.\n\"That's mine.\" Mai touched one of the flowers with a finger. \"I used to wear that dress to dinner with my friends. We went to the same place every month. We had soup, and then we sat there so long they brought us bowls of hot water to warm our hands.\"\nLan found a piece of paper just inside the dress. In their mother's writing, it said Mai. Under the name she had written, Try it on first.\nMai read the last line twice. \"All right,\" she said. \"Is that little curtain still up in the back?\""
+    },
+    {
+     "text": "Lan took two empty bags out from behind the curtain. On the floor there was a low wooden step for people to stand on while their clothes were being worked on. Nam moved it next to the mirror.\nFor a while they heard only the sound of cloth moving behind the curtain. Then Mai said, \"Lan, could you give me a hand? I can reach the zipper. I just can't get it all the way up.\"\nLan went behind the curtain. A moment later Mai came out, looking down to see where the dress fell. She took two steps and turned. In the mirror she could see the whole row of white flowers move with her.\n\"Well?\" she asked.\nLan put both hands in her pockets. \"Can you sit in it?\"\nMai looked at her in the mirror. \"Your mother always asked me that.\"\nShe sat down in the chair by the counter. Then she leaned forward as if there were a bowl of soup in front of her. She sat back again and let out a long breath.\n\"I could eat a very good dinner in this,\" she said."
+    },
+    {
+     "text": "Mai stood up and ran a hand down one side of the dress. Near her waist she stopped. \"Can you feel that?\"\nLan felt where Mai was pointing. There was a little fold inside. Mai lifted the side of the dress enough to show her the seam and the extra cloth next to it.\n\"I brought it in because it was getting tight,\" Mai said. \"I told your mother I'd give it away if she couldn't do anything. She said I'd been saying that for six years.\"\n\"Would you have given it away?\" Nam asked.\n\"Oh, I hate throwing good clothes away. Giving them away is only a little easier. You should see the old shirt I wash the windows in.\"\nLan smiled. \"Mom must have known.\"\n\"She left some extra cloth inside when she first made it. She knew I'd need the room one day,\" Mai said, laughing. \"This time she used some of it. Feel here. There's still a bit left.\"\nLan put one finger against the fold again. \"She could have cut that off when she made it.\""
+    },
+    {
+     "text": "\"Yes,\" Mai said. \"She could have.\"\nWhile Mai changed back into her own clothes, Nam read the note again. He had seen that same writing on bags of food his mother had sent home with him. Once she'd written, Eat today, on a bag of oranges. He'd called her from the van to ask if she thought he was going to wait until next week. She'd said, \"I know you, Nam. Look in the bag.\" There had been a piece of hot fish under the oranges.\nLan took a clean bag from under the counter. When Mai came out, she laid the dress flat and folded the bottom over the top. Mai held the bag open for her.\n\"What do I owe you?\" Mai asked.\nLan looked down at the piece of paper. \"Did she tell you a price?\"\n\"She told me to try it on first. She said we'd talk about money when I could sit down in it.\"\nLan thought for a moment. Then she slid the dress into the bag. \"Take it home, Mai.\"\nMai drew the bag toward her. \"I'll wear it to dinner on Sunday,\" she said. \"I'll tell them where I got it.\""
+    },
+    {
+     "text": "After Mai left, Lan took the jacket out of the second box. The note was tucked into an inside pocket. Lan read the name, then read it again out loud.\n\"I remember him,\" she said. \"He used to stand right there by the door. Even when Mom told him to sit.\"\nNam picked up the brown pants from the first box. He checked both pockets and found an old receipt, but no name. Lan turned the pants over and found a label with a name on it near the top inside. She set the pants beside the shirt.\nThey found another shirt under the dress. One of its buttons was a little darker than the others. Nam turned it over and saw the small stitches that held it on. He could picture his mother reaching into her tin of buttons and holding two up to the light.\n\"Three phone numbers so far,\" Lan said. \"I'll look for the others in her book.\"\nNam took out his phone to see the time. He had been there for almost half an hour. He put it back in his pocket without saying anything."
+    },
+    {
+     "text": "Lan laid the pieces of paper in a row on the counter. \"I can call people tomorrow after work. Could you bring their clothes when you're out on your usual rounds?\"\nNam looked at the shirt with the large pocket. \"Does Mr. Phu still live near the bus stop? I go past there most mornings.\"\n\"I'll ask. I think the woman who owns the other shirt works near the market.\"\n\"I go there, too.\"\nLan picked up the paper from the jacket. \"And this one moved. I don't know where.\"\n\"Get the addresses first,\" Nam said. \"Then tell me where they are.\"\n\"I'll find out when they're home, too. Nobody wants to stand at a door all morning.\"\nNam took a moment to picture the things in the back of his van. He could lay the shirts flat beside the seat where he kept his lunch. The pants could go there too. He picked up the jacket. It was heavier than it looked, and the pocket was deep enough to hold his phone.\n\"What about the other boxes?\" he asked."
+    },
+    {
+     "text": "Lan looked at the three by the window. \"I'll go through them tomorrow.\"\nNam helped Lan put the clothes back in the two open boxes. This time the clothes with names went on top. Lan took a picture of each piece of paper with her phone. Then she got to the one that said Mai.\n\"That one's been picked up,\" Nam said.\n\"I know.\" Lan folded it once and put it in her pocket.\nOutside, Mai was still at the corner, waiting to cross. She had the bag over one arm. When a man passed with a wet umbrella, she moved the bag to her other side, away from the water. Then a space opened between two cars and she crossed the street.\nLan pulled the shop door shut. Nam held it still for her while she turned the key.\n\"Text me when you get the names and addresses,\" he said.\n\"After dinner,\" she said. \"That's when people pick up. Did you eat yet?\"\n\"I had half a sandwich.\"\n\"When?\"\nNam tried to remember. He could see the paper it had come in, open on the seat beside him.\n\"There was a red light,\" he said.\nLan laughed. They walked together as far as his van."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "hook",
+     "def": "a bent piece you can hang something on"
+    },
+    {
+     "word": "hem",
+     "def": "the folded edge at the bottom of a piece of clothing"
+    },
+    {
+     "word": "zipper",
+     "def": "two rows of little teeth that join when you pull a small piece up"
+    },
+    {
+     "word": "seam",
+     "def": "the line where two pieces of cloth are joined"
+    },
+    {
+     "word": "receipt",
+     "def": "a piece of paper that shows what you paid for"
+    },
+    {
+     "word": "label",
+     "def": "a small piece of paper or cloth that tells you something about the thing it is on"
+    },
+    {
+     "word": "stitches",
+     "def": "small passes of thread through cloth that hold things in place"
+    }
+   ],
+   "read_aloud": "Mai looked at her in the mirror. \"Your mother always asked me that.\"\nShe sat down in the chair by the counter. Then she leaned forward as if there were a bowl of soup in front of her. She sat back again and let out a long breath.\n\"I could eat a very good dinner in this,\" she said.",
+   "questions": [
+    {
+     "q": "What does Nam take out of the first box?",
+     "choices": [
+      "A dark jacket",
+      "A blue dress",
+      "A white shirt",
+      "A clean bag"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does Mai know the blue dress is hers?",
+     "choices": [
+      "She sees the white flowers.",
+      "She sees a dark button.",
+      "She finds an old receipt.",
+      "She finds her phone number."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Nam and Lan's mother leave extra cloth inside the dress?",
+     "choices": [
+      "To cover a mark",
+      "To make a pocket",
+      "To add more flowers",
+      "To make the dress bigger later"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai say she will do on Sunday?",
+     "choices": [
+      "Call the other people",
+      "Wear the dress to dinner",
+      "Clean the shop windows",
+      "Bring back the dress"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Lan ask Nam to help with the other clothes?",
+     "choices": [
+      "Wash them at home.",
+      "Call people after dinner.",
+      "Drop them off on his usual rounds.",
+      "Take the boxes to the market."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Mai asks about her dress",
+    "Two boxes opened",
+    "White flowers on blue",
+    "Mai tries it on",
+    "Extra cloth inside",
+    "Calls and drop-offs"
+   ],
+   "dictation": [
+    "Inside, Lan turned on the light over the counter.",
+    "Lan found a piece of paper just inside the dress.",
+    "Then a space opened between two cars and she crossed the street."
+   ]
+  },
+  {
+   "id": "s5-u64-c3",
+   "n": 3,
+   "title": "The Long Way Back",
+   "pages": [
+    {
+     "text": "On Thursday morning, Nam put three paper bags next to his lunch. Two held shirts, and one held a pair of pants. Lan had written a name and a phone number on each bag. She had even put them in the order of his stops.\nThe first shirt went to a man who sold fruit. His stand was two doors down from a store where Nam had to leave six boxes. By the time Nam came back for the bag, the man was cutting an apple for his breakfast.\n“Lan called you last night?” Nam asked.\n“She did. I told her she had the wrong man.”\nNam looked down at the name on the bag.\n“Oh, that's my name,” the man said. “I just didn't think she had my shirt.”\nHe set down his knife and pulled the shirt out. He held it up by the shoulders. It was white with a small green flower on the pocket.\n“My wife put that there,” he said. He ran one finger over the flower. “Now I'll have to go home and show her.”"
+    },
+    {
+     "text": "The second shirt went to a woman who worked in a small shop. She came out with her apron still on. When Nam gave her the bag, she looked inside and laughed. Then she called to a man in the shop. “Look what came back. Now you can have your good shirt again.”\nThe man came to the door. “You've had it all this time?”\n“I left it with Nam's mother. You kept wearing it with a hole in the sleeve.”\n“It was a little hole.”\n“Put it on,” she said.\nHe pulled the shirt on over the one he was wearing. It was a warm day, and he had to pull hard to get his second arm in. He looked down at his sleeve and turned his arm from side to side.\n“Where was the hole?” he asked.\nHis wife took his arm to show him. After a moment she said, “Well, it was here.”\nNam was back in the van before he noticed he was still smiling. He had two more boxes to drop off before he could give away the pants."
+    },
+    {
+     "text": "The pants went to a woman who lived above a place that sold hot soup. Nam called from the street. He could hear her through the phone and then, a moment later, from the top of the stairs.\n“Bring them up if you've got a minute,” she called. “I've got something to show you.”\nNam checked the time. He had ten minutes before the next store opened. He went up.\nThe woman opened the bag and held the pants against her legs. Then she took a picture off the wall. In it, she was standing with two other women beside the sea. All three wore dark pants and bright yellow shirts.\n“We all turned fifty that year,” she said. “We saved up and took the train. Guess who fell in the water.”\n“You?”\n“That's how I tore the pants.” She put the picture back and folded the pants over her arm. “I'm going to call them now. They'll say I fell because I was showing off.”\n“Were you?”\n“Well, I wasn't trying to fall in.”\nNam was still laughing when he got back to the van."
+    },
+    {
+     "text": "By two in the afternoon, Nam had finished most of his deliveries. He had two paying stops left. The first was near the old sewing shop. The second was at Binh's place, where a truck was coming the next morning to pick up three heavy boxes. Binh had asked Nam to get them there by four.\nNam was eating lunch with the van door open when Lan called.\n“How did it go this morning?” she asked.\n“Good. A man put his shirt on right there in the street.”\n“I wish I'd seen that.” She was quiet for a moment. “A woman called about a jacket. She works across town and can't get to the shop before Friday.”\n“I can take it,” Nam said.\n“Across town? You heard that part, right?”\n“I heard you.”\n“She's at work until four. I told her I'd call back when I knew.”\nNam looked at the time. If he picked up the jacket on his way to the next stop, he could be across town by three. He could get back to Binh's in half an hour."
+    },
+    {
+     "text": "“Tell her I'm coming,” he said.\nLan had left the jacket on the counter at the shop. Nam let himself in and found it in a paper bag with the top open. It was dark brown, the color of tea when it had been sitting too long. He folded the top of the bag and put it on the seat beside him.\nAt his first paying stop, a young man opened one of the boxes before he would sign for it. He counted the small lights inside, lost his place, and counted them again. Nam stood in the open door and watched people go by on the street.\n“Twenty,” the young man said at last. “That's right.”\nBy the time Nam got back in the van, it was ten past three. From there he could turn right toward Binh's place or left toward the woman with the jacket. He picked up his phone. He could still call her and tell her he had run out of time.\nThen he thought about her waiting at work. Lan had already told her he would come. Nam put the phone back and turned left."
+    },
+    {
+     "text": "He was almost at the bridge when the bus in front of him stopped. At first Nam thought someone was getting off, but the doors stayed shut. The driver tried to start the bus. Nam heard it make a low sound, then nothing.\nSomeone behind Nam leaned on the horn. The bus driver got out and waved for people to go around. There was a line of cars coming the other way, and nobody could move. Behind Nam, cars filled the road all the way back to the last turn.\nThe woman with the jacket called at half past three.\n“Are you near?” she asked. “I can come down to the street.”\nNam could see the far end of the bridge from where he sat. “I can see your side of town,” he said. “I've just got to get there.”\n“I'll wait by the front door.”\nPeople began to get off the bus and walk. Nam watched a woman with a bag of rice walk all the way across the bridge. By the time a man came to look at the bus, she was already out of sight."
+    },
+    {
+     "text": "The driver and the man got the bus far enough over for one car at a time to pass. When it was Nam's turn, he drove slowly past the open door. The driver's lunch sat on the step in a little metal box. There was a spoon across the top.\nThe woman was waiting by the door of a big gray building. Nam pulled up to the curb and handed her the bag through his open window.\nShe took out the jacket and put it on. “I left this with your mother in the spring,” she said. “My son gave it to me. He's coming home tonight.”\nShe pulled each sleeve down and put her hands in the pockets. Then she took them out again so Nam could see how the jacket looked with her arms at her sides.\n“Does it look all right?” she asked.\n“It looks good,” Nam said. It did. He wished he had time to ask where her son had been.\nShe stepped back and waved. As Nam turned the van around, the clock on the corner moved to four."
+    },
+    {
+     "text": "On the way back, Nam kept thinking that Binh might still be there. Some days Binh stood by the gate to talk to the man from the shop next door. Sometimes he went back inside to turn off a light he had left on. Nam only needed him to stay a little longer today.\nThe road across the bridge was clear now. Nam made it to Binh's place in twenty minutes. The gate was shut. He got out and put a hand on it anyway. The lock was cold in his hand.\nThe man from next door was sitting outside with a cup of tea.\n“Looking for Binh?” he asked. “He went home. He stood here for a while first.”\n“How long ago did he leave?”\nThe man looked down at his cup. “Long enough for my tea to get cold.”\nNam thanked him and went back to the van. He opened the back doors. The three boxes were right where he had put them that morning. He had left them close to the doors so Binh could help him lift them out."
+    },
+    {
+     "text": "Nam shut the doors and sat down behind the wheel. His lunch sat next to him. He had eaten half of it before Lan called, and he had folded the paper over the other half to keep it for later. He picked it up, then set it back down.\nHe called Lan.\n“Did she get the jacket?” Lan asked.\n“Yes. She put it on right away.”\n“Oh, good. She was worried she wouldn't get it in time to see her son.”\nNam looked at Binh's gate. “I missed my last stop.”\n“What do you mean?”\n“Binh went home. I've still got his boxes.”\nHe told her about the bus and the line of cars. He could hear himself talking faster as he got to the part about the bridge. When he finished, Lan let out a breath.\n“What time did you get to the bridge?” she asked.\n“About half past three. A little before.”\n“And you had to be at Binh's by four?”\n“Yes,” he said.\nFor a moment all he could hear was a car going past.\nThen Lan asked, “Why did you tell me you had time when you didn't?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "apron",
+     "def": "Something you wear over the front of your clothes to keep them clean."
+    },
+    {
+     "word": "sleeve",
+     "def": "The part of a shirt or jacket that covers your arm."
+    },
+    {
+     "word": "folded",
+     "def": "Bent something so one part lay over another."
+    },
+    {
+     "word": "jacket",
+     "def": "A short coat you wear over your other clothes."
+    },
+    {
+     "word": "horn",
+     "def": "The part of a car that makes a loud sound when the driver presses it."
+    },
+    {
+     "word": "curb",
+     "def": "The hard edge between the road and the place where people walk."
+    }
+   ],
+   "read_aloud": "The second shirt went to a woman who worked in a small shop. She came out with her apron still on. When Nam gave her the bag, she looked inside and laughed. Then she called to a man in the shop. “Look what came back. Now you can have your good shirt again.”",
+   "questions": [
+    {
+     "q": "What was on the pocket of the first shirt?",
+     "choices": [
+      "A green flower",
+      "A small hole",
+      "A name",
+      "A yellow star"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the woman tear her pants?",
+     "choices": [
+      "She fell off a chair.",
+      "She caught them on a gate.",
+      "She fell in the water.",
+      "She fell on the stairs."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Nam have to wait near the bridge?",
+     "choices": [
+      "A truck was too wide.",
+      "A bus stopped working.",
+      "He was waiting for Lan.",
+      "The woman came down late."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who gave the woman her jacket?",
+     "choices": [
+      "Her sister",
+      "Her mother",
+      "Her husband",
+      "Her son"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Nam find when he got to Binh's place?",
+     "choices": [
+      "The gate was locked.",
+      "A truck was waiting.",
+      "Binh was inside.",
+      "The boxes were gone."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Two shirts come back",
+    "Pants from a trip",
+    "A jacket across town",
+    "A broken bus",
+    "Binh's locked gate",
+    "Lan asks why"
+   ],
+   "dictation": [
+    "The man from next door was sitting outside with a cup of tea.",
+    "When it was Nam's turn, he drove slowly past the open door.",
+    "As Nam turned the van around, the clock on the corner moved to four."
+   ]
+  },
+  {
+   "id": "s5-u64-c4",
+   "n": 4,
+   "title": "Come by on Friday",
+   "pages": [
+    {
+     "text": "Nam turned off the van. The gate in front of him was still shut. On the seat beside him sat the box Binh was waiting for. Nam had driven all the way there with one hand tight on the wheel, as if holding it harder could get him there sooner.\nOn the phone, Lan waited for an answer.\n“I thought I could do it,” Nam said.\n“I know. But when you said yes, I stopped looking for another way.”\nNam looked down at his hand. Even with the van off, he was still holding the wheel.\n“Are you at the shop?” he asked.\n“Yes. I was about to go home.”\n“Can you give me ten minutes?”\n“I can give you ten.”\nLan said it so simply that Nam had to smile. She had work in the morning. She had told him that twice already.\n“Ten is enough,” he said. Then he called Binh. The call went to a message, so Nam left his name and asked if he could come by in the morning.\nWhen Nam walked into the shop, Lan had her bag over one shoulder. She set it down again. The jacket lay on the counter where Nam had left it after his long drive across town. Its owner had already gone out by the time Nam got there."
+    },
+    {
+     "text": "“I can help for one hour on Friday,” he said. “From four to five. I looked at my schedule before I came in.”\nLan set both hands on the counter. “Four to five works. The new owner said she'd come at five.”\n“We could ask people to come here,” Nam said. “Most of them walked here to leave their clothes in the first place.”\nLan picked up the jacket. “I told this man we'd bring it to him.”\n“Let me call him. Maybe he can come on his way home.”\nShe found the paper with his name and number. Nam took it, then pulled up a chair for her with his foot. It was the chair their mother used to sit in when she took a break. Lan sat down and rubbed the back of her neck.\nThe man with the jacket answered on the second ring. Before Nam could get to Friday, the man said, “I should have called you. My wife got off work early, so we went out to eat.”\n“Did you go far?”\n“Just around the corner. I could have walked back if I'd known you were there.”"
+    },
+    {
+     "text": "Nam looked at Lan. “I could have called from the van.”\nThe man said he could come for the jacket at four thirty on Friday. He knew the shop well. His wife had once sent him there to have a pair of pants made shorter, and he'd come home wearing them. Their mother had told him there was no sense in putting on the old pair again.\nWhile Nam was on the phone, Lan called a woman who had left a white shirt for repair. The woman asked if her son could come for it.\n“Of course,” Lan said. “Tell him there's a small blue flower on one sleeve. That way he'll know it's yours.”\nNam wrote down both names. Beside the woman's name he drew a flower so small it looked like a fly.\nLan had just put her phone in her bag when Nam's rang. It was Binh.\n“I'll be there at seven,” Binh said. “Come before eight if you can. I've got a great big order going out after that, and I'll need the space by the door.”"
+    },
+    {
+     "text": "Nam looked at the time he'd written down for his first stop the next morning. “I can be there at seven fifteen.”\nAfter the call, Lan pointed to the flower on his list. “Is that a fly?”\n“It's a flower.”\n“I was going to say it's a very good fly.”\nNam made the flower bigger. Lan watched him add a leaf, then put the list by the phone.\nHe took his keys out of his pocket. “Will you want me to come back tomorrow?”\n“Come eat with me after work. There's enough rice for two.”\n“Do you want me to bring anything?”\n“Something green, if you pass a store.”\nOutside, Nam held the shop door while Lan turned the key. He almost asked if she wanted him to take a box with him. Then she put her arm through his, and they walked to the van.\nAt seven fifteen the next morning, the gate was open. Binh stood beside it with a cup in one hand. He lifted the cup when he saw Nam, then put it down on the wall and came over to help."
+    },
+    {
+     "text": "“I can get it,” Nam said. The box was wide, but most of the weight was on one side. He'd found that out the day before, when he'd picked it up too fast and almost dropped it.\nBinh held the door while Nam carried the box inside. There was a clear space on the floor by the wall. Nam set it there and turned it so Binh could read the address on top.\n“I'm sorry about yesterday,” Nam said. “I said yes to one more stop, then one more after that. By the time the bus broke down, I was already late.”\nBinh ran a finger along the top of the box. “Did you have my number?”\n“Yes,” Nam said. “I kept thinking I'd be there in a few minutes.”\n“Well, you had time to call while you were sitting behind the bus, didn't you?”\nNam let out a short laugh. “I had plenty of time then.”\n“Call me next time you're running late,” Binh said. “I could have left the gate open. My brother was here until six. He could have taken the box.”"
+    },
+    {
+     "text": "Nam had been ready to hear that Binh would find another driver. He'd even thought about what to say if that happened. Now he just took out his phone and saved Binh's number where he could find it fast.\n“Do I owe you anything today?” Binh asked.\n“You paid on Monday.”\n“Good. I thought so.” Binh picked up his cup. “Have you had breakfast?”\n“Half of it.”\n“What happened to the other half?”\n“It's in the van.”\nBinh looked out at the street. “You can leave the van there a minute. My order won't be here until eight.”\nNam went back for his bread. It was still a little warm in the middle. He stood by the wall and ate it while Binh told him how his brother had once left the gate open all night. In the morning, they found a small dog asleep in the doorway. The dog came back the next night, so Binh's brother brought it home.\nThat evening Nam brought green beans to Lan's apartment. She opened the door with a wet towel in her hand."
+    },
+    {
+     "text": "“Those are very green,” she said.\n“I did what you asked.”\n“Did you wash them?”\n“You didn't ask that.”\nShe handed him the towel. By the time he finished washing the beans, she'd set out two plates and put a bowl of rice on the table. Her phone was beside the bowl with the list from the shop under it.\n“Two people called me back today,” she said. “Both can come on Friday. One asked if there was any money to pay.”\n“Was there?”\n“I looked in Mom's book. She wrote down what she did to the dress. Then where the price should be, she wrote, ‘Ask about her foot.’”\n“Was her foot all right?”\n“It is now. She told me all about it.”\nNam brought the beans to the stove. Lan moved the bowl of rice a little farther from her phone to make room for the pan. When he came back with it, she took a bean with her fingers and had to open her mouth to let the heat out.\nThey had each taken a few bites when Nam saw Lan look down at the list again. There were three names left without a time beside them. He put his hand out for the paper."
+    },
+    {
+     "text": "“I can do those,” he said.\nLan held the list where it was. “Have you had a hot dinner this week?”\n“I had soup on Tuesday.”\n“You brought that soup home cold and ate it cold. You told me so.”\n“It was good soup.”\n“Eat your dinner while it's hot,” Lan said. “I can make three calls.”\nShe took the list and her phone into the other room and pulled the door almost shut behind her. Nam picked up a bean. It was still hot enough that he had to cut it in two and wait a little. From the other room, he heard Lan say their mother's name. Then he heard her laugh.\nThere was one more chair at the table. Their mother used to pull it close to the stove on cold mornings and sit there with her tea. Nam put his feet on the floor where hers would have been. The sun had warmed that spot through the window. He stayed there and finished his rice.\nWhen Lan came back, she set her phone down and took a bite of rice. Nam put a spoon of beans on her plate from the part of the pan that was still warm."
+    },
+    {
+     "text": "“Two more for Friday,” she said. “The last number doesn't work. I checked it twice.”\n“Which clothes?”\n“The gray pants. I put them by the window in case the man walks past and sees them.”\nNam looked across the table. “Do we need a sign for the door?”\nLan tore a clean piece off the bottom of the list and gave him a pen. He wrote that people could come for their clothes between four and five on Friday. At the bottom, he started to put his number. He stopped and turned the paper around so Lan could read it.\n“That's big enough,” she said. “I'll put it up in the morning.”\nNam got up to take his plate to the sink. Lan pushed the bowl of rice toward him as he passed.\n“There's a little left,” she said.\nHe looked into the bowl. There was just enough to go with the last few beans, so he sat down again."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "gate",
+     "def": "A kind of door you open to get through a wall or into an open space."
+    },
+    {
+     "word": "schedule",
+     "def": "A plan that shows what you will do and when."
+    },
+    {
+     "word": "repair",
+     "def": "Work you do to fix something."
+    },
+    {
+     "word": "address",
+     "def": "Words and numbers that tell you where a place is."
+    },
+    {
+     "word": "owe",
+     "def": "To need to give someone money or something else."
+    }
+   ],
+   "read_aloud": "She took the list and her phone into the other room and pulled the door almost shut behind her. Nam picked up a bean. It was still hot enough that he had to cut it in two and wait a little. From the other room, he heard Lan say their mother's name. Then he heard her laugh.",
+   "questions": [
+    {
+     "q": "How long can Nam help at the shop on Friday?",
+     "choices": [
+      "Ten minutes",
+      "One hour",
+      "Two hours",
+      "All day"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do Nam and Lan ask people to do on Friday?",
+     "choices": [
+      "Bring something to eat",
+      "Help move the boxes",
+      "Call the new owner",
+      "Come get their clothes"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Nam say he was already late when the bus broke down?",
+     "choices": [
+      "He took on too many stops",
+      "He left his keys at home",
+      "He went to the wrong gate",
+      "He stopped to eat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Binh ask Nam to do next time he's late?",
+     "choices": [
+      "Leave the box outside",
+      "Come the next morning",
+      "Call him",
+      "Talk to his brother"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Lan do while Nam eats his hot dinner?",
+     "choices": [
+      "She goes to the shop",
+      "She makes the last calls",
+      "She washes the plates",
+      "She writes a sign"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "One hour on Friday",
+    "Calls from the shop",
+    "Binh takes the box",
+    "Call when running late",
+    "Nam eats hot dinner",
+    "Lan makes last calls"
+   ],
+   "dictation": [
+    "On the seat beside him sat the box Binh was waiting for.",
+    "There was a clear space on the floor by the wall.",
+    "At seven fifteen the next morning, the gate was open."
+   ]
+  },
+  {
+   "id": "s5-u64-c5",
+   "n": 5,
+   "title": "The Last Box",
+   "pages": [
+    {
+     "text": "At eleven on Friday, Nam parked his van outside the shop. He had told Lan he could give her one hour. Now, with his hand on the door, he almost called to tell her he could stay longer. Then he looked at the two boxes in the back of the van. Both had to be across the city by two. He put his phone away and went inside.\nLan had set two chairs by the door. The clothes people were coming for lay on the counter, each with a name on a piece of paper.\n“Where do you want me?” Nam asked.\n“By the door. I keep looking up every time someone walks past.”\nHe took one of the chairs. From there, he could see the place across the street where he used to wait for their mother to close the shop. She always said five more minutes. He used to see how far he could walk and still get back before she came to the door. Once he made it all the way to the river.\nThe first person to come was a man in a white shirt. He stopped at the door and put one hand into his pocket."
+    },
+    {
+     "text": "“I think I lost my receipt,” he said.\n“What's your name?” Lan asked.\nHe told her, and she found it on the paper beside a brown jacket. He put the jacket on and tried the inside pocket. Then he took out two little keys and held them up.\n“That's where they went. I had to ask the man next door to let me in for a week.”\n“Did you ever tell him why?” Nam asked.\n“I told him I'd tell him when I found the keys.” He put them back in the same pocket. Then he thought about it and moved them to the pocket in his pants.\nAfter he left, a woman came for a skirt. She asked to see how their mother had made it shorter. Lan turned part of the skirt over. The woman ran a finger along the small stitches and asked if she could look a little longer. Lan pushed the second chair toward her.\nMai arrived with a paper bag held against her side. She was wearing the blue dress. Nam had seen it in the shop, but this was the first time he had seen it out in the sun."
+    },
+    {
+     "text": "“I bought six rolls,” Mai said. “Then I got to the corner and went back for six more. There's always someone who says they don't want one until they see you eat yours.”\nLan cleared a place on the counter. Mai opened the bag, and the smell of warm bread filled the shop. Nam had eaten breakfast in the van that morning. He had taken two bites before the light changed, then found the rest of his breakfast under a piece of paper an hour later.\nHe took a roll and sat down to eat it. When a man paused at the door, Nam started to get up.\n“I see him,” Lan said. “Finish your roll.”\nThe man had only stopped to let someone pass. Nam stayed in his chair. He ate the rest of the bread while it was still warm.\nFor a while, people came faster than Lan could find their clothes. Nam checked names and brought things to the door. Mai gave out rolls and tore the paper bag down the side so people could use it to catch their crumbs."
+    },
+    {
+     "text": "A woman came for two shirts. She held one up and laughed.\n“My husband said he'd get it himself. That was three months ago.”\n“Do you want me to put it in a bag?” Nam asked.\n“Would you? I'll give it to him tonight and tell him there's a man at the door who wants his shirt back.”\nBy ten minutes to twelve, only one pair of pants lay on the counter. The paper with the name had a phone number too, but Lan had called it twice and heard a message saying the number was no longer in use.\nShe took the pants to the door and looked each way down the street. A woman carrying flowers walked past. Across the street, someone was setting out chairs for lunch.\nLan came back in and laid the pants down again.\nNam took the last empty box from under the counter and opened it. Lan began to put their mother's things inside. There were two pairs of scissors, some chalk for making lines on cloth, and a little metal thimble. Lan put the thimble on the end of her finger. It went nearly all the way down to the first line in her skin."
+    },
+    {
+     "text": "“Do you remember her cutting my hair with those?” Nam asked, pointing to the bigger scissors.\n“She used the small ones to cut your hair,” Lan said. “She wouldn't let anyone use the big ones for anything but cloth.”\nNam held up the smaller pair. “Well, she did one side, and then someone came in. I sat there with half a haircut until the woman had tried on three dresses.”\n“It was two dresses. I was the one who had to finish your hair.”\nNam turned the scissors over in his hand. “I remember wearing a hat at dinner.”\n“So do I,” Lan said. She held out her hand for the scissors.\nAt twelve, the new owner came to the door with a set of keys in her hand. She looked down at them and smiled.\n“I tried one of these before I remembered the shop was open,” she said. “Am I early?”\n“Right on time,” Lan said. “I have one thing left to put away.”\nShe set the pants in the box on top of the sewing tools. Then she wrote her name and phone number on a clean piece of paper and gave it to the owner."
+    },
+    {
+     "text": "“If anyone comes for a pair of gray pants, would you give them my number?”\n“Of course. I'll keep it by the door.”\nLan ran a strip of tape across the top of the box. She pressed it down with the side of her hand, then bent to take one end. Nam took the other. The box was light enough for him to carry alone. He kept his hands where they were and walked backward out the door, watching Lan's face so he would know when to lift it over the step.\nMai was still outside, wiping crumbs from the front of her dress. She held out the bag. There were two rolls left.\n“Take them for later,” she told Lan.\n“Will you come over one day?” Lan asked. “I can send you my address.”\n“I know where you live,” Mai said. “Your mother and I carried a table up those stairs. She took the bottom and made me walk backward all the way up.”\nLan looked at Nam. “Did you know that?”\nHe shook his head. He had eaten dinner at that table many times. He had always thought it came with the apartment."
+    },
+    {
+     "text": "Mai waved and started down the street. The new owner brought the two chairs inside. At the van, Lan opened the door for Nam, and he slid the box in beside the work boxes.\n“Have you got time to take me home?” she asked.\nNam checked the time. Her place was only a few streets away. “Yes,” he said. He moved his lunch bag off the front seat, and she got in.\nAt Lan's apartment, Nam set the box beside the table. Up close, he could see a mark on one leg where the wood had hit something. He wondered if it had happened on the stairs. He put his hand on the table for a moment, then picked up his keys and started toward the door.\n“Do you have time for a cup of tea?” Lan asked.\nNam stopped with his hand on the door. He knew how long it took to get from Lan's place to his next stop. He looked at the time and gave himself a few more minutes for traffic.\n“I have twenty minutes,” he said, and sat down."
+    },
+    {
+     "text": "Lan filled the kettle and put two cups on the table. “Do you want one of these rolls?”\n“Half of one?”\nShe pulled a roll apart and gave him the bigger half. He pulled a bit off his piece and put it on her plate. Then, while the water heated, he told her about the two keys the man had found in his jacket.\nWhen the tea was ready, Lan brought the cups over and sat down. She placed her phone on the table where she could see it.\n“Are you waiting for someone to call?” Nam asked.\nShe looked at the phone. “I keep thinking about those pants. He may have moved away. Or he may still live in the same place and just have a new number.”\n“Did he come in often?”\n“I don't know,” she said. She picked up her tea, then set it down again. “That's the sort of thing I'd ask Mom.”\nNam rested his hands around his cup. From the apartment above them came the sound of a chair being pulled across the floor. Lan broke off a bit of bread, and they sat there for a while, eating and drinking.\nWhen it was time to go, Nam took his cup to the sink. Lan walked him to the door.\n“Will you be here Sunday?” he asked.\n“After four,” she said.\n“I'll call when I'm on my way.”\nHe went downstairs with his keys in his pocket. He could still feel the warmth from the cup in his hands."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rolls",
+     "def": "Small round pieces of bread, each made for one person to eat."
+    },
+    {
+     "word": "crumbs",
+     "def": "Very small pieces that fall off bread or other dry food."
+    },
+    {
+     "word": "scissors",
+     "def": "A tool with two sharp parts that move together to cut things."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick that leaves a line when you draw with it."
+    },
+    {
+     "word": "thimble",
+     "def": "A small hard cover for the end of a finger that keeps it safe while you sew."
+    },
+    {
+     "word": "tape",
+     "def": "A long, thin piece of material with one side that sticks to things."
+    },
+    {
+     "word": "kettle",
+     "def": "You heat water in it to make a hot drink."
+    },
+    {
+     "word": "warmth",
+     "def": "the heat you feel from something warm"
+    }
+   ],
+   "read_aloud": "Nam stopped with his hand on the door. He knew how long it took to get from Lan's place to his next stop. He looked at the time and gave himself a few more minutes for traffic.\n“I have twenty minutes,” he said, and sat down.",
+   "questions": [
+    {
+     "q": "How long had Nam offered to help at the shop?",
+     "choices": [
+      "One hour",
+      "Twenty minutes",
+      "Two hours",
+      "All day"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the first man find in his jacket?",
+     "choices": [
+      "His phone",
+      "Some money",
+      "Two keys",
+      "A receipt"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai bring to share?",
+     "choices": [
+      "Hot tea",
+      "Warm rolls",
+      "A bag of apples",
+      "Two cakes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Lan give the new owner her phone number?",
+     "choices": [
+      "To ask for a key",
+      "To sell the sewing tools",
+      "To invite her to tea",
+      "In case someone came for the pants"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Nam do after Lan asked him to stay for tea?",
+     "choices": [
+      "He checked the time and sat down.",
+      "He took the box back to the shop.",
+      "He asked Lan to make tea on Sunday.",
+      "He went straight to his next stop."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "One hour to help",
+    "People pick up clothes",
+    "Mai shares warm rolls",
+    "One pair of pants",
+    "New owner gets number",
+    "Twenty minutes for tea"
+   ],
+   "dictation": [
+    "Nam took the last empty box from under the counter and opened it.",
+    "Lan filled the kettle and put two cups on the table.",
+    "She held out her hand for the scissors."
+   ]
+  }
+ ]
+}

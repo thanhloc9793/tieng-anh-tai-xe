@@ -1,0 +1,622 @@
+{
+ "unit": 26,
+ "title": "The Sounds We Live In",
+ "kind": "Popular science",
+ "names": [
+  "Linh"
+ ],
+ "keys": [
+  "Shaking makes sound",
+  "Sound travels through air",
+  "Fast shaking raises pitch",
+  "Bigger movements sound louder",
+  "Hard walls reflect sound",
+  "Soft things absorb sound",
+  "Loud noise harms hearing",
+  "Useful sounds guide people"
+ ],
+ "journal": [
+  "Day 1. Why does the buzz stop when Linh's brother touches the rubber band?",
+  "Day 2. Think of a high sound and a low sound you hear while driving for work in your city. What makes each sound?",
+  "Day 3. How does the same clap sound in the stairwell and in the room with the rug? Explain why.",
+  "Day 4. Pick one noisy stop on your work route in your city. What do you hear there, and how do you feel when you drive away?"
+ ],
+ "opinion": [
+  "Do you think feeling your throat move can help you understand sound? Why?",
+  "Which would get your attention faster, a high beep or a low horn? Why?",
+  "Would you enjoy talking with friends in a room where voices echo? Why?",
+  "Do you think a quiet place to rest should be part of a noisy workplace? Why?"
+ ],
+ "summary_prompt": "Summarize the whole book by explaining how sounds start, how we hear them, and why they matter in a city.",
+ "model_summary": "Linh learns about sound by plucking a rubber band. The band shakes and makes sound that travels through the air. When it shakes faster, she hears a higher note. When it moves back and forth farther, the sound is louder. A clap in a stairwell can bounce off a wall and come back as an echo. Soft things like rugs and curtains take in some of the sound. Our ears pick up sounds, and our brains help us hear one voice in a busy room. Loud noise can hurt our hearing. In the city, Linh hears a crossing signal that helps people know when to walk. She makes a map of the sounds she wants to keep and the places she would make quieter.",
+ "chapters": [
+  {
+   "id": "s5-u26-c1",
+   "n": 1,
+   "title": "A Buzz You Can Feel",
+   "pages": [
+    {
+     "text": "Linh was about to throw away an empty box when her brother slid a rubber band across the table. It stopped right at her hand.\n“Can you get that around the box?” he asked.\nShe took the top off the box and pulled the band around it. Part of the band went under the box. The rest went straight across the open top. Linh slipped one finger under the part over the opening. She lifted it a little and let go.\nA short buzz came from the box. It made her think of a fly trying to get out of a room.\n“Can you see it move?” Linh asked.\nHer brother leaned over the box. “I can see where it ought to be.”\nLinh plucked the band again. For a moment, the thin line looked wide, as if there were several bands close together. Then it looked like one thin line again. The room went quiet at almost the same time.\n“Do it one more time,” her brother said. This time, he held his finger just above the band.\nLinh pulled the band up and let it go. While it was still making its sound, her brother touched it lightly. The buzz stopped as soon as his finger touched the band."
+    },
+    {
+     "text": "“Try it without touching it,” Linh said.\nHe kept his hands in his lap. This time the buzz lasted long enough for Linh to hear it grow softer before it went away. Then they did it again, and he cut the sound short with one finger.\n“I could feel it hit my finger,” he said. “Just for a second.”\nThe band had been moving up and down very fast. When he put a finger on it, it could no longer move as freely. The movement died away, and so did the sound.\nWhen something shakes back and forth like that, we say it vibrates. The band had moved too fast for Linh to follow each trip up and down with her eyes. She could see the space it moved through, and she could hear the buzz while it moved.\nHer brother took his finger away. The band lay still until Linh pulled it again.\nLinh moved her chair back from the table. Her brother plucked the band while she sat with her hands in her lap. She still heard it."
+    },
+    {
+     "text": "“How did it get all the way over here?” she asked.\nHe looked down at the box. “The band didn't come with it.”\nThey couldn't see anything moving in the space between them. But that space was full of air. Air is made of tiny bits that are much too small to see. When the band moves up, it pushes on the air above it. For a moment, some of those bits of air are pushed closer together. When the band moves back down, it leaves a little more room between them again.\nThe change spreads through the air. Air close to the band pushes on air a little farther away. That air pushes on the air next to it. The bits of air move a little back and forth as the push passes through. Each bit moves only a tiny distance. The push can travel all the way across the room.\n“Put your hand here,” Linh said. She held her own hand near the band, leaving space for it to move. Her brother plucked it. She heard the buzz, but she didn't feel the air move against her hand. The little pushes were too weak for her skin to notice. Her ears could pick them up."
+    },
+    {
+     "text": "Inside each ear is a thin piece of skin called the eardrum. When those little pushes reach it, it shakes. That shaking sets three tiny bones in the ear moving. The bones pass the movement deeper into the ear, where there is liquid. As the liquid moves, it bends parts so small they look like little hairs. That starts messages that go to the brain.\nLinh heard one short buzz. A lot had to happen for her to hear that one small sound. The band shook, the air carried the sound, and the parts inside her ear moved. Her brain made sense of the messages from her ears so she could hear the buzz.\n“Again?” her brother asked.\n“Hold on,” Linh said. “I want to try something else.”\nLinh set the box aside. She closed her mouth and made a low sound. Her brother looked up.\n“What was that?”\n“Me,” she said. Then she made the sound again, a soft mmm that went on for a few seconds. This time she rested two fingers on the front of her throat. She felt a small, steady shake under her fingers."
+    },
+    {
+     "text": "When you make a sound with your voice, air from your lungs moves up through your throat. In your throat are two small folds that can come close together. As air moves between them, it can set them shaking. That shaking makes the sound of your voice. When Linh made her low sound, she could feel the movement from the outside of her throat.\nHer brother tried it. He made his sound so loud that Linh laughed and had to take her fingers away.\n“I can feel mine even when I'm quiet,” she said.\nHe tried again, so softly that she could hardly hear him from across the table. He kept his fingers in place and gave her a little nod.\nYou can try what Linh did. You don't need a box or a rubber band. Sit as you are and let your shoulders drop. Rest two fingers lightly on the front of your throat. Keep them there for a moment while you breathe as usual. Notice how it feels.\nNow close your lips and hum. A soft mmm is enough. Let it go on for a second or two. Can you hear it and feel it at the same time? Stop making the sound, but leave your fingers where they are. Notice what happens under your fingers when the sound ends."
+    },
+    {
+     "text": "Linh tried once more. This time she paid attention to the moment the sound began. The little shake began with it. When she stopped, the shake stopped, too. It reminded her of the band going still under her brother's finger.\n“That's funny,” she said. “I've been able to do that my whole life.”\nHer brother picked up the box, then set it down again. They sat there for a moment, each with two fingers on their throat, making one last quiet hum."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "buzz",
+     "def": "a sound like the one a bee makes"
+    },
+    {
+     "word": "pluck",
+     "def": "to pull a string or band with a finger and let it go"
+    },
+    {
+     "word": "vibrate",
+     "def": "to shake back and forth very fast"
+    },
+    {
+     "word": "eardrum",
+     "def": "a thin piece of skin inside the ear that shakes when sound reaches it"
+    },
+    {
+     "word": "hum",
+     "def": "to make a sound like mmm with your lips closed"
+    }
+   ],
+   "read_aloud": "Air close to the band pushes on air a little farther away. That air pushes on the air next to it. The bits of air move a little back and forth as the push passes through. Each bit moves only a tiny distance. The push can travel all the way across the room.",
+   "questions": [
+    {
+     "q": "How did Linh make the first buzz?",
+     "choices": [
+      "She hit the table.",
+      "She pulled the band and let go.",
+      "She closed the box.",
+      "She blew into the box."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the buzz stop when her brother touched the band?",
+     "choices": [
+      "The box fell over.",
+      "Linh moved her chair.",
+      "The room grew louder.",
+      "The band stopped shaking."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What carried the sound from the band across the room?",
+     "choices": [
+      "The air",
+      "The chair",
+      "The table",
+      "The box"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What shakes when sound reaches the inside of the ear?",
+     "choices": [
+      "The lips",
+      "The fingers",
+      "The eardrum",
+      "The lungs"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Linh feel under her fingers when she made a low sound?",
+     "choices": [
+      "A puff of air",
+      "A small, steady shake",
+      "A drop of water",
+      "A hard push"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Band across the box",
+    "Linh plucks the band",
+    "A finger stops it",
+    "Sound travels through air",
+    "The eardrum shakes",
+    "A hum you feel"
+   ],
+   "dictation": [
+    "The buzz stopped as soon as his finger touched the band.",
+    "The push can travel all the way across the room.",
+    "She felt a small, steady shake under her fingers."
+   ]
+  },
+  {
+   "id": "s5-u26-c2",
+   "n": 2,
+   "title": "High, Low, Loud",
+   "pages": [
+    {
+     "text": "The empty box was still on the table. Linh ran a finger under the rubber band across the top. She pulled it down a little at one end and held it there with her thumb. The part across the top still reached from one edge to the other, and now it was tighter.\n“Ready?” she asked her brother.\nHe stopped turning the pages of his book. “Go on.”\nLinh gave the band a little pluck.\n“That sounds higher,” her brother said, “but I can still barely hear it.”\nLinh tried again. She had to lean close to hear the note before it died away. Her brother had heard two things in that short sound. He had heard how high it was, and he had heard how soft it was. She wanted to find out if she could change one and keep the other about the same.\n“Keep your head right there,” she said.\nHe put a finger on the page to save his place. “All right. What am I listening for?”\n“How high it sounds this time.”\nLinh let a little of the band slip back under her thumb. The band was loose enough to shake freely when she plucked it. This time it made a low note. She pulled it tight again and gave it another small pluck. Her brother lifted his finger a little as the note went up."
+    },
+    {
+     "text": "“Do the low one again,” he said.\nShe did. On the loose band, she could just make out the middle of the band moving back and forth. The tight band moved too fast for her to follow with her eyes. She could hear the change much more easily than she could see it.\nHow high or low a sound is has a name. It is called pitch. The tight band shakes faster, so it makes a note with a higher pitch. The loose band shakes more slowly, so its pitch is lower.\nLinh went back and forth between the two notes a few more times. Soon her brother could tell which one she had played with his eyes on his book.\n“Now listen to how loud it is,” Linh said. She kept the band tight. First she pulled the middle of the band just a little to one side and let it go. Then she pulled it farther to the side and let go again.\n“That one was louder,” her brother said. “Play it one more time.”\nLinh did. Both notes sounded about as high as each other. On the louder one, the band had more room to move when it first sprang back. It went farther to each side as it shook. Those bigger movements gave the air a bigger push, and her brother heard a louder sound."
+    },
+    {
+     "text": "Then Linh watched what happened after a single pluck. The band moved most just after she let go. As its movements got smaller, the sound grew softer. She could still hear the same note for a moment. Then it was gone.\nHer brother reached for the box. “Can I try?”\nLinh showed him where to put his thumb. He made the high note twice, once softly and once loud enough for both of them to hear from their seats.\nLinh's brother gave a soft whistle. Linh could hardly hear it over the sound of a chair moving in the next room. Then he tried the same note a little louder. She could hear it clearly now, and the note still sounded just as high.\n“My turn,” Linh said. She tried to whistle and got a little rush of air. On her second try, a note came out. She moved her lips a little and heard the note go up. Her brother answered with a lower one. For a few seconds they took turns like that, each trying to copy the other."
+    },
+    {
+     "text": "You can try this with your voice. Hum a note you can make easily. Keep it soft and let the note go up a little, then come back down. You just changed its pitch. Now hum one note again. See if you can make that same note a little louder and then softer. Try it a few times if the note moves up when you get louder. It may take a little practice to keep it in one place.\nFrom the next room came a deep drumbeat. Someone was playing a song, and Linh could hear the beat every few seconds. Then the song grew louder. She heard the same low beat again, this time clear enough to tap along with her foot.\n“That drum sounds lower than your whistle,” she told her brother.\n“And I can hear it from here,” he said.\nLinh tried to think of other sounds she knew well. She thought of a spoon hitting the side of a glass. It made a high sound, even when she hit the glass very lightly. She thought of a bus going by. It made a low sound that grew louder as it came near and softer as it went away."
+    },
+    {
+     "text": "You may hear many sounds at once where you live. Pick one you can follow for a few seconds. It could be a voice, a fan, or water running into a cup. Listen for how loud the sound is. Then listen for its pitch. You may find that one changes while the other stays about the same.\n“Close your eyes,” Linh said. “I have two more for you.”\nHer brother put both hands over his eyes. Linh made the band loose and pulled it far enough to give him a loud, low note. Then she made it tight and gave it the smallest pluck she could.\n“The first one was louder,” he said. He waited a moment. “The second one was higher. I almost missed it.”\nLinh slid the box toward him. “Now you do two for me.”\nShe shut her eyes and heard a high note. After a short wait she heard another high note, much softer. She told him what she heard. When she opened her eyes, he was still holding the band tight with his thumb.\nLater, when you hear two sounds close together, see if you can tell which one is higher and which one is louder. One sound may be both. Or you may hear a little high sound right beside a big low one, like the sound of a spoon against a glass while a bus goes by."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rubber",
+     "def": "A soft material that can stretch and go back to its first shape."
+    },
+    {
+     "word": "note",
+     "def": "One sound that you can sing or play at a certain height."
+    },
+    {
+     "word": "pitch",
+     "def": "How high or low a sound is."
+    },
+    {
+     "word": "whistle",
+     "def": "A clear sound you can make by blowing air through a small space between your lips."
+    },
+    {
+     "word": "drum",
+     "def": "Something you hit with your hands or sticks to make music."
+    },
+    {
+     "word": "drumbeat",
+     "def": "The sound of a hit on a drum."
+    }
+   ],
+   "read_aloud": "Linh's brother gave a soft whistle. Linh could hardly hear it over the sound of a chair moving in the next room. Then he tried the same note a little louder. She could hear it clearly now, and the note still sounded just as high.",
+   "questions": [
+    {
+     "q": "What happened to the note when Linh made the band tighter?",
+     "choices": [
+      "It lasted longer.",
+      "It got lower.",
+      "It got higher.",
+      "It went away."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does pitch tell you about a sound?",
+     "choices": [
+      "How high or low it is.",
+      "How far away it is.",
+      "How long it lasts.",
+      "How loud it is."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Linh make a louder note while keeping the band tight?",
+     "choices": [
+      "She moved the box closer.",
+      "She touched it as it shook.",
+      "She let it shake for longer.",
+      "She pulled it farther to the side."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What stayed the same when Linh's brother made his whistle louder?",
+     "choices": [
+      "How easy it was to hear.",
+      "How high the note was.",
+      "How loud the note was.",
+      "How the chair moved."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Linh's brother almost miss when his eyes were closed?",
+     "choices": [
+      "A loud low note.",
+      "A deep drumbeat.",
+      "A soft high note.",
+      "A chair moving."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Linh tightens the band",
+    "Faster shaking, higher note",
+    "Bigger moves, louder sound",
+    "The same note, softer",
+    "A deep drumbeat",
+    "Two sounds, eyes closed"
+   ],
+   "dictation": [
+    "The loose band shakes more slowly, so its pitch is lower.",
+    "Both notes sounded about as high as each other.",
+    "As its movements got smaller, the sound grew softer."
+   ]
+  },
+  {
+   "id": "s5-u26-c3",
+   "n": 3,
+   "title": "When a Sound Comes Back",
+   "pages": [
+    {
+     "text": "Linh was halfway down the stairs when she heard the door shut above her. The sound seemed to come from the top of the stairs and from the space below her, too. She stopped on the next flat step and listened. Her brother was a few steps behind her.\n“Did you hear that?” she asked.\n“The door? I shut it.”\n“I know. It sounded like something down there shut, too.”\nHer brother looked over the side. “There's nobody down there.”\nThe stairwell was empty. Between the stairs and the door far below, there was just a tall, open space with hard walls. Linh held her hands out and clapped once.\nClap. Then came a softer sound, so much like her clap that she almost looked down at her hands. After that, a bit of the sound seemed to hang in the air. Then the stairwell was quiet again.\n“Do it again,” her brother said.\n“You do it this time.”\nHe clapped, then put his hands behind his back. The sound came back anyway.\n“That feels strange,” he said. “I know I only did it once.”"
+    },
+    {
+     "text": "Linh knew the first part of the story. When her hands came together, they made the air near them move back and forth. That movement spread through the air as sound. Some of it went straight to her ears. Some of it went right past her and reached the walls of the stairwell.\nWhen sound hits a hard wall, much of it bounces back into the air. Some of that sound can reach your ears. It takes longer to get there because it has farther to go. If it comes back late enough, you can hear it as a second sound. That's an echo.\nLinh looked down at the hard floor below. Sound could bounce off that, too. And after sound bounced off one wall, it could reach another wall and bounce again. The sound got weaker as it spread and some of it was taken in each time it hit something.\nLinh and her brother tried a clap near the door at the bottom of the stairs. From there, the sound that came back was harder to pick out. Her brother turned his head. “I can't tell where it came from this time.”"
+    },
+    {
+     "text": "Later, Linh went into the large room downstairs to wait for her brother. There was a long table at one end. Two women were talking there while they folded paper. Linh took a chair at the other end. She could hear that they were talking, but she could only make out a word here and there.\nWhen the women left, Linh clapped from her chair. She heard the sharp clap first. A softer sound stayed in the room for a short time. She listened for a clear second clap like the one in the stairwell. She couldn't pick one out.\nIn a large room with hard walls, a single clap can send sound back along many paths. Some paths are a little longer than others, so the sounds reach your ears at slightly different times. If they come back close together, they can run into each other. To Linh, that made one short clap sound as if it went on after her hands had stopped moving. The same thing could happen while someone was talking. Part of one word could still be reaching her ears as the next word began."
+    },
+    {
+     "text": "“Come upstairs a minute,” Linh said when her brother found her. She led him into the room where they usually sat to read. A rug covered most of the floor, and thick curtains hung in front of the window. Linh held her hands the same way and tried to clap just as hard as she had downstairs.\nShe still heard the clap clearly. The sound died away much sooner in this room.\n“Try saying something,” she told her brother.\n“Are you going to give back the book you took from my chair?”\n“I was going to,” Linh said. “Now I'm thinking about it.”\nShe looked at the rug under her feet. The top of the rug was soft, while the floor beneath it was hard. Each had a different surface for sound to hit. When sound hit the rug, the cloth took in some of it. The thick curtains did the same thing. That meant less sound bounced back from the floor and the window.\nThe room upstairs was smaller, too. Linh wanted to hear what a rug and some curtains could do in the very same room."
+    },
+    {
+     "text": "The next afternoon, Linh and her brother went back to the large room. They needed to talk through a few things for a family meal, and Linh wanted to be able to hear him from across the table. There were thick curtains at the windows in this room, too, but they were tied back. A rolled rug stood by the wall.\n“Stay right there,” Linh said. “Tell me three things we need for the table.”\nHer brother sat at the far end. “Six cups, four small plates, and a big bowl.”\n“Did you say six bowls?”\n“Only if you want to wash six bowls.”\nBefore they tried again, they pulled the curtains across the windows. Then they rolled out the rug beside the table, where there was a wide piece of open floor. They went back to the same chairs. Linh clapped once. The sound still came back, but it seemed to die away faster. Then her brother spoke again. He tried to keep his voice just as loud as before.\n“Five cups, two small plates, and a big spoon.”"
+    },
+    {
+     "text": "“A big spoon,” Linh said. She'd heard all three things that time.\n“It's still a big room,” her brother said. He looked up at the high ceiling and clapped. They could both hear a little sound come back. The walls and ceiling were still hard, so some sound still bounced around the room. The rug and curtains had given some of that sound a softer place to land.\nWhen their family came in for the meal, Linh left the curtains closed. She took her old seat while her brother carried a bowl to the far end of the table. A chair moved. Someone set down a plate. Then her brother asked her to pass him a spoon. Linh heard him over the other sounds and slid one down the table.\n“You heard me,” he said.\n“I did. Do you want five more?”\nHe laughed, and Linh heard that clearly, too.\nOn her way up the stairs that night, Linh stopped at the place where she'd first clapped. She thought about doing it again. Then she heard her brother shut the door below. A little of that sound came back to her from higher up. She waited until it faded, then went on upstairs."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stairwell",
+     "def": "The space that holds a set of stairs."
+    },
+    {
+     "word": "bounce",
+     "def": "To hit something and come back from it."
+    },
+    {
+     "word": "echo",
+     "def": "A sound you hear again after it hits something and comes back."
+    },
+    {
+     "word": "rug",
+     "def": "A piece of thick cloth that covers part of a floor."
+    },
+    {
+     "word": "curtain",
+     "def": "A piece of cloth that hangs in front of a window or door."
+    },
+    {
+     "word": "surface",
+     "def": "The outside part of something that you can touch."
+    },
+    {
+     "word": "ceiling",
+     "def": "The inside top of a room."
+    },
+    {
+     "word": "fade",
+     "def": "To slowly grow weaker or harder to hear or see."
+    }
+   ],
+   "read_aloud": "When sound hits a hard wall, much of it bounces back into the air. Some of that sound can reach your ears. It takes longer to get there because it has farther to go. If it comes back late enough, you can hear it as a second sound. That's an echo.",
+   "questions": [
+    {
+     "q": "Where did Linh first hear her clap come back?",
+     "choices": [
+      "At the table",
+      "In the stairwell",
+      "By her bed",
+      "Out on the street"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does an echo reach your ears after the first sound?",
+     "choices": [
+      "It starts much louder.",
+      "Your ears stop working.",
+      "The air stops moving.",
+      "It travels farther."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why can one clap seem to last longer in a large room?",
+     "choices": [
+      "Sound comes back along many paths.",
+      "The person claps twice.",
+      "The floor makes its own clap.",
+      "The first sound never reaches you."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Linh and her brother change in the large room?",
+     "choices": [
+      "They opened a door.",
+      "They moved the table.",
+      "They spread out a rug and closed the curtains.",
+      "They moved their chairs closer."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did Linh know it was easier to hear her brother after the change?",
+     "choices": [
+      "She saw him clap.",
+      "She heard all three things he named.",
+      "She heard the door shut.",
+      "She heard him move his chair."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "One clap in the stairwell",
+    "Sound hits hard walls",
+    "An echo comes back",
+    "Sound hangs in the air",
+    "A rug and curtains",
+    "Easier to hear words"
+   ],
+   "dictation": [
+    "He clapped, then put his hands behind his back.",
+    "It takes longer to get there because it has farther to go.",
+    "The sound died away much sooner in this room."
+   ]
+  },
+  {
+   "id": "s5-u26-c4",
+   "n": 4,
+   "title": "What Your Ears Do All Day",
+   "pages": [
+    {
+     "text": "Linh was about to take a bite when her brother asked, \"Can you pass the rice?\"\nShe set down her spoon and pushed the bowl toward him. At the other end of the table, her aunt was telling a story about a dog that had followed her onto a bus. Two people were laughing. Someone pulled out a chair, and its feet made a long scrape across the floor.\nHer brother took the bowl. \"How did you hear me over all that?\"\n\"I heard the part about the dog, too,\" Linh said. \"What happened after it got on the bus?\"\n\"I missed that part. I was looking at the rice.\"\nLinh laughed. She had been looking down at her plate, but she had known right away who wanted the bowl. She tried to listen to her aunt and her brother at the same time. She caught a few words from each of them, then lost the story again.\nHer brother put the bowl back. \"Want to hear the end?\"\nThis time, they both turned toward their aunt.\nWhen her brother spoke, his voice made the air around him move. That movement reached Linh's ears along with the sounds of the chairs, the spoons, and the people at the table. What happened when all those sounds got there?"
+    },
+    {
+     "text": "The part of each ear you can see helps catch sound. The sound moves down a short path to the eardrum. The eardrum is thin, and it moves when sound reaches it. Three tiny bones behind it move, too.\nThe last of those bones pushes on a small part of the inner ear. This sets liquid inside the inner ear in motion. As the liquid moves, it bends tiny parts that look like hairs. These parts sit on special cells that help you hear. Cells are the tiny living parts that make up your body.\nWhen those little parts bend, it starts a signal that travels to the brain. Think of a signal as a message. The brain gets a great many of these messages at once, even while you sit at the table and eat a spoonful of rice.\nHow did Linh's brain find her brother's words in all that sound? It had a few things to work with. For one, she had heard his voice nearly every day for years. She knew the way it went up at the end of a question. She knew how he sometimes began to laugh before he finished a word."
+    },
+    {
+     "text": "Her brain could also use the messages from both ears to work out where a sound came from. Her brother sat on her right. The sound from his mouth reached her right ear a tiny bit sooner than it reached her left. That small difference helped her brain tell where he was.\nWhen Linh turned toward her aunt, she could see her mouth move. That helped her follow the words, too. She looked up just in time to hear that the bus driver had opened the door again and the dog had walked right back out.\n\"That's it?\" her brother said.\n\"You should have seen its face,\" their aunt said. \"It looked as if it had missed its stop.\"\nAfter dinner, Linh and her brother carried the dishes to the kitchen. He set a pot down a little too hard, and Linh jumped at the sound.\n\"That got your attention,\" he said.\n\"So would you, if you fell on the floor,\" she said.\nYour ears pick up sounds even when you are thinking about something else. A sudden sound can pull your attention away from what you are doing. A very loud sound can also hurt the parts of your inner ear that help you hear. One sound can be enough if it is loud enough. Hours around loud sound can hurt those parts, too, even when the sound stops feeling strange to you."
+    },
+    {
+     "text": "Remember the little hairlike parts in the inner ear? Loud sounds can damage the cells that hold them. If those cells die, your body can't grow them back. You may find it harder to hear some sounds. You might also hear a ringing sound when the room is quiet. Changes like these can make it harder to follow a voice at a busy table.\nLater, Linh put on some music while she washed the dishes. Her brother came in and said something from the other side of the kitchen.\n\"What?\" she called.\nHe came closer. \"I said I'd dry. Can we turn that down a little?\"\nLinh dried one hand and turned the music down. Now she could hear him without asking him to say things twice. She could still hear the music, too. He took a clean towel and began to dry the bowls.\nTurning sound down is one way to give your ears less loud sound to deal with. You can also move farther from the sound. If you are at a party and the music is loud, try talking with a friend away from the speakers. A break in a quiet place cuts the time your ears spend in the noise. And if you need to stay somewhere loud, earplugs that fit well can help keep some of the sound from reaching your ears."
+    },
+    {
+     "text": "Her brother held up the rice bowl. \"Where does this go?\"\n\"Up there,\" Linh said, pointing with her elbow.\nThe next evening, Linh sat down beside her brother again. As he pulled his chair in, its feet made the same long scrape. Her aunt stopped in the middle of a sentence and waited.\n\"Lift it a little,\" Linh said. She stood to show him and set the chair down gently. When he sat again, their aunt went right on with her story.\nA minute later, Linh's brother leaned over. \"Can you pass the rice?\"\nShe passed the bowl. \"You know, you could sit next to it.\"\n\"Then I'd have to pass it to everybody else.\"\nLinh looked down at her plate to hide a smile. She could hear her aunt talking, water running in the kitchen, and her brother taking a second spoonful. She could follow one sound for a moment and then turn her attention to another. She tried it with the water. It stopped, and someone in the kitchen called, \"Is there any rice left?\"\nHer brother looked into the bowl and raised his voice just enough to reach the kitchen. \"If you come now!\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "scrape",
+     "def": "a rough sound made when one thing moves against another"
+    },
+    {
+     "word": "inner",
+     "def": "farther inside"
+    },
+    {
+     "word": "liquid",
+     "def": "something like water that you can pour"
+    },
+    {
+     "word": "cells",
+     "def": "the tiny living parts that make up a body"
+    },
+    {
+     "word": "signal",
+     "def": "something that carries a message"
+    },
+    {
+     "word": "hairlike",
+     "def": "shaped like a very small hair"
+    },
+    {
+     "word": "damage",
+     "def": "hurt something so it works less well"
+    },
+    {
+     "word": "ringing",
+     "def": "a sound like a bell"
+    },
+    {
+     "word": "earplugs",
+     "def": "small things you put in your ears to keep out some sound"
+    }
+   ],
+   "read_aloud": "\"Up there,\" Linh said, pointing with her elbow. The next evening, Linh sat down beside her brother again. As he pulled his chair in, its feet made the same long scrape. Her aunt stopped in the middle of a sentence and waited.",
+   "questions": [
+    {
+     "q": "What does Linh's brother ask her to pass?",
+     "choices": [
+      "The rice",
+      "The water",
+      "A spoon",
+      "A plate"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What moves just behind the eardrum?",
+     "choices": [
+      "A little hair",
+      "The tongue",
+      "Three tiny bones",
+      "The part you can see"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did her brother's voice reach Linh's right ear first?",
+     "choices": [
+      "He spoke very slowly.",
+      "He sat on her right.",
+      "She watched his mouth.",
+      "She turned down the music."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What can happen after hours around loud sound?",
+     "choices": [
+      "Your ears hear better.",
+      "Your brain stops getting every message.",
+      "Your ears grow new cells.",
+      "Cells in the inner ear can be hurt."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What change helped Linh hear her brother in the kitchen?",
+     "choices": [
+      "She ran more water.",
+      "She moved the rice.",
+      "She turned down the music.",
+      "She put away the bowls."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Rice at dinner",
+    "Eardrum and bones move",
+    "Cells help send messages",
+    "Brain follows his voice",
+    "Loud sounds hurt hearing",
+    "Music turned down"
+   ],
+   "dictation": [
+    "The sound moves down a short path to the eardrum.",
+    "She could follow one sound for a moment and then turn her attention to another.",
+    "He set a pot down a little too hard, and Linh jumped at the sound."
+   ]
+  },
+  {
+   "id": "s5-u26-c5",
+   "n": 5,
+   "title": "A City Worth Listening To",
+   "pages": [
+    {
+     "text": "Linh and her brother stood on the sidewalk outside a small food shop. Linh opened her book to a clean page.\n“Tell me what you hear,” she said.\n“A bus.”\n“What part of the bus?”\nHer brother looked at her. Then he shut his eyes. The bus slowed to a stop. Its doors opened with a long rush of air. Then came the quick taps of shoes as people got off.\n“Can I say three things now?” he asked.\nLinh smiled and wrote them down. As the bus pulled away, she heard two people say goodbye. The shop door opened, and for a second she could hear music from inside. Then the door closed, and the music was gone.\n“There’s a lot going on right here,” her brother said. “We haven’t even moved.”\nLinh had walked past the shop many times. She knew what it looked like in the rain and how it smelled when the door was open. But until today, she could not have told you how it sounded.\nAt the corner, Linh and her brother stopped at the curb. People stood beside them, waiting to cross. When it was time to walk, the crossing signal began to beep."
+    },
+    {
+     "text": "“I’d keep that one,” her brother said.\n“Even if you lived right over it?” Linh asked. She pointed to a home with two windows above the corner shop.\nHe thought about it. “I might get tired of it up there. But I like it down here.”\nLinh looked from the windows to the people crossing. The beep gave people a piece of news right when they needed it. It was time to cross. Someone who had trouble seeing the light could get that news by listening.\nThey crossed with the other people. By the time they came to the next shop, Linh could hardly hear the beep. A few steps later, she lost it under the sound of a passing truck. She put a little star by the word *beep*. She wanted people at the corner to be able to hear it clearly.\nA row of homes stood farther down the road. One had two chairs outside and a cup on a little table. Linh could picture sitting there with her brother. When a bus went by, she would have had to speak up to tell him anything."
+    },
+    {
+     "text": "The low rumble of the bus went on after it passed. As it grew softer, the sound of a car took its place. Then came another car, and then a truck. Linh waited for a quiet moment, but there was always something coming.\n“Do you think you’d get used to it?” her brother asked.\n“Maybe,” Linh said. “I think I’d still shut the window if I wanted to talk on the phone.”\nShe wrote *rumble* and drew a long line beside it. The crossing beep had a clear start and stop. She could count the times it came back. Here, one sound ran into the next. She could walk away from the road when she had heard enough. The people who lived there would still hear it after she went home.\nFarther along, they came to a high wall between the road and a home. It reached well above Linh’s head. At the end of the wall, a short path led to the front door. From the public sidewalk, they could listen on each side of the wall."
+    },
+    {
+     "text": "“Wait here a second,” Linh said.\nHer brother stood near the end of the wall, where he could see the road. Linh took two steps around the end. Now the wall stood between her and the road. A car came by. She heard it the whole time, but it sounded softer once it passed behind the wall.\nThey traded places and listened to the next car. Her brother leaned out just far enough to see the road again.\n“Oh,” he said. “I can hear the tires better from here.”\nLinh remembered how a clap had come back to her in the stairwell. A hard wall could send sound back. Here, the part of the sound that went straight from the road to their ears had a wall in its way.\nThey stayed behind the wall for one more bus. Linh heard its low sound, even though she could see only the roof as it passed.\n“Some of it still gets here,” her brother said.\nLinh looked up at the top of the wall and then back at the open end. Sound can go over the top of a wall and around its ends. The low sounds from a bus can bend around those edges more easily than many higher sounds can. So a wall can make the traffic softer and still leave some of that low rumble."
+    },
+    {
+     "text": "“What about the window up there?” her brother asked. He pointed to a window on the second floor.\nLinh looked from the window to the road. From that high up, a person might be able to see the whole bus over the wall. If the wall was below the straight path from the bus to the window, the sound could take that path, too.\nShe drew a little wall in her book and put a window above it.\nOn the way back, Linh drew a sound map. She put the road down the middle of the page and marked the places where they had stopped. At the bus stop she wrote *doors* and *feet*. She put a star at the crossing for the beep and drew a short line at the shop door for the music that came out.\nHer brother pointed to the long line by the homes. “Is that where you’d put a wall?”\n“Maybe along this part,” Linh said. She drew a wall beside the chairs and the little table. Then she stopped her pencil before it reached the corner. “I’d leave the crossing open. People need to see what’s coming.”\nThey waited for the light to change. Behind them, the shop door opened again. This time someone held it for a woman with both hands full, and the music stayed a little longer.\n“Would you keep that one?” her brother asked.\nLinh listened until the door closed. Then she put a second star on her map."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sidewalk",
+     "def": "A path next to a road for people to walk on."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the road and the place where people walk."
+    },
+    {
+     "word": "beep",
+     "def": "A short sound like the one a phone can make."
+    },
+    {
+     "word": "rumble",
+     "def": "A low sound that goes on for a while."
+    },
+    {
+     "word": "traffic",
+     "def": "The cars, buses, and other things moving along a road."
+    }
+   ],
+   "read_aloud": "The low rumble of the bus went on after it passed. As it grew softer, the sound of a car took its place. Then came another car, and then a truck. Linh waited for a quiet moment, but there was always something coming.",
+   "questions": [
+    {
+     "q": "What did Linh’s brother hear after the bus doors opened?",
+     "choices": [
+      "Music from the shop",
+      "Shoes tapping",
+      "A crossing beep",
+      "A phone ringing"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Linh want people at the corner to hear the beep clearly?",
+     "choices": [
+      "It told them a bus was coming.",
+      "It helped them find the shop.",
+      "It covered the sound of trucks.",
+      "It told them when to cross."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why was it hard to find a quiet moment near the homes?",
+     "choices": [
+      "One road sound followed another.",
+      "The shop door stayed open.",
+      "People kept calling to Linh.",
+      "The bus doors kept opening."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How could some road sound still reach Linh behind the wall?",
+     "choices": [
+      "It came out of the shop.",
+      "The wall made its own sound.",
+      "It went over or around the wall.",
+      "It came down from a window."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What sound got the second star on Linh’s map?",
+     "choices": [
+      "The tires on the road",
+      "Music from the shop",
+      "The rush of air",
+      "The bus’s low rumble"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Sounds at the bus stop",
+    "A helpful crossing beep",
+    "Rumble near the homes",
+    "Softer behind the wall",
+    "Sound around the edges",
+    "Stars on the map"
+   ],
+   "dictation": [
+    "The low rumble of the bus went on after it passed.",
+    "Sound can go over the top of a wall and around its ends.",
+    "Linh opened her book to a clean page."
+   ]
+  }
+ ]
+}

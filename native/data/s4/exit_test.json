@@ -1,0 +1,105 @@
+{
+ "reading": {
+  "min_pron": 70,
+  "min_fluency": 60,
+  "pass_ratio": 0.7,
+  "story": {
+   "title": "A Park Inside",
+   "pages": [
+    {
+     "emoji": "🏡🌧️👧",
+     "text": "On a gray Sunday morning, Kim looked out of the window. Heavy rain was coming down on the street. \"I hoped to play in the park today,\" she said sadly. Her little brother Max was sitting on the rug with a big box of paper and paint. \"Let's make a park inside!\" he cried."
+    },
+    {
+     "emoji": "🎨🌳🦆",
+     "text": "They painted green grass on a long sheet of paper and stuck it on the window. Max cut out a yellow sun, and Kim made a big tree with brown arms. Then they added a blue pond with three ducks. \"It needs swings,\" said Max, so Kim drew two swings next to the tree."
+    },
+    {
+     "emoji": "🐕💥😮",
+     "text": "Just then, their dog Rex came running into the room. He jumped at the paper ducks and tipped the paint over! Blue paint spread across the rug and on Rex's white paws. Kim and Max looked at the mess. Then they looked at Rex, who was wagging his tail happily."
+    },
+    {
+     "emoji": "🧽😂☀️",
+     "text": "The children laughed and laughed. They cleaned the rug and gave Rex a quick bath. By the time they finished, the rain had stopped and the sun was shining. \"Can we go to the real park now?\" asked Max. Kim smiled. \"Yes, but this time Rex stays away from the ducks!\""
+    }
+   ]
+  },
+  "questions": [
+   {
+    "q": "Why did Kim feel sad?",
+    "choices": [
+     "It was raining.",
+     "She was sick.",
+     "Max took her paint."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Max want to make?",
+    "choices": [
+     "A cake",
+     "A park inside",
+     "A boat"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did they stick on the window?",
+    "choices": [
+     "A big map",
+     "Paper with green grass",
+     "A photo of Rex"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Rex jump at?",
+    "choices": [
+     "The paper ducks",
+     "The swings",
+     "The sun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What color were Rex's paws after?",
+    "choices": [
+     "Red",
+     "Green",
+     "Blue"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened at the end?",
+    "choices": [
+     "It rained more.",
+     "The sun came out.",
+     "Rex ran away."
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "speaking": {
+  "min_words": 120,
+  "pass_ratio": 0.5,
+  "min_sentences": 8,
+  "picture": {
+   "id": "x4",
+   "emoji": "🏖️👨‍👩‍👧🐕⛱️",
+   "prompt": "Tell me about this picture: who is there, what they are doing, and what might happen next.",
+   "keys": [
+    "beach",
+    "family",
+    "dog",
+    "sand",
+    "sea",
+    "umbrella",
+    "sun",
+    "play"
+   ],
+   "model": "This is a sunny day at the beach. A family is sitting under a big umbrella on the sand. The mom is reading a book, and the dad is opening a cool box with drinks and sandwiches. Their little girl is building a sandcastle near the sea. A happy dog is running in and out of the waves, and it is getting very wet. The sky is blue and the sun is hot, so the dad puts sun cream on the girl. Maybe later they will swim in the sea, or eat ice cream before they go home."
+  }
+ }
+}

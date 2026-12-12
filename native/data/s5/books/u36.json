@@ -1,0 +1,619 @@
+{
+ "unit": 36,
+ "title": "Who Tells the Light to Turn Green?",
+ "kind": "Nonfiction",
+ "names": [],
+ "keys": [
+  "Taking turns at corners",
+  "Time between green lights",
+  "Lights on timers",
+  "Sensors notice waiting cars",
+  "Buttons ask to cross",
+  "Time to finish crossing",
+  "Green lights timed together",
+  "When the power fails"
+ ],
+ "journal": [
+  "Pick one car from Chapter 1. Write what its driver sees while waiting for a green light.",
+  "Think of a light you often wait at while driving for work in your city. Write about what happens there when the road is almost empty.",
+  "In Chapter 3, why does the friend still have to wait after pressing the button?",
+  "Write about a street you drive along for work in your city. What usually happens as you reach one light after another?"
+ ],
+ "opinion": [
+  "Do you think a busy road should get a longer green light than a quiet road? Why?",
+  "Do you think sensors would help at a corner you know? Why?",
+  "Do you think people on foot should get more time to cross wide roads? Why?",
+  "Do you think it's fair to time lights so one direction gets more green lights in a row? Why?"
+ ],
+ "summary_prompt": "Summarize how traffic lights give drivers and people on foot a turn at a corner and help traffic move along a road.",
+ "model_summary": "Traffic lights help people take turns at a corner. When one road gets a red light, there can be a short wait before the other road gets a green light. Some lights follow a timer. Others use sensors to tell the control box when a car is waiting. People on foot can press a button to ask for a turn. The walk sign may take a while to come on. The numbers tell people who are already crossing how much time they have to finish. On a long road, lights can be timed so a group of cars gets several green lights in a row. That may work better in one direction than the other. If the power goes out, a battery may keep the lights working for a while. If the lights go dark, a traffic officer may help people take turns.",
+ "chapters": [
+  {
+   "id": "s5-u36-c1",
+   "n": 1,
+   "title": "Two Roads, One Corner",
+   "pages": [
+    {
+     "text": "On the way home from school, Mia and Ben stopped at the corner by the park. A bus was waiting to turn left. It was so long that Mia could see faces in its windows all the way down the street. A boy in the back had his head against the glass. He looked as if he might fall asleep right there.\nThen a green arrow came on. The front of the bus went out into the middle of the two roads. It turned left, and the rest of the bus came around behind it. A car facing the bus stayed right where it was.\n“How come they get to go first?” Ben asked.\n“Look at the light over the car,” Mia said.\nBen looked across the road. The light facing the car was red. By then the bus had made its turn, and all Ben could see was the back of it.\n“Think that boy woke up?” he asked.\nMia laughed. “Come back here a little. You can see more from this spot.”\nThey took a few steps back from the edge of the road. Now Ben could see cars waiting at the ends of both roads. One road ran past the park. The other came up from the houses and went on toward the school. The place where the two roads met was called an intersection."
+    },
+    {
+     "text": "A white line divided part of the road into two lanes. A lane is a strip of road with room for one line of cars. The bus had been in a lane for drivers who wanted to turn left. The driver could look up from that lane and see the arrow. Its green light gave the bus a turn across the path of the car that was facing it.\nBen looked up and down the road. “So when I see a green light from here, I have to look at which way it's facing.”\n“Right,” said Mia. “That tells you who it's talking to.”\nThe left arrow changed to yellow and then went out. A red arrow came on for drivers waiting to turn left. Then the round lights on the road by the park turned green. The car that had been facing the bus began to move. Another car came toward it from the other end of the same road. The two passed each other, each on its own side.\n“Oh,” said Ben. “Those two get to go at the same time.”"
+    },
+    {
+     "text": "Mia held up a finger for each car and moved her hands past each other. “They can both go straight. See how their paths stay apart?”\nA traffic signal is a set of lights that tells drivers when to stop and when they can go. Traffic is all the cars, buses, bikes, and other things moving along the road. Here, while cars went straight past the park, the signal kept the traffic on the other road waiting. A woman in the first car on that road rested one hand on her open window.\nA few more cars went past the park. Then the green light changed to yellow. A blue car had just gone into the intersection. It kept going and came out on the other side. The next car was far enough back to slow down and stop at the white line.\n“Yellow gives you a little time before red,” Mia said.\nBen watched the second car come to a stop. “That driver had enough room.”\nOn yellow, a driver who can stop safely should stop. A driver already in the middle should keep going until the way is clear. In this case, the blue car was still moving away when the light behind it changed to red."
+    },
+    {
+     "text": "Ben looked at the woman on the other road. She was still waiting at her red light. He could see an empty space in front of her car, all the way to the far side of the intersection.\n“I thought she'd go now,” he said.\n“Watch her light,” said Mia.\nFor a moment, both roads had red lights. Mia and Ben could hear the cars waiting. Then the light on the other road turned green. The woman took her hand off the window and put it on the wheel. Her car rolled over the white line and across the intersection. The car behind her went too.\n“Did you see that little wait?” Mia asked.\n“Yeah. I had time to say ‘go’ in my head before she went.”\nThose few seconds give a car time to get out of the middle before cars from the other road can start moving. Think of a long bus like the one they had just seen. Its front can be across the road while its back still has part of the way to go. The short time when both roads have red lights leaves room for that last bit of the trip."
+    },
+    {
+     "text": "Now that the other road had green, the cars by the park waited behind their white lines.\nMia and Ben walked a little way along the edge of the park. From there they could see the wide white lines where people crossed the road. That part of the road is called a crosswalk. A man with a bag of food stood beside it, watching for his own light.\nThen the green lights on the other road turned yellow. Two cars went through, one from each end. The next cars slowed and stopped. The yellow lights went red. Once again, there was a short time when both roads had red lights.\n“Which light do you think will go green now?” Mia asked.\nBen pointed to the lane the bus had used. A small gray car was waiting there to turn left.\nA moment later, the green arrow came on. The gray car turned across the road, just as the bus had. The cars facing it waited. Ben had seen one full round of the lights. That round, from one green arrow to the next, is called a cycle."
+    },
+    {
+     "text": "Ben took one last look as they walked away. The green arrow was still on, but the gray car was already down the road. Soon it would be time for cars to go straight past the park again.\n“Remember what you asked about the bus?” Mia said.\n“Why it got to go first?”\n“Yeah.”\nBen thought about the woman with her hand on the window. While the bus was turning, she'd been waiting on the other road. A little later, when it was her turn, every car by the park had to wait for her.\n“I guess we got here in time to see the bus's turn,” he said. “If we'd been a little later, I'd have asked why that woman got to go first.”\nAt the next corner, Ben could see another set of lights farther down the road. A whole line of cars was waiting there. He walked a little faster so he could see which light would change."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "arrow",
+     "def": "A sign with a point that shows which way to go."
+    },
+    {
+     "word": "intersection",
+     "def": "A place where two or more roads meet."
+    },
+    {
+     "word": "lane",
+     "def": "A strip of road with room for one line of cars."
+    },
+    {
+     "word": "traffic",
+     "def": "The cars, buses, bikes, and other things moving along a road."
+    },
+    {
+     "word": "signal",
+     "def": "A light, sound, or sign that gives you a message."
+    },
+    {
+     "word": "crosswalk",
+     "def": "A place on a road for people to walk across."
+    },
+    {
+     "word": "cycle",
+     "def": "One full round of changes that happen again in the same order."
+    }
+   ],
+   "read_aloud": "For a moment, both roads had red lights. Mia and Ben could hear the cars waiting. Then the light on the other road turned green. The woman took her hand off the window and put it on the wheel. Her car rolled over the white line and across the intersection. The car behind her went too.",
+   "questions": [
+    {
+     "q": "What told the bus driver it was time to turn left?",
+     "choices": [
+      "A green arrow",
+      "A white line",
+      "A red arrow",
+      "A car's lights"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How could two cars go straight past the park at the same time?",
+     "choices": [
+      "Both turned left.",
+      "One followed the bus.",
+      "Each stayed on its own side.",
+      "One waited at the line."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the blue car do when the light turned yellow?",
+     "choices": [
+      "It turned left.",
+      "It kept going across.",
+      "It stopped in the middle.",
+      "It went back."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why were both roads red for a short time?",
+     "choices": [
+      "To help the bus turn faster",
+      "To let both roads go",
+      "To give drivers time to turn around",
+      "To give cars time to get out of the middle"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What showed Ben that one full round of the lights had passed?",
+     "choices": [
+      "The green left arrow came on again.",
+      "The woman put her hand on the wheel.",
+      "A man walked up with a bag.",
+      "The blue car went past the park."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Bus turns left",
+    "Cars go straight",
+    "Green changes to yellow",
+    "Both roads get red",
+    "Other road gets green",
+    "Green arrow comes back"
+   ],
+   "dictation": [
+    "The two passed each other, each on its own side.",
+    "The next car was far enough back to slow down and stop at the white line.",
+    "For a moment, both roads had red lights."
+   ]
+  },
+  {
+   "id": "s5-u36-c2",
+   "n": 2,
+   "title": "Does the Light Know We're Here?",
+   "pages": [
+    {
+     "text": "The next morning, the two friends came to the same corner on their way to school. Yesterday, they had watched a bus turn across the big road. Today, there was a small blue car on the side street. It rolled up to the white line and stopped. There was nothing behind it.\nThe girl looked down the big road. Cars were still coming, one after another.\n“There's only one car,” she said. “Will it get a turn?”\n“Sure,” her friend said. “Same as the bus yesterday.”\n“But how does the light know there's a car there?”\nHe opened his mouth to answer. Then he shut it again. He had never thought about that.\nThe driver in the blue car took a drink from a cup. The light above her stayed red.\n“Maybe it doesn't know,” the boy said at last. “Maybe it just gives that road a turn every so often.”\nThe girl looked at the empty space behind the car. “Would it do that even if nobody came?”\n“At some corners, yes,” he said. “My aunt fixes lights like these. She told me about one near her house.”"
+    },
+    {
+     "text": "At that corner, his aunt had once waited at a red light early in the morning. She could see all the way down the other road. There was no car, no bike, and no one on foot. But the other road still had a green light.\n“Was the light broken?” the girl asked.\n“No. It was doing what it always did.”\nSome lights follow a timer. A timer keeps track of how much time has passed. At the corner near his aunt's house, each road had a set time to go. When one road's time was up, the lights changed and gave the other road a turn. On a busy day, that gave drivers on both roads a chance to go. Early in the morning, it sometimes gave an empty road a turn.\n“It's like holding the door for someone who isn't there,” the girl said.\nHer friend laughed. “Try telling my aunt that. Anyway, she says this corner works a little differently. It can tell when a car comes up the side street.”\nThe girl looked up at the lights. “So where does it look?”"
+    },
+    {
+     "text": "“Look down,” the boy said. “See those dark lines behind the car?”\nFrom where they stood, the girl could see two lines in the road. They ran back from the car, then met a third line that went across the lane. The lines made three sides of a long box. The blue car was over the other end.\nHis aunt had shown him those lines one day when they were walking home. Under the dark lines, a wire sat in a thin cut called a slot. The wire went around the space where a car would stop. A wire that goes around like that makes a loop.\nThe wire was part of a sensor. A sensor is a tool that can tell when something is there or when something changes. This one could tell when a car was right over the loop.\n“Can it feel how heavy the car is?” the girl asked.\n“That's what I thought, too,” her friend said. “But my aunt said it's the metal in the car that makes the difference.”\nEven when the side street was empty, an electric current ran through the loop. That means electricity was moving through the wire. As it moved, it had an effect in the space around the loop. The metal in the bottom of a car changed what was happening there. The sensor could pick up that change."
+    },
+    {
+     "text": "The blue car had rolled right over the loop and stopped. To the driver, it felt like stopping on any other part of the road. She could sit still, and the sensor could still tell her car was there.\n“Does the message go all the way up to the light?” the girl asked.\nHer friend pointed to a gray box near the corner. It was about as tall as he was. The wire from the loop ran under the road to that box. The sensor sent its message to a little computer inside called a controller. The controller was the part that told the lights when to change.\n“So by now the box knows she's there,” the girl said. “What's it waiting for?”\nJust then, a white truck went by on the big road.\n“Maybe for that,” the boy said.\nThe sensor had done its job. Its message was like saying, “Someone is waiting on the side street.” The controller used that message to plan the next turn. It also had to give the big road enough time to finish its turn. The blue car kept waiting while the truck moved on down the road."
+    },
+    {
+     "text": "Then the light for the big road turned yellow. A driver who was still some way back slowed down. The light went red, and for a moment both roads had a red light. That gave anyone still in the middle time to get clear.\nThe light for the side street turned green.\n“There she goes,” the girl said.\nThe driver put down her cup and turned onto the big road. The side street had looked almost empty the whole time. But one car had been enough to ask for a turn, and that little wire under the road had helped get it one.\nOnce the blue car moved off the loop, the sensor could tell the space above it was empty again. The side street stayed green a little longer. Then its light went yellow and then red. When the big road got its green back, there was still no one waiting on the side street.\nThe friends waited by the corner to see what would happen next. A bus came down the big road. Then two cars came from the other way. The light on the big road stayed green. With nobody waiting on the side street, the controller could let the cars on the big road keep going."
+    },
+    {
+     "text": "“So does this one have a timer, too?” the girl asked.\n“It has to keep track of time,” the boy said. “Remember how long she sat there after the box knew she was waiting?”\nThe girl looked back at the gray box. She'd passed it nearly every day on her way to school. She used to think it was just a door with nothing much behind it.\n“Come on,” she said. “Think it knows we're going to be late?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "timer",
+     "def": "A tool that keeps track of how much time has passed."
+    },
+    {
+     "word": "slot",
+     "def": "A long, thin cut or opening."
+    },
+    {
+     "word": "loop",
+     "def": "A shape that goes around and comes back to where it started."
+    },
+    {
+     "word": "sensor",
+     "def": "A tool that can tell when something is there or when something changes."
+    },
+    {
+     "word": "electric current",
+     "def": "Electricity moving through something, like a wire."
+    },
+    {
+     "word": "controller",
+     "def": "The part that tells the lights when to change."
+    }
+   ],
+   "read_aloud": "Yesterday, they had watched a bus turn across the big road. Today, there was a small blue car on the side street. It rolled up to the white line and stopped. There was nothing behind it. The girl looked down the big road.",
+   "questions": [
+    {
+     "q": "Why did the empty road near the aunt's house get a green light?",
+     "choices": [
+      "A car was under the light.",
+      "The lights followed a timer.",
+      "Someone was fixing the road.",
+      "The light was broken."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What helped the sensor tell that the blue car was there?",
+     "choices": [
+      "The driver's cup",
+      "The car's color",
+      "The sound of the car",
+      "The metal in the car"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did the sensor send its message?",
+     "choices": [
+      "To the controller in the gray box",
+      "To the driver in the blue car",
+      "To the friends by the corner",
+      "To the light at the next corner"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the blue car wait after the sensor sent its message?",
+     "choices": [
+      "The driver had to put down her cup.",
+      "Another car had to come.",
+      "The big road had to finish its turn.",
+      "The sensor had to feel the car's weight."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the big road's light do while the side street was empty?",
+     "choices": [
+      "It went dark.",
+      "It stayed green.",
+      "It stayed yellow.",
+      "It stayed red."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "One car waits",
+    "Lights on a timer",
+    "Wire under the road",
+    "Metal changes the current",
+    "Message to the controller",
+    "Side street gets green"
+   ],
+   "dictation": [
+    "The driver in the blue car took a drink from a cup.",
+    "The wire from the loop ran under the road to that box.",
+    "The driver put down her cup and turned onto the big road."
+   ]
+  },
+  {
+   "id": "s5-u36-c3",
+   "n": 3,
+   "title": "Your Turn to Walk",
+   "pages": [
+    {
+     "text": "After school, Mai and Ben stopped at the wide road in front of the park. From where they stood, they could see an empty bench on the other side. Ben had a bag of apples to share, and Mai was ready to sit down.\n“That bench is so close,” Mai said.\nBen looked at the cars going by. “It looks close from here.”\nBeside them stood a metal pole with a button on it. A little arrow above the button pointed straight across the wide road. Mai pressed the button with her thumb. Then she looked up at the signal across the street. An orange hand was still lit. The cars still had a green light.\n“Did it work? Nothing happened.”\n“Maybe the cars have to finish first,” Ben said.\nMai took her thumb off the button. A bus went by, and for a moment she couldn't see the far side at all. When the bus was gone, the orange hand was still there. Mai stayed back from the curb, where the sidewalk met the road.\n“What if I press it again?” Mai asked."
+    },
+    {
+     "text": "Ben held up the bag. “Do you think asking me twice will get you two apples?”\n“No. But it might get me one.”\nHe gave her an apple. The cars kept going.\nThe button had already done its job. It sent a message to the controller, the box that runs the lights at the corner. The message was a request for a walk turn. The controller could keep that request while it gave the cars time to finish their turn. Another press would ask for the same walk turn.\nMai looked up at the arrow over the button again. On another side of the pole, she saw a second button with its own arrow. That one pointed across the smaller street beside the park.\n“Oh,” she said. “This one is for that road.” She pointed across the wide road. “And the other one is for this road.”\n“Right,” Ben said. “Which road is between us and the bench?”\n“The one that feels twice as wide when you have to wait.”\nAcross the street, a car pulled up beside the park. It stopped at its red light. The driver wanted a turn, too. Mai watched the line grow behind it until she could see five cars."
+    },
+    {
+     "text": "Then the light for the cars on the wide road turned yellow. The last car already in the corner went through. The light turned red. For a short time, the signal for people on foot still showed the orange hand. Mai watched the last car move clear of the crosswalk.\n“There it is,” Ben said.\nA white picture of a person walking came on across the road. That picture is a symbol. It tells people they may start across. The controller had reached the part of the cycle when it could give Mai and Ben their walk turn.\nA car on the small street could turn across their path. Mai saw its driver stop before the crosswalk. She looked both ways, then stepped off the curb with Ben. A woman a few steps ahead of them was walking toward the park, too.\nThe woman had reached the middle of the road when the white picture went out. The orange hand came back, but this time it began to flash. It went on and off. Next to it, a number lit up. Mai saw a 9, then an 8, then a 7."
+    },
+    {
+     "text": "“Wait,” Mai said. “Is she supposed to stop?”\nBen looked at the woman. She was still walking, one step after another, just as before.\nThe flashing hand is for two groups of people. If you're still at the curb, wait for the next walk turn. If you're already in the crosswalk, keep walking to the other side. The numbers show how many seconds are left in that part of the turn. That count down to zero is called a countdown.\nMai and Ben were already in the road, so they kept going, too. At the far curb, a boy with a ball looked up at the flashing hand. He stayed on the sidewalk. Mai could see him turn the ball slowly in his hands as he waited.\nThe woman reached the far side with a few seconds left. Mai and Ben stepped up onto the sidewalk after her. Mai turned to see what the numbers would do next.\n“Three,” she said. “Two. One.”\nThen the numbers went dark. The orange hand stayed on. Now it was steady. With a steady hand, people at the curb wait. The boy held his ball under one arm and watched the cars on the wide road get their green light."
+    },
+    {
+     "text": "“He got here just a little too late,” Mai said.\n“Too late to start,” Ben said. “We got there in time to start, and we got to finish.”\nMai looked back at the road. From the park side, she could see just how far it was from one curb to the other. If the white picture stayed on until the cars were ready to go, someone could start across with only a second left. The flashing hand gives people who have already started time to finish before the cars on the wide road get their turn again.\nThe friends sat on the bench. Ben reached into his bag for the second apple. Just then, Mai saw the boy move over to the pole beside him. He pressed the button with one finger and looked up. The steady orange hand stayed on.\n“I know that look,” Mai said.\nBen took a bite of his apple. “The one that says, ‘Come on, I just pressed it’?”\n“Yes. I thought the button was like the one for a light at home. Press it and the light comes on.” She watched a car go through the corner. “This one lets the box know you're waiting.”\nThey stayed on the bench long enough to see the boy get his turn. When the white picture came on, he tucked the ball under his arm, looked both ways, and started across. A few seconds later the orange hand began to flash. The boy kept walking. When he reached the other side, he set the ball down and sent it rolling along the path with one gentle kick."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "pole",
+     "def": "A long, thin piece of wood or metal that stands up."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the road and the sidewalk."
+    },
+    {
+     "word": "request",
+     "def": "A message that asks for something."
+    },
+    {
+     "word": "symbol",
+     "def": "A picture or mark that stands for an idea."
+    },
+    {
+     "word": "flash",
+     "def": "To go on and off again and again."
+    },
+    {
+     "word": "countdown",
+     "def": "A count that goes down to zero."
+    },
+    {
+     "word": "steady",
+     "def": "Staying the same. A steady light stays on."
+    }
+   ],
+   "read_aloud": "The woman had reached the middle of the road when the white picture went out. The orange hand came back, but this time it began to flash. It went on and off. Next to it, a number lit up. Mai saw a 9, then an 8, then a 7.",
+   "questions": [
+    {
+     "q": "What message did the button send to the controller?",
+     "choices": [
+      "A car wants to turn.",
+      "Someone wants to walk across.",
+      "The road is empty.",
+      "The park is closed."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Mai have to wait after she pressed the button?",
+     "choices": [
+      "Ben wanted to eat first.",
+      "The arrow pointed at the park.",
+      "The button needed another press.",
+      "Cars were still taking their turn."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What told Mai and Ben they could start across?",
+     "choices": [
+      "A white picture of a person walking",
+      "A steady orange hand",
+      "A number beside the hand",
+      "A green light for the wide road"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the woman do when the hand began to flash?",
+     "choices": [
+      "She went back.",
+      "She stopped in the middle.",
+      "She kept walking.",
+      "She waved at Ben."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the boy with the ball wait at the curb the first time?",
+     "choices": [
+      "He had lost his ball.",
+      "The flashing hand meant to wait.",
+      "He wanted to sit on the bench.",
+      "The white picture was on."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai presses the button",
+    "The controller gets a request",
+    "Cars finish their turn",
+    "The white picture appears",
+    "The woman keeps walking",
+    "The boy waits"
+   ],
+   "dictation": [
+    "A little arrow above the button pointed straight across the wide road.",
+    "For a short time, the signal for people on foot still showed the orange hand.",
+    "The woman reached the far side with a few seconds left."
+   ]
+  },
+  {
+   "id": "s5-u36-c4",
+   "n": 4,
+   "title": "Three Green Lights in a Row",
+   "pages": [
+    {
+     "text": "Mai and Linh took the bus home that afternoon. They found two seats near the front, where they could see the road through the big window. At the first corner, the bus stopped at a red light behind three cars. Linh opened her bag to see if she had any chips left.\nThe light turned green. The cars moved, and the bus went with them. A block away, the next light was still red.\n“Here we go again,” Linh said. She held her bag of chips with both hands, ready for the stop.\nBut just before they reached the corner, the light turned green. The bus went right through. Farther down the road, a third light turned green as they came up to it. The same three cars were still ahead of them.\n“Three in a row,” said Mai. “Did you see that?”\nLinh looked up from her bag. “I saw two. I was busy at the first one.”\nMai took a chip. “I wonder if the lights do that every time.”\nThink about the first light. While it was red, the three cars and the bus had to wait. If more cars had come up behind the bus, they would have had to wait, too. The light had made a bunch of vehicles out of ones that had come along at different times."
+    },
+    {
+     "text": "When the light turned green, the cars started to move, one after another. The first car had a little space in front of it. The bus had three cars in front of it. Still, they were close enough to reach the next corner as a group.\nThat is something the people who set the lights can use. They can plan for the second light to turn green a little later than the first. The time in between gives the group a chance to get there. Then the third light can turn green a little later still.\nThe second light can turn green before the first car gets there. It can stay green long enough for the bus to get through, too. All four vehicles can pass without having to stop again.\nSay you could stand on a roof and see all three corners at once. At the first corner, the light turns green. You watch the cars and the bus get going. It takes the first car about twenty seconds to reach the second corner.\nIf the second light starts its green just a little before those twenty seconds are up, the first car can keep going. The other cars and the bus can follow. The third corner is a bit farther away, so the people who set the lights leave a bigger gap between the second and third greens. The group needs more time to get there."
+    },
+    {
+     "text": "From the roof, you might see a green light at one corner and a red light at the next. From the bus, you see each light turn green as you come up to it. Both views show the same plan.\n“Would it work if we went faster?” Linh asked.\n“We might get to the red light before it changes,” said Mai.\nLinh looked out at the car ahead. “So we'd just get to the wait faster.”\nThe friends got off near the library to return some books. When they came out, they crossed the road and took a bus back the other way. Linh got a window seat this time.\n“Let's count the greens again,” she said.\nThe bus went through a green light just after it pulled away from the stop. At the next corner, the light turned red before the bus got there. While they waited, Mai saw a bunch of cars coming toward them. The cars passed the bus and went right through the next light behind it.\nThen the bus got its turn. It moved down the road and had to stop at another red light."
+    },
+    {
+     "text": "“Two reds,” said Linh. “Same road. We just turned around.”\nMai looked back at the last corner. “Remember how the lights went green one after the other on the way to the library?”\n“Sure.”\n“Well, now we're going the other way.”\nLinh looked out the front window. “Oh. We got to this one after its green was over.”\nA green light lasts for a while, so cars going both ways often get through at the same corner. But the start of that green can make a big difference when you have several corners in a row.\nOn the way to the library, the bus reached each corner just as its light was turning green. On the way back, the bus came to those same corners in the opposite order. The next light it needed had started its green earlier. By the time the bus reached it, that turn could already be over.\nThe people who set the lights might watch how traffic moves along that stretch of road. If a lot of people go one way in the morning and the other way in the afternoon, the lights can use a different plan at each time of day. On some roads, the green at each corner can last long enough to help the flow of cars in both directions. That depends in part on how far apart the corners are and how much time the side streets need for their turns."
+    },
+    {
+     "text": "At the second red light, a white van came out of a side street. Two people crossed the road in front of the bus. One had a bag of food, and the other held a little boy's hand. Linh watched them reach the other side.\n“I guess they were waiting while we had all those greens,” she said.\n“Some of them, probably,” Mai said. “We only saw the corners as we went by.”\nGiving one road more time can mean making people on another road wait longer. Giving one direction a smooth ride can leave people going the other way with another red light. That's the trade-off the people who set the lights have to think about.\nWhen the bus got its green, it went on to the next stop. Mai and Linh stood up and held on as it slowed down. Outside, a line of cars was starting to move away from the corner.\n“Look,” said Linh. “There goes the next bunch.”\nMai watched them head toward the light down the road. “I bet they make it.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bunch",
+     "def": "A group of things close together."
+    },
+    {
+     "word": "vehicles",
+     "def": "Things like cars, buses, and trucks that carry people or things."
+    },
+    {
+     "word": "gap",
+     "def": "A space or a break between two things."
+    },
+    {
+     "word": "opposite",
+     "def": "Going or facing the other way."
+    },
+    {
+     "word": "stretch",
+     "def": "A part of a road between two places."
+    },
+    {
+     "word": "flow",
+     "def": "The way things keep moving past a place."
+    }
+   ],
+   "read_aloud": "From the roof, you might see a green light at one corner and a red light at the next. From the bus, you see each light turn green as you come up to it. Both views show the same plan.",
+   "questions": [
+    {
+     "q": "What did the friends see on the way to the library?",
+     "choices": [
+      "Three green lights in a row",
+      "Three buses at one stop",
+      "Two people crossing",
+      "Two lights go dark"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why can the second light start its green later than the first?",
+     "choices": [
+      "Buses need a longer stop",
+      "People walk faster there",
+      "The group needs time to reach it",
+      "Fewer cars use the first corner"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What might happen if the bus goes faster than the plan allows for?",
+     "choices": [
+      "The next green lasts longer",
+      "It gets to the next light while it is red",
+      "The cars behind it turn off",
+      "The first light turns green again"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the bus have to stop at two red lights on the way back?",
+     "choices": [
+      "The driver took a new road",
+      "The bus was too far from the cars",
+      "The lights were out of power",
+      "The greens were timed for cars going the other way"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who may have to wait longer when one road gets more green time?",
+     "choices": [
+      "People on the other road",
+      "People who have left the bus",
+      "Drivers already past the corner",
+      "Friends inside the library"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Three greens in a row",
+    "Cars move in groups",
+    "Later greens ahead",
+    "Two reds coming back",
+    "Different times of day",
+    "Side streets need turns"
+   ],
+   "dictation": [
+    "The same three cars were still ahead of them.",
+    "The time in between gives the group a chance to get there.",
+    "When the bus got its green, it went on to the next stop."
+   ]
+  },
+  {
+   "id": "s5-u36-c5",
+   "n": 5,
+   "title": "The Corner Goes Dark",
+   "pages": [
+    {
+     "text": "The storm had passed by the time Mai and Lan left school. Water ran along the curb, and a wet leaf stuck to Lan's shoe. She stopped to pull it off. When she looked up, Mai was looking at the lights over their usual corner.\n“What's wrong?” Lan asked.\n“Look at the light over the bus.”\nLan looked. The top light was dark. So were the two under it. She looked across the street. The little sign that usually showed a hand or a person walking was dark, too.\n“It's like when the TV goes off,” she said.\n“Except the cars are still coming.”\nA bus was waiting to turn. A white car rolled up from the side street and stopped. The bus started to move just as the car did. Both stopped again. Mai could see the bus driver lean forward and look through the wide front window.\nThen a woman in a bright yellow coat stepped into the middle of the corner. She held up one hand, with her fingers pointing straight up. The bus stayed where it was. So did the white car."
+    },
+    {
+     "text": "“I've seen her by the school gate,” Mai said. “She's a traffic officer.”\nThe officer looked at the driver of the white car. She kept one hand up toward the bus and waved the white car through with the other. The driver went slowly past her. Then she turned to face the side street and held up her hand again. When she waved to the bus driver, the bus made its wide turn.\n“She's doing both lights with two hands,” Lan said.\nMai watched the officer turn her head. “And she's looking everywhere.”\nA man with a bag of food came up beside them. He looked at the dark walk signal and took a step toward the street. The officer held up a hand, and he stepped back. She let two more cars go by. Then she stopped the cars on both roads and waved the people across.\nMai and Lan went with the man. From the middle of the crosswalk, Lan could see the front of the next bus. Its driver had both hands on the wheel. He waited until everyone was back on the curb."
+    },
+    {
+     "text": "On the other side, Mai and Lan stood under the roof at the bus stop. Across the road, the windows of a little food shop were dark. The door was open, and the man inside had set a small lamp on the table by the door.\n“I guess it's the whole street,” Mai said. “Remember when the power went out at my place? My dad opened the fridge and just stood there, looking into the dark.”\n“Did he find what he wanted?”\n“He found the milk. He poured it into a bowl that already had an egg in it.”\nLan laughed. Then she looked up at the three dark lights. The traffic lights needed electricity just as the fridge did. Wires carried power to the box that ran the lights and to the lights themselves. A storm could bring down a tree and break a wire. If the power stopped reaching the corner, the box and the lights could both go off.\nA light on a timer still needs power. So does a light that gets messages from a sensor. At this corner, even the numbers that told people how much time they had to cross were gone."
+    },
+    {
+     "text": "Lan watched the man in the shop pick up his little lamp and carry it to the back. The lamp stayed on.\n“His lamp works,” she said.\n“It's got a battery,” Mai said. “We have one like it at home.”\nA battery can give a light power for a while. Some corners have a much bigger battery inside a box by the road. When the usual power goes out, the battery can take over. At some corners, the lights keep changing from green to yellow to red, just as they did before.\nAt other corners, the power from the battery may be used to make the lights flash. Either way, how long the lights can keep working depends on the battery and how much power the lights use. The battery can charge again when the usual power comes back.\nLan looked at the box by the curb. “Do you think there's a battery in that one?”\nMai looked at the dark lights. “If there is, it isn't keeping those lights on.”\nThe rain started again, so they moved farther back under the roof. Out in the street, the officer pulled up her hood and waved the next car through."
+    },
+    {
+     "text": "A few minutes later, someone inside the food shop called out, “It's back!” The lights in the shop windows came on. The man by the door looked down at his little lamp and turned it off.\n“Look up,” Mai said.\nThe lights over the corner came on, too. For a few seconds, both roads had red lights. The officer stood where the drivers could see her and held up a hand. The front of the line stayed still. Then, when the lights were ready to give the main road a turn, she stepped back to the curb. The main road got a green light.\nA car went first. The driver of the bus behind it took his foot off the brake, and the bus rolled forward. On the side street, a driver waited at a red light with her turn signal on.\nLan looked at the officer, who had lowered both hands. “I kept watching her hands, even after the lights came on.”\n“So did I,” Mai said. “I almost missed the green.”\nThe officer wiped the rain from her face with the back of her hand and watched the bus go by."
+    },
+    {
+     "text": "The light on the main road turned yellow, then red. The last car cleared the corner. A moment later, the side street got its green. The driver who had been waiting made her turn, and the car behind her went straight.\nAcross from the bus stop, a girl with a school bag pressed the walk button. She looked up at the red hand and waited. When the walk sign came on, she set out. A man pulling a small cart started across beside her. One wheel made a little bump where the road met the curb. Mai heard it from the bus stop.\nThen their bus came into view. It stopped at the red light just before the corner. Lan could see their driver through the front window. She was tapping her fingers on the wheel as she waited.\n“Is that ours?” Mai asked.\nLan nodded. “It's next to go.”\nThe light turned green. The bus crossed the corner and pulled up to the stop. Mai let Lan get on first. As they took their seats, Lan looked back. The officer was standing under the shop roof now, with her hands in her coat pockets."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "traffic officer",
+     "def": "A person whose job is to help keep cars and people safe on the road."
+    },
+    {
+     "word": "electricity",
+     "def": "The kind of power that makes lights and many other things work."
+    },
+    {
+     "word": "wire",
+     "def": "A long, thin piece of metal that can carry power."
+    },
+    {
+     "word": "battery",
+     "def": "Something that holds power for a light or another thing to use later."
+    },
+    {
+     "word": "charge",
+     "def": "To take in and hold power so it can be used later."
+    },
+    {
+     "word": "brake",
+     "def": "The part of a car or bike that makes it slow down or stop."
+    }
+   ],
+   "read_aloud": "A battery can give a light power for a while. Some corners have a much bigger battery inside a box by the road. When the usual power goes out, the battery can take over. At some corners, the lights keep changing from green to yellow to red, just as they did before.",
+   "questions": [
+    {
+     "q": "What did Mai and Lan see when they first reached the corner?",
+     "choices": [
+      "All the traffic lights were dark.",
+      "A bus had lost a wheel.",
+      "The walk numbers were counting down.",
+      "All the lights were green."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did the officer give people a turn to walk?",
+     "choices": [
+      "She rang a bell.",
+      "She asked a driver to help.",
+      "She stopped cars on both roads.",
+      "She turned on the walk sign."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How can a fallen tree make traffic lights go dark?",
+     "choices": [
+      "It can cover the walk button.",
+      "It can break a wire that carries power.",
+      "It can make the lights change too fast.",
+      "It can stop a bus from turning."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What can a battery do when the usual power goes out?",
+     "choices": [
+      "Move cars out of the way.",
+      "Make the storm end sooner.",
+      "Fix a broken wire.",
+      "Keep the lights working for a while."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did both roads have for a few seconds when the lights came back on?",
+     "choices": [
+      "Green lights.",
+      "Red lights.",
+      "Yellow lights.",
+      "Flashing walk signs."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Dark after the storm",
+    "Two drivers stop",
+    "The officer takes over",
+    "Wires carry power",
+    "Batteries keep lights working",
+    "The lights come back"
+   ],
+   "dictation": [
+    "The traffic lights needed electricity just as the fridge did.",
+    "For a few seconds, both roads had red lights.",
+    "Some corners have a much bigger battery inside a box by the road."
+   ]
+  }
+ ]
+}

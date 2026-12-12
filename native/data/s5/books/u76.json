@@ -1,0 +1,692 @@
+{
+ "unit": 76,
+ "title": "Room for the Cart",
+ "kind": "Realistic fiction",
+ "names": [
+  "Minh",
+  "Lan"
+ ],
+ "keys": [
+  "Old market closes",
+  "Two promises overlap",
+  "Cart wheel breaks",
+  "Another driver takes over",
+  "Sellers help load cart",
+  "Sign brings customers",
+  "Lan asks for honesty",
+  "Minh keeps his promise"
+ ],
+ "journal": [
+  "Day 1. Why does Minh take the delivery job after promising to help Lan?",
+  "Day 2. Think of a day when traffic delayed you at work in your city in Vietnam. What did you tell the person who was waiting?",
+  "Day 3. What does Minh give up when he calls the customer, and what does the call make possible?",
+  "Day 4. Write about a time someone asked you for a ride or a delivery while you were working. How did you decide what time you could promise?"
+ ],
+ "opinion": [
+  "Do you think Minh should have taken the delivery job? Why?",
+  "Do you think Lan was right to tell Minh she wished he had told her sooner? Why?",
+  "Do you think Minh handled the call to the customer well? Why?",
+  "Do you think a clear no can be kinder than a quick yes? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from Minh's first promise to the evening he brings the bowls.",
+ "model_summary": "Minh drives a van for work. His sister Lan sells noodles at a market that is about to close. He promises to move her cart to a small yard, but he also takes a delivery job for the same morning. Minh thinks he can do both. Then he gets stuck in traffic, and a wheel breaks just as he and Lan are pushing the cart to the van.\nLan is upset when she hears about the delivery. Minh calls his customer and helps her find another driver. He loses the pay for that job, but he can stay to help Lan. Two sellers lend them boards and help them load the cart before the market closes.\nAfter Lan gets a new wheel, she opens in the yard. At first, almost nobody comes. A sign by the street helps people find her, and she decides to stay another month. She tells Minh she would rather hear a clear no than count on a promise he can't keep. When she asks him to bring some bowls, he checks his schedule first. He comes when he says he will.",
+ "chapters": [
+  {
+   "id": "s5-u76-c1",
+   "n": 1,
+   "title": "Two Promises",
+   "pages": [
+    {
+     "text": "Minh carried other people's things for a living. On Monday he took six boxes of shoes to a shop across the city. On Tuesday he took three bags of rice to a woman who lived on the fourth floor. She met him at the door with a glass of cold water. He liked people who knew what four floors felt like.\nOn Friday morning, before his first job, he parked his van outside the old market. He could smell his sister's soup before he saw her. Lan stood behind her noodle cart, holding a bowl in one hand and looking under the cart.\n\"What did you lose?\" Minh asked.\n\"My spoon. Did you bring your good eyes?\"\n\"No. I left those at home with my good shirt.\"\nLan set down the bowl. The spoon was right where the bowl had been. She picked it up and pointed it at him.\n\"Sit down before you make yourself useful,\" she said. \"Have you eaten?\"\nMinh took the low stool by the end of the cart. From there he could watch people come in through the market gate. A man went by with a bag of green onions under his arm. A woman he had seen there for years stopped to feel the skin of an orange with her thumb."
+    },
+    {
+     "text": "Lan put the bowl in front of him. He took a drink of the hot broth and let out a long breath.\n\"That bad already?\" she asked.\n\"No. That good.\"\nShe smiled and turned away to wash the spoon. Across from them, the woman with the oranges was reading the paper on the market wall. It had gone up two weeks before. At noon on Saturday, the gate would close for good.\n\"I keep seeing people read it,\" Lan said. \"Then they come over and ask if I'll be here on Monday.\"\n\"What do you tell them?\"\n\"I tell them I'd like to know where I'll be on Monday too.\"\nMinh looked up. \"Did the woman with the yard change her mind?\"\n\"No, she said yes last night. I can open there on Sunday if I get the cart in tomorrow. But can you see people getting up on a Monday and walking down a new street just to find me?\"\nMinh picked up some noodles. Half of them fell back into his bowl. \"I drove across town once because you said you had eggs.\""
+    },
+    {
+     "text": "\"You drove across town because I said you could eat them for free.\"\n\"That helped. Where is the yard again?\"\nIt was behind a house on a side street, Lan told him. Minh knew the street. He often went down it when the main road was full. There was room in the yard for the cart and two small tables. The woman who owned the house had agreed to let Lan try it for a week. If people came, they could talk about rent. If the week went badly, Lan could pack up without owing her any money.\nWhile Minh ate, Lan took a piece of paper from under a plate. She had written the new address on it in big letters.\n\"Could you read that from where you are?\" she asked.\nHe could. She put the paper back under the plate. The next man to sit down asked if it was the address of another market. Lan told him about the yard.\n\"You'll know the house by the blue door,\" she said. \"Come in on the left.\"\nWhen he left, he took a picture of the address with his phone. Lan watched him go and then picked up Minh's empty bowl."
+    },
+    {
+     "text": "\"Can your van take the cart?\" she asked.\n\"There's room. How heavy is it?\"\n\"Heavy with the water in it. I'll take the pot and everything else out first.\"\nMinh had moved a washing machine in the van the week before. The cart was wider, but he could see how to turn it once they got it in. He leaned over to look at the wheels.\n\"What time tomorrow?\" Lan asked.\nMinh took out his phone and looked at the list of jobs he kept there. Friday was full. Saturday was open. He had been hoping to sleep a little longer, but he could do that on Sunday.\n\"I'll be here at ten,\" Minh said. \"I'll get your cart out before they close the gate. I promise.\"\nLan stood with his bowl in her hands for a moment. Then she set it down and took a long drink of water.\n\"Good,\" she said. \"I told the woman I'd get there before lunch. She'll have the side door open for us.\"\n\"Do you want me to take the tables too?\"\n\"I took them over last night. The little ones are easy. I can carry one in each hand if I don't mind walking like this.\""
+    },
+    {
+     "text": "She held her arms out and took three wide steps. Minh laughed. Then a woman sat down and ordered two bowls to go, so Lan dropped her arms and got back to work.\nMinh's first delivery that day was a box of cups. A man at a small shop opened the box while Minh waited for him to sign the paper. He took out a cup, held it up to the light, and called for his wife to come and see it. She came out with wet hands and dried them on his shirt before she took the cup from him. Minh was still smiling when he got back into the van.\nHe spent the rest of the day going from one side of the city to the other. At five, he carried his last two bags into a house where someone was cooking fish. He had eaten nothing since breakfast. On his way home he bought eggs and a bag of greens. He had enough rice left from the night before.\nHis phone rang just as he put the eggs in the pan. He turned off the heat and looked at the number. It was a woman he had driven for twice before."
+    },
+    {
+     "text": "\"Are you free tomorrow morning?\" she asked.\n\"Depends what time. What have you got?\"\n\"Eight boxes of plates. They're for a big lunch. My driver just called to say he can't come.\"\nMinh moved the pan away from the heat. One of the eggs was still clear around the edge.\n\"Where are they going?\" he asked.\nShe told him the address. It was on the far side of the river. He knew the building. He had once spent twenty minutes outside it waiting for someone to open the back door.\n\"You'd pick up at eleven,\" she said. \"I need them there by twelve. I'll be there to open the door for you.\"\nMinh looked at the clock over his kitchen door, as if it could tell him something about tomorrow. He could get to the market at ten, put the cart in the van, and be at the yard twenty minutes later. From the yard to the plates was another fifteen minutes. He would have time, if they could get the cart into the van right away.\n\"I have something at ten,\" Minh told her."
+    },
+    {
+     "text": "\"Could you still get to me by eleven? I'm happy to pay extra. I know it's late to ask.\"\nShe named a price. It was nearly what he had made all day driving around the city. Minh had put off buying new shoes the week before. The ground felt wet through the bottom of his left shoe every time it rained.\nHe went over the drive again. He could get to Lan's a little before ten. She would have the pot out, and there would be nobody buying soup while they worked. She had said she'd have everything ready. Or had she only said she would take the pot out? The woman was waiting on the phone.\n\"Yes,\" Minh said. \"I can be there at eleven.\"\n\"Oh, good. I can stop calling people and eat my dinner.\"\nShe laughed, and Minh laughed too. He wrote the time down on the back of the paper that had come with the eggs.\nWhen he put the pan back on the heat, Minh thought about calling Lan. She liked to know what time people were coming. Last month he had told her he might stop by for dinner, and she had saved him a piece of fish. He hadn't gone. She brought it over the next day and ate it herself while he made them tea."
+    },
+    {
+     "text": "He picked up his phone. There was a picture from Lan. She had taken it from inside the yard. One table stood under a tree and the other was against the wall. She had left a wide space between them for the cart.\n\"Look how much room there is,\" she had written.\nMinh made the picture bigger. There was a chair by the tree with a yellow seat. He thought he might sit there on Sunday and have his eggs with noodles for a change.\nHe started to write that he had another job. Then the eggs began to make a loud sound, and he put the phone down to get them off the heat.\nAfter dinner, Minh washed his plate and went down to the van. There were two empty boxes in the back and a bag of old clothes he kept meaning to take to his brother. He carried them upstairs and came back with an old blanket to put under the cart. It was a good wide space when it was empty. He stood at the back of the van for a while, looking at it."
+    },
+    {
+     "text": "Then he went upstairs and set his phone to wake him early. He opened Lan's picture again. He could still tell her about the plates. He thought of how glad she had looked when he said ten. If he got there early, she would have no reason to worry about eleven.\n\"I'll see you at ten,\" he wrote.\nLan answered before he had set the phone down. \"I'll save you a bowl.\"\nMinh looked at the note on the kitchen table. He had written eleven so hard that he could feel the numbers on the other side of the paper."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "van",
+     "def": "a road vehicle with a large space inside for carrying things or people"
+    },
+    {
+     "word": "cart",
+     "def": "a small thing with wheels that you push to carry or sell things"
+    },
+    {
+     "word": "noodle",
+     "def": "a long, thin piece of food often eaten in soup"
+    },
+    {
+     "word": "stool",
+     "def": "a seat with no back"
+    },
+    {
+     "word": "broth",
+     "def": "the liquid part of a soup, often made by cooking meat or vegetables in water"
+    },
+    {
+     "word": "rent",
+     "def": "money you pay to use a place that belongs to someone else"
+    },
+    {
+     "word": "delivery",
+     "def": "a job taking something to a person or place"
+    }
+   ],
+   "read_aloud": "\"No. I left those at home with my good shirt.\" Lan set down the bowl. The spoon was right where the bowl had been. She picked it up and pointed it at him. \"Sit down before you make yourself useful,\" she said.",
+   "questions": [
+    {
+     "q": "What does Minh do for a living?",
+     "choices": [
+      "He repairs wheels.",
+      "He drives a van.",
+      "He sells noodles.",
+      "He makes plates."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When will the old market close for good?",
+     "choices": [
+      "Friday morning",
+      "Friday evening",
+      "Saturday at noon",
+      "Sunday at noon"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How long can Lan try selling noodles in the yard before they talk about rent?",
+     "choices": [
+      "A week",
+      "A day",
+      "A month",
+      "A year"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the woman ask Minh to pick up at eleven?",
+     "choices": [
+      "Two small tables",
+      "A bag of greens",
+      "Six boxes of shoes",
+      "Eight boxes of plates"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Minh tell Lan in his last message?",
+     "choices": [
+      "He has a job at eleven.",
+      "He will see her at ten.",
+      "He needs help with the plates.",
+      "He wants her to move the tables."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Minh drives a van",
+    "Breakfast at Lan's cart",
+    "Market closes Saturday",
+    "One week in the yard",
+    "Minh promises ten",
+    "Minh takes another job"
+   ],
+   "dictation": [
+    "From there he could watch people come in through the market gate.",
+    "His phone rang just as he put the eggs in the pan.",
+    "There was a chair by the tree with a yellow seat."
+   ]
+  },
+  {
+   "id": "s5-u76-c2",
+   "n": 2,
+   "title": "The Broken Wheel",
+   "pages": [
+    {
+     "text": "The bus in front of Minh moved half a block, stopped, and did not move again. Its driver got out and walked around to the back. Then he got in and tried to start it. Minh heard a low sound, and after that he heard nothing but the horns of the cars behind him.\nThere was a line of cars coming the other way. If even one of them stopped, Minh could get his van around the bus. He watched each driver come close and pass him by.\nLan called at ten past ten.\n“Are you close?” she asked.\n“I can see the market roof.”\n“From where?”\n“By the bus stop. There's a bus that won't start.”\n“Oh,” she said. “Well, I took everything off the cart. Even the little shelf. We can get it out as soon as you get here.”\nHe could have told her then about the job across town. There was time to say it. The two of them sat in the quiet at either end of the call until a car behind him blew its horn again."
+    },
+    {
+     "text": "“I'll see you in a minute,” he said.\nIt was half past ten when Minh finally parked. A woman in a small car had stopped to let the bus driver cross the street. She saw Minh waiting and waved him through, too. He lifted a hand to thank her, and for half a block he felt as if the worst part of the morning was over.\nHe parked just outside the market gate and went in on foot. A man was taking down the sign above the gate. Minh had walked under it since he was a boy, but he had never seen it from the back. There was nothing on that side but a little blue paint along one edge.\nMost days he could find Lan by the smell of soup before he saw her. Today the air smelled of wet paper. People were washing the floors and carrying things out. A woman with a small tree in a pot passed him twice. The second time, she laughed and said, “I keep putting it down to go back for something.”"
+    },
+    {
+     "text": "Lan was sitting by her stall with her hands around a cup of water. When she saw him, she stood.\n“Did you leave room for me up front?” Lan asked.\n“Of course.”\n“I thought you might have boxes there again.”\n“The van's empty.”\nShe gave him the cup. He drank what was left. He had brought water from home, but it was still in the van, on the floor by the clean strap he used to hold boxes in place.\nLan had set the big soup pot under her table. The bowls were in a box with pieces of paper between them. She had put the spoons in a bag and tied the top shut. The cart looked smaller with nothing on it. Minh could see a round mark on the wood where the pot usually sat.\n“Cart first?” he asked.\n“Yes. We can come back for the rest.” She put a hand on the box of bowls. “I was going to put these on it, but there's a bad place in the street by the gate. I'd like to have a few bowls left when we get there.”"
+    },
+    {
+     "text": "Minh took hold of one end of the cart. Lan came around to the other.\n“Ready?” he asked.\n“I've been ready,” she said, and started to push.\nThey went slowly past the woman with the tree. She had found a place for it on the back of a friend's bike and was holding the pot while he tied it down. Farther on, a man swept a little pile of dirt out of their way. He lifted his hand to Lan.\n“Where do I go for breakfast tomorrow?” he asked.\n“You know the small yard behind the house with the green door?”\nHe shook his head.\n“Come by here and call me,” she said. “I'll tell you where to go.”\nWhen they reached the gate, Minh could see his van across a short piece of open street. He let himself think about the other job. The woman had asked him to be there at eleven fifteen. If he got the cart in now, he might still have time, as long as the next street was clear.\n“Go left a little,” Lan said. “See where the street meets the curb?”"
+    },
+    {
+     "text": "Minh saw the bad place she meant. He pulled his end to the left. Behind him, one wheel began to wobble.\n“Wait,” Lan said.\nMinh stopped pulling, and for a second the cart stood still. Then the wheel turned sideways. There was a sharp crack, and that corner of the cart dropped hard onto the street. Minh heard the scrape of metal against the ground. He still had both hands on the cart, but it had gone down so fast that his fingers felt as if someone had hit them.\nA small piece of metal rolled past his shoe. Lan put her foot in front of it. Then she bent to pick it up.\nMinh got down beside the wheel. The rim had a deep dent, and a piece that should have held the wheel straight was broken in two. He tried to push the wheel back into place. It fell sideways again as soon as he took his hand away.\n“Can you lift your end?” Lan asked.\nHe put both hands under the wood and lifted. Lan bent to lift the other end. They got the cart a little way off the ground, but Minh could already feel his hands starting to slip."
+    },
+    {
+     "text": "“Down,” he said. “Put it down.”\nThey lowered it together. This time it touched the street without much sound. Lan set the piece of metal on top of the cart and rubbed the dirt from her fingers.\n“Could you bring the van closer?” she asked.\nMinh looked from the cart to the van. A woman was walking through the space between them with a bag in each hand. There was room to back up if he waited for her to pass.\n“I could,” he said. “But we'd still have to lift it into the back.”\nLan looked down at the wheel again. “How much time do we have?”\nHe knew she meant how long they had before the gate closed. The answer he had in his head was how long it would take him to drive across town.\n“I have to pick some things up at eleven fifteen,” he said.\n“Today?”\n“Yes.”\nLan looked at him then. The woman with the bags had gone by, and there was nothing between the cart and the van now. Minh could see the keys in his own hand. He could not remember taking them out of his pocket."
+    },
+    {
+     "text": "“Where?” Lan asked.\n“Over by the river. On the other side.”\nShe knew the drive. On a good morning it took twenty-five minutes. Minh had told himself last night that he could do both jobs if he started early. He had even pictured himself leaving the yard with time to buy a cup of coffee.\n“The woman called last night,” he said. “She offered good pay. I thought I'd have your cart in the yard by now.”\n“I wish you'd told me yesterday.”\nMinh looked down at the keys. “I was going to do both.”\n“I know.” Lan looked back through the gate at her table. “I would have asked the man next door to come early with his son. He asked me if I needed a hand.”\n“Is he still here?”\n“He left before ten. I told him you were coming.”\nShe stood for a moment with one hand flat on the cart. Then she took her hand away.\n“I can get the bowls out,” she said. “Will you open the van?”\nMinh pressed the button on his key. Across the street, the lights on the van came on and went out."
+    },
+    {
+     "text": "Lan went back through the gate. When she came out, she had the box of bowls against her chest. The top was open, and Minh could see how carefully she had put a piece of paper between each bowl and the next. She kept her eyes on the ground as she passed the broken wheel.\nMinh stepped toward her. “I can take that.”\n“Get the door for me.”\nHe went around the back of the van and opened both doors. Lan set the box down close to the edge. Then she pushed it farther in with both hands so there would be room for the pot.\n“You can leave the doors open,” she said. “I'll be right back.”\nThrough the gate, he watched her stop to hold a door for a woman with a stack of chairs. The woman said something he couldn't hear. Lan shook her head once, then went on to her table.\nMinh went back to the cart. He moved the little piece of metal away from the edge of the wood so it wouldn't fall. Then he took out his phone."
+    },
+    {
+     "text": "The woman's number was near the top of the list. She had called just as he was washing a plate after dinner. The plate had still been in his hand when he said yes. Now he could see the time above her number. It was ten forty-four.\nFrom inside the market came the sound of a table being pulled across the floor. Near the gate, the man who had taken down the sign was putting his tools away. He called to someone behind him, “Both sides at noon, right?”\n“Both sides,” a voice called back.\nMinh looked down at the wheel. There was a pale line in the street where the metal had hit it. Someone would sweep away the dirt around it, and by tomorrow most people would walk past without looking down. Lan would be in the yard tomorrow, if they could get her there.\nShe came through the gate with the soup pot in both arms. It had been too wide to go into a box. She stopped for a second to get a better hold and then walked on toward the open doors. Minh stood beside the cart with his phone in his hand."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stall",
+     "def": "A small place in a market where someone sells things."
+    },
+    {
+     "word": "strap",
+     "def": "A long, narrow piece of strong material that holds things in place."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the street and the place where people walk."
+    },
+    {
+     "word": "wobble",
+     "def": "To move from side to side as if about to fall."
+    },
+    {
+     "word": "scrape",
+     "def": "The rough sound one thing makes when it moves hard against another."
+    },
+    {
+     "word": "rim",
+     "def": "The outside edge of something round, like a wheel."
+    },
+    {
+     "word": "dent",
+     "def": "A low spot left when something hard is hit."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things set one on top of another."
+    }
+   ],
+   "read_aloud": "Lan went back through the gate. When she came out, she had the box of bowls against her chest. The top was open, and Minh could see how carefully she had put a piece of paper between each bowl and the next. She kept her eyes on the ground as she passed the broken wheel.",
+   "questions": [
+    {
+     "q": "What made Minh late to the market?",
+     "choices": [
+      "He lost his keys.",
+      "A bus would not start.",
+      "He stopped for coffee.",
+      "His van had a bad wheel."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Lan leave the bowls off the cart?",
+     "choices": [
+      "A customer wanted them.",
+      "She had already sold them.",
+      "The box was too wide.",
+      "She was afraid they would break."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happened as Minh and Lan moved the cart?",
+     "choices": [
+      "A wheel broke.",
+      "A bowl fell out.",
+      "The gate closed.",
+      "The soup spilled."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Lan tell the man next door she had help?",
+     "choices": [
+      "A customer had offered to help.",
+      "His son was already there.",
+      "She was counting on Minh.",
+      "She planned to leave the cart."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Lan carry to the van first?",
+     "choices": [
+      "The soup pot.",
+      "The box of bowls.",
+      "The bag of spoons.",
+      "The little shelf."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Bus will not start",
+    "Minh arrives late",
+    "The wheel breaks",
+    "Minh tells Lan",
+    "Lan carries the bowls",
+    "Phone in his hand"
+   ],
+   "dictation": [
+    "She had put the spoons in a bag and tied the top shut.",
+    "A small piece of metal rolled past his shoe.",
+    "Minh stood beside the cart with his phone in his hand."
+   ]
+  },
+  {
+   "id": "s5-u76-c3",
+   "n": 3,
+   "title": "The Call",
+   "pages": [
+    {
+     "text": "Minh stood with his phone in his hand. The noodle cart sat low on one side, with the broken wheel under it. It looked as if someone had pulled a chair out from under a tired old man.\nLan came out of the market with a pot in her arms. She set it down by the van and went back for the bowls. On her way past Minh, she said, “Can you move your foot?”\nHe looked down. He was standing on the end of a bag she wanted. He moved, and she picked it up.\nHe had spent the whole drive to the market telling himself he could still do both jobs. Even when the bus stopped in front of him, he had counted the minutes and thought about which streets he could take. Now he could see Lan’s things on the ground beside his van. There was no way to drive off without making her move them all again.\nThe woman with the boxes had asked him to be there at twelve. He looked at the time. She still had a chance to get someone else."
+    },
+    {
+     "text": "The woman picked up on the second ring.\n“Minh? Have you found the house?”\n“I’m still at the market,” he said. “I can’t pick up your boxes at twelve. I know I said I’d be there.”\nFor a moment all he heard was a child asking for water. Then the woman said, “The woman who’s buying the table is coming at one. I need the boxes out of that room before she gets here.”\n“There’s a driver named Nam,” Minh said. “I’ve worked with him. He lives near you. Can I give you his number?”\n“Is he free?”\n“He told me this morning he had no work after eleven. You’ll have to ask him if that’s still true.”\n“All right. Send it to me now, will you?”\nMinh sent the number before he put the phone down. The woman had offered him enough money for half a day’s work. He had already thought about what he would do with it. If Nam took the boxes, Nam would get the money. Minh put the phone in his pocket."
+    },
+    {
+     "text": "Lan came out with the bowls. One of them rang softly against another as she walked.\n“Who was that?” Lan asked.\n“The woman with the boxes. I gave her Nam’s number.”\nLan set the bowls inside the pot. “Is he taking the job?”\n“I don’t know yet. What do you need me to do first?”\nShe looked past him at the cart. “Go see the vegetable sellers. Ask if we can borrow their two boards. The wide ones they put under their table when it rains.”\nMinh looked at the broken wheel. “Do you think they’ll hold it?”\n“I’ve seen them roll a load of sweet potatoes over those boards. Ask the sellers to come and look, if they have time.”\nMinh started toward the gate. A man with a chair under each arm was coming the other way, so he stood aside to let him out. Through the gate he could see the empty place where Lan’s cart had stood. There was a little wet square on the ground where she always set her water pot."
+    },
+    {
+     "text": "He had eaten breakfast there two days ago. Lan had called after him to take a spoon for the egg he was carrying. He had kept walking because he was late then, too.\nAt the vegetable stall, two women were taking down a sheet that kept the sun off their table. One held the end of a long stick while the other worked on a knot above her head.\n“Hold this a second, will you?” the woman with the stick said to Minh.\nHe took it. The woman at the knot got it open, and the sheet came down over all three of them. For a moment Minh could see only blue. Someone laughed and pulled the sheet off his head.\nWhen he told them about the cart, the woman who had held the stick looked under the table.\n“Take the boards,” she said. “Are you going to carry the whole thing up them?”\n“We thought we could roll it. But one wheel’s gone.”\n“Take our handcart, too,” said the other woman. “It’s low. Put it under the broken end.”"
+    },
+    {
+     "text": "She pulled it out from behind a pile of boxes. It was little more than a flat piece of wood on four small wheels, with a handle at one end.\n“I’ll bring it,” she said. “You’ll want both hands for those boards.”\nBy the time they came back, Lan had taken the last bag out of her stall. She was on her knees by the cart, trying to pull the broken wheel free.\n“Leave it a minute,” said the woman with the handcart. “We can lift that end just enough to get this under it.”\nThe second seller came through the gate behind them, still holding the piece of rope from the sheet. She put it down and took hold of one corner of the cart. Minh took the other.\n“Ready?” he asked.\n“Wait,” Lan said. She moved the little handcart closer with her foot. “Now.”\nMinh and the seller lifted. The cart was heavier than he had expected, even with nothing in it. The woman pushed the handcart under the low end, and Lan pulled the broken wheel out of the way."
+    },
+    {
+     "text": "“Down slow,” Lan said.\nThey set the cart on the wood. It sat almost straight. Lan gave it a small push, and the two carts moved together.\n“Look at that,” said the woman who had brought the handcart. “It’s got more wheels than it started with.”\nLan laughed. She was still holding the broken one.\nMinh opened the back doors of the van. The woman with the handcart looked at the space between the street and the floor of the van.\n“Can you back up to the curb?” she asked. “We can start higher from there.”\nLan moved her pot and bags while Minh got in. He backed up a little at a time. In his mirror he could see Lan holding one hand up. When she closed it, he stopped.\nThe sellers laid the two boards side by side, with one end on the curb and the other on the floor of the van. Together they made a wide ramp. Minh put a foot on the boards and pressed down. They stayed in place.\nFrom inside the gate, a man called, “Five minutes, folks. Come get anything you’ve left.”"
+    },
+    {
+     "text": "Lan looked around at the things by the van. “My bag’s here. The pot’s here. The bowls are in the pot.” She put the broken wheel down beside them. “That’s everything.”\nMinh stepped down from the curb. “Where do you want me?”\n“In the van,” she said. “You can pull from there.”\nMinh got into the van and bent down to take hold of the front of the cart. Lan stood by the boards, where she could see the wheels. The two sellers took their places at the back.\nThey pushed until the front wheels were partway up the ramp. Then Lan said, “Stop.”\nMinh held on. He could feel the weight of the cart in his arms.\n“The little wheel is close to the edge,” she said. “Can you move your end toward me a bit?”\nHe moved it as far as she showed him with her finger. One of the women below moved the back end with him. Lan bent down for a better look.\n“That’s good. Keep coming.”\nThis time the little wheel stayed on the board. The front wheels came up over the end of the ramp and onto the floor. The handcart followed with a low bump. Minh had to take two quick steps back to keep the cart from coming down on his feet."
+    },
+    {
+     "text": "“Are we in?” one of the women called.\nMinh looked down. All the wheels were on the floor of the van.\n“We’re in,” he said.\nThe two women held the back of the noodle cart while Minh pulled their handcart out from under it. Lan slid a low box under the place where the wheel had been. When they set the cart down again, it stayed steady. Minh took a strap from the side of the van and pulled it tight around the cart.\nThe sellers took their boards down. One carried them flat across her arms. The other set the little handcart on the street and put the rope on it.\n“Come have a bowl when I open again,” Lan told them.\n“Where are you going to be?”\n“In the yard behind the house with the yellow door. Across from the school.”\n“The one with the big tree?”\n“That’s it.”\nMinh carried the pot and the bags into the van. Lan handed him the broken wheel last. It left a dark mark on his hand.\nAt the gate, the man waited while the last seller came out with a bag of onions. Then he pulled the gate shut. Lan stood beside the van and watched him put the key in his pocket."
+    },
+    {
+     "text": "Minh’s phone rang while he was closing the back doors. It was the woman with the boxes.\n“Nam’s here,” she said. “He’s got most of it out already. Thanks for giving me his number.”\n“I’m glad he could come.”\n“Me too. I’ve got to go. He’s asking which room the last box is in.”\nMinh put the phone away. Across the street, the two vegetable sellers had stopped to talk to the woman with the onions. One of them was still holding the boards. She rested one end on the ground and leaned on them while she listened.\n“Was that her?” Lan asked.\n“Yes. Nam’s got the job.”\nLan nodded. “I can show you where to turn for the yard. It’s easy to go past it.”\nThey got in. Minh started the van but kept his foot on the brake. Lan had turned in her seat to look through the side window at the gate. He waited while she looked.\n“My hands smell like onions,” she said after a moment. She held one up to her nose. “I didn’t even sell onions.”\nMinh smiled. When she faced the street again, he pulled away."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "boards",
+     "def": "Long, flat pieces of wood."
+    },
+    {
+     "word": "handcart",
+     "def": "A small cart you push or pull by hand."
+    },
+    {
+     "word": "knot",
+     "def": "A place where rope or string is tied."
+    },
+    {
+     "word": "ramp",
+     "def": "A flat way up or down that wheels can roll over."
+    },
+    {
+     "word": "steady",
+     "def": "Firm in one place, without shaking or falling."
+    },
+    {
+     "word": "brake",
+     "def": "The part you use to slow or stop a car."
+    }
+   ],
+   "read_aloud": "Minh sent the number before he put the phone down. The woman had offered him enough money for half a day’s work. He had already thought about what he would do with it. If Nam took the boxes, Nam would get the money. Minh put the phone in his pocket.",
+   "questions": [
+    {
+     "q": "Why did Minh call the woman with the boxes?",
+     "choices": [
+      "To ask where she lived",
+      "To say he couldn’t come at twelve",
+      "To ask for more money",
+      "To say he was outside"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who got the job moving the boxes?",
+     "choices": [
+      "Lan",
+      "Minh",
+      "The man at the gate",
+      "Nam"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Lan first ask Minh to borrow?",
+     "choices": [
+      "Two wide boards",
+      "A long rope",
+      "A new wheel",
+      "A low box"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did they put under the low end of the noodle cart to move it?",
+     "choices": [
+      "A bag of onions",
+      "An empty pot",
+      "A handcart",
+      "A folded sheet"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where was the noodle cart when the gate closed?",
+     "choices": [
+      "By Lan’s old stall",
+      "Inside the van",
+      "At the school",
+      "Behind the yellow door"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Minh makes the call",
+    "Nam gets the job",
+    "Lan asks for boards",
+    "Sellers bring a handcart",
+    "Cart rolls into van",
+    "Market gate shuts"
+   ],
+   "dictation": [
+    "Minh sent the number before he put the phone down.",
+    "She put the broken wheel down beside them.",
+    "All the wheels were on the floor of the van."
+   ]
+  },
+  {
+   "id": "s5-u76-c4",
+   "n": 4,
+   "title": "A Quiet Morning",
+   "pages": [
+    {
+     "text": "The yard was smaller than Minh had expected. There was room for the cart and a few tables, with a little space left over. A tree grew near the back wall. From under it, Minh could see people going by on the street. He wondered how much of the yard they could see.\n“Here?” he asked Lan.\n“A little to the left. I want people to be able to get past me when I'm working.”\nThey set the cart down. The broken side rested on two boards. Minh kept his hands on the cart until Lan told him he could let go.\nFor a while they just stood there. The market gate would be shut by now. Every day for years, when Lan had finished selling noodles, she had gone to the water tap by the gate to wash her hands. Now she looked down at her dirty hands and laughed.\n“I was about to ask you to watch the cart while I went to wash up.”\n“There's a tap here,” Minh said. “I saw it by the tree.”\n“I know. I saw it too.”"
+    },
+    {
+     "text": "Lan took the broken wheel to a repair shop at the end of the street. The man there turned it over in his hands. Then he went into the back and came out with a new one.\n“Bring me this little ring if it comes off again,” he said. “It's called a washer. It keeps the wheel from moving from side to side.”\nHe came to the yard when he closed his shop and put the new wheel on for her. Lan pushed the cart a short way and pulled it back. The new wheel made less noise than any of the others.\nMinh brought in the last of the bowls from the van. Lan took a rag from her bag and wiped the place where he was about to put them.\n“Are you opening tomorrow?” he asked.\n“If I can find everything.”\n“Where are the spoons?”\nShe pointed to a bag under his arm. He looked down and laughed.\n“That's one thing found,” she said. “Put them where I can see them. I'll be looking for them again in five minutes.”"
+    },
+    {
+     "text": "Lan opened early the next morning. She set out three tables. From the first one she could see the street. From the last one she could see a bird pulling at something in the dirt under the tree.\nAt the old market, a man who sold eggs used to call for his breakfast before she had finished getting ready. He always said he was in a hurry, then sat with his empty bowl until someone came to buy eggs. Lan had thought of him when she cut the green onions that morning. He liked a little extra in his bowl.\nShe heard steps at the gate and picked up a bowl. A woman came in, looked behind the tree, and asked if Lan had seen a small white dog.\n“I'll keep an eye out,” Lan said.\nThe next person who came in was a man on his way to work. He asked if he could take his soup with him. Lan filled a cup for him and watched him carry it carefully out to the street. Then the yard was quiet again."
+    },
+    {
+     "text": "Minh came in a little after eight. He had his work bag with him, but he put it down by a chair and sat.\n“I'll have what that man had,” he said.\n“What man?”\n“The one I saw leaving with soup.”\n“That must have been half an hour ago. Did you follow him here very slowly?”\nMinh smiled. “It was when I drove by the first time. I had to find a place to leave the van.”\nLan set a bowl in front of him. He put some money on the table before she could walk away. She looked at it and went back to the cart for his change.\n“Has it been this quiet all morning?” he asked.\n“A woman came in looking for her dog.”\n“Did the dog come in?”\n“I'd have given it breakfast if it had.”\nMinh took a spoonful of soup. From where he sat, he could see people pass the gate in twos and threes. One man turned his head when a bike went by, but his eyes went right past the cart.\n“I have the morning free,” Minh said. “I could stand out there and bring people in.”"
+    },
+    {
+     "text": "Lan sat down across from him. “What would you say to them?”\n“Come and have some noodles. Best breakfast on the street.”\n“And if they say they've already had breakfast?”\n“I'd have to think of something else.”\nA woman went by carrying a bag of bread against her chest. She walked so fast that Minh would have had to run to keep up with her.\n“Help me make a sign,” Lan said. “I'll put it by the street. Then people can read it on their way to work. If they've eaten, they might come back for lunch.”\n“What have we got to make it with?”\nLan had seen a flat piece of wood behind the cart. One side was dirty, but the other was good. She brought it over and laid it on the table between them.\n“I've got some paint at home,” Minh said. “White and blue.”\n“Have your soup first,” Lan said. “The wood will still be here when you're done.”\nMinh came back with two small cans of paint and a brush. Lan washed the wood and set it in the sun to dry. Then she tried writing the words on the back of an old paper bag."
+    },
+    {
+     "text": "“Lan's Noodles,” she read. “Would you put the price on it?”\n“I like to know what something costs before I sit down,” Minh said.\n“So do I.” She wrote the price under the words. “And some way to show them where to go.”\nMinh drew an arrow that pointed to the right. Lan turned the bag around so he could read it from her side of the table.\n“If we put it where I want it,” she said, “the gate will be on the left.”\nHe drew another arrow. Then he put the bag down on the ground and walked to the gate to look back at it.\n“What do you think?” Lan called.\n“I think I need to get closer.”\n“Then I need to write bigger,” she said. She turned the bag over and started again.\nThey gave the wood a thin coat of white paint. When it felt dry, Lan took the brush and started on her name in blue. A drip ran down from the first letter. She caught it with the rag before it reached the bottom of the sign."
+    },
+    {
+     "text": "“Yesterday, when you told me about the delivery, I kept thinking about breakfast,” she said.\nMinh held the wood still. “What about it?”\n“You said you'd come. So when the woman who sells eggs offered to ask her son to help me move, I told her I had you.”\n“You never told me that.”\n“I didn't think I needed to. I thought you were coming early.” Lan put the brush down across the open can. “Next time, I'd rather hear a clear no than count on a yes you can't keep. If you tell me no, I can ask someone else.”\nMinh looked down at her name. The last letter still needed one more line.\n“I knew it would be close when I took the job,” he said. “I should have called you that night.”\n“Yes,” Lan said. “I was home.”\nLan picked up the brush again. Minh waited while she finished the last letter.\n“Where do you want the price?” he asked.\n“Here. Leave me room at the bottom for the arrow.”\nHe painted the price while she held the wood. His first number came out a little bigger than the rest. He started to fix it, then stood back to look."
+    },
+    {
+     "text": "“You can read it,” Lan said. “Let it dry.”\nThey left the sign in the sun and took their tea under the tree. A little water fell from the tap into the dirt. Minh got up to turn it off all the way.\n“What time do you need to go?” Lan asked when he sat down again.\n“Eleven. I have to pick up some boxes across town before noon.”\nLan looked at the sign. “We can put it out before then. The blue is nearly dry at the top.”\nMinh finished his tea. He took both cups to the tap and washed them. When he came back, Lan had moved one of the little tables to the gate.\nLan put the sign on the table and set a stone behind it to hold it up. She and Minh walked a few steps down the street. From there she could read her name, the price, and the arrow. She went a little farther. She could still read her name.\n“That's where I'd start looking for the gate,” she said.\nA man on a bike slowed down near the sign. He put one foot on the ground and read it. Then he looked into the yard."
+    },
+    {
+     "text": "“Are you here at lunch?” he asked.\n“Until two,” Lan said.\nHe thanked her and rode on. She watched him go until a bus came between them.\n“I'd better get my bag,” Minh said.\nLan went back in with him. At the cart she lifted the lid and looked into the pot. There was plenty of soup left. She put the lid down, picked up the bowl she had used for Minh's breakfast, and carried it over to the tap.\nOn his way out, Minh heard her call his name. He turned. She was holding up his work bag."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "repair",
+     "def": "To fix something that is broken."
+    },
+    {
+     "word": "washer",
+     "def": "A small flat ring that helps hold parts in place."
+    },
+    {
+     "word": "rag",
+     "def": "An old piece of cloth used to clean things."
+    },
+    {
+     "word": "spoonful",
+     "def": "As much as one spoon can hold."
+    },
+    {
+     "word": "arrow",
+     "def": "A mark with a point that shows which way to go."
+    },
+    {
+     "word": "coat",
+     "def": "A covering of paint put on at one time."
+    },
+    {
+     "word": "drip",
+     "def": "A small drop of water, paint, or something like it."
+    }
+   ],
+   "read_aloud": "A man on a bike slowed down near the sign. He put one foot on the ground and read it. Then he looked into the yard.\n“Are you here at lunch?” he asked.\n“Until two,” Lan said.\nHe thanked her and rode on. She watched him go until a bus came between them.",
+   "questions": [
+    {
+     "q": "What did Lan take to the repair shop?",
+     "choices": [
+      "An old table",
+      "The broken wheel",
+      "A bag of spoons",
+      "The sign"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the first woman come into the yard?",
+     "choices": [
+      "To buy soup",
+      "To wash her hands",
+      "To sell eggs",
+      "To look for her dog"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Lan ask Minh to help her make?",
+     "choices": [
+      "A sign",
+      "A new table",
+      "A bowl of soup",
+      "A gate"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What would Lan rather hear if Minh cannot help?",
+     "choices": [
+      "Yes, right away",
+      "Maybe tomorrow",
+      "A clear no",
+      "Ask me later"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the man on the bike ask about?",
+     "choices": [
+      "Where to leave his bike",
+      "Whether Lan served lunch",
+      "How to find the market",
+      "Who painted the sign"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Cart in the yard",
+    "A new wheel",
+    "A quiet breakfast",
+    "A sign for the street",
+    "A clear no",
+    "A question about lunch"
+   ],
+   "dictation": [
+    "Lan took the broken wheel to a repair shop at the end of the street.",
+    "He asked if he could take his soup with him.",
+    "They gave the wood a thin coat of white paint."
+   ]
+  },
+  {
+   "id": "s5-u76-c5",
+   "n": 5,
+   "title": "A Time He Can Keep",
+   "pages": [
+    {
+     "text": "On the last morning of her first week in the yard, Lan was cutting up green onions when a man stopped at the gate.\n\"Can I bring this in?\" he asked. He had one hand on a bicycle and the other on the seat. \"I just got it back from the repair shop. I don't want to let it out of my sight.\"\n\"Bring it in,\" Lan said. \"I'll put you where you can see it while you eat.\"\nThe man sat down and looked around. \"I come down this street every day. I thought there was nothing back here but a wall. Then I saw your sign.\"\n\"My brother painted the arrow,\" Lan said.\n\"Tell him it works. I was going to go right past.\"\nShe brought him his noodles. When she went back to her cart, she looked out through the gate. From where she stood, all she could see of the sign was the tip of the arrow. It was enough to show her exactly where to stand if she wanted to be found.\nA little before noon, a woman in a blue shirt came through the gate. She stopped when she saw Lan and put both hands on her bag."
+    },
+    {
+     "text": "\"There you are,\" she said. \"I've had breakfast at home five days in a row. My husband thinks I've learned to save money.\"\n\"What will you tell him?\" Lan asked.\n\"That I found you. He'll be here tomorrow.\"\nAt the old market, the woman had always asked for more green onions. Lan put some extra ones in her bowl before she carried it over. The woman took a bite, then called out, \"You remembered.\"\nTwo more people from the old market came in at lunch. One of them sat down with the woman in the blue shirt, and they asked each other where everyone had gone. Lan could hear them from behind her cart. It was the kind of talk she used to hear every day while she worked. She had missed it more than she'd thought. When the woman got up to go, she took out her phone and went to the gate to take a picture of the sign for her husband.\nAfter lunch, the woman who owned the yard came out with two cups of tea. She set one beside Lan and pulled up a chair."
+    },
+    {
+     "text": "\"Your week is up today,\" she said. \"Do you want another one?\"\nLan opened the book where she wrote down what she earned and what she spent. The first two days took up less than half a page. Today she'd had to turn the page before noon.\n\"Would you let me stay for a month?\" she asked.\nThe woman named a price. Lan ran her finger down the page again. She could pay it, though she would have to keep a close eye on what she spent. She thought about the man with the bicycle. Even if he never came back, there were plenty of people who went down that street every day.\n\"A month,\" Lan said. \"And can I leave my sign out until I close at night?\"\n\"As long as I can open the gate.\"\nLan picked up a piece of chalk and went out to the street. She drew a short white line on the ground to show where the sign should go each morning.\nLan had six bowls at the cart. One was chipped, so she kept it for her own meals. At lunch she'd had to ask a man to wait while she washed a bowl for him. He'd said he didn't mind, but he'd looked at his watch twice."
+    },
+    {
+     "text": "Her neighbor had ten bowls to sell. Lan had seen them the night before, lined up on the kitchen table. They were wide enough for a good meal, and if you put your spoon down too hard, they made a bright little clink. Lan had counted out the money right there. Now she needed to get them across town.\nShe called Minh between his morning and afternoon jobs.\n\"Could you pick up some bowls for me?\" she asked. \"They're paid for. You just have to get them from the woman next door to me.\"\n\"How many?\"\n\"Ten. She put them in a box. I could carry it if I had to, but I'd have to take two buses.\"\n\"When do you need them?\"\nLan looked at the five good bowls drying beside the cart. \"Today would help,\" she said.\nMinh was sitting in his van with the door open. He had just finished eating an egg and some rice out of a paper box. He almost said he could be there in an hour. Then he looked at the time."
+    },
+    {
+     "text": "\"Give me a minute,\" he said. \"I'm going to check my schedule.\"\nHe put the phone down and looked at the list on the seat. He had two stops left. At the second one, he had to carry boxes up three floors. The last time he'd been there, the man with the key had been out when he arrived.\nMinh picked up the phone again. \"I can pick them up after six. I can be at the yard by six thirty. Is that too late?\"\nLan was quiet for a moment. \"Six thirty works,\" she said. \"I'll tell her when to look for you.\"\nAfter they hung up, Minh wrote Lan's name below his last stop. He put the yard's address beside it, even though he knew the way. Then he finished the last bite of his lunch and shut the van door.\nLan called her neighbor and told her Minh would come a little after six. Then she filled a pot with water and set it by the table where people brought back their bowls. She could wash them there and still see the gate."
+    },
+    {
+     "text": "A man came in at three and asked for noodles to take home. While Lan filled his bag, she asked if he lived close by.\n\"Two streets over,\" he said. \"My wife saw your sign yesterday. She sent me to find out what time you close.\"\n\"Six today. Come a little earlier if you want to sit down.\"\nHe took the bag and lifted it to his nose for a sniff. \"If I bring this home with any left, she'll come tomorrow.\"\nBy five, four people were eating in the yard. Lan had one clean bowl left. When a fifth person came through the gate, she took the bowl from the shelf and filled it. By the time the next customer came, the first two had finished eating. She washed their bowls in the pot she'd set out and had them back on the shelf while they were still wet.\nAt six, Lan turned the sign so the arrow faced the wall. There was enough soup left for two bowls. She turned the heat down and sat in one of the chairs near the gate."
+    },
+    {
+     "text": "Her feet hurt. At the market she used to step out into the street when she needed to get away from the cart for a minute. Here she could sit down and look up. There were three floors of windows above the yard. At one of them a woman was taking dry shirts off a line. At another, someone had set a small plant in an old cup.\nA woman stopped at the gate and asked if Lan was still taking orders.\n\"I've closed for today,\" Lan said. \"I'll be here at seven tomorrow.\"\n\"Even if it rains?\"\nLan looked up at the open sky above the tables. There was room under the roof by the back door for two chairs and a small table. She could move them in before she opened.\n\"Even if it rains,\" she said. \"You'll have a dry place to sit.\"\nMinh knocked on the neighbor's door a few minutes after six. She opened it with a dish towel over her shoulder.\n\"You're Lan's brother,\" she said. \"Come see what you're taking.\"\nThe box was just inside the door. She opened it so he could see the bowls. She had put a sheet of old newspaper between each pair."
+    },
+    {
+     "text": "\"Do you want to count them?\" she asked.\n\"Did Lan count them?\"\n\"Twice.\"\n\"Then I think we're all right.\"\nHe carried the box out with both hands. Ten bowls were heavier than he'd expected. He set the box on the floor of the van and pushed his folded jacket against it so it couldn't slide. On the way to the yard, he stopped at a red light and saw a man walk across the street with two bags of hot food. Minh hadn't thought to ask Lan if she wanted him to bring dinner. He looked at the clock. There were still twelve minutes until he said he'd be there. He drove on. He could ask her what she wanted when he got there.\nLan heard the van door shut and looked at the time on her phone. It was six twenty-seven. She got up and opened the gate wide enough for Minh to come through with the box.\n\"Where do you want these?\" he asked.\n\"Right here on the table. Did she tell you I'd already counted them?\""
+    },
+    {
+     "text": "\"She said you did it twice.\"\n\"The first time I got eleven. I counted the one I was holding.\"\nMinh laughed and set the box down. Lan opened it and took out the top bowl. It was white with a little blue line around the rim. She gave it a wash and handed it to him to dry. Then she took out another one.\n\"Do you want me to wash the rest?\" he asked.\n\"In the morning. I only need these two now. Have you had dinner?\"\n\"I was going to ask you the same thing.\"\nLan carried the bowls to her cart. She put noodles in both, then filled them with hot soup. As she turned to bring them over, Minh pulled up a chair for her and sat down in the one next to it.\nFor a while they ate without talking. Steam rose from Minh's bowl, and he moved it closer to Lan's side of the table so he could rest his arms. She pushed the plate of green onions between them.\n\"I told her I'd take the yard for a month,\" Lan said."
+    },
+    {
+     "text": "Minh finished chewing. \"How do you feel about that?\"\n\"Ask me the day the rent is due.\"\nHe smiled. \"All right. How do you feel about it right now?\"\nLan looked at the clean bowls in the open box. \"Like I want to see who comes tomorrow.\"\nOut on the street, two people went by talking. One of them stopped to read the back of the sign, where Lan had painted her opening time. She heard him say, \"Seven,\" before they walked on.\nMinh reached for his phone, then laid it beside his bowl. \"I can stay until seven tonight,\" he said. \"Want me to put the sign inside before I go?\"\n\"Yes,\" Lan said. She pushed the onions a little closer to him. \"Eat first. We've got time.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bicycle",
+     "def": "Something with two wheels that you ride by pushing with your feet."
+    },
+    {
+     "word": "tip",
+     "def": "The very end of something."
+    },
+    {
+     "word": "chalk",
+     "def": "A soft stick you can use to write on a hard surface."
+    },
+    {
+     "word": "chipped",
+     "def": "With a small piece broken off the edge."
+    },
+    {
+     "word": "clink",
+     "def": "A light sound made when two hard things touch."
+    },
+    {
+     "word": "schedule",
+     "def": "A plan that shows what you will do and when."
+    },
+    {
+     "word": "sniff",
+     "def": "A quick breath through your nose to smell something."
+    },
+    {
+     "word": "steam",
+     "def": "What rises into the air when water gets very hot."
+    }
+   ],
+   "read_aloud": "Minh laughed and set the box down. Lan opened it and took out the top bowl. It was white with a little blue line around the rim. She gave it a wash and handed it to him to dry. Then she took out another one.",
+   "questions": [
+    {
+     "q": "What showed the man with the bicycle where to find Lan?",
+     "choices": [
+      "A picture on his phone",
+      "The smell of onions",
+      "The sign by the street",
+      "A friend from the market"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How long did Lan decide to stay in the yard?",
+     "choices": [
+      "Another month",
+      "Two more days",
+      "One more week",
+      "Two more months"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Minh check his work schedule?",
+     "choices": [
+      "To see who owned the yard",
+      "To find the address of the market",
+      "To find out how many bowls Lan bought",
+      "To give Lan a time he could keep"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Lan do so she could wash bowls and still watch the gate?",
+     "choices": [
+      "She asked a customer to watch the gate.",
+      "She put a pot of water by a table.",
+      "She carried the bowls to her neighbor.",
+      "She moved her cart into the street."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Lan do with the first two new bowls?",
+     "choices": [
+      "She put them back in the box.",
+      "She gave them to her neighbor.",
+      "She served dinner for herself and Minh.",
+      "She set them out for breakfast."
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "The sign brings customers",
+    "Old customers find Lan",
+    "Another month in the yard",
+    "Minh checks his schedule",
+    "Lan washes bowls nearby",
+    "Dinner in the yard"
+   ],
+   "dictation": [
+    "After lunch, the woman who owned the yard came out with two cups of tea.",
+    "He put the phone down and looked at the list on the seat.",
+    "He'd said he didn't mind, but he'd looked at his watch twice."
+   ]
+  }
+ ]
+}

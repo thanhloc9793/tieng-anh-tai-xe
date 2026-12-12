@@ -1,0 +1,678 @@
+{
+ "unit": 72,
+ "title": "The Six O’Clock Ride",
+ "kind": "Realistic fiction",
+ "names": [
+  "Linh",
+  "Mai",
+  "Bao"
+ ],
+ "keys": [
+  "Bridge closed for repairs",
+  "A cheaper shared ride",
+  "Mai loses her seat",
+  "Bao late for work",
+  "Mai closes her stall",
+  "Two rides each evening",
+  "Seats saved by phone",
+  "Friday rides for Mai"
+ ],
+ "journal": [
+  "Day 1. Why does Linh stop for Mai and Bao? What gives her the idea for a shared ride?",
+  "Day 2. Think of a time road repairs changed your route while you were driving for work. How did you tell your passengers or customers?",
+  "Day 3. What would you say to Bao if you were Linh and he called you that night?",
+  "Day 4. When you drive for work in your city, how do you decide how long to wait for someone who is late?"
+ ],
+ "opinion": [
+  "Day 1. Do you think Mai was right to ask Linh about a ride every day? Why?",
+  "Day 2. Do you think Linh should have kept the last seat for Mai? Why?",
+  "Day 3. Do you think it was fair to make Bao wait? Why?",
+  "Day 4. Do you think Linh was right to leave when she could see her regular rider coming? Why?"
+ ],
+ "summary_prompt": "Summarize the whole story, from the night at the bus stop to what Linh and her riders decide after the bridge opens.",
+ "model_summary": "Linh is a driver. One rainy evening, she sees Mai and Bao at a bus stop. A bridge is closed for repairs, so their bus no longer comes. Linh gives them a ride and sees a way to earn money on her way home. If people share her car, each person can pay less.\nAt first, Linh has trouble with the shared ride. One evening, she gives away the last seat before Mai arrives. The next evening, she waits for Mai, and Bao gets to work late. Linh learns that Mai has to stay at her food stall until someone comes for her empty boxes.\nLinh starts making two trips. Bao takes the early ride, and Mai takes the later one. Riders call or send a message to save a seat. The new times give Mai time to close her stall and help Bao get to work on time. When the bridge opens again, some people go back to the bus. Bao still wants his six o’clock ride, and Mai asks for a seat on Fridays, when her bags are heavy.",
+ "chapters": [
+  {
+   "id": "s5-u72-c1",
+   "n": 1,
+   "title": "The Empty Bus Stop",
+   "pages": [
+    {
+     "text": "The rain started just as Linh dropped off her last rider. He got out in front of a yellow house and ran to the door with his bag over his head. Before he went inside, he turned and lifted a hand. Linh lifted hers, too.\nShe had been driving since before seven that morning. In all that time, she had eaten one egg, half a piece of bread, and a banana she had found at the bottom of her bag. Now she wanted a bowl of hot rice and ten minutes with her shoes off.\nAt the next light, she turned on the radio. A man was talking about the rain as if he had just heard about it. She turned it off again.\nThe wipers moved fast across the glass. In the white light from a shop window, Linh saw two people at the bus stop. The woman held a red bag close to her chest. The man stood beside her with one foot in a puddle. Neither of them was looking down the road.\nLinh knew the woman with the red bag. Her name was Mai. She sold rice and chicken at a food stall near the market. Sometimes, when Linh stopped there too late for lunch, Mai would lift the lid of a pot and say, \"Let's see what the people with good jobs left us.\""
+    },
+    {
+     "text": "Linh pulled over and opened the window a little.\n\"Mai! What are you doing out here?\"\nMai came up to the car. Rain ran off her hair and into her eyes. \"Waiting for a bus. What does it look like?\"\n\"It looks like you're washing your hair.\"\nMai smiled, but only for a second. \"There were six of us here when I came. The others all gave up.\"\nThe man stepped closer. His shirt was soaked at the shoulders. He held his phone in one hand and kept looking at the dark screen.\n\"Has the bus been by at all?\" Linh asked.\n\"We haven't seen one,\" he said. \"And my phone just died. Do you know what time it is?\"\nLinh looked at the clock. \"Six twelve.\"\nA truck went by, and water came up over the edge of the road. Mai jumped back. This time the man moved, too.\n\"Get in for a minute,\" Linh said. \"You can tell me what's going on with the door shut.\"\nMai got into the back with her bag. The man sat beside her. He held his knees close together so his wet pants would touch as little of the seat as possible."
+    },
+    {
+     "text": "\"This is Bao,\" Mai said. \"He takes the same bus I do.\"\n\"Thank you,\" Bao said. \"I'm getting your seat wet.\"\n\"It's had worse,\" Linh said. \"Last week a little boy dropped a whole cup of milk back there. I could still smell it two days later.\"\nBao looked down at the seat. \"Which side?\"\nLinh caught his eye in the mirror. \"Yours.\"\nHe let out a small laugh. Mai set her bag on her feet, and for a few seconds all three of them sat listening to the rain hit the roof.\nThen Bao leaned forward. \"Could I use your phone? I should call work.\"\nWhile Bao made his call, Linh looked at the bus stop. The little roof had a hole in it, and a white paper sign hung from one corner. The bottom was folded up. From the car, all she could read was the word BRIDGE.\n\"What does that say?\" Linh asked Mai.\n\"The bridge is closed for repairs. They put the sign up today, I think. I saw it this morning, but I thought it was for cars. The bus went over the bridge yesterday.\""
+    },
+    {
+     "text": "\"I saw the men out there this afternoon,\" Linh said. \"They had the whole road closed.\"\nBao ended his call and gave the phone back. \"My boss took the bus this morning. He says it starts on the other side of the river now. It won't come here at all.\"\nMai turned around to look at the sign again. \"They wrote BRIDGE big enough. They could have put NO BUS up there with it.\"\nShe sat back and rubbed her hands together. \"I told a woman with two kids to wait. I said the bus was always late when it rained.\"\n\"Where do you both need to go?\" Linh asked.\n\"I get off at the first stop across the bridge,\" Mai said. \"My place is just up the hill from there.\"\n\"I usually get off at the next one,\" Bao said. \"I work at the bread shop.\"\nLinh knew it. The shop had a blue door at the back. In the early morning, when she passed on her way to pick up her first rider, the whole street smelled of warm bread."
+    },
+    {
+     "text": "\"I'll take you,\" she said. \"We can go up the river and cross on the other bridge.\"\nMai looked at her in the mirror. \"Don't you live over here?\"\n\"Three streets from here,\" Linh said. She had been close enough to think about which bowl she would use for her rice. \"I'll get home a little later.\"\n\"I have to be at work by seven,\" Bao said. \"Do you think we can make it?\"\nLinh looked at the line of red lights ahead. \"If we turn here and take the road past the market, we've got a chance.\"\nBao buckled his seat belt. \"I'll take a chance.\"\nThe small road past the market was clear for almost a mile. Then the cars slowed. A man up ahead was trying to turn his truck around. Each time he moved back, the cars behind him moved back, too.\nMai opened the red bag. Inside was a white box with a little water on the lid. She dried it on her shirt.\n\"Do you want some rice and chicken?\" she asked Linh. \"I made one box too many.\""
+    },
+    {
+     "text": "\"How did you know I hadn't had dinner?\"\n\"You said yes before I told you what was in it.\"\n\"I didn't say yes.\"\n\"You did with your face.\"\nLinh laughed. She could smell the chicken by then. \"Put it up here. I'll eat when I get home.\"\nMai set the box on the empty front seat, then put one hand on it when the car started to move. \"I close the stall at six. By then I want to sit down so much that I always hope the bus will be empty. And yesterday it was. I should have known that meant something.\"\nBao's phone was still in his hand. He turned it over, then put it in his pocket.\n\"Is seven your usual time?\" Linh asked him.\n\"Every night I work,\" he said. \"The woman on the shift before mine has to leave at seven. Her sister watches her son, and her sister has a job, too. If I'm late, both of them have to wait.\"\n\"Does your boss know that?\" Mai asked.\n\"He knows. He told me he'd stay at the shop till I got there. He just asked me to call again if it got close to seven.\""
+    },
+    {
+     "text": "Linh moved the car forward a few feet. She knew what it was like to wait for someone at the end of a long day. Once she had sat outside a house for twenty minutes while a man kept calling to say he was putting on his shoes.\nAt the next light, she looked at the clock. It was six thirty-eight. The road to the other bridge was just ahead. She could see cars moving across it.\n\"I think we'll get you there,\" she said.\nFrom the top of the bridge, Linh could see the lights by the river. They made long yellow lines on the water. The rain was softer now. For the first time since she had picked up Mai and Bao, she could hear the sound of the car more clearly than the sound of the rain.\nOn the other side, she turned toward the bread shop. Mai pointed up a dark street as they passed it.\n\"That's my street,\" she said. \"But take him first. It's a five-minute walk back for me.\"\nAt six fifty-two, Linh stopped by the blue door. A woman in a white shirt was standing outside with her keys in her hand. When she saw Bao get out, she pushed the door open for him."
+    },
+    {
+     "text": "\"Go on in,\" she said. \"Your tea's by the sink.\"\nBao turned back to Linh's window. \"What do I owe you?\"\n\"Go drink your tea while it's hot,\" Linh said.\nHe took two steps, then came back to shut the car door. The woman with the keys laughed. \"I've done that three times this week,\" she told him.\nMai moved to the front seat. She held the box of chicken in her lap while Linh drove back to her street. At the corner, a woman in a shop was pulling a table inside. Mai waited until they passed her to speak.\n\"When do you finish driving tomorrow?\"\n\"About six, if the day goes well. Why?\"\n\"I'm thinking about getting home tomorrow. I can walk a long way in the morning. In the evening I get to the end of the market and I've had enough.\"\n\"Did the sign say when the bridge would open?\" Linh asked.\n\"A month, maybe more. The last line was hard to read.\"\nLinh pulled up in front of a narrow house. A light was on above the door. Mai picked up the red bag but stayed in her seat."
+    },
+    {
+     "text": "\"I know what the bus fare is,\" she said. \"I know a ride in a car costs more. How much would you charge me if you took me home every day?\"\nLinh put the car in park. She hadn't thought about what tonight's ride had cost until Mai asked.\nShe looked at the clock again. It was just before seven. She still had to drive back across the river, and she would need gas in the morning. If she made this trip for Mai every evening, she would have to charge more than she thought Mai could pay.\nAcross the street, a man came out of a house to bring in a wet chair. Linh watched him carry it through the door. She could almost feel how good it would be to sit down at home.\n\"Just tell me what you need,\" Mai said. \"I can see if I can pay it.\"\nLinh turned to answer. Then she saw the wet marks Bao had left on the back seat. He would need to get to the bread shop tomorrow, too. And Mai had said there were six people at the stop when she got there.\nThere were three seats in the back and one in front. The box of chicken was the only thing that had used the front seat all the way across the river.\nLinh looked at Mai. \"How many people are still waiting for that bus?\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wiper",
+     "def": "A part of a car that moves water off the front window."
+    },
+    {
+     "word": "stall",
+     "def": "A small place at a market where someone sells things."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "soaked",
+     "def": "So wet that water goes all the way through."
+    },
+    {
+     "word": "lid",
+     "def": "The top that covers a pot, box, or other thing."
+    },
+    {
+     "word": "repairs",
+     "def": "Work done to fix something."
+    },
+    {
+     "word": "buckle",
+     "def": "To join the two ends of a belt so it stays closed."
+    },
+    {
+     "word": "shift",
+     "def": "The hours a person is set to work at a job."
+    },
+    {
+     "word": "fare",
+     "def": "The money you pay for a ride."
+    }
+   ],
+   "read_aloud": "From the top of the bridge, Linh could see the lights by the river. They made long yellow lines on the water. The rain was softer now. For the first time since she had picked up Mai and Bao, she could hear the sound of the car more clearly than the sound of the rain.",
+   "questions": [
+    {
+     "q": "Where was Linh going when she saw Mai and Bao?",
+     "choices": [
+      "To the market",
+      "Home",
+      "To the bread shop",
+      "To get gas"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does the bus start now?",
+     "choices": [
+      "Outside Mai's home",
+      "At the bread shop",
+      "By the yellow house",
+      "Across the river"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What time does Mai close her food stall?",
+     "choices": [
+      "Six",
+      "Six thirty",
+      "Seven",
+      "Seven thirty"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Linh take Bao to the bread shop before taking Mai home?",
+     "choices": [
+      "Mai needs to buy bread.",
+      "Bao left his phone there.",
+      "Bao has to start work by seven.",
+      "Mai has a box for the shop."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai ask Linh before she gets out of the car?",
+     "choices": [
+      "When will the bridge open?",
+      "How much would a daily ride cost?",
+      "Can I use your phone?",
+      "Where do you live?"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh drives home",
+    "Two riders in rain",
+    "Bridge closed for repairs",
+    "Mai closes at six",
+    "Bao works at seven",
+    "Empty seats in back"
+   ],
+   "dictation": [
+    "The rain started just as Linh dropped off her last rider.",
+    "Bao ended his call and gave the phone back.",
+    "At six fifty-two, Linh stopped by the blue door."
+   ]
+  },
+  {
+   "id": "s5-u72-c2",
+   "n": 2,
+   "title": "One Seat Left",
+   "pages": [
+    {
+     "text": "At a quarter to six, Linh pulled up beside the empty bus stop. She turned off the car and sat for a moment with both hands in her lap. Most days, this was when she started thinking about dinner. If she was lucky, there was rice left from the night before. Tonight she was thinking about what to say when someone asked how much a seat cost.\nShe had worked it out that morning. A ride alone across the river cost eighty. She would ask for twenty from each person. With all four seats taken, she would make eighty. With three, she would make sixty. Either way, she had to go home across the river.\nShe had written the price on a piece of paper and put it on the dashboard. From outside the car, the numbers looked very small. She was about to get out and move the paper when Bao came around the corner. He bent down by her open window.\n\"Are we doing this?\"\n\"I put a price on it,\" Linh said. \"I think that means we are.\""
+    },
+    {
+     "text": "Bao took out his wallet. \"Twenty? The ride I took on Monday was eighty. I kept looking out the window to see if we were there yet. It felt like every red light was costing me money.\"\n\"It's twenty even if we get every red light,\" Linh said.\n\"Then I'll pay you now, while you still think that's a good idea.\"\nHe gave her two bills and got into the front seat. A man in a blue shirt came up behind him. He wanted to get off at the market across the river. Then a young man with a bag over one shoulder asked if she could take him as far as the corner after the market.\n\"I can walk from the market if that's easier,\" he said.\n\"I have to turn at that corner anyway. Get in.\"\nThe two men paid and got into the back. The man in the blue shirt held the door open and looked down the street.\n\"Anybody else?\" he asked.\n\"Mai,\" said Bao. \"Here she comes.\"\nMai came toward the car with a small bag in one hand and her apron in the other. She had taken it off on the way from her stall, and one end hung almost to the ground."
+    },
+    {
+     "text": "\"Can I still get in?\" she asked.\nThe man in the blue shirt moved over. \"If you don't mind sitting next to me.\"\n\"That depends. Did you have any of my soup today?\"\n\"I did.\"\n\"Then we'll get along.\"\nMai gave Linh her money through the window. She climbed in and set the bag upright between her feet.\n\"What's in there?\" Bao asked. \"It smells good.\"\n\"Dinner. I sold the last bowl of soup, but I kept some chicken for myself.\"\n\"I was only asking what it was.\"\n\"I know. I'm telling you who it's for.\"\nLinh put the money away and checked that everyone had buckled up. Four people had paid her to drive them across the river. She had spent all morning thinking about what to say to the first one. Now all she had to say was, \"Ready?\"\nLinh pulled away from the curb at six. Two streets later, the cars ahead of her stopped. At the end of the road, a sign pointed left. The bridge near the bus stop was still closed for repairs. Everyone had to take the detour to the next bridge."
+    },
+    {
+     "text": "\"Maybe it opens up after the turn,\" said the young man in the back.\nWhen they got to the turn, they could see a long line of red lights all the way up the hill.\nBao checked the time on his phone. Linh saw him do it, but she kept her eyes on the road. There was nowhere else to go.\nIn the back, Mai told the man in the blue shirt that she was thinking of making fish on Friday. He said he would come if she could tell him what time she usually sold out.\n\"Come before your brother,\" she said. \"He always buys enough for two.\"\n\"He tells me you only have one piece left.\"\n\"That's true by the time he's done.\"\nOnce they reached the top of the hill, the cars began to move. The sun was low over the river. For a few seconds, the light came in through the side windows, and everyone in the car went quiet.\nThen Bao's phone made a sound.\n\"It's the cashier at work,\" he said. \"She wants to know if I'm close.\""
+    },
+    {
+     "text": "\"Tell her we can see the other side,\" said Linh.\n\"Can I tell her how far it is from here?\"\nLinh looked at the cars ahead. \"I'd stop at the other side.\"\nBao smiled a little and sent his message. He worked in the back of a grocery store. The woman at the front had to wait for him to come in before she could go home. She had two children, and on Mondays her sister stayed with them until she got back.\n\"She always says it's fine if I'm a few minutes late,\" he said. \"Then I get there and she's already got her coat on.\"\nLinh looked at the clock. They had twelve minutes.\nThe man in the blue shirt got out at the market. The young man got out at the next corner and thanked Linh twice because she had brought him all the way there. Mai lived a few streets past the grocery store, so Bao was the next to get out.\nAt the last light before the store, he put his phone in his pocket. A moment later, he took it out again."
+    },
+    {
+     "text": "\"I can let you out here if you want to walk,\" Linh said.\nBao looked down the street. \"I think I'd have to run.\"\nThen the light changed. Linh pulled into the store lot at one minute to seven. Bao was out of the car as soon as she stopped. Through the front window, Linh saw him lift a hand to the cashier. The woman picked up her bag and came straight out.\nMai leaned forward between the two front seats. \"One minute to spare.\"\n\"I thought we'd have ten,\" Linh said.\n\"I'm sure he was glad to have the one.\"\nOutside Mai's building, Linh put the car in park. Mai picked up her bag, then set it down again and opened it.\n\"Would you take some chicken home?\" she asked. \"There's more than I need.\"\n\"I heard you tell Bao it was all for you.\"\n\"Bao didn't spend all that time trying to get us here.\"\nMai took out a small box and passed it between the seats. It was still warm. Linh could smell the chicken as soon as she took it. She had planned to eat her rice with an egg, if there was an egg."
+    },
+    {
+     "text": "\"See you tomorrow?\" Mai asked.\n\"I'll be at the stop before six.\"\n\"Good. I'll have more to carry tomorrow.\"\nMai shut the door with her hip and went inside. Linh drove home with the box on the seat beside her. While the rice warmed, she took the money out of her pocket and counted it on the kitchen table. She put some aside for gas. Then she sat down and ate the chicken before it got cold.\nThe next evening, Bao was at the stop before Linh. He had bought a banana on his way there and was eating it slowly, as if he had all the time in the world.\n\"You look less worried today,\" she said.\n\"Ask me again on the hill.\"\nThe man in the blue shirt arrived a minute later, and the young man came just after him. Both paid Linh and got into the back. The three of them were talking about the road when a woman came up to Linh's window. She had a white bag that made a soft sound when she put it down at her feet."
+    },
+    {
+     "text": "\"Is this the ride across the river?\" the woman asked. \"My neighbor said there might be a seat.\"\nLinh looked in the back. The space beside the man in the blue shirt was still open.\n\"One seat left,\" she said.\nThe woman let out a long breath. \"Oh, good. I've been standing at the other stop for twenty minutes. I thought the bus driver just couldn't see me.\"\n\"It's twenty,\" Linh said.\nThe woman pulled a fifty out of her pocket. \"Can you give me change?\"\nLinh could. She had brought some small bills from home because everyone had happened to have the right money the day before. She gave the woman thirty, and the woman stood by the window while she counted it.\n\"Do you need a receipt?\" Linh asked. She had a little book of blank ones in the car.\n\"No, thanks. Can you let me out at the market?\"\n\"That's my stop, too,\" said the man in the blue shirt. He got out so she could get in. She picked up her bag, thanked him, and took the last seat. As he climbed back in, she pulled the bag into her lap to give him room."
+    },
+    {
+     "text": "Linh put the fifty with the rest of the money. Then she looked down the street toward Mai's stall. The end of the street was clear, and so was the sidewalk. She remembered what Mai had said about having more to carry.\nIt was still a minute before six. The woman in the back opened her bag, took out a bottle of water, and offered it to Bao when she saw him looking at it.\n\"I'm all right, thanks,\" he said. He had finished his banana, and he held the skin in one hand, looking for somewhere to put it. Linh gave him an empty paper bag from the door.\nThen she saw Mai. She was walking as fast as she could with a heavy bag in each hand. Every few steps she stopped and changed the way she held them. When she saw the car, she called out, \"I'm coming!\"\nLinh opened her door. Mai came up beside her and set both bags on the sidewalk. Her hands stayed closed for a second after she put them down.\n\"One of them's just boxes,\" she said, breathing hard. \"It can go in the back.\"\nShe bent to look through the window. The woman with the bottle moved her bag off her lap. There was no space beside her.\nMai stood up again. \"I thought you were saving me a seat.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "dashboard",
+     "def": "The part of a car below the front window that shows how fast you are going."
+    },
+    {
+     "word": "apron",
+     "def": "Something you wear over the front of your clothes to keep them clean."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between a street and the place where people walk."
+    },
+    {
+     "word": "detour",
+     "def": "A different way to go when the usual road is closed."
+    },
+    {
+     "word": "cashier",
+     "def": "A person who takes your money when you buy something in a store."
+    },
+    {
+     "word": "receipt",
+     "def": "A piece of paper that shows what you paid for."
+    }
+   ],
+   "read_aloud": "Once they reached the top of the hill, the cars began to move. The sun was low over the river. For a few seconds, the light came in through the side windows, and everyone in the car went quiet.\nThen Bao's phone made a sound.",
+   "questions": [
+    {
+     "q": "How much did Linh ask each person to pay?",
+     "choices": [
+      "Ten",
+      "Twenty",
+      "Fifty",
+      "Eighty"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Linh take the road to the next bridge?",
+     "choices": [
+      "Bao wanted to see the river.",
+      "Mai lived on the hill.",
+      "The market had moved.",
+      "The bridge near the stop was closed."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "When did Bao get to work?",
+     "choices": [
+      "One minute before seven",
+      "Ten minutes before seven",
+      "Right at seven",
+      "Ten minutes after seven"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who took the last seat the next evening?",
+     "choices": [
+      "Mai",
+      "The cashier",
+      "A woman with a white bag",
+      "The young man's brother"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai think Linh had done for her?",
+     "choices": [
+      "Bought her dinner",
+      "Saved her a seat",
+      "Taken her bags home",
+      "Called her at work"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Twenty for a seat",
+    "Four riders pay",
+    "Slow road uphill",
+    "Bao just in time",
+    "Last seat sold",
+    "Mai expected a seat"
+   ],
+   "dictation": [
+    "Mai came up beside her and set both bags on the sidewalk.",
+    "Tonight she was thinking about what to say when someone asked how much a seat cost.",
+    "She had two children, and on Mondays her sister stayed with them until she got back."
+   ]
+  },
+  {
+   "id": "s5-u72-c3",
+   "n": 3,
+   "title": "Five More Minutes",
+   "pages": [
+    {
+     "text": "Linh looked at the back seat. The woman who had just paid was sitting by the door, with both hands on her bag. There was no room for Mai or for either of the heavy bags she had set down by the curb.\n“I thought you were saving me a seat,” Mai said again, more softly this time.\n“You should have called me,” Linh said. “When you didn't come, I thought you'd found another ride.”\n“I was coming. I could see your car from my stall.” Mai looked down at her bags. “I just couldn't get away.”\nThe woman by the door reached for the handle. “I can get out if you need me to.”\n“Please stay,” Mai said. “You've paid.”\nLinh could feel everyone waiting for her to say something. Behind Mai, water was still falling from the roof of the bus stop. It fell into one little puddle, drop after drop.\n“I'll save you a seat tomorrow,” Linh said. “You can sit up front, where there's room for one of your bags at your feet.”\nMai looked at her. “Even if I'm a little late?”"
+    },
+    {
+     "text": "“I'll wait,” Linh said.\nSomeone called Mai's name from across the street. It was a man who sold hot rice near her stall. He had a phone in one hand. Mai went over to talk to him. A moment later she turned back and called, “Go on. His sister can take me when she comes for him.”\nLinh watched Mai pick up the two bags, one at a time. She wanted to get out and help, but Mai was already across the street before Linh could open her door.\n“Ready?” Bao asked from the back seat.\nLinh nodded and put both hands on the wheel. The seat beside her was full. The woman there was holding a warm bag of food for her son. The smell reminded Linh that she hadn't eaten since noon.\nShe dropped Bao at work with three minutes to go. He leaned in through the open window after he got out.\n“Same time tomorrow?” he asked.\n“Six,” she said.\n“Good. I can take my time walking over, then.”\nHe shut the door with a little push, and Linh heard what she'd just told him."
+    },
+    {
+     "text": "The next evening, Linh got to the stop while there was still a little sun on the river. She dried the front seat with a cloth. It was damp where someone had sat in wet pants that morning. Then she put the cloth away and moved her own bag to the back so Mai could put hers on the floor.\nBao came down the street eating a piece of bread. Two other riders were already in the back. One of them held his knees close together to leave Bao a little more room.\nBao opened the front door. “Can I sit here today?”\n“I told Mai she could have that seat.”\n“All right.” He shut the door and got into the back. “Is she on her way?”\nLinh looked across the street. She could see the top of Mai's head and a white cloud of steam rising from a big pot. Then a man stepped up to buy something, and Mai was out of sight.\n“She knows we're here,” Linh said. She raised a hand in case Mai looked up. The man at the stall raised his hand back."
+    },
+    {
+     "text": "At six, Bao folded the paper from his bread into a small square. He put it in his pocket and looked at the clock on the dashboard.\n“Should I go and get her?” he asked.\n“Five more minutes,” Linh said. “She'll be here.”\nWith the windows down, they could hear Mai ask someone if he wanted more rice. After that, they heard her laugh. Linh knew that laugh. Mai used it when a person had told her the same joke too many times and she still wanted him to feel welcome.\nOne of the riders got out to make a call. He stood by the front of the car and said, “Have dinner. I'll eat when I get there.” Then he got back in and gave Bao an easy smile.\nBao looked at the clock again. “The boss asked me to come in a little early if I could. There's a big order to get out.”\n“You start at seven, though, right?”\n“Yes,” Bao said. “Seven is when I'm already meant to have my work shoes on.”\nLinh picked up her phone and called Mai. Across the street, nobody looked up."
+    },
+    {
+     "text": "At six past six, Mai came out from behind the stall with one bag in her hand. She set it down next to a chair, went back for the other one, and then bent to pick up something that had fallen.\n“She sees us,” Linh said. Mai had looked up at last. Linh pointed to the front seat, and Mai held up a finger.\nBao leaned forward. “How long does it take from here?”\n“Yesterday it took less than an hour.”\n“It was six when we left yesterday.”\nLinh looked at the empty seat. She could see the dark line her cloth had left across it. She had told Mai she would wait. She had told Bao they would leave at six. Both things had been easy to say when she was only looking at one of them.\n“Five more minutes,” she said.\nBao sat back. He kept his eyes on the clock. Linh wanted him to look out the window or start talking about his work again. Then she saw that his hands were still in his lap, holding the little square of paper he'd taken out of his pocket."
+    },
+    {
+     "text": "Mai got to the car at twelve past six. She was breathing hard, and one of the bags hit the side of the car when she tried to open the door.\n“Here, let me,” Linh said. She got out and put the bigger bag in the back. By the time she sat down again, Mai had the other one between her feet and both hands around it.\n“Thank you for waiting,” Mai said.\nLinh checked the road and pulled away. In the mirror, she saw Bao turn his head to look out the window.\nThey went past the closed bridge and took the long road along the river. For the first few minutes they moved well. Mai told Linh there were two pieces of sweet cake in her bag and asked if she wanted one.\n“Later, maybe,” Linh said.\nAhead, red lights came on in both lanes. Linh put her foot on the brake. A horn sounded somewhere far ahead. The cars in front of them moved a little, then stopped again.\nMai looked down at the bag between her feet. “Who else wants cake?” she asked. One of the riders said he'd take a piece."
+    },
+    {
+     "text": "At half past six they were still on the same road. Bao took out his phone and made a call. Linh could hear a man talking on the other end, but she couldn't make out the words.\n“Yes, I'm on my way,” Bao said. Then he was quiet for a while. “I know. My shoes are in my locker. Can you get them out for me?”\nWhen the call ended, Linh asked, “What did he say?”\n“He'll put them by the door.” Bao slid the phone into his pocket. “He asked if he should do that every night now.”\nMai turned in her seat. “Bao, I didn't know you had to be there so soon.”\n“I have to be there at seven every night,” he said. He spoke so quietly that Linh almost missed it.\nThe next light turned green. Two cars got through before it turned red again. Linh could see a small store on the corner. A woman came out with a bag of eggs and walked past them. By the time Linh reached the corner, the woman had turned onto another street and gone home."
+    },
+    {
+     "text": "At eight past seven, Linh stopped outside Bao's work. Through the open entrance she could see two men lifting a box onto a long table. A pair of black shoes stood by the door.\nBao had his money ready in his hand. Linh shook her head.\n“Keep it tonight,” she said.\nHe looked at the money for a second. Then he put it on the seat beside him. “You drove me here,” he said, and got out.\nOne of the men at the table looked up. Bao picked up his shoes and went inside. He was already pulling at one of the laces as he walked.\nWhen Linh dropped off the two other riders, they thanked her and went home. Mai was the last to get out. She leaned down to pick up her bag, then sat up again.\n“I can get another ride tomorrow,” she said.\n“Can you?” Linh asked.\nMai looked out at the door of her building. “I found one yesterday.”\nLinh got out to help her with the bags. This time Mai let her carry the bigger one as far as the door."
+    },
+    {
+     "text": "By the time Linh got home, the rice she'd cooked that morning was cold. She warmed it up and sat down to eat. There was a piece of sweet cake on the table. Mai had put it in her hand when they said good night.\nHer phone rang just as she picked up her spoon. It was Bao. She could hear people talking behind him, and then a door closed and it got quieter.\n“Did you get your shoes on in time to help with the order?” she asked.\n“Yes. They'd started. I took over for the man who stayed to help.”\nLinh put her spoon down. “How long did he have to stay?”\n“Just a few minutes. His daughter was waiting for him outside.” Bao was quiet for a moment. “Linh, I need to know about tomorrow.”\nShe nearly said six. It was the time she'd given him the night before, and the time she'd been at the stop today. She could hear Bao waiting on the other end of the line.\n“What time does the car really leave?” he asked."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "damp",
+     "def": "a little wet"
+    },
+    {
+     "word": "steam",
+     "def": "the white cloud you see rise from very hot water"
+    },
+    {
+     "word": "lane",
+     "def": "one part of a road wide enough for a row of cars"
+    },
+    {
+     "word": "brake",
+     "def": "the part of a car that makes it slow down or stop"
+    },
+    {
+     "word": "horn",
+     "def": "the part of a car that makes a loud sound when the driver presses it"
+    },
+    {
+     "word": "locker",
+     "def": "a small space with a door and a lock where you keep your things"
+    },
+    {
+     "word": "entrance",
+     "def": "the place where you go into a building or room"
+    },
+    {
+     "word": "laces",
+     "def": "the strings you pull and tie to keep your shoes on"
+    }
+   ],
+   "read_aloud": "Linh looked at the empty seat. She could see the dark line her cloth had left across it. She had told Mai she would wait. She had told Bao they would leave at six. Both things had been easy to say when she was only looking at one of them.",
+   "questions": [
+    {
+     "q": "What does Linh tell Mai she should have done?",
+     "choices": [
+      "Left her bags at work",
+      "Called Linh",
+      "Paid the woman",
+      "Waited across the river"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which seat does Linh save for Mai the next day?",
+     "choices": [
+      "The middle seat",
+      "Bao's usual seat",
+      "A seat at the bus stop",
+      "The front seat"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What time does Mai reach the car the next evening?",
+     "choices": [
+      "Twelve past six",
+      "Six o'clock",
+      "Half past six",
+      "Eight past seven"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Bao do with his money when he gets out?",
+     "choices": [
+      "He gives it to Mai.",
+      "He puts it in his shoe.",
+      "He leaves it on the seat.",
+      "He puts it in his pocket."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Bao want to know when he calls Linh?",
+     "choices": [
+      "Where his shoes are",
+      "When the car really leaves",
+      "How much the ride costs",
+      "Who brought the cake"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh promises Mai a seat",
+    "Bao watches the clock",
+    "Five more minutes",
+    "Mai gets there late",
+    "Traffic makes Bao late",
+    "Bao asks when they leave"
+   ],
+   "dictation": [
+    "At six, Bao folded the paper from his bread into a small square.",
+    "Mai got to the car at twelve past six.",
+    "At eight past seven, Linh stopped outside Bao's work."
+   ]
+  },
+  {
+   "id": "s5-u72-c4",
+   "n": 4,
+   "title": "Two Times on the Sign",
+   "pages": [
+    {
+     "text": "At five the next afternoon, Linh went to Mai's stall. She found Mai on her knees, pulling empty food boxes out from under the table. There was a little chair by the wall. Linh sat on it and waited until Mai stood up.\n“Do you have a minute?” Linh asked.\n“If you hold this.” Mai gave her a box and bent down for another one.\n“Bao called me last night. He wanted to know when we leave.”\n“Six,” Mai said.\n“That's what I told him on Monday. Yesterday it was twenty past.”\nMai took the box back. She set it down hard enough to make both of them look at it.\n“I know he was late,” she said. “I heard him on the phone with his boss.”\nLinh had come to tell Mai to close ten minutes earlier. She had even worked out how to say it without sounding like a teacher. Now, looking at all the boxes on the floor, she asked a different question.\n“What happens here after six?”\nMai pulled the little chair closer with her foot. “Yesterday? Nothing. That was the trouble.”"
+    },
+    {
+     "text": "Mai picked up a small blue box. “See the name on the bottom? That's the man who brings my food in the morning. He comes back for the empty boxes at night.”\n“Can't you leave them here for him?”\n“I did that once. Two were gone when he got here. I had to pay for both.” She turned the box over in her hands. “Now I stay until he comes. He says he'll be here at six, but he has other stops.”\n“Does he ever come early?”\nMai looked up. “Would I be telling you all this if he came early?”\nLinh laughed, and after a moment Mai did too. Then Mai let out a long breath.\n“Yesterday I had my bags on my arm while I waited. I thought if I stood there ready to go, he might come faster.”\n“What time did he come?”\n“About ten past. Then we had to count the boxes. Then I had to get to you.”\nLinh looked down the street toward the stop. With two heavy bags, it was a longer walk than it looked."
+    },
+    {
+     "text": "Linh bought a bowl of soup and ate it on the little chair while Mai served two more people. She took the back of an old receipt from her pocket and wrote down the time she had picked up Bao on Monday. Then she crossed it out. Monday had been slow because she'd stopped twice after they crossed the river.\n“Where did Bao get out yesterday?” Mai asked, looking over her arm.\n“Right at the door to his work. I should have been doing that all week. It only takes a minute to turn in.”\nLinh knew a short way back from Bao's work. If the other riders were happy to get out near the old bus stop on that side of the river, she could drop them off first. Then she could take Bao to the door and come straight back.\n“Say I get him there at half past six,” she said. “I could be back a little before seven.”\nMai picked up the empty soup bowl. “Back here?”\n“Here. Then I go across again.”\n“With me?”\n“With you and anybody else who wants to go at seven.”"
+    },
+    {
+     "text": "Mai put the bowl down again. “That's a lot of driving. What if it's only me at seven?”\n“Then I find out what it costs to take only you.” Linh folded the receipt and put it back in her pocket. “I'll try it for a week. If I can't pay for the gas, we'll talk.”\nLinh called Bao while Mai counted the money she had made that day. He answered on the third ring.\n“Six,” Linh said. “I'm leaving at six today. I'll take you to the door again.”\n“Should I tell my boss I'll be early?”\nHer hand went to her pocket, where she could feel the little piece of paper. “Tell him you'll be there by seven.”\n“All right,” he said. “I can be at the stop by ten to six.”\nAfter she hung up, Linh sent a message to the two other people who had said they were coming that evening. She gave them both times and asked which ride they wanted. One of them wrote back right away. He wanted six. The other phone stayed quiet."
+    },
+    {
+     "text": "Mai found a clean piece of cardboard in a crate under the table. Linh borrowed her black marker and wrote TWO RIDES ACROSS THE RIVER at the top. Under that she wrote 6:00 and 7:00, one under the other, in numbers as wide as her hand.\n“You'd better put ‘leaves’ next to those,” Mai said. “People here see six on my sign and think they can still buy soup at five past.”\n“You sell it to them, though.”\n“If there's any left.” Mai smiled. “That's my problem.”\nLinh added LEAVES before each time. At the bottom she wrote the name of the stop, her phone number, and CALL OR SEND A MESSAGE TO SAVE A SEAT. Then she held the sign against the front of the stall while Mai put tape along the top.\n“Can you read it from the street?” Mai asked.\nLinh went out to look. A man on his way home slowed down and read it too.\n“Will you be doing this tomorrow?” he asked.\n“If all goes well tonight,” Linh said. She could see both times from where she stood."
+    },
+    {
+     "text": "When Linh came back to the stall, Mai was making a stack of the last empty boxes. She put the blue one on top.\n“Seven for me, please,” she said.\n“Hold on.” Linh opened a note on her phone. She put Mai's name under seven. Under six she had Bao and the man who had answered her message. She had sent the other message to a man who had ridden with her almost every night. He usually came a few minutes before six and had the right money ready in his hand.\n“Are you putting his name down too?” Mai asked.\n“I'll wait till he tells me which time he wants.”\nMai looked at her work table. It was nearly six, and there was still a wet cloth and a pile of spoons on it. She picked up the cloth.\n“You know what I'm going to do after the boxes go?” she said. “I'm going to sit down and drink a whole cup of tea.”\n“You can drink it in the car if you have to.”\n“I know. That's where I drank it yesterday. It was still too hot. We went over a hole in the road and I burned my chin.”"
+    },
+    {
+     "text": "At ten to six, Bao was at the stop with a small paper bag. He got into the front seat and set the bag on his knees.\n“What's that?” Linh asked.\n“Dinner. I usually buy something when I get there, but I didn't want to come this early and stand here thinking about food.” He opened the bag and looked inside. “My wife says I can share if you're hungry.”\n“Tell her I had Mai's soup.”\nThe other man came and took a seat in the back. When Linh asked where he wanted to get out, he said the old bus stop was fine. He could walk from there. Linh looked at the clock. It was three minutes to six. From the car she could see the corner where people coming from the market crossed the street.\nBao took a bite of his dinner. Linh checked her phone once more and set it down. There was room for another person in the back. For most of the week, an empty seat had made her think about the money she could be making. Now she found herself looking at the clock."
+    },
+    {
+     "text": "A minute later a small truck passed them and pulled up by Mai's stall. The man who collected the boxes got out. Mai came around the table with the blue box in her hands, and the two of them started to count. She saw Linh looking and lifted a hand. Then she went on counting.\nBao folded the top of his paper bag. “Is that the man we're waiting for?”\n“That's the man Mai's waiting for,” Linh said. “She's coming at seven.”\nFrom the back seat the other rider leaned forward a little. “Do I need to call every day?”\n“You can tell me now if you want six tomorrow,” Linh said.\n“I'll tell you when I get out. I have to check with my son first.” He sat back. “He's cooking tomorrow. Sometimes that means I should come home early. Sometimes it means I should give him another hour.”\nBao laughed. Linh looked up at the corner again. The man she had sent the second message to had just come around it. Even from here she knew him by the way he carried his jacket over one arm."
+    },
+    {
+     "text": "The clock in the car changed to six. The man was still halfway down the street. He saw Linh's car and lifted his hand, the way he did every evening. Linh put her hand on the wheel. She could wait for him. It would only take a minute if he walked fast.\nBao had his dinner on his knees and his eyes on the road. He hadn't asked her the time once. Linh thought about the way he'd sounded on the phone the night before. He had asked his question slowly, as if he wanted to be sure there was no other way to hear it.\nLinh started the car. She lifted her hand to the man as she pulled into the road. In the mirror she saw him take two quick steps. Then he slowed down. He was still too far away for her to see his face well.\nAt the corner she had to wait for a woman on a bike. For a moment she could still see the stop in her mirror. Then the woman passed, Linh turned, and the stop was gone."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cardboard",
+     "def": "Thick, hard paper often used to make boxes."
+    },
+    {
+     "word": "crate",
+     "def": "A strong box used to carry things."
+    },
+    {
+     "word": "marker",
+     "def": "A pen that makes thick lines."
+    },
+    {
+     "word": "tape",
+     "def": "A long, thin piece of material that sticks to things."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things set one on top of another."
+    }
+   ],
+   "read_aloud": "Mai picked up a small blue box. “See the name on the bottom? That's the man who brings my food in the morning. He comes back for the empty boxes at night.”\n“Can't you leave them here for him?”\n“I did that once. Two were gone when he got here. I had to pay for both.”",
+   "questions": [
+    {
+     "q": "Why does Mai stay at her stall after six?",
+     "choices": [
+      "She waits for a food order.",
+      "She waits for the man who takes the boxes.",
+      "She counts money with Bao.",
+      "She waits for Linh to eat."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Linh plan to drop Bao off?",
+     "choices": [
+      "At Mai's stall",
+      "At his house",
+      "At the old bus stop",
+      "At the door to his work"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What two times does Linh put on the sign?",
+     "choices": [
+      "Six and seven",
+      "Five and six",
+      "Six and six thirty",
+      "Seven and eight"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How can people save a seat?",
+     "choices": [
+      "Pay Mai for a seat.",
+      "Write on the sign.",
+      "Call or send a message.",
+      "Leave a bag in the car."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the man with the jacket doing when Linh leaves?",
+     "choices": [
+      "He is buying soup.",
+      "He is walking toward the stop.",
+      "He is getting into the truck.",
+      "He is sitting in the back."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai's empty boxes",
+    "Two trips across",
+    "Bao's door at work",
+    "Both times on cardboard",
+    "Save seats by phone",
+    "Linh leaves at six"
+   ],
+   "dictation": [
+    "He got into the front seat and set the bag on his knees.",
+    "Bao had his dinner on his knees and his eyes on the road.",
+    "A man on his way home slowed down and read it too."
+   ]
+  },
+  {
+   "id": "s5-u72-c5",
+   "n": 5,
+   "title": "Room for One More",
+   "pages": [
+    {
+     "text": "By the time Linh got back to the bus stop, the rain had slowed to a drizzle. Mai was under the roof with her two bags. The man Linh had seen walking toward the stop at six was there, too. He had one of Mai's bags between his feet.\n\"I saw you go,\" he said.\nLinh turned off the car. \"I saw you coming.\"\n\"I waved.\"\n\"I saw that, too.\"\nFor a moment, the only sound was the rain on the roof. Then the man gave a little laugh. \"Well, I should have walked faster. I thought that if you saw me, you'd wait.\"\n\"I almost did,\" Linh said.\nMai held up her phone. \"He came to my stall, so I showed him the sign. He put his name down for this ride. Check your messages.\"\nLinh looked. There it was, right below a message from Bao that said he'd made it to work with time to eat.\n\"You've got a seat,\" she told the man.\nHe picked up Mai's bag again. \"Good. I was hoping the seat came with a place to put this.\""
+    },
+    {
+     "text": "Linh opened the back of the car. The man set both bags inside, and Mai leaned over to pull one of them up straight.\n\"What's in there?\" he asked. \"A chair?\"\n\"A pot,\" Mai said. \"You can carry it all the way to my door if you want to find out how big it is.\"\n\"I think I've learned enough.\"\nWhen they got in, Linh looked at the clock. They had two minutes before six fifty. Nobody asked her to leave early. Mai took a drink of water. The man called home and told someone to go ahead and eat.\nAt six fifty, Linh pulled away. At the first red light, there was a rattle from the back of the car.\n\"My pot,\" Mai said. \"I forgot to put a cloth between it and the lid.\"\nThe car went quiet when Linh stopped. Then the light changed, and the pot started up again.\n\"At least we know it's still back there,\" the man said.\nMai laughed so hard that when she tried to take another drink, she had to put the bottle down."
+    },
+    {
+     "text": "The next afternoon, Linh went to Mai's stall before the dinner crowd came. A woman was reading the sign beside the table. She pointed at the second time.\n\"Could you pick me up at seven instead?\" she asked Linh. \"I get off work at six fifty. It only takes ten minutes to get here.\"\nLinh knew where the woman worked. On a good day, it might take eight minutes. On a bad day, it could take fifteen. She could almost hear herself saying, Five more minutes.\n\"I leave at six fifty,\" she said. \"If you get off early one day, send me a message. I'll tell you if there's a seat.\"\nThe woman read the sign again. \"I get off at six on Wednesdays. Can I save a seat for next Wednesday?\"\n\"You can.\"\nWhen the woman left, Mai handed Linh a warm paper bag. There was a piece of hot bread inside.\n\"You looked like you needed something to eat,\" she said.\nLinh took a bite. She had been so ready for the woman to be angry that she'd forgotten she was hungry."
+    },
+    {
+     "text": "On Wednesday, the man who picked up Mai's empty food boxes was late. By six thirty, Mai had washed her hands twice. Her bags were ready by her feet, but the boxes still sat on the table.\nShe called Linh. \"If he doesn't come soon, give my seat away.\"\n\"I'm on my way back,\" Linh said. \"You've still got twenty minutes.\"\nMai put down the phone. She had spent so many nights watching the clock that she didn't know what to do with twenty minutes. She poured herself a cup of tea and sat on the little chair behind the table. The tea was usually cold by the time she got to it. Tonight she had to blow on it.\nThe man came at six forty. By then, Mai had made a place for the boxes by the road so he could put them straight into his truck.\nShe walked to the bus stop with a bag on each arm. When she got there, Linh was still across the street, waiting to turn. Mai set her bags down. It felt good to be the one who was early."
+    },
+    {
+     "text": "By Friday, Bao had found a place to eat before work. There was a short wall by the door where Linh dropped him off. He could sit there with his food and watch the sky get dark. Before the new schedule, he had sometimes eaten half his dinner while he walked and put the rest away when he reached the door.\nThat night, he got out of the car and shut the door. Then he opened it again.\n\"I forgot to tell you,\" he said. \"My boss asked if I'd like to start ten minutes early next week.\"\n\"Do you want to?\"\n\"I do. Then I can go home ten minutes early. My wife might still be up.\"\n\"Will you have time to eat?\"\nBao held up the bag on his lap. \"Depends how fast I can eat two eggs.\"\nHe stepped back and shut the door. As Linh drove off, she saw him sit on the wall and open his bag. He had made it to work on time every night that week. Now he was asking for an earlier start."
+    },
+    {
+     "text": "At the end of the week, Linh sat in her car outside her home and counted the money from the two rides. She had kept it in an envelope in the little door beside her seat. Some nights the car had been full. On Thursday, Mai had been the only passenger on the second trip. Linh had wondered what the numbers would look like when she put them all together.\nShe counted out what she had paid for gas. Then she counted what was left. There was enough to buy food for the next few days, with a little left over. She counted it again because she liked coming to the same number twice.\nHer phone rang. It was Mai.\n\"Did I leave a spoon in your car?\" she asked.\nLinh turned on the light. There, on the floor behind her seat, was a big metal spoon.\n\"How did that get out of your bag?\"\n\"It gets out of everything,\" Mai said. \"Put it in the front, will you? I'll get it Monday.\"\nLinh set the spoon beside the envelope. Then she took the envelope inside."
+    },
+    {
+     "text": "On Monday morning, the bridge opened. Linh found out when she heard the bus go past Mai's stall. She knew the sound before she looked up. It had been weeks since she'd heard it on that side of the river.\nBy five thirty, three people had sent messages to say they were going back to the bus. One of them could get off right by her house. Another had a bus pass that was still good. The man who had missed the first six o'clock ride came by to tell Linh himself.\n\"My wife takes the bus home,\" he said. \"Now we can go together again.\"\n\"Will she carry your bag?\" Mai asked.\n\"She'll give me hers.\"\nHe bought something hot to take home and went to wait at the stop. Linh watched him lift his hand as the bus came around the corner. The bus stopped, and he climbed in.\nWhen she looked at her phone again, Bao's name was the only one left for six. She put the phone in her pocket and went to help Mai move a pot off the table."
+    },
+    {
+     "text": "Bao came down the street a little before six. He saw Linh by the car and looked through the open window at the empty seats.\n\"Is it just me today?\" he asked.\n\"So far.\"\nHe put his dinner on the front seat. Across the street, two people were waiting for the bus. One of them looked down the road, then took a step out to see a little farther. Bao watched for a moment.\n\"Could you keep the six o'clock ride?\" he asked. \"The bus is fine, but from its stop I still have to walk all the way around to the door at work. You take me right there.\"\n\"Would you ride every day?\"\n\"Every day I work. I'll send you my days on Sunday. Then you'll know when to expect me.\"\nLinh could take the bridge now. She would spend less on gas and get home earlier. She looked at Bao's bag of food on the seat. She thought of him sitting on the wall, eating his dinner while it was still warm.\n\"All right,\" she said. \"Six o'clock. Send me your days.\""
+    },
+    {
+     "text": "Linh went back to the stall for the spoon. Mai had her hands in a bowl of water. Linh set the spoon on the table and told her what Bao had asked.\n\"I'll keep six on the sign,\" Linh said. \"And I'll come back at six fifty whenever somebody saves a seat. With the bridge open, I can be home in time for dinner even on those nights.\"\n\"What about tonight?\" Mai asked.\n\"Are your bags heavy?\"\nMai looked down. There was one small bag under the table. She picked it up with two fingers. \"I'll live.\"\nLinh was opening her car door when Mai stuck her head out of the stall and called, \"Save me a seat on Fridays. My bags are always heavy on Fridays.\"\n\"Send me a message!\" Linh called back.\nBao moved his dinner off the front seat so Linh could get in without knocking it over. Her phone lit up just as the clock changed to six. She looked down and saw Mai's name and one word underneath it. Friday.\nLinh sent back, Room for one more. Then she started the car."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "drizzle",
+     "def": "Very light rain with very small drops."
+    },
+    {
+     "word": "rattle",
+     "def": "A sound made when hard things hit each other again and again."
+    },
+    {
+     "word": "schedule",
+     "def": "A plan that shows when things will happen."
+    },
+    {
+     "word": "envelope",
+     "def": "A flat paper cover that can hold a letter or money."
+    },
+    {
+     "word": "passenger",
+     "def": "A person who rides in a car, bus, or train."
+    }
+   ],
+   "read_aloud": "Mai put down the phone. She had spent so many nights watching the clock that she didn't know what to do with twenty minutes. She poured herself a cup of tea and sat on the little chair behind the table. The tea was usually cold by the time she got to it. Tonight she had to blow on it.",
+   "questions": [
+    {
+     "q": "How did the man save a seat on the second ride?",
+     "choices": [
+      "He sent Linh a message.",
+      "He paid Bao for a seat.",
+      "He left a bag in the car.",
+      "He waved at the bus."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mai do while she waited for the man who picked up her boxes?",
+     "choices": [
+      "She made dinner.",
+      "She called Bao.",
+      "She drank some tea.",
+      "She took the bus."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Linh find when she counted the week's ride money?",
+     "choices": [
+      "She had lost the money.",
+      "She could pay for gas and had money left.",
+      "She had just enough for gas.",
+      "She had to borrow money for gas."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Bao ask Linh to keep the six o'clock ride?",
+     "choices": [
+      "He wanted to cross the old bridge.",
+      "He wanted to carry Mai's bags.",
+      "The bus left too early.",
+      "Linh took him right to work."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mai ask Linh to save her a seat on Fridays?",
+     "choices": [
+      "Her bags were heavy on Fridays.",
+      "She had to be at work by seven.",
+      "Her stall was closed on Fridays.",
+      "She wanted to eat with Bao."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "The man saves a seat",
+    "Mai closes in time",
+    "Bao gets to work",
+    "Money left after gas",
+    "The bridge opens",
+    "Mai asks for Fridays"
+   ],
+   "dictation": [
+    "She counted it again because she liked coming to the same number twice.",
+    "She poured herself a cup of tea and sat on the little chair behind the table.",
+    "As Linh drove off, she saw him sit on the wall and open his bag."
+   ]
+  }
+ ]
+}

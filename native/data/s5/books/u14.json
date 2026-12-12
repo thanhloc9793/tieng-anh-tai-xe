@@ -1,0 +1,642 @@
+{
+ "unit": 14,
+ "title": "Room at the Table",
+ "kind": "Family story",
+ "names": [
+  "Mia",
+  "Ben",
+  "Rosa"
+ ],
+ "keys": [
+  "A smaller kitchen",
+  "The old family table",
+  "Soup on the floor",
+  "Pencil marks underneath",
+  "Marks on a board",
+  "Rosa gets the table",
+  "A little folding table",
+  "Dinner by the window"
+ ],
+ "journal": [
+  "Why does Mia want to keep the table?",
+  "Write about a time you had to change your route while driving for work in your city.",
+  "Why does Mia want to save the pencil marks?",
+  "Think of a place you often pass while driving for work in your city. What do you remember about it?"
+ ],
+ "opinion": [
+  "Do you think Mia is right to try to keep the table? Why?",
+  "Do you think it helps Mia to hear that her dad misses their old home too? Why?",
+  "Do you think copying the marks onto a board is a good idea? Why?",
+  "Do you think Mia will enjoy seeing another family use the table? Why?"
+ ],
+ "summary_prompt": "Tell the story in your own words, from the move to the family's first dinner by the window.",
+ "model_summary": "Mia moves to a new apartment with her dad and her little brother, Ben. She wants to keep their old kitchen table, but it takes up too much room. When Ben tries to walk past it, he spills his soup. Later, Ben shows Mia the pencil marks under the table that show how much they have grown. Their dad helps Mia copy the marks onto a board. Mia gives the table to Rosa, who lives downstairs and needs one for her family. Mia and Ben find a little folding table in the closet. That night, their family eats dinner by the window, with the board hanging by the door.",
+ "chapters": [
+  {
+   "id": "s5-u14-c1",
+   "n": 1,
+   "title": "The Tape on the Floor",
+   "pages": [
+    {
+     "text": "On their last night in the old apartment, Mia ate an egg at the kitchen table. Her plate was the last one left out. Ben had already packed his, so he ate from the pan.\n“Mine stays warm this way,” he said.\n“You can wash the pan that way, too,” Dad said.\nBen took another bite and looked as if he was thinking hard about it.\nThere were boxes where the chairs usually went. Dad had written KITCHEN on three of them. Mia could see her own writing on a smaller box. It said OPEN FIRST. She had put three cups and a bag of cookies in it. She knew what they would need after carrying boxes all day.\nTomorrow they would sleep in the new apartment. Dad had let them pick which wall their beds would go against. Mia had picked the one by the window. Now she looked at the table. She knew which side she wanted to sit on there, too.\n“Dad,” she said, “where will our table go?”\nDad set his cup down. “I tried to find a place for it when I went over to get the keys.”"
+    },
+    {
+     "text": "“By the kitchen window?” Mia asked.\n“Come here,” Dad said. “I'll show you.”\nHe got a roll of blue tape from the top of a box. Ben took his feet off a chair so Dad could move it out of the way.\n“Can I do some?” Ben asked.\nDad gave him the end of the tape. “Hold that down with your thumb.”\nDad had written down how big the new kitchen was. He looked at the numbers on a piece of paper and put four lines of tape on the floor. He left a space in one line for the door.\nMia looked at the blue lines. All four fit between the sink and the table in their old kitchen.\n“Is that the whole room?” she asked.\n“That's it.” Dad put his foot inside the blue lines. “And this part here is where you have to stand to open the fridge.”\nMia took the empty cardboard box by the wall and set it inside the lines. “Say this is the table.”\n“I'd like that table,” Ben said. “If you spill your milk on it, you can just get a new box.”"
+    },
+    {
+     "text": "Dad put a short piece of tape on the floor at each end of the box. The pieces stuck out a long way.\n“That's how much longer our table is,” he said.\nOne piece of tape went right across the space for the door. Mia tried to walk through without stepping on it. She had to turn sideways, and even then her foot came down on the tape.\n“Could we turn the table the other way?” she asked.\nDad turned the box and moved the two short pieces. This time the door was clear, but one end of the table would be right in front of the fridge.\n“How would we get the milk out?” Dad asked.\n“Ben could go under the table and get it,” Mia said.\n“Ben is busy,” said Ben.\nBy the time Mia looked up, Ben was on his hands and knees. She watched him crawl under the real table. His socks were the last things to go.\n“You forgot to tell the table we're moving,” he said.\nDad sat down on the chair Ben had moved. For a moment Mia thought he was going to laugh. Instead, he put his hand flat on the table."
+    },
+    {
+     "text": "“I guess I did,” he said.\nMia looked at the little scratch near his hand. She had made it last winter when she tried to cut an apple without a plate. Dad had finished cutting the apple for her. Then he'd turned two of the pieces into teeth and made her laugh so hard she'd had to sit down.\n“What happens if it can't come?” she asked.\n“We'll have to find someone who can use it,” Dad said. “We can leave it here for a day or two while we work that out.”\nMia tried to picture the kitchen with only the table in it. She wished she hadn't asked.\nMia got down on the floor and slipped under the table beside Ben. He pulled in his knees to make room for her.\n“Did you tell it?” she asked.\n“Yes,” he said. “I told it about the window.”\nFrom down there, Mia could see Dad's shoes and the blue lines on the floor. A little bit of tape had come up where she'd stepped on it.\n“Can we try it in the kitchen tomorrow?” Mia asked Dad."
+    },
+    {
+     "text": "Dad bent down until she could see his face. “You saw where the door was.”\n“I know. I just want to see it with the real table.”\nDad looked at her for a moment. “We'd have to get it through the door first.”\nMia put her hand around one of the legs. There had to be a way to get it in. And once it was in, maybe she could find a way to make it fit.\nAbove them, Dad picked up the plates. Ben leaned his head against Mia's arm. She decided she'd ask Dad again first thing in the morning."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "apartment",
+     "def": "A home made up of rooms in a building with other homes."
+    },
+    {
+     "word": "tape",
+     "def": "A long, thin piece of material that sticks to things."
+    },
+    {
+     "word": "thumb",
+     "def": "The short, thick finger at the side of your hand."
+    },
+    {
+     "word": "fridge",
+     "def": "A large box in a kitchen that keeps food cold."
+    },
+    {
+     "word": "cardboard",
+     "def": "A strong, thick kind of paper used to make boxes."
+    },
+    {
+     "word": "sideways",
+     "def": "With one side going first."
+    },
+    {
+     "word": "crawl",
+     "def": "To move on your hands and knees."
+    },
+    {
+     "word": "scratch",
+     "def": "A thin mark made when something hard moves across a thing."
+    }
+   ],
+   "read_aloud": "By the time Mia looked up, Ben was on his hands and knees. She watched him crawl under the real table. His socks were the last things to go.\n“You forgot to tell the table we're moving,” he said.\nDad sat down on the chair Ben had moved. For a moment Mia thought he was going to laugh.",
+   "questions": [
+    {
+     "q": "What does Mia ask Dad after dinner?",
+     "choices": [
+      "When they will pack",
+      "Where the table will go",
+      "Who will wash the pan",
+      "Where Ben will sleep"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Dad use to show the size of the new kitchen?",
+     "choices": [
+      "Three cups",
+      "A chair",
+      "A plate",
+      "Blue tape"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What would the table block when Mia first tries to walk past it?",
+     "choices": [
+      "The door",
+      "The window",
+      "The sink",
+      "The fridge"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who does Ben say Dad forgot to tell about the move?",
+     "choices": [
+      "Mia",
+      "Ben",
+      "The table",
+      "The people next door"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mia decide to do in the morning?",
+     "choices": [
+      "Open the cookie box",
+      "Ask Dad again about the table",
+      "Move her bed",
+      "Look for a new chair"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Their last dinner",
+    "Mia's table question",
+    "Blue lines show kitchen",
+    "Table blocks the door",
+    "Ben talks to table",
+    "Mia decides to try"
+   ],
+   "dictation": [
+    "On their last night in the old apartment, Mia ate an egg at the kitchen table.",
+    "One piece of tape went right across the space for the door.",
+    "Mia got down on the floor and slipped under the table beside Ben."
+   ]
+  },
+  {
+   "id": "s5-u14-c2",
+   "n": 2,
+   "title": "Soup on the Floor",
+   "pages": [
+    {
+     "text": "In the morning, Mia found Dad in the old kitchen with his coat on. He was eating a piece of bread over the sink. All the chairs were gone, but the table was still there.\n“Can we take the legs off?” she asked.\nDad looked down at his own legs.\n“The table’s legs,” Mia said. “We could carry the top through the kitchen door at the new place. Then we could put it against the wall.”\n“We’d have to pull it out every time we wanted to sit on that side.”\n“There are only three of us. We could leave that side empty.”\nDad ate the last of his bread. “All right. We can try it.”\nThey turned the table over. Dad used a wrench to turn the first bolt. It was stiff at first. Then it turned so fast that it fell out and hit his shoe.\n“I’ll keep those,” Mia said. She ran to get a little bag. By the time all four legs were off, she had eight bolts in it. Mia put the bag of bolts in her coat pocket."
+    },
+    {
+     "text": "At the new apartment, they carried the table top into the kitchen sideways. Ben held the door open with his back. As soon as the top was through, he put out one hand and gave it a little pat.\n“Now you know,” he told the table.\nDad asked Mia for the bag of bolts. She reached into her coat pocket and found a piece of bread from breakfast. For one awful second she thought she had left the bag in the old kitchen. Then she tried the other pocket. There it was.\nMia held each leg while Dad put the bolts back in. When they turned the table over, she put both hands on top and pushed. It didn’t wobble at all. They moved it up against the wall. Dad opened the kitchen door. It went all the way back without touching the table.\n“See?” Mia said.\n“I see,” Dad said. He brought in the chairs. With all three in place, there was a little path between the table and the stove. Mia walked down it twice. She could do it without turning sideways if she kept her arms close."
+    },
+    {
+     "text": "By the time Dad put the soup on the stove, the kitchen window was dark. Mia could see the three chairs in the glass. From where she stood, it almost looked as if their old kitchen was on the other side of the window.\nBen set three spoons on the table, one at each place. Then he pulled out his chair.\n“Can I carry my own bowl?” he asked.\nDad set it on the counter. “Let it cool a bit first.”\nBen stood on his toes and blew. The steam went right up into his face. He did it again with his eyes shut.\nWhen the soup was warm enough to eat, Dad let him take it. Ben held the bowl in both hands. He made it past the first chair. Then he turned toward his place, and his knee hit the back of his chair. Mia heard the chair scrape across the floor.\nThe soup went over the side of the bowl, down the chair, and onto the floor. Ben stood very still. He was still holding the bowl."
+    },
+    {
+     "text": "Dad took the bowl from Ben and set it on the counter. “Did any get on you?”\n“Just my sock.” Ben lifted his foot. There was a little orange spot on his big toe. He pulled the sock off and held it by the top so it wouldn’t drip on the other one.\n“Go find a dry pair,” Dad said. “There’s more soup in the pot.”\nMia got a rag from the sink. The puddle was wider than it had looked when she was standing up. Soup had run under the table, right up to the wall. She got down on her hands and knees to reach it.\n“I should’ve pushed his chair in,” she said.\n“He needed it out so he could sit down,” Dad said. He picked up the chair and moved it into the hall. It was much easier to get around with the chair gone. Mia wished she hadn’t seen how much easier it was.\nShe wiped the floor again. A piece of carrot kept slipping out from under the rag. Finally she picked it up with her fingers."
+    },
+    {
+     "text": "Mia stayed on the floor. From down there she could see a white spot on one of the table legs. She had made it years ago when she tried to paint a picture with the paper on her knee. Dad had put a wet cloth on the spot and let her rub it herself. She’d rubbed until her arm hurt, but a little white spot had stayed.\n“Dad?” she said.\nHe was at the sink, washing the soup off the back of the chair. “Yeah?”\nMia touched the white spot. “I thought if we got the table in here, we could sit down and it would feel like dinner.”\nDad turned off the water. Up the hall, Ben called out that he’d found two socks, but they were different colors.\n“Put them both on,” Dad called back.\nMia could hear Ben opening another box anyway. He liked his socks to be the same. At the old house he could find them in the dark.\n“I miss our old home already,” she said.\nDad sat down on the floor beside her. “So do I.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "wrench",
+     "def": "A tool that holds a metal part so you can turn it."
+    },
+    {
+     "word": "bolt",
+     "def": "A metal part you turn to hold things together."
+    },
+    {
+     "word": "stiff",
+     "def": "Hard to move, bend, or turn."
+    },
+    {
+     "word": "wobble",
+     "def": "To move a little from side to side."
+    },
+    {
+     "word": "steam",
+     "def": "The white cloud you can see rise from hot water or food."
+    },
+    {
+     "word": "scrape",
+     "def": "To rub against something hard, often making a rough sound."
+    },
+    {
+     "word": "drip",
+     "def": "To fall in small drops."
+    },
+    {
+     "word": "rag",
+     "def": "A piece of old cloth used to clean things."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water or other liquid on the ground or floor."
+    }
+   ],
+   "read_aloud": "Mia held each leg while Dad put the bolts back in. When they turned the table over, she put both hands on top and pushed. It didn’t wobble at all. They moved it up against the wall. Dad opened the kitchen door. It went all the way back without touching the table.",
+   "questions": [
+    {
+     "q": "Why does Mia ask Dad to take the table legs off?",
+     "choices": [
+      "One leg is broken.",
+      "The top can go through the kitchen door.",
+      "Ben wants to play with the legs.",
+      "The legs are too long."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Mia find the bag of bolts?",
+     "choices": [
+      "Under a chair",
+      "On the counter",
+      "In Dad’s coat",
+      "In her other coat pocket"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Ben hit with his knee?",
+     "choices": [
+      "The back of his chair",
+      "The kitchen door",
+      "A table leg",
+      "The stove"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Dad move into the hall?",
+     "choices": [
+      "The soup pot",
+      "The table",
+      "Ben’s chair",
+      "The bowl"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does Dad answer when Mia says she misses their old home?",
+     "choices": [
+      "He asks her to find Ben.",
+      "He sits beside her and says he misses it too.",
+      "He tells her dinner is ready.",
+      "He asks her to wash the chair."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mia’s plan for the table",
+    "Taking the legs off",
+    "Trying the new kitchen",
+    "Ben spills his soup",
+    "Mia wipes the floor",
+    "They miss home"
+   ],
+   "dictation": [
+    "Mia put the bag of bolts in her coat pocket.",
+    "Ben set three spoons on the table, one at each place.",
+    "Dad sat down on the floor beside her."
+   ]
+  },
+  {
+   "id": "s5-u14-c3",
+   "n": 3,
+   "title": "Look Under Here",
+   "pages": [
+    {
+     "text": "The kitchen floor was clean again. Mia could still smell the soup Ben had spilled. Dad brought in an old blanket and spread it on the floor.\n“Ready?” he asked Mia.\nShe took one end of the table. Dad took the other. They turned it over and set it down on the blanket with its legs in the air.\n“Now it looks like a dog that wants you to rub its belly,” Ben said.\nDad gave the wood a quick rub. “Good dog.”\nMia laughed before she could help it. She had meant to stay mad at the kitchen for being too small.\nDad went to get his tools. Mia was about to get up when Ben put a hand on her knee.\n“Wait. Look under here.”\n“Ben, we’re already looking under it.”\n“Look where my finger is.”\nOn a long piece of wood under the top of the table were some short pencil lines. Mia bent down until her nose was almost on the wood. Then she saw a little word beside one of the lines.\nIt was her name."
+    },
+    {
+     "text": "There were four lines with Mia’s name by them. There were three with Ben’s. By each name Dad had written a date. At one end of the wood was a line that said FLOOR.\n“What’s the floor doing under the table?” Ben asked.\nDad came back and sat down beside them. “That’s where I started when I copied the marks. Remember how I used to measure you by the back door?”\nMia remembered standing as straight as she could while Dad put a book flat on her head. Ben always tried to stand on his toes.\n“I put the marks here when we painted the wall,” Dad said. “I knew the paint would cover them.”\nBen put one finger on his first mark and one on his last. “All that in two years,” he said. Then he spread his fingers as far as they would go. “Next year I’m doing this much.”\nMia put her hand around the piece of wood. “Could we keep just this part?”\nDad showed her where it joined the legs. “If we pull it off, the table will break.”"
+    },
+    {
+     "text": "Mia let go.\nDad ran a finger over one of the lines. “We could do what I did when we painted the wall.”\n“But where would we put them?” Mia asked.\n“In the hall closet there’s a narrow board. I saw it when I put the broom away.”\nBen was out of the kitchen before Dad finished talking. He came back with a board so long that he had to stop and think about how to get it through the door. Mia took one end, and together they brought it in.\nThe board was smooth on one side. Dad laid that side up beside the marks under the table. He lined up the end of the board with the line that said FLOOR.\nMia held the board still while Dad copied each mark. Then he gave her the pencil. She wrote the names and dates in her own writing.\nAt Ben’s first mark, she had to write his name twice. The first time she wrote it so big that there was no room for the date.\n“Little me gets little letters,” Ben said."
+    },
+    {
+     "text": "Dad stood the board against the kitchen wall. Ben went straight over and put his back to it.\n“We need one for today,” he said.\nMia found a book in an open box. She set it flat on Ben’s head the way Dad used to do. Dad got down on one knee and held his finger against the board at the bottom edge of the book.\n“Can I make the line?” Ben asked.\nMia lifted the book, and Ben turned around. He drew a short line right above Dad’s finger. Then he wrote BEN in letters even bigger than the ones Mia had rubbed out.\n“How much did I grow?” he asked.\nMia put her finger on his last mark. The new one was just a little higher.\n“That much,” she said.\nBen looked at the space between the two marks. “I thought it would be more.”\n“Since we moved?” Mia asked. “It’s only been one day.”\n“It felt longer,” Ben said.\nIt had felt longer to Mia, too. She took the board from Dad and set it beside the kitchen door."
+    },
+    {
+     "text": "Someone knocked. Dad opened the door, and there was Rosa from downstairs, holding a bowl full of oranges.\n“I brought you these,” she said. “I thought you might still be looking for things in boxes.”\n“We found the bowls,” Dad said. “We’re still working on where to put them.”\nHe took the oranges, and Rosa looked past him at the table with its legs in the air.\n“Now that’s a big table,” she said.\n“Too big for this kitchen,” Mia said.\n“Mine has a big empty spot right in the middle,” Rosa said. “I’ve been looking for a table that’s big enough for all of us. At our little one, my youngest has to eat with his elbows tucked in like this.” She pulled her arms in close and took a tiny bite of the air.\nBen tried it. “How does he reach his drink?”\n“That’s what he’d like to know,” Rosa said.\nDad set the bowl on the counter and gave Ben an orange. Mia looked at the empty spaces between the table legs. There was room for a lot of feet down there."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "blanket",
+     "def": "A large, soft cover that keeps you warm."
+    },
+    {
+     "word": "pencil",
+     "def": "Something you write with that makes marks you can rub out."
+    },
+    {
+     "word": "measure",
+     "def": "To find out how tall, long, or big something is."
+    },
+    {
+     "word": "narrow",
+     "def": "With very little space from one side to the other."
+    },
+    {
+     "word": "broom",
+     "def": "A tool with a long handle used to clean the floor."
+    },
+    {
+     "word": "smooth",
+     "def": "Flat and even, with no little bumps."
+    },
+    {
+     "word": "edge",
+     "def": "The line where something ends."
+    },
+    {
+     "word": "tuck",
+     "def": "To pull or put something close in."
+    },
+    {
+     "word": "counter",
+     "def": "A flat place in a kitchen where you can set things or make food."
+    }
+   ],
+   "read_aloud": "The board was smooth on one side. Dad laid that side up beside the marks under the table. He lined up the end of the board with the line that said FLOOR.\nMia held the board still while Dad copied each mark. Then he gave her the pencil. She wrote the names and dates in her own writing.",
+   "questions": [
+    {
+     "q": "What does Ben show Mia under the table?",
+     "choices": [
+      "A lost book",
+      "Pencil marks",
+      "An old orange",
+      "A missing tool"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Dad copy the marks onto the table in the old home?",
+     "choices": [
+      "Ben wanted new marks",
+      "The door would fall",
+      "The book was lost",
+      "Paint would cover them"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What would happen if they took off the piece of wood with the marks?",
+     "choices": [
+      "The table would break",
+      "The marks would get bigger",
+      "The door would shut",
+      "The table would fit"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who draws the new line for today?",
+     "choices": [
+      "Mia",
+      "Dad",
+      "Ben",
+      "Rosa"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What has Rosa been looking for?",
+     "choices": [
+      "A bowl for oranges",
+      "A bigger table",
+      "A book for Ben",
+      "A board for her door"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Table turned over",
+    "Marks under the table",
+    "Wood holds table together",
+    "Copying the old marks",
+    "Ben adds today’s mark",
+    "Rosa needs a table"
+   ],
+   "dictation": [
+    "She had meant to stay mad at the kitchen for being too small.",
+    "Mia held the board still while Dad copied each mark.",
+    "She pulled her arms in close and took a tiny bite of the air."
+   ]
+  },
+  {
+   "id": "s5-u14-c4",
+   "n": 4,
+   "title": "One Floor Down",
+   "pages": [
+    {
+     "text": "Rosa stood in the kitchen with her empty orange bowl. Mia looked at the table. The legs were off again, and Dad had set them in a row against the wall.\n“How many people eat at your house?” Mia asked.\n“Five on most days,” Rosa said. “Six when my sister comes over. We take turns with the good chair.”\n“What makes it the good chair?” Ben asked.\n“It has a back.”\nBen laughed. Mia put her hand on the table. She could see a little white spot where Dad always set his cup. At their old home, she used to put her own cup right over that spot when he got up. Then he would come back and ask if there was room for him at his own table.\nMia looked up at Rosa. “Do you want this one?”\nRosa held the bowl against her chest. “Are you sure?”\nMia looked at Dad. He waited for her to answer.\n“Can I help bring it down?” Mia asked.\nRosa smiled. “You can even come down and see where it goes.”\nMia ran her hand over the white spot one more time. “Then yes.”"
+    },
+    {
+     "text": "Mia tried to pick up two of the legs at once. One slipped, and she caught it against her knee.\n“One at a time works,” Dad said.\n“It takes twice as long.”\n“You get to go down the stairs twice. That sounds like a pretty good deal.”\nMia gave him a look. Then she picked up one leg and went out into the hall.\nOn the landing below, Rosa was holding her door open with her foot. A boy in socks stood just inside.\n“Is that it?” he asked.\n“This is one fourth of what holds it up,” Mia said.\nThe boy looked past her. “Is the top coming?”\n“I hope so. It’s no good without the top.”\nShe set the leg by the door. On her second trip, she passed Dad and Rosa on the stairs. They had the top between them. Dad took a step down, and Rosa took a step back. Mia pressed herself against the wall to let them pass.\nFrom where she stood, she could see the pencil marks on the bottom. She almost called out to tell Rosa about them. Then she heard the boy at the door say, “I’ve got a place for it!”"
+    },
+    {
+     "text": "The boy had moved a basket of clean clothes out of the way. When Dad put the last leg on, he and Rosa turned the table over. It stood in the middle of the room, with space on every side. Rosa walked all the way around it. Mia could tell she was doing it just because she could.\nThe boy and two girls pulled up chairs. One girl sat down and spread her arms across the table.\n“You’re in my spot,” the boy said.\n“You can sit right next to me.”\n“I want to sit across.”\n“Then sit across.”\nHe went around and did. Mia thought of Ben and the way he sometimes wanted to see her face when he told her something.\nThe girl got up again and came back with paper and a handful of crayons. She put a piece of paper in front of her chair. Then she put another one in front of the empty chair next to her.\n“Will you stay and draw with us?” she asked Mia.\nMia glanced at Dad. He was already at the door."
+    },
+    {
+     "text": "“Come up when you’re ready,” he said.\nMia pulled out the empty chair.\nThe girl picked a green crayon and began to draw a dog. It had short legs and a very long tail. By the time she was done, the tail went right off her paper.\n“My dog needs a yard,” she said.\nMia moved her paper close to the girl’s and drew a line for the grass. Then she drew a house. She gave it a big roof and two front doors, one blue and one red. Each door had a round yellow bell beside it.\n“Who lives in that house?” the girl asked.\n“We live behind the blue door. You can have the red one.”\n“Where do we eat?”\nMia thought about drawing a table in the yard. But there was hardly any room left, and she wanted to leave that space for the dog.\n“Here,” she said, and tapped the table with the end of her crayon.\nThe girl looked down at the wood. “Can I keep the house?”\nMia pushed the picture toward her. The girl held it by the corners and carried it to Rosa. While they looked at it, Mia slid her chair back and went upstairs."
+    },
+    {
+     "text": "Ben was standing in the kitchen with a cup of water. He bent to set it on the floor, then stood up again with the cup still in his hands.\n“I almost put it where the table was,” he said.\n“You could put it on the counter.”\n“I can reach the counter. I can’t see what I’m doing up there.”\nMia looked at the open space in the kitchen. She could walk from the door to the window in a straight line now. She tried it once, then turned around. Ben was still standing in the same place.\n“Did they like our table?” he asked.\n“They all sat down before I even got my chair.”\n“Did anybody go under it?”\n“Give them a day,” Mia said.\nBen took a drink. Mia remembered what she had seen in the hall closet when Dad sent her to get the broom. Behind the broom was a little folding table. It was small enough that she hadn’t paid much attention to it then.\n“There’s a little table in the hall closet,” she told Ben. “I think you could see right over the top of it.”\nBen held out his cup. “Can you take this while I open the door?”\nMia took it, and they went to get the table together."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "landing",
+     "def": "a flat place at the top of or between sets of stairs"
+    },
+    {
+     "word": "basket",
+     "def": "an open thing you use to hold or carry things"
+    },
+    {
+     "word": "handful",
+     "def": "as much as you can hold in one hand"
+    },
+    {
+     "word": "crayon",
+     "def": "a small stick of color you use to draw"
+    },
+    {
+     "word": "glanced",
+     "def": "looked quickly"
+    },
+    {
+     "word": "closet",
+     "def": "a small space with a door where you keep things"
+    },
+    {
+     "word": "folding",
+     "def": "made to close up so it takes less space"
+    }
+   ],
+   "read_aloud": "The girl picked a green crayon and began to draw a dog. It had short legs and a very long tail. By the time she was done, the tail went right off her paper.\n“My dog needs a yard,” she said.\nMia moved her paper close to the girl’s and drew a line for the grass.",
+   "questions": [
+    {
+     "q": "Who does Mia offer the big table to?",
+     "choices": [
+      "Ben",
+      "Rosa",
+      "Dad",
+      "The boy"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mia carry downstairs?",
+     "choices": [
+      "The orange bowl",
+      "The table top",
+      "A chair",
+      "The table legs"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the girl ask Mia to do?",
+     "choices": [
+      "Stay and draw",
+      "Get some water",
+      "Find the dog",
+      "Move a basket"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mia draw on the front of the house?",
+     "choices": [
+      "A long tail",
+      "Three windows",
+      "Two doors",
+      "Five chairs"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where do Mia and Ben go to get the little table?",
+     "choices": [
+      "Rosa’s kitchen",
+      "The hall closet",
+      "Their old home",
+      "The stairs"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mia offers the table",
+    "Mia carries the legs",
+    "The children pull up chairs",
+    "A house with two doors",
+    "Ben needs a spot",
+    "The little folding table"
+   ],
+   "dictation": [
+    "The boy had moved a basket of clean clothes out of the way.",
+    "Ben was standing in the kitchen with a cup of water.",
+    "Mia looked at the open space in the kitchen."
+   ]
+  },
+  {
+   "id": "s5-u14-c5",
+   "n": 5,
+   "title": "Three Bowls",
+   "pages": [
+    {
+     "text": "The little table in the hall closet was white, with a blue line around the top. One corner was chipped. Ben put his finger on the bare spot.\n“It's got a bad knee,” he said.\n“That's its head,” Mia said. “The legs are down here.”\nBen took one end and Mia took the other. They carried it into the kitchen. At the window, Mia set her end down and looked back. There was still room to walk from the kitchen door to the fridge. She walked back and forth once, just to see how it felt.\nBen pulled on one of the legs. It came halfway out and stopped.\n“Wait,” Mia said. “I think you have to pull right here.”\nShe put her hand near the hinge and pulled. The legs opened with a little click. Ben did the other side by himself. Then they stood the table up beside the window. It came almost to the sill.\n“Go get your cup,” Mia said.\nBen ran to get it. He set it right in the middle and took both hands away."
+    },
+    {
+     "text": "Dad came in with the board under his arm. He stopped at the kitchen door.\n“Can you get through?” Mia asked.\nDad walked all the way to the window. Then he turned around and walked back.\n“I could do that all day,” he said. “But I think I'd like some dinner first.”\nMia took three bowls out of the cupboard. She put one by Ben's cup, one across from it, and one at the end. Dad brought over a plate of bread. For a second Mia thought he was going to have to put it on the window sill. Then Ben moved his cup, and the plate fit right in the middle.\n“Three bowls,” Mia said. She had known how many they needed. Still, she liked saying it out loud.\nDad went back for the board and held it up beside the kitchen door. Mia stood across the room to see if it was straight.\n“A little this way,” she said. “Now a little the other way.”\n“It's hard work hanging a board with you,” Dad said, and gave it one last little push."
+    },
+    {
+     "text": "When Dad took his hands away, the board stayed up. Mia ran a finger over the short pencil lines. Beside one of hers, Dad had written her name with a backward M. She had asked him to copy it that way because that was how she used to write it.\nBen stood with his back to the board and lifted his chin.\n“Can you measure me after dinner?” he asked. “I might be taller by then.”\n“How much bread are you planning to eat?” Dad asked.\nBen held up all five fingers. Dad put a second piece on his plate.\n“Let's see how those two go,” he said.\nThey sat down to eat. For a while Mia could hear only the little sounds their spoons made. Then someone downstairs laughed. Someone else joined in, and soon it sounded like half the room was laughing.\n“That's Rosa,” Ben said. “I know her laugh.”\nMia knew it, too. She thought of the picture she'd left downstairs, with its two front doors. She wondered if the children were still drawing on the other side of the paper."
+    },
+    {
+     "text": "Ben was using a piece of bread to get the last of his soup. A bit of crust broke off and fell. It landed by Mia's foot.\n“I'll get it,” she said.\nShe bent down and picked it up. From down there, she could see Ben's socks and Dad's feet. One of Dad's feet was moving a little in time with a song he was singing under his breath. Then Mia looked up. There was a space between the table legs, just big enough if she pulled in her knees.\n“Ben,” she said quietly. “Come look.”\nBen slid off his chair and got down beside her. He bumped her elbow. She moved over until her back touched one leg of the table. Ben pulled his feet in, and they both fit.\nDad's spoon hit the bottom of his bowl.\n“Funny,” he said. “I could have sworn there were three people at dinner.”\nMia put a hand over her mouth. Ben was trying so hard to be quiet that his whole body shook. Then he let out one little laugh, and Mia let out a big one."
+    },
+    {
+     "text": "When Mia came out, Dad was still sitting with his spoon in his hand. He looked down at her.\n“Good spot?” he asked.\n“Pretty good,” she said. “You have to sit close.”\nBen came out after her. He ran to the board and put his heels against the wall. Dad took the pencil and knelt beside him. Mia watched Dad put the pencil over Ben's head. It came right to the line they had made that morning.\n“Same as before,” Dad said.\n“Put another line anyway,” Ben said. “For our first dinner.”\nDad made a little line beside the first one. Ben turned around and looked at the two marks. He put one finger on each.\nMia took the empty bowls to the sink. When she came back, Ben had gone under the table again. He stuck a hand out and waved her in.\n“There's room,” he said.\nMia got down and sat beside him. Through the open space under the table, she could see the marks by the door. Then Ben rested his head on her arm, and she stayed right where she was."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "chipped",
+     "def": "with a small piece broken off"
+    },
+    {
+     "word": "hinge",
+     "def": "a part that lets a door or table leg open and close"
+    },
+    {
+     "word": "sill",
+     "def": "the flat part at the bottom of a window"
+    },
+    {
+     "word": "crust",
+     "def": "the harder outside part of bread"
+    },
+    {
+     "word": "sworn",
+     "def": "said something was true because you felt very sure"
+    },
+    {
+     "word": "knelt",
+     "def": "went down on one or both knees"
+    }
+   ],
+   "read_aloud": "Ben slid off his chair and got down beside her. He bumped her elbow. She moved over until her back touched one leg of the table. Ben pulled his feet in, and they both fit.\nDad's spoon hit the bottom of his bowl.",
+   "questions": [
+    {
+     "q": "Where do Mia and Ben put the little table?",
+     "choices": [
+      "By the fridge",
+      "Beside the window",
+      "In the hall",
+      "By the sink"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Ben make room for the plate of bread?",
+     "choices": [
+      "He moves a bowl.",
+      "He pulls out a chair.",
+      "He holds the plate.",
+      "He moves his cup."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Whose laugh does Ben know?",
+     "choices": [
+      "Rosa's",
+      "Dad's",
+      "Mia's",
+      "His own"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Mia first bend down during dinner?",
+     "choices": [
+      "To tie her shoe",
+      "To look for Ben",
+      "To pick up bread",
+      "To look at the table legs"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Ben ask Dad to make another mark?",
+     "choices": [
+      "To show he grew",
+      "To remember their first dinner",
+      "To help Mia find her mark",
+      "To show where the table goes"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Table by the window",
+    "Three bowls and bread",
+    "Dad hangs the board",
+    "Rosa laughs downstairs",
+    "Bread falls, both hide",
+    "First dinner mark"
+   ],
+   "dictation": [
+    "Then they stood the table up beside the window.",
+    "Mia took three bowls out of the cupboard.",
+    "Mia took the empty bowls to the sink."
+   ]
+  }
+ ]
+}

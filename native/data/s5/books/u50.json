@@ -1,0 +1,653 @@
+{
+ "unit": 50,
+ "title": "One Last Ride",
+ "kind": "Short story",
+ "names": [
+  "Minh",
+  "Lan",
+  "Bao",
+  "Hoa"
+ ],
+ "keys": [
+  "Minh drives a van",
+  "Lan's stall closes",
+  "Bao helps pack",
+  "Hoa orders four bowls",
+  "A broken water pipe",
+  "Soup through the back gate",
+  "A fair delivery price",
+  "Eight bowls next week"
+ ],
+ "journal": [
+  "Why do you think Bao stays to help Lan close her stall?",
+  "Think of a time a passenger was in a hurry in your city. What did you do?",
+  "What does each person do to get the soup to the hospital?",
+  "How do you decide what to charge when a trip in your city takes extra time?"
+ ],
+ "opinion": [
+  "Do you think Minh should stop for a bowl of soup when he comes back for the pots? Why?",
+  "Do you think Minh was right to offer Hoa a ride? Why?",
+  "Do you think walking to the back gate was the best choice? Why?",
+  "Do you think Lan and Minh should try selling soup this way once a week? Why?"
+ ],
+ "summary_prompt": "Tell the story in your own words, from Minh's last visit to the stall to his first weekly delivery.",
+ "model_summary": "Minh drives a van for work. One evening, he learns that Lan has to close her soup stall because the building has been sold. She hires him to move her pots to her sister's kitchen, and Bao helps them pack. Hoa, a hospital cleaner, comes for four bowls of soup to share with friends at work. Minh offers her a ride. A broken water pipe blocks the street, so Minh and Bao carry the soup to the back gate with Hoa. Later, Hoa calls Lan and says her friends want more soup. Lan asks Minh to bring soup to the hospital once a week. They agree on a price for the trip and work out how many bowls Lan needs to sell. The next week, Minh brings eight bowls to the back gate. Hoa stops to talk with him and asks for nine bowls the following week.",
+ "chapters": [
+  {
+   "id": "s5-u50-c1",
+   "n": 1,
+   "title": "The Last Pot",
+   "pages": [
+    {
+     "text": "At five in the afternoon, Minh took the long way home. On the main road, the light stayed green just long enough for three cars to get through. By the time the fourth car moved, the light was red again. Minh had sat through that light enough times to know better.\nHe turned down a narrow street behind the market. He had one more box to drop off. The woman at the back door of the shop knew him by now. She held the door open with her foot while he set the box down inside.\n“Same time tomorrow?” she asked.\n“A little earlier if I can,” Minh said.\nShe laughed. “That's what you said yesterday.”\nBack in the van, Minh looked at the clock. It was too late to cross the bridge without a long wait. That was fine with him. The bridge would be there after dinner, and Lan's soup was better when he got there before six. She always saved him a little of the green onion she cut in the morning.\nLan's food stall was on the first floor of an old building. The room was so small that half the chairs stood out on the street. Minh liked the chair by the door. From there he could see his van and watch people come home from work."
+    },
+    {
+     "text": "He pulled out his chair, but Lan called to him from the stove.\n“Sit inside today, Minh. I already put your bowl on the counter.”\nSteam rose from the soup. There was a little pile of green onion in the middle, just as he liked it. Minh took a spoon from the cup by his bowl. Then he saw that Lan had taken the list of prices off the wall. The wall behind it was much lighter than the rest.\n“Are you painting?” he asked.\nLan looked up at the light square on the wall. “I used to think I'd paint the whole room blue one day,” she said.\nMinh waited. Lan picked up a wet cloth and wiped a little water from the counter.\n“Eat while it's hot,” she said. “Then I'll tell you.”\nMinh took two slow bites. Lan usually talked while he ate. She asked where he'd been that day, or told him what someone had left on a chair. Once it was a bag with a live fish in it. The man came back an hour later, and by then Lan had put the fish in a big bowl of water."
+    },
+    {
+     "text": "Today the only sound was the spoon against Minh's bowl.\n“You can tell me now,” he said.\n“The owner sold the building,” Lan said. “I have to give him the keys tomorrow morning.”\n“Tomorrow? When did you find out?”\n“Last week. I thought he might give me a few more days. I asked him again this morning.”\nMinh looked outside. A man walked past with his shirt over one shoulder. A woman stopped to take a stone out of her shoe. Tomorrow, Minh thought, he might come this way before he remembered.\n“Where will you go?” he asked.\n“My sister says I can keep my things in her kitchen,” Lan said. “She's already made some room.”\nLan took the lid off a pot and looked inside. She put it back down without doing anything to the soup.\n“How much room do you have in that van?” she asked.\n“Right now? The whole back is empty.”\n“Would you take the pots over to my sister's tonight? There's a box of bowls, too. I can pay you.”\nMinh looked around the room. He counted three big pots, two small ones, and more bowls than he could see the bottom of."
+    },
+    {
+     "text": "“Where does she live?”\n“On the other side of the bridge. Behind the school.”\n“I can do it for what I charge the shop down the street,” he said. He told her the price.\n“Good,” Lan said. “Come back at seven. I still have one order to fill.”\nMinh looked down. His soup had cooled enough to drink from the bowl. He lifted it with both hands and finished it. At the bottom was one small piece of green onion. It caught on the edge of the bowl, and he went after it with his spoon.\nWhen Minh got out his money, Lan reached under the counter for a small tin. She kept her change in it. He had heard it open and shut almost every evening for six years.\n“Do you remember the first time you came in?” Lan asked.\n“I remember you told me to move the van.”\n“You parked right in front of the door.”\n“It was raining.”\n“It was raining on the people who had to walk around your van, too.”\nMinh laughed. He remembered coming back in with wet feet and finding a hot bowl waiting for him. Lan had put an old newspaper on the floor under his chair. Now he knew where to leave the van so people could pass, and he sometimes went out to show new drivers where to park."
+    },
+    {
+     "text": "Lan counted his change into his hand. One coin fell and rolled under the counter. He bent down to get it. From there he could see a dark mark on the floor where Lan stood to fill the bowls, day after day.\nMinh had almost an hour before he was due back. He took the van to a quiet street and pulled over. There was an old blanket behind his seat. He shook it out and laid it across the floor in the back. The bowl box could sit on that. If he had to stop fast, at least it would have something soft under it.\nThen he called home. His wife picked up after two rings.\n“Did you eat?” she asked.\n“At Lan's. I'm taking some things to her sister's later. She's closing the stall.”\n“Oh,” his wife said. Then, after a moment, “I still have one of her bowls.”\nMinh remembered it. One night his wife had been too tired to go out, so Lan had sent soup home with him in a real bowl. His wife had washed it and set it by the door. Each of them had thought the other had taken it back."
+    },
+    {
+     "text": "“I'll take it to her sister's another day,” Minh said.\nHe put his phone down. He was glad to have a reason to go back.\nAt seven, Minh pulled up beside the stall. There was room right by the door now, but he left the space clear and parked a little farther down. As he walked back, he heard the legs of a chair scrape across the floor.\nInside, Bao was folding the chairs. He had been eating at the stall since before Minh started coming. Most evenings he sat close to the stove because his hands got cold.\n“Lan said seven,” Minh said. “I thought I'd be the first one here.”\n“I came at six for soup,” Bao said. “Then I asked where she wanted my chair.” He held up the one in his hands. “Turns out she wanted all of them by the wall.”\nMinh took the chair from him and set it with the others. The room felt bigger with the chairs out of the way. There was enough space to walk from the door to the stove without turning sideways. Bao stood in the middle and looked down at the spot where his chair had been."
+    },
+    {
+     "text": "Lan came out from the back room with a box of bowls in her arms. Minh reached for it, and she let him take it.\n“Careful with that corner,” she said. “The box got wet this morning.”\nHe set it down by the door. “I'll carry it from the bottom.”\nBao picked up a small pot. A spoon rattled inside, so he pulled it out and slipped it into the box of bowls. Lan watched him, then looked around the room as if she were trying to remember where she'd left something.\nMinh saw that the counter was clear. The tin was gone, and so was the cup that held the spoons. On the stove, though, there was still one pot. It was the big one Lan had looked into while they were talking. The lid sat a little to one side, and a thin line of steam rose from under it.\n“What about that one?” Minh asked.\n“That one stays here a little longer,” Lan said. She turned the heat down and looked out at the dark street. “Someone's coming for the soup.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stall",
+     "def": "A small place where someone sells things."
+    },
+    {
+     "word": "counter",
+     "def": "A long, high table where people work or pay for things."
+    },
+    {
+     "word": "steam",
+     "def": "The cloud you can see rising from hot water or food."
+    },
+    {
+     "word": "lid",
+     "def": "The top that covers a pot or box."
+    },
+    {
+     "word": "tin",
+     "def": "A small metal box."
+    },
+    {
+     "word": "coin",
+     "def": "A small, round piece of metal used as money."
+    },
+    {
+     "word": "scrape",
+     "def": "To make a rough sound by moving against something hard."
+    },
+    {
+     "word": "rattled",
+     "def": "Made a sound by hitting something hard again and again."
+    }
+   ],
+   "read_aloud": "He turned down a narrow street behind the market. He had one more box to drop off. The woman at the back door of the shop knew him by now. She held the door open with her foot while he set the box down inside.",
+   "questions": [
+    {
+     "q": "Why does Minh take the long way home?",
+     "choices": [
+      "He wants to buy a fish.",
+      "The main road is slow.",
+      "His van needs gas.",
+      "The market is closed."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Lan have to close her food stall?",
+     "choices": [
+      "She lost her keys.",
+      "She wants to paint.",
+      "She ran out of bowls.",
+      "The owner sold the building."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where does Lan ask Minh to take her pots?",
+     "choices": [
+      "To her sister's kitchen",
+      "To the shop by the market",
+      "To his own home",
+      "To the school"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is Bao doing when Minh comes back?",
+     "choices": [
+      "Washing the bowls",
+      "Looking for his keys",
+      "Folding the chairs",
+      "Eating his soup"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Lan leave one pot on the stove?",
+     "choices": [
+      "She needs to wash it.",
+      "Someone is coming for the soup.",
+      "It will not fit in the van.",
+      "Bao wants to take it home."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The slow main road",
+    "Minh's usual soup",
+    "The owner sells",
+    "Pots to her sister's",
+    "Bao folds chairs",
+    "Soup for one order"
+   ],
+   "dictation": [
+    "He turned down a narrow street behind the market.",
+    "There was an old blanket behind his seat.",
+    "It was the big one Lan had looked into while they were talking."
+   ]
+  },
+  {
+   "id": "s5-u50-c2",
+   "n": 2,
+   "title": "Four Bowls",
+   "pages": [
+    {
+     "text": "Minh had one end of a box, and Bao had the other. They were halfway to the van when someone called from behind them.\n\"Lan! Am I too late?\"\nMinh knew that voice. It was Hoa, who cleaned at the hospital. She often came for soup before work. If Minh was there, she would ask whether he'd left her any.\nTonight she had her work shirt on and her hair was still wet. She stopped at the door of the stall and put one hand on the wall to catch her breath.\n\"I saved yours,\" Lan said. \"All four.\"\nHoa let out a long breath. \"Good. I told them I'd bring enough for everyone.\"\nBao looked down at the box between him and Minh. \"Can one of you tell me which end of this thing has all the pots?\"\n\"Your end,\" said Minh.\n\"I knew it.\"\nThey set the box down inside the van. When Minh turned back, Hoa was looking at the empty place where she usually sat.\n\"You put my chair away,\" Hoa said.\n\"I can get it out again,\" said Bao."
+    },
+    {
+     "text": "Hoa looked up at the clock above the stove. \"If I sit down now, you might have to take me to work in the chair.\"\nLan took four bowls from under the counter. \"I thought you were only getting soup for yourself tonight. Then you called back twice.\"\n\"One person heard me order, and then another person heard her. By the time we went home this morning, there were four of us.\"\n\"All cleaners?\" Minh asked.\nHoa nodded. \"We start at seven. One of the women brings bread for us when she has time. Tonight I said I'd bring something hot.\"\nLan set the bowls in a line. \"Did you tell them it was the last pot?\"\n\"I did. The woman who brings bread said she'd come here herself if I forgot.\"\nLan smiled and looked around the stall. The chairs were gone, and so were the tables. \"She would have had to eat standing up.\"\nHoa took her money out and counted it on the counter. Then she looked at the clock again.\n\"How long does it take you to walk there?\" Minh asked."
+    },
+    {
+     "text": "\"Fifteen minutes if I go fast. I still have to put my bag away and get my things before my shift starts.\" Hoa held up both hands and looked at them. \"I don't think I can go fast with two bowls in each hand.\"\nMinh had planned to take the road by the river to Lan's sister's place. He thought about where the hospital was and picked up his keys.\n\"I've got a seat in the van,\" he said. \"Come with us.\"\n\"But you're taking all this to Lan's sister.\"\n\"Her pots can wait a few more minutes.\"\n\"They've waited years to get out of here,\" Lan said. \"Go on, Hoa.\"\nHoa looked from Lan to Minh. \"Will you let me pay for the ride?\"\n\"You've already paid for four bowls,\" Minh said. \"Keep one hand free to open the door for me.\"\nLan lifted the lid off the pot. A little steam rose into her face, and she closed her eyes for a second. She had stood in that same place every evening for as long as Minh had known her."
+    },
+    {
+     "text": "She put some meat and greens into each bowl. Then she added the hot soup, going slowly so she could see how much was in each one.\n\"That one's mine,\" Hoa said, pointing to the bowl with the most greens.\nLan took a little from that bowl and put it into the one next to it.\n\"It was mine,\" Hoa said.\n\"You can still have it. Now you can look your friends in the eye when you hand them theirs.\"\nHoa laughed. She pulled four spoons from a cup on the counter and counted them twice.\n\"I used to bring my own spoon and leave it here,\" she said. \"Do you remember?\"\n\"The one with the long handle? You left it so often I thought it was mine.\"\n\"I thought it was yours by the end, too.\"\nLan put a lid on each bowl and pressed all the way around the edge with her fingers. She put a piece of tape across every lid and pressed the ends against the sides of the bowls.\n\"I've got a bag,\" Hoa said. She opened it and held it out."
+    },
+    {
+     "text": "\"If we put them in there, the bowls will slide around every time we turn.\" Lan bent down and pulled out a shallow tray. \"Here. These sides will help keep them in place.\"\nLan laid a clean cloth in the tray and set the four bowls on it. She showed Hoa how to tuck the ends of the cloth between the bowls. Hoa pushed one corner down with two fingers until the last bowl stopped moving.\nMinh put his hands under the tray and lifted it a little. All four bowls stayed in place.\n\"You do this every night?\" he asked Lan.\n\"Most nights people just carry one home.\" She handed him the tray. \"Both hands, Minh. I've seen you answer your phone while you eat.\"\nOutside, the last light was gone. Minh carried the tray to the van and waited by the open door. Behind him, Lan turned off the stove. The small sound it had made all evening stopped, and Minh could hear people talking across the street.\nBao came out with the last box against his chest. It was an old box with a soft bottom. He held it from under it as he walked."
+    },
+    {
+     "text": "\"What's in that one?\" Minh asked.\n\"Little things from under the counter. I asked Lan what to do with them. She looked inside and said to bring the whole box.\"\nLan came out and pulled the door closed. She took the key out of the lock, then stood there with it in her hand.\n\"Have you got everything?\" Bao asked.\n\"I think so.\" She looked down at the key. \"I'll give this back in the morning.\"\nAcross the street, someone laughed. Lan put the key in her bag and walked to the van.\n\"Where do you want me, Minh?\"\n\"Up front,\" Minh said. \"Hoa, you can get in by this door. That way you can be out as soon as we stop.\"\nHoa climbed in and put her bag by her feet. Bao climbed in after her with the last box. He set it on the floor behind his seat, where it fit between two bigger boxes. Then he sat down and put his hands out for the tray.\n\"I can hold it,\" Hoa said.\n\"I know,\" Bao said. \"But if I hold it, you can tell Minh where to go. He'll need to hear you over Lan telling him to drive slowly.\""
+    },
+    {
+     "text": "\"I was only going to tell him once,\" Lan said from the front seat.\nMinh passed the soup in to Bao, who set the tray across his knees and held it steady with both hands. Hoa looked down at the bowls. From where she sat, they looked like four little tables with white tops.\nShe took the spoons out of her shirt pocket. \"I nearly sat on these.\"\nLan took the spoons and put them in a small paper bag. She folded the top over and handed it back to Hoa.\n\"What did you tell your friends about my soup?\" she asked.\nHoa thought for a moment. \"I told them you ask how my day's going, and then you give me my soup before I can answer.\"\nLan turned in her seat. \"You always answer. Sometimes you're still talking when I come back for the bowl.\"\nHoa grinned. \"Then they'll be glad I brought spoons. It'll give me something else to do with my mouth.\"\nMinh checked his mirror. Bao was looking down at the tray with both hands still on it. He had been quick to make a joke about the heavy box, but now he sat as still as he could.\n\"Ready back there?\" Minh asked.\nBao raised his eyes. \"All four of us are ready.\"\n\"There are only two of you back there,\" Lan said.\n\"I was talking to the soup.\"\nMinh waited for a bike to pass. Then he pulled away from the stall and turned toward the hospital."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "cleaner",
+     "def": "A person whose job is to make places clean."
+    },
+    {
+     "word": "shift",
+     "def": "The hours you work before you go home or someone else takes over."
+    },
+    {
+     "word": "tape",
+     "def": "A thin piece of material with one side that holds on to things."
+    },
+    {
+     "word": "shallow",
+     "def": "Low from top to bottom."
+    },
+    {
+     "word": "tray",
+     "def": "A flat thing with low sides used to carry food or drinks."
+    },
+    {
+     "word": "cloth",
+     "def": "A piece of the soft material used to make clothes."
+    },
+    {
+     "word": "tuck",
+     "def": "Push the end of something into a small space to hold it there."
+    }
+   ],
+   "read_aloud": "Outside, the last light was gone. Minh carried the tray to the van and waited by the open door. Behind him, Lan turned off the stove. The small sound it had made all evening stopped, and Minh could hear people talking across the street.",
+   "questions": [
+    {
+     "q": "Who are the four bowls of soup for?",
+     "choices": [
+      "Minh and his family",
+      "Hoa and three people at work",
+      "Lan and her sister",
+      "Bao and three customers"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Minh offer Hoa a ride?",
+     "choices": [
+      "She has lost her money.",
+      "She wants to visit Lan's sister.",
+      "She has a heavy box of pots.",
+      "She may be late if she walks."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Lan use to hold the lids down?",
+     "choices": [
+      "Tape",
+      "Spoons",
+      "A work shirt",
+      "A paper bag"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Bao put the last box?",
+     "choices": [
+      "Under the stove",
+      "On Hoa's knees",
+      "Behind his seat",
+      "By the stall door"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who holds the soup when the van leaves?",
+     "choices": [
+      "Hoa",
+      "Bao",
+      "Lan",
+      "Minh"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Hoa arrives for soup",
+    "Four bowls for work",
+    "Minh offers a ride",
+    "Lan packs the soup",
+    "Bao holds the tray",
+    "Off to the hospital"
+   ],
+   "dictation": [
+    "Minh carried the tray to the van and waited by the open door.",
+    "Lan took the spoons and put them in a small paper bag.",
+    "Lan put the key in her bag and walked to the van."
+   ]
+  },
+  {
+   "id": "s5-u50-c3",
+   "n": 3,
+   "title": "The Other Gate",
+   "pages": [
+    {
+     "text": "Minh could see the lights at the front of the hospital. On a good night, he could get there before the song on the radio ended. Tonight, the song ended, another one began, and the van moved about as far as a man could walk in three steps.\nBao leaned to one side to look past Minh. The soup sat on his knees in two bags, with two bowls in each.\n“Can you see what it is?” Hoa asked.\n“Red lights,” Bao said. “I can see a great many red lights.”\nMinh turned off the radio. There was a sound like heavy rain, but the front window was dry. Then water ran past the van. It went right over the curb and spread across the sidewalk.\nA man in the road put down a bright orange cone. He had to go back for it when the water pushed it over.\n“A pipe must have broken,” Minh said. “Look at all that water.”\nHoa looked at the clock. She had told her friends she would meet them before work. They had all paid for their soup that morning, and one of them had sent her a message at six. It said, “I can smell it already.” She had read it to Lan when she came for the bowls."
+    },
+    {
+     "text": "Now she took out her phone to tell them she might be late. As she held it, she looked up at the wall beside the road. The wall went all the way around the hospital. She knew what was on the other side, even in the dark.\n“There’s another gate,” she said. “It’s where I go out in the morning. We could walk there from here.”\n“Why do you go out that way?” Lan asked.\n“The woman who sells eggs gets there before I finish work. If I go out the front, I come home without eggs.”\nMinh looked in his mirror. A car had pulled up close behind them. “Show me where we’d have to go.”\nHoa pointed past a low white house. “Do you see the light over that blue door? There’s a little street just before it. The gate is at the far end.”\n“Can I turn down there?” Minh asked.\n“You can try, but there’s a tree in the middle. On foot you just go around it.”\n“I’ll walk from here,” Hoa said. She put her phone away and reached for the bags."
+    },
+    {
+     "text": "Bao lifted one by its handles. It swung toward her and hit the side of his seat. All four of them went quiet. Bao set the bag down again and put a hand under it.\n“No soup on my shoes,” he said after a moment. “We’re all right.”\n“Can you open a gate with those in your hands?” Lan asked Hoa.\n“I can put them down.”\n“In that water? What if you drop one before you get there?” Lan took the bag from Bao and felt the bottom. “Let Minh find a place to stop. Then we can give you a hand.”\nA worker with a flashlight waved the first car out of the line. One by one, the cars turned away from the hospital. When it was Minh’s turn, he lowered his window.\n“How long has it been running like that?” he asked.\n“Since I came back with my dinner,” the worker said. “My dinner’s still in the car.”\nHe waved Minh toward a side street. Hoa turned in her seat to keep the blue door in sight."
+    },
+    {
+     "text": "“I know where we are,” she said. “There’s a space by the wall up ahead. People leave their bikes there during the day.”\nMinh drove past a shop with its lights off. Beyond it he found a wide space beside the wall. The ground was dry there. He pulled in close to the curb, leaving room for other cars to pass, and turned off the van.\n“I’ll take two bowls,” he said.\nBao picked up the bag still on his knees. “And these two have been keeping me warm. I’m taking them.”\nLan opened the van door and stepped down with Minh’s bag. Under the street light, she looked at the two lids. She pressed one with her finger and heard it click.\n“That one’s for me,” Hoa said. “I can give myself the one that got knocked around.”\n“They all got knocked around,” Bao said. “You should have seen us get over the first hole in the road.”\nLan handed Minh the bag. He took it with both hands. The bottom still felt warm. He had carried desks, beds, and a washing machine that a man had left full of water. He had never walked anyone to work with their dinner before."
+    },
+    {
+     "text": "“I’ll stay with the pots,” Lan said. “Hoa, will you tell them I put a little more chicken in tonight?”\n“I will. They’ll ask what they did to earn it.”\nLan looked back at the big pot behind her seat. “Tell them I had enough to go around.”\nHoa took out her phone as she started down the street.\n“Which gate?” Hoa said into her phone. “The little one. The one we use when we buy eggs. Yes, I have the soup. Well, it’s right behind me.”\nMinh and Bao followed her past the house with the blue door. Water ran toward a drain at the end of the sidewalk. A woman came out of the house in shoes with no backs, took one look at the road, and went back in.\nThe little street was just wide enough for Minh and Bao to walk side by side. Then they came to the tree. There was a puddle on one side and a low step on the other. Hoa stepped up and put a hand on the tree to get around it."
+    },
+    {
+     "text": "“You two doing all right back there?” she asked.\n“Fine,” Bao said. “How deep is the water?”\nHoa came back and held out a hand. Bao gave her his bag, stepped around the tree, and took it from her again. Minh went the same way.\nOn the other side of the tree, the street was dry. Minh could hear a woman calling Hoa’s name. He could see the gate now, with a light over it and a small roof on the hospital side. The woman stood outside with her arms folded. When she saw Hoa, she opened the gate wider with her foot.\n“You came out without a coat,” Hoa said.\n“I thought I’d be out here for ten seconds.” The woman looked at Minh and Bao. “You brought help.”\n“I brought soup,” Hoa said. “The help came with it.”\nMinh set his bag on a wide step just inside the gate. Bao put his down beside it. Hoa’s friend bent over to pick up both bags, and Hoa took the nearer one first.\n“Two for you, two for me,” Hoa said."
+    },
+    {
+     "text": "Her friend looked into her bag. “Which one’s mine?”\n“Wait until we get inside. And Lan says there’s more chicken tonight.”\n“I knew there was a reason to come out in the cold.”\nHoa held the gate while her friend carried the first bag in. From where Minh stood, he could see a light on upstairs. Someone behind the glass was eating from a bowl with one hand and turning the pages of a book with the other.\n“I thought I’d have to tell them to start without me,” Hoa said. “Thanks for getting me here.”\n“How much time do you have?” Minh asked.\nShe checked her phone. “Six minutes.” She looked down at her bag. “I can eat a lot of soup in six minutes.”\nBao laughed. Hoa went in after her friend, and the gate shut with a small click.\nOn the walk back, Bao went around the tree without slowing down. Minh could still hear the water out on the main road. He looked back once. From this side of the tree, he could see only the light over the gate.\nLan opened the van door when she saw them coming.\n“Did they get their soup?” she asked.\n“All four bowls,” Minh said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "curb",
+     "def": "The raised edge between a road and the place where people walk."
+    },
+    {
+     "word": "sidewalk",
+     "def": "A path for people to walk on next to a road."
+    },
+    {
+     "word": "cone",
+     "def": "A marker with a wide bottom and a narrow top that tells drivers to stay back."
+    },
+    {
+     "word": "pipe",
+     "def": "A long, round line that water can go through."
+    },
+    {
+     "word": "flashlight",
+     "def": "A small light you can hold in your hand."
+    },
+    {
+     "word": "drain",
+     "def": "A hole that lets water leave a road or room."
+    },
+    {
+     "word": "puddle",
+     "def": "A small area of water on the ground."
+    }
+   ],
+   "read_aloud": "Minh turned off the radio. There was a sound like heavy rain, but the front window was dry. Then water ran past the van. It went right over the curb and spread across the sidewalk.\nA man in the road put down a bright orange cone. He had to go back for it when the water pushed it over.",
+   "questions": [
+    {
+     "q": "Why did the cars stop near the hospital?",
+     "choices": [
+      "A tree fell.",
+      "A pipe broke.",
+      "A van lost a wheel.",
+      "The hospital closed."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Hoa know about the other gate?",
+     "choices": [
+      "Minh showed her.",
+      "She saw it on her phone.",
+      "A worker told her.",
+      "She used it to go buy eggs."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Lan ask Hoa to wait before taking the soup?",
+     "choices": [
+      "She thought Hoa might drop a bowl.",
+      "She had to cook more chicken.",
+      "She wanted to count the money.",
+      "She needed a bowl for herself."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who carried the soup from the van to the gate?",
+     "choices": [
+      "Hoa and Lan",
+      "Lan and Minh",
+      "Minh and Bao",
+      "Bao and Hoa’s friend"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who was waiting outside the gate?",
+     "choices": [
+      "Lan’s sister",
+      "The worker with the light",
+      "The woman who sold eggs",
+      "One of Hoa’s friends"
+     ],
+     "answer": 3
+    }
+   ],
+   "retell_keys": [
+    "Water blocks the road",
+    "Hoa knows another gate",
+    "Lan worries about spills",
+    "Minh finds dry ground",
+    "Two bowls each",
+    "Friend at the gate"
+   ],
+   "dictation": [
+    "The wall went all the way around the hospital.",
+    "Water ran toward a drain at the end of the sidewalk.",
+    "On the walk back, Bao went around the tree without slowing down."
+   ]
+  },
+  {
+   "id": "s5-u50-c4",
+   "n": 4,
+   "title": "What Would You Charge?",
+   "pages": [
+    {
+     "text": "By the time Minh pulled up at Lan's sister's house, the van was quiet. At the hospital, Hoa's friend had come out to the back gate to meet them. The four bowls of soup had made it there warm. Now all Minh had to do was carry a few boxes inside and go home.\nLan took a key from her bag and opened a door at the side of the house. Her sister had left the kitchen light on. There was a clean table under the window and a long shelf above it. Lan stood just inside the door, holding the key in her hand.\n\"Where do you want the big pot?\" Minh asked.\nLan looked down at the floor. \"I almost said, 'In its usual place.'\"\nMinh waited with the pot in his arms.\n\"By the stove, please,\" she said at last. \"I'll find a place for it tomorrow.\"\nBao came in behind him with a box. \"You said that about the small pot, too. The stove is going to get pretty crowded.\"\nLan opened the smallest box first. Under two clean cloths, she found the little bell from her stall. She held it by its black top and gave it one short ring."
+    },
+    {
+     "text": "\"That's mine,\" Bao said at once.\nLan looked up. \"The bell?\"\n\"The soup. I used to say that before you even called my name.\"\n\"I know. Sometimes it really was your soup.\"\nBao laughed and lifted a stack of bowls out of another box. He asked where they went, and Lan pointed to the shelf. Then she moved two cups to make room for the bowls. Minh could see why she had stopped at the door. At the stall, she could reach for a bowl with her eyes on the soup. Here, even the cups were in the wrong place.\nLan set the bell on the table. She kept one hand on it while Bao put away the bowls. Outside, a car went by. For a moment, Minh thought someone might call out an order.\nLan's phone rang while she and Bao were putting the last few things away. It was Hoa. Lan set the phone on the table so they could all hear. In the quiet kitchen, Hoa sounded as close as if she were standing by the door."
+    },
+    {
+     "text": "\"We just ate,\" Hoa said. \"I told them to save some for later, but nobody did. Now they want to know when they can order again.\"\nLan picked up a lid and turned it over in her hands. \"You told them I closed the stall, right?\"\n\"I did. One of them said, 'Well, ask her anyway.' So I'm asking.\"\n\"Would they come here for it?\" Lan asked. She looked out the window. From there, all she could see was the wall of the house next door.\n\"Hard to say,\" Hoa said. \"But we can get to the back gate in two minutes. Once we start work, two minutes is about all we have.\"\nLan set the lid down. \"Let me think about it. I'll call you back tonight.\"\nMinh picked up his keys. Lan looked at him across the table.\n\"What would you charge to bring soup to the back gate once a week?\" she asked.\nHe almost said he could do it for free. He could do it once, the way he had helped Hoa that evening. But Lan had asked about every week. Some evenings he had another job. On others he wanted to get home in time to eat while his own dinner was warm."
+    },
+    {
+     "text": "\"What time would the soup have to be there?\" he asked.\n\"I'll ask Hoa. It would be around the time we brought it tonight.\"\nMinh thought about the drive from the kitchen, the time it took to load the van, and the few minutes he might have to wait at the gate. He knew which streets would be busy then. He could get there on time if he left half an hour free.\n\"Twelve dollars for the trip,\" he said. \"I'd need to keep that half hour open for you each week.\"\nLan found a pen in her bag. Bao set a piece of cardboard from one of the boxes in front of her, and she wrote down twelve.\n\"I can ask six dollars for a bowl,\" she said. \"That's what Hoa paid tonight. About three dollars goes to the food and the box it comes in. So I have three dollars left from each bowl.\"\n\"Then four bowls pay for the ride,\" Bao said. He put four fingers down on the table, one at a time.\nLan drew four little circles on the cardboard. \"And I go home with nothing for making the soup.\""
+    },
+    {
+     "text": "Minh put his keys back in his pocket. He pulled out a chair and sat down. \"How much do you want to keep for the work?\"\nLan took a moment to answer. She would have to go out for food, get the pot going early, and wash it when she was done. \"If I make one kind of soup in one pot, I'd want at least twelve dollars for my time,\" she said.\nMinh turned the cardboard so they could all see it. \"Four bowls for my time,\" he said, pointing to the circles Lan had drawn. \"How many for yours?\"\n\"Four more,\" Lan said. She drew the second set of circles herself. \"Eight bowls. That pays for the food and boxes first. Then we each get twelve.\"\nBao leaned closer to look. \"What if only seven people want soup?\"\n\"We can figure that out now,\" Lan said. She crossed out the last circle. \"I'd have nine dollars left for my work. So I'll tell Hoa I need orders for eight bowls before I go out to buy the food. She can tell me the day before.\""
+    },
+    {
+     "text": "\"And I'll know that evening whether to leave the time open,\" Minh said.\nLan drew the last circle again. It came out bigger than all the others. Bao put one finger in the middle of it.\n\"You know,\" he said, \"one person could ask for two bowls. I used to do that on days when I knew I'd get home late.\"\nLan called Hoa back. This time Minh could hear water running on Hoa's end. It stopped when she spoke.\n\"I'm back at work,\" Hoa said. \"I've got a minute.\"\nLan told her the price and explained that she needed eight orders. \"Could you tell me by Wednesday night? We could bring the soup on Thursday.\"\nFor a few seconds there was no sound at all. Lan picked up the pen again, but there was nothing to write yet.\n\"Thursday works,\" Hoa said. \"The four of us can come out at the same time we did today. There's a woman upstairs who always brings bread because she can't get anything hot that late. I'll ask her when I go up.\""
+    },
+    {
+     "text": "\"Get their names, too,\" Lan said. \"I'll write them on the bags.\"\n\"Write mine big. I made the mistake of letting someone taste my soup tonight. I only got half of it back.\"\nAfter the call ended, Lan wrote Thursday on the cardboard. Then she drew a line under it and added Hoa's name.\nBao took the empty boxes out to the van. When he came back, Lan was standing by the table with the little bell in her hand.\n\"Will your sister mind if I come early to help pack?\" he asked.\n\"She won't mind. Can you keep the bowls steady while I fill them? The table moves a little.\"\nBao pressed down on one corner. One leg lifted off the floor. He tore a small piece off an empty box, folded it twice, and pushed it under the short leg. Lan tried the corner again. This time the table stayed still.\nMinh took out his phone and put Thursday evening on his list. Then he slipped on his shoes by the door. Behind him, he heard the bell ring once.\n\"What's ready?\" he asked.\n\"Nothing yet,\" Lan said. She set the bell by the door, where she could reach it on her way out with the bags. \"I wanted to hear how it sounds from here.\"\nFrom the step outside, Minh could hear it just fine."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shelf",
+     "def": "A flat place to put things, often on a wall."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things set one on top of another."
+    },
+    {
+     "word": "charge",
+     "def": "To ask someone to pay for something."
+    },
+    {
+     "word": "cardboard",
+     "def": "Thick, hard paper often used to make boxes."
+    },
+    {
+     "word": "steady",
+     "def": "Still and in place, without moving from side to side."
+    }
+   ],
+   "read_aloud": "Lan opened the smallest box first. Under two clean cloths, she found the little bell from her stall. She held it by its black top and gave it one short ring.\n\"That's mine,\" Bao said at once.\nLan looked up. \"The bell?\"\n\"The soup. I used to say that before you even called my name.\"",
+   "questions": [
+    {
+     "q": "What does Lan find in the smallest box?",
+     "choices": [
+      "A phone",
+      "A little bell",
+      "A key",
+      "A soup bowl"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Hoa call Lan the first time?",
+     "choices": [
+      "She lost her bag.",
+      "She needs a ride.",
+      "She wants to borrow a pot.",
+      "Her friends want more soup."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How much does Minh ask for each trip?",
+     "choices": [
+      "Twelve dollars",
+      "Six dollars",
+      "Eight dollars",
+      "Three dollars"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many bowls does Lan need to sell to pay for the food, the ride, and her own work?",
+     "choices": [
+      "Four",
+      "Six",
+      "Eight",
+      "Twelve"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What will Hoa do by Wednesday night?",
+     "choices": [
+      "Pick up the bell",
+      "Tell Lan how many bowls people want",
+      "Help Bao fix the table",
+      "Bring soup to Lan's sister"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Boxes in the kitchen",
+    "The little bell rings",
+    "Hoa asks about soup",
+    "Twelve dollars per trip",
+    "Eight bowls needed",
+    "Orders by Wednesday night"
+   ],
+   "dictation": [
+    "There was a clean table under the window and a long shelf above it.",
+    "He could get there on time if he left half an hour free.",
+    "Minh turned the cardboard so they could all see it."
+   ]
+  },
+  {
+   "id": "s5-u50-c5",
+   "n": 5,
+   "title": "See You Next Week",
+   "pages": [
+    {
+     "text": "A week later, Minh pulled up outside Lan's sister's kitchen. The door was open, and the little bell from the stall sat on a table beside it. At the stall, Lan used to ring it when a bowl was ready. Here, Minh could hear her and Bao talking all the way from the van.\n\"How many did you put in that bag?\" Lan asked.\n\"Four. Same as the other one.\"\n\"Then why is this one so heavy?\"\n\"Because you're lifting both of them.\"\nLan looked down. She had the handles of both bags in one hand. She set them back on the table and laughed.\n\"I used to do this all day without thinking,\" she said.\n\"You used to put the soup right in front of people,\" Bao said. \"It's a little farther to the table this time.\"\nMinh stepped inside. \"Good thing you've got a driver.\"\nLan looked up at the clock. \"A driver who showed up early. Are you feeling all right?\"\n\"I left a little room for trouble,\" Minh said. \"Last week we had plenty.\"\nBao took a black marker and wrote a big 4 on each bag. He drew a line under one of the numbers. \"The four in this bag have no onions. Hoa said one of her friends can't eat them. The others said they'd save her the trouble of finding her bowl and all eat the same thing.\""
+    },
+    {
+     "text": "\"Put her name on that one, too,\" Lan said. \"What if the bags get turned around?\"\nBao wrote HOA under the line. \"There. Now the whole hospital knows who to ask for dinner.\"\nLan picked up the bell and rang it once. The sound was just as bright as Minh remembered. For a second, he almost looked around for the table where he used to sit.\n\"Was that for me?\" he asked.\n\"It was for Bao,\" Lan said. \"He gets a bowl when you leave. He's been here since four.\"\n\"You could ring it again,\" Bao said. \"I'm still here.\"\nLan handed Minh a small white envelope. His name was on the front.\n\"That's what we agreed on,\" she said. \"Go ahead and count it.\"\nMinh counted the money and put it in his pocket. \"Did eight work out for you?\"\n\"Yes. I even made enough to pay Bao.\"\n\"In soup,\" Bao said.\n\"Did you want money?\"\nBao thought about it. \"Can I have more soup?\"\nMinh took the bags out to the van. He set them in a low box on the floor and used an old cloth to fill the space between them. He pushed the box with his hand. The bags stayed still."
+    },
+    {
+     "text": "Lan came to the door with two more cloths. \"In case you need them.\"\n\"I've got one. Look.\"\nShe came down and looked into the van. \"All right,\" she said. Then she handed him the cloths anyway.\nMinh put them on the seat next to him. When he looked up again, Lan was back inside, setting a bowl in front of Bao.\nThis time, Minh drove straight to the street by the back gate. He passed the place where he and Bao had stopped to change hands last week. By then, both of them had been holding their bowls so close to their bodies that their shirts smelled like soup.\nThere was room for the van just past the gate. Minh parked and opened the side door. Before he could get the box out, Hoa came through the gate with a friend. Hoa was already wearing her work shirt. Her friend had a sweater over hers.\n\"Eight made it,\" Minh said. \"I only had to drive them here.\"\n\"I told her about last week,\" Hoa said. \"She thought I made up the part about you two walking down the street with our dinner.\""
+    },
+    {
+     "text": "\"I thought you made up the part about him finding a place to park,\" her friend said. \"Have you seen this street at six?\"\nMinh pointed to the space behind his van. Someone was already pulling into it. \"I got here at five fifty-eight.\"\nHoa took the bag with her name on it. Her friend took the other one and held the bottom with both hands.\n\"Can you take mine in, too?\" Hoa asked. \"I'll be there in a minute.\"\nHer friend nodded, and Hoa slipped the handles of her bag over the woman's arm. They checked that both bags were sitting right. Then her friend went back through the gate, taking small steps.\nMinh took out his keys. He had been thinking about getting home early. There was rice in his kitchen and half a fish from the night before. He could have it hot and be sitting down in twenty minutes.\nHoa was looking at the empty box in the van. \"You know what I miss?\" she said. \"After a long day, I used to sit down at Lan's stall and let her ask me what I wanted. She knew what I wanted. She still asked. Some days that was the first time since breakfast I'd sat down because I felt like it.\""
+    },
+    {
+     "text": "Minh put his keys back in his pocket.\nThere was a low wall beside the gate, wide enough for both of them. Minh sat down at one end. Hoa looked back through the gate, then sat beside him.\n\"Where did you usually sit?\" he asked.\n\"By the door. I could see when the rain stopped. You?\"\n\"Back by the wall. Nobody could come up behind me and ask where I was going next.\"\nHoa laughed. \"I asked you that once.\"\n\"You asked me if I was going to the market. I said yes, and you gave me some money for eggs.\"\n\"And you brought back twelve. I only wanted six.\"\n\"They came in a box of twelve. I thought you'd be pleased.\"\n\"I was. I just wanted to hear how you were going to explain it.\"\nA bus went by. Minh waited until he could hear her again. She was telling him how she'd cooked the last six eggs for her brother, who'd arrived without calling and opened her fridge before he'd even taken off his shoes.\nHoa checked the time on her phone. \"I'd better go in. If I leave them alone much longer, they'll eat mine.\""
+    },
+    {
+     "text": "She stood up, and Minh stood with her. From inside the gate, her friend called that the soup was still hot. Hoa called back that she'd be right there.\nThen she turned to Minh. \"Could you bring nine next week?\"\n\"Nine? Who's the extra one for?\"\n\"A woman who works upstairs. She sat with us last week while we ate. She said she'd already had dinner, but she asked me what was in the soup three times. She gave me the money this morning.\"\nMinh took out his phone. \"I'll tell Lan before I forget. Is it still four with no onions?\"\nHoa looked toward the gate. \"I'll ask her tonight and tell Lan myself. But nine for sure.\"\nMinh put his phone away. He'd spent all week thinking about how to get the soup here on time. Now Hoa was walking backward to the gate, asking what day he'd be back, as if he might come sooner.\n\"Same day,\" Minh said. \"I'll try for five fifty-eight again.\"\n\"I'll come out a little early, then.\"\nHer friend called her name once more. This time Hoa went in. Just inside the gate, she turned and raised her hand. Minh raised his, and she was gone."
+    },
+    {
+     "text": "He climbed into the van and put the empty box on the seat beside him. The two cloths Lan had given him were still there, so he folded them and laid them in the box. He'd bring them back next week. Maybe he'd get to the kitchen early enough to have a bowl with Bao before they packed the bags.\nAs he pulled away, he saw Hoa's friend hold the hospital door open for her. Hoa was saying something that made the other woman laugh. Minh couldn't hear the words from the street, but he knew the look on Hoa's face. He'd seen it at the stall, just before she'd pull out the chair next to hers and tell someone to sit."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "handles",
+     "def": "the parts of a bag or other thing that you hold"
+    },
+    {
+     "word": "marker",
+     "def": "a pen that makes a wide, dark line"
+    },
+    {
+     "word": "onions",
+     "def": "round foods that grow in the ground and can make your eyes water when you cut them"
+    },
+    {
+     "word": "envelope",
+     "def": "a flat paper cover for a letter or money"
+    },
+    {
+     "word": "sweater",
+     "def": "a warm piece of clothing worn over a shirt"
+    },
+    {
+     "word": "slipped",
+     "def": "moved something easily over or into a place"
+    },
+    {
+     "word": "fridge",
+     "def": "a large box in a kitchen that keeps food cold"
+    }
+   ],
+   "read_aloud": "After a long day, I used to sit down at Lan's stall and let her ask me what I wanted. She knew what I wanted. She still asked. Some days that was the first time since breakfast I'd sat down because I felt like it.",
+   "questions": [
+    {
+     "q": "Where does Lan keep the little bell now?",
+     "choices": [
+      "In Minh's van",
+      "On a table by the kitchen door",
+      "On a shelf at the hospital",
+      "In Bao's bag"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is different about the bowls in the bag with Hoa's name?",
+     "choices": [
+      "They are smaller.",
+      "They have more rice.",
+      "They are already cold.",
+      "They have no onions."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who carries both bags through the hospital gate?",
+     "choices": [
+      "Hoa's friend",
+      "Minh",
+      "Bao",
+      "Hoa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Minh do after Hoa tells him what she misses?",
+     "choices": [
+      "He calls Lan.",
+      "He drives home.",
+      "He sits and talks with Hoa.",
+      "He goes inside with Hoa."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Hoa ask for nine bowls next week?",
+     "choices": [
+      "Bao wants another bowl.",
+      "A woman who works upstairs wants soup.",
+      "Minh wants to eat with them.",
+      "One bowl spilled on the way."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Eight bowls packed",
+    "Lan pays Minh",
+    "Straight to the gate",
+    "Hoa's friend takes dinner",
+    "A talk with Hoa",
+    "Nine bowls next week"
+   ],
+   "dictation": [
+    "A week later, Minh pulled up outside Lan's sister's kitchen.",
+    "There was room for the van just past the gate.",
+    "He had been thinking about getting home early."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "listening": {
+  "title": "Getting Across Town",
+  "script": [
+   {
+    "voice": "A",
+    "text": "Welcome to City Minutes. I’m Maya. Yesterday I drove four miles to meet a friend for dinner. The drive took 35 minutes, and then I spent another 12 looking for parking. By the time I sat down, my friend had already ordered. He’d come by bike."
+   },
+   {
+    "voice": "B",
+    "text": "I’m Daniel, and I feel for you. I usually take the bus to work. If I catch the 7:40, I’m at my desk in about 25 minutes. But if I leave after eight, the bus gets stuck behind the same cars I was trying to avoid."
+   },
+   {
+    "voice": "A",
+    "text": "That’s why I’d give buses their own lane on more streets. On my route, you can see the station from the bus window and still sit there for ten minutes. If people could count on the bus arriving on time, some of them would leave their cars at home."
+   },
+   {
+    "voice": "B",
+    "text": "I’m with you on busy routes, but I wouldn’t start with the street outside our studio. The bus only comes every 30 minutes there. If you miss one, saving five minutes once you’re on board won’t help much. I’d spend the money on running more buses first."
+   },
+   {
+    "voice": "A",
+    "text": "Fair point. I’d still start with a bus lane downtown, where several routes share the same street. As for bikes, I borrowed one last Saturday. It took me 18 minutes to get to the market, and I parked right outside. I’d do it again, at least in daylight."
+   },
+   {
+    "voice": "B",
+    "text": "Why only in daylight? Actually, wait, I think I know. There’s a spot near the market where the bike lane disappears right before a big intersection. I rode through it once after dark. I spent so much time watching the cars behind me that I nearly missed my turn."
+   },
+   {
+    "voice": "A",
+    "text": "Exactly. At night I sometimes use a ride app, especially when I’m carrying groceries. Last Friday, the fare jumped from 14 dollars to 26 in the time it took me to put on my coat. I put the groceries in my backpack and caught the bus instead."
+   },
+   {
+    "voice": "B",
+    "text": "And sometimes the car really is handy. I drive when I take my dad to his appointments because he has trouble walking from the bus stop. I just wish the hospital website made it easier to find out where I can drop him off. I always manage to pick the wrong entrance."
+   },
+   {
+    "voice": "A",
+    "text": "Next time, call me. I used to work across the street. And if you’re listening on your way home, think about which part of your trip causes the most trouble. It might be the traffic, or it might be those last two blocks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the main topic of the episode?",
+    "choices": [
+     "How to find downtown parking",
+     "The trade-offs of getting around a city",
+     "Why people move closer to work",
+     "How ride apps set their prices"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long did Maya spend looking for parking before dinner?",
+    "choices": [
+     "10 minutes",
+     "18 minutes",
+     "35 minutes",
+     "12 minutes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What often happens when Daniel leaves for work after eight?",
+    "choices": [
+     "His bus gets stuck in traffic.",
+     "He has to change buses.",
+     "His bus skips his stop.",
+     "He decides to ride his bike."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What would Daniel improve first on the street outside the studio?",
+    "choices": [
+     "The street lighting",
+     "The bike lanes",
+     "How often buses run",
+     "Where cars can park"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does Maya favor a bus lane downtown?",
+    "choices": [
+     "Downtown buses have lower fares.",
+     "Several bus routes use the same street.",
+     "The city is closing a train station.",
+     "There are few places to park a bike."
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What makes cycling near the market harder after dark?",
+    "choices": [
+     "The street has a steep hill.",
+     "The market blocks the bike lane.",
+     "The traffic lights stop working.",
+     "The bike lane ends near an intersection."
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Maya take the bus home with her groceries?",
+    "choices": [
+     "The ride app fare went up.",
+     "She had left her bike at work.",
+     "Her friend offered to meet her on the bus.",
+     "The bus dropped her at her door."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Daniel drive his dad to appointments?",
+    "choices": [
+     "His dad usually carries heavy bags.",
+     "The hospital has free parking.",
+     "His dad has trouble walking from the bus stop.",
+     "The buses stop running before the appointment ends."
+    ],
+    "answer": 2
+   }
+  ],
+  "audio": "data/s5/media/exit-listen.mp3"
+ },
+ "reading": {
+  "title": "Trying to Sleep When the City Wakes Up",
+  "text": "At six in the morning, a bus driver pulls into the garage after a night on the road. Across town, a nurse finishes handing over her patients to the day team, and a cook wipes down the counter after serving breakfast to the first customers. Outside, the sidewalks are filling up. All three workers are heading home, but getting off work and falling asleep are two different things.\n\nDuring the day, light helps tell the body that it is time to be awake. A worker who steps out of a dim building into bright morning sunlight may feel more alert just when they want to wind down. Once they get home, a delivery truck or a neighbor mowing the lawn can interrupt their sleep. Even a quiet home provides only part of the solution. The hours available for sleep also have to fit around appointments, meals, and people who expect an answer when they call.\n\nFor the bus driver, tiredness matters long before the shift ends. In the early hours, traffic is light, and the same stretch of road can feel unusually quiet. Paying attention still takes effort, especially on a familiar route. A scheduled break gives the driver a chance to get out of the seat and notice how tired they feel. If the driver is too sleepy to continue safely, the dispatcher needs to know so that another driver can take over.\n\nThe nurse faces a different kind of pressure. Some weeks she works several nights in a row, and by the third morning, her family has learned when to keep the apartment quiet. But when she has only one night off before returning to work, the family schedule can be hard to manage. She wants to share dinner with everyone and be awake when her children get home from school. Those hours matter to her, which makes a perfectly regular sleep schedule difficult to keep.\n\nThe cook starts work while most of his neighbors are asleep. He used to shop on his way home, but every errand pushed bedtime a little later. Now he buys groceries on a day off and puts his phone on silent before he lies down. His friends know when to expect a reply, and he can leave the store without wondering whether there is anything in the refrigerator for dinner. The arrangement took a few tries because he had to find a shopping time that fit the rest of his week.\n\nEmployers can influence what happens after a shift, too. When a nurse gets a schedule well in advance, there is time to arrange child care. When the cook knows who will cover the counter at the end of his shift, he can plan to leave on time. A transport company can build real breaks into its routes so that a driver who is already running late still has a chance to stop. These changes give workers more control over hours they may have little power to choose.\n\nFor people whose jobs continue through the night, a good day of sleep may depend on arrangements made by several people. Someone takes over a route, someone else keeps the apartment quiet, and a friend waits until later to call. By the time the worker closes the bedroom door, much of the work of protecting that sleep has already happened.",
+  "read_aloud": "During the day, light helps tell the body that it is time to be awake. A worker who steps out of a dim building into bright morning sunlight may feel more alert just when they want to wind down. Once they get home, a delivery truck or a neighbor mowing the lawn can interrupt their sleep.",
+  "questions": [
+   {
+    "q": "What is the main point of the article?",
+    "choices": [
+     "Most night workers eventually switch to daytime jobs.",
+     "Working at night is easier in a quiet neighborhood.",
+     "Night workers mainly lose sleep because of morning light.",
+     "Night workers face several barriers to sleep, and others can help."
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What effect can bright morning light have after a night shift?",
+    "choices": [
+     "It can make a worker feel more awake.",
+     "It can make traffic seem quieter.",
+     "It can make a worker fall asleep sooner.",
+     "It can make daytime noise less noticeable."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What should happen if the bus driver is too sleepy to drive safely?",
+    "choices": [
+     "A passenger should call the garage.",
+     "The driver should take a quieter route.",
+     "The dispatcher should be told.",
+     "The driver should finish the route early."
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is it hard for the nurse to keep a regular sleep schedule?",
+    "choices": [
+     "Her family works the same shifts.",
+     "She wants to spend time with her family.",
+     "Her commute takes longer in the morning.",
+     "Her team changes the handover location."
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What change helps the cook get to bed earlier?",
+    "choices": [
+     "He cooks dinner at work.",
+     "He orders groceries during his shift.",
+     "He starts work later.",
+     "He shops on a day off."
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why does the article mention getting a work schedule in advance?",
+    "choices": [
+     "It shows how notice helps workers make arrangements.",
+     "It explains why nurses prefer shorter shifts.",
+     "It shows how hospitals can serve patients faster.",
+     "It explains why workers trade shifts with friends."
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "writing": {
+  "prompt": "Write one paragraph of 120 to 150 words about a change you would like to make in your daily life. Describe what you do now, explain why you want to change it, and give a specific example of how the change could improve a typical day. Include one step you could take to get started."
+ },
+ "speaking": {
+  "prompt": "Do you think people should work fewer hours each week? Explain your opinion with reasons and an example, and consider one possible drawback.",
+  "keys": [
+   "Better sleep",
+   "Family time",
+   "Lower stress",
+   "Higher productivity",
+   "Reduced income",
+   "Staffing needs",
+   "Flexible schedules",
+   "Longer shifts"
+  ]
+ },
+ "thresholds": {
+  "listening": 0.7,
+  "reading": 0.7,
+  "pron": 75,
+  "fluency": 70,
+  "write_words": 120,
+  "write_odd": 0.03,
+  "write_sentences": 8,
+  "write_connectors": 3,
+  "speak_words": 200,
+  "speak_ideas": 0.5,
+  "speak_sentences": 10
+ }
+}

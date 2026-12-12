@@ -1,0 +1,651 @@
+{
+ "unit": 51,
+ "title": "Money on the Kitchen Table",
+ "kind": "Short story",
+ "names": [
+  "Linh",
+  "Nam",
+  "Lan",
+  "Mai"
+ ],
+ "keys": [
+  "Linh's car needs repairs",
+  "Lan borrowed from Mai",
+  "Lan's sewing money",
+  "Nam needs his bike",
+  "Mai's rent is due",
+  "The family shares costs",
+  "They agree on dates",
+  "Lan makes the payment"
+ ],
+ "journal": [
+  "Day 1. What two things does Linh need money for? How does she find out about each one?",
+  "Day 2. Write about a day when you could not drive for work in your city. What did you do, and how did it affect your pay?",
+  "Day 3. What does Linh think when she sees Nam's bike? What does she learn from him?",
+  "Day 4. Think of a busy day driving in your city. After paying for gas and food, what would you set some money aside for?"
+ ],
+ "opinion": [
+  "Do you think Lan should have told Linh and Nam about the loan sooner? Why?",
+  "Do you think Linh was right to keep enough money to fix her car? Why?",
+  "Do you think Nam was right to keep his bike? Why?",
+  "Do you think the Sunday plan was fair to Mai? Why?"
+ ],
+ "summary_prompt": "Retell the whole story in your own words, from Linh's car trouble to Lan's first payment.",
+ "model_summary": "Linh drives people around the city for work. When her car needs a repair, she finds out that her mother, Lan, owes money to Aunt Mai for fixing the roof. Lan hoped to pay Mai back with money from sewing, but she has too little. Linh wants to help, and she needs her car to earn a living. She gets angry when she sees that her brother, Nam, has bought a bike. Then she learns that he rides it to work before the buses start running. On Sunday, Mai tells the family that she needs money for rent. Lan, Linh, and Nam put in enough to cover the rent, and Lan and Mai agree on dates for the rest. Linh gets back to work. When Lan is short again, she speaks up early. Linh drives her to deliver two dresses, and Lan earns enough to make the first payment.",
+ "chapters": [
+  {
+   "id": "s5-u51-c1",
+   "n": 1,
+   "title": "The Sound at the Red Light",
+   "pages": [
+    {
+     "text": "At the first red light, Linh thought the man in the back seat was moving his feet. Then she saw his shoes in the little mirror. They were flat on the floor. The whole car had started to shudder. Even the water in her bottle was moving.\n“Is that us?” the man asked.\n“I think so,” Linh said.\nThe light turned green. As soon as she moved, the shaking stopped. She drove past a shop where a woman was putting boxes of fruit out on the street. The woman held up a hand to say hello. Linh knew her from driving down this street most mornings, but she forgot to wave back.\nThe next light was red, too. Linh watched the water in her bottle. For a second it was still. Then it began to move again.\n“You can let me out here,” the man said. “I can walk from here.”\n“In the middle of the road?”\nHe looked out the window. A bus was coming up on his side. “Maybe at the next corner.”\nThe man got out in front of a tall white building. He was going to see his daughter at work. Linh knew this because he had asked her twice if she thought it was too early to bring someone lunch."
+    },
+    {
+     "text": "He picked up the bag of food and shut the door. Then he opened it again and leaned in.\n“My old car used to make a sound like that,” he said.\n“What was wrong with it?”\n“I never found out. My son took it away one day and brought it back quiet.”\n“Can I have your son's number?”\nThe man smiled. “I'd give it to you, but he'd tell you to call a mechanic.”\nWhen he was gone, Linh took out her phone and told the woman she was going to pick up next that she couldn't come. The woman wrote back, “Thanks for telling me.” That was kind of her. Linh had already seen where the woman wanted to go. It was a long ride, and the money from it would have paid for her gas for two days.\nThe repair shop was right around the corner. Linh had been there once when a door wouldn't open from the inside. The mechanic who had fixed it was eating breakfast at a little desk. He put down his food when she told him what had happened."
+    },
+    {
+     "text": "“Has it done this before?” he asked.\n“No. It was fine when I left home.”\nHe asked her to start the car. For a few seconds, they heard only the usual sound. Linh began to feel silly. Then the car shook so hard that the keys knocked against one another.\n“There,” she said, louder than she meant to.\n“I felt it.”\nHe lifted the hood and looked at the engine while she sat with her hands on the wheel. She could see the top of his head whenever he stood up straight. After a while, he came around to her window and asked her to turn the car off.\n“I'll need a little time to see what's going on,” he said. “Can you wait?”\nLinh looked at the empty back seat. “I've got time now.”\nLinh went next door for tea. She had just opened a message from her mother about dinner when the mechanic came in and sat across from her. He set a piece of paper between them and put his finger on the number at the bottom."
+    },
+    {
+     "text": "“Five hundred?” Linh said.\n“About that. It's an estimate. I'll call you with the final price before I start.”\nLinh had six hundred dollars in savings. For the last two months, every time she came home with a little money left after paying for gas and food, she had put it away. Yesterday she'd put in four dollars. She'd felt good about those four dollars.\n“How soon can you do it?” she asked.\n“If you bring it back first thing tomorrow, I should have it ready before the end of the day.”\nShe told him she lived three streets away. He said she could drive it home and straight back in the morning. She decided to leave her phone off for work until the car was fixed. Then she wrote back to her mother. “I'll be there. Need anything from the store?”\nHer mother asked for green onions. Linh bought a small bunch on her walk over and found Lan at the kitchen table, fixing the bottom of a dress. A pot of soup was on the stove.\n“Can you taste that?” Lan asked. “I've had so much of it, I can't tell anymore.”"
+    },
+    {
+     "text": "Linh took a spoon from the drawer. The soup was hot enough to make her eyes water.\n“Good?” Lan asked.\n“Ask me when I can feel my mouth again.”\nLan got up to pour her a glass of water. Linh cut the green onions. Her mother used to let her do this when she was a girl, even though Linh always cut them too big. She still did. Lan picked up one of the pieces and cut it in two without saying a word.\n“Can I take some soup home after dinner?” Linh asked. “I might be on the bus most of tomorrow.”\nLan put down the knife. “What happened to your car?”\nThey were still talking about it when Nam called through the back door to ask if there was enough for him.\n“There's enough if you get the bowls,” Lan called back.\nNam opened the door with his shoulder. He had a bag of oranges in one hand and his work shirt in the other. He put the oranges on the table and hung the shirt on a chair."
+    },
+    {
+     "text": "“You know there's a place for that,” Lan said.\n“I know. I'm still warm. I'll put it on again in a minute.”\nLinh moved the dress away from his shirt. Nam saw her do it and picked up the shirt without a word. On his way back from the other room, he got three bowls and put the biggest one in front of himself.\n“How was work?” he asked Linh.\n“I took one man to see his daughter. Then I took my car to see a mechanic.”\n“Did the car get lunch too?”\n“It can have mine all next week, for what it's costing me.”\nNam reached over and put an orange by her bowl. “Start with that, then.”\nLinh put it in her bag for the morning. She could eat it while she waited for the bus.\nLan brought the pot to the table. As she filled their bowls, a little soup ran down the side of Nam's bowl and onto the table. He caught it with a piece of bread and ate the bread before Lan could reach for a cloth."
+    },
+    {
+     "text": "For a while they talked about a woman down the street who had three chairs outside her house with a sign that said FREE. Her husband had come home, seen them sitting out in the sun, and brought them all back inside.\n“Were they his chairs?” Nam asked.\n“They were when he left for work,” Lan said.\nLinh laughed. She had been thinking about the number on the paper again, and for a minute she forgot it. She took another spoonful of soup. It had cooled enough that she could taste the onions.\nThen Lan asked, “Can you both come here on Sunday?”\n“I can come for lunch,” Linh said. “Do you need me to bring something?”\nNam took out his phone to see when he had to be at work.\n“Come at four if you can,” Lan said. “Your aunt Mai is coming then.”\n“Four's fine,” said Linh. “I haven't seen her in weeks.”\nNam set his phone by his bowl. “Is she staying for dinner?”\n“I don't know. I asked her, but she said it might have to be a short visit.” Lan sat down. She hadn't put any soup in her own bowl yet. “She asked me to have the money ready by Sunday.”"
+    },
+    {
+     "text": "Linh waited for Nam to say something. He was using his spoon to get a piece of onion off the side of his bowl.\n“The money she lent me to fix the roof,” Lan said. She looked at Linh. “You remember the water coming in over the back door.”\nLinh did. She had held a bowl under the water one night while Lan moved the table out of the way. By the next hard rain, the roof was fixed. Linh had asked her mother how much it cost, and Lan had said they could talk about it later.\nNam looked up from his bowl. “What money?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shudder",
+     "def": "To shake hard for a short time."
+    },
+    {
+     "word": "mechanic",
+     "def": "A person whose job is to fix cars or other machines."
+    },
+    {
+     "word": "hood",
+     "def": "The part at the front of a car that opens so you can see what makes the car run."
+    },
+    {
+     "word": "engine",
+     "def": "The part of a car that gives it the power to move."
+    },
+    {
+     "word": "estimate",
+     "def": "A guess about how much something will cost."
+    },
+    {
+     "word": "savings",
+     "def": "Money you have put away to use later."
+    },
+    {
+     "word": "lent",
+     "def": "Gave someone something, such as money, with the idea that they would give it back."
+    }
+   ],
+   "read_aloud": "At the first red light, Linh thought the man in the back seat was moving his feet. Then she saw his shoes in the little mirror. They were flat on the floor. The whole car had started to shudder. Even the water in her bottle was moving.",
+   "questions": [
+    {
+     "q": "When did Linh's car start shaking?",
+     "choices": [
+      "At a red light",
+      "Outside Lan's house",
+      "At the gas station",
+      "In front of the shop"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How much did the mechanic think the repair would cost?",
+     "choices": [
+      "About $50",
+      "About $400",
+      "About $500",
+      "About $600"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Lan ask Linh to buy?",
+     "choices": [
+      "Oranges",
+      "Green onions",
+      "Bread",
+      "Tea"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When did Lan ask Linh and Nam to come over?",
+     "choices": [
+      "Friday morning",
+      "Friday evening",
+      "Saturday at noon",
+      "Sunday at four"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Lan use Mai's money for?",
+     "choices": [
+      "To buy a car",
+      "To pay for food",
+      "To fix the roof",
+      "To buy a dress"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Car shakes at lights",
+    "Linh cancels a ride",
+    "Repair costs about $500",
+    "Dinner at Lan's",
+    "Mai wants her money",
+    "Nam asks about it"
+   ],
+   "dictation": [
+    "Even the water in her bottle was moving.",
+    "She could eat it while she waited for the bus.",
+    "Nam saw her do it and picked up the shirt without a word."
+   ]
+  },
+  {
+   "id": "s5-u51-c2",
+   "n": 2,
+   "title": "How Much Do We Owe?",
+   "pages": [
+    {
+     "text": "The next morning, Linh drove to the repair shop with both hands tight on the wheel. At the first red light, the car began to shudder. A man in the next car was eating a piece of bread. He took a bite and looked out his window. Linh looked straight ahead and waited for the light to change.\nAt the shop, the mechanic held out his hand for the key.\n“I'll call when I know the full price,” he said.\n“Before you start?”\n“Before I start.”\nThe bus stop was across the street. Linh stood there with her bag against her side and watched the mechanic drive her car into the shop. From where she stood, it looked fine.\nOn the bus, she took her phone out to look at the time. By now she would usually have taken two or three people across town. She put the phone away and watched the front doors open at every stop. At last a woman with a shopping bag sat down beside her, and Linh moved her knees so the woman could put the bag between their feet."
+    },
+    {
+     "text": "Lan was at the kitchen table with a pair of dark pants in her lap. A needle hung from a piece of black thread near her knee.\n“I thought you'd be driving,” she said.\n“The car's at the shop.” Linh pulled out a chair. “Mom, about last night. How much do we owe Aunt Mai?”\nLan picked up the needle. For a moment Linh thought she was going to go on sewing. Then Lan set the pants on the chair beside her and went to the little drawer by the sink.\nShe brought back a white envelope. Inside was a piece of paper with a date and a number on it. Linh knew her mother's writing. Lan always made her sixes so big they took up the space of two numbers.\n“Six hundred dollars,” Linh said. “Is that what she lent you, or is that what's left?”\n“Both.” Lan sat down. “I haven't paid her anything yet.”\nLinh looked at the date again. She remembered that week. Lan had put a pot on the floor under a hole in the roof. At night the drops had hit the bottom hard enough to wake them."
+    },
+    {
+     "text": "“I thought you paid for the roof with the money you made last summer,” Linh said.\n“I paid for some of it.” Lan took back the paper and ran her hand over it. “Mai gave me the rest. The men were coming the next morning. Where was I going to find six hundred dollars that night?”\n“You could have called me.”\n“You'd just paid to get your car back on the road. I remember because you had eggs here three nights that week.”\n“I like eggs.”\n“I know what you like. I also know when you open my fridge because yours is empty.”\nLinh almost smiled. She had thought she was good at making those visits look like a bit of fun. She would open the fridge and say, “What are we having?” as if she'd come over with something to put in the pan herself.\n“Why didn't you tell us after that?” she asked.\n“I thought I could pay her back if I took more sewing,” Lan said. “I had plenty of work then. Some nights I stayed up so late I heard the man next door leave for his morning walk.”"
+    },
+    {
+     "text": "Lan picked up the pants again. “See this? The man who brought these in wanted the legs shorter. I had the hem done on both legs, then he came back in different shoes. Now he wants them a little longer.”\n“Is he paying you twice?”\n“He hasn't paid me once.”\nLan said it so quickly that Linh laughed. Lan laughed too, though she was still looking down at the pants.\n“Some weeks were good,” Lan said. “Then the work slowed down. And I took money out for food a few times. I always meant to put it back.”\n“Did Aunt Mai ask for all of it on Sunday?”\n“She asked me how much I could give her. I told her to come over. I didn't give her a number.”\n“Do you know how much you have?”\nLan put the pants down. “I know how much I had before I paid the light bill.”\nShe reached for a round blue tin on the shelf. When Linh was little, it had held buttons. She used to take off the lid and look for two that were the same. She could sit at this table for half an hour doing that."
+    },
+    {
+     "text": "Lan shook the tin over the table. The money came out in a soft pile. A white button fell out last. Linh caught it just before it rolled off the edge.\n“I thought there might still be one in there,” Lan said.\nLinh put the button by her mother's hand. Then she spread out the bills so they could see what they had. Lan counted the small ones while Linh counted the rest.\n“One hundred and seventy,” Linh said when they were done.\nLan moved her lips a little. Linh waited. Her mother liked to do sums in her head, even when there was paper right there.\n“Four hundred and thirty short,” Lan said at last.\nOutside, someone called to a child to hurry up. A door closed, and the kitchen went quiet again.\n“I could ask the man to pay when he comes for his pants,” Lan said.\n“How much is that?”\n“Ten dollars.”\nLinh looked at the space between the little pile of bills and the paper with the big six on it. She had wanted to find out how bad things were. Now she wished the number had taken a little longer to work out."
+    },
+    {
+     "text": "Linh had brought her savings in a brown envelope. She'd put it in her bag before leaving home because she thought she might need to pay the shop that morning. There were five hundred and eighty dollars inside. It had taken a long time to get to that number. On good days she put away a twenty. On slow days she put away a five, if she could.\nShe pulled the envelope halfway out of her bag.\n“How much did the man at the shop say?” Lan asked.\n“Yesterday he said around five hundred. He wasn't sure yet.”\nLan looked at the envelope. “You need that car every day.”\n“I know.” Linh slipped her thumb under the flap. She could at least put a twenty on the table. It would be something Lan could see and count. She thought of the way her mother had said ten dollars, as if the man might pick up his pants that afternoon and give her room to breathe.\nLinh's phone rang on the table. Lan moved the tin out of the way so she could reach it. Linh took her thumb out of the envelope and picked up the phone."
+    },
+    {
+     "text": "“It's five hundred and forty dollars,” the mechanic said. “That's the full price. If you want me to start, I can have it ready tomorrow afternoon.”\nLinh looked down at the open envelope in her hand. Five hundred and forty would leave forty. She'd need gas before she could take anyone across town again. She had seen the little light come on when she drove into the shop.\n“Go ahead,” she said. “What time should I come?”\n“After three. I'll call you when it's ready.”\nShe set the phone down and put the envelope back in her bag. She hadn't taken out a single bill.\n“How much?” Lan asked.\nLinh told her. Lan picked up the button and dropped it into the tin. It made a small, clear sound. Then she put the money in after it.\n“Have you eaten?” Lan asked.\n“Just toast.”\n“There's rice from last night. I can warm it up.”\nLinh pulled her chair closer to the table. Her mother took two bowls from the shelf and set one in front of her. Linh held the bowl with both hands while Lan brought the pot over."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "envelope",
+     "def": "A paper cover for a letter or money."
+    },
+    {
+     "word": "flap",
+     "def": "The part you fold down to close something."
+    },
+    {
+     "word": "hem",
+     "def": "The edge of clothes where the cloth is folded and held in place."
+    },
+    {
+     "word": "needle",
+     "def": "A thin, sharp tool used to put thread through cloth."
+    },
+    {
+     "word": "sewing",
+     "def": "Making or fixing clothes with a needle and thread."
+    },
+    {
+     "word": "thread",
+     "def": "Very thin string used to make or fix clothes."
+    },
+    {
+     "word": "tin",
+     "def": "A metal box that can hold small things."
+    }
+   ],
+   "read_aloud": "Lan shook the tin over the table. The money came out in a soft pile. A white button fell out last. Linh caught it just before it rolled off the edge.\n“I thought there might still be one in there,” Lan said.\nLinh put the button by her mother's hand.",
+   "questions": [
+    {
+     "q": "Where does Linh go after she leaves her car at the shop?",
+     "choices": [
+      "To a store",
+      "To Lan's home",
+      "To Mai's home",
+      "To work"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Lan borrow money from Mai?",
+     "choices": [
+      "To pay the light bill",
+      "To buy food",
+      "To fix the car",
+      "To fix the roof"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Lan plan to earn enough money to pay Mai back?",
+     "choices": [
+      "By doing more sewing",
+      "By driving people",
+      "By selling food",
+      "By working at the repair shop"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How much money do Linh and Lan count from the tin?",
+     "choices": [
+      "Ten dollars",
+      "Forty dollars",
+      "One hundred and seventy dollars",
+      "Six hundred dollars"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Linh put the envelope back in her bag?",
+     "choices": [
+      "Mai has already been paid.",
+      "The car repair will take most of her money.",
+      "Lan has found more money.",
+      "The shop has already been paid."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Car at the shop",
+    "Bus ride to Lan's",
+    "Six hundred for the roof",
+    "Lan's extra sewing",
+    "Money in the tin",
+    "The final repair price"
+   ],
+   "dictation": [
+    "Linh put the button by her mother's hand.",
+    "She set the phone down and put the envelope back in her bag.",
+    "He took a bite and looked out his window."
+   ]
+  },
+  {
+   "id": "s5-u51-c3",
+   "n": 3,
+   "title": "Nam's Day Off",
+   "pages": [
+    {
+     "text": "On Nam's day off, Linh went to see him. She took the bus and got off two stops too early. By the time she found his building, she had walked far enough to wish she had called first.\nThere was a blue bike outside his door. It had a black seat and a little light on the front. Linh had never seen it before.\nNam opened the door with a piece of bread in his hand.\n“You look hot,” he said.\n“You live a long way from the bus stop.”\n“I live right next to the bus stop.” He pointed down the street. “That one.”\nLinh turned. A woman was waiting there with two bags of food at her feet.\n“Oh,” Linh said.\nNam went inside and came back with a glass of water. Linh took it and drank half of it before she spoke.\n“I went to see Mom yesterday,” she said. “She showed me how much she still has to pay Aunt Mai.”\nNam put his bread on a small plate by the door. “How bad is it?”"
+    },
+    {
+     "text": "“Bad enough that I came all this way on the bus.”\nNam brought a chair out and sat down. Linh stayed by the door with the glass in her hand.\n“Mom thought she could pay Mai back with her sewing money,” Linh said. “We counted it. She's a long way short.”\n“Why didn't she tell us that at dinner?”\n“You asked her what money, and she started taking the bowls away.”\n“I thought she was mad at me for asking.”\n“I think she wanted to get out of the room.”\nNam picked up his bread, then put it down again. “How much can you give?”\n“I don't know yet. The shop called while I was there. The car is going to cost almost everything I saved.” She turned the glass in her hands. “Can you help?”\n“I can give a little.”\nLinh waited, but Nam didn't say how much. She looked at the blue bike. The little light on the front still had a white price sticker on it.\n“How new is that?” she asked.\n“The bike?”\n“Yes, the bike.”"
+    },
+    {
+     "text": "“I got it last week.”\n“So you had money last week.” The words came out louder than she had meant them to.\nNam looked at her for a moment. Then he stood up and turned the front wheel so she could see the other side of the bike. Some of the blue paint had come off. One pedal was black and the other was white.\n“I bought it used,” he said. “The light is new. The man who sold me the bike didn't have one.”\n“How much was it?”\n“Do you want me to get the paper he gave me?”\n“Nam, I just spent all morning thinking about how to pay for a roof and a car.”\n“And I spent two weeks asking people for rides to work. My shift starts before the buses run. I can't keep calling people at five in the morning.”\nLinh looked down at the bike again. She had spent the whole bus ride thinking about what she could do without. The minute she saw the bike, she had started making that list for Nam, too."
+    },
+    {
+     "text": "“You could have told me,” she said.\n“I just did.” Nam set both hands on the handlebars. “Did you come to talk, or did you come to tell me what to sell?”\nA bus pulled up at the corner. The woman with the bags picked them up one at a time and climbed in. When the bus pulled away, Linh could hear water running in the room next door. She could also hear her brother move the bike a little farther from the door to make room for her chair.\nShe sat down. Nam stayed where he was. A line of black oil from the chain ran down the side of his hand. He tried to wipe it away with his thumb and only made it longer.\n“Did you hurt your hand?” Linh asked.\nNam looked at it. “That's oil.”\n“I know. I meant here.” She pointed to a little cut by his thumb.\n“Oh. The brake was making a sound. I was working on it before you came.”\nLinh finished her water. “I came to ask for help,” she said. “Then I saw your bike and got mean about it.”"
+    },
+    {
+     "text": "“You did get pretty mean.”\nShe looked up. He was smiling a little now.\n“I can tell you what I get paid on Friday,” he said. “We can sit down and look at it.”\nThey went inside. Nam washed his hands while Linh wrote the price of the car repair on the back of a piece of mail. When he sat down, he wrote what he got paid in a week. Under that he wrote what he needed for his room and for food.\n“I can spare some,” he said. “I just want to be sure I can say the same thing next week.”\nLinh nodded. She had almost given Lan money the day before. She could still feel how fast she had pushed it back into her bag when the shop called.\n“Mom saw me reach for it,” she said.\n“For what?”\n“My money. Then the shop called, and I put it away. We didn't talk about it after that.”\nNam looked at the two sets of numbers. “She might think you've already worked out what you can give.”"
+    },
+    {
+     "text": "“I haven't even worked out how I'm getting to the shop when they finish the car.”\n“I know which bus stop you want,” he said.\nLinh laughed. It surprised her how good it felt.\nBy then it was almost noon. Nam put his bread back in the bag it came from and asked if Linh wanted to get lunch. There was a place down the street that made chicken and rice. They bought three boxes, and Nam asked for a little bag of hot sauce for Lan.\n“She likes two,” Linh said.\n“She always gives the second one to me.”\n“That's because you ask for it.”\nNam went back to the woman at the window and asked for three. Then he put the food in his bag and walked with Linh to the bus stop.\n“What about your bike?” she asked.\n“It's my day off. I can sit on a bus.”\nThere were two seats together near the back. For a while they just sat there with the warm bag between their feet. Then Linh asked if Nam remembered the pot Lan used to put under the worst place in the old roof."
+    },
+    {
+     "text": "“The big one she made soup in?” he said.\n“Yes. Every time it rained, I thought we'd have to eat out.”\n“We never did,” Nam said. “She just made soup in a smaller pot.”\nLan was at the kitchen table when they got there. She moved a dress off the table, and Nam put the lunch boxes down where it had been. He gave her all three bags of hot sauce. She took two and slid the last one back to him.\n“Mom,” Linh said, “I need the money in my bag for the car. I don't know how much I'll have left.”\n“I thought that might be it,” Lan said. “You went so quiet when you got off the phone.”\n“I didn't know how to say it.”\nLan opened her lunch box. “Well, now you've said it. Come eat while it's hot.”\nNam sat down across from her. “We talked about what we might have left after we pay for the things we need,” he said. “What do you think we can each pay?”\nLan set her fork down. “First I want to tell you what I can pay,” she said. “Then we can talk about the rest.”\nLinh took the piece of mail from her bag and laid it on the table. She turned it so her mother could read both sets of numbers. Then she moved her lunch box over to give Lan room."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sticker",
+     "def": "A small piece of paper that sticks to something."
+    },
+    {
+     "word": "pedal",
+     "def": "A part of a bike that you push with your foot."
+    },
+    {
+     "word": "shift",
+     "def": "The hours when you are set to work at your job."
+    },
+    {
+     "word": "handlebars",
+     "def": "The part at the front of a bike that you hold to turn it."
+    },
+    {
+     "word": "chain",
+     "def": "A line of small metal rings that, on a bike, makes the back wheel turn when you push with your feet."
+    },
+    {
+     "word": "brake",
+     "def": "The part of a bike or car that makes it slow down or stop."
+    },
+    {
+     "word": "spare",
+     "def": "To give or use something you can do without."
+    }
+   ],
+   "read_aloud": "A bus pulled up at the corner. The woman with the bags picked them up one at a time and climbed in. When the bus pulled away, Linh could hear water running in the room next door. She could also hear her brother move the bike a little farther from the door to make room for her chair.",
+   "questions": [
+    {
+     "q": "Why does Linh go to see Nam?",
+     "choices": [
+      "To get a ride to work",
+      "To ask for help with the money",
+      "To buy his bike",
+      "To give him his mail"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Nam need his bike?",
+     "choices": [
+      "He brings Lan lunch every day",
+      "His room is far from the shops",
+      "He wants to ride with Linh",
+      "He starts work before the buses run"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Nam write below what he gets paid?",
+     "choices": [
+      "What he needs for his room and food",
+      "The price of the bike",
+      "What Lan owes Aunt Mai",
+      "The price of Linh's car repair"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do Linh and Nam bring to Lan?",
+     "choices": [
+      "Bread and soup",
+      "A dress and some mail",
+      "Chicken and rice",
+      "Tea and fruit"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Lan want to talk about first?",
+     "choices": [
+      "When the car will be ready",
+      "How much she can pay",
+      "Who paid for lunch",
+      "How much Nam earns"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh asks for help",
+    "The blue bike",
+    "Nam's early shift",
+    "They write down numbers",
+    "Lunch with Lan",
+    "Lan speaks first"
+   ],
+   "dictation": [
+    "Nam went inside and came back with a glass of water.",
+    "Then he put the food in his bag and walked with Linh to the bus stop.",
+    "Linh took the piece of mail from her bag and laid it on the table."
+   ]
+  },
+  {
+   "id": "s5-u51-c4",
+   "n": 4,
+   "title": "Sunday at the Table",
+   "pages": [
+    {
+     "text": "On Sunday, Linh got to her mother's house before noon. Nam was already there. He had put four cups on the kitchen table, but one of them had a broken handle. Linh took that one for herself. She liked the way it warmed both her hands when she held it.\n“Did you bring lunch?” Nam asked.\n“I thought you were bringing it.”\nThey looked at each other. Then Nam opened a bag on the chair beside him and took out four pieces of bread.\n“I was going to wait until Aunt Mai got here,” he said. “But you look like you need one now.”\nLinh took a piece. She had left home without eating. All the way over, she had been trying to decide how much money she could put on the table. Each time she thought of a number, she thought of something else she would have to pay for.\nLan came in with her sewing tin. She moved the plate of bread to the side and set the tin in the middle of the table.\nWhen Mai came in, she had a bag of oranges from the shop near her bus stop. Lan got up to find a knife."
+    },
+    {
+     "text": "“Sit down,” Mai said. “We can cut them later.”\nLan sat. She put one hand on the tin and opened it with the other. Inside were the bills Linh had helped her count, with a few more on top.\n“I can give you a hundred and ten dollars today,” Lan said. “A woman came for her dress yesterday. I put the money right in here.”\nShe took out the bills and put them in front of Mai. Then she looked down at the open tin.\n“I know I still owe you six hundred. I thought I'd have more by now.”\nMai put her hands around her cup. “Is this all you have in the house?”\n“I put money for food and the lights in a different place,” Lan said. “I can give you all of this.”\nMai looked at the money for a moment. “All right,” she said, and pulled it toward her.\n“When you called on Thursday,” Lan said, “I thought you were angry with me.”\n“I was worried about the rent,” Mai said. “It's due on Friday. I have most of it, but I still need two hundred dollars.”"
+    },
+    {
+     "text": "“You could have told me that.”\n“I started to. Then you said you'd find the money, and we both got off the phone as fast as we could.”\nLan looked up. “I did hang up pretty fast.”\n“You did. I still had the phone up to my ear.”\nNam laughed first. Then Lan did too, though she kept one hand on the sewing tin.\n“Did your landlord call you?” Lan asked.\n“She's coming by on Friday. I told her I'd have it ready when she gets there.” Mai tore off a small piece of bread. “That's why I asked you for the money this week.”\nLinh looked at the bills in front of her aunt. A hundred and ten was more than half of what Mai needed. Somehow, that made it easier to open her bag.\nLinh took out the piece of paper from the car shop. The final price was written at the bottom in big black numbers. Four hundred and twenty dollars. She had looked at it so many times that she could picture it with her eyes closed, but she looked again anyway."
+    },
+    {
+     "text": "“I had five hundred put away,” she said. “After I pay for the car, I'll have eighty.”\n“You'll need gas,” Nam said. “You said the car was almost empty when you took it in.”\n“I forgot I told you that.”\n“You told me twice.”\nLinh smiled. She had been thinking so hard about the bill that she had almost forgotten about the gas. She kept twenty dollars in her bag for gas. Then she set three bills on the table.\n“I can give sixty,” she said. It felt good to say what she could give. On the bus, she had spent most of the ride thinking about how much she wished she could give.\nMai took the money. “That puts us at a hundred and seventy,” she said. “I can work with that.”\nNam had been eating his bread in small bites. Now he put down the last piece and wiped his hands on his pants.\n“I can do thirty,” he said. “I got paid on Friday. I paid my rent yesterday, and I have enough to get to next Friday.”"
+    },
+    {
+     "text": "He took three ten-dollar bills out of his pocket. One had a little tear in the corner. He tried to make it lie flat, but the corner came up again.\nLinh looked at the bills. “You sure about thirty?”\n“I was sure this morning,” Nam said. “Then I bought the bread. But I bought it with the money I kept for food.”\n“I'm glad you bought it,” Linh said. “And I'm glad you told me about the bike.”\nNam looked at her. “I can give you a ride to the shop when the car's ready.”\n“On the back of that little bike?”\n“I was thinking we'd take the bus.”\nMai counted the money once more. “Two hundred,” she said. “I can pay the rent on Friday.”\nLan lifted the lid of the sewing tin, then let it fall again. “That leaves four hundred,” she said.\nMai nodded. “What can you pay next month?”\nLan opened her mouth, then stopped. She picked up her tea and took a drink. Linh had the feeling that her mother had almost said a number just to fill the quiet."
+    },
+    {
+     "text": "“I could pay a hundred a month,” Lan said at last. “Most months I make enough from dresses and small jobs. Some weeks I make very little.”\n“When do people usually pay you?” Mai asked.\n“When they take their clothes home. Two women said they'd come on the tenth next month. I'd like a day or two after that, in case one of them forgets.”\n“The twelfth?” Mai said. “That works for me.”\nLan looked at her sister. “Even if I can only pay a hundred each time?”\n“Yes. And if it looks like you'll have less, call me early. I can plan better when I know.”\nLan nodded. “I can do that.”\nNam took the calendar off the wall and laid it on the table. There was a spot of tea on the page for this month. Lan rubbed it with her finger before she turned the page.\nLan wrote the date of the first payment on the calendar. Then she marked the twelfth on each of the next three pages. Beside each date she wrote the same amount, one hundred dollars."
+    },
+    {
+     "text": "“Four payments,” she said. She went back through the pages and read each date to Mai. Mai put the same dates in her phone.\n“Do you want me to write you a receipt for today?” Mai asked.\n“Yes,” Lan said. “I think I'd like one.”\nMai took a piece of paper from the back of the calendar. She wrote that Lan had paid two hundred dollars that day and that the balance was four hundred. She signed her name and passed the paper across the table.\nLan read it all the way through. Then she put it in the sewing tin and closed the lid.\nMai put the money in her bag and got up to cut the oranges. She left the first one in pieces on a plate and ate a piece of the second one as she cut it.\n“Too sour?” Lan asked.\n“A little,” Mai said. She ate another piece.\nNam reached for the calendar to hang it up. “Here?” he asked, holding it by the door.\n“A little lower,” Lan said. “I want to be able to write on it without taking it down.”"
+    },
+    {
+     "text": "He moved it down to a place she could reach. Linh watched her mother go over and rest a finger on the page. Then Lan came back to the table and pushed the plate of oranges toward her sister.\n“Have some more,” she said. “You don't have to get the next bus, do you?”\n“I can take the one after that.”\nLinh's tea had gone cold. She got up to make another pot. When she came back, Mai had moved her chair around the corner of the table so she could sit next to Lan."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "rent",
+     "def": "Money you pay to live in a place that someone else owns."
+    },
+    {
+     "word": "due",
+     "def": "Needed or expected by a certain day or time."
+    },
+    {
+     "word": "landlord",
+     "def": "A person who owns a place and lets others live there for money."
+    },
+    {
+     "word": "calendar",
+     "def": "A page or set of pages that shows the days and months of the year."
+    },
+    {
+     "word": "receipt",
+     "def": "A note or piece of paper that shows you paid money."
+    },
+    {
+     "word": "balance",
+     "def": "The money you still have to pay."
+    }
+   ],
+   "read_aloud": "On Sunday, Linh got to her mother's house before noon. Nam was already there. He had put four cups on the kitchen table, but one of them had a broken handle. Linh took that one for herself. She liked the way it warmed both her hands when she held it.",
+   "questions": [
+    {
+     "q": "How much does Lan give Mai from her sewing tin?",
+     "choices": [
+      "Eighty dollars",
+      "A hundred dollars",
+      "A hundred and ten dollars",
+      "Two hundred dollars"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Mai need money this week?",
+     "choices": [
+      "Her rent is due Friday.",
+      "She needs to fix her car.",
+      "Her roof needs work.",
+      "She needs to buy food."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Linh keep twenty dollars for?",
+     "choices": [
+      "Lunch",
+      "The bus",
+      "The lights",
+      "Gas"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How much does Nam add to the money on the table?",
+     "choices": [
+      "Twenty dollars",
+      "Thirty dollars",
+      "Sixty dollars",
+      "Eighty dollars"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How do Lan and Mai plan to pay back the rest?",
+     "choices": [
+      "One payment next Friday",
+      "Two payments of two hundred dollars",
+      "Four payments of a hundred dollars",
+      "A small payment every Friday"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Lan opens her tin",
+    "Mai explains the rent",
+    "Linh keeps gas money",
+    "Nam adds thirty dollars",
+    "Mai has enough",
+    "Lan marks four dates"
+   ],
+   "dictation": [
+    "On Sunday, Linh got to her mother's house before noon.",
+    "She kept twenty dollars in her bag for gas.",
+    "Lan wrote the date of the first payment on the calendar."
+   ]
+  },
+  {
+   "id": "s5-u51-c5",
+   "n": 5,
+   "title": "The First Payment",
+   "pages": [
+    {
+     "text": "At the first red light on Monday morning, Linh put both hands on the wheel and waited. The engine made a low, even sound. The little bottle of water beside her sat still.\nThe man in the back seat leaned forward. “Is this where I get out?”\n“One more light,” Linh said. “I'll stop by the front door for you.”\nWhen she dropped him off, he shut the door gently. After a week of riding the bus and carrying her shopping home in both hands, Linh was glad to hear that small sound again. Someone had paid her to go somewhere, and she could do it again in ten minutes.\nThat evening, she took a few bills out of her bag and put them in an old tea tin. She set the tin beside her keys so she would see it every night. The next day she put in a little more. On Wednesday she drove for three hours before anyone needed a ride. She came home with one bill for the tin. In it went.\nA month later, Linh woke to rain. By noon, the hole in the road beside her building had become a deep puddle. A woman going to work asked Linh to stop on the other side of the street so she could get out without getting her shoes wet."
+    },
+    {
+     "text": "Linh had just pulled away when her phone rang. She let it ring until she found a place to stop. Then she called Lan back.\n“Are you busy this afternoon?” Lan asked.\n“I've got a ride at four. What do you need?”\n“It's about Mai's money. I've counted it twice. I'm still short.”\nLinh looked at the clock on the front of the car. Mai was coming the next evening. “How much?”\n“About what I'd get for the two dresses by the window. Both women said they'd come for them this week. I don't think anybody wants to come out in this.”\nLinh could hear something touch the phone, then move away. She knew the sound. Lan was walking around the kitchen with the phone against her cheek.\n“I was going to give them another day,” Lan said. “Then I thought I'd better tell you now.”\nLinh thought of the tea tin by her keys. There was enough in it to help. There was also a light at the back of her car that she needed to get fixed. She'd been meaning to ask the mechanic how much that would cost."
+    },
+    {
+     "text": "“Do you have their phone numbers?” she asked.\n“Yes. One of them lives quite far away.”\n“How far?”\n“Past the old fish market.”\n“That's where I'm picking someone up at four.” Linh turned down the wipers. “Call them and see if they're home. I can take you.”\nWhen she got to the house, Lan was waiting on the porch with two bags. Each had a woman's name written on a piece of paper. Lan held them close to her chest as she crossed the wet yard.\n“Both home?” Linh asked.\n“For now. The first one goes to work at three.”\n“Get in, then.” Linh reached across to open the door.\nThe first customer lived above a small food shop. At the bottom of the stairs, Lan opened one bag just far enough to check the dress inside. Then she went up, holding the bag high so it wouldn't touch the damp wall.\nA woman in black shoes opened the door. “I was just about to leave,” she said. “I'm glad you came.”\n“Do you have time to try it on?” Lan asked."
+    },
+    {
+     "text": "The woman looked down at her shoes. Then she called into the next room, “Tell your father he'll have to wait two minutes!”\nShe came back in a green dress with little white flowers. Lan asked her to sit down and stand up again. The woman did both, then put her hands on her waist.\n“I can eat dinner in this,” she said. “The other dress I tried on, I couldn't even sit in.”\nShe paid Lan at the door and went back to change. As Linh and Lan walked down the stairs, they heard her call out, “All right, now I'm ready!”\nAt the next house, a little boy opened the door and stared at them.\n“Is your mother home?” Lan asked.\n“Yes,” he said. He stayed where he was.\n“Can you tell her I've brought her dress?”\nHe turned his head and called, “Mom! Your blue thing is here!”\nHis mother came to the door with a dish towel over one shoulder. She took the dress out of the bag and held it up to the light. Lan had made it from a dress the woman had worn for years. She had saved the good blue cloth and put new cloth where the old dress had worn thin."
+    },
+    {
+     "text": "“Oh, you kept the pockets,” the woman said. She put her hand inside one of them.\n“You said you liked them deep.”\n“I can put my whole phone in there.” The woman went to get her money. When she came back, she counted it into Lan's hand, one bill at a time. The boy watched closely and said “five” at the end, even though there were only four bills.\nBack in the car, Lan counted the money again. The rain had gone soft enough that Linh could hear the bills move in her mother's hands.\n“Enough?” she asked.\n“Yes. And I can buy eggs on the way home.”\n“I can drop you at the corner store.” Linh checked the time. “I've got twelve minutes before my next ride.”\nLan put the money in her bag and closed it. “I almost asked you for the money this morning.”\nLinh waited for a truck to pass before she pulled out. “I almost offered it.”\n“Why didn't you?”\n“Well, you were still talking.”\nLan looked over at her. Then she laughed. “I'll have to do more of that.”"
+    },
+    {
+     "text": "At the store, Lan got out and shut the door. A second later she opened it again. “Do you need eggs?”\n“I have two.”\n“That's what I have. That's why I'm buying eggs.”\nLinh smiled. “All right. Get me six.”\nLan came by with the eggs that evening. By then Linh had put another bill in the tea tin.\nMai came the next evening with her shoes wet at the toes. Lan brought her a dry towel and put the envelope on the kitchen table. Linh had planned to go home after dropping off some bread, but Mai pulled out a chair for her with one foot.\n“Sit a minute,” she said. “Your mother put the water on as soon as she saw me.”\nLan brought over three cups. Mai counted the money while Lan poured the tea. Then Lan took down the calendar and made a small mark next to the date. Her pen was already hanging beside it on a piece of thread.\n“How are you doing for next month?” Mai asked.\nLan sat down and wrapped both hands around her cup. “I've got three things to finish. Two people still have to tell me when they can pick them up.”"
+    },
+    {
+     "text": "Mai folded the envelope and slipped it into her bag. “Give me a call if the date looks hard.”\n“I will,” Lan said. She reached across the table for the bread.\nLinh picked up her keys when she finished her first cup. Then Mai asked how the car was running.\n“It sits nice and still at red lights now,” Linh said.\n“Good. Your mother used to call me after you left here at night. She'd say, ‘Listen to that car.’ I'd say, ‘Lan, I can't hear it over the phone.’”\n“You could have asked me about it, Mom,” Linh said.\n“I did. You said it was fine.”\n“I said it would be fine.”\nThe two sisters looked at each other. Linh heard the difference as soon as she said it. She put her keys back on the table and held out her cup for more tea.\nOutside, water fell from the roof in a steady line. Mai moved her chair a little so she could see it from the window. She asked Lan if the kitchen still got wet in that corner. Lan pointed to the floor, where a cloth bag of rice stood against the wall. The bag was dry. Mai looked at it for a moment, then reached for another piece of bread."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "wipers",
+     "def": "Parts of a car that move across the front window to clear away rain."
+    },
+    {
+     "word": "porch",
+     "def": "A place just outside a door, often with a roof over it."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "waist",
+     "def": "The part of your body between your chest and your hips."
+    }
+   ],
+   "read_aloud": "She came back in a green dress with little white flowers. Lan asked her to sit down and stand up again. The woman did both, then put her hands on her waist.\n“I can eat dinner in this,” she said. “The other dress I tried on, I couldn't even sit in.”",
+   "questions": [
+    {
+     "q": "Where did Linh put the money she saved after work?",
+     "choices": [
+      "In her car",
+      "In a tea tin",
+      "In Lan's bag",
+      "In a desk"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was Lan short of money the day before Mai's visit?",
+     "choices": [
+      "She had bought eggs.",
+      "She had lost some bills.",
+      "She had fixed the car.",
+      "Two customers hadn't come."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How did Linh help Lan get paid in time?",
+     "choices": [
+      "She drove Lan to both homes.",
+      "She paid for both dresses.",
+      "She asked Mai to wait.",
+      "She called Nam for money."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was the second customer glad Lan had kept?",
+     "choices": [
+      "The flowers",
+      "The bag",
+      "The pockets",
+      "The dress belt"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai ask Lan to do if the next payment date looked hard?",
+     "choices": [
+      "Bring her some tea.",
+      "Give her a call.",
+      "Ask Linh to pay.",
+      "Come over with bread."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Back on the road",
+    "Money in the tin",
+    "Lan calls early",
+    "Two dresses delivered",
+    "Mai gets paid",
+    "Tea with both sisters"
+   ],
+   "dictation": [
+    "The little bottle of water beside her sat still.",
+    "Then she went up, holding the bag high so it wouldn't touch the damp wall.",
+    "Lan put the money in her bag and closed it."
+   ]
+  }
+ ]
+}

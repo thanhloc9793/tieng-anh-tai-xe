@@ -1,0 +1,688 @@
+{
+ "unit": 63,
+ "title": "The Last Delivery",
+ "kind": "Podcast interview",
+ "names": [
+  "Ben",
+  "Mai"
+ ],
+ "keys": [
+  "One more stop",
+  "Cake in heavy rain",
+  "Dinner left waiting",
+  "A week of notes",
+  "Pay after gas",
+  "Two evenings at home",
+  "A call with the truth",
+  "A time to believe"
+ ],
+ "journal": [
+  "Why does Mai keep saying yes to one more trip?",
+  "Write about a time rain changed your plans while you were driving for work. What did you do?",
+  "What does Mai learn from her notebook about the cake trip?",
+  "Think of a day when traffic made you late after work. What did you tell the person waiting for you?"
+ ],
+ "opinion": [
+  "Do you think Mai should say yes when a customer asks for one more trip at the end of the day? Why?",
+  "Do you think Mai's daughter was right to stop calling? Why?",
+  "Do you think two evenings at home each week is a good plan for Mai? Why?",
+  "Do you think Mai did the right thing when she told her daughter to start dinner without her? Why?"
+ ],
+ "summary_prompt": "Tell the story of Mai's last deliveries and explain how her choices change during the interview.",
+ "model_summary": "Ben talks with Mai, who delivers food and packages on her motorbike. She often tells her daughter she has one more stop, but she keeps taking jobs and gets home late. One night, Mai agrees to deliver a birthday cake. Heavy rain floods a street, and she has to wait under a shop roof. She tells her daughter she is almost home. When Mai finally gets there, her dinner is still on the table. Her daughter has stopped calling because she is tired of waiting. Mai writes down what her evening trips pay. After she counts gas and the time it takes to ride back, the cake trip looks like a poor choice. She decides to come home early two nights a week. When a pickup runs late, Mai calls and gives her daughter a time she can believe. A month later, Mai still works late when she needs to. One afternoon she says she will be home at six, and her daughter says she will wait.",
+ "chapters": [
+  {
+   "id": "s5-u63-c1",
+   "n": 1,
+   "title": "One More Stop",
+   "pages": [
+    {
+     "text": "Ben: This is The Last Delivery. I'm Ben, and I'm here with Mai. She spends most of her day taking food and gifts and things people forgot from one door to another. Mai, when your daughter calls and asks when you'll be home, what do you say?\nMai: One more stop.\nBen: You laughed before you even said it.\nMai: Well, it can mean three. I say it when I'm putting on my helmet, or when I'm standing outside a shop waiting for a bag that isn't ready. Once I said it from my own front door.\nBen: You were already home?\nMai: I was picking up my raincoat. She came out of her room with two bowls in her hands. I said I'd only be a minute. She looked down at the bowls, put one back, and went to the kitchen with the other one.\nBen: Did you eat when you came back?\nMai: I did. It was good. I sent her a message from the kitchen to tell her so. We were in the same house, and I sent her a message."
+    },
+    {
+     "text": "Ben: Let's go back to the start of your day. Where do you get your first job?\nMai: Sometimes it comes while I'm still eating breakfast. There's a little place that sells hot noodles just down the street. A woman there knows me by the sound of my motorbike. When I stop outside, she calls through the door and tells me how long I have to wait.\nBen: How long is it usually?\nMai: She always says two minutes. I've learned to get off the bike.\nBen: What do you do while you wait?\nMai: I watch her hands. She can fill three bowls at once and still see me reach for a piece of bread. If she has time, she puts a piece on a plate for me. Then the bag comes out, and it's so hot I can feel it through my shirt when I hold it close.\nBen: And you put it in the box on the back of the bike?\nMai: Yes. I pull the strap tight around the bag. Hot soup will find any way out you give it."
+    },
+    {
+     "text": "Ben: Do you remember where that first bag went yesterday?\nMai: To a man on the fourth floor. He wrote that the door downstairs would be open. It was locked. I called him, and he said to wait because he was coming down. Then he asked if I could go around to the back. By the time we found each other, I knew what he sounded like when he was out of breath, and he knew what I sounded like when I was trying to be nice.\nBen: Were the noodles still hot?\nMai: They were. He checked before he said thank you.\nBen: How much of your day is like that?\nMai: A lot. People see me ride up and think the ride is the whole job. There's also finding a place to leave the bike, walking down the wrong hall, calling a number twice, going back for a drink the shop left out. Yesterday the man called again just as I was getting on my bike.\nBen: What did he want?\nMai: He'd left his keys in the door downstairs. I went back and got them."
+    },
+    {
+     "text": "Ben: Do you get to sit down and eat at lunch?\nMai: I sit down all morning. It's where I sit that I'd like to change.\nBen: Fair enough. Where did you eat yesterday?\nMai: On a low wall behind a shop. I had rice and an egg from home. My daughter had drawn a little face on the egg before she put it in my bag. I sent her a picture of it. She wrote back that I should have put it in the shade.\nBen: Why?\nMai: She said it looked hot. I looked again, and she'd drawn drops of water on its head. I hadn't even seen them.\nBen: Did you finish eating?\nMai: Yes. I turned my phone over so I could finish my lunch. I do that because once I see a job, I start thinking about it. How far is it? Can I get there before the food is ready? Will there be another job near the place where I drop it off? Some days I ask myself all those questions before I even take the next bite."
+    },
+    {
+     "text": "Ben: What changes after lunch?\nMai: In the afternoon I get more things in boxes. Yesterday I picked up a pair of shoes, some papers, and a small package from a woman who sells things from her house. She came down the steps with the package in both hands. It was light. I could hold it in one hand, but I took it with both because that's how she gave it to me.\nBen: What was in it?\nMai: A cup she'd made for her sister. She showed me a picture first. The handle was a little different on each side. She said her sister always held a cup with both hands, so she'd made this one big enough to do that.\nBen: Did you take it straight there?\nMai: I had to drop off the papers first. The man who took them gave me a receipt and asked why I'd brought the little box inside with me. I told him I'd rather carry it up two floors than leave it on the bike in the sun. By then I'd seen the picture. I wanted the cup to get there in one piece."
+    },
+    {
+     "text": "Ben: Was the cup your last stop?\nMai: It was my last stop before I said I'd make one more stop. The sister opened the box while I was still at the door. She held the cup up to show me, and sure enough, she had both hands around it. I thought about taking a picture for the woman who made it, but the sister was already reaching for her phone.\nBen: And then your phone went off?\nMai: It did. There was a package waiting at a shop. The shop was close. The place the package had to go was a little farther than I wanted to ride. I could see the road home from where I was standing. I stood there looking at that road until my phone asked me if I still wanted the job.\nBen: What did you do?\nMai: I took it. It was a box with a blue shirt in it. The man it went to was waiting right by the road. He took the box and wished me a good night. I wanted to say, yes, I'd like to get to that part."
+    },
+    {
+     "text": "Ben: What makes it so hard to turn down a job like that?\nMai: The money for one trip can pay for the gas I need the next morning. And when I turn down a job, I don't know when the next one will come. I could get three good jobs before lunch tomorrow. I could also sit outside the noodle shop until nine and watch other people ride away with bags.\nBen: So when you see a job at the end of the day, you're thinking about the next day too.\nMai: Yes. Sometimes I think about a bill I have to pay. Sometimes it's just eggs and rice. I know how much is left at home. I buy the same things every week, and I know what I can get with the money from one short trip.\nBen: Does it feel good when you take the job?\nMai: For a few seconds. I've made up my mind. The money is there on the screen, and I can see what I'll do with it. Then I put my phone away and remember that I still have to go and earn it."
+    },
+    {
+     "text": "Ben: When did you first notice your daughter had stopped calling?\nMai: One night I was outside a shop, waiting for someone to come back and let me in. The shop was dark, but the man on the phone said he was only a few doors away. There was a step where I could sit. I sat down and took off my helmet. That's when I saw the time.\nBen: How late was it?\nMai: After eight. I looked at my phone because I thought I'd missed her call on the road. I checked twice. There was a message from the man at the shop and a picture my daughter had sent me that morning. It was the empty milk bottle in our kitchen. She'd wanted me to get milk.\nBen: So you called her?\nMai: I did. She picked up and asked if I'd found the milk. I said I would get it on the way. Then I waited for her to ask when I'd be home. I already had an answer ready. She just said there was enough milk for one cup of tea if I wanted it."
+    },
+    {
+     "text": "Ben: What was the answer you had ready?\nMai: One more stop. And I still had to get into the shop, take the package across town, and buy the milk. Sitting there with my helmet beside me, I could hear how it would sound if I said it out loud.\nBen: Did you ask her why she hadn't called?\nMai: I asked if she'd been busy. She said she'd done some reading and washed her hair. Then she said she was going to bed soon. I could hear the water running while we talked. She was in the kitchen, washing up. I was still outside a dark shop with my hands free and nowhere to go.\nBen: How long had she been calling you about dinner?\nMai: Since she was old enough to make it herself. At first she'd call to ask how much water to put in the rice. Then she'd call to tell me it was ready. After a while all she wanted to know was when I'd be there.\nBen: And there was a last time she asked.\nMai: Yes. I remember what I was carrying that night. It was a birthday cake."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "delivery",
+     "def": "Taking food or other things to the person or place they need to go to."
+    },
+    {
+     "word": "helmet",
+     "def": "A hard hat you wear to keep your head safe."
+    },
+    {
+     "word": "raincoat",
+     "def": "A coat that keeps you dry in the rain."
+    },
+    {
+     "word": "noodles",
+     "def": "Long, thin pieces of food that you cook in hot water."
+    },
+    {
+     "word": "motorbike",
+     "def": "A bike with a part that makes it go without you pushing with your feet."
+    },
+    {
+     "word": "strap",
+     "def": "A long, thin piece of cloth or other strong stuff used to hold things in place."
+    },
+    {
+     "word": "package",
+     "def": "A box or bag with something inside that you send or carry to someone."
+    },
+    {
+     "word": "receipt",
+     "def": "A piece of paper that shows you paid for or got something."
+    },
+    {
+     "word": "gas",
+     "def": "What you put in a car or motorbike to make it go."
+    }
+   ],
+   "read_aloud": "I did. She picked up and asked if I'd found the milk. I said I would get it on the way. Then I waited for her to ask when I'd be home. I already had an answer ready. She just said there was enough milk for one cup of tea if I wanted it.",
+   "questions": [
+    {
+     "q": "What can Mai mean when she says she has one more stop?",
+     "choices": [
+      "She's outside her own door.",
+      "She still has three stops.",
+      "She's taking a day off.",
+      "She's ready to eat."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Mai pull the strap tight around the first bag?",
+     "choices": [
+      "To keep the bread warm",
+      "To make it easier to open",
+      "To hide it from the sun",
+      "To keep the soup from coming out"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Mai's daughter draw a face on?",
+     "choices": [
+      "An egg",
+      "A cup",
+      "A box",
+      "A milk bottle"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What can the money from one trip buy for the next morning?",
+     "choices": [
+      "A new shirt",
+      "A cup for her sister",
+      "Gas for the bike",
+      "A new phone"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai's daughter ask about when Mai calls after eight?",
+     "choices": [
+      "The birthday cake",
+      "The milk",
+      "The rice",
+      "The blue shirt"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "One more stop",
+    "Hot noodles",
+    "An egg with a face",
+    "The cup for her sister",
+    "Gas for tomorrow",
+    "The call after eight"
+   ],
+   "dictation": [
+    "I wanted to say, yes, I'd like to get to that part.",
+    "The money is there on the screen, and I can see what I'll do with it.",
+    "Ben: And you put it in the box on the back of the bike?"
+   ]
+  },
+  {
+   "id": "s5-u63-c2",
+   "n": 2,
+   "title": "The Cake in the Rain",
+   "pages": [
+    {
+     "text": "Ben: You said there was a night when your daughter stopped calling. Take me back to that night. Where were you when the rain started?\nMai: Outside a cake shop. I had just finished a delivery next door. I remember looking at the time and thinking, I can be home before dinner. Then my phone rang. The woman in the cake shop had a cake ready to go. She asked if I could take it.\nBen: Had it started raining yet?\nMai: There were a few big drops on my hands. By the time I said yes, I could hear the rain coming down hard on the shop roof. The woman looked out the door and said, \"Are you sure?\"\nBen: Were you?\nMai: Well, I had already said yes. I didn't want to say no with her looking right at me. Anyway, I knew the street I had to take. In good weather, I could get there pretty fast. I thought if I left right then, I'd be home before the food got cold.\nBen: What kind of cake was it?"
+    },
+    {
+     "text": "Mai: A birthday cake with white icing. There were little pink flowers all the way around it. The woman opened the box to show me and said, \"See that flower in the middle? Please keep it there.\"\nBen: That's a lot to ask of someone on a motorbike.\nMai: I know. But she said it with such a worried look that I said, \"I'll take good care of it.\" I put the box in my delivery bag and put a clean cloth under one side so it would sit flat. Then I pulled on my raincoat and went out.\nBen: How far did you get?\nMai: As far as the big road by the market. I could see red lights ahead of me. At first I thought everyone was waiting for the light to change. Then I saw a man turn his bike around and come back toward me. He called out, \"Don't go down there!\" I looked past him and saw water where the road should have been.\nBen: How deep was it?\nMai: Deep enough to cover the curb. A car went through while I was watching, and the water it pushed up ran right into the front of a shop. That was enough for me. I turned around and found a little shop with a roof that came out over the front step. The shop was closed, but there was room for me to sit."
+    },
+    {
+     "text": "Ben: And for the cake?\nMai: The cake got the best seat. I took the box out of the bag and put it on my knees. One corner of the cardboard was wet. I kept looking at that corner, trying to decide if I should open the box. I wanted to see if the cake was all right, but I had rain running off both my arms. I thought I'd do more harm than good.\nBen: Did you think you'd be there long?\nMai: I told myself I'd give it five minutes. After five minutes the rain was still coming down just as hard. That's when my daughter called.\nBen: What did she say?\nMai: \"Are you coming home? The rice is done.\" I could hear her putting things on the table. Then she asked if I wanted an egg. She'd made one for herself and was going to make mine when I got close.\nBen: What did you tell her?\nMai: \"I'm almost home.\" I can still hear how I said it. I said it quickly, like it was such a small thing that she didn't need to ask me any more about it."
+    },
+    {
+     "text": "Ben: Why didn't you tell her you were stuck?\nMai: Because she'd ask when I'd be home, and I didn't know. And I didn't want to hear her say, \"Oh,\" in that little voice she uses when she's trying to be nice about something. So I said the thing that would make her happy for a minute.\nBen: Did it?\nMai: She said, \"Okay, I'll do your egg now.\" Then she put the phone down. I sat there with the cake on my knees and thought, That egg will be cold before I even get back on the bike.\nBen: Had you been sitting there thinking about dinner before she called?\nMai: Oh, yes. All day I'd been thinking about getting home and taking my shoes off. At lunch I'd eaten half a piece of bread while I waited for someone to open a door. I wanted to sit down with my daughter and eat something hot. She'd told me that morning she had a story to tell me about school.\nBen: Did she tell you any of it on the phone?"
+    },
+    {
+     "text": "Mai: No. We were on the phone for less than a minute. I could have asked about it while I sat there. There was nothing else I could do for a while. But I'd just told her I was almost home. It would have been strange to say, \"So, tell me your story. I've got plenty of time.\"\nBen: What did you do while you waited?\nMai: I watched the water. There was a paper cup going in little circles in a puddle at the bottom of the step. I watched it until it went out into the street.\nBen: How did you get the cake there in the end?\nMai: The rain got a little lighter. I called the number the woman at the cake shop had given me. A man answered. I told him the street by the market was flooded and asked if there was another way to his house. He said there was a road behind the school. I'd been down that road before, so I knew where he meant. It was a long way around, but he said it was clear."
+    },
+    {
+     "text": "Ben: What did he say when you told him you'd be late?\nMai: \"That's fine. We can wait.\" It was so easy to tell him. I even said I couldn't give him a time until I was back on the road. He said, \"All right. See you when you get here.\"\nBen: Did you think about calling your daughter back then?\nMai: I did. I took out my phone again. Then I thought I'd call after I dropped off the cake, when I could give her a better answer. So I put it away.\nBen: And was the flower still in the middle when you got there?\nMai: It was! The man came out onto the porch in his bare feet. I told him one corner of the box had gotten wet, so he opened it right there. He held the box out so I could see. The flowers were all where they should be. I think I was happier about that than he was.\nBen: Did you see whose birthday it was?\nMai: There was a little boy behind him with one hand on the door. The boy asked if he could have a pink flower, and the man said he could have the big one. Then the boy ran back inside to tell somebody. I heard people laugh. They'd all been waiting for the cake."
+    },
+    {
+     "text": "Ben: Did you make that call from the porch?\nMai: I looked at my phone. I thought my daughter might have called while I was riding, but there was nothing. By then I knew she'd have eaten. I put the phone away again and went home.\nBen: What did you find when you got home?\nMai: My dinner was on the table, with an upside-down bowl over the plate. I lifted the bowl, and there was the egg she'd made for me. She'd put it right on top of the rice. That's how I like it. I put my hand on the plate. It was cold all the way through.\nBen: Where was your daughter?\nMai: On the floor by the bed, doing her schoolwork. I said, \"You didn't call again.\" I don't know why that was the first thing out of my mouth. Maybe I wanted her to say she'd been too busy to call.\nBen: What did she say?\nMai: \"I was going to.\" She kept her eyes on her book. Then she said, \"I looked out the window when I heard a bike. Twice.\" She turned a page, but she didn't start reading it. After a while she said, \"I ate my egg and washed my plate. Then I put a bowl over yours. I didn't want any flies to get on it.\""
+    },
+    {
+     "text": "Ben: Did she tell you why she stopped calling?\nMai: I asked her, and she said, \"I was tired of asking. You say you're almost home and then I keep thinking you'll be here any minute. I don't know when I can believe you.\" She said it very quietly. I had to stop moving around so I could hear her.\nBen: What did you say back?\nMai: I started to say, \"Well, the road was under water.\" Then I remembered where I was when she'd called. I was already sitting outside that shop. I'd seen the water. So I said, \"I knew I was going to be late when you called. I should have told you. I'm sorry.\"\nBen: How did she take that?\nMai: She moved her schoolbook over so I could sit down next to her. I was still in my wet pants, so I sat on the edge of the bed. We stayed like that for a minute. Then she asked if I wanted her to heat up the rice.\nBen: Did you ever hear the story about school?"
+    },
+    {
+     "text": "Mai: The next morning. I asked her while we were looking for one of her shoes. She told me her friend had brought two left shoes for a game at school and tried to wear them both anyway. She showed me how he'd walked. Then she found her own shoe under the bed, put it on, and went out the door still laughing.\nBen: And that night, did you eat the rice?\nMai: I did. My daughter sat across from me while I ate. She'd brought her book to the table. Once she asked me how to say a word. I didn't know, so we tried it a few ways. Then she went back to reading, and I finished my egg.\nBen: Did you think about the cake again?\nMai: The next day I did. I'd spent so long getting it there and getting myself back home. And I remembered how glad I'd been to get the job in the first place. I started to wonder what I'd really made that night."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "icing",
+     "def": "A sweet mix you put on top of a cake."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the road and the place where people walk."
+    },
+    {
+     "word": "cardboard",
+     "def": "Thick, hard paper that people use to make boxes."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "flooded",
+     "def": "Covered with water where there is usually dry ground."
+    },
+    {
+     "word": "porch",
+     "def": "A place just outside the door of a house, often with a roof over it."
+    }
+   ],
+   "read_aloud": "My dinner was on the table, with an upside-down bowl over the plate. I lifted the bowl, and there was the egg she'd made for me. She'd put it right on top of the rice. That's how I like it. I put my hand on the plate. It was cold all the way through.",
+   "questions": [
+    {
+     "q": "When did Mai agree to take the cake?",
+     "choices": [
+      "After dinner",
+      "As the rain started",
+      "Before lunch",
+      "When the rain stopped"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Mai put the cake while she waited under the shop roof?",
+     "choices": [
+      "On the step",
+      "On her bike",
+      "Inside the shop",
+      "On her knees"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Mai's daughter do after Mai said she was almost home?",
+     "choices": [
+      "She cooked Mai's egg.",
+      "She went to bed.",
+      "She called the cake shop.",
+      "She put the rice away."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which road did Mai take to get around the water?",
+     "choices": [
+      "The road by her home",
+      "The road through the market",
+      "The road behind the school",
+      "The road by the cake shop"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Mai's daughter stop calling that night?",
+     "choices": [
+      "She lost her phone.",
+      "She was tired of waiting after Mai said she was close.",
+      "She thought Mai had eaten.",
+      "She wanted to finish her book."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Cake job in rain",
+    "Water blocks the road",
+    "Cake on her knees",
+    "Almost home",
+    "Cake arrives safely",
+    "Cold dinner and truth"
+   ],
+   "dictation": [
+    "I took the box out of the bag and put it on my knees.",
+    "She moved her schoolbook over so I could sit down next to her.",
+    "Ben: What did he say when you told him you'd be late?"
+   ]
+  },
+  {
+   "id": "s5-u63-c3",
+   "n": 3,
+   "title": "What Does One Trip Pay?",
+   "pages": [
+    {
+     "text": "Ben: After the night with the cake, did you think about going home earlier?\nMai: I thought about it while I was eating my dinner. My daughter had left it on the table for me. The rice was cold in the middle. I could hear her moving around in her room, and I wanted to go in and say, \"From now on, I'll be home for dinner.\"\nBen: What stopped you?\nMai: I had said enough things that week that I hadn't done. I didn't want to stand in her door and say one more.\nBen: What would you lose if you went home earlier?\nMai: That's what I asked myself the next morning. My first answer was, \"Money, Ben. I'd lose money.\" I could have told you that with my eyes closed. But if you asked me how much, I'd have to open my eyes.\nBen: Did you find out?\nMai: Here. Let me move my cup first. There are a lot of little numbers in here, and I don't want to give you the wrong ones.\nBen: Is that the notebook you told me about before we started?"
+    },
+    {
+     "text": "Mai: Yes. My daughter gave it to me. She'd used the first few pages to draw houses. See this one? It's got a door on the second floor and no steps.\nBen: How do you get in?\nMai: I asked her that. She said, \"You live on the first floor, Mom. The top is for birds.\"\nBen: What did you write on the other pages?\nMai: For a week, I wrote down every evening trip. I put down what it paid, when I left, and when I got back. I did it while I was still on the bike, with both feet on the ground. If I waited until I got home, I'd remember the money and forget the time.\nBen: Is the cake trip in there too?\nMai: Yes. I wrote that one down first, the morning after. The time was easy. My daughter had called right before I left the shop, and I looked at the kitchen clock when I came home. I had a good reason for looking. I wanted to know just how late I was."
+    },
+    {
+     "text": "Ben: Can you read that first line to me?\nMai: I put a little cake next to it so I could find it again. Six ten to eight ten. Sixteen dollars. Three dollars for gas. I went over that number twice. I wanted to be sure it was right.\nBen: Three dollars sounds like a lot for one trip.\nMai: It was a long way, even before I had to take a different route. You remember the street where the water came up over the curb? I waited under the shop roof until I could see the other side of the street again. Then I went around by the big road. It took me well out of my way.\nBen: Was the ride back any better?\nMai: The rain had let up. I could see where I was going, which felt pretty good by then. But it was still a long ride. I checked my phone when I dropped off the cake. I thought I might get something to carry back toward home. There was a bag of food going the other way. I left it for someone else."
+    },
+    {
+     "text": "Ben: So you made the whole ride back with an empty box on the bike.\nMai: Right. When I saw sixteen dollars on my phone, I thought, \"That's a good trip.\" I was looking at what they paid me to take the cake there. I forgot that I had to get myself home. Nobody was going to pay me for that part. I still had to buy the gas.\nBen: What was your profit after gas?\nMai: Thirteen dollars. And I was out for two hours. I'd stood under that roof long enough to watch the man in the shop eat his dinner. I could see him through the glass. He lifted the lid off a bowl and all this steam came out. I remember looking down at the cake on my knees and thinking, \"At least one of us is going to get to a table soon.\"\nBen: Did you think about bringing the cake back to the shop?\nMai: By then I was closer to the birthday house. And I had told the woman there I was coming. Funny how easy it was to tell her I was stuck."
+    },
+    {
+     "text": "Ben: What did the trips near home look like in your notebook?\nMai: Look at Wednesday. I took two bags of hot food from two different shops. The first one paid seven dollars. It went to a woman who lives behind my daughter's school. The second one paid eight. That one went to a man who came out in his house shoes and said, \"I hope that's mine.\"\nBen: Was it?\nMai: It was. He could smell his dinner through the bag. Anyway, fifteen dollars total. I put down one dollar for gas for both trips. So I had fourteen dollars left.\nBen: How long did the two trips take?\nMai: Fifty minutes, from the time I left for the first shop to the time I got home. The second man lives three streets away from me. I could have walked home if I'd had to.\nBen: So the cake paid sixteen, and each of those jobs paid about half that.\nMai: Yes. But after gas, I kept a dollar more from those two little trips than from the cake. And when I got home, the rice was still warm."
+    },
+    {
+     "text": "Ben: When somebody offers you sixteen dollars for one trip, do you have time to think all that through?\nMai: Sometimes I barely have time to see where it goes. And sixteen is right there in big numbers. The name of the street is down at the bottom. If it's a street I know, I can picture the ride. If I have to look it up, I can lose the job while I'm looking.\nBen: Has that happened to you?\nMai: Yes, and I used to get so mad. The other day I lost a job while I was looking up the street. Then I saw how far away it was. I put my phone down and finished my tea. It was still hot. That almost never happens.\nBen: Can you always get two short jobs like the ones on Wednesday?\nMai: No. On Sunday I waited outside a food shop for half an hour and my phone did nothing. I watched a man tie his little boy's shoe three times. The boy kept stepping on the same piece of string. I could have gone home after the first time."
+    },
+    {
+     "text": "Ben: Did writing down the numbers make it easier to leave on a slow night?\nMai: A little. But I still have a bill for a repair on the bike. The man at the shop fixed the back wheel. He showed me how it moved from side to side when he turned it. I had felt it on the road and told myself it was just an old bike.\nBen: How much was the bill?\nMai: Forty-eight dollars. I've put thirty aside, so I still owe eighteen. I told him I'd bring it in on Friday. He knows I need the bike for work. He let me take it home that day even though I couldn't pay him yet.\nBen: Is that the bill you think about when one more job comes in?\nMai: Yes. Small jobs help pay it, too. I know that when I'm sitting here with you. It's harder to remember when it's getting dark and I've had a slow day. I can almost hear that back wheel every time I look at the bill.\nBen: Even now that it's fixed?"
+    },
+    {
+     "text": "Mai: Oh, yes. It's very quiet now. It's the bill that makes the noise.\nBen: How many evenings would you like to spend at home?\nMai: All of them, if we're just talking about what I'd like. But I think I can start with two. Tuesday and Thursday. My daughter gets home early on those days. And I usually get more work on Friday and Saturday. People seem to want someone else to bring dinner by the end of the week. I know how they feel.\nBen: What time would you stop on those two days?\nMai: I want to be home at six. Around five thirty, I'll look at where I am. If a job will take me away from home, I'll let it go. If I'm already far away, I'll start riding back. I need to leave time for the ride home. That's the part I kept leaving out.\nBen: What if you get home and find out you could have made another eight dollars?\nMai: I'll probably think about it while I wash the rice. I might think about it again while we eat. I can see myself doing that. But I think I can leave my phone in my bag for one meal."
+    },
+    {
+     "text": "Ben: How will you cover the eighteen dollars you still owe?\nMai: This week I'll work later on Wednesday and Friday. I'm going to look for trips that bring me back toward home so I can take another one after. If Friday is slow, I can take the eighteen out of the money I set aside for food and put it back after Saturday. I'd rather earn it before Friday. That's why I wrote the bill right here, next to the days.\nBen: You've left a lot of empty space under Tuesday and Thursday.\nMai: I left enough room to write what happens. Last week I only wrote down what I made. This week I want to put down what time I get in the door, even on the days I come home early. I want to see what I can really do.\nBen: Have you told your daughter about the two evenings?\nMai: I told her I was going to try it this week. She looked up from her bowl and said, \"Which two?\" I hadn't picked them yet. I sat down and picked them with her right then."
+    },
+    {
+     "text": "Ben: Did she have a reason for picking Tuesday and Thursday?\nMai: Thursday was easy. She wanted to make soup. She knows how to do it, but she likes to have me there when she cuts the meat. On Tuesday she just wanted me to be home before it was dark. I said, \"Do you want me to get anything on the way?\" She said we could look in the kitchen when I got there.\nBen: How did that feel?\nMai: Good. I almost went to look right then, so I could tell her what we'd have. Then I sat back down. We were already eating dinner. I could just sit there with her and eat it.\nBen: And what does the notebook say about Tuesday so far?\nMai: It says \"Home at six\" at the top. That's all I've written. I left the line under it empty. After I get home, I'll write what time I got there.\nBen: And then you'll see what's in the kitchen.\nMai: Yes. There's probably an egg. There always seems to be one egg."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "notebook",
+     "def": "A small book with pages you can write on."
+    },
+    {
+     "word": "route",
+     "def": "The way you go from one place to another."
+    },
+    {
+     "word": "profit",
+     "def": "The money left after you pay what it costs to do the work."
+    },
+    {
+     "word": "total",
+     "def": "The number you get when you add all the numbers together."
+    },
+    {
+     "word": "repair",
+     "def": "Work you do to fix something."
+    },
+    {
+     "word": "owe",
+     "def": "To have to pay money to someone."
+    }
+   ],
+   "read_aloud": "I left enough room to write what happens. Last week I only wrote down what I made. This week I want to put down what time I get in the door, even on the days I come home early. I want to see what I can really do.",
+   "questions": [
+    {
+     "q": "What did Mai write down about each evening trip?",
+     "choices": [
+      "The name of each shop",
+      "The pay and the times",
+      "What each person ordered",
+      "What the weather was like"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much did Mai keep from the cake trip after paying for gas?",
+     "choices": [
+      "Three dollars",
+      "Eight dollars",
+      "Sixteen dollars",
+      "Thirteen dollars"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How long did the two short trips take together?",
+     "choices": [
+      "Fifty minutes",
+      "Thirty minutes",
+      "Two hours",
+      "Ten minutes"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the man at the shop fix?",
+     "choices": [
+      "Mai's phone",
+      "The box on her bike",
+      "The back wheel",
+      "The front light"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which evenings does Mai plan to be home at six?",
+     "choices": [
+      "Friday and Saturday",
+      "Tuesday and Thursday",
+      "Monday and Wednesday",
+      "Wednesday and Friday"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Going home earlier",
+    "A week of notes",
+    "The long cake trip",
+    "Two trips near home",
+    "The bike repair bill",
+    "Two evenings at home"
+   ],
+   "dictation": [
+    "I wanted to be sure it was right.",
+    "I need to leave time for the ride home.",
+    "And when I got home, the rice was still warm."
+   ]
+  },
+  {
+   "id": "s5-u63-c4",
+   "n": 4,
+   "title": "The Call at Six",
+   "pages": [
+    {
+     "text": "Ben: When we last talked, you were going to try going home early two nights a week. How did you pick the nights?\nMai: I asked my daughter. She said Tuesday and Thursday before I even sat down.\nBen: Why those two?\nMai: On Monday she eats at her aunt's house. On Wednesday she gets home late. Friday she likes to eat bread on the way home and call it dinner.\nBen: Does that work?\nMai: It works for her. I'm the one who opens the bread bag on Saturday and finds one little piece left.\nBen: So what did you tell her about Tuesday?\nMai: I said I'd stop work at six and be home by six thirty. Then I asked her what she wanted to eat.\nBen: And what did she say?\nMai: 'I'll tell you when you get here.' She had heard me say six thirty before. I wanted to tell her that this time I'd written it down. I even had six in a box in my notebook. But writing it down hadn't got me home yet."
+    },
+    {
+     "text": "Ben: Take me through that first Tuesday. Where were you when you got your last job?\nMai: I was outside a shop two streets from home. I'd just left a bag of rice with a man who lived over the shop. I was putting on my helmet when my phone made that little beep.\nBen: And there was another job.\nMai: A good one, too. All I had to do was pick up a package at a shop near me and take it across town. The pay would cover the eggs and greens I'd bought that morning, with some money left over.\nBen: What time was it?\nMai: Five fifty-eight. I could have told myself I took the job before six. I've done that kind of thing. But I knew how long it would take to get back across town at that hour. I looked at the pay once more, and then I turned it down.\nBen: Did you feel good about it?\nMai: For about one second. Then I thought about the bill I still had to pay. I put my phone away before I could change my mind."
+    },
+    {
+     "text": "Ben: What happened when you walked in?\nMai: My daughter was sitting on the floor with a book. She looked up at me, then at the clock, and then at me again.\nBen: Did she say anything?\nMai: She said, 'Are you here to get something?'\nBen: Oh, Mai.\nMai: I know. I said, 'Yes. A pan. Where do we keep it these days?'\nBen: Did she laugh?\nMai: She tried hard to keep her face still. Then she got up and took the pan down from the shelf. She'd had eggs with rice at a friend's house and wanted to show me how her friend's dad made them. He put a little water in the pan, then put the lid on. The steam cooked the top of the eggs while the bottom got brown.\nBen: How did yours turn out?\nMai: The first two stuck to the pan. My daughter said I had to let the pan get hot first. I said she could have told me that before I put the eggs in. She said, 'I did. You were looking at your phone.'"
+    },
+    {
+     "text": "Ben: What was on your phone?\nMai: A message about work. I'd turned the sound off, but I still had the phone right there by my hand. When my daughter said that, I put it in my bag by the door.\nBen: And the next two eggs?\nMai: Much better. We split the good ones and ate the bits from the first two right out of the pan. She wanted to know if her friend's dad had a better pan than ours. I said he might just listen better.\nBen: So you had dinner together.\nMai: Yes, and we took our time. She told me a story about a girl at school who tried to cut her own hair. It took her ten minutes to tell it. She had to get up twice to show me where the girl had cut it. On a work night, that's the kind of story I'd hear the end of when I was already putting on my shoes.\nBen: What did you say about Thursday?\nMai: I told her I'd aim for six thirty again. She said she'd make soup."
+    },
+    {
+     "text": "Ben: What went wrong on Thursday?\nMai: I took a pickup a little after five. It was a bag of food going to an office. The office was a long way from home, but I knew the roads. If the bag was ready when I got there, I could drop it off and start back before six.\nBen: Was it ready?\nMai: The woman at the shop said it would be a few minutes. I stood near the door so she could see me. After ten minutes I asked her again. She went to look and came back with three bags, but none of them was mine.\nBen: Could you leave and let someone else take the job?\nMai: I thought about it. Then the woman called out that the food was ready and she just had to put it in the bag. By the time she handed it to me, I'd been there nearly half an hour.\nBen: Were you still thinking six thirty?\nMai: I was hoping for it. Then I got to the office and found the front door locked. The man who'd ordered the food was waiting at the back door."
+    },
+    {
+     "text": "Ben: Where were you at six?\nMai: Outside that office. I'd handed over the food, and I was standing by my bike. The seat was damp from a little rain, so I wiped it with my hand. I remember doing it twice. I was trying to think of a way to get home by six thirty, as if there were a road I'd somehow forgotten.\nBen: Had your daughter called?\nMai: No. I took out my phone and saw it was six. I could have started riding and called from somewhere closer to home. That would have been easier for me. But she was in the kitchen with a pot of soup, and she needed to know what to do with it.\nBen: What did you say when you called this time?\nMai: Start without me. I'll be there at seven.\nBen: What did she say?\nMai: At first she didn't say anything. I could hear her set a spoon down. Then she said, 'I already put your bowl out.' She sounded so flat. On Tuesday she'd got up to get the pan before I even took my shoes off."
+    },
+    {
+     "text": "Ben: Did you tell her why you were late?\nMai: I said the food hadn't been ready when I got to the shop. I was about to tell her about the two doors at the office, too. Then she asked me how far away I was, so I told her where I was. She knew the place. We'd gone past it once on a Sunday and she'd asked about the big tree by the gate.\nBen: So she knew you still had a ride ahead of you.\nMai: Yes. She said, 'Should I save you a bowl of soup?'\nBen: What did you say?\nMai: 'Yes, please. Is there enough for you to have more if you're still hungry?'\nBen: Was there?\nMai: She said there was enough for tomorrow, too. Then she asked if she could put all the green onions in the pot. I'd told her once to leave some out for me. I said she could put them in and I'd eat them. She said, 'You can still take them out, Mom.' That sounded a little more like her."
+    },
+    {
+     "text": "Ben: How did you come up with seven?\nMai: I'd made that ride before. It usually took about forty minutes, and I gave myself a little more time because the roads were wet. When I got to the big light near the market, I had to wait twice before I could cross. I was glad I hadn't said six forty-five.\nBen: Did you keep looking at the time?\nMai: Just once more, when I stopped outside our door. It was two minutes to seven. My daughter was at the table with her school papers spread all over it. I said, 'Hi,' and she moved some papers so I could sit down.\nBen: Had she eaten?\nMai: She had. She told me she'd had two bowls. Mine was on the counter with a plate over it. There were green onions in it, cut into big pieces. She handed me a spoon and said, 'I made them big so you could find them.'\nBen: Did you take them out?\nMai: I ate one while she was looking. Then she went back to her schoolwork, and I took the rest out."
+    },
+    {
+     "text": "Ben: Did you two talk about the next Thursday over soup?\nMai: No. She asked me to listen while she read something she'd written for school. I told her to go ahead while I ate. Halfway through, she stopped and asked me what the last part was about. She does that when she thinks I'm only making that little sound people make when they aren't really listening.\nBen: Could you tell her?\nMai: Yes. It was about a dog that would only go for a walk if you let it carry a shoe. She said, 'Okay,' and read me the rest.\nBen: When you think about those two nights, which one do you think about more?\nMai: Thursday. I wish I'd been there when she put the bowls out. I like that part, when the pot's still hot and we're both trying to get the best bits. But I'm glad I called from the office. She got to eat when she was hungry.\nBen: And you got your soup.\nMai: I did. She left me some of the good stuff from the bottom of the pot."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "beep",
+     "def": "A short, high sound from a phone or other machine."
+    },
+    {
+     "word": "shelf",
+     "def": "A flat place on a wall or in a piece of furniture where you put things."
+    },
+    {
+     "word": "lid",
+     "def": "The top you put over a pot or other thing to close it."
+    },
+    {
+     "word": "steam",
+     "def": "The hot air that rises from very hot water."
+    },
+    {
+     "word": "pickup",
+     "def": "A job where you go to get something and take it somewhere."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "counter",
+     "def": "A high, flat place in a kitchen where you can put food or dishes."
+    }
+   ],
+   "read_aloud": "I took out my phone and saw it was six. I could have started riding and called from somewhere closer to home. That would have been easier for me. But she was in the kitchen with a pot of soup, and she needed to know what to do with it.",
+   "questions": [
+    {
+     "q": "Why did Mai turn down the job on Tuesday?",
+     "choices": [
+      "The shop was closed.",
+      "She wanted to get home by six thirty.",
+      "She had lost her helmet.",
+      "The package was too big."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Mai and her daughter cook together?",
+     "choices": [
+      "Soup",
+      "Fish",
+      "Bread",
+      "Eggs"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What delayed Mai at the shop on Thursday?",
+     "choices": [
+      "The food was late.",
+      "Her bike would not start.",
+      "She could not find her phone.",
+      "She went to the wrong shop."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What time did Mai say she would be home when she called?",
+     "choices": [
+      "Six",
+      "Six thirty",
+      "Seven",
+      "Seven thirty"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai's daughter ask during the call?",
+     "choices": [
+      "Could Mai bring eggs?",
+      "Should she save Mai some soup?",
+      "Could she go to a friend's house?",
+      "Should she call the shop?"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Tuesday and Thursday",
+    "Job across town",
+    "Eggs with her daughter",
+    "Late food pickup",
+    "Call at six",
+    "Bowl of soup"
+   ],
+   "dictation": [
+    "I looked at the pay once more, and then I turned it down.",
+    "The seat was damp from a little rain, so I wiped it with my hand.",
+    "Mine was on the counter with a plate over it."
+   ]
+  },
+  {
+   "id": "s5-u63-c5",
+   "n": 5,
+   "title": "A Time She Can Believe",
+   "pages": [
+    {
+     "text": "Ben: It's been a month since you tried going home early two nights a week. I thought I'd ask you how it's going, but you came in carrying eggs. Now I want to ask about those.\nMai: The eggs are part of it. But if I tell you about them first, it won't make much sense.\nBen: All right. Last time we talked, you were going to try to be home for dinner on two nights. Did you keep the same nights?\nMai: Monday and Thursday. My daughter picked them. She said, \"If we do Monday, we don't have to wait half the week to eat together.\"\nBen: And why Thursday?\nMai: That's when she likes to cook. On Monday she wants me to make dinner. She was very clear about that part.\nBen: So when do you work late now?\nMai: Tuesday and Friday most weeks. Friday is a good night for work. People get home, put their feet up, and order food. I used to do that too, before I found out what it was like to carry dinner up four floors when the lights were out."
+    },
+    {
+     "text": "Ben: What about Wednesday? That's right in the middle.\nMai: I see how the day goes. Last Wednesday I had a good day, so I went home a little after six. The week before, I'd spent half the morning waiting for my motorbike to be ready. I needed to work a longer shift that day.\nBen: Does your daughter ask which kind of Wednesday it's going to be?\nMai: Sometimes she asks over breakfast. Sometimes I tell her when I stop for lunch. If I'm going to be late, I tell her before she starts dinner. Then she knows how much rice to make.\nBen: Does she ever try to get you to come home anyway?\nMai: Oh, yes. Last Friday she sent me a picture of a fish she'd cooked. She wrote, \"See that brown bit on the side? That's the part you like.\"\nBen: Did you go home?\nMai: I wanted to. I asked her to save me a piece. She wrote back, \"I did. I was just showing you how good it was.\"\nBen: That sounds like a very long ride home."
+    },
+    {
+     "text": "Mai: It was. I remember sitting at a red light thinking about that fish. I could almost smell it.\nBen: So how do you choose your last job on a night when you want to get home by six?\nMai: I look at where it ends first. Last Thursday I got two jobs on my phone, one after the other. The first one paid more, but the house was on the other side of town. The second one ended near the place where I buy rice. I could do that job and be five minutes from home.\nBen: Was it hard to let the first job go?\nMai: My finger sat on the screen for a second. I still have that habit of looking at the money first. Then I thought about the ride back. There was a time when I didn't count the ride back at all.\nBen: Even though you still had to make it.\nMai: Right. I used to think a job was over when I handed over the bag. Now I ask myself where I'll be standing when the bag is gone."
+    },
+    {
+     "text": "Ben: What if a job ends close to home but the food isn't ready when you come for it?\nMai: That happened on Monday. The man at the shop said the food would take five minutes. I looked in the kitchen and saw him cutting the meat. I asked if he still had to cook it. He said yes.\nBen: Did you laugh?\nMai: A little. I said, \"Just tell me how long. I can sit down.\" He said fifteen minutes. So I sat down. I still had time to get home. If I'd taken one more job before that one, I wouldn't have had a minute to spare.\nBen: So he gave you his own kind of \"one more stop.\"\nMai: Yes! And I knew what he meant because I've said it so many times. He wanted me to be happy for five more minutes. Then I'd have been sitting there asking him again.\nBen: Was the food ready in fifteen?\nMai: It took twelve. He came out with the bag and said, \"See? I told you I'd be quick.\" I said, \"Next time, start with fifteen.\""
+    },
+    {
+     "text": "Ben: Are there still days when you take a job across town just before dinner?\nMai: Yes. A few days ago I took a box to a woman who lived past the river. It was a long way, but I'd had a slow morning and I had a bill to pay. I needed a job that paid well that day.\nBen: Was that one of your nights at home?\nMai: It was a Thursday. I called my daughter before five. She was on her way to buy food. I told her where I was going and said, \"Can we eat together tomorrow instead?\"\nBen: Friday, the good night for work?\nMai: Yes. She said she'd already asked a friend to go out on Friday. Then she said, \"What about Saturday lunch?\" I could do that. We picked something we both wanted to eat, and she went off to buy her dinner.\nBen: How did you feel when she said she already had plans?\nMai: A little sad, for about a second. Then I pictured her and her friend out eating something I'd say was too sweet, and I felt fine."
+    },
+    {
+     "text": "Ben: When we first talked, you told me there was a night when your daughter stopped calling. Does she ever call you now?\nMai: She called this afternoon. I'd just parked outside a shop. I had one foot on the ground and the other one still on the motorbike. I thought she might want to know if I'd seen the house key.\nBen: Had you seen it?\nMai: It was on the table. I was all ready to tell her that, but she said, \"Mom, can you bring eggs?\"\nBen: And there you were, right outside a shop.\nMai: A shop that sells shoes. I'd just taken a bag there. So I said, \"How many eggs?\" She said, \"Six. And when will you be home?\"\nBen: Did you have to think about it?\nMai: I'd already looked at the rest of my day. I had time to come here and talk to you, then go straight home. So I said, \"I'll be home at six.\"\nBen: What did she say?\nMai: She said, \"Good. I'll wait.\"\nBen: Just like that?"
+    },
+    {
+     "text": "Mai: Just like that. Then she hung up.\nBen: What did you do after she hung up?\nMai: I sat there with my phone in my hand. A woman came out of the shoe shop and asked if I was waiting for someone. I said, \"No, I'm just sitting here.\" Then I put my phone away and went to buy the eggs.\nBen: Did your daughter know what those words meant to you?\nMai: I don't think so. I think she was looking in the kitchen and saw there were no eggs. She wanted eggs, and she wanted to eat with me. It was a very short call.\nBen: Were you tempted to call her back?\nMai: I nearly did. Then I thought she'd say, \"Mom, did you forget how many?\" So I let her get on with her day.\nBen: Did you buy six?\nMai: I bought eight. I know my roads. If we get all eight home, I'll make her eggs in the morning too.\nBen: What are you making tonight?\nMai: I don't know. She said to bring eggs. I think what happens next is up to her."
+    },
+    {
+     "text": "Ben: What happens if the road is slow and six turns into six fifteen?\nMai: I call when I stop, as soon as I know. It happened last week. A bus stopped across two lanes, and for a while nobody could go anywhere. I pulled off the road and called her from in front of a shop.\nBen: What did you say?\nMai: I said, \"I think I'll be twenty minutes late. Put the rice on if you're hungry.\" And by the time I got home, she'd eaten half an orange and was ready to cook.\nBen: Was she upset?\nMai: A little. She'd set the table already. When I came in, she said, \"Next time I'm eating the whole orange.\"\nBen: What did you say to that?\nMai: I said I'd bring home a bigger orange. Then I took my shoes off and helped her make dinner.\nBen: Do you feel like six has to be an exact time every night now?\nMai: Some days I say, \"Between six and six thirty.\" It's easier to keep a promise when I give myself time to get there."
+    },
+    {
+     "text": "Ben: What time is it now?\nMai: Five twenty. How long were you planning to keep me here?\nBen: I had one more question.\nMai: Does that mean one, or does it mean three?\nBen: One. When you get home, who's going to tell the other person how to cook the eggs?\nMai: She is. She'll hand me a bowl and say, \"Do it like this.\" I'll do it like that, and she'll say, \"Mom, that's too fast.\"\nBen: How do you know?\nMai: Because last Monday I showed her how to cut an onion, and she said, \"When we make eggs, I get to tell you what to do.\" I'd forgotten about that until just now. Maybe that's why she wants eggs.\nBen: I guess you'll find out in forty minutes.\nMai: A little less. If I go now, I can get there early.\nBen: You can go now. Thanks for coming back, Mai.\nMai: Thanks, Ben. Could you hold the door for me? I'm going to carry the eggs with both hands."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shift",
+     "def": "The hours you spend at work in one day or night."
+    },
+    {
+     "word": "habit",
+     "def": "Something you do often without thinking much about it."
+    },
+    {
+     "word": "spare",
+     "def": "Have some left to use if you need it."
+    },
+    {
+     "word": "tempted",
+     "def": "Wanting to do something when you are not sure you should."
+    },
+    {
+     "word": "lanes",
+     "def": "Parts of a road that cars drive along in separate lines."
+    },
+    {
+     "word": "exact",
+     "def": "Right down to the last little part."
+    },
+    {
+     "word": "promise",
+     "def": "Something you say you will do and mean to do."
+    }
+   ],
+   "read_aloud": "Ben: Did you have to think about it?\nMai: I'd already looked at the rest of my day. I had time to come here and talk to you, then go straight home. So I said, \"I'll be home at six.\"\nBen: What did she say?\nMai: She said, \"Good. I'll wait.\"\nBen: Just like that?\nMai: Just like that. Then she hung up.",
+   "questions": [
+    {
+     "q": "Which two evenings does Mai usually work late?",
+     "choices": [
+      "Monday and Thursday",
+      "Tuesday and Friday",
+      "Wednesday and Friday",
+      "Tuesday and Thursday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mai look at first when choosing her last job?",
+     "choices": [
+      "How much the job pays",
+      "How big the bag is",
+      "When the shop closes",
+      "Where the job ends"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mai take a long job past the river?",
+     "choices": [
+      "She had a bill to pay.",
+      "She wanted to buy fish.",
+      "She was meeting a friend.",
+      "She had left her key there."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mai and her daughter plan after Mai took the long Thursday job?",
+     "choices": [
+      "Breakfast on Friday",
+      "Dinner on Friday",
+      "Lunch on Saturday",
+      "Dinner on Saturday"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai's daughter say when Mai told her she'd be home at six?",
+     "choices": [
+      "She'd cook in the morning.",
+      "She'd wait for Mai.",
+      "She'd go out with a friend.",
+      "She'd buy the eggs herself."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Two evenings at home",
+    "Tuesday and Friday work",
+    "Last job near home",
+    "Saturday lunch together",
+    "A call for eggs",
+    "Home at six"
+   ],
+   "dictation": [
+    "Then she knows how much rice to make.",
+    "I needed a job that paid well that day.",
+    "She wanted eggs, and she wanted to eat with me."
+   ]
+  }
+ ]
+}

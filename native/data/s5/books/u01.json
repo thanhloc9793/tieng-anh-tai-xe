@@ -1,0 +1,607 @@
+{
+ "unit": 1,
+ "title": "The Bell in the Fog",
+ "kind": "Adventure",
+ "names": [
+  "Mina",
+  "Ben",
+  "Ruth"
+ ],
+ "keys": [
+  "An empty ferry dock",
+  "One ring in fog",
+  "The ditch in the grass",
+  "A piece of blue cover",
+  "Ruth stuck on sand",
+  "The loose dock board",
+  "A rope to shore",
+  "Lunch on the bank"
+ ],
+ "journal": [
+  "What tells Mina that Ruth needs help?",
+  "Write about a time you took a longer route while driving for work in your city. Why did you take it?",
+  "Why does Ben grab Mina's sleeve? What might happen if he waits?",
+  "Write about a time you used something you had with you to solve a problem while driving for work."
+ ],
+ "opinion": [
+  "Do you think Mina is right to worry after one ring? Why?",
+  "Do you think Mina made a good choice when she stayed on the path? Why?",
+  "Do you think Ben was brave when he stopped Mina? Why?",
+  "Do you think the children could have helped Ruth without working together? Why?"
+ ],
+ "summary_prompt": "Tell the whole story in your own words, from the empty dock to lunch on the bank.",
+ "model_summary": "Mina and Ben bring lunch to their aunt Ruth, but her ferry is gone. They hear one ring in the fog and know she needs help. They stay on the path to avoid a ditch and find a piece of the ferry's cover. At an old dock, Ruth tells them the ferry is stuck on sand. Ben spots a loose board and stops Mina. Ruth throws them a line, and Mina uses it to pull a rope to shore. When a wave frees the ferry, they pull it to a safe part of the dock. Then all three share lunch.",
+ "chapters": [
+  {
+   "id": "s5-u1-c1",
+   "n": 1,
+   "title": "The Empty Dock",
+   "pages": [
+    {
+     "text": "Ben held the lunch bag with both hands. Every few steps, he looked down to make sure it was still closed.\n“You know it can't open by itself,” Mina said.\n“I know. But my sandwich is on top.”\n“I thought the one on top was for Aunt Ruth.”\n“It was. Then I made her a bigger one.”\nMina had watched him make it. The bread had come apart in his hands, and he had put it back together with an extra piece. She hoped Aunt Ruth would pick it up with both hands, too.\nThey were halfway down the hill when Ben started to run. Mina caught up with him at the last tree before the lake. From there, they could usually see Ruth's ferry at the end of the dock. It had a blue cover that was easy to see, even from the top of the hill.\nToday, Mina could see the whole dock. She could see water on both sides of it.\nThere was no ferry.\n“Maybe she's on the other side,” Ben said.\nMina looked across the lake. On a clear day, she could see the little white house where people waited for the ferry. The house was there, with two people sitting in front of it. She couldn't see a boat anywhere near them."
+    },
+    {
+     "text": "“She said she'd wait for us,” Mina said.\n“Maybe she got hungry.”\n“Then she'd wait for us and eat lunch.”\nBen looked down at the bag. “Right.”\nThey walked onto the dock. Their steps sounded loud on the old boards. At the end, Ben put the bag down and called, “Aunt Ruth! We brought lunch!”\nOne of the people by the white house stood up. A moment later, the person sat down again.\n“Do you think they heard me?” Ben asked.\n“I don't think so.”\n“Good,” he said. “We only made three sandwiches.”\nMina sat down beside the bag, but she got up again before Ben had time to sit. She kept looking for the blue cover.\nThat morning, Ruth had come to their door to ask if they wanted to eat lunch on the ferry. Ben had asked if he could sit in her big chair, the one she sat in when she drove the boat.\n“While the engine's off,” Ruth had said. “You can sit there and tell the fish where to go.”\nMina had asked what would happen if someone wanted to cross the lake at lunch."
+    },
+    {
+     "text": "“They can wait till I've eaten,” Ruth had told her. “And I'll wait here for you two. You know how little I like making my own lunch.”\nRuth often made jokes, but when she said she would wait, she waited. Once, Mina had left a book on the ferry. Ruth had sat with it until late in the day because she'd told Mina she'd be there when she came back for it.\nBen picked up the lunch bag. “We didn't take too long, did we?”\n“No,” Mina said. “We're right on time.”\nA little wave hit the end of the dock and sent cold water over Mina's shoes. She stepped back. When she looked up again, she could see a low bank of fog at the far end of the lake. It was moving over the water, and it was coming their way.\n“Look at the white house,” Ben said.\nAt first, Mina could still see its dark door. Then the fog passed in front of it, and the door was gone. The people were gone, too. Ben walked back a few steps. Mina followed him until they were both standing on land."
+    },
+    {
+     "text": "“Maybe she can see us even if we can't see her,” Ben said. He put the lunch bag down and waved both arms.\nMina waved, too. It felt strange to wave at a place where she couldn't see anyone. She did it for as long as Ben did. Then the fog came all the way to the end of the dock, and they both lowered their arms.\nFor a while they stood close together, looking out. Mina could still see the first few boards of the dock. The rest of it was hidden. She could hear the water under it and the leaves moving in the trees behind them.\n“Do you hear the engine?” Ben asked.\nMina listened. She knew the sound of Ruth's engine so well that sometimes she heard it from home and knew she had time to put on her shoes before the ferry came in. Now she could hear Ben's quick breaths beside her.\n“Try calling again,” she said.\nThey both called this time. Mina called Ruth's name once more after Ben stopped. Her voice sounded small as soon as it left her mouth."
+    },
+    {
+     "text": "Ben picked up a flat stone. On any other day, he would have thrown it across the water to see how many times it could jump. He turned it over in his hand and set it down again.\nThen they heard the bell.\nIt was one short ring, out on the lake. Mina knew the sound at once. She had heard it every time the ferry came home and Ruth rang the bell twice. People waiting up on the hill would hear those two rings and start down to the dock.\nBen turned to Mina. His face had changed. “That was her, wasn't it?”\nMina held up one finger. She wanted him to wait for the next ring. A wave broke against the side of the dock. Another followed it. There was no second ring.\nOn a quiet day the summer before, Ruth had let Mina ring the bell. Mina had pulled once and was about to pull again when Ruth caught her hand. “Go on, make it two,” she'd said. “One ring means I need help.”\nBen took hold of Mina's hand. “Why did she stop?”\nMina looked up the side of the lake. She could still see where the path went between the trees.\n“She only rings once when she needs help,” Mina said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "ferry",
+     "def": "A boat that carries people across water."
+    },
+    {
+     "word": "dock",
+     "def": "A place boats stop so people can get on or off."
+    },
+    {
+     "word": "fog",
+     "def": "A cloud close to the ground or water that makes it hard to see."
+    },
+    {
+     "word": "bank",
+     "def": "A large mass of cloud or fog."
+    },
+    {
+     "word": "engine",
+     "def": "The part of a boat or car that makes it go."
+    },
+    {
+     "word": "bell",
+     "def": "A thing that makes a clear sound when you hit or shake it."
+    },
+    {
+     "word": "sandwich",
+     "def": "Two pieces of bread with food between them."
+    }
+   ],
+   "read_aloud": "At first, Mina could still see its dark door. Then the fog passed in front of it, and the door was gone. The people were gone, too. Ben walked back a few steps. Mina followed him until they were both standing on land.",
+   "questions": [
+    {
+     "q": "Why did Mina and Ben go to the dock?",
+     "choices": [
+      "To look for a book",
+      "To bring lunch to Ruth",
+      "To meet two friends",
+      "To watch the fish"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What had Ruth promised to do?",
+     "choices": [
+      "Fix the ferry",
+      "Make three sandwiches",
+      "Cross the lake",
+      "Wait for the children"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What made the white house hard to see?",
+     "choices": [
+      "Fog",
+      "Rain",
+      "Trees",
+      "Smoke"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Ben pick up and then set down?",
+     "choices": [
+      "A piece of bread",
+      "A wet board",
+      "A flat stone",
+      "A small bell"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does one ring of the ferry's bell mean?",
+     "choices": [
+      "Ruth wants lunch",
+      "Ruth needs help",
+      "The ferry is home",
+      "The fog is gone"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Lunch for Aunt Ruth",
+    "The ferry is gone",
+    "Ruth's promise to wait",
+    "Fog covers the lake",
+    "One short ring",
+    "Ruth needs help"
+   ],
+   "dictation": [
+    "Ben held the lunch bag with both hands.",
+    "One of the people by the white house stood up.",
+    "She could still see where the path went between the trees."
+   ]
+  },
+  {
+   "id": "s5-u1-c2",
+   "n": 2,
+   "title": "The Long Way Round",
+   "pages": [
+    {
+     "text": "Mina waited for the bell to ring again. She could hear the water under the dock and Ben breathing beside her. That was all.\n\"Ruth!\" she shouted.\nThe fog was so thick that she couldn't even see the end of the dock now. A minute ago, she could still see the post where Ruth tied up the ferry.\nBen held up the lunch bag. \"Should we leave this here?\"\nMina looked at the empty place beside the dock. \"Bring it. We might find her down the lake.\"\n\"How do you know she went that way?\"\n\"I don't. But there's a path. We can walk and call until she hears us.\"\nBen took a deep breath. \"Aunt Ruth! We've got lunch!\"\nMina turned to look at him.\n\"What?\" he said. \"That's what I always call when we get here. She always answers.\"\nThey stood still for a few more seconds. Then Mina stepped off the dock and onto the path. Ben came after her, holding the lunch bag close so it wouldn't hit his legs as he walked.\nThe path followed the lake for a while. Then it turned away from the water and ran along the edge of a field."
+    },
+    {
+     "text": "Ben stopped at the turn. \"Look. The path comes out over there again.\"\nThrough the fog, Mina could just make out a white stone on the far side of the field. Ruth had put white stones along the path last summer so people could find their way.\n\"We can take a shortcut,\" Ben said. \"Straight across.\"\nBen took two quick steps, but Mina caught his hand.\n\"Wait. What's that dark bit?\"\nBen looked down. The grass in front of his shoes stood straight up. Just beyond it, the grass leaned forward, and Mina could see a little brown water far below it.\nShe picked up a stick and pushed the grass aside. A wide ditch ran right across the field. From where they'd been standing, it had looked like grass all the way to the white stone.\nBen took a step back. \"I could have gone right in.\"\n\"So could I,\" said Mina. \"Come on. The path goes around it.\"\nThey walked all the way around the field. Ben kept looking back at the place where he'd nearly stepped into the ditch."
+    },
+    {
+     "text": "\"You can see it from here,\" he said. \"See where the grass goes down in the middle?\"\nMina looked. Now that she knew where to look, she could follow the line of the ditch almost to the lake.\nAt the far side of the field, the path turned back toward the water. A few white stones marked the edge of the path. Between the stones and the lake stood tall reeds, their tops moving in the wind.\nA little farther on, the reeds gave way to a tree. One of its branches grew low over the water. Something blue hung from it. Each time the wind blew, the blue thing lifted, then fell back against the branch.\n\"Is that a bird?\" Ben asked.\nMina took another step. She heard a soft slap as the blue thing hit the branch again. One corner had caught on a thorn.\n\"It's cloth,\" she said. \"Look at the edge. It's torn.\"\nBen moved closer to the tree and bent down to look. \"There's yellow on it. Right there at the bottom.\"\nMina could see it now. Three short lines of yellow thread ran across the blue cloth. The one in the middle was longer than the others."
+    },
+    {
+     "text": "\"I did that,\" she said.\n\"You tore it?\"\n\"I fixed it. There was a little hole in the ferry cover. Ruth held it flat for me while I put the thread in. I thought blue would look better, but all she had was yellow.\"\nBen stood up slowly. \"So the ferry came here.\"\nThe branch hung over the water, well past the shore. Mina tried to picture the ferry going by. If it came close enough, the end of the branch could catch the cover and pull a piece right off.\nShe looked back the way they'd come. From the dock, Ruth usually took the ferry straight across the lake. To reach this tree, she would have had to turn and go along the shore instead.\nMina looked ahead. The path and the shore made the same long turn into the fog.\n\"Let's go a little farther,\" Mina said. \"The water stays close to the path now. If she's around that turn, she might hear us.\"\nBen opened his mouth to shout.\n\"Wait till we get past the tree,\" Mina said."
+    },
+    {
+     "text": "He shut his mouth and followed her. As they came around the turn, the wind blew the fog away from the shore for a moment. Mina saw a few steps of clear water. Then the fog came back, and the water was gone again.\n\"Now?\" Ben asked.\nMina nodded. They shouted together, and Ben's voice rose so high at the end of Ruth's name that he put a hand over his mouth. On any other day, Mina would have laughed.\nThey waited. A small wave ran up the shore and washed around a white stone. Then another wave came.\nBen whispered, \"Maybe she heard us and we just can't hear her.\"\n\"Then we'd better get closer.\" Mina started walking again.\nThis time Ben went ahead. Every few steps he stopped and listened, and Mina stopped when he did."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shortcut",
+     "def": "a way to get somewhere that is shorter than the usual way"
+    },
+    {
+     "word": "ditch",
+     "def": "a long hole in the ground that can carry water"
+    },
+    {
+     "word": "reeds",
+     "def": "tall plants that look like grass and grow in or near water"
+    },
+    {
+     "word": "thorn",
+     "def": "a small, sharp point that grows on a plant"
+    },
+    {
+     "word": "thread",
+     "def": "a very thin string used to join or fix pieces of cloth"
+    },
+    {
+     "word": "shore",
+     "def": "the land along the edge of the water"
+    }
+   ],
+   "read_aloud": "A little farther on, the reeds gave way to a tree. One of its branches grew low over the water. Something blue hung from it. Each time the wind blew, the blue thing lifted, then fell back against the branch.",
+   "questions": [
+    {
+     "q": "Why do Mina and Ben follow the path along the lake?",
+     "choices": [
+      "To get close enough for Ruth to hear them",
+      "To find a place to eat lunch",
+      "To look for white stones",
+      "To get home before dark"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is hidden in the tall grass?",
+     "choices": [
+      "A little boat",
+      "A lost lunch bag",
+      "A wide ditch",
+      "A low branch"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do the children find on the branch?",
+     "choices": [
+      "A bird",
+      "A piece of blue cloth",
+      "A white stone",
+      "A long stick"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Mina know the cloth came from the ferry?",
+     "choices": [
+      "Ruth's name is on it.",
+      "Ben saw it fall.",
+      "It is the same color as the bag.",
+      "She used yellow thread to fix the cover."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the cloth tell Mina about where the ferry went?",
+     "choices": [
+      "It went along the shore.",
+      "It went straight across the lake.",
+      "It went back to the dock.",
+      "It went to the middle of the lake."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Calling from the dock",
+    "Ben's shortcut",
+    "The hidden ditch",
+    "Cloth on a branch",
+    "Mina's yellow thread",
+    "Following the shore"
+   ],
+   "dictation": [
+    "Ben took two quick steps, but Mina caught his hand.",
+    "A few white stones marked the edge of the path.",
+    "The branch hung over the water, well past the shore."
+   ]
+  },
+  {
+   "id": "s5-u1-c3",
+   "n": 3,
+   "title": "A Voice in the Fog",
+   "pages": [
+    {
+     "text": "The path ended at an old wooden dock. Mina could see the first few boards and two posts. Beyond them, the fog was so thick that the rest of the dock seemed to end in the air.\nBen stopped beside her. He still had the lunch bag in one hand.\n“Do you think she came this far?” he asked.\nMina looked back the way they had come. “That blue bit of the cover was on this side of the tree. I think the ferry came right past it.”\n“Then why can't we hear the engine?”\nMina had been trying to think of a good answer to that. Now that Ben had asked, she had to say something. Before she could, a voice came out of the fog.\n“Is somebody there?”\nBen lifted the lunch bag as if the person who had called could see it.\n“Aunt Ruth?” Mina shouted.\nThere was a little splash. Then the voice came again, louder this time.\n“Mina? Oh, am I glad to hear you!”\nMina had heard Aunt Ruth call across the water plenty of times. Usually she was telling someone to hurry up or the ferry would leave without them. Today there was a little shake in her voice."
+    },
+    {
+     "text": "“Are you hurt?” Mina called.\n“No, I'm all right. The engine stopped. I tried to start it again, but the wind pushed me onto a bank of sand. Now the ferry's stuck.”\n“Can you see us?” Ben asked.\n“I can't even see the end of the dock. I can hear you both, though. Are you still on land?”\n“We're right at the start of the dock,” said Mina.\n“Good. Stay there a minute.”\nThey heard Ruth take a step. Then they heard a scrape, like a chair being pulled across the floor.\n“Was that you?” Ben called.\n“That was the bottom of the ferry on the sand. It's been doing that every time a big wave comes in.”\nBen looked out at the white water. “Are the waves getting bigger?”\nRuth took a moment to answer. “A little.”\nFor a second, the wind blew a hole in the fog. Mina saw a little patch of blue and then a white rail. Aunt Ruth was standing behind it with one hand up. Mina lifted her own hand, but the fog closed before she could tell if Ruth had seen her."
+    },
+    {
+     "text": "“She looks close,” Mina said.\n“How close?” asked Ben.\n“I don't know. I only saw her for a second.”\nMina put one foot on the dock. From there she could see a third post, and then a fourth. If she went just a little farther, she thought she might be able to see how big the gap was between the dock and the ferry.\n“I'm just going to look,” she told Ben.\nA wave hit the side of the dock. Mina waited for the water to fall back. Then she took another step.\n“Can you see the end yet?” Ben asked.\n“Almost.”\nHe came after her. She heard the lunch bag brush against one of the posts. It sounded so much like a foot on a board that she turned around.\nBen was looking past her. His mouth was open, but he didn't say anything. As Mina turned back toward the water, he caught her sleeve and pulled.\n“Hey!” she said.\n“Look at the last board.”\nAt first Mina could only see water. Then one end of a board came up through it. The board lay flat for a second, just as it must have done when people used this dock. The next wave rolled in, and the whole board sank out of sight."
+    },
+    {
+     "text": "Mina stepped back so fast she bumped into Ben.\n“I was watching the ferry,” she said.\n“I know.” Ben let go of her sleeve. His fingers had left little wet marks on it.\n“What happened?” Ruth called.\n“The last board goes under when a wave hits it,” Mina shouted. “We saw it come up again.”\n“Come back to the first post, both of you,” Ruth said. “That part used to hold my boat, years ago.”\nThis time Mina watched every board. At the first post, she put her hand on the wood and felt it shake a little in the wind.\n“What happens if the waves lift you off the sand?” Mina called.\n“I could drift farther out,” Ruth said. “I'd like to get a rope to you before that happens.”\nMina tried to picture Ruth throwing the heavy rope she used at the other dock. She had seen her do it when the ferry was right beside the post. Out here, Ruth would have to throw it a lot farther.\nBen set the lunch bag down. He took out two sandwiches, an apple, and a little paper bag of cookies. He put them all on the dry side of the post, then took the cookies back and put them on top of a sandwich.\n“What are you doing?” Mina asked.\n“Keeping the cookies dry.”\n“I mean, why are you taking everything out?”\nBen picked up the apple just as it started to roll toward the water. He put it between his feet and looked out into the fog. Then he took the empty bag by its corners.\n“Wait,” he said, shaking out their lunch bag, “I've got an idea.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "splash",
+     "def": "the sound of something hitting or moving through water"
+    },
+    {
+     "word": "scrape",
+     "def": "a rough sound made when one thing rubs against another"
+    },
+    {
+     "word": "rail",
+     "def": "a bar along an edge that you can hold on to"
+    },
+    {
+     "word": "gap",
+     "def": "an open space between two things"
+    },
+    {
+     "word": "sleeve",
+     "def": "the part of a shirt or coat that covers your arm"
+    },
+    {
+     "word": "drift",
+     "def": "to move slowly as the wind or water carries you"
+    }
+   ],
+   "read_aloud": "For a second, the wind blew a hole in the fog. Mina saw a little patch of blue and then a white rail. Aunt Ruth was standing behind it with one hand up. Mina lifted her own hand, but the fog closed before she could tell if Ruth had seen her.",
+   "questions": [
+    {
+     "q": "Where does the path end?",
+     "choices": [
+      "At a field",
+      "At an old dock",
+      "At Ruth's house",
+      "At a tall tree"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What pushed the ferry onto the sand?",
+     "choices": [
+      "A rope",
+      "Another boat",
+      "A loose board",
+      "The wind"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Ben pull Mina's sleeve?",
+     "choices": [
+      "He sees the last board go under the water.",
+      "He wants Mina to carry the lunch bag.",
+      "He sees Ruth on land.",
+      "He wants to go back to the tree."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Ruth tell the children to go?",
+     "choices": [
+      "To the last board",
+      "To the ferry",
+      "To the first post",
+      "To the other dock"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Ben do before he says he has an idea?",
+     "choices": [
+      "He eats a cookie.",
+      "He empties the lunch bag.",
+      "He throws the apple.",
+      "He rings the bell."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "An old wooden dock",
+    "Ruth calls out",
+    "Ferry stuck on sand",
+    "Ben pulls Mina back",
+    "The last board sinks",
+    "Ben empties the bag"
+   ],
+   "dictation": [
+    "He still had the lunch bag in one hand.",
+    "For a second, the wind blew a hole in the fog.",
+    "Mina stepped back so fast she bumped into Ben."
+   ]
+  },
+  {
+   "id": "s5-u1-c4",
+   "n": 4,
+   "title": "The Line Across the Water",
+   "pages": [
+    {
+     "text": "Ben shook the last bit of bread out of the lunch bag. Behind them on the path, two apples and the paper with their lunch in it sat on a flat rock.\n“What are you going to do with that?” Mina asked.\n“Catch something.” Ben held the bag open with both hands. “Aunt Ruth! Have you got a rope?”\n“There's a big one here,” Ruth called from the ferry. “It's too heavy to throw that far.”\n“Is there anything lighter?”\nFor a while, all Mina could hear was water hitting the old dock. She watched the last board come up out of the water. It lifted on one side and lay flat again, as if it were trying to fool her into stepping on it.\n“Here we are!” Ruth called. “I've got a thin line. Can you see me at all?”\nMina could just make out the white side of the ferry when the fog moved. “A little. Can you see my hand?”\nShe waved it high over her head.\n“I can see something moving,” Ruth said. “Stay right there.”"
+    },
+    {
+     "text": "Mina heard a soft splash. A dark line lay on top of the water. Its end was so far away that she could have lain flat on the dock with both arms out and still missed it.\n“That was worse than I thought,” Ruth said.\n“Try again!” Ben called.\nThis time Mina saw Ruth's arm move. The line came a little closer, but a gust blew it to one side. It fell into the water beside the loose board.\n“I could get it with a stick,” Mina said.\nBen looked back at the trees. “We'd need a really long one.”\nWhile Ruth pulled the wet line back in, Ben put his hand into the lunch bag. He swung the bag a little, then looked down into it.\n“Remember how the bag hit my leg all the way here?” he said.\n“You said it was the apples.”\n“Yes. Feel how light it is now.” He held the bag out to her. “Aunt Ruth! Can you tie something to the end? Something with a bit of weight?”\n“Let me look,” Ruth said. A moment later there was a little knock from the ferry. “I've got an old wooden handle. It's got a hole at one end. I can tie the line through that.”"
+    },
+    {
+     "text": "Mina took the bag from Ben. “If I miss, it might go through the gap between the boards.”\n“Then I'll tell you where it's coming,” he said. “I'm good at that.”\n“You told me to go left when you threw my hat into a tree.”\n“Well, you did go left.”\nMina laughed, and her hands felt a little steadier. She put one foot behind the other and held the bag open in front of her.\n“Ready?” Ruth called.\n“Ready!” Mina and Ben shouted together.\nMina saw the handle for only a second. It came out of the fog higher than she had expected, with the line coming after it.\n“Over here!” Ben cried.\nMina took one quick step toward his voice and lifted the bag. There was a thump. The bottom of the bag hit her knees.\n“Got it!” she said.\nMina set the bag down with the handle still inside. The thin line ran out over the top of the bag and down into the water. She picked it up between her fingers.\n“Have you still got your end?” she called."
+    },
+    {
+     "text": "“I tied it to the thick rope,” Ruth called back. “Pull until you get to the knot. There's plenty of rope here, so keep going once you have it.”\nMina began to pull. The line was cold and wet. She drew it in a little at a time, laying it on the boards beside her feet. Ben picked up each bit as it came in and laid it in a loose coil behind her.\n“Where's the rope going to go?” he asked.\nMina looked back. Near the start of the dock stood a thick wooden post. She had walked right past it on the way out.\n“There,” she said. “See if it moves.”\nBen went back and pushed on it with both hands. Then he put his shoulder against it and pushed again.\n“It feels like a tree,” he said.\nMina looked down. A dark knot was coming up out of the water.\nThe knot bumped against the side of the dock. Mina reached down and got both hands around the thick rope. It left a wet mark on the front of her shirt as she stood up."
+    },
+    {
+     "text": "“We've got the rope!” she called.\n“Good,” Ruth called. “Take it back to the post.”\nMina carried the rope to Ben. He took the end and passed it around the post while she pulled in a little more. Then they made a loop, pushed the end through it, and pulled the knot tight together.\nFor a moment the rope hung low over the water. Ben opened his mouth to call to Ruth, but just then the wind blew hard against the side of the ferry. The rope rose out of the lake, with water running off it. Mina put a hand against the post. She could feel it shake as the rope pulled tight.\n“Is it holding?” Ruth called.\nBen rested his hand on the post beside Mina's. The ferry moved a little farther away, and then it stopped.\n“Yes,” he called into the fog. “It's holding.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "gust",
+     "def": "a short, strong blow of wind"
+    },
+    {
+     "word": "weight",
+     "def": "how heavy something is"
+    },
+    {
+     "word": "handle",
+     "def": "the part of something you hold in your hand"
+    },
+    {
+     "word": "thump",
+     "def": "the low sound of something hitting a surface"
+    },
+    {
+     "word": "knot",
+     "def": "the part of a rope where it is tied"
+    },
+    {
+     "word": "coil",
+     "def": "a rope or line laid in circles"
+    },
+    {
+     "word": "loop",
+     "def": "a circle made by turning a line back on itself"
+    }
+   ],
+   "read_aloud": "Mina began to pull. The line was cold and wet. She drew it in a little at a time, laying it on the boards beside her feet. Ben picked up each bit as it came in and laid it in a loose coil behind her.",
+   "questions": [
+    {
+     "q": "Why does Ruth first try to throw the thin line?",
+     "choices": [
+      "The thick rope is too heavy to throw that far.",
+      "Ben wants to fix the lunch bag.",
+      "The thin line is already on the dock.",
+      "Mina asks Ruth to throw it over the post."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happens when Ruth throws the line a second time?",
+     "choices": [
+      "It lands behind Ben.",
+      "It gets caught on the ferry.",
+      "The wind blows it to one side.",
+      "Mina grabs it with a stick."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Ruth tie to the end she throws?",
+     "choices": [
+      "An apple",
+      "A wooden handle",
+      "A flat rock",
+      "A piece of bread"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Mina catch the handle?",
+     "choices": [
+      "She uses both hands.",
+      "She holds out her sleeve.",
+      "She reaches with a stick.",
+      "She lifts the open lunch bag."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does the thick rope pull tight at the end?",
+     "choices": [
+      "Ben pulls it across the dock.",
+      "The wind pushes the ferry away.",
+      "Ruth ties the thin line to it.",
+      "Mina lifts it out of the lake."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The line falls short",
+    "Ben asks for weight",
+    "Ruth ties the handle",
+    "Mina catches the handle",
+    "Rope around the post",
+    "Wind pulls it tight"
+   ],
+   "dictation": [
+    "The line came a little closer, but a gust blew it to one side.",
+    "Mina saw the handle for only a second.",
+    "The knot bumped against the side of the dock."
+   ]
+  },
+  {
+   "id": "s5-u1-c5",
+   "n": 5,
+   "title": "Room for Three",
+   "pages": [
+    {
+     "text": "The rope was so tight that Mina could feel it shake under her hand. She and Ben stood on the bank beside the old dock. Somewhere out in the fog, Aunt Ruth was still on the ferry. Mina could hear water hitting the side of the boat.\n\"Ruth?\" she called.\n\"Still here,\" Ruth called back. \"And I think I've got a fish on my deck. At least, I hope that's a fish.\"\nBen gave a little laugh. Mina was glad to hear it. He had been holding the lunch bag in one hand ever since she caught the wooden handle in it. Now he put the bag down in the grass.\nA wave hit the end of the dock. The loose board went under and came up again. Then came a low sound from the ferry, like a heavy chair moving across the floor.\n\"That wave moved me!\" Ruth called. \"Here comes another one.\"\nMina took hold of the rope with both hands. Beside her, Ben set his feet wide. They waited for the next wave together.\nThe next wave lifted the ferry right off the sand. For a second, the rope went slack. Mina nearly fell back into the grass."
+    },
+    {
+     "text": "\"I'm free!\" Ruth called. \"Pull while I'm still moving!\"\nMina and Ben pulled. The rope came toward them a little, then stopped. Mina tried again. This time she felt it move all at once.\n\"Did we do that?\" Ben asked.\n\"I'm pulling too,\" Ruth called. \"Same rope, both ends. Now give me one more good pull.\"\nMina leaned back. Ben did the same. A dark shape came out of the fog. First Mina saw the front of the ferry. Then she saw Ruth on the deck with her feet wide apart, just like Ben's. Ruth's hair was wet and stuck to her face.\n\"I can see you!\" Ben shouted.\nRuth looked up and smiled. For a second she looked just as she did when she met them at the dock on a sunny day. Then the front of the ferry turned toward the loose board.\n\"Ben,\" Mina said. \"Look where she's going.\"\nThe loose board lifted again. This time Mina could see water under it. If the ferry hit it, the board might come right off.\n\"Ruth, wait!\" Mina called. \"There's a board coming up right in front of you.\""
+    },
+    {
+     "text": "Ruth looked over the rail. \"I see it. Can you pull from farther up the bank? Toward that tree?\"\nMina looked back. The tree stood where the dock met the land. The boards there were thick and dry.\n\"I'll come with you,\" Ben said.\nThey took a few steps along the bank. Mina kept her grip on the rope, though her hands were starting to hurt. Ben stepped on a wet leaf and his foot went out from under him. He sat down hard in the grass.\n\"You all right?\" Mina asked.\n\"Yes,\" he said, getting up. \"But I'm going to sit on your coat at lunch.\"\nMina laughed and pulled again. From here the rope led straight past the end of the dock. The ferry followed it. The loose board rose behind the boat and fell flat with a splash.\nThe ferry came close enough for Mina to see Ruth's hands on the rope. Ruth pulled once more, and the side of the boat came up against the strong part of the dock. The boards there stayed still. Mina could have reached out and touched the ferry."
+    },
+    {
+     "text": "\"Hold it there,\" Ruth said.\nBen pulled the rope tight while Mina took it around the post again. She held on until Ruth said she could let go. Then Ruth put one foot on the dock and waited. The boat moved a little under her other foot.\n\"I've got you,\" Mina said, holding out her hand.\nRuth took it. She stepped onto the dry boards and then down onto the grass. Ben ran into her so fast that she had to take a step back.\n\"Well,\" Ruth said, putting an arm around him, \"you two took your time with my lunch.\"\n\"We had to go the long way,\" Ben said into her wet coat.\n\"I know,\" Ruth said. She put her other arm around Mina. \"I heard you calling before I could see you. I was so glad.\"\nThey sat on the bank where there was room for three. Mina put her coat under Ben, who was soaked from sitting in the wet grass. He moved over so she could sit on it too. Ruth opened the lunch bag. The apples had rolled to one side, and one sandwich was as flat as Ben's hand."
+    },
+    {
+     "text": "\"That one's mine,\" Ben said. \"I don't like it when the bread is too thick.\"\nRuth opened the paper and broke the sandwich in two. She gave him the bigger half.\n\"Next time,\" Ruth said, passing Ben half a sandwich, \"I'm bringing lunch to you.\"\n\"Will you bring it by boat?\" Ben asked.\nRuth looked at the ferry. The fog was lifting, and Mina could see a little of the far bank. A bit of blue cover hung over the side of the boat. Below it, a small fish jumped out of the water and disappeared again.\n\"Maybe I'll walk,\" said Ruth.\nMina bit into her apple. From where she sat she could see the path they had taken. It looked like a very long way to go for lunch. She was glad they had gone all the way."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "deck",
+     "def": "The open floor on a boat."
+    },
+    {
+     "word": "slack",
+     "def": "Loose and easy to move."
+    },
+    {
+     "word": "leaned",
+     "def": "Moved the top of the body to one side, back, or forward."
+    },
+    {
+     "word": "grip",
+     "def": "A tight hold with the hand."
+    },
+    {
+     "word": "soaked",
+     "def": "Very wet all over."
+    }
+   ],
+   "read_aloud": "The ferry came close enough for Mina to see Ruth's hands on the rope. Ruth pulled once more, and the side of the boat came up against the strong part of the dock. The boards there stayed still. Mina could have reached out and touched the ferry.",
+   "questions": [
+    {
+     "q": "What lifted the ferry off the sand?",
+     "choices": [
+      "The wind",
+      "A wave",
+      "The engine",
+      "A loose board"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who pulled on the rope?",
+     "choices": [
+      "Only Mina",
+      "Only Ruth",
+      "Mina and Ben",
+      "All three"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mina and Ben move toward the tree?",
+     "choices": [
+      "To guide the ferry past the loose board",
+      "To get out of the rain",
+      "To look for the lunch bag",
+      "To watch for fish"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Ruth step off the ferry?",
+     "choices": [
+      "Onto the sand",
+      "Onto the loose board",
+      "Onto the strong part of the dock",
+      "Straight onto the grass"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Ruth say she would do next time?",
+     "choices": [
+      "Ring the bell twice",
+      "Bring lunch to the children",
+      "Fix the old dock",
+      "Bring a bigger boat"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Wave lifts ferry",
+    "All three pull",
+    "Loose board ahead",
+    "Pull toward tree",
+    "Ruth steps off",
+    "Lunch on the bank"
+   ],
+   "dictation": [
+    "The next wave lifted the ferry right off the sand.",
+    "They took a few steps along the bank.",
+    "They sat on the bank where there was room for three."
+   ]
+  }
+ ]
+}

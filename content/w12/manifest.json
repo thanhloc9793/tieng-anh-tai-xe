@@ -1,0 +1,1971 @@
+{
+ "week": 12,
+ "lessons": [
+  {
+   "id": "w12-l01",
+   "week": 12,
+   "unit": 8,
+   "order": 1,
+   "title_vi": "Khách khó tính, hay phàn nàn",
+   "approved": true,
+   "image": "content/w12/img/w12-l01.png",
+   "note_vi": "Khi khách bực bội vì chờ lâu, kẹt xe hay máy lạnh, giữ giọng bình tĩnh và xin lỗi trước sẽ giúp họ dịu lại ngay. Tránh cãi lại hoặc đổ lỗi; chỉ cần giải thích ngắn gọn và xử lý ngay.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Good morning. Sorry for the wait. Tan Son Nhat Airport, right?",
+     "vi": "Chào anh/chị. Xin lỗi đã để chờ lâu. Mình đi sân bay Tân Sơn Nhất phải không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yes, finally. I waited ten minutes and the traffic looks terrible.",
+     "vi": "Vâng, cuối cùng cũng tới. Tôi chờ mười phút rồi mà đường trông kẹt quá."
+    },
+    {
+     "speaker": "driver",
+     "en": "I'm very sorry about that. Traffic near your hotel is heavy.",
+     "vi": "Tôi rất xin lỗi ạ. Đường gần khách sạn của anh/chị đang rất đông."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Also, it's freezing in here. Can you turn down the AC?",
+     "vi": "Với lại trong xe lạnh cóng. Anh giảm máy lạnh được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Of course. I'll lower the AC right now.",
+     "vi": "Được ạ. Tôi giảm máy lạnh ngay đây."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Why are we going this way? Isn't the main road shorter?",
+     "vi": "Sao mình lại đi đường này? Đường chính không ngắn hơn à?"
+    },
+    {
+     "speaker": "driver",
+     "en": "The main road is jammed right now. This route is faster.",
+     "vi": "Đường chính đang kẹt cứng ạ. Đi đường này nhanh hơn."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Alright, just get me there on time, please.",
+     "vi": "Thôi được, miễn là đưa tôi đến đúng giờ nhé."
+    },
+    {
+     "speaker": "driver",
+     "en": "We're at the terminal now. Let me help with your bag.",
+     "vi": "Mình đến ga sân bay rồi ạ. Để tôi giúp anh/chị lấy hành lý."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Okay, thanks for getting me here on time.",
+     "vi": "Được rồi, cảm ơn anh đã đưa tôi đến kịp giờ."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w12-l01-p01",
+     "en": "I'm very sorry for the wait.",
+     "vi": "Tôi rất xin lỗi vì đã để bạn chờ.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l01.png",
+     "audio": {
+      "slow": "content/w12/w12-l01/a/w12-l01-p01_slow.mp3",
+      "normal": "content/w12/w12-l01/a/w12-l01-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-p02",
+     "en": "I'll fix that right away.",
+     "vi": "Tôi sẽ chỉnh lại ngay lập tức.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l01.png",
+     "audio": {
+      "slow": "content/w12/w12-l01/a/w12-l01-p02_slow.mp3",
+      "normal": "content/w12/w12-l01/a/w12-l01-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-p03",
+     "en": "I'll lower the AC right now.",
+     "vi": "Tôi sẽ giảm máy lạnh ngay bây giờ.",
+     "ipa": {
+      "lower": "/ˈloʊ.ɚ/"
+     },
+     "image": "content/w12/img/w12-l01.png",
+     "audio": {
+      "slow": "content/w12/w12-l01/a/w12-l01-p03_slow.mp3",
+      "normal": "content/w12/w12-l01/a/w12-l01-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-p04",
+     "en": "The main road is jammed right now.",
+     "vi": "Đường chính hiện đang bị kẹt cứng.",
+     "ipa": {
+      "jammed": "/dʒæmd/"
+     },
+     "image": "content/w12/img/w12-l01.png",
+     "audio": {
+      "slow": "content/w12/w12-l01/a/w12-l01-p04_slow.mp3",
+      "normal": "content/w12/w12-l01/a/w12-l01-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-p05",
+     "en": "I understand. I'll do my best.",
+     "vi": "Tôi hiểu ạ. Tôi sẽ cố gắng hết sức.",
+     "ipa": {
+      "understand": "/ˌʌn.dɚˈstænd/"
+     },
+     "image": "content/w12/img/w12-l01.png",
+     "audio": {
+      "slow": "content/w12/w12-l01/a/w12-l01-p05_slow.mp3",
+      "normal": "content/w12/w12-l01/a/w12-l01-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-p06",
+     "en": "Let me check the map for you.",
+     "vi": "Để tôi xem bản đồ cho bạn nhé.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l01.png",
+     "audio": {
+      "slow": "content/w12/w12-l01/a/w12-l01-p06_slow.mp3",
+      "normal": "content/w12/w12-l01/a/w12-l01-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-p07",
+     "en": "Please don't worry. We'll make it.",
+     "vi": "Xin đừng lo. Mình sẽ đến kịp.",
+     "ipa": {
+      "worry": "/ˈwɝː.i/"
+     },
+     "image": "content/w12/img/w12-l01.png",
+     "audio": {
+      "slow": "content/w12/w12-l01/a/w12-l01-p07_slow.mp3",
+      "normal": "content/w12/w12-l01/a/w12-l01-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-p08",
+     "en": "Is the temperature comfortable now?",
+     "vi": "Nhiệt độ bây giờ đã dễ chịu chưa ạ?",
+     "ipa": {
+      "temperature": "/ˈtem.prə.tʃɚ/",
+      "comfortable": "/ˈkʌm.fɚ.tə.bəl/"
+     },
+     "image": "content/w12/img/w12-l01.png",
+     "audio": {
+      "slow": "content/w12/w12-l01/a/w12-l01-p08_slow.mp3",
+      "normal": "content/w12/w12-l01/a/w12-l01-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-p09",
+     "en": "Thank you for your patience.",
+     "vi": "Cảm ơn bạn đã kiên nhẫn chờ đợi.",
+     "ipa": {
+      "patience": "/ˈpeɪ.ʃəns/"
+     },
+     "image": "content/w12/img/w12-l01.png",
+     "audio": {
+      "slow": "content/w12/w12-l01/a/w12-l01-p09_slow.mp3",
+      "normal": "content/w12/w12-l01/a/w12-l01-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w12-l01-r01",
+     "prompts": [
+      "Why did you take so long to get here?",
+      "What took you so long? I've been waiting ages.",
+      "Why were you late?"
+     ],
+     "answer": "I'm very sorry. The traffic near your hotel was very heavy.",
+     "answer_vi": "Tôi rất xin lỗi. Đường gần khách sạn của bạn rất đông.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l01/a/w12-l01-r01_q0.mp3",
+       "content/w12/w12-l01/a/w12-l01-r01_q1.mp3",
+       "content/w12/w12-l01/a/w12-l01-r01_q2.mp3"
+      ],
+      "answer": "content/w12/w12-l01/a/w12-l01-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-r02",
+     "prompts": [
+      "It's way too cold in this car!",
+      "Mate, it's freezing in here. Turn the aircon down.",
+      "Can you turn down the AC? It's too cold."
+     ],
+     "answer": "Sorry about that. I'll lower the AC right now.",
+     "answer_vi": "Xin lỗi bạn nhé. Tôi sẽ giảm máy lạnh ngay.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l01/a/w12-l01-r02_q0.mp3",
+       "content/w12/w12-l01/a/w12-l01-r02_q1.mp3",
+       "content/w12/w12-l01/a/w12-l01-r02_q2.mp3"
+      ],
+      "answer": "content/w12/w12-l01/a/w12-l01-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-r03",
+     "prompts": [
+      "Why are you turning left? That's not the way!",
+      "Why aren't we taking the main road?",
+      "Where are you going? The main road is straight."
+     ],
+     "answer": "The main road is jammed. This side street is faster.",
+     "answer_vi": "Đường chính đang kẹt. Đường nhánh này nhanh hơn ạ.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l01/a/w12-l01-r03_q0.mp3",
+       "content/w12/w12-l01/a/w12-l01-r03_q1.mp3",
+       "content/w12/w12-l01/a/w12-l01-r03_q2.mp3"
+      ],
+      "answer": "content/w12/w12-l01/a/w12-l01-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l01-r04",
+     "prompts": [
+      "You're driving too fast, slow down!",
+      "Whoa, can you slow down a bit?"
+     ],
+     "answer": "I'm sorry. I'll drive slower right now.",
+     "answer_vi": "Tôi xin lỗi. Tôi sẽ chạy chậm lại ngay.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l01/a/w12-l01-r04_q0.mp3",
+       "content/w12/w12-l01/a/w12-l01-r04_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l01/a/w12-l01-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "I'm sorry about that. I'll fix it right away.",
+    "examples": [
+     "I'm sorry about that. I'll lower the AC right away.",
+     "I'm sorry about that. I'll close the window right away.",
+     "I'm sorry about that. I'll turn down the music right away."
+    ],
+    "explain_vi": "Khi khách phàn nàn, xin lỗi ngắn bằng \"I'm sorry about that\" rồi nói ngay cách xử lý với \"I'll ... right away\" (tôi sẽ làm ngay).",
+    "repeat": "I'm sorry about that. I'll fix it right away."
+   },
+   "grammar": {
+    "pattern": "I'm sorry about + vấn đề. I'll + động từ + right away.",
+    "explain_vi": "Dùng \"I'm sorry about...\" để nhận lỗi lịch sự, theo sau là \"I'll + động từ + right away\" để báo mình xử lý ngay lập tức.",
+    "examples": [
+     {
+      "en": "I'm sorry about the AC. I'll lower it right away.",
+      "vi": "Xin lỗi về máy lạnh. Tôi sẽ giảm ngay.",
+      "audio": "content/w12/w12-l01/a/g0.mp3"
+     },
+     {
+      "en": "I'm sorry about the music. I'll turn it off right away.",
+      "vi": "Xin lỗi về tiếng nhạc. Tôi sẽ tắt ngay.",
+      "audio": "content/w12/w12-l01/a/g1.mp3"
+     },
+     {
+      "en": "I'm sorry about the wait. I'll get going right away.",
+      "vi": "Xin lỗi đã để bạn chờ. Tôi chạy ngay đây.",
+      "audio": "content/w12/w12-l01/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "I'm sorry about the noise. I'll close the window.",
+     "vi": "Xin lỗi vì tiếng ồn. Tôi sẽ đóng cửa kính lại."
+    }
+   },
+   "chat": [
+    {
+     "id": "w12-l01-c01",
+     "from": "I've been waiting 5 minutes! Where are you?",
+     "vi": "Tôi chờ 5 phút rồi! Anh đang ở đâu vậy?",
+     "options": [
+      "Yes, I'm going to the airport.",
+      "I'm very sorry. I'm stuck at the red light, two minutes away.",
+      "The AC is already on."
+     ],
+     "answer": 1,
+     "answer_vi": "Tôi rất xin lỗi. Tôi đang kẹt đèn đỏ, hai phút nữa tới."
+    },
+    {
+     "id": "w12-l01-c02",
+     "from": "Please don't cancel. I'm in a big hurry.",
+     "vi": "Làm ơn đừng hủy chuyến. Tôi đang rất vội.",
+     "options": [
+      "The fare is in cash.",
+      "I like Vietnamese food.",
+      "Don't worry. I won't cancel. I'm almost there."
+     ],
+     "answer": 2,
+     "answer_vi": "Đừng lo. Tôi không hủy đâu. Tôi sắp tới rồi."
+    },
+    {
+     "id": "w12-l01-c03",
+     "from": "Why did the route change on the app?",
+     "vi": "Sao đường đi trên app lại đổi vậy?",
+     "options": [
+      "There is a traffic jam ahead, so this way is faster.",
+      "Thank you for the five stars.",
+      "Please put your bag in the trunk."
+     ],
+     "answer": 0,
+     "answer_vi": "Phía trước đang kẹt xe nên đường này nhanh hơn ạ."
+    }
+   ],
+   "video": "content/w12/w12-l01/video.mp4",
+   "subs": {
+    "en": "content/w12/w12-l01/subs.en.vtt",
+    "vi": "content/w12/w12-l01/subs.vi.vtt"
+   },
+   "listen": "content/w12/w12-l01/listen.mp3",
+   "dialogue_audio": [
+    "content/w12/w12-l01/a/d0.mp3",
+    "content/w12/w12-l01/a/d1.mp3",
+    "content/w12/w12-l01/a/d2.mp3",
+    "content/w12/w12-l01/a/d3.mp3",
+    "content/w12/w12-l01/a/d4.mp3",
+    "content/w12/w12-l01/a/d5.mp3",
+    "content/w12/w12-l01/a/d6.mp3",
+    "content/w12/w12-l01/a/d7.mp3",
+    "content/w12/w12-l01/a/d8.mp3",
+    "content/w12/w12-l01/a/d9.mp3"
+   ]
+  },
+  {
+   "id": "w12-l02",
+   "week": 12,
+   "unit": 8,
+   "order": 2,
+   "title_vi": "Khách nói nhanh, hỏi liên tục",
+   "approved": true,
+   "image": "content/w12/img/w12-l02.png",
+   "note_vi": "Khách Mỹ hoặc Úc thường nói nhanh, nối chữ như \"gonna\" (going to), \"wanna\" (want to) và hỏi nhiều ý cùng lúc. Đừng ngại nói \"Could you speak a bit slower?\" — khách rất thông cảm và sẽ nói chậm lại.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Hi! Going to Bitexco Tower in District 1, right?",
+     "vi": "Chào bạn! Mình đi tòa nhà Bitexco ở Quận 1 phải không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yeah, hey! Are we gonna make it by three? Can we grab coffee nearby if we have time?",
+     "vi": "Ừ, chào anh! Mình tới kịp 3 giờ không? Nếu có thời gian mình ghé mua cà phê gần đây được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Sorry, could you speak a bit slower, please?",
+     "vi": "Xin lỗi, bạn nói chậm lại một chút được không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Oh, sorry! Do we have time to stop for coffee?",
+     "vi": "Ồ, xin lỗi! Mình có kịp dừng mua cà phê không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "We'll arrive in about fifteen minutes. A quick stop is okay.",
+     "vi": "Khoảng mười lăm phút nữa tới nơi. Dừng nhanh thì được ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Awesome! Also, how's the traffic later, and do they take card at that cafe?",
+     "vi": "Tuyệt! Với lại lát nữa đường có kẹt không, quán cà phê đó có nhận thẻ không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "One moment, please. Traffic is heavy after five. Most cafes take cards.",
+     "vi": "Chờ tôi chút nhé. Sau năm giờ đường khá đông. Hầu hết quán cà phê đều nhận thẻ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Got it, thanks! Just drop me at the main entrance.",
+     "vi": "Hiểu rồi, cảm ơn! Cứ thả tôi ở cổng chính nhé."
+    },
+    {
+     "speaker": "driver",
+     "en": "Sure. We're at the main entrance now.",
+     "vi": "Được ạ. Mình tới cổng chính rồi."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Cheers, appreciate it! Have a good one.",
+     "vi": "Cảm ơn anh nhiều nhé! Chúc anh một ngày tốt lành."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w12-l02-p01",
+     "en": "Sorry, could you speak a bit slower?",
+     "vi": "Xin lỗi, bạn nói chậm lại một chút được không?",
+     "ipa": {
+      "slower": "/ˈsloʊ.ɚ/"
+     },
+     "image": "content/w12/img/w12-l02.png",
+     "audio": {
+      "slow": "content/w12/w12-l02/a/w12-l02-p01_slow.mp3",
+      "normal": "content/w12/w12-l02/a/w12-l02-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-p02",
+     "en": "Could you repeat that, please?",
+     "vi": "Bạn nhắc lại câu đó giúp tôi được không?",
+     "ipa": {
+      "repeat": "/rɪˈpiːt/"
+     },
+     "image": "content/w12/img/w12-l02.png",
+     "audio": {
+      "slow": "content/w12/w12-l02/a/w12-l02-p02_slow.mp3",
+      "normal": "content/w12/w12-l02/a/w12-l02-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-p03",
+     "en": "Let me answer one question at a time.",
+     "vi": "Để tôi trả lời từng câu một nhé.",
+     "ipa": {
+      "question": "/ˈkwes.tʃən/"
+     },
+     "image": "content/w12/img/w12-l02.png",
+     "audio": {
+      "slow": "content/w12/w12-l02/a/w12-l02-p03_slow.mp3",
+      "normal": "content/w12/w12-l02/a/w12-l02-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-p04",
+     "en": "Did you mean the main entrance?",
+     "vi": "Ý bạn là cổng chính phải không?",
+     "ipa": {
+      "entrance": "/ˈen.trəns/"
+     },
+     "image": "content/w12/img/w12-l02.png",
+     "audio": {
+      "slow": "content/w12/w12-l02/a/w12-l02-p04_slow.mp3",
+      "normal": "content/w12/w12-l02/a/w12-l02-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-p05",
+     "en": "I didn't catch the last part.",
+     "vi": "Tôi chưa nghe rõ phần cuối.",
+     "ipa": {
+      "catch": "/kætʃ/"
+     },
+     "image": "content/w12/img/w12-l02.png",
+     "audio": {
+      "slow": "content/w12/w12-l02/a/w12-l02-p05_slow.mp3",
+      "normal": "content/w12/w12-l02/a/w12-l02-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-p06",
+     "en": "Yes, we have time for a quick stop.",
+     "vi": "Vâng, mình có thời gian dừng nhanh.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l02.png",
+     "audio": {
+      "slow": "content/w12/w12-l02/a/w12-l02-p06_slow.mp3",
+      "normal": "content/w12/w12-l02/a/w12-l02-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-p07",
+     "en": "Most cafes here accept credit cards.",
+     "vi": "Hầu hết quán cà phê ở đây nhận thẻ tín dụng.",
+     "ipa": {
+      "accept": "/əkˈsept/"
+     },
+     "image": "content/w12/img/w12-l02.png",
+     "audio": {
+      "slow": "content/w12/w12-l02/a/w12-l02-p07_slow.mp3",
+      "normal": "content/w12/w12-l02/a/w12-l02-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-p08",
+     "en": "Traffic gets busy after five p.m.",
+     "vi": "Đường bắt đầu đông sau năm giờ chiều.",
+     "ipa": {
+      "busy": "/ˈbɪz.i/"
+     },
+     "image": "content/w12/img/w12-l02.png",
+     "audio": {
+      "slow": "content/w12/w12-l02/a/w12-l02-p08_slow.mp3",
+      "normal": "content/w12/w12-l02/a/w12-l02-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-p09",
+     "en": "Let me make sure I understood.",
+     "vi": "Để tôi xác nhận lại cho chắc là mình hiểu đúng.",
+     "ipa": {
+      "understood": "/ˌʌn.dɚˈstʊd/"
+     },
+     "image": "content/w12/img/w12-l02.png",
+     "audio": {
+      "slow": "content/w12/w12-l02/a/w12-l02-p09_slow.mp3",
+      "normal": "content/w12/w12-l02/a/w12-l02-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w12-l02-r01",
+     "prompts": [
+      "Hey, we gonna make it by three, or is traffic crazy right now?",
+      "Reckon we'll get there before three? Is the road packed?",
+      "Are we gonna be on time or what?"
+     ],
+     "answer": "Yes, we should be on time. Traffic is moving okay.",
+     "answer_vi": "Kịp ạ, mình sẽ đến đúng giờ. Đường đi vẫn ổn.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l02/a/w12-l02-r01_q0.mp3",
+       "content/w12/w12-l02/a/w12-l02-r01_q1.mp3",
+       "content/w12/w12-l02/a/w12-l02-r01_q2.mp3"
+      ],
+      "answer": "content/w12/w12-l02/a/w12-l02-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-r02",
+     "prompts": [
+      "Wanna stop by a cafe real quick, got any good ones on this road?",
+      "Can we swing by a coffee shop real fast if there's one nearby?"
+     ],
+     "answer": "Sorry, could you say that slower? You want a coffee stop?",
+     "answer_vi": "Xin lỗi, bạn nói chậm lại được không? Bạn muốn ghé mua cà phê ạ?",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l02/a/w12-l02-r02_q0.mp3",
+       "content/w12/w12-l02/a/w12-l02-r02_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l02/a/w12-l02-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-r03",
+     "prompts": [
+      "Do they take card there, and how long's the wait usually?",
+      "Can I pay by card there? Does it take long?"
+     ],
+     "answer": "Most cafes take cards. It takes about five minutes.",
+     "answer_vi": "Hầu hết quán đều nhận thẻ. Chờ khoảng năm phút thôi ạ.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l02/a/w12-l02-r03_q0.mp3",
+       "content/w12/w12-l02/a/w12-l02-r03_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l02/a/w12-l02-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l02-r04",
+     "prompts": [
+      "Drop me right out front, not the side gate, okay?",
+      "Can you pull up to the main entrance, not the back?"
+     ],
+     "answer": "Got it. I'll stop at the main entrance.",
+     "answer_vi": "Tôi hiểu rồi. Tôi sẽ dừng ở cổng chính.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l02/a/w12-l02-r04_q0.mp3",
+       "content/w12/w12-l02/a/w12-l02-r04_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l02/a/w12-l02-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Sorry, could you speak a bit slower, please?",
+    "examples": [
+     "Sorry, could you repeat the address, please?",
+     "Sorry, could you say that again, please?",
+     "Sorry, could you show me the name, please?"
+    ],
+    "explain_vi": "Khi khách nói quá nhanh, đừng đoán bừa. Nói câu này vừa lịch sự vừa giúp bạn nghe chính xác yêu cầu của khách.",
+    "repeat": "Sorry, could you speak a bit slower, please?"
+   },
+   "grammar": {
+    "pattern": "Could you + động từ + , please?",
+    "explain_vi": "\"Could you ... please?\" là cách nhờ lịch sự hơn \"Can you\", rất hay dùng khi xin khách nói chậm lại hoặc nhắc lại thông tin.",
+    "examples": [
+     {
+      "en": "Could you speak a bit slower, please?",
+      "vi": "Bạn nói chậm lại một chút được không ạ?",
+      "audio": "content/w12/w12-l02/a/g0.mp3"
+     },
+     {
+      "en": "Could you repeat the street name, please?",
+      "vi": "Bạn nhắc lại tên đường giúp tôi được không ạ?",
+      "audio": "content/w12/w12-l02/a/g1.mp3"
+     },
+     {
+      "en": "Could you type it on my phone, please?",
+      "vi": "Bạn gõ vào điện thoại giúp tôi được không ạ?",
+      "audio": "content/w12/w12-l02/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Could you repeat the hotel name, please?",
+     "vi": "Bạn nhắc lại tên khách sạn giúp tôi được không?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w12-l02-c01",
+     "from": "Hey, coming down in 1 min. Wait by lobby B, not A. Got 2 bags!",
+     "vi": "Chào anh, 1 phút nữa tôi xuống, chờ ở sảnh B đừng chờ sảnh A nhé, tôi có 2 túi!",
+     "options": [
+      "It's raining heavily today.",
+      "No, I don't drink coffee.",
+      "Got it! I'll wait at lobby B."
+     ],
+     "answer": 2,
+     "answer_vi": "Hiểu rồi ạ! Tôi sẽ chờ ở sảnh B."
+    },
+    {
+     "id": "w12-l02-c02",
+     "from": "We gonna hit traffic? Need to be at the office by 2.",
+     "vi": "Có bị kẹt xe không anh? Tôi cần có mặt ở văn phòng lúc 2 giờ.",
+     "options": [
+      "Traffic is light now. We'll arrive around 1:45.",
+      "Please fasten your seatbelt.",
+      "My car is a white sedan."
+     ],
+     "answer": 0,
+     "answer_vi": "Đường giờ vắng ạ. Mình sẽ tới khoảng 1 giờ 45."
+    },
+    {
+     "id": "w12-l02-c03",
+     "from": "Can we swing by a convenience store on the way?",
+     "vi": "Mình ghé qua cửa hàng tiện lợi trên đường được không?",
+     "options": [
+      "Welcome to Ho Chi Minh City.",
+      "Sure, I can make a quick stop at one.",
+      "Sorry, I don't have change."
+     ],
+     "answer": 1,
+     "answer_vi": "Được ạ, tôi có thể dừng nhanh ở một cửa hàng."
+    }
+   ],
+   "video": "content/w12/w12-l02/video.mp4",
+   "subs": {
+    "en": "content/w12/w12-l02/subs.en.vtt",
+    "vi": "content/w12/w12-l02/subs.vi.vtt"
+   },
+   "listen": "content/w12/w12-l02/listen.mp3",
+   "dialogue_audio": [
+    "content/w12/w12-l02/a/d0.mp3",
+    "content/w12/w12-l02/a/d1.mp3",
+    "content/w12/w12-l02/a/d2.mp3",
+    "content/w12/w12-l02/a/d3.mp3",
+    "content/w12/w12-l02/a/d4.mp3",
+    "content/w12/w12-l02/a/d5.mp3",
+    "content/w12/w12-l02/a/d6.mp3",
+    "content/w12/w12-l02/a/d7.mp3",
+    "content/w12/w12-l02/a/d8.mp3",
+    "content/w12/w12-l02/a/d9.mp3"
+   ]
+  },
+  {
+   "id": "w12-l03",
+   "week": 12,
+   "unit": 8,
+   "order": 3,
+   "title_vi": "Khách thích trò chuyện, hỏi về Việt Nam",
+   "approved": true,
+   "image": "content/w12/img/w12-l03.png",
+   "note_vi": "Nhiều khách du lịch rất thích hỏi tài xế về đời sống địa phương, cà phê, xe máy và món ăn. Trả lời ngắn gọn, thân thiện và gợi ý một món quen thuộc là cách dễ ghi điểm nhất.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Hello! Heading to Landmark 81, right?",
+     "vi": "Chào bạn! Mình đi Landmark 81 phải không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yes! I love this city already. So many motorbikes everywhere!",
+     "vi": "Vâng! Tôi thích thành phố này lắm rồi. Khắp nơi nhiều xe máy quá!"
+    },
+    {
+     "speaker": "driver",
+     "en": "Haha, yes. Motorbikes are very convenient in small streets.",
+     "vi": "Haha, đúng ạ. Xe máy rất tiện khi đi trong mấy con đường nhỏ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "I tried Vietnamese iced coffee this morning. Why is it so strong?",
+     "vi": "Sáng nay tôi thử cà phê sữa đá Việt Nam. Sao nó đậm thế nhỉ?"
+    },
+    {
+     "speaker": "driver",
+     "en": "We use robusta beans and condensed milk. People drink it every morning.",
+     "vi": "Người Việt dùng hạt robusta và sữa đặc. Mọi người uống mỗi sáng ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "That explains it! What do locals usually do in the evening?",
+     "vi": "Ra là vậy! Buổi tối người dân ở đây thường làm gì?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Many people walk by the river or eat street food with friends.",
+     "vi": "Nhiều người đi dạo ven sông hoặc ăn đồ ăn đường phố với bạn bè."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Sounds lovely. Do you have any favorite local dish?",
+     "vi": "Nghe thích quá. Anh có món địa phương nào yêu thích không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "I really like bun thit nuong. You should try it.",
+     "vi": "Tôi rất thích bún thịt nướng. Bạn nên thử món đó."
+    },
+    {
+     "speaker": "passenger",
+     "en": "I definitely will! Thanks for the great chat and the ride.",
+     "vi": "Chắc chắn tôi sẽ thử! Cảm ơn anh vì cuộc trò chuyện vui và chuyến xe nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w12-l03-p01",
+     "en": "Motorbikes are convenient in small streets.",
+     "vi": "Xe máy rất tiện trong những con đường nhỏ.",
+     "ipa": {
+      "convenient": "/kənˈviːn.jənt/"
+     },
+     "image": "content/w12/img/w12-l03.png",
+     "audio": {
+      "slow": "content/w12/w12-l03/a/w12-l03-p01_slow.mp3",
+      "normal": "content/w12/w12-l03/a/w12-l03-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-p02",
+     "en": "We use robusta beans and condensed milk.",
+     "vi": "Chúng tôi dùng hạt robusta và sữa đặc.",
+     "ipa": {
+      "condensed": "/kənˈdenst/"
+     },
+     "image": "content/w12/img/w12-l03.png",
+     "audio": {
+      "slow": "content/w12/w12-l03/a/w12-l03-p02_slow.mp3",
+      "normal": "content/w12/w12-l03/a/w12-l03-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-p03",
+     "en": "People here drink coffee every morning.",
+     "vi": "Người dân ở đây uống cà phê mỗi sáng.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l03.png",
+     "audio": {
+      "slow": "content/w12/w12-l03/a/w12-l03-p03_slow.mp3",
+      "normal": "content/w12/w12-l03/a/w12-l03-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-p04",
+     "en": "Locals love eating street food at night.",
+     "vi": "Người địa phương thích ăn đồ ăn đường phố buổi tối.",
+     "ipa": {
+      "locals": "/ˈloʊ.kəlz/"
+     },
+     "image": "content/w12/img/w12-l03.png",
+     "audio": {
+      "slow": "content/w12/w12-l03/a/w12-l03-p04_slow.mp3",
+      "normal": "content/w12/w12-l03/a/w12-l03-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-p05",
+     "en": "You should try bun thit nuong.",
+     "vi": "Bạn nên thử món bún thịt nướng.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l03.png",
+     "audio": {
+      "slow": "content/w12/w12-l03/a/w12-l03-p05_slow.mp3",
+      "normal": "content/w12/w12-l03/a/w12-l03-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-p06",
+     "en": "The city is very lively at night.",
+     "vi": "Thành phố buổi tối rất nhộn nhịp.",
+     "ipa": {
+      "lively": "/ˈlaɪv.li/"
+     },
+     "image": "content/w12/img/w12-l03.png",
+     "audio": {
+      "slow": "content/w12/w12-l03/a/w12-l03-p06_slow.mp3",
+      "normal": "content/w12/w12-l03/a/w12-l03-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-p07",
+     "en": "Vietnamese people are usually very friendly.",
+     "vi": "Người Việt Nam thường rất thân thiện.",
+     "ipa": {
+      "usually": "/ˈjuː.ʒu.ə.li/"
+     },
+     "image": "content/w12/img/w12-l03.png",
+     "audio": {
+      "slow": "content/w12/w12-l03/a/w12-l03-p07_slow.mp3",
+      "normal": "content/w12/w12-l03/a/w12-l03-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-p08",
+     "en": "I'm glad you're enjoying Vietnam.",
+     "vi": "Tôi rất vui khi bạn thích Việt Nam.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l03.png",
+     "audio": {
+      "slow": "content/w12/w12-l03/a/w12-l03-p08_slow.mp3",
+      "normal": "content/w12/w12-l03/a/w12-l03-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-p09",
+     "en": "It was great talking with you.",
+     "vi": "Rất vui được trò chuyện với bạn.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l03.png",
+     "audio": {
+      "slow": "content/w12/w12-l03/a/w12-l03-p09_slow.mp3",
+      "normal": "content/w12/w12-l03/a/w12-l03-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w12-l03-r01",
+     "prompts": [
+      "Why are there so many motorbikes in Saigon?",
+      "How come everyone rides a scooter here?"
+     ],
+     "answer": "Motorbikes are fast and easy to park in small streets.",
+     "answer_vi": "Xe máy nhanh và dễ đậu ở những con đường nhỏ ạ.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l03/a/w12-l03-r01_q0.mp3",
+       "content/w12/w12-l03/a/w12-l03-r01_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l03/a/w12-l03-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-r02",
+     "prompts": [
+      "What makes Vietnamese coffee taste so strong?",
+      "Why is the iced coffee here so strong and sweet?"
+     ],
+     "answer": "We use strong robusta beans with sweet condensed milk.",
+     "answer_vi": "Chúng tôi dùng hạt robusta đậm vị với sữa đặc ngọt.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l03/a/w12-l03-r02_q0.mp3",
+       "content/w12/w12-l03/a/w12-l03-r02_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l03/a/w12-l03-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-r03",
+     "prompts": [
+      "What do local people like to do on weekends?",
+      "What do locals usually do at night?"
+     ],
+     "answer": "Many people eat street food or walk along the river.",
+     "answer_vi": "Nhiều người đi ăn đồ ăn đường phố hoặc đi dạo ven sông.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l03/a/w12-l03-r03_q0.mp3",
+       "content/w12/w12-l03/a/w12-l03-r03_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l03/a/w12-l03-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l03-r04",
+     "prompts": [
+      "What's one local food I shouldn't miss?",
+      "Which Vietnamese dish do you recommend the most?"
+     ],
+     "answer": "You should try pho or bun thit nuong.",
+     "answer_vi": "Bạn nên thử phở hoặc bún thịt nướng.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l03/a/w12-l03-r04_q0.mp3",
+       "content/w12/w12-l03/a/w12-l03-r04_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l03/a/w12-l03-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "You should try bun thit nuong while you're here.",
+    "examples": [
+     "You should try iced coffee while you're here.",
+     "You should try banh mi while you're here.",
+     "You should try street food while you're here."
+    ],
+    "explain_vi": "Dùng \"You should try...\" để gợi ý món ăn hoặc trải nghiệm cho khách một cách tự nhiên, thân thiện.",
+    "repeat": "You should try bun thit nuong while you're here."
+   },
+   "grammar": {
+    "pattern": "You should + động từ + (tân ngữ).",
+    "explain_vi": "\"You should...\" nghĩa là \"Bạn nên...\", dùng để đưa ra lời khuyên hoặc gợi ý hay cho khách du lịch.",
+    "examples": [
+     {
+      "en": "You should try bun thit nuong.",
+      "vi": "Bạn nên thử món bún thịt nướng.",
+      "audio": "content/w12/w12-l03/a/g0.mp3"
+     },
+     {
+      "en": "You should walk by the river at night.",
+      "vi": "Bạn nên đi dạo ven sông vào buổi tối.",
+      "audio": "content/w12/w12-l03/a/g1.mp3"
+     },
+     {
+      "en": "You should visit Ben Thanh Market.",
+      "vi": "Bạn nên ghé thăm chợ Bến Thành.",
+      "audio": "content/w12/w12-l03/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "You should visit the walking street tonight.",
+     "vi": "Bạn nên ghé phố đi bộ tối nay."
+    }
+   },
+   "chat": [
+    {
+     "id": "w12-l03-c01",
+     "from": "Hi! I'm standing near the south gate of Ben Thanh Market.",
+     "vi": "Chào anh! Tôi đang đứng gần cửa nam chợ Bến Thành.",
+     "options": [
+      "Okay, I see the south gate. I'm coming now.",
+      "Vietnamese coffee is very strong.",
+      "You should try pho tomorrow."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ, tôi thấy cửa nam rồi. Tôi đang tới ngay."
+    },
+    {
+     "id": "w12-l03-c02",
+     "from": "Do you know a good place for local dinner near Landmark 81?",
+     "vi": "Anh có biết chỗ nào ăn tối món Việt ngon gần Landmark 81 không?",
+     "options": [
+      "Sorry, I missed the exit.",
+      "Yes, there are many good restaurants nearby. I can show you.",
+      "The toll fee is included."
+     ],
+     "answer": 1,
+     "answer_vi": "Có ạ, gần đó có nhiều quán ngon lắm. Tôi có thể chỉ cho bạn."
+    },
+    {
+     "id": "w12-l03-c03",
+     "from": "Thanks for the tips! Can you drop me at the mall entrance?",
+     "vi": "Cảm ơn mấy gợi ý của anh! Anh thả tôi ở cổng trung tâm thương mại nhé?",
+     "options": [
+      "I'm from Ho Chi Minh City.",
+      "Please open the window.",
+      "Sure, I'll drop you at the mall entrance."
+     ],
+     "answer": 2,
+     "answer_vi": "Được ạ, tôi sẽ thả bạn ở cổng trung tâm thương mại."
+    }
+   ],
+   "video": "content/w12/w12-l03/video.mp4",
+   "subs": {
+    "en": "content/w12/w12-l03/subs.en.vtt",
+    "vi": "content/w12/w12-l03/subs.vi.vtt"
+   },
+   "listen": "content/w12/w12-l03/listen.mp3",
+   "dialogue_audio": [
+    "content/w12/w12-l03/a/d0.mp3",
+    "content/w12/w12-l03/a/d1.mp3",
+    "content/w12/w12-l03/a/d2.mp3",
+    "content/w12/w12-l03/a/d3.mp3",
+    "content/w12/w12-l03/a/d4.mp3",
+    "content/w12/w12-l03/a/d5.mp3",
+    "content/w12/w12-l03/a/d6.mp3",
+    "content/w12/w12-l03/a/d7.mp3",
+    "content/w12/w12-l03/a/d8.mp3",
+    "content/w12/w12-l03/a/d9.mp3"
+   ]
+  },
+  {
+   "id": "w12-l04",
+   "week": 12,
+   "unit": 8,
+   "order": 4,
+   "title_vi": "Chuyến đi tỉnh, quãng đường dài",
+   "approved": true,
+   "image": "content/w12/img/w12-l04.png",
+   "note_vi": "Với chuyến đi tỉnh như Vũng Tàu hay Củ Chi, nên báo rõ thời gian chạy, phí cao tốc (nếu chưa gồm trong giá app) và chủ động hỏi khách có cần ghé trạm dừng chân hay sạc điện thoại không.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Good morning! We're heading to Vung Tau today, right?",
+     "vi": "Chào anh/chị! Hôm nay mình đi Vũng Tàu phải không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yes, that's right. Roughly how long will the drive take?",
+     "vi": "Đúng rồi. Chạy xe mất khoảng bao lâu nhỉ?"
+    },
+    {
+     "speaker": "driver",
+     "en": "About two hours via the Long Thanh Expressway.",
+     "vi": "Khoảng hai tiếng nếu đi cao tốc Long Thành ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Is the expressway toll included in the app fare?",
+     "vi": "Phí cao tốc có nằm trong giá trên app chưa?"
+    },
+    {
+     "speaker": "driver",
+     "en": "No, toll fees are extra. They're about forty thousand dong total.",
+     "vi": "Chưa ạ, phí cầu đường tính riêng. Tổng cộng khoảng bốn mươi nghìn đồng."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Okay, no problem. Can we stop halfway for the restroom?",
+     "vi": "Được, không sao. Mình dừng giữa đường đi vệ sinh được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Of course. There's a big rest stop in about an hour.",
+     "vi": "Được ạ. Khoảng một tiếng nữa có trạm dừng chân lớn."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Great. Also, do you have a phone charger I could use?",
+     "vi": "Tuyệt. Với lại anh có dây sạc điện thoại cho tôi mượn không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, there's a charging cable right behind the front seat.",
+     "vi": "Có ạ, dây sạc ở ngay sau ghế trước."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Wonderful. Thanks for a smooth and comfortable trip!",
+     "vi": "Tuyệt vời. Cảm ơn anh vì chuyến đi êm ái và thoải mái nhé!"
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w12-l04-p01",
+     "en": "It takes about two hours on the expressway.",
+     "vi": "Đi đường cao tốc mất khoảng hai tiếng.",
+     "ipa": {
+      "expressway": "/ɪkˈspres.weɪ/"
+     },
+     "image": "content/w12/img/w12-l04.png",
+     "audio": {
+      "slow": "content/w12/w12-l04/a/w12-l04-p01_slow.mp3",
+      "normal": "content/w12/w12-l04/a/w12-l04-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-p02",
+     "en": "Toll fees are not included in the fare.",
+     "vi": "Phí cầu đường chưa bao gồm trong giá cước.",
+     "ipa": {
+      "included": "/ɪnˈkluː.dɪd/"
+     },
+     "image": "content/w12/img/w12-l04.png",
+     "audio": {
+      "slow": "content/w12/w12-l04/a/w12-l04-p02_slow.mp3",
+      "normal": "content/w12/w12-l04/a/w12-l04-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-p03",
+     "en": "There's a rest stop in about an hour.",
+     "vi": "Khoảng một tiếng nữa sẽ có trạm dừng chân.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l04.png",
+     "audio": {
+      "slow": "content/w12/w12-l04/a/w12-l04-p03_slow.mp3",
+      "normal": "content/w12/w12-l04/a/w12-l04-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-p04",
+     "en": "Let me know if you need a break.",
+     "vi": "Cứ báo tôi nếu bạn cần nghỉ giữa đường nhé.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l04.png",
+     "audio": {
+      "slow": "content/w12/w12-l04/a/w12-l04-p04_slow.mp3",
+      "normal": "content/w12/w12-l04/a/w12-l04-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-p05",
+     "en": "There's a charging cable behind the seat.",
+     "vi": "Có dây sạc ở phía sau ghế ạ.",
+     "ipa": {
+      "cable": "/ˈkeɪ.bəl/"
+     },
+     "image": "content/w12/img/w12-l04.png",
+     "audio": {
+      "slow": "content/w12/w12-l04/a/w12-l04-p05_slow.mp3",
+      "normal": "content/w12/w12-l04/a/w12-l04-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-p06",
+     "en": "Please feel free to recline your seat.",
+     "vi": "Bạn cứ thoải mái ngả ghế ra sau nhé.",
+     "ipa": {
+      "recline": "/rɪˈklaɪn/"
+     },
+     "image": "content/w12/img/w12-l04.png",
+     "audio": {
+      "slow": "content/w12/w12-l04/a/w12-l04-p06_slow.mp3",
+      "normal": "content/w12/w12-l04/a/w12-l04-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-p07",
+     "en": "We're about halfway to Vung Tau now.",
+     "vi": "Mình đã đi được khoảng nửa đường đến Vũng Tàu rồi.",
+     "ipa": {
+      "halfway": "/ˌhæfˈweɪ/"
+     },
+     "image": "content/w12/img/w12-l04.png",
+     "audio": {
+      "slow": "content/w12/w12-l04/a/w12-l04-p07_slow.mp3",
+      "normal": "content/w12/w12-l04/a/w12-l04-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-p08",
+     "en": "Do you need a return ride later?",
+     "vi": "Lát nữa bạn có cần xe đón chiều về không?",
+     "ipa": {
+      "return": "/rɪˈtɝːn/"
+     },
+     "image": "content/w12/img/w12-l04.png",
+     "audio": {
+      "slow": "content/w12/w12-l04/a/w12-l04-p08_slow.mp3",
+      "normal": "content/w12/w12-l04/a/w12-l04-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-p09",
+     "en": "We've arrived. Thanks for riding with me.",
+     "vi": "Mình đến nơi rồi. Cảm ơn bạn đã đi xe của tôi.",
+     "ipa": {
+      "arrived": "/əˈraɪvd/"
+     },
+     "image": "content/w12/img/w12-l04.png",
+     "audio": {
+      "slow": "content/w12/w12-l04/a/w12-l04-p09_slow.mp3",
+      "normal": "content/w12/w12-l04/a/w12-l04-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w12-l04-r01",
+     "prompts": [
+      "How long is the drive to Vung Tau?",
+      "How much time will it take to reach Vung Tau?",
+      "Roughly how many hours to get there?"
+     ],
+     "answer": "About two hours if traffic is smooth.",
+     "answer_vi": "Khoảng hai tiếng nếu đường thông thoáng ạ.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l04/a/w12-l04-r01_q0.mp3",
+       "content/w12/w12-l04/a/w12-l04-r01_q1.mp3",
+       "content/w12/w12-l04/a/w12-l04-r01_q2.mp3"
+      ],
+      "answer": "content/w12/w12-l04/a/w12-l04-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-r02",
+     "prompts": [
+      "Are highway tolls included in the price?",
+      "Do I need to pay extra for the expressway toll?"
+     ],
+     "answer": "Tolls are extra, about forty thousand dong in total.",
+     "answer_vi": "Phí cầu đường tính riêng, tổng khoảng bốn mươi nghìn đồng ạ.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l04/a/w12-l04-r02_q0.mp3",
+       "content/w12/w12-l04/a/w12-l04-r02_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l04/a/w12-l04-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-r03",
+     "prompts": [
+      "Can we pull over at a rest stop halfway?",
+      "Is there a petrol station or restroom on the way?"
+     ],
+     "answer": "Yes, there is a clean rest stop in about an hour.",
+     "answer_vi": "Có ạ, khoảng một tiếng nữa có trạm dừng chân sạch sẽ.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l04/a/w12-l04-r03_q0.mp3",
+       "content/w12/w12-l04/a/w12-l04-r03_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l04/a/w12-l04-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l04-r04",
+     "prompts": [
+      "Can I charge my phone in the car?",
+      "Do you happen to have a phone charger?"
+     ],
+     "answer": "Yes, there's a charger right behind the front seat.",
+     "answer_vi": "Có ạ, dây sạc ở ngay sau ghế trước.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l04/a/w12-l04-r04_q0.mp3",
+       "content/w12/w12-l04/a/w12-l04-r04_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l04/a/w12-l04-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Let me know if you need a rest stop.",
+    "examples": [
+     "Let me know if you need a phone charger.",
+     "Let me know if you want the AC colder.",
+     "Let me know if you need to stop for water."
+    ],
+    "explain_vi": "Dùng \"Let me know if you need...\" (Cứ báo tôi nếu bạn cần...) để thể hiện sự chu đáo trên những chuyến đi dài.",
+    "repeat": "Let me know if you need a rest stop."
+   },
+   "grammar": {
+    "pattern": "Let me know if you need + danh từ / to + động từ.",
+    "explain_vi": "\"Let me know if...\" nghĩa là \"Cứ báo tôi nếu...\". Đây là câu rất lịch sự và tự nhiên để hỗ trợ khách.",
+    "examples": [
+     {
+      "en": "Let me know if you need a rest stop.",
+      "vi": "Cứ báo tôi nếu bạn cần dừng chân.",
+      "audio": "content/w12/w12-l04/a/g0.mp3"
+     },
+     {
+      "en": "Let me know if you need a charger.",
+      "vi": "Cứ báo tôi nếu bạn cần sạc điện thoại.",
+      "audio": "content/w12/w12-l04/a/g1.mp3"
+     },
+     {
+      "en": "Let me know if you need to stop for water.",
+      "vi": "Cứ báo tôi nếu bạn cần dừng mua nước.",
+      "audio": "content/w12/w12-l04/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Let me know if you need a break.",
+     "vi": "Cứ báo tôi nếu bạn cần nghỉ giải lao."
+    }
+   },
+   "chat": [
+    {
+     "id": "w12-l04-c01",
+     "from": "Hi, this is a long trip to Vung Tau. Are you okay to go?",
+     "vi": "Chào anh, chuyến này đi Vũng Tàu khá xa. Anh đi được chứ?",
+     "options": [
+      "The market closes at six.",
+      "Yes, I'm ready for the trip. I'm on my way to pick you up.",
+      "Please watch out for motorbikes."
+     ],
+     "answer": 1,
+     "answer_vi": "Được ạ, tôi sẵn sàng đi. Tôi đang trên đường tới đón bạn."
+    },
+    {
+     "id": "w12-l04-c02",
+     "from": "Will we take the expressway? I want to arrive before noon.",
+     "vi": "Mình có đi cao tốc không? Tôi muốn đến trước trưa.",
+     "options": [
+      "Yes, we'll take the expressway. It's the fastest way.",
+      "I'm sorry for the wait.",
+      "You should try iced coffee."
+     ],
+     "answer": 0,
+     "answer_vi": "Có ạ, mình sẽ đi đường cao tốc. Đó là đường nhanh nhất."
+    },
+    {
+     "id": "w12-l04-c03",
+     "from": "We have three big suitcases. Will they fit in the trunk?",
+     "vi": "Chúng tôi có ba vali lớn. Để vừa cốp xe không anh?",
+     "options": [
+      "About two hours.",
+      "Tolls are extra.",
+      "Yes, my trunk is big enough for three suitcases."
+     ],
+     "answer": 2,
+     "answer_vi": "Vừa ạ, cốp xe tôi đủ rộng cho ba vali."
+    }
+   ],
+   "video": "content/w12/w12-l04/video.mp4",
+   "subs": {
+    "en": "content/w12/w12-l04/subs.en.vtt",
+    "vi": "content/w12/w12-l04/subs.vi.vtt"
+   },
+   "listen": "content/w12/w12-l04/listen.mp3",
+   "dialogue_audio": [
+    "content/w12/w12-l04/a/d0.mp3",
+    "content/w12/w12-l04/a/d1.mp3",
+    "content/w12/w12-l04/a/d2.mp3",
+    "content/w12/w12-l04/a/d3.mp3",
+    "content/w12/w12-l04/a/d4.mp3",
+    "content/w12/w12-l04/a/d5.mp3",
+    "content/w12/w12-l04/a/d6.mp3",
+    "content/w12/w12-l04/a/d7.mp3",
+    "content/w12/w12-l04/a/d8.mp3",
+    "content/w12/w12-l04/a/d9.mp3"
+   ]
+  },
+  {
+   "id": "w12-l05",
+   "week": 12,
+   "unit": 8,
+   "order": 5,
+   "title_vi": "Tổng ôn: Trọn chuyến xe chuyên nghiệp",
+   "approved": true,
+   "image": "content/w12/img/w12-l05.png",
+   "note_vi": "Bài tổng ôn ghép lại toàn bộ quy trình 12 tuần: chào và xác nhận điểm đến, hỏi thăm nhẹ nhàng, xử lý đường đi và máy lạnh, thanh toán, nhắc hành lý và chào tạm biệt.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Good afternoon! Welcome. Going to Tan Son Nhat Airport, right?",
+     "vi": "Chào buổi chiều! Mời anh/chị lên xe. Mình đi sân bay Tân Sơn Nhất phải không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Yes, international terminal. Could you turn up the AC a bit?",
+     "vi": "Vâng, ga quốc tế. Anh tăng máy lạnh lên chút được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Sure, I'll turn up the AC. Did you enjoy your stay in Vietnam?",
+     "vi": "Được ạ, tôi tăng máy lạnh ngay. Anh/chị có thích chuyến đi Việt Nam không?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Loved it! The food was amazing. Traffic looks busy today, huh?",
+     "vi": "Thích lắm! Đồ ăn tuyệt vời. Hôm nay đường có vẻ đông nhỉ?"
+    },
+    {
+     "speaker": "driver",
+     "en": "A little bit. I'll take a quieter road to save time.",
+     "vi": "Hơi đông ạ. Tôi sẽ đi đường vắng hơn để tiết kiệm thời gian."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Sounds good. Any last-minute gift I should buy at the airport?",
+     "vi": "Nghe ổn đấy. Tôi nên mua quà gì phút chót ở sân bay nhỉ?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Vietnamese coffee or dried fruit makes a nice gift.",
+     "vi": "Cà phê Việt Nam hoặc trái cây sấy làm quà rất hay ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Nice idea! Oh, is my ride paid by card on the app?",
+     "vi": "Ý hay đấy! À, chuyến của tôi đã thanh toán bằng thẻ trên app chưa?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes, it's already paid on the app. Please check your belongings.",
+     "vi": "Vâng, đã thanh toán trên app rồi ạ. Anh/chị nhớ kiểm tra đồ đạc nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Got everything! Thanks so much, five stars for you!",
+     "vi": "Tôi lấy đủ rồi! Cảm ơn anh nhiều, năm sao cho anh nhé!"
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w12-l05-p01",
+     "en": "Welcome! Let me help with your luggage.",
+     "vi": "Chào mừng bạn! Để tôi giúp xách hành lý.",
+     "ipa": {
+      "luggage": "/ˈlʌɡ.ɪdʒ/"
+     },
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p01_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-p02",
+     "en": "Please fasten your seatbelt before we go.",
+     "vi": "Xin vui lòng thắt dây an toàn trước khi đi.",
+     "ipa": {
+      "fasten": "/ˈfæs.ən/"
+     },
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p02_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-p03",
+     "en": "I'll take a quieter road to save time.",
+     "vi": "Tôi sẽ đi đường vắng hơn để tiết kiệm thời gian.",
+     "ipa": {
+      "quieter": "/ˈkwaɪ.ə.tɚ/"
+     },
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p03_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-p04",
+     "en": "Did you enjoy your stay in Vietnam?",
+     "vi": "Bạn có thích khoảng thời gian ở Việt Nam không?",
+     "ipa": {},
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p04_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-p05",
+     "en": "Vietnamese coffee makes a great gift.",
+     "vi": "Cà phê Việt Nam là món quà rất tuyệt.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p05_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-p06",
+     "en": "Your ride is already paid on the app.",
+     "vi": "Chuyến xe của bạn đã thanh toán trên app rồi.",
+     "ipa": {
+      "already": "/ɔːlˈred.i/"
+     },
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p06_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-p07",
+     "en": "Please double-check your phone and passport.",
+     "vi": "Bạn nhớ kiểm tra kỹ điện thoại và hộ chiếu nhé.",
+     "ipa": {
+      "passport": "/ˈpæs.pɔːrt/"
+     },
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p07_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-p08",
+     "en": "If you're happy, five stars would help a lot.",
+     "vi": "Nếu bạn hài lòng, đánh giá năm sao sẽ giúp tôi rất nhiều.",
+     "ipa": {},
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p08_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-p09",
+     "en": "Have a safe flight back home.",
+     "vi": "Chúc bạn có chuyến bay về nhà an toàn.",
+     "ipa": {
+      "flight": "/flaɪt/"
+     },
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p09_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p09_normal.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-p10",
+     "en": "Hope to see you in Vietnam again!",
+     "vi": "Hy vọng sẽ gặp lại bạn ở Việt Nam!",
+     "ipa": {},
+     "image": "content/w12/img/w12-l05.png",
+     "audio": {
+      "slow": "content/w12/w12-l05/a/w12-l05-p10_slow.mp3",
+      "normal": "content/w12/w12-l05/a/w12-l05-p10_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w12-l05-r01",
+     "prompts": [
+      "Can you pop my suitcase in the boot, please?",
+      "Could you help me put this bag in the trunk?"
+     ],
+     "answer": "Of course. Let me put it in the trunk for you.",
+     "answer_vi": "Được ạ. Để tôi bỏ vào cốp giúp bạn.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l05/a/w12-l05-r01_q0.mp3",
+       "content/w12/w12-l05/a/w12-l05-r01_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l05/a/w12-l05-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-r02",
+     "prompts": [
+      "How much longer until we get to the airport?",
+      "What time will we reach the terminal?"
+     ],
+     "answer": "We'll be there in about fifteen minutes. We're right on time.",
+     "answer_vi": "Khoảng mười lăm phút nữa mình tới. Mình đi rất đúng giờ ạ.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l05/a/w12-l05-r02_q0.mp3",
+       "content/w12/w12-l05/a/w12-l05-r02_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l05/a/w12-l05-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-r03",
+     "prompts": [
+      "Is this already paid on the app, or do I pay cash?",
+      "Do I owe you anything, or is it charged to my card?"
+     ],
+     "answer": "It's already paid by card on the app.",
+     "answer_vi": "Chuyến này đã thanh toán bằng thẻ trên app rồi ạ.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l05/a/w12-l05-r03_q0.mp3",
+       "content/w12/w12-l05/a/w12-l05-r03_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l05/a/w12-l05-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-r04",
+     "prompts": [
+      "Wait, did I leave anything in the back seat?",
+      "Can you check if I dropped my phone back there?"
+     ],
+     "answer": "Let me check. No, the back seat is clear.",
+     "answer_vi": "Để tôi xem. Không ạ, ghế sau không còn đồ gì.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l05/a/w12-l05-r04_q0.mp3",
+       "content/w12/w12-l05/a/w12-l05-r04_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l05/a/w12-l05-r04_a.mp3"
+     }
+    },
+    {
+     "id": "w12-l05-r05",
+     "prompts": [
+      "Thanks for a wonderful ride! You've been super helpful.",
+      "Cheers mate, really appreciate the smooth ride!"
+     ],
+     "answer": "Thank you! Have a safe flight home.",
+     "answer_vi": "Cảm ơn bạn! Chúc bạn bay về nhà an toàn.",
+     "audio": {
+      "prompts": [
+       "content/w12/w12-l05/a/w12-l05-r05_q0.mp3",
+       "content/w12/w12-l05/a/w12-l05-r05_q1.mp3"
+      ],
+      "answer": "content/w12/w12-l05/a/w12-l05-r05_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Please check your belongings before you get out.",
+    "examples": [
+     "Please check your phone before you get out.",
+     "Please check your passport before you get out.",
+     "Please check your bags before you get out."
+    ],
+    "explain_vi": "Nhắc khách kiểm tra đồ đạc trước khi xuống xe giúp tránh quên điện thoại hay hộ chiếu, đặc biệt ở sân bay.",
+    "repeat": "Please check your belongings before you get out."
+   },
+   "grammar": {
+    "pattern": "Please + động từ + before + mệnh đề.",
+    "explain_vi": "Dùng \"Please + động từ + before...\" để nhắc nhở lịch sự một việc cần làm trước khi chuyện khác xảy ra.",
+    "examples": [
+     {
+      "en": "Please check your belongings before you get out.",
+      "vi": "Vui lòng kiểm tra đồ đạc trước khi xuống xe.",
+      "audio": "content/w12/w12-l05/a/g0.mp3"
+     },
+     {
+      "en": "Please fasten your seatbelt before we go.",
+      "vi": "Vui lòng thắt dây an toàn trước khi xe chạy.",
+      "audio": "content/w12/w12-l05/a/g1.mp3"
+     },
+     {
+      "en": "Please watch for motorbikes before you open the door.",
+      "vi": "Vui lòng nhìn xe máy trước khi mở cửa.",
+      "audio": "content/w12/w12-l05/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Please check your wallet before you leave.",
+     "vi": "Vui lòng kiểm tra ví của bạn trước khi rời đi."
+    }
+   },
+   "chat": [
+    {
+     "id": "w12-l05-c01",
+     "from": "Hi! I'm at the hotel lobby with two suitcases.",
+     "vi": "Chào anh! Tôi đang ở sảnh khách sạn với hai chiếc vali.",
+     "options": [
+      "I'm right outside the lobby. I'll help with your suitcases.",
+      "Have a safe flight home.",
+      "It's already paid on the app."
+     ],
+     "answer": 0,
+     "answer_vi": "Tôi đang ở ngay ngoài sảnh. Tôi sẽ giúp bạn xách vali."
+    },
+    {
+     "id": "w12-l05-c02",
+     "from": "Could we make sure we reach the airport by 4:30?",
+     "vi": "Mình có kịp tới sân bay trước 4 giờ 30 không anh?",
+     "options": [
+      "Vietnamese coffee is very popular.",
+      "No, the back seat is empty.",
+      "Yes, we have plenty of time. We'll arrive around 4:10."
+     ],
+     "answer": 2,
+     "answer_vi": "Kịp ạ, mình có nhiều thời gian. Khoảng 4 giờ 10 là tới."
+    },
+    {
+     "id": "w12-l05-c03",
+     "from": "Do I need to pay cash for the airport fee?",
+     "vi": "Tôi có cần trả tiền mặt cho phí sân bay không?",
+     "options": [
+      "Please fasten your seatbelt.",
+      "If there is an airport fee, I will tell you the total before you pay.",
+      "I'll turn up the AC."
+     ],
+     "answer": 1,
+     "answer_vi": "Nếu có phí sân bay, tôi sẽ báo tổng tiền cho bạn trước khi thanh toán."
+    },
+    {
+     "id": "w12-l05-c04",
+     "from": "Thank you for the great trip! I'll leave you 5 stars.",
+     "vi": "Cảm ơn anh vì chuyến đi tuyệt vời! Tôi sẽ đánh giá 5 sao.",
+     "options": [
+      "Thank you so much! Have a safe flight back home.",
+      "There is a traffic jam ahead.",
+      "Could you speak a bit slower?"
+     ],
+     "answer": 0,
+     "answer_vi": "Cảm ơn bạn rất nhiều! Chúc bạn bay về nhà an toàn."
+    }
+   ],
+   "video": "content/w12/w12-l05/video.mp4",
+   "subs": {
+    "en": "content/w12/w12-l05/subs.en.vtt",
+    "vi": "content/w12/w12-l05/subs.vi.vtt"
+   },
+   "listen": "content/w12/w12-l05/listen.mp3",
+   "dialogue_audio": [
+    "content/w12/w12-l05/a/d0.mp3",
+    "content/w12/w12-l05/a/d1.mp3",
+    "content/w12/w12-l05/a/d2.mp3",
+    "content/w12/w12-l05/a/d3.mp3",
+    "content/w12/w12-l05/a/d4.mp3",
+    "content/w12/w12-l05/a/d5.mp3",
+    "content/w12/w12-l05/a/d6.mp3",
+    "content/w12/w12-l05/a/d7.mp3",
+    "content/w12/w12-l05/a/d8.mp3",
+    "content/w12/w12-l05/a/d9.mp3"
+   ]
+  }
+ ],
+ "files": [
+  "content/w12/img/w12-l01.png",
+  "content/w12/img/w12-l02.png",
+  "content/w12/img/w12-l03.png",
+  "content/w12/img/w12-l04.png",
+  "content/w12/img/w12-l05.png",
+  "content/w12/w12-l01/a/d0.mp3",
+  "content/w12/w12-l01/a/d1.mp3",
+  "content/w12/w12-l01/a/d2.mp3",
+  "content/w12/w12-l01/a/d3.mp3",
+  "content/w12/w12-l01/a/d4.mp3",
+  "content/w12/w12-l01/a/d5.mp3",
+  "content/w12/w12-l01/a/d6.mp3",
+  "content/w12/w12-l01/a/d7.mp3",
+  "content/w12/w12-l01/a/d8.mp3",
+  "content/w12/w12-l01/a/d9.mp3",
+  "content/w12/w12-l01/a/g0.mp3",
+  "content/w12/w12-l01/a/g1.mp3",
+  "content/w12/w12-l01/a/g2.mp3",
+  "content/w12/w12-l01/a/w12-l01-p01_normal.mp3",
+  "content/w12/w12-l01/a/w12-l01-p01_slow.mp3",
+  "content/w12/w12-l01/a/w12-l01-p02_normal.mp3",
+  "content/w12/w12-l01/a/w12-l01-p02_slow.mp3",
+  "content/w12/w12-l01/a/w12-l01-p03_normal.mp3",
+  "content/w12/w12-l01/a/w12-l01-p03_slow.mp3",
+  "content/w12/w12-l01/a/w12-l01-p04_normal.mp3",
+  "content/w12/w12-l01/a/w12-l01-p04_slow.mp3",
+  "content/w12/w12-l01/a/w12-l01-p05_normal.mp3",
+  "content/w12/w12-l01/a/w12-l01-p05_slow.mp3",
+  "content/w12/w12-l01/a/w12-l01-p06_normal.mp3",
+  "content/w12/w12-l01/a/w12-l01-p06_slow.mp3",
+  "content/w12/w12-l01/a/w12-l01-p07_normal.mp3",
+  "content/w12/w12-l01/a/w12-l01-p07_slow.mp3",
+  "content/w12/w12-l01/a/w12-l01-p08_normal.mp3",
+  "content/w12/w12-l01/a/w12-l01-p08_slow.mp3",
+  "content/w12/w12-l01/a/w12-l01-p09_normal.mp3",
+  "content/w12/w12-l01/a/w12-l01-p09_slow.mp3",
+  "content/w12/w12-l01/a/w12-l01-r01_a.mp3",
+  "content/w12/w12-l01/a/w12-l01-r01_q0.mp3",
+  "content/w12/w12-l01/a/w12-l01-r01_q1.mp3",
+  "content/w12/w12-l01/a/w12-l01-r01_q2.mp3",
+  "content/w12/w12-l01/a/w12-l01-r02_a.mp3",
+  "content/w12/w12-l01/a/w12-l01-r02_q0.mp3",
+  "content/w12/w12-l01/a/w12-l01-r02_q1.mp3",
+  "content/w12/w12-l01/a/w12-l01-r02_q2.mp3",
+  "content/w12/w12-l01/a/w12-l01-r03_a.mp3",
+  "content/w12/w12-l01/a/w12-l01-r03_q0.mp3",
+  "content/w12/w12-l01/a/w12-l01-r03_q1.mp3",
+  "content/w12/w12-l01/a/w12-l01-r03_q2.mp3",
+  "content/w12/w12-l01/a/w12-l01-r04_a.mp3",
+  "content/w12/w12-l01/a/w12-l01-r04_q0.mp3",
+  "content/w12/w12-l01/a/w12-l01-r04_q1.mp3",
+  "content/w12/w12-l01/listen.mp3",
+  "content/w12/w12-l01/subs.en.vtt",
+  "content/w12/w12-l01/subs.vi.vtt",
+  "content/w12/w12-l01/video.mp4",
+  "content/w12/w12-l02/a/d0.mp3",
+  "content/w12/w12-l02/a/d1.mp3",
+  "content/w12/w12-l02/a/d2.mp3",
+  "content/w12/w12-l02/a/d3.mp3",
+  "content/w12/w12-l02/a/d4.mp3",
+  "content/w12/w12-l02/a/d5.mp3",
+  "content/w12/w12-l02/a/d6.mp3",
+  "content/w12/w12-l02/a/d7.mp3",
+  "content/w12/w12-l02/a/d8.mp3",
+  "content/w12/w12-l02/a/d9.mp3",
+  "content/w12/w12-l02/a/g0.mp3",
+  "content/w12/w12-l02/a/g1.mp3",
+  "content/w12/w12-l02/a/g2.mp3",
+  "content/w12/w12-l02/a/w12-l02-p01_normal.mp3",
+  "content/w12/w12-l02/a/w12-l02-p01_slow.mp3",
+  "content/w12/w12-l02/a/w12-l02-p02_normal.mp3",
+  "content/w12/w12-l02/a/w12-l02-p02_slow.mp3",
+  "content/w12/w12-l02/a/w12-l02-p03_normal.mp3",
+  "content/w12/w12-l02/a/w12-l02-p03_slow.mp3",
+  "content/w12/w12-l02/a/w12-l02-p04_normal.mp3",
+  "content/w12/w12-l02/a/w12-l02-p04_slow.mp3",
+  "content/w12/w12-l02/a/w12-l02-p05_normal.mp3",
+  "content/w12/w12-l02/a/w12-l02-p05_slow.mp3",
+  "content/w12/w12-l02/a/w12-l02-p06_normal.mp3",
+  "content/w12/w12-l02/a/w12-l02-p06_slow.mp3",
+  "content/w12/w12-l02/a/w12-l02-p07_normal.mp3",
+  "content/w12/w12-l02/a/w12-l02-p07_slow.mp3",
+  "content/w12/w12-l02/a/w12-l02-p08_normal.mp3",
+  "content/w12/w12-l02/a/w12-l02-p08_slow.mp3",
+  "content/w12/w12-l02/a/w12-l02-p09_normal.mp3",
+  "content/w12/w12-l02/a/w12-l02-p09_slow.mp3",
+  "content/w12/w12-l02/a/w12-l02-r01_a.mp3",
+  "content/w12/w12-l02/a/w12-l02-r01_q0.mp3",
+  "content/w12/w12-l02/a/w12-l02-r01_q1.mp3",
+  "content/w12/w12-l02/a/w12-l02-r01_q2.mp3",
+  "content/w12/w12-l02/a/w12-l02-r02_a.mp3",
+  "content/w12/w12-l02/a/w12-l02-r02_q0.mp3",
+  "content/w12/w12-l02/a/w12-l02-r02_q1.mp3",
+  "content/w12/w12-l02/a/w12-l02-r03_a.mp3",
+  "content/w12/w12-l02/a/w12-l02-r03_q0.mp3",
+  "content/w12/w12-l02/a/w12-l02-r03_q1.mp3",
+  "content/w12/w12-l02/a/w12-l02-r04_a.mp3",
+  "content/w12/w12-l02/a/w12-l02-r04_q0.mp3",
+  "content/w12/w12-l02/a/w12-l02-r04_q1.mp3",
+  "content/w12/w12-l02/listen.mp3",
+  "content/w12/w12-l02/subs.en.vtt",
+  "content/w12/w12-l02/subs.vi.vtt",
+  "content/w12/w12-l02/video.mp4",
+  "content/w12/w12-l03/a/d0.mp3",
+  "content/w12/w12-l03/a/d1.mp3",
+  "content/w12/w12-l03/a/d2.mp3",
+  "content/w12/w12-l03/a/d3.mp3",
+  "content/w12/w12-l03/a/d4.mp3",
+  "content/w12/w12-l03/a/d5.mp3",
+  "content/w12/w12-l03/a/d6.mp3",
+  "content/w12/w12-l03/a/d7.mp3",
+  "content/w12/w12-l03/a/d8.mp3",
+  "content/w12/w12-l03/a/d9.mp3",
+  "content/w12/w12-l03/a/g0.mp3",
+  "content/w12/w12-l03/a/g1.mp3",
+  "content/w12/w12-l03/a/g2.mp3",
+  "content/w12/w12-l03/a/w12-l03-p01_normal.mp3",
+  "content/w12/w12-l03/a/w12-l03-p01_slow.mp3",
+  "content/w12/w12-l03/a/w12-l03-p02_normal.mp3",
+  "content/w12/w12-l03/a/w12-l03-p02_slow.mp3",
+  "content/w12/w12-l03/a/w12-l03-p03_normal.mp3",
+  "content/w12/w12-l03/a/w12-l03-p03_slow.mp3",
+  "content/w12/w12-l03/a/w12-l03-p04_normal.mp3",
+  "content/w12/w12-l03/a/w12-l03-p04_slow.mp3",
+  "content/w12/w12-l03/a/w12-l03-p05_normal.mp3",
+  "content/w12/w12-l03/a/w12-l03-p05_slow.mp3",
+  "content/w12/w12-l03/a/w12-l03-p06_normal.mp3",
+  "content/w12/w12-l03/a/w12-l03-p06_slow.mp3",
+  "content/w12/w12-l03/a/w12-l03-p07_normal.mp3",
+  "content/w12/w12-l03/a/w12-l03-p07_slow.mp3",
+  "content/w12/w12-l03/a/w12-l03-p08_normal.mp3",
+  "content/w12/w12-l03/a/w12-l03-p08_slow.mp3",
+  "content/w12/w12-l03/a/w12-l03-p09_normal.mp3",
+  "content/w12/w12-l03/a/w12-l03-p09_slow.mp3",
+  "content/w12/w12-l03/a/w12-l03-r01_a.mp3",
+  "content/w12/w12-l03/a/w12-l03-r01_q0.mp3",
+  "content/w12/w12-l03/a/w12-l03-r01_q1.mp3",
+  "content/w12/w12-l03/a/w12-l03-r02_a.mp3",
+  "content/w12/w12-l03/a/w12-l03-r02_q0.mp3",
+  "content/w12/w12-l03/a/w12-l03-r02_q1.mp3",
+  "content/w12/w12-l03/a/w12-l03-r03_a.mp3",
+  "content/w12/w12-l03/a/w12-l03-r03_q0.mp3",
+  "content/w12/w12-l03/a/w12-l03-r03_q1.mp3",
+  "content/w12/w12-l03/a/w12-l03-r04_a.mp3",
+  "content/w12/w12-l03/a/w12-l03-r04_q0.mp3",
+  "content/w12/w12-l03/a/w12-l03-r04_q1.mp3",
+  "content/w12/w12-l03/listen.mp3",
+  "content/w12/w12-l03/subs.en.vtt",
+  "content/w12/w12-l03/subs.vi.vtt",
+  "content/w12/w12-l03/video.mp4",
+  "content/w12/w12-l04/a/d0.mp3",
+  "content/w12/w12-l04/a/d1.mp3",
+  "content/w12/w12-l04/a/d2.mp3",
+  "content/w12/w12-l04/a/d3.mp3",
+  "content/w12/w12-l04/a/d4.mp3",
+  "content/w12/w12-l04/a/d5.mp3",
+  "content/w12/w12-l04/a/d6.mp3",
+  "content/w12/w12-l04/a/d7.mp3",
+  "content/w12/w12-l04/a/d8.mp3",
+  "content/w12/w12-l04/a/d9.mp3",
+  "content/w12/w12-l04/a/g0.mp3",
+  "content/w12/w12-l04/a/g1.mp3",
+  "content/w12/w12-l04/a/g2.mp3",
+  "content/w12/w12-l04/a/w12-l04-p01_normal.mp3",
+  "content/w12/w12-l04/a/w12-l04-p01_slow.mp3",
+  "content/w12/w12-l04/a/w12-l04-p02_normal.mp3",
+  "content/w12/w12-l04/a/w12-l04-p02_slow.mp3",
+  "content/w12/w12-l04/a/w12-l04-p03_normal.mp3",
+  "content/w12/w12-l04/a/w12-l04-p03_slow.mp3",
+  "content/w12/w12-l04/a/w12-l04-p04_normal.mp3",
+  "content/w12/w12-l04/a/w12-l04-p04_slow.mp3",
+  "content/w12/w12-l04/a/w12-l04-p05_normal.mp3",
+  "content/w12/w12-l04/a/w12-l04-p05_slow.mp3",
+  "content/w12/w12-l04/a/w12-l04-p06_normal.mp3",
+  "content/w12/w12-l04/a/w12-l04-p06_slow.mp3",
+  "content/w12/w12-l04/a/w12-l04-p07_normal.mp3",
+  "content/w12/w12-l04/a/w12-l04-p07_slow.mp3",
+  "content/w12/w12-l04/a/w12-l04-p08_normal.mp3",
+  "content/w12/w12-l04/a/w12-l04-p08_slow.mp3",
+  "content/w12/w12-l04/a/w12-l04-p09_normal.mp3",
+  "content/w12/w12-l04/a/w12-l04-p09_slow.mp3",
+  "content/w12/w12-l04/a/w12-l04-r01_a.mp3",
+  "content/w12/w12-l04/a/w12-l04-r01_q0.mp3",
+  "content/w12/w12-l04/a/w12-l04-r01_q1.mp3",
+  "content/w12/w12-l04/a/w12-l04-r01_q2.mp3",
+  "content/w12/w12-l04/a/w12-l04-r02_a.mp3",
+  "content/w12/w12-l04/a/w12-l04-r02_q0.mp3",
+  "content/w12/w12-l04/a/w12-l04-r02_q1.mp3",
+  "content/w12/w12-l04/a/w12-l04-r03_a.mp3",
+  "content/w12/w12-l04/a/w12-l04-r03_q0.mp3",
+  "content/w12/w12-l04/a/w12-l04-r03_q1.mp3",
+  "content/w12/w12-l04/a/w12-l04-r04_a.mp3",
+  "content/w12/w12-l04/a/w12-l04-r04_q0.mp3",
+  "content/w12/w12-l04/a/w12-l04-r04_q1.mp3",
+  "content/w12/w12-l04/listen.mp3",
+  "content/w12/w12-l04/subs.en.vtt",
+  "content/w12/w12-l04/subs.vi.vtt",
+  "content/w12/w12-l04/video.mp4",
+  "content/w12/w12-l05/a/d0.mp3",
+  "content/w12/w12-l05/a/d1.mp3",
+  "content/w12/w12-l05/a/d2.mp3",
+  "content/w12/w12-l05/a/d3.mp3",
+  "content/w12/w12-l05/a/d4.mp3",
+  "content/w12/w12-l05/a/d5.mp3",
+  "content/w12/w12-l05/a/d6.mp3",
+  "content/w12/w12-l05/a/d7.mp3",
+  "content/w12/w12-l05/a/d8.mp3",
+  "content/w12/w12-l05/a/d9.mp3",
+  "content/w12/w12-l05/a/g0.mp3",
+  "content/w12/w12-l05/a/g1.mp3",
+  "content/w12/w12-l05/a/g2.mp3",
+  "content/w12/w12-l05/a/w12-l05-p01_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p01_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-p02_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p02_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-p03_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p03_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-p04_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p04_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-p05_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p05_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-p06_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p06_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-p07_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p07_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-p08_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p08_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-p09_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p09_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-p10_normal.mp3",
+  "content/w12/w12-l05/a/w12-l05-p10_slow.mp3",
+  "content/w12/w12-l05/a/w12-l05-r01_a.mp3",
+  "content/w12/w12-l05/a/w12-l05-r01_q0.mp3",
+  "content/w12/w12-l05/a/w12-l05-r01_q1.mp3",
+  "content/w12/w12-l05/a/w12-l05-r02_a.mp3",
+  "content/w12/w12-l05/a/w12-l05-r02_q0.mp3",
+  "content/w12/w12-l05/a/w12-l05-r02_q1.mp3",
+  "content/w12/w12-l05/a/w12-l05-r03_a.mp3",
+  "content/w12/w12-l05/a/w12-l05-r03_q0.mp3",
+  "content/w12/w12-l05/a/w12-l05-r03_q1.mp3",
+  "content/w12/w12-l05/a/w12-l05-r04_a.mp3",
+  "content/w12/w12-l05/a/w12-l05-r04_q0.mp3",
+  "content/w12/w12-l05/a/w12-l05-r04_q1.mp3",
+  "content/w12/w12-l05/a/w12-l05-r05_a.mp3",
+  "content/w12/w12-l05/a/w12-l05-r05_q0.mp3",
+  "content/w12/w12-l05/a/w12-l05-r05_q1.mp3",
+  "content/w12/w12-l05/listen.mp3",
+  "content/w12/w12-l05/subs.en.vtt",
+  "content/w12/w12-l05/subs.vi.vtt",
+  "content/w12/w12-l05/video.mp4"
+ ]
+}

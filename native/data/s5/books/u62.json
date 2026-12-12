@@ -1,0 +1,666 @@
+{
+ "unit": 62,
+ "title": "Unit 62: Should Our City Close One Street to Traffic for One Evening a Week?",
+ "kind": "Opinion essays",
+ "names": [
+  "Mai",
+  "Nam",
+  "Linh",
+  "Hoa",
+  "An"
+ ],
+ "keys": [
+  "One street each week",
+  "Quiet walks and talks",
+  "Longer trips for drivers",
+  "Traffic on nearby streets",
+  "More people eating out",
+  "Changing delivery times",
+  "Rides to the door",
+  "Four weeks to decide"
+ ],
+ "journal": [
+  "Why does Mai want a quieter street for her evening walk?",
+  "Think of a time you took a different road while driving for work in your city. What happened?",
+  "What would Linh need to change at her shop if the street closed at four?",
+  "Think of a time you needed to stop close to a door while driving for work. Why did it matter?"
+ ],
+ "opinion": [
+  "Do you think people in your city would spend more time outside on a street without traffic? Why?",
+  "Do you think longer trips are a good reason to keep the street open? Why?",
+  "Do you think shop owners should help choose when the street closes? Why?",
+  "Do you think cars should be allowed in to take people straight to their doors? Why?"
+ ],
+ "summary_prompt": "Summarize what each person thinks about closing the street one evening a week and how An wants the city to decide.",
+ "model_summary": "Should the city close one busy street to cars and motorbikes for one evening a week? Mai says yes. She wants to walk with her father and hear him talk without all the noise. Nam drives for work. He wants the street to stay open because longer trips could cost him rides and bring more traffic to nearby streets. Linh hopes people out for a walk will stop at her noodle shop. She needs to know when she can get her vegetables, so she wants shop owners to help choose the hours. Hoa would enjoy a quiet evening, but walking far hurts her knees. She wants people who need a ride right to their doors to be able to get one. She also wants an ambulance to be able to get through. An thinks the city should try the plan for four weeks and ask people what changed for them. Then the city can keep the plan, change it, or end it.",
+ "chapters": [
+  {
+   "id": "s5-u62-c1",
+   "n": 1,
+   "title": "Room to Walk",
+   "pages": [
+    {
+     "text": "After dinner last Friday, I asked my father if he wanted to go for a walk. He was already taking off his shoes. He looked down at them, then back at me.\n\"How far?\" he asked.\n\"As far as the fruit shop. I'll buy us something for breakfast.\"\n\"You said that last time, and we came home with a bag of cakes.\"\n\"We can do that again,\" I said.\nHe put his shoes back on.\nMy father and I live a short walk from one of the busiest streets in the city. We can get there before the water in our kitchen is hot enough for tea. But that evening, it took us almost as long to cross the street as it did to walk there. We stood and watched the cars and motorbikes go by. There was a moment when I thought we could cross, but my father put his hand out in front of me. A motorbike came from behind a car. I hadn't seen it at all.\nWhen we were finally across, I asked if he wanted to walk as far as the corner. He leaned toward me."
+    },
+    {
+     "text": "\"What did you say, Mai?\"\nI asked again, louder this time. He shook his head.\n\"I used to know everyone on this street. Now I can hardly hear you.\"\nI wanted to ask him who he used to know. Then a bus went by close enough for me to feel the heat from it, and I gave up trying to talk. We fell into a line, with me in front. Every few steps I turned to make sure he was still there. Once I turned and found myself looking at a man with a bag of rice. My father had stopped to let him pass.\nAt the fruit shop, I bought four oranges. My father picked out the last one. On the way home, I told him I'd give him the big one in the morning.\n\"What big one?\" he said.\nThis time I just held it up.\nAt home, my father took the oranges out of the bag and set them on the table. I asked him to tell me about the street when he was younger. He sat down and rolled one of the oranges between his hands."
+    },
+    {
+     "text": "\"There was a man who sold chairs,\" he said. \"Every time I went by, he'd tell me to try one.\"\n\"Did you ever buy one?\"\n\"No. But I sat down most days.\"\nThat made me laugh. My father said sometimes he stayed in the chair until the man had to bring it in for the night. They'd talk about the price of fish or about someone who had moved away. Some days they didn't talk much at all.\nI like to think of my father sitting there in his work clothes. I know how he looks when he comes home tired. I wonder how often he needed that chair, and how often the man who sold it was glad to have someone sit beside him.\nI'd like our city to close that street to cars and motorbikes for one evening a week. I'd start with two hours after dinner. My father and I could walk down the middle of the street. There would be room for us to walk side by side. If he told me a story, I could look at his face while he told it."
+    },
+    {
+     "text": "Two hours may sound like a lot of time to give people just to walk. But think about the last time you met someone you knew on a busy street. Maybe you both said hello. Then you looked around, saw people trying to get by, and went on your way. I've done that with the woman who lives two doors down from us. For weeks, I wanted to ask how her son liked his new job. By the time we got a chance to talk, he had found another one.\nWith a little room, we could step to one side and finish talking. Someone else could walk past us without having to step into traffic.\nI told my father about the idea the next morning. He was eating his orange and putting the pieces of peel in a pile on his plate.\n\"Who would we see?\" he asked.\n\"I don't know. Maybe the man who sells chairs.\"\n\"He moved away years ago. His daughter might come, though. She lives near the fruit shop.\"\nI hadn't known that. I asked him what her name was, and he told me. He said she used to come in after school and do her work at the back of the shop. Sometimes she'd come out with a question for him, and he'd have to ask her to show him how she'd done the last one."
+    },
+    {
+     "text": "I may have walked past her a dozen times. My father might still know her by the way she laughs. That's part of what I want from a quiet evening. I'd like to walk slowly enough to see who is out, and I'd like to have time to hear what they have to say.\nI know where some of the cars will go if our street closes. They'll turn onto the narrow street behind our building. I walk down it on my way home from work. A friend lives there, and sometimes she brings a bowl of beans outside so we can talk while she gets them ready for dinner. From her front step, I could reach out and touch a car going by.\nI thought about what I'd say if she asked, \"Why do you get a quiet evening and I get all the cars?\"\nI'd have to take that question seriously. If a long line of cars goes past her door every week while she gets dinner ready, the city needs to know. It could ask drivers to use a wider street and see how much that helps. It should also ask people who drive for work what a longer trip would mean for them. A few extra minutes on the way home is one thing. A few extra minutes on every trip can add up over a whole evening."
+    },
+    {
+     "text": "There's another question I'd ask before the first evening. How will people get home if they need a ride all the way to their door? My father can walk to the fruit shop most days. Last winter, when his foot hurt, he needed a ride home from a shop just around the corner. By the time I got there, he was sitting on a low wall. He'd been standing for so long that he had to use my arm to get up again.\nI'd want the city to leave a way in for a car taking someone home who needs that ride. And if someone is hurt or very sick, an ambulance has to be able to get through quickly. The people who live on the street can help the city work out how to do this. They know where a driver can turn around and where an open door on a car would leave too little room to pass. Those are things you can miss when all you have in front of you is a map."
+    },
+    {
+     "text": "I'd try one evening a week for a month. The first week, plenty of people might come out just to see what was happening. By the fourth week, we'd have a better idea of whether they wanted to do it again. The city could ask people on this street and the next few streets how their evenings went. I'd want to hear from people who stayed home, too. My friend might be able to tell us how long the line of cars lasted by the time she put her beans on to cook.\nWe might find that two hours works well. We might find that starting a little later gives more people time to get home from work. If the trouble on the other streets is too great, we can end the trial. I still think it's worth finding out. Right now, my father and I can tell you what a Friday evening sounds like with the street full of cars. I'd like us to be able to tell you what it sounds like when people have room to walk."
+    },
+    {
+     "text": "On Sunday evening, my father and I went back for cakes. On the way home, he stopped outside a shop that was closed for the day. It had a wide front step, and we sat down to eat. A woman carrying a bag came up to us and asked my father if he was feeling all right.\n\"I'm fine,\" he said, holding up his cake. \"Would you like half?\"\n\"I've got dinner in here,\" she said, and held up her bag. Then she set it down. \"Well, how big is half?\"\nHe broke the cake in two and gave her the bigger piece. We moved over, and she sat with us while we ate. I learned she lived above the fruit shop and could smell the oranges when the boxes came in. She'd lived there for six years. I'd been buying fruit downstairs for nearly that long, and this was the first time we'd talked.\nWe had to speak up when the cars went by. I think I'd know her laugh if I heard it again."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "motorbike",
+     "def": "A vehicle with two wheels and an engine that you sit on to ride."
+    },
+    {
+     "word": "traffic",
+     "def": "The cars, buses, and other vehicles moving along a road."
+    },
+    {
+     "word": "lean",
+     "def": "To move the top part of your body closer to something or to one side."
+    },
+    {
+     "word": "peel",
+     "def": "The outside skin of a fruit."
+    },
+    {
+     "word": "narrow",
+     "def": "Having only a little room from one side to the other."
+    },
+    {
+     "word": "ambulance",
+     "def": "A vehicle that takes sick or hurt people to the hospital."
+    },
+    {
+     "word": "trial",
+     "def": "A short time when you try something to see how well it works."
+    }
+   ],
+   "read_aloud": "I'd like our city to close that street to cars and motorbikes for one evening a week. I'd start with two hours after dinner. My father and I could walk down the middle of the street. There would be room for us to walk side by side. If he told me a story, I could look at his face while he told it.",
+   "questions": [
+    {
+     "q": "Why does Mai hold up the orange on the way home?",
+     "choices": [
+      "She wants to sell it.",
+      "Her father can't hear her well.",
+      "Her father wants to eat it.",
+      "She wants to see its color."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Mai's father often do at the chair shop?",
+     "choices": [
+      "He bought a chair.",
+      "He helped close the shop.",
+      "He brought the owner dinner.",
+      "He sat and talked."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How long would Mai close the street each week at first?",
+     "choices": [
+      "Two hours after dinner",
+      "The whole day on Friday",
+      "One hour before lunch",
+      "All afternoon on Sunday"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mai think could happen on the street behind her building?",
+     "choices": [
+      "The fruit shop could move there.",
+      "People could stop eating outside.",
+      "More cars could go down it.",
+      "The city could close it first."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Whom does Mai talk to for the first time on Sunday?",
+     "choices": [
+      "The man who sold chairs",
+      "A woman who lives above the fruit shop",
+      "A driver taking someone home",
+      "The woman who lives two doors down"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Walk with her father",
+    "Too loud to talk",
+    "Room for neighbors",
+    "Cars on nearby streets",
+    "Rides to the door",
+    "One month to try"
+   ],
+   "dictation": [
+    "We stood and watched the cars and motorbikes go by.",
+    "There would be room for us to walk side by side.",
+    "We had to speak up when the cars went by."
+   ]
+  },
+  {
+   "id": "s5-u62-c2",
+   "n": 2,
+   "title": "The Long Way Home",
+   "pages": [
+    {
+     "text": "I drive people around the city for work. At six in the evening, I might pick up a man who has just washed the floor at his shop. Ten minutes later, I might pick up a woman on her way to work. One person is going home. The other is just starting her day. Both want to know how long the ride will take.\nOne evening, I picked up a woman outside a small food shop. She got in with a bag on her knees. The smell of hot rice filled the car.\n“Taking dinner home?” I asked.\n“To my sister,” she said. “She told me she would wait for me to eat.”\nI told her we could be there in fifteen minutes. I knew the route well. We only had to go down the main street and turn left at the park. Then I saw a man in the road. He held up one hand and pointed with the other. A road repair had closed the way ahead. All the cars in front of me began to turn right."
+    },
+    {
+     "text": "I took the same turn. I knew that side street, too. I had used it on Sunday mornings when I wanted to stop for coffee. There were houses on both sides, and people often sat outside their front doors. That evening, a woman came out with a bowl and a spoon. She sat down, ate a little, and took her bowl back inside. I was still in front of her house when she shut the door.\nAt the end of the street, I could see the light turn green. A bus had just turned onto the next street and stopped to let people off. There was no room for the cars behind it to go forward. By the time the bus moved, our light was red again.\nMy passenger looked out the window. Two people on foot went past us. One carried a bag in each hand. By the time the light changed again, they were out of sight.\n“Is there another way?” she asked.\n“There is,” I said. “First we have to get far enough to turn.”\nI watched the light turn green three times. All three times, my car stayed in the same place. I could see the back of the car ahead of me. There was a little boy in it. He turned around and waved, so I waved back."
+    },
+    {
+     "text": "“I can walk faster than this,” my passenger said.\nShe said it with a little laugh. I laughed, too. Then she opened her bag and touched the box of rice with the back of her hand.\n“Still warm,” she said. “She can have my part if she's hungry.”\nI thought about the next person waiting for a ride. He worked at a food shop across from the park. He had asked me to pick him up as soon as I was free. Before I turned onto the side street, I had told him I was close. I could almost see the park from where we sat. If I had been on foot, I could have gone straight there. But even if my passenger got out and walked, I would still have to get my car to him.\nWhen we finally got through the light, my passenger saw her sister standing outside a house. I pulled up to the curb. Her sister opened the door for her and took the bag.\n“You could have eaten without me,” my passenger said.\n“I had a little soup,” her sister said. “Come in. I'll warm the rice.”"
+    },
+    {
+     "text": "I liked hearing that. Someone had been waiting, and now they could sit down together. I wished the next ride had ended as well. While I was parked, I checked my phone. The man at the park had sent me a message. His brother had come to get him. He had to cancel the ride.\nI drove past the shop a few minutes later. The street in front was empty. I had spent so long thinking about how to get there that it felt strange to drive right past. The first passenger had paid her fare. I had earned money for one ride, and I had used up the time I had set aside for two. By then, I also had to find someone else to pick up.\nI thought about that evening when I heard the city might close the main street to cars and motorbikes for one evening every week. I want the street to stay open. The road repair showed me what can happen when many drivers have to turn at the same place. We were all looking for a way past the same few streets. The road I took had been fine for a Sunday trip for coffee. It could hardly move at six on a workday."
+    },
+    {
+     "text": "A friend said that if people knew about the plan, they could leave home earlier. Some people could. I could also tell my passengers to leave more time for a ride. But the man at the park could only leave after he finished work. His boss needed him until the shop closed. If he called me again next week, would I tell him I could get there in ten minutes? After my evening on the side street, I would give him a much longer time. Then he might call his brother first and make a plan with him.\nOne lost fare sounds like a small thing. Some evenings I get a call as soon as I drop someone off. On other evenings I wait ten or twenty minutes for one. I have to work with that. When I spend those same minutes sitting in traffic with someone in the car, I can't use the time to take another ride. If the street closes every week, there could be one evening a week when I take fewer people home.\n“Would you just work somewhere else that night?” my friend asked."
+    },
+    {
+     "text": "“I could try,” I said. “But people already call me here.”\nA woman who works near the park calls me when she has heavy bags to take home. A man at the end of the main street calls when he gets off work late. They know where I usually wait, and I know which door they will come out of. I could tell them to meet me somewhere else. They would have to walk there, and I would still have to find a place where I could pull over.\nI keep thinking about the woman with the bowl. Her house is only a few steps from the road. I got to drive away when the traffic moved. She lives there. If the city closes the main street every week, more cars and motorbikes may go past her home just as she sits down to eat.\nA few days after the road repair, I went back for coffee. Two children were drawing on the ground outside one of the houses. When I came back out with my cup, one of them had drawn a house with a door almost as big as the roof. A man at the real door called them in for lunch. He hardly had to raise his voice."
+    },
+    {
+     "text": "People on the main street would like to have an evening like that. I understand why. I would like one, too. I just think the people on the side streets should get a say. If we ask one street to take more cars, we should stand outside one of those front doors at six and hear what that evening is like.\nLast week, I came home and found my wife by the door. She had put on her shoes. She wanted me to walk with her to buy some fruit. We went out together, but on the main street we had to walk one behind the other. Twice she turned to tell me something, and twice I asked her to say it again. When we got to the fruit shop, she had already forgotten the first thing she wanted to tell me.\nOn the way home, she asked how work had gone. I told her about the three green lights and the man whose brother came for him.\n“What would you do if they closed the street on Friday?” she asked."
+    },
+    {
+     "text": "“I'd ask where they want all of us to go,” I said.\nShe hooked the bag of fruit over her arm and took my hand. We had turned onto our own street by then. We could hear each other easily. I can see why some people want to close the main street for an evening. I like a quiet walk home with my wife, too.\nBefore the city picks an evening, I would like someone from the city to ride with me at six. We could start at the park and go a few streets over. I would take the side street I took that night. We could see how long the ride takes with the main street open and how much room there is for more cars. I would also ask that person to come back on foot and talk to the people who live there. They may see things from their front doors that I miss from my car."
+    },
+    {
+     "text": "For now, I think the city should keep the street open. It takes work to get people home at the end of the day, and a long wait can change what they do next. My first passenger got to eat with her sister. The man at the park got home with his brother. I was glad both of them made it home. But I remember what I said when the woman got into my car. Fifteen minutes seemed like plenty of time. I want to be able to say that and mean it."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "route",
+     "def": "the way you go from one place to another"
+    },
+    {
+     "word": "repair",
+     "def": "work done to fix something"
+    },
+    {
+     "word": "passenger",
+     "def": "a person who rides in a car, bus, or other vehicle and does not drive it"
+    },
+    {
+     "word": "curb",
+     "def": "the raised edge where the road meets the place people walk"
+    },
+    {
+     "word": "cancel",
+     "def": "to say that something you planned will not happen"
+    },
+    {
+     "word": "fare",
+     "def": "the money you pay for a ride"
+    }
+   ],
+   "read_aloud": "I watched the light turn green three times. All three times, my car stayed in the same place. I could see the back of the car ahead of me. There was a little boy in it. He turned around and waved, so I waved back.",
+   "questions": [
+    {
+     "q": "Why did Nam turn onto the side street?",
+     "choices": [
+      "He wanted coffee.",
+      "A road repair blocked his way.",
+      "He saw his friend.",
+      "His passenger lived there."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many times did the light turn green while Nam stayed in the same place?",
+     "choices": [
+      "Once",
+      "Twice",
+      "Four times",
+      "Three times"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who picked up the man waiting near the park?",
+     "choices": [
+      "His brother",
+      "His boss",
+      "His sister",
+      "Nam"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Nam think may happen on nearby streets?",
+     "choices": [
+      "The shops may close earlier.",
+      "The buses may stop running.",
+      "More cars may pass people's homes.",
+      "More people may sit outside."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nam want someone from the city to do at six?",
+     "choices": [
+      "Open a shop near the park.",
+      "Ride with him on the side street.",
+      "Take the bus to work.",
+      "Bring dinner to his passenger."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Nam drives for work",
+    "A road repair",
+    "Three green lights",
+    "A lost fare",
+    "More cars past homes",
+    "Keep the street open"
+   ],
+   "dictation": [
+    "I told her we could be there in fifteen minutes.",
+    "All three times, my car stayed in the same place.",
+    "I could also tell my passengers to leave more time for a ride."
+   ]
+  },
+  {
+   "id": "s5-u62-c3",
+   "n": 3,
+   "title": "Will People Stop and Eat?",
+   "pages": [
+    {
+     "text": "At six in the evening, I can see people going home from work through the front door of my noodle shop. I know some of them by sight. There's a woman in a blue shirt who always walks like she's late. There's a man who looks in at my big pot every day. He has never come in.\nLast week, the woman in blue stopped long enough to ask, \"How much for a bowl?\" I told her. She looked at the tables, then at the people coming up the street behind her.\n\"Maybe tomorrow,\" she said. \"I have to get home.\"\nI know what that's like. When I'm on my way home, I don't want one more thing to do. But sometimes my daughter calls and asks if we can eat out. All at once, I'm glad I haven't started cooking. I walk a little slower. I look at the food in the windows. I wonder what might make the woman in blue feel that way about my shop.\nThe city is thinking about closing our street to cars and motorbikes for one evening a week. When I first heard about it, I went out and stood in front of my shop. I tried to picture people walking down the middle of the street. I could almost hear two friends asking each other where they wanted to eat."
+    },
+    {
+     "text": "Most days, I have to ask people to say things twice when they sit near the door. A motorbike goes by just as someone tells me what they want. I hear \"no\" and miss the next word.\n\"No egg?\" I ask.\n\"No meat,\" they say, a little louder this time.\nI'd like an evening when I could hear the whole order. And if two friends sat down near the door, they might stay long enough to tell each other how their day went. I'd get to leave my front door open. On a hot night, that's good for me as well as for the people eating.\nOf course, I have to get the food into the shop before I can sell a single bowl. I start the broth in the morning. By the time my first customer comes in, it's been cooking for hours. The vegetables for the evening come later. I buy just enough for one day because there's only so much room to keep things cold.\nThe man who brings my vegetables usually comes around five. I told him about the street while he was setting a crate of greens on the floor by my feet."
+    },
+    {
+     "text": "\"Can you bring the vegetables before four?\" I asked.\n\"Which day?\"\n\"The day they close the street. I don't know which one yet.\"\nHe took out his phone and looked at the time. \"I've still got two places to go today,\" he said. \"Before you, I went to three more. If I come here early, somebody else gets their food late.\"\nHe picked up the empty crate from the day before. I moved my little stool so he could get out.\nAfter he left, I looked down the street to see where he had parked. He had stopped right by my door. I'd seen him do that a hundred times. I had never thought much about how far he had to carry the food.\nThe next day I lifted the crate myself when he came. It was full of vegetables, with a bag of onions on top. I set it down again before I'd gone two steps.\n\"Take the onions off first,\" he said. \"That's what I do.\"\nWe could take the food in from the next street a little at a time. But who would carry it? Around five, I often have one pot going and two people waiting for food. I can't leave the shop then. The man who brings the vegetables could carry them, but he would still have all those other places to go. I'd asked him to move one delivery as if he had the whole afternoon free."
+    },
+    {
+     "text": "My daughter said I could buy the vegetables in the morning, while the street was open. On Saturday, I did just that. I wanted to see what it would be like. I put the greens in the coldest place I could find. A few hours later, I had to move them so I could put away the meat.\nBy dinner, some of the leaves had begun to wilt. I pulled out the soft ones and put the rest in a bowl of cold water. They came back a little. I could still use them, but there were fewer greens to put in each bowl.\n\"How much room would you need to keep them cold all day?\" my daughter asked.\nI held my hands apart to show her. Then we both looked around the kitchen. There was barely room for the two of us to stand there. If the city closes the street once a week, I want to be able to cook the same dinner I cook on any other night.\nI went next door to buy some bread and asked the owner what time she'd pick for the street to close. I thought she'd say five, when people start coming home and thinking about dinner."
+    },
+    {
+     "text": "\"After seven,\" she said. \"I sell most of my bread between five and seven.\"\n\"Wouldn't people buy more if they could walk here?\"\n\"Some would. But look outside.\"\nA man on a motorbike had stopped at her door. He put one foot on the ground and held up two fingers. She put two loaves in a bag and went out to him. He paid her and left in less than a minute.\n\"That man buys bread here almost every day,\" she said when she came back. \"He takes it home to his family. If he has to leave his motorbike around the corner and walk here, he might stop at a different shop on the way home.\"\nI bought one loaf. On my way back, I tried to think of a time that would work for both of us.\nAt seven, I still have people coming in for dinner. Some nights it's my busiest hour. Other nights, I've already sold most of the broth by then. If the street closes at seven, I could make a little more and see who comes. But I pay for everything that goes into the pot, even when nobody comes in to eat it."
+    },
+    {
+     "text": "The bread shop owner has to think about that too. She starts making her bread long before she knows how many people will want it. When I went back the next day, I asked if six thirty might work for her.\n\"Maybe on a Friday,\" she said. \"People come earlier on Fridays. What about you?\"\nI had to think about it. On Fridays, some of my customers already sit and talk for a while after they eat. They might enjoy a quieter street. But the man who brings my vegetables says Friday is one of his busiest days. I'd want him there when we talk about the hours.\nIf the city asks us to a meeting, I'd bring a piece of paper with the times I do things. I'd write down when the broth goes on, when the vegetables come, and when I sell the most bowls. I'd ask the woman next door to bring her times too. Then we'd have something to look at together while we talked.\nMaybe the street could stay open until the last of the food comes in. Or maybe there's a place close by where a driver could stop for a few minutes. I'd walk from that place to my shop before I told anyone it was close enough. I'd even carry the onions."
+    },
+    {
+     "text": "I'd also ask the city to tell us the hours well before the first evening. I need time to talk to the people who bring my food. The woman next door might want to tell the man who buys two loaves. He could decide whether to come a little earlier if he knew the street would close.\nThe woman in blue came by again yesterday. This time she had a friend with her. Her friend looked through the door and said, \"Something smells good.\"\n\"I know,\" the woman in blue said. \"I walk past it every day.\"\nThey came in. There was steam rising from their bowls when the woman in blue took out her phone. I thought she might take a picture. Instead, she called home.\n\"I've stopped for dinner with a friend,\" she said. \"There's rice in the pot if you're hungry.\"\nShe put her phone down and asked her friend how things were at work. A motorbike went by, and her friend waited for it to pass before she finished what she was saying. They stayed until I came around to pick up the bowls. On their way out, the woman in blue stopped at the door. \"I should do this more often,\" she said. I was glad she had found time to come in. I wondered how many other people were still walking past."
+    },
+    {
+     "text": "I would welcome one quiet evening a week if I could still get what I need to cook. I hope people would come out for a walk and stay for a bowl of noodles. If they did, I'd have a good reason to keep a little more broth in the pot. I'd be happy to find out.\nBefore the city picks the hours, I want the people who run shops here to have a say. The busiest time at the bread shop may be just the time I'd like people to start walking. And the people who bring our food can tell us what they can do at that hour. I can tell the city when I need my vegetables. I can't tell them when the other five shops need theirs.\nTonight, the man who looks at my pot went by again. I was standing in the door, so I said, \"There's enough for one more bowl.\"\nHe smiled and kept going. Then he came back two steps. \"How late are you open?\" he asked."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "noodle",
+     "def": "A long, thin piece of food that you cook in water."
+    },
+    {
+     "word": "broth",
+     "def": "Water that gets its taste from meat or vegetables cooked in it."
+    },
+    {
+     "word": "crate",
+     "def": "A strong box for carrying things."
+    },
+    {
+     "word": "stool",
+     "def": "A seat with no back."
+    },
+    {
+     "word": "delivery",
+     "def": "The act of bringing something to a person or place."
+    },
+    {
+     "word": "wilt",
+     "def": "To become soft and hang down, as leaves do when they get too warm or dry."
+    },
+    {
+     "word": "loaf",
+     "def": "One whole piece of bread before you cut it."
+    },
+    {
+     "word": "steam",
+     "def": "What rises from water when it gets very hot."
+    }
+   ],
+   "read_aloud": "The city is thinking about closing our street to cars and motorbikes for one evening a week. When I first heard about it, I went out and stood in front of my shop. I tried to picture people walking down the middle of the street. I could almost hear two friends asking each other where they wanted to eat.",
+   "questions": [
+    {
+     "q": "Why would Linh like a quieter evening?",
+     "choices": [
+      "She could close the shop early.",
+      "She could hear what people order.",
+      "She could cook outside.",
+      "She could sell bread too."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is it hard to bring Linh's vegetables before four?",
+     "choices": [
+      "Her shop opens after four.",
+      "She has no money until five.",
+      "The vegetables come from her garden.",
+      "The man has other stops."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happens when Linh buys the greens in the morning?",
+     "choices": [
+      "Some leaves get soft.",
+      "She sells them at lunch.",
+      "Her daughter takes them home.",
+      "The bread shop uses them."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the bread shop owner first choose a time after seven?",
+     "choices": [
+      "She makes bread at seven.",
+      "She goes home at five.",
+      "She sells most of her bread from five to seven.",
+      "She gets her bread at seven."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who does Linh want the city to hear from before it picks the hours?",
+     "choices": [
+      "Only people out for a walk.",
+      "Shop owners and people who bring food.",
+      "Only people who eat at her shop.",
+      "Her daughter and the woman in blue."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "People hurry home",
+    "A quieter dinner",
+    "Other stops to make",
+    "Soft leaves by dinner",
+    "Bread sells before seven",
+    "Shop owners choose hours"
+   ],
+   "dictation": [
+    "The man who brings my vegetables usually comes around five.",
+    "I need time to talk to the people who bring my food.",
+    "Or maybe there's a place close by where a driver could stop for a few minutes."
+   ]
+  },
+  {
+   "id": "s5-u62-c4",
+   "n": 4,
+   "title": "How Far to the Door?",
+   "pages": [
+    {
+     "text": "I live on the street the city wants to close to cars and motorbikes for one evening a week. When I first heard about the plan, I took my tea out to the front step. I wanted to see what I could hear between one motorbike and the next. A woman across the street called to her son. I heard his name, but the rest was lost in the sound of a bus.\nLater, there was a little break in the traffic. Someone was cutting up food for dinner. I could hear the knife hit the board. Then a man laughed, and a woman laughed with him. I had no idea what was funny, but I smiled into my tea.\nI would love to have a whole evening like that. I could open my door and hear my neighbor ask how my day went. We could finish a story without having to ask each other what we just said. But before the city picks a night, I want someone to come and walk home with me.\nMy daughter came over on Sunday to bring me some rice. She set the bag on the kitchen floor and asked what I thought of the plan."
+    },
+    {
+     "text": "“I'd like it,” I said. “But where would you drop me off after we go out for dinner?”\nShe took me outside and pointed down the street. “Cars could stop around the corner. There's a good place just past the fruit shop. You'd only have to walk from there.”\nFrom my front step, it did look close. I could see the corner, and I knew the fruit shop was just out of sight. On a good day, I can get there and back with a bag of apples. But my knees ache if I walk too far. Some days I have to sit down after I wash the dishes.\n“Let's walk from there to my door,” I said.\n“Now?”\n“After dinner,” I said. “That's when I'd be coming home.”\nShe looked down at my shoes. “All right. I'll bring the car around when we're ready.”\nAfter dinner my daughter drove me around the corner. She stopped where she had pointed that afternoon, and I got out. I felt fine as we passed the fruit shop. At the corner, she said, “Look, there's your door.”"
+    },
+    {
+     "text": "I could see my door the whole time. I could even see the light my daughter had left on for me. Then my left knee began to hurt. I took a few more steps, and my daughter asked if I wanted her arm. I took it. We still had half the way to go.\nThere was a bench outside a closed shop. We sat down, and she waited while I took a few slow breaths. A man came out of the shop next door with a folded chair. He held it up when he saw us. “Need another seat?” he called.\n“We're good,” my daughter said. She looked back toward the fruit shop. “I thought this would take two minutes.”\n“It does when you walk it on your own,” I said.\nWe sat there a little longer. Then I put my hand on her arm again, and we went home.\nInside, I sat down and watched my daughter carry the rice from the kitchen floor to the shelf. She had brought it straight from her car that afternoon. I asked her to think about carrying it from the fruit shop."
+    },
+    {
+     "text": "“I could do it,” she said. She picked up the bag again. “But I wouldn't want to bring the rice and hold your arm at the same time.”\n“Neither would I,” I said. That made her laugh. Then she put the bag down and sat with me.\nI do most of my own shopping. I take a little bag and buy what I can carry. If I have a lot to bring home, I get a ride and ask the driver to stop at my door. I can be inside with my bags in less than a minute. Around the corner, I would have to choose between holding my bags and keeping a hand free in case my knee gave me trouble. Anyone can have a day when two hands aren't enough, even if they usually get around just fine.\nTwo days later, I told my neighbor about our walk. He had seen me limp once or twice, but he had also seen me walk to the fruit shop with no trouble at all.\n“Couldn't you do your shopping on another day?” he asked."
+    },
+    {
+     "text": "“I could,” I said. “What if I've been on my feet all day and just want to come home?”\nHe thought for a moment. “My sister gets home late on Fridays. Her son falls asleep in the car almost every week.”\nI had seen his sister carry the boy inside. She would open the car door, lift him into her arms, and ask someone to get her bag. By then she had already worked all day and picked him up from her mother's. I could see why she was glad to step out right in front of her home.\nIf the city gives us a night to walk in the street, some people will spend that evening just getting home from work. I want them to be able to open their own front doors as easily as they could the night before.\nMy neighbor and I walked down to the fruit shop the next morning. The owner had just rolled a box of oranges up the little ramp at the door. He saw us looking and said, “Go ahead. There's room.”"
+    },
+    {
+     "text": "I could have used the step beside it that morning, but I took the ramp. My knee felt better when I could go up slowly. My neighbor came in behind me and held the door while I picked out two oranges.\nOn the way back, he said, “Maybe the city can put seats along the street.”\n“I'd use them,” I said. “I'd still ask my daughter to drop me at the door after a long day.”\nA seat would make the walk easier when my knee started to hurt. I might even go out more often if I knew I could sit down along the way. But some nights I would rather have dinner with my daughter and save my last few steps for getting from her car to my own kitchen. I want the city to give me that choice.\nI think cars should be able to come in when someone needs a ride to a door on our street. The city could have a person at each end to help. My daughter could pull up and say, “I'm taking my mother home. She lives by the shop with the blue door.” The person at the corner could show her when it was safe to go in."
+    },
+    {
+     "text": "People would need to know that a car might come by now and then. A driver would need to go slowly and give people time to move. I'd be glad to step to one side if a neighbor needed to get home. On another evening, that neighbor might do the same for me.\nI would also like the city to tell drivers how this works before the first evening. If I call for a ride, I want to be able to say, “Yes, you can come to my door.” I can give the driver my house number and say which end of the street to use. Then I can wait at home where there's a place to sit.\nAn ambulance has to be able to get through, too. One night last year I woke up to a bright light moving across my wall. I got up and looked out. An ambulance had stopped at a house a few doors down. Someone came out to meet it, and a man from the ambulance went straight into the house. I went back to bed thinking how glad I was that they could pull right up."
+    },
+    {
+     "text": "On a quiet evening, people might bring chairs out to talk with their neighbors. I might bring one out myself. If we leave enough space down the street, the people in an ambulance can get to the right house without waiting for us to move a table or pick up our chairs.\nI'd like the city to walk the street before it chooses where things will go. Look at where people will sit. Look at how a car can turn. Then show the people who live here where to keep the way clear. We know our own street, and we can help with that.\nThe next time my daughter came over, we took our tea outside. The woman across the street was there with her son. She called out to ask if I wanted a few small plants for my front step. A line of motorbikes went by. I heard the word “plants” and called back, “What kind?” She waited for the last motorbike to pass.\n“The kind I have too many of,” she said. “I'll bring them over.”\nMy daughter moved her cup to make room on the step. “I think you'd like a quiet evening here,” she said."
+    },
+    {
+     "text": "“I think I would,” I told her.\nI would say yes to the plan if the city keeps rides to people's doors possible and keeps the way clear for an ambulance. I hope I can spend one evening a week out here talking to the woman across the street. When my knees feel good, I might walk down with her to see who else is out. And when I've been out all day, I want to know I can still get a ride home to the very step where we sit."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "ache",
+     "def": "to hurt for some time"
+    },
+    {
+     "word": "bench",
+     "def": "a long seat for two or more people"
+    },
+    {
+     "word": "folded",
+     "def": "closed up so it takes up less space"
+    },
+    {
+     "word": "limp",
+     "def": "to walk with more weight on one leg because the other hurts"
+    },
+    {
+     "word": "ramp",
+     "def": "a short way up or down with no steps"
+    }
+   ],
+   "read_aloud": "I could see my door the whole time. I could even see the light my daughter had left on for me. Then my left knee began to hurt. I took a few more steps, and my daughter asked if I wanted her arm. I took it. We still had half the way to go.",
+   "questions": [
+    {
+     "q": "What does Hoa like about the idea of a quiet evening?",
+     "choices": [
+      "She could drive faster.",
+      "She could hear her neighbors.",
+      "She could open a shop.",
+      "She could go to bed earlier."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Hoa's daughter first suggest that cars could stop?",
+     "choices": [
+      "At Hoa's front door",
+      "In front of her own home",
+      "Beside the bus stop",
+      "Just past the fruit shop"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why do Hoa and her daughter sit down on their walk?",
+     "choices": [
+      "Hoa's knee starts to hurt.",
+      "They want to eat some fruit.",
+      "They are waiting for a shop to open.",
+      "Hoa's daughter drops her bag."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Hoa's neighbor suggest putting along the street?",
+     "choices": [
+      "Lights",
+      "Tables",
+      "Seats",
+      "Plants"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When would Hoa say yes to the plan?",
+     "choices": [
+      "When all the shops close early",
+      "When rides can reach doors and an ambulance can get through",
+      "When the city closes the street every evening",
+      "When drivers can stop only around the corner"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A quieter evening",
+    "The walk from the corner",
+    "A rest halfway home",
+    "Coming home with bags",
+    "Rides to the door",
+    "Room for an ambulance"
+   ],
+   "dictation": [
+    "I could see my door the whole time.",
+    "She had brought it straight from her car that afternoon.",
+    "My daughter moved her cup to make room on the step."
+   ]
+  },
+  {
+   "id": "s5-u62-c5",
+   "n": 5,
+   "title": "Four Evenings to Find Out",
+   "pages": [
+    {
+     "text": "I work for the city. When people ask me if we should close one street to cars and motorbikes for one evening a week, I say yes. Then I ask them to let me finish. I want us to try it for four weeks. After that, we can decide what to do next.\nAt a meeting last week, a man in the front row asked, \"If you close it once, how do we know you'll ever open it again?\"\n\"We'll open it again that same night,\" I said. \"And after the fourth evening, the street stays open while we look at what happened.\"\nHe sat back and crossed his arms. I could see that he was waiting to hear more.\nI understand why he asked. Every day, people use that street to get home, go to work, and pick up their children. For some, a quiet street would be a good place to spend time after dinner. For others, a change could make an ordinary day harder. I want to find out how much one evening would change for both groups."
+    },
+    {
+     "text": "I had put a map of the street on the wall. At first, I stood next to it and did most of the talking. Then Linh, who runs the noodle shop, raised her hand.\n\"Are you going to tell us when it starts?\" she asked. \"Or do we get to help pick the time?\"\nI put my notes down. \"Let's pick the hours together. What time would work for you?\"\n\"My vegetables come late in the day,\" she said. \"I asked if they could come before four, but the man who brings them has other shops to visit. I can't ask him to change his whole day for me.\"\nMai was sitting two seats away. \"My father likes to walk after dinner,\" she said. \"If you start at seven, he's still happy to go out. If you start at eight, he'll say he's already taken his shoes off.\"\nLinh laughed. \"I'd say the same thing if I'd been on my feet all day.\"\nA woman at the back said her shop closed at seven. She wanted time to load her car. I wrote each time on the board. We had more to talk about."
+    },
+    {
+     "text": "Next I asked where drivers could pick up passengers during the closing. I pointed to a corner near the end of the street. I had walked past it that morning. There was room for two cars to stop.\nNam came up to look at the map. \"What time did you see it?\"\n\"About ten,\" I said.\n\"Come sit in my car at six.\"\nSo the next day I met him after work. We turned onto the street next to the one we wanted to close. A bus was ahead of us. Through its back window, I could see a woman standing with a bag at her feet. The light turned green. The bus moved a little, and the woman picked up her bag. Then the bus stopped again. She set it back down.\n\"That corner you liked is just past the light,\" Nam said.\nBy the time we got there, two cars were waiting to pick people up. A third car stopped behind them. The bus had to wait for a gap before it could go around.\nOn the way back, I asked Nam where he would stop for a passenger if he could choose any place nearby."
+    },
+    {
+     "text": "\"See that store with the blue door?\" he said. \"There's a place to pull off the road just past it. You'd have to ask the owner. He might need it himself.\"\nWe got out and walked over. A woman was locking the blue door. She told us she owned the store and that the space beside it was hers. Her brother brought boxes on Friday nights. On Saturdays, the space was usually free after six.\n\"How many cars are we talking about?\" she asked.\n\"I don't know yet,\" I said.\n\"Well, find that out before you put my door on a map.\"\nNam smiled as we walked away. \"She's going to make you earn that parking space.\"\n\"She should,\" I said. \"It's hers.\"\nI still wanted to try closing the street. Now I wanted to watch that next street for a full evening before we started. Then we could compare how long it took to get through on the two evenings.\nThe next morning, I went to see Hoa. She was putting away a bag of rice when I got to her house. I told her about the place with the blue door."
+    },
+    {
+     "text": "\"Would you like to carry this from there?\" she asked, with one hand on the bag.\nI looked down at it. \"How much rice is in there?\"\n\"Enough to make you wish you had a ride to the door. And my knees hurt even when my hands are empty.\"\nShe told me about the walk she took with her daughter from a corner near her house. They had to stop halfway. On a better day, she might have made it all the way to her front door. She couldn't count on having a better day each week.\nWe talked about making an exception for people who need a ride to their door. A driver could tell a city worker at the end of the street where they needed to go. The worker could let the car in when people had stepped aside. I asked Hoa to help us try this before the first evening.\nHoa had one more question. \"If someone calls an ambulance, does it have to stop and talk to your worker, too?\"\n\"It needs to go straight through,\" I said."
+    },
+    {
+     "text": "We walked out to her front step. From there we could see how much of the street a group of people might fill without even thinking about it. Mai and her father might be walking down the middle. Friends might stop to talk. On a warm night, Linh might want to put a few chairs out for people who were waiting to eat.\nI wrote down two things to check with the people who drive ambulances. We needed to leave them enough room, and the workers at both ends had to know how to clear the way right away. We could walk through the plan with them on the street before asking anyone to come out for the evening.\n\"And when I get dropped off,\" Hoa said, \"I need a little time to get out of the car.\"\nI added that to my notes. I had been thinking about getting the car in. Hoa was thinking about getting herself out.\nAt our next meeting, I brought a plan for four Saturday evenings. We would close the street from seven to nine if we could make the rides to people's doors work and find a good place for the other rides. Linh said seven gave her time to get her vegetables. Mai said she'd tell her father to keep his shoes on."
+    },
+    {
+     "text": "Nam looked at the hours on the board. \"Saturday at six can be slow, too,\" he said. \"Come back then if you want to know what Saturday is like.\"\nHe was right. The ride I'd taken with him was on a workday. We needed to know what happened on a normal Saturday, at the same hours we had in mind. I said I'd ask two people from my office to take turns watching the street and the roads around it. They could write down how long cars waited and see whether a line of cars reached the next corner.\n\"I'll tell you what it looks like from my seat,\" Nam said. \"I work most Saturday nights anyway.\"\nI asked him to tell us about the trips that went well, too.\nAfter each evening, I want the city to ask people what changed for them. We can use a short survey. People could answer on paper, by phone, or online. A volunteer could also ask a few questions in person. Some people will have plenty to say while they're waiting for a ride, but they may forget all about it when they get home."
+    },
+    {
+     "text": "I'd ask Mai and her father where they walked and whether they stopped to talk with anyone. I'd ask Linh when her vegetables came and whether people came in to eat. I'd ask Nam how long his trips took and where he picked people up. I'd ask Hoa how the ride to her door went, if she took one.\nI'd also ask people who live on the next street how their evening went. They might have heard more cars outside their windows. They might have gone out themselves and come home to the same quiet street as always. We need to hear from people who stay home, too. They live with the change even if they never come out to see it.\nAfter the fourth evening, I'd like us to meet again in the same room. We can put up the same map and show people what we learned. If a ride to someone's door took too long, where did the wait happen? If the next street was slow, what time did it get slow? And if people had a good evening, what made it good enough for them to come back?"
+    },
+    {
+     "text": "We may find that people enjoy the walk and that drivers can still get where they need to go. If so, I'd vote to keep the weekly closing. We may find that a different time or a better place to pick up passengers would help. We could make that change and see how it works. If people still can't get home easily, or if the traffic makes life much harder on the next street, I'd vote to end it.\nAt the first meeting, the man in the front row wanted to know when the street would open again. I'd like him to come back after the fourth week. This time, I hope he'll tell us what he saw."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "gap",
+     "def": "An open space between two things."
+    },
+    {
+     "word": "compare",
+     "def": "To look at two or more things to see how they are the same or different."
+    },
+    {
+     "word": "exception",
+     "def": "A time when a rule does not have to be followed."
+    },
+    {
+     "word": "survey",
+     "def": "A set of questions that many people are asked to answer."
+    },
+    {
+     "word": "volunteer",
+     "def": "A person who chooses to help without being paid."
+    }
+   ],
+   "read_aloud": "So the next day I met him after work. We turned onto the street next to the one we wanted to close. A bus was ahead of us. Through its back window, I could see a woman standing with a bag at her feet. The light turned green. The bus moved a little, and the woman picked up her bag.",
+   "questions": [
+    {
+     "q": "How many evenings does An want to try the plan?",
+     "choices": [
+      "Two",
+      "Three",
+      "Four",
+      "Seven"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does the bus have to wait near the corner?",
+     "choices": [
+      "A third car stops behind two others.",
+      "The driver takes a break.",
+      "Someone drops a bag.",
+      "A worker closes the road."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Hoa want to be able to do?",
+     "choices": [
+      "Take a bus to work",
+      "Buy rice after nine",
+      "Park by the blue door",
+      "Get a ride to her door"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does An want to watch the nearby streets on a normal Saturday?",
+     "choices": [
+      "To find more shops",
+      "To see how traffic usually moves",
+      "To count people out walking",
+      "To help Linh get vegetables"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When does An want the city to ask people what changed for them?",
+     "choices": [
+      "Before the first meeting",
+      "Only after week four",
+      "After each evening",
+      "The following year"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Four weeks to try",
+    "Choose the hours together",
+    "A slow ride with Nam",
+    "Rides to the door",
+    "Ask after each evening",
+    "Keep, change, or end"
+   ],
+   "dictation": [
+    "I had put a map of the street on the wall.",
+    "By the time we got there, two cars were waiting to pick people up.",
+    "After each evening, I want the city to ask people what changed for them."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "unit": 31,
+ "title": "The Friday Ride",
+ "kind": "Realistic fiction",
+ "names": [
+  "Linh",
+  "Mai",
+  "Mr. Bao"
+ ],
+ "keys": [
+  "The old bus ends",
+  "Mai wants to ride alone",
+  "A locked market gate",
+  "Mai finds another way",
+  "A dry bench",
+  "One stop too early",
+  "Mai rides alone",
+  "Plans for sweet buns"
+ ],
+ "journal": [
+  "Day 1. Why does the bus ride matter so much to Mai?",
+  "Day 2. Write about a time a short cut failed while you were driving for work in your city.",
+  "Day 3. What does Mai do when Linh gives her a chance to speak?",
+  "Day 4. If you miss a turn while driving for work in your city, how do you get back on track?"
+ ],
+ "opinion": [
+  "Day 1. Do you think Linh was right to promise to find a new way home? Why?",
+  "Day 2. Do you think Linh should have asked Mai to help from the start? Why?",
+  "Day 3. Do you think Mai was right to ask Mr. Bao if she could wait at his shop? Why?",
+  "Day 4. Do you think Linh did the right thing by letting Mai get off at the wrong stop? Why?"
+ ],
+ "summary_prompt": "Retell the whole book in your own words, from the news about the old bus to Mai's first ride alone.",
+ "model_summary": "When Mai's bus home from school is about to stop running, her older sister, Linh, promises to find a new way home. Mai wants to keep riding by herself. Linh tries a short cut through the market, but the gate is locked. Mai finds a longer way that passes Mr. Bao's repair shop. She asks if she can wait there when it rains, and he shows her a dry bench. On a test ride, Mai gets off one stop too early and works out how to get back on track. On Friday, she takes the new bus alone and waits at the shop until the rain lets up. When she gets home, she asks Linh to ride with her sometime so they can stop for sweet buns.",
+ "chapters": [
+  {
+   "id": "s5-u31-c1",
+   "n": 1,
+   "title": "One Last Ride",
+   "pages": [
+    {
+     "text": "On Monday, Linh went to buy eggs after school. She was sixteen, and her sister, Mai, was three years younger. At this time of day, Linh was usually at home, listening for Mai to come up the front steps. But the egg shop was right by the bus stop, and Linh came out just in time to see Mai's bus turn the corner.\nLinh lifted her free hand. Mai was by a window, looking down at something in her lap. She didn't see Linh wave.\nThe bus came to a stop. That was when Linh saw the white sign in the window by the front door. The words were big enough to read from where she stood.\nLAST DAY FOR BUS 8\nFRIDAY\nFriday was only four days away. Linh read the sign again, hoping she'd missed a word. There had to be more to it. Maybe the bus would come back next week with a new number.\nThen the doors opened, and a man with two shopping bags stepped down. Behind him came Mai. She had one hand in her pocket and a big smile on her face."
+    },
+    {
+     "text": "\"Guess who got the good seat,\" Mai said.\n\"The one over the back wheel?\"\n\"No, the one where I can see the river. What's wrong?\"\nLinh pointed at the window. Mai turned to read the sign. Then Linh stepped up to the open door.\n\"Is bus eight getting a new number?\" she asked the driver.\nHe shook his head. \"Friday is the last day for this route. After that, there won't be a bus on this street.\"\n\"What about the stop by the school?\" Mai asked.\n\"There are still other buses there,\" he said. \"Look at the schedule at your stop. You'll see where they go.\"\nSomeone behind Linh wanted to get on, so she moved back. The doors shut. She and Mai stood by the curb and watched the bus pull away.\n\"Four more rides,\" Mai said.\nFor a second Linh thought Mai had counted wrong. Then she saw that Mai was looking down the street, the way she always did after a bus had gone. Today's ride was already over. Of course Mai hadn't counted it.\nThe sisters started home. Linh held the eggs with both hands as they crossed the street. On the other side, she said, \"I can meet you at your school on Monday. We can walk home together.\""
+    },
+    {
+     "text": "Mai stopped. \"I don't want you to walk me home like I'm six.\"\n\"I walk home from school every day,\" Linh said. \"And I'm sixteen.\"\n\"By yourself,\" said Mai.\nLinh opened her mouth, then shut it again. She had missed the point, and she knew it.\nMai started walking again. For a while they could hear only their own steps and the sound of a little kid trying to ride a bike. The bike wobbled from side to side. The kid's father ran beside him with one hand on the back of the seat.\n\"You can let go now!\" the kid called.\nMai looked at Linh.\n\"Don't say it,\" Linh said.\n\"I didn't say anything.\"\nThe kid made it to the next house before he put a foot down. His father had stopped running halfway there. Linh wondered how long the kid had been riding before he knew he was doing it alone.\nAt home, Linh put the eggs on the kitchen table. Mai pulled a piece of paper out of her pocket. It was folded so many times that it was as small as a piece of gum."
+    },
+    {
+     "text": "\"You still have that?\" Linh asked.\n\"Open it.\"\nOn Mai's first day alone on the bus, Linh had given her three things to look for. First came the river, then the big yellow house, and then the egg shop. Linh had written the words in big letters so Mai could read them quickly.\nNow there was a line through each one.\n\"I crossed them out on Friday,\" Mai said. \"I know where to get off now. I can look out the window just because I want to.\"\nLinh thought of Mai on the bus that afternoon. She had been looking down at her lap. \"What were you looking at today, then?\"\nMai pulled a book out of her bag. \"I can read two pages between the river and the yellow house. Three if there's a red light.\"\nLinh picked up the little piece of paper again. She could hardly read her own words through Mai's dark lines.\n\"What did you do the first time you missed the yellow house?\" Linh asked.\n\"I saw the egg shop.\"\n\"And if you miss that?\""
+    },
+    {
+     "text": "\"There's a big tree right at our stop,\" Mai said. \"I know that one, too.\"\nLinh turned the paper over. The back was clean. There was room to write three more things, if they could find another bus. She liked the idea so much that she got up to find a pen.\nBehind her, Mai said, \"I liked getting home first on Friday.\"\nLinh remembered. She had stayed at school to finish a math problem. When she got home, Mai had set out two glasses of cold water. There had been a note by one of them that said, 'You're late.'\n\"I was late by three minutes,\" Linh said.\n\"Four. I checked.\"\nLinh laughed and sat down again. She could still meet Mai after school if she had to. But she knew how good it felt to get home, open the door, and have the whole place to yourself for a few minutes. She wanted Mai to have that feeling again.\nLinh tapped the end of her pen on the table. \"I'll find you another way home before bus eight makes its last trip.\""
+    },
+    {
+     "text": "Mai set her book down. \"One I can do by myself?\"\n\"That's the kind I'll look for. I can start tomorrow. The driver said there were other buses by your school.\"\nLinh wrote down the name of Mai's school on the back of the paper. Then she wrote the name of their street. She left some space between them.\n\"You forgot something,\" Mai said.\n\"What?\"\nMai took the pen. Above the name of the school, she wrote, 'Three fifteen.'\n\"If you go too early, the buses might be different,\" she said. \"And I can't get out of class just because there's a bus.\"\n\"Good point,\" Linh said. \"Three fifteen it is.\"\nMai gave back the pen and went to put the eggs away. Linh looked at the two names on the paper. Then she drew a small bus in the space between them and gave it two round wheels. She left the place for its number empty."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "route",
+     "def": "The way a bus goes from place to place."
+    },
+    {
+     "word": "schedule",
+     "def": "A list that shows when things happen."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the street and the part where people walk."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved from side to side as if it might fall."
+    },
+    {
+     "word": "folded",
+     "def": "Bent one part over another part."
+    },
+    {
+     "word": "tapped",
+     "def": "Hit something lightly, once or a few times."
+    }
+   ],
+   "read_aloud": "On Mai's first day alone on the bus, Linh had given her three things to look for. First came the river, then the big yellow house, and then the egg shop. Linh had written the words in big letters so Mai could read them quickly.\nNow there was a line through each one.",
+   "questions": [
+    {
+     "q": "Where does Linh first see the sign about bus eight?",
+     "choices": [
+      "In the bus window",
+      "On the school door",
+      "In the egg shop",
+      "On the kitchen table"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When is the last day for bus eight?",
+     "choices": [
+      "Monday",
+      "Tuesday",
+      "Friday",
+      "Saturday"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Mai turn down Linh's offer to walk her home?",
+     "choices": [
+      "She wants to stay at school.",
+      "She wants to get home by herself.",
+      "She wants to buy eggs first.",
+      "She wants to walk with her friend."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What has Mai done to the words on her little piece of paper?",
+     "choices": [
+      "Made them bigger",
+      "Copied them into her book",
+      "Cut them out",
+      "Drawn lines through them"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Mai write down three fifteen?",
+     "choices": [
+      "That's when she gets out of class.",
+      "That's when the egg shop closes.",
+      "That's when Linh gets home.",
+      "That's when the last bus leaves."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Linh buys eggs",
+    "Bus eight ends Friday",
+    "Mai wants to go alone",
+    "Mai shows her paper",
+    "Linh promises another way",
+    "Mai adds the time"
+   ],
+   "dictation": [
+    "Linh held the eggs with both hands as they crossed the street.",
+    "The kid made it to the next house before he put a foot down.",
+    "She left the place for its number empty."
+   ]
+  },
+  {
+   "id": "s5-u31-c2",
+   "n": 2,
+   "title": "The Short Way Home",
+   "pages": [
+    {
+     "text": "On Tuesday, Linh stood outside her school and let her usual bus go by. She watched it turn at the end of the street. Then she looked down at the piece of paper in her hand. She had written the number of a different bus on it.\nMai was still in class. Her school let out later than Linh's, so Linh had time to try the ride on her own. If it worked, she could show Mai where to get off tomorrow.\nLast week, Mai had come home on the old bus for the first time by herself. She had walked into the kitchen and said, \"Did you hear me come in?\"\n\"Yes,\" Linh had said. \"You shut the door with your foot.\"\n\"I mean, did you hear anybody come in with me?\"\nLinh smiled at the thought. Then the new bus came around the corner. It was only half full. She paid and took a seat by the window. She wanted to see what Mai would see when it was time to get off.\nFor the first part of the ride, the bus went down the same streets as the old one. Then it turned left at the park. Linh sat up a little straighter."
+    },
+    {
+     "text": "At the next stop, a woman got on with two bags of oranges. She set them down by her feet. When the bus turned again, one orange rolled out. Linh stopped it with her shoe and picked it up.\n\"Thanks,\" the woman said. \"That one wanted a ride of its own.\"\nLinh handed it back. Out the window, she saw the blue roof of the market. Home was only a few blocks from there. She pushed the button for the next stop.\nThe bus let her off across the street from the market. From where she stood, she could see the wide road that went around it. But she knew there was a gate on the other side of the market. When she went there on Saturday with Mai, they always came in that way. If she went straight through, she'd come out on a street she knew. She crossed the road to try the shortcut.\nInside the market, the air smelled of warm bread and cut fruit. Linh passed a stall where a man was putting apples back into wooden crates. Farther down, a woman was taking down a striped cloth that hung over her table. Linh had only ever seen the market on Saturday mornings, when the tables were full and you had to turn sideways to get past people. Now there was room to walk with both arms out."
+    },
+    {
+     "text": "She took out her phone. Mai would be getting out of school in a few minutes. By the time Mai got here on the new bus, most of the people in the market would be gone. At least she wouldn't have to push through a crowd.\nAt the end of the path, a little boy rolled a red ball along the ground. It hit the gate and rolled back. Linh could see the street through the bars. Across it was the wall where she and Mai used to sit and eat bread on the way home. She was already thinking about what to tell Mai when she reached for the gate.\nThe gate rattled when Linh pulled it. It moved just enough to make her pull again. Then she saw the padlock on the other side. She could put her hand through the bars and touch it, but that was all. Home was five minutes away, and she couldn't get there from here.\nThe little boy picked up his ball. A woman with a bag was waiting for him by the last table."
+    },
+    {
+     "text": "\"Does this gate open again later?\" Linh asked her.\n\"Tomorrow morning,\" the woman said. \"We have to go out the front now.\"\nLinh looked at the time. School was out. Right now, Mai would be walking to the old bus stop with her bag over one shoulder, even though one of the straps was coming off and Linh kept telling her to use both.\nFor a second, Linh wanted to send her a message and say the new bus was no good. Then she looked at the street again. The bus had gotten her close. It was the last few minutes of the walk that she still had to work out.\nLinh walked back through the market. The man with the apples was carrying his last crate away. By the time she came out the front, the new bus was gone. She followed the wide road around the market. It took her past the place where trucks came in, then around a long wall with no way through.\nOn the last block, a truck went by close enough to blow her hair into her mouth. She took a step back and waited for it to pass. She could show Mai this way if she had to, but she wanted to see if there was a quieter street."
+    },
+    {
+     "text": "When Linh got home, Mai's shoes were already by the door. One was on its side. From the kitchen came the sound of water running.\n\"You beat me,\" Linh called.\nMai came out with two glasses of water. \"I know. I looked for you at the stop. Then I got tired of standing there, so I came home.\" She held out a glass. \"How did the trip go?\"\n\"Great, if you can climb a gate,\" Linh said.\nMai set her glass down and pulled a folded map out of her schoolbag. It was so big that when she opened it, Linh had to move both glasses to the edge of the table.\n\"Where did you get that?\" Linh asked.\n\"From the big book by the window at school. My teacher made me a copy. I asked her this morning.\"\nLinh bent over the table. She'd spent most of lunch looking at bus times on her phone. She hadn't once thought to ask what Mai had found out.\n\"Show me where you got off,\" Mai said.\nLinh found the market and put her finger on the street across from it. Then she traced the way she'd walked through the market and stopped at the gate.\n\"That's where I got stuck.\"\nMai turned the map so they could both see it. There were little streets all around the market. One looked like an alley Linh had passed without looking down it. Mai put her finger on a line that went off to the left.\n\"I want to try this way tomorrow,\" she said. \"I think I know where it comes out.\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shortcut",
+     "def": "A way to get somewhere faster."
+    },
+    {
+     "word": "stall",
+     "def": "A small place in a market where someone sells things."
+    },
+    {
+     "word": "crates",
+     "def": "Boxes used to carry things."
+    },
+    {
+     "word": "striped",
+     "def": "Having long lines of color."
+    },
+    {
+     "word": "rattled",
+     "def": "Made a sound by shaking against something."
+    },
+    {
+     "word": "padlock",
+     "def": "A lock you can take off a gate or door when you open it."
+    },
+    {
+     "word": "straps",
+     "def": "Long, thin pieces that help you carry or hold something."
+    },
+    {
+     "word": "traced",
+     "def": "Followed a line or path with a finger or pen."
+    },
+    {
+     "word": "alley",
+     "def": "A very narrow street or path between buildings."
+    }
+   ],
+   "read_aloud": "The gate rattled when Linh pulled it. It moved just enough to make her pull again. Then she saw the padlock on the other side. She could put her hand through the bars and touch it, but that was all. Home was five minutes away, and she couldn't get there from here.",
+   "questions": [
+    {
+     "q": "Why does Linh try the new bus by herself?",
+     "choices": [
+      "Mai has gone to the market.",
+      "Mai is still in class.",
+      "Mai has lost her bag.",
+      "Mai is already home."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Linh see just before she pushes the button?",
+     "choices": [
+      "Mai's school",
+      "Her front door",
+      "The locked gate",
+      "The market's blue roof"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why can't Linh leave through the far gate?",
+     "choices": [
+      "The gate is locked.",
+      "A truck is in the way.",
+      "The path is too dark.",
+      "A table blocks the gate."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Linh get home from the market?",
+     "choices": [
+      "She takes the old bus.",
+      "She climbs the gate.",
+      "She walks around the market.",
+      "She waits for a ride."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai show Linh at home?",
+     "choices": [
+      "A photo of the gate",
+      "A copy of a map",
+      "A new schoolbag",
+      "A list of bus times"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh tries another bus",
+    "Shortcut through the market",
+    "The far gate is locked",
+    "Walk around the market",
+    "Mai gets home first",
+    "Mai shows her map"
+   ],
+   "dictation": [
+    "From where she stood, she could see the wide road that went around it.",
+    "Then she saw the padlock on the other side.",
+    "Mai came out with two glasses of water."
+   ]
+  },
+  {
+   "id": "s5-u31-c3",
+   "n": 3,
+   "title": "Mai Takes the Lead",
+   "pages": [
+    {
+     "text": "On Wednesday, Linh found Mai outside the school gate with the map open on her knees. Mai had drawn a little box beside one of the streets.\n“Is that our house?” Linh asked.\n“Mr. Bao’s repair shop. Our house is here.” Mai put her finger on the other end of the map. “We can go this way from the new bus stop.”\n“That’s a long way around.”\n“Only if you walk like you do when Mom asks you to take out the trash.”\nLinh laughed. “All right. Show me.”\nMai folded the map and put it in her pocket. “You mean I get to go first?”\n“It’s your way home.”\nThey took the new bus together. Linh sat by the window and looked for the market. It was hard to miss. Even from the bus, she could see the red roof over the fruit stalls. She thought about the locked gate at the far end.\nThen the bus stopped. Linh reached for the bell just as Mai’s hand came down from it.\n“I got it,” Mai said."
+    },
+    {
+     "text": "Linh looked at her own hand. It was still in the air.\nThe bus pulled away, and the two girls stood in the shade at the stop. Across the street, a man was washing his front steps. A thin line of water ran down the street and into the gutter.\nMai started to walk past the bus stop sign.\n“This way,” Linh said. She pointed across the street, toward the market.\n“That’s where we went yesterday,” Mai said. “My way starts over here.”\n“I know. I just thought we could cross while it’s quiet.”\n“We don’t have to cross yet.”\nMai kept walking. Linh took two quick steps to catch up, then fell into step beside her. On this side of the street, there were little houses with plants by their doors. At one house, a boy sat on the steps, eating an orange. He held out a piece to a cat. The cat smelled it and walked away.\n“Good choice,” Mai told the cat.\nThere was a blue wall at the end of the street. Mai took the map out again. Linh leaned over to look, and her bag hit Mai in the arm."
+    },
+    {
+     "text": "“I can see better if you give me some room,” Mai said.\nLinh took a step back. Mai turned the map once, then turned it again.\n“Left,” Linh said.\nMai looked up. “I was checking which street comes after this one.”\n“Oh.”\nMai turned left at the blue wall. A little farther on, they came to a wide street. A white car was coming, so Mai stopped at the curb. Linh put out an arm in front of her.\nMai looked down at the arm. “Where do you think I’m going?”\nLinh let her arm drop. “Sorry. I do that without thinking.”\n“I know. You did it in the kitchen last week when I went past you with a bowl of soup.”\n“You had soup on your thumb.”\n“And I still got it to the table.”\nMai waited until the car went by. She looked both ways again and crossed. Linh walked a step behind her. On the other side, she heard a little rush of air, then a short laugh. Mai pointed to a shop where a man sat beside a bike with its back wheel in the air."
+    },
+    {
+     "text": "“See?” she said. “There’s Mr. Bao.”\nMr. Bao had one hand on a pump and one hand on the bike tire. A little girl stood next to him, holding a pink bike helmet against her chest.\n“Try it now,” he told her.\nThe girl pressed the tire with her thumb. “It’s hard!”\n“It should stay that way this time,” he said. “The patch is on the inside.”\nWhile the girl put on her helmet, Mai stood just outside the shop. A green awning hung over the door. Under it sat a long wooden bench with a cup of tea at one end.\nLinh knew what Mai wanted to ask. They had talked about it that morning while they were getting their shoes on. She almost said, “Mr. Bao, can my sister wait here if it rains?” Then she saw Mai take a breath and open her mouth.\n“Mr. Bao?” Mai said.\nHe looked up. “Hi, Mai. Is something wrong with your bike?”\n“My bike’s fine. I’m going to take a different bus home next week. I’ll walk past here. Could I wait here for a little while if it rains?”"
+    },
+    {
+     "text": "Mr. Bao picked up his cup and pointed to the bench by the door. “You can sit right there. That end stays dry even when the rain comes in from the street.”\nMai went over and sat where he had pointed. Her feet reached the ground. From there, she could see all the way to the blue wall.\n“What if you’re fixing a bike?” she asked.\n“Then you can watch me look for the tool I just put down.”\nMai laughed. “You mean the one in your hand?”\nMr. Bao looked at his hand. He was still holding a small tool. “That’s the one.”\nThe girl with the pink helmet rode slowly out of the shop. Her father was waiting for her by the curb. She called to him to look at her back wheel, and he bent down to see it as she went by.\nMai got up from the bench. “Thanks, Mr. Bao.”\n“See you when it rains,” he said.\n“Maybe before that.” Mai pointed down the street. “There’s a place that sells sweet buns, right?”"
+    },
+    {
+     "text": "“Two doors down. They go fast after school.”\nThe girls passed the bun shop on the way home. The door was open, and warm, sweet air came out. Mai slowed down just enough to look inside.\n“Do you have any money?” she asked.\n“I have enough for half a bun,” Linh said, after a look in her pocket.\n“I have enough for the other half. But then I’d have to share with you.”\n“You would.”\nMai smiled and kept walking. “Some other day, then.”\nAt the next corner she put her hand in her pocket, but she left the map there. A dog slept in front of a red door. She remembered the dog from walks with Mom. Their house was just up the street.\n“Can we try it again tomorrow?” Mai asked.\n“Sure. I can meet you at the school gate.”\n“And on the bus, let me pick when we get off.”\nLinh thought of her hand in the air. “Okay. You get the bell.”\nAt home, Mai pulled out the map and drew a line under the little box for Mr. Bao’s shop.\n“What’s that for?” Linh asked.\n“The bench,” Mai said. “I want to remember which end is mine.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "repair",
+     "def": "to fix something that is broken"
+    },
+    {
+     "word": "gutter",
+     "def": "a low place at the side of a street where rain water runs"
+    },
+    {
+     "word": "pump",
+     "def": "a tool that pushes air into something"
+    },
+    {
+     "word": "helmet",
+     "def": "a hard hat that keeps your head safe"
+    },
+    {
+     "word": "patch",
+     "def": "a small piece used to cover a hole"
+    },
+    {
+     "word": "awning",
+     "def": "a cover above a door or window that keeps off sun and rain"
+    },
+    {
+     "word": "bench",
+     "def": "a long seat that several people can sit on"
+    }
+   ],
+   "read_aloud": "While the girl put on her helmet, Mai stood just outside the shop. A green awning hung over the door. Under it sat a long wooden bench with a cup of tea at one end. Linh knew what Mai wanted to ask.",
+   "questions": [
+    {
+     "q": "What does the little box on Mai’s map show?",
+     "choices": [
+      "The school gate",
+      "Mr. Bao’s shop",
+      "The market",
+      "Their house"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who reaches the bus bell first on Wednesday?",
+     "choices": [
+      "Linh",
+      "The driver",
+      "A little girl",
+      "Mai"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Linh put out her arm at the curb?",
+     "choices": [
+      "She does it without thinking.",
+      "She wants to wave to Mr. Bao.",
+      "She needs to take Mai’s map.",
+      "She sees the little girl."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mai ask Mr. Bao?",
+     "choices": [
+      "Can he fix her bike?",
+      "Can he walk home with her?",
+      "Can she wait there when it rains?",
+      "Can she use his pump?"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai want to decide on the bus tomorrow?",
+     "choices": [
+      "Where they sit",
+      "When they get off",
+      "Who pays for the ride",
+      "Where they meet"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai shows the map",
+    "Mai rings the bell",
+    "Linh keeps stepping in",
+    "Mai asks Mr. Bao",
+    "A dry bench",
+    "Mai picks tomorrow’s stop"
+   ],
+   "dictation": [
+    "Linh sat by the window and looked for the market.",
+    "The girls passed the bun shop on the way home.",
+    "On this side of the street, there were little houses with plants by their doors."
+   ]
+  },
+  {
+   "id": "s5-u31-c4",
+   "n": 4,
+   "title": "The Wrong Stop",
+   "pages": [
+    {
+     "text": "On Thursday, Mai was waiting outside the school when Linh came out. She had her map in one hand and two little oranges in the other.\n“Pick one,” she said.\nLinh took the bigger one.\n“I knew you would,” Mai said. “That's why I gave you a choice. The little one is sweeter.”\nThey ate as they walked to the bus stop. Linh had a piece of orange left when the bus came around the corner. She put the whole thing in her mouth.\n“Before we get on,” Mai said, “can I be the one who says when we get off?”\nLinh held up a finger while she finished her orange. Mai looked at the finger and then at her face.\n“Is that a yes or a ‘wait while I think of a reason to say no’?”\nLinh laughed. Yesterday she had said she would let Mai lead. Then she'd spent most of the walk telling her where to go.\n“It's a yes,” she said. “You tell me when.”\nThey found two seats by a window. In the glass, Linh could see Mai's reflection looking straight back at her."
+    },
+    {
+     "text": "“You're looking at me,” said Mai.\n“I'm looking out the window.”\n“Your eyes are looking right at my eyes.”\nLinh turned to watch the street on the other side of the bus. It was hard to sit there and do nothing. On Wednesday, she'd told Mai to watch for a bakery with a picture of a blue bird over the door. After the bakery, they had to wait until the bus turned left. Their stop was just past that turn.\nA man stood up. The bus began to slow down, and Mai put her map away. Linh saw the bird over the bakery door. They hadn't made the turn yet.\nMai put a hand on Linh's sleeve. “This is us.”\nLinh almost said, “One more.” She could feel the words ready to come out. Then she stood up and followed Mai to the door.\nThe driver put his foot on the brake, and the bus stopped beside a low wall. Mai stepped down first. Linh came after her, and the doors shut behind them.\nMai walked to the end of the wall. She looked left, then right. Across the street, a woman was bringing a chair out of a shop. For a moment, Linh thought Mai might ask her something. But the woman went back inside and shut the door."
+    },
+    {
+     "text": "“Where's Mr. Bao's shop?” Mai said.\nLinh opened her mouth, but Mai was already looking the other way.\n“Maybe it's back there,” Mai said. She took two steps and stopped. “Wait. Yesterday I could see his door as soon as we got off. And there wasn't a wall.”\nThey stood there long enough to watch their bus reach the corner. It turned left and went out of sight.\n“Oh,” Mai said. “That was the turn.”\nLinh waited. She could hear someone inside the shop moving the chair across the floor.\nMai took out her map and laid it flat on top of the wall. She put her finger on the corner where the bus had turned.\n“We could walk around that corner,” she said. She looked up. From where they stood, she couldn't see what was on the other side. “But if I do this tomorrow, I want to know what to do.”\n“What do you want to do now?” Linh asked.\nMai looked back at the bus stop. Then she picked up her map and walked back to the sign. There was a list of times on it. She ran her finger down the list and checked the time on her phone."
+    },
+    {
+     "text": "“Eight minutes,” she said. “We can take the next bus for one stop.”\nLinh sat down on the low wall beside the sign. Mai stayed on her feet, looking down the street. A big white car came toward them. For a second, Mai lifted her hand. Then she saw what it was and put her hand in her pocket.\n“I was about to step in,” Linh said.\nMai laughed. “I was about to ask you.”\n“When?”\n“When I saw the wall. I thought maybe Mr. Bao had moved his shop.”\n“Since yesterday?”\n“I only thought it for about two seconds.”\nLinh laughed so hard that she had to put both hands on the wall to keep her seat. Mai sat down beside her and swung her feet.\n“Why didn't you ask?” Linh said.\n“I was going to. Then I saw the bus turn.” Mai looked down at her shoes. “You can still tell me things, you know.”\n“I know.”\n“You had this big frown when we stood up. I thought you were going to tell me to sit down again.”"
+    },
+    {
+     "text": "“I nearly did,” Linh said. “I didn't know if you wanted me to say anything.”\nMai thought about that. “If we're about to get on the wrong bus, say something.”\n“How about if you're about to pick the less sweet orange?”\n“Then I let you. Some things you have to learn for yourself.”\nWhen the next bus came, Mai let Linh get on first. They stood near the front this time. The ride to the corner was so short that Linh was still putting her phone in her bag when they turned left.\n“There,” Mai said. She pointed out the window. Mr. Bao was at the door of his repair shop, talking to a boy with a bike. One wheel was off the bike, and the boy was holding it in both hands.\nThis time Mai pressed the button by the door. The bus stopped, and they got off.\nMr. Bao raised a hand when he saw them. “How was the ride?”\n“We took it in two parts,” Mai said.\n“Did that make it twice as good?”\n“It made it eight minutes longer.”"
+    },
+    {
+     "text": "The boy with the wheel laughed. Mr. Bao pointed to the dry bench. “You've still got time to sit if you want.”\nMai looked at Linh. “Want to sit for a minute?”\n“Sure,” Linh said. “We've done a lot of standing at bus stops today.”\nThey sat until Mr. Bao had put the wheel back on. The boy pushed his bike out to the street, got on, and rode slowly past the shop. As he went by, he looked down at the front wheel and smiled.\nMai took out her map again. She turned it over and wrote something on the back. Linh leaned a little closer, and Mai held it up so she could see.\n“Blue bird. Left turn. Then get off,” Linh read.\nMai added one more line. “If I see the wall, wait for the next bus.”\n“You think you'll need that line?”\n“Maybe on a day when I'm thinking about something else.” She put the map in her bag. “Or when the bakery takes down its bird.”\nOn the way home, they passed a shop with sweet buns in the window. Mai slowed down to look. Linh slowed down too.\n“Want one?” Linh asked.\nMai looked at the buns for another second. “Let's save that stop for another day.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "reflection",
+     "def": "An image you see in glass or water."
+    },
+    {
+     "word": "bakery",
+     "def": "A shop that makes or sells bread and cakes."
+    },
+    {
+     "word": "sleeve",
+     "def": "The part of a shirt or coat that covers your arm."
+    },
+    {
+     "word": "brake",
+     "def": "The part you use to slow or stop a bus, car, or bike."
+    },
+    {
+     "word": "frown",
+     "def": "A look that shows you are worried or unhappy."
+    }
+   ],
+   "read_aloud": "They stood there long enough to watch their bus reach the corner. It turned left and went out of sight.\n“Oh,” Mai said. “That was the turn.”\nLinh waited. She could hear someone inside the shop moving the chair across the floor.",
+   "questions": [
+    {
+     "q": "What does Mai ask to do before they get on the first bus?",
+     "choices": [
+      "Sit by herself",
+      "Choose when to get off",
+      "Ask the driver for a map",
+      "Walk home from school"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What has the bus still not done when they get off the first time?",
+     "choices": [
+      "Passed the bakery",
+      "Stopped by a wall",
+      "Opened its doors",
+      "Turned left"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai do after she sees the bus turn?",
+     "choices": [
+      "Goes back to the bus stop",
+      "Goes into the shop by the wall",
+      "Walks back to the bakery",
+      "Calls Mr. Bao"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What had Mai almost done when she saw the wall?",
+     "choices": [
+      "Run after the bus",
+      "Look for the blue bird",
+      "Ask Linh for help",
+      "Sit down on the wall"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Mai write what to do if she sees the wall again?",
+     "choices": [
+      "On her phone",
+      "On the back of her map",
+      "On the bus stop sign",
+      "On a piece of paper from Mr. Bao"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai chooses the stop",
+    "One stop too early",
+    "The bus turns left",
+    "Eight minutes to wait",
+    "Mai almost asks Linh",
+    "Notes on the map"
+   ],
+   "dictation": [
+    "Mai walked to the end of the wall.",
+    "She put her finger on the corner where the bus had turned.",
+    "When the next bus came, Mai let Linh get on first."
+   ]
+  },
+  {
+   "id": "s5-u31-c5",
+   "n": 5,
+   "title": "See You at Home",
+   "pages": [
+    {
+     "text": "On Friday morning, Linh found Mai at the kitchen table with her map and two pieces of bread. One piece was on a plate. The other was holding down a corner of the map.\n“Are you taking the old bus one last time?” Linh asked.\nMai shook her head. “I'm taking the new one.”\n“Today? The old one still runs today.”\n“I know. That's why I want to try it today.” Mai picked up the bread from the corner of the map. “If I change my mind after school, I can still take the old one.”\nLinh sat down across from her. “What do you want me to do?”\n“Walk home like you always do.”\nLinh looked down at the map. She could see the stop where Mai had gotten off too early the day before. Mai had drawn a small X over it. Next to the right stop, she had drawn a bike.\n“Is that Mr. Bao's shop?” Linh asked.\n“It's the bike outside his shop. I tried to draw the shop, but it looked like a piece of bread.”"
+    },
+    {
+     "text": "Linh looked at the bread in Mai's hand. “Put two wheels on it.”\nAfter school, Linh came out and found Mai waiting by the low wall. For a while they walked together, close enough for their bags to bump. At the corner, the old bus pulled up. Its doors opened, and the driver lifted a hand when he saw them. Mai waved back.\nLinh slowed down. Mai kept walking.\n“Your turn is back there,” Mai said.\n“I know.” Linh took one more step before she stopped. “Do you have your map?”\nMai held up one hand. There was a little blue bike drawn on the back of it.\n“The map's in my bag,” she said. “This is in case I forget to look at the map.”\nLinh laughed. “You could just remember the bike.”\n“Yes, but then I wouldn't get to draw on my hand.”\nThe old bus went past them. Through the window, Linh saw the seat by the door where Mai liked to sit. It was empty.\n“See you at home,” Mai said.\nLinh turned down her street. She made it all the way past the first house before she looked back. By then Mai had gone around the corner."
+    },
+    {
+     "text": "Linh walked home past the market. The gate was wide open. On Tuesday, she would have been glad to see it like that. Now she walked right past it. The long way from the new bus stop, the one Mai had found, was easy to follow even with all the little shops shut. She knew that because Mai had made her walk it twice.\nAt the next corner, Linh stopped to let a boy on a bike go by. Then she stopped again to let a woman carry two heavy bags across the street. She was usually home by now. She hadn't known she could walk this slowly.\nA drop of rain landed on her arm just as she reached the front door. She got inside in time to hear the next few drops hit the window. By the time she put her bag down, rain was running off the roof.\nThe umbrella was beside the door. Linh picked it up. With her hand on the door, she remembered the dry bench at Mr. Bao's shop. Mai had asked to sit there herself."
+    },
+    {
+     "text": "Linh stood with the umbrella in her hand. From the door she could see the corner, but she couldn't see the bus stop or Mr. Bao's shop. If she went out now, she might walk right past Mai and never know it. She put the umbrella back.\nThen she went to the kitchen and took out two cups. She filled one with water and drank it standing up. When she looked out the window again, the rain was landing so hard that it jumped back up from the street.\nLinh sat at the table and opened her school bag. She read the first line of a story for class. Then she read it again. On the third try she said it out loud, and the words finally made sense.\nShe was halfway down the page when she heard a little sound at the front door. She got up, but there was no one there. Water was falling from the roof into a puddle by the step. As she watched, the rain grew softer. She went back to the table and found her place."
+    },
+    {
+     "text": "When the rain was down to a light drizzle, Linh heard feet on the porch. This time she stayed in her chair until Mai opened the door.\n“I'm home,” Mai called.\n“I heard.”\n“You can come see me, you know.”\nLinh went to the door. Mai's hair was damp, and there was a dark spot on one knee of her pants. She took off her shoes and set them side by side.\n“How was the ride?” Linh asked.\n“Good. A man got on with a bag of green onions. The whole bus smelled like dinner.”\n“Did you get off at the right stop?”\nMai nodded. “I saw the bike from the window. Then it started to rain, so I ran to the shop. Mr. Bao moved a box off the bench for me.” She looked down at her knee. “I sat there until the rain got lighter. Then I tried to jump over the puddle out front.”\nLinh looked down too. “How did that go?”\n“One foot made it.”\nMai held up her hand. The little blue bike now had three wheels. Neither sister could tell where the third one had come from."
+    },
+    {
+     "text": "At the kitchen table, Mai took the map out of her bag. The paper was dry. She put it between the two cups and pointed to a place just past the shop.\n“Mr. Bao says this place makes sweet buns,” she said. “He said to go when they're still warm.”\n“I know that place,” Linh said. “You can smell the bread from the bus.”\n“So will you take it with me sometime?”\nLinh had her cup halfway to her mouth. She set it down. “You want me to come?”\n“Of course. How else am I going to try two kinds?”\n“You could buy two.”\n“Yes,” Mai said. “And then I'd have to eat two. You see my problem.”\nLinh laughed. “Next Friday?”\n“Okay. I'll show you where to sit so you can see the bike.”\nOutside, a bus passed the end of the street. Linh couldn't see which one it was from the table. Mai turned the map so they could both see it, and Linh slid her cup out of the way."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "umbrella",
+     "def": "Something you hold over your head to keep rain off."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "drizzle",
+     "def": "Very light rain."
+    },
+    {
+     "word": "porch",
+     "def": "A small area just outside the door of a house."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "buns",
+     "def": "Small, round pieces of bread."
+    }
+   ],
+   "read_aloud": "Linh stood with the umbrella in her hand. From the door she could see the corner, but she couldn't see the bus stop or Mr. Bao's shop. If she went out now, she might walk right past Mai and never know it. She put the umbrella back.",
+   "questions": [
+    {
+     "q": "Why does Mai want to try the new bus on Friday?",
+     "choices": [
+      "School ends early.",
+      "She can still take the old bus if she changes her mind.",
+      "Linh can ride with her.",
+      "Mr. Bao will meet her."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mai draw on her hand?",
+     "choices": [
+      "A bus",
+      "A piece of bread",
+      "A little shop",
+      "A blue bike"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Linh put the umbrella back?",
+     "choices": [
+      "She remembers that Mai can wait at the shop.",
+      "She sees Mai at the corner.",
+      "The rain has stopped.",
+      "Mai has another umbrella."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mr. Bao do when Mai comes in?",
+     "choices": [
+      "He gives her a sweet bun.",
+      "He brings her a cup of water.",
+      "He moves a box off the bench.",
+      "He walks her home."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Mai ask Linh to ride with her next Friday?",
+     "choices": [
+      "She wants help reading the map.",
+      "She wants them to try sweet buns together.",
+      "She wants to ride the old bus again.",
+      "She needs help finding the shop."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai chooses the new bus",
+    "Linh walks home",
+    "Rain starts at home",
+    "Linh remembers the bench",
+    "Mai comes home",
+    "Sweet buns next Friday"
+   ],
+   "dictation": [
+    "After school, Linh came out and found Mai waiting by the low wall.",
+    "By the time she put her bag down, rain was running off the roof.",
+    "Mai's hair was damp, and there was a dark spot on one knee of her pants."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1992 @@
+[
+ {
+  "ipa": "p",
+  "kind": "consonant",
+  "name_vi": "p (bật hơi)",
+  "tip_vi": "Mím chặt hai môi lại để nén hơi bên trong, hàm thả lỏng, rồi bật mạnh hai môi ra cho luồng hơi thoát đột ngột. Cổ họng không rung.",
+  "avoid_vi": "Đầu từ không đọc nhẹ thiếu hơi như 'p' tiếng Việt; cuối từ không bỏ hẳn âm 'p' (cup không phải 'câ').",
+  "examples": [
+   {
+    "word": "pen",
+    "picture_vi": "cây bút bi nằm trên mặt bàn"
+   },
+   {
+    "word": "soap",
+    "picture_vi": "bánh xà phòng màu xanh có bọt trắng"
+   },
+   {
+    "word": "apple",
+    "picture_vi": "quả táo đỏ còn cuống và lá"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "pin",
+    "other": "bin",
+    "type": "swap",
+    "contrast": "b"
+   },
+   {
+    "target": "pat",
+    "other": "bat",
+    "type": "swap",
+    "contrast": "b"
+   },
+   {
+    "target": "keep",
+    "other": "key",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0070-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "b",
+  "kind": "consonant",
+  "name_vi": "b (hữu thanh)",
+  "tip_vi": "Mím chặt hai môi lại, hàm thả lỏng, rồi bật môi ra giống âm 'p' nhưng luồng hơi nhẹ hơn và cổ họng rung ngay khi bật môi.",
+  "avoid_vi": "Cuối từ không nuốt mất âm 'b' (cab không phải 'ca') và không bật hơi mạnh thành 'p'.",
+  "examples": [
+   {
+    "word": "ball",
+    "picture_vi": "quả bóng đá tròn nằm trên bãi cỏ"
+   },
+   {
+    "word": "book",
+    "picture_vi": "cuốn sách dày bìa cứng đang mở"
+   },
+   {
+    "word": "bus",
+    "picture_vi": "chiếc xe buýt vàng chạy trên đường"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "bat",
+    "other": "pat",
+    "type": "swap",
+    "contrast": "p"
+   },
+   {
+    "target": "cab",
+    "other": "cap",
+    "type": "swap",
+    "contrast": "p"
+   },
+   {
+    "target": "robe",
+    "other": "row",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0062-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "t",
+  "kind": "consonant",
+  "name_vi": "t (bật hơi)",
+  "tip_vi": "Hàm mở nhẹ, đặt đầu lưỡi chạm phần nướu ngay sau hàm răng trên để chặn hơi, rồi thả lưỡi nhanh cho hơi bật mạnh ra. Cổ họng không rung.",
+  "avoid_vi": "Đầu từ không đọc bẹt không bật hơi như 't' tiếng Việt (time không đọc như 'tai'); cuối từ không bỏ âm 't' (hat không phải 'ha').",
+  "examples": [
+   {
+    "word": "tiger",
+    "picture_vi": "khuôn mặt con hổ vằn cam đen"
+   },
+   {
+    "word": "hat",
+    "picture_vi": "chiếc mũ rộng vành đặt trên kệ"
+   },
+   {
+    "word": "tea",
+    "picture_vi": "tách trà nóng đang bốc khói"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "ten",
+    "other": "den",
+    "type": "swap",
+    "contrast": "d"
+   },
+   {
+    "target": "time",
+    "other": "dime",
+    "type": "swap",
+    "contrast": "d"
+   },
+   {
+    "target": "seat",
+    "other": "see",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0074-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "d",
+  "kind": "consonant",
+  "name_vi": "d (hữu thanh)",
+  "tip_vi": "Hàm mở nhẹ, đặt đầu lưỡi chạm phần nướu ngay sau răng trên giống âm 't', rồi thả lưỡi xuống với hơi nhẹ hơn và làm rung cổ họng.",
+  "avoid_vi": "Không ấn lưỡi sát mặt răng như 'đ' nặng tiếng Việt và không bỏ âm 'd' ở cuối từ (bed không phải 'be').",
+  "examples": [
+   {
+    "word": "dog",
+    "picture_vi": "chú chó nhỏ đang vẫy đuôi"
+   },
+   {
+    "word": "door",
+    "picture_vi": "cánh cửa gỗ có tay nắm tròn"
+   },
+   {
+    "word": "bed",
+    "picture_vi": "chiếc giường có gối và chăn gọn gàng"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "dip",
+    "other": "tip",
+    "type": "swap",
+    "contrast": "t"
+   },
+   {
+    "target": "bad",
+    "other": "bat",
+    "type": "swap",
+    "contrast": "t"
+   },
+   {
+    "target": "seed",
+    "other": "see",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0064-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "k",
+  "kind": "consonant",
+  "name_vi": "k (bật hơi)",
+  "tip_vi": "Hàm hơi mở, nâng gốc lưỡi chạm vào vòm miệng mềm phía sau để chặn luồng hơi, rồi hạ lưỡi đột ngột để bật hơi mạnh ra ngoài. Cổ họng không rung.",
+  "avoid_vi": "Đầu từ không đọc nhẹ thiếu hơi như 'c' tiếng Việt; cuối từ không bỏ âm 'k' (bike không đọc thành 'bai').",
+  "examples": [
+   {
+    "word": "key",
+    "picture_vi": "chiếc chìa khóa kim loại màu vàng"
+   },
+   {
+    "word": "cat",
+    "picture_vi": "con mèo mướp đang ngồi trên thảm"
+   },
+   {
+    "word": "bike",
+    "picture_vi": "chiếc xe đạp hai bánh dựng bên đường"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "coat",
+    "other": "goat",
+    "type": "swap",
+    "contrast": "ɡ"
+   },
+   {
+    "target": "back",
+    "other": "bag",
+    "type": "swap",
+    "contrast": "ɡ"
+   },
+   {
+    "target": "bike",
+    "other": "buy",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/006b-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɡ",
+  "kind": "consonant",
+  "name_vi": "g (hữu thanh)",
+  "tip_vi": "Hàm hơi mở, nâng gốc lưỡi chạm vòm miệng mềm phía sau giống âm 'k', rồi hạ lưỡi xuống với hơi nhẹ và làm rung cổ họng.",
+  "avoid_vi": "Cuối từ không nuốt mất âm 'g' (bag không phải 'be') và không bật hơi mạnh thành 'k'.",
+  "examples": [
+   {
+    "word": "goat",
+    "picture_vi": "con dê trắng đang gặm cỏ"
+   },
+   {
+    "word": "bag",
+    "picture_vi": "chiếc túi xách màu nâu có quai"
+   },
+   {
+    "word": "egg",
+    "picture_vi": "quả trứng gà đặt trong khay"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "goat",
+    "other": "coat",
+    "type": "swap",
+    "contrast": "k"
+   },
+   {
+    "target": "bag",
+    "other": "back",
+    "type": "swap",
+    "contrast": "k"
+   },
+   {
+    "target": "plague",
+    "other": "play",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0261-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "f",
+  "kind": "consonant",
+  "name_vi": "f (vô thanh)",
+  "tip_vi": "Hàm thả lỏng, đặt nhẹ hàm răng trên chạm vào môi dưới, rồi thổi hơi liên tục qua khe nhỏ giữa răng và môi. Cổ họng không rung.",
+  "avoid_vi": "Không mím cả hai môi thành 'p', không làm rung cổ họng thành 'v', và cuối từ không bỏ âm 'f' (leaf không phải 'li').",
+  "examples": [
+   {
+    "word": "fish",
+    "picture_vi": "con cá vàng đang bơi trong bể nước"
+   },
+   {
+    "word": "fan",
+    "picture_vi": "chiếc quạt điện để bàn đang quay"
+   },
+   {
+    "word": "leaf",
+    "picture_vi": "chiếc lá xanh còn đọng giọt nước"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "fan",
+    "other": "van",
+    "type": "swap",
+    "contrast": "v"
+   },
+   {
+    "target": "leaf",
+    "other": "leave",
+    "type": "swap",
+    "contrast": "v"
+   },
+   {
+    "target": "fat",
+    "other": "pat",
+    "type": "swap",
+    "contrast": "p"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0066-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "v",
+  "kind": "consonant",
+  "name_vi": "v (hữu thanh)",
+  "tip_vi": "Hàm thả lỏng, đặt răng trên chạm nhẹ môi dưới, thổi hơi qua khe nhỏ giữa răng và môi đồng thời làm rung cổ họng.",
+  "avoid_vi": "Không đọc thành 'd', 'z' hay 'b', và không bỏ âm 'v' ở cuối từ (save không phải 'sây').",
+  "examples": [
+   {
+    "word": "van",
+    "picture_vi": "chiếc xe tải nhỏ màu trắng"
+   },
+   {
+    "word": "violin",
+    "picture_vi": "cây đàn vi-ô-lông gỗ nâu kèm vĩ kéo"
+   },
+   {
+    "word": "glove",
+    "picture_vi": "đôi găng tay len giữ ấm"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "van",
+    "other": "ban",
+    "type": "swap",
+    "contrast": "b"
+   },
+   {
+    "target": "vest",
+    "other": "best",
+    "type": "swap",
+    "contrast": "b"
+   },
+   {
+    "target": "save",
+    "other": "say",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0076-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "θ",
+  "kind": "consonant",
+  "name_vi": "th (vô thanh)",
+  "tip_vi": "Hàm hơi mở, đặt đầu lưỡi nhẹ giữa hai hàm răng, rồi thổi hơi đều qua khe giữa lưỡi và răng trên. Cổ họng không rung.",
+  "avoid_vi": "Không đọc thành 't' (three không phải 'tri') hay 's' (think không phải 'sinh').",
+  "examples": [
+   {
+    "word": "three",
+    "picture_vi": "số 3 màu đỏ in lớn trên tấm thẻ"
+   },
+   {
+    "word": "bath",
+    "picture_vi": "chiếc bồn tắm trắng đầy nước"
+   },
+   {
+    "word": "tooth",
+    "picture_vi": "chiếc răng trắng bóng"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "think",
+    "other": "sink",
+    "type": "swap",
+    "contrast": "s"
+   },
+   {
+    "target": "three",
+    "other": "tree",
+    "type": "swap",
+    "contrast": "t"
+   },
+   {
+    "target": "thank",
+    "other": "tank",
+    "type": "swap",
+    "contrast": "t"
+   },
+   {
+    "target": "path",
+    "other": "pass",
+    "type": "swap",
+    "contrast": "s"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/03b8-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ð",
+  "kind": "consonant",
+  "name_vi": "th (hữu thanh)",
+  "tip_vi": "Hàm hơi mở, đặt đầu lưỡi nhẹ giữa hai hàm răng và thổi hơi giống âm 'th' vô thanh, nhưng cổ họng rung. Đặt tay lên cổ để cảm nhận.",
+  "avoid_vi": "Không đọc thành 'd' (they không phải 'đây') hay 'z' (breathe không phải 'bri-z').",
+  "examples": [
+   {
+    "word": "mother",
+    "picture_vi": "người mẹ đang ôm em bé"
+   },
+   {
+    "word": "feather",
+    "picture_vi": "chiếc lông vũ nhẹ màu trắng"
+   },
+   {
+    "word": "father",
+    "picture_vi": "người cha đứng cạnh cậu con trai"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "they",
+    "other": "day",
+    "type": "swap",
+    "contrast": "d"
+   },
+   {
+    "target": "then",
+    "other": "den",
+    "type": "swap",
+    "contrast": "d"
+   },
+   {
+    "target": "breathe",
+    "other": "breeze",
+    "type": "swap",
+    "contrast": "z"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/00f0-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "s",
+  "kind": "consonant",
+  "name_vi": "s (vô thanh)",
+  "tip_vi": "Hai hàm răng gần khít, môi hơi kéo sang hai bên, đưa đầu lưỡi gần nướu sau răng trên nhưng không chạm, thổi hơi thành tiếng xì gọn. Cổ họng không rung.",
+  "avoid_vi": "Cuối từ không bỏ âm 's' (ice không phải 'ai', bus không phải 'bơ') và không chu môi thành âm 'sh'.",
+  "examples": [
+   {
+    "word": "sun",
+    "picture_vi": "ông mặt trời vàng tỏa nắng trên bầu trời"
+   },
+   {
+    "word": "sock",
+    "picture_vi": "chiếc tất len kẻ sọc"
+   },
+   {
+    "word": "ice",
+    "picture_vi": "mấy viên đá lạnh trong suốt trong ly"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "sip",
+    "other": "zip",
+    "type": "swap",
+    "contrast": "z"
+   },
+   {
+    "target": "see",
+    "other": "she",
+    "type": "swap",
+    "contrast": "ʃ"
+   },
+   {
+    "target": "ice",
+    "other": "eye",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0073-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "z",
+  "kind": "consonant",
+  "name_vi": "Âm z",
+  "tip_vi": "Hai hàm răng gần khít, môi thả lỏng hơi mở. Đưa đầu lưỡi gần nướu sau răng trên nhưng không chạm, thổi hơi đều qua khe nhỏ và làm cổ họng rung như âm \"s\" có tiếng vo ve.",
+  "avoid_vi": "Không đọc thành \"s\" (không rung) hay \"d\", và không nuốt mất âm z ở cuối từ.",
+  "examples": [
+   {
+    "word": "zero",
+    "picture_vi": "số 0 màu trắng trên ô vuông xanh"
+   },
+   {
+    "word": "zebra",
+    "picture_vi": "con ngựa vằn sọc đen trắng"
+   },
+   {
+    "word": "scissors",
+    "picture_vi": "chiếc kéo kim loại đang mở"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "zip",
+    "other": "sip",
+    "type": "swap",
+    "contrast": "s"
+   },
+   {
+    "target": "eyes",
+    "other": "ice",
+    "type": "swap",
+    "contrast": "s"
+   },
+   {
+    "target": "bees",
+    "other": "bee",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/007a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ʃ",
+  "kind": "consonant",
+  "name_vi": "Âm sh",
+  "tip_vi": "Chu môi tròn ra phía trước, hàm hơi mở, kéo đầu lưỡi lùi ra sau nướu trên mà không chạm vòm miệng. Thổi luồng hơi dài và đều, cổ họng không rung.",
+  "avoid_vi": "Không đọc thành \"s\" hay \"x\" thường của tiếng Việt (thiếu độ chu môi và hơi dày).",
+  "examples": [
+   {
+    "word": "shoe",
+    "picture_vi": "chiếc giày thể thao"
+   },
+   {
+    "word": "fish",
+    "picture_vi": "con cá đang bơi trong nước"
+   },
+   {
+    "word": "sheep",
+    "picture_vi": "con cừu trắng có bộ lông xù"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "ship",
+    "other": "sip",
+    "type": "swap",
+    "contrast": "s"
+   },
+   {
+    "target": "she",
+    "other": "see",
+    "type": "swap",
+    "contrast": "s"
+   },
+   {
+    "target": "shop",
+    "other": "chop",
+    "type": "swap",
+    "contrast": "tʃ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0283-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ʒ",
+  "kind": "consonant",
+  "name_vi": "Âm zh",
+  "tip_vi": "Khẩu hình giống âm \"sh\": chu môi tròn ra trước, hàm hơi mở, kéo đầu lưỡi lùi sau nướu không chạm vòm miệng. Thổi hơi đều ra ngoài và làm cổ họng rung rõ.",
+  "avoid_vi": "Không đọc thành \"d\", \"gi\" cứng hay \"s\" không rung.",
+  "examples": [
+   {
+    "word": "massage",
+    "picture_vi": "người đang được xoa bóp thư giãn vùng đầu"
+   },
+   {
+    "word": "explosion",
+    "picture_vi": "vụ nổ bùng sáng màu cam vàng"
+   },
+   {
+    "word": "television",
+    "picture_vi": "chiếc ti vi đặt trên kệ"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "beige",
+    "other": "bay",
+    "type": "drop"
+   },
+   {
+    "target": "beige",
+    "other": "base",
+    "type": "swap",
+    "contrast": "s"
+   },
+   {
+    "target": "rouge",
+    "other": "rude",
+    "type": "swap",
+    "contrast": "d"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0292-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "h",
+  "kind": "consonant",
+  "name_vi": "Âm h",
+  "tip_vi": "Mở nhẹ miệng, môi và hàm thả lỏng, lưỡi hạ tự nhiên ở vị trí sẵn sàng cho nguyên âm tiếp theo. Đẩy nhẹ luồng hơi ấm từ cổ họng ra ngoài, cổ họng không rung.",
+  "avoid_vi": "Không đọc khàn hay nặng như \"kh\" và không bỏ mất âm h ở đầu từ.",
+  "examples": [
+   {
+    "word": "hat",
+    "picture_vi": "chiếc mũ rộng vành"
+   },
+   {
+    "word": "house",
+    "picture_vi": "ngôi nhà mái đỏ có cửa sổ"
+   },
+   {
+    "word": "hand",
+    "picture_vi": "bàn tay xòe năm ngón"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "hat",
+    "other": "cat",
+    "type": "swap",
+    "contrast": "k"
+   },
+   {
+    "target": "heat",
+    "other": "feet",
+    "type": "swap",
+    "contrast": "f"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0068-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "tʃ",
+  "kind": "consonant",
+  "name_vi": "Âm ch",
+  "tip_vi": "Chu môi ra phía trước, hàm hơi mở, ép phần trước lưỡi chạm vòm miệng ngay sau nướu để chặn hơi rồi bật mạnh hơi ra thành \"sh\". Cổ họng không rung.",
+  "avoid_vi": "Không đọc nhẹ như \"ch\" tiếng Việt (phải chu môi và bật hơi rõ), và không nuốt mất âm cuối từ.",
+  "examples": [
+   {
+    "word": "chair",
+    "picture_vi": "chiếc ghế gỗ có tựa lưng"
+   },
+   {
+    "word": "cheese",
+    "picture_vi": "miếng phô mai màu vàng có lỗ"
+   },
+   {
+    "word": "watch",
+    "picture_vi": "chiếc đồng hồ đeo tay"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "chip",
+    "other": "ship",
+    "type": "swap",
+    "contrast": "ʃ"
+   },
+   {
+    "target": "cheap",
+    "other": "sheep",
+    "type": "swap",
+    "contrast": "ʃ"
+   },
+   {
+    "target": "beach",
+    "other": "bee",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0074-0283-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "dʒ",
+  "kind": "consonant",
+  "name_vi": "Âm j",
+  "tip_vi": "Khẩu hình giống âm \"ch\": chu môi ra phía trước, hàm hơi mở, ép phần trước lưỡi chạm vòm miệng sau nướu rồi bật hơi ra, nhưng cổ họng rung rõ.",
+  "avoid_vi": "Không đọc thành \"d\" hay \"gi\" nhẹ kiểu tiếng Việt, không lẫn với \"ch\" vô thanh, và không bỏ mất âm cuối từ.",
+  "examples": [
+   {
+    "word": "juice",
+    "picture_vi": "ly nước ép cam có ống hút"
+   },
+   {
+    "word": "jeans",
+    "picture_vi": "chiếc quần jean màu xanh dương"
+   },
+   {
+    "word": "bridge",
+    "picture_vi": "cây cầu bắc qua dòng sông"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "jeep",
+    "other": "cheap",
+    "type": "swap",
+    "contrast": "tʃ"
+   },
+   {
+    "target": "badge",
+    "other": "batch",
+    "type": "swap",
+    "contrast": "tʃ"
+   },
+   {
+    "target": "page",
+    "other": "pay",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0064-0292-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "m",
+  "kind": "consonant",
+  "name_vi": "Âm m",
+  "tip_vi": "Mím chặt hai môi lại, hàm thả lỏng, lưỡi nằm yên tự nhiên trong miệng. Đẩy luồng hơi thoát đều qua mũi và làm cổ họng rung.",
+  "avoid_vi": "Không mở môi quá sớm ở cuối từ khiến âm m bị mờ hoặc biến thành âm n.",
+  "examples": [
+   {
+    "word": "moon",
+    "picture_vi": "mặt trăng tròn sáng trên bầu trời đêm"
+   },
+   {
+    "word": "milk",
+    "picture_vi": "ly sữa trắng đặt cạnh hộp sữa"
+   },
+   {
+    "word": "map",
+    "picture_vi": "tấm bản đồ gấp mở ra"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "map",
+    "other": "nap",
+    "type": "swap",
+    "contrast": "n"
+   },
+   {
+    "target": "sum",
+    "other": "sun",
+    "type": "swap",
+    "contrast": "n"
+   },
+   {
+    "target": "mat",
+    "other": "bat",
+    "type": "swap",
+    "contrast": "b"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/006d-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "n",
+  "kind": "consonant",
+  "name_vi": "Âm n",
+  "tip_vi": "Môi mở tự nhiên, hàm hơi mở, đưa đầu lưỡi chạm chặt lên phần nướu ngay sau răng cửa trên. Cho luồng hơi thoát đều qua mũi và làm cổ họng rung.",
+  "avoid_vi": "Không đọc nhầm với âm l (cần đẩy hơi qua mũi) và không biến âm n cuối từ thành \"ng\".",
+  "examples": [
+   {
+    "word": "nose",
+    "picture_vi": "chiếc mũi trên khuôn mặt"
+   },
+   {
+    "word": "nine",
+    "picture_vi": "số 9 màu trắng trên ô vuông xanh"
+   },
+   {
+    "word": "sun",
+    "picture_vi": "ông mặt trời tỏa nắng vàng"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "night",
+    "other": "light",
+    "type": "swap",
+    "contrast": "l"
+   },
+   {
+    "target": "sin",
+    "other": "sing",
+    "type": "swap",
+    "contrast": "ŋ"
+   },
+   {
+    "target": "sun",
+    "other": "sum",
+    "type": "swap",
+    "contrast": "m"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/006e-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ŋ",
+  "kind": "consonant",
+  "name_vi": "Âm ng",
+  "tip_vi": "Môi mở nhẹ, hàm hơi hạ, nâng gốc lưỡi phía sau chạm vào vòm mềm trong cùng miệng. Cho luồng hơi thoát qua mũi và làm cổ họng rung, giống âm \"ng\" cuối từ tiếng Việt.",
+  "avoid_vi": "Không thêm âm \"g\" cứng ở cuối từ và không đọc thành âm n.",
+  "examples": [
+   {
+    "word": "ring",
+    "picture_vi": "chiếc nhẫn vàng tròn"
+   },
+   {
+    "word": "tongue",
+    "picture_vi": "chiếc lưỡi màu hồng thè ra"
+   },
+   {
+    "word": "wing",
+    "picture_vi": "đôi cánh chim dang rộng"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "sing",
+    "other": "sin",
+    "type": "swap",
+    "contrast": "n"
+   },
+   {
+    "target": "thing",
+    "other": "thin",
+    "type": "swap",
+    "contrast": "n"
+   },
+   {
+    "target": "wing",
+    "other": "win",
+    "type": "swap",
+    "contrast": "n"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/014b-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "l",
+  "kind": "consonant",
+  "name_vi": "Âm l",
+  "tip_vi": "Môi thả lỏng hơi mở, hàm hạ nhẹ, đưa đầu lưỡi chạm chắc vào nướu ngay sau răng trên và giữ lại để hơi thoát ra hai bên cạnh lưỡi. Cổ họng rung; ở cuối từ, đầu lưỡi vẫn chạm nướu.",
+  "avoid_vi": "Cuối từ không đọc thành \"u\" hay \"âu\", không bỏ mất âm l và không nhầm với âm n hay r.",
+  "examples": [
+   {
+    "word": "lion",
+    "picture_vi": "khuôn mặt con sư tử có bờm nâu"
+   },
+   {
+    "word": "leaf",
+    "picture_vi": "chiếc lá cây màu xanh"
+   },
+   {
+    "word": "ball",
+    "picture_vi": "quả bóng tròn nhiều màu"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "light",
+    "other": "right",
+    "type": "swap",
+    "contrast": "r"
+   },
+   {
+    "target": "lock",
+    "other": "rock",
+    "type": "swap",
+    "contrast": "r"
+   },
+   {
+    "target": "light",
+    "other": "night",
+    "type": "swap",
+    "contrast": "n"
+   },
+   {
+    "target": "seal",
+    "other": "see",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/006c-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "r",
+  "kind": "consonant",
+  "name_vi": "Âm r",
+  "tip_vi": "Chu môi tròn nhẹ ra trước, hàm hơi mở, cuộn đầu lưỡi lên nhưng không chạm vòm miệng hay răng. Hơi đi êm, lưỡi không rung nhưng cổ họng rung.",
+  "avoid_vi": "Không đọc thành \"d\", \"z\", âm l hay âm r rung đầu lưỡi của tiếng Việt.",
+  "examples": [
+   {
+    "word": "rain",
+    "picture_vi": "đám mây xám với những hạt mưa rơi"
+   },
+   {
+    "word": "rabbit",
+    "picture_vi": "con thỏ trắng có đôi tai dài"
+   },
+   {
+    "word": "road",
+    "picture_vi": "con đường trải nhựa thẳng tắp"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "right",
+    "other": "light",
+    "type": "swap",
+    "contrast": "l"
+   },
+   {
+    "target": "rice",
+    "other": "lice",
+    "type": "swap",
+    "contrast": "l"
+   },
+   {
+    "target": "road",
+    "other": "load",
+    "type": "swap",
+    "contrast": "l"
+   },
+   {
+    "target": "fry",
+    "other": "fly",
+    "type": "swap",
+    "contrast": "l"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0072-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "w",
+  "kind": "consonant",
+  "name_vi": "w (môi tròn lướt)",
+  "tip_vi": "Chu môi tròn chặt như khi sắp đọc chữ u, nâng gốc lưỡi lên cao, hàm hơi hé rồi mở môi nhanh trượt sang nguyên âm tiếp theo; đẩy hơi nhẹ liên tục và cổ họng rung.",
+  "avoid_vi": "Không đọc thành chữ v (răng trên chạm môi dưới) hay gộp thành âm qu kiểu tiếng Việt (như đọc water thành qua-tơ).",
+  "examples": [
+   {
+    "word": "wolf",
+    "picture_vi": "khuôn mặt con sói màu xám"
+   },
+   {
+    "word": "window",
+    "picture_vi": "ô cửa sổ đang mở nhìn ra bầu trời xanh"
+   },
+   {
+    "word": "watch",
+    "picture_vi": "chiếc đồng hồ đeo tay có kim chỉ giờ"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "wet",
+    "other": "vet",
+    "type": "swap",
+    "contrast": "v"
+   },
+   {
+    "target": "west",
+    "other": "vest",
+    "type": "swap",
+    "contrast": "v"
+   },
+   {
+    "target": "wine",
+    "other": "vine",
+    "type": "swap",
+    "contrast": "v"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0077-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "j",
+  "kind": "consonant",
+  "name_vi": "y (âm lướt)",
+  "tip_vi": "Kéo nhẹ khóe miệng sang hai bên, hàm mở nhỏ, nâng phần giữa lưỡi lên gần vòm miệng cứng rồi trượt nhanh sang nguyên âm sau; hơi đi ra đều và cổ họng rung.",
+  "avoid_vi": "Không đọc thành âm d hay gi cứng của tiếng Việt, và không bỏ quên âm lướt đầu từ trong các từ như yes hay yellow.",
+  "examples": [
+   {
+    "word": "yellow",
+    "picture_vi": "quả chanh màu vàng tươi nổi bật"
+   },
+   {
+    "word": "yarn",
+    "picture_vi": "cuộn len màu đỏ tròn"
+   },
+   {
+    "word": "yawn",
+    "picture_vi": "người đang há miệng ngáp buồn ngủ"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "yet",
+    "other": "jet",
+    "type": "swap",
+    "contrast": "dʒ"
+   },
+   {
+    "target": "yam",
+    "other": "jam",
+    "type": "swap",
+    "contrast": "dʒ"
+   },
+   {
+    "target": "yell",
+    "other": "well",
+    "type": "swap",
+    "contrast": "w"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/006a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "i",
+  "kind": "vowel",
+  "name_vi": "i dài (như trong see)",
+  "tip_vi": "Kéo căng môi sang hai bên như đang cười, hàm mở rất hẹp, nâng mặt lưỡi lên cao ở phía trước, đẩy hơi đều giữ âm kéo dài và cổ họng rung.",
+  "avoid_vi": "Không thả lỏng môi hay rút ngắn âm thành âm ngắn như trong sit (seat khác sit, sheep khác ship).",
+  "examples": [
+   {
+    "word": "sheep",
+    "picture_vi": "con cừu trắng đang gặm cỏ trên đồng"
+   },
+   {
+    "word": "tree",
+    "picture_vi": "cái cây xanh tán rộng thân nâu"
+   },
+   {
+    "word": "key",
+    "picture_vi": "chiếc chìa khóa kim loại màu vàng"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "seat",
+    "other": "sit",
+    "type": "swap",
+    "contrast": "ɪ"
+   },
+   {
+    "target": "sheep",
+    "other": "ship",
+    "type": "swap",
+    "contrast": "ɪ"
+   },
+   {
+    "target": "heat",
+    "other": "hit",
+    "type": "swap",
+    "contrast": "ɪ"
+   },
+   {
+    "target": "feel",
+    "other": "fill",
+    "type": "swap",
+    "contrast": "ɪ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0069-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɪ",
+  "kind": "vowel",
+  "name_vi": "i ngắn thả lỏng (như trong sit)",
+  "tip_vi": "Thả lỏng hoàn toàn môi và má, không kéo căng như cười, hàm hơi mở nhẹ, lưỡi ở vị trí trung bình cao phía trước; phát âm ngắn gọn, hơi ra nhẹ và cổ họng rung, nghe nằm giữa chữ i và chữ ê.",
+  "avoid_vi": "Không kéo căng môi và kéo dài thành âm i dài kiểu tiếng Việt (dễ làm sit nghe thành seat, ship nghe thành sheep).",
+  "examples": [
+   {
+    "word": "fish",
+    "picture_vi": "con cá màu cam đang bơi trong nước"
+   },
+   {
+    "word": "ship",
+    "picture_vi": "con tàu lớn chạy trên mặt biển"
+   },
+   {
+    "word": "pig",
+    "picture_vi": "khuôn mặt chú lợn màu hồng"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "sit",
+    "other": "seat",
+    "type": "swap",
+    "contrast": "i"
+   },
+   {
+    "target": "ship",
+    "other": "sheep",
+    "type": "swap",
+    "contrast": "i"
+   },
+   {
+    "target": "hit",
+    "other": "heat",
+    "type": "swap",
+    "contrast": "i"
+   },
+   {
+    "target": "bit",
+    "other": "bet",
+    "type": "swap",
+    "contrast": "ɛ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/026a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "eɪ",
+  "kind": "vowel",
+  "name_vi": "ây (nguyên âm đôi như trong cake)",
+  "tip_vi": "Bắt đầu với hàm mở vừa, môi thả lỏng kéo nhẹ sang ngang, lưỡi ở giữa phía trước như chữ ê rồi nhanh chóng nâng lưỡi cao hơn và khép nhẹ hàm lướt lên chữ i; hơi ra liên tục và cổ họng rung.",
+  "avoid_vi": "Không đọc đứng yên thành một âm ê đơn điệu của tiếng Việt mà thiếu phần lướt lên cuối âm (dễ làm late nghe thành let).",
+  "examples": [
+   {
+    "word": "cake",
+    "picture_vi": "chiếc bánh kem sinh nhật có cắm nến"
+   },
+   {
+    "word": "rain",
+    "picture_vi": "những hạt mưa rơi từ đám mây xám"
+   },
+   {
+    "word": "train",
+    "picture_vi": "đoàn tàu hỏa chạy trên đường ray"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "late",
+    "other": "let",
+    "type": "swap",
+    "contrast": "ɛ"
+   },
+   {
+    "target": "wait",
+    "other": "wet",
+    "type": "swap",
+    "contrast": "ɛ"
+   },
+   {
+    "target": "pain",
+    "other": "pen",
+    "type": "swap",
+    "contrast": "ɛ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0065-026a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɛ",
+  "kind": "vowel",
+  "name_vi": "e ngắn (như trong bed)",
+  "tip_vi": "Hàm dưới mở vừa phải, môi thả lỏng tự nhiên không kéo căng, lưỡi hạ ở mức trung bình phía trước; phát âm ngắn gọn, hơi thoát nhẹ và cổ họng rung.",
+  "avoid_vi": "Không mở miệng quá rộng làm lệch sang âm a bẹt (bed dễ nghe thành bad), cũng không kéo dài lướt thành ây.",
+  "examples": [
+   {
+    "word": "bed",
+    "picture_vi": "chiếc giường ngủ có gối và chăn gọn gàng"
+   },
+   {
+    "word": "pen",
+    "picture_vi": "cây bút mực đặt trên trang giấy"
+   },
+   {
+    "word": "egg",
+    "picture_vi": "quả trứng gà màu trắng đặt trong đĩa"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "bed",
+    "other": "bad",
+    "type": "swap",
+    "contrast": "æ"
+   },
+   {
+    "target": "pen",
+    "other": "pan",
+    "type": "swap",
+    "contrast": "æ"
+   },
+   {
+    "target": "men",
+    "other": "man",
+    "type": "swap",
+    "contrast": "æ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/025b-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "æ",
+  "kind": "vowel",
+  "name_vi": "a bẹt (như trong cat)",
+  "tip_vi": "Mở miệng rộng, hạ thấp hàm dưới rõ rệt, kéo môi sang hai bên, đặt mặt lưỡi thấp và phẳng phía trước; đẩy hơi đều, cổ họng rung, âm nghe nằm giữa chữ a và chữ e.",
+  "avoid_vi": "Không khép miệng đọc thành chữ e thường của tiếng Việt (bad khác bed, man khác men).",
+  "examples": [
+   {
+    "word": "cat",
+    "picture_vi": "con mèo mướp đang ngồi trên thảm"
+   },
+   {
+    "word": "hat",
+    "picture_vi": "chiếc mũ rộng vành đặt trên kệ"
+   },
+   {
+    "word": "bag",
+    "picture_vi": "chiếc túi xách màu nâu có quai"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "bad",
+    "other": "bed",
+    "type": "swap",
+    "contrast": "ɛ"
+   },
+   {
+    "target": "man",
+    "other": "men",
+    "type": "swap",
+    "contrast": "ɛ"
+   },
+   {
+    "target": "pan",
+    "other": "pen",
+    "type": "swap",
+    "contrast": "ɛ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/00e6-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɑ",
+  "kind": "vowel",
+  "name_vi": "a mở sâu (như trong box)",
+  "tip_vi": "Mở miệng rộng theo chiều dọc, hạ thấp hàm dưới hết cỡ, môi thả lỏng không chu tròn, hạ lưỡi thấp và lùi nhẹ về phía sau; hơi ra tự nhiên và cổ họng rung.",
+  "avoid_vi": "Không tròn môi đọc thành chữ o kiểu tiếng Việt khi nhìn thấy mặt chữ o (như đọc hot hay box thành hót, bóc).",
+  "examples": [
+   {
+    "word": "box",
+    "picture_vi": "thùng giấy vuông màu nâu đang mở nắp"
+   },
+   {
+    "word": "clock",
+    "picture_vi": "đồng hồ treo tường hình tròn có hai kim"
+   },
+   {
+    "word": "fox",
+    "picture_vi": "khuôn mặt con cáo màu cam"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "hot",
+    "other": "hat",
+    "type": "swap",
+    "contrast": "æ"
+   },
+   {
+    "target": "lock",
+    "other": "luck",
+    "type": "swap",
+    "contrast": "ʌ"
+   },
+   {
+    "target": "cot",
+    "other": "cut",
+    "type": "swap",
+    "contrast": "ʌ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0251-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɔ",
+  "kind": "vowel",
+  "name_vi": "o tròn mở (như trong ball)",
+  "tip_vi": "Hạ hàm dưới mở rộng vừa, môi chu tròn nhẹ hướng ra trước, kéo thân lưỡi lùi về phía sau và giữ thấp; hơi đi ra đều, kéo dài nhẹ và cổ họng rung.",
+  "avoid_vi": "Không đọc quá ngắn hay khép môi quá chặt thành chữ ô tiếng Việt (caught khác coat, bought khác boat).",
+  "examples": [
+   {
+    "word": "ball",
+    "picture_vi": "quả bóng tròn nhiều màu đang nảy trên sân"
+   },
+   {
+    "word": "dog",
+    "picture_vi": "con chó nhỏ đang ngồi vẫy đuôi"
+   },
+   {
+    "word": "saw",
+    "picture_vi": "chiếc cưa tay lưỡi kim loại có cán gỗ"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "caught",
+    "other": "coat",
+    "type": "swap",
+    "contrast": "oʊ"
+   },
+   {
+    "target": "bought",
+    "other": "boat",
+    "type": "swap",
+    "contrast": "oʊ"
+   },
+   {
+    "target": "ball",
+    "other": "bell",
+    "type": "swap",
+    "contrast": "ɛ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0254-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "oʊ",
+  "kind": "vowel",
+  "name_vi": "âu (nguyên âm đôi như trong boat)",
+  "tip_vi": "Bắt đầu với hàm mở vừa, môi tròn như chữ ô, lưỡi lùi sau rồi khép hàm nhỏ lại và chu môi tròn chặt hơn lướt nhẹ sang chữ u ở cuối; hơi ra liên tục và cổ họng rung.",
+  "avoid_vi": "Không đọc đứng yên thành chữ ô đơn của tiếng Việt mà quên chu môi lướt sang u ở cuối (như đọc boat thành bốt).",
+  "examples": [
+   {
+    "word": "boat",
+    "picture_vi": "chiếc thuyền gỗ nhỏ trôi trên mặt sông"
+   },
+   {
+    "word": "coat",
+    "picture_vi": "chiếc áo khoác dài treo trên móc"
+   },
+   {
+    "word": "nose",
+    "picture_vi": "chiếc mũi nhìn rõ trên khuôn mặt người"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "coat",
+    "other": "caught",
+    "type": "swap",
+    "contrast": "ɔ"
+   },
+   {
+    "target": "boat",
+    "other": "bought",
+    "type": "swap",
+    "contrast": "ɔ"
+   },
+   {
+    "target": "note",
+    "other": "not",
+    "type": "swap",
+    "contrast": "ɑ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/006f-028a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ʊ",
+  "kind": "vowel",
+  "name_vi": "u ngắn thả lỏng (như trong book)",
+  "tip_vi": "Thả lỏng môi và má, chỉ hơi tròn môi nhẹ chứ không chu mạnh ra trước, hàm mở nhỏ, nâng phần sau lưỡi vừa phải; phát âm ngắn gọn, hơi ra nhẹ và cổ họng rung.",
+  "avoid_vi": "Không chu chặt môi và kéo dài thành âm u dài kiểu tiếng Việt (full khác fool, pull khác pool).",
+  "examples": [
+   {
+    "word": "book",
+    "picture_vi": "quyển sách dày đang mở trang trên bàn"
+   },
+   {
+    "word": "foot",
+    "picture_vi": "bàn chân người đang đứng trên nền nhà"
+   },
+   {
+    "word": "cookie",
+    "picture_vi": "chiếc bánh quy tròn có hạt sô-cô-la"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "full",
+    "other": "fool",
+    "type": "swap",
+    "contrast": "u"
+   },
+   {
+    "target": "pull",
+    "other": "pool",
+    "type": "swap",
+    "contrast": "u"
+   },
+   {
+    "target": "look",
+    "other": "luke",
+    "type": "swap",
+    "contrast": "u"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/028a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "u",
+  "kind": "vowel",
+  "name_vi": "u dài căng",
+  "tip_vi": "Chu môi tròn chặt hướng ra trước, hàm hạ nhẹ, gốc lưỡi nâng cao phía sau, đẩy hơi đều và làm rung cổ họng, giữ âm dài.",
+  "avoid_vi": "Không thả lỏng môi hay rút ngắn thành âm u ngắn (fool khác full).",
+  "examples": [
+   {
+    "word": "spoon",
+    "picture_vi": "cái thìa inox đặt trên mặt bàn"
+   },
+   {
+    "word": "moon",
+    "picture_vi": "mặt trăng tròn sáng trên bầu trời đêm"
+   },
+   {
+    "word": "shoe",
+    "picture_vi": "một chiếc giày thể thao"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "fool",
+    "other": "full",
+    "type": "swap",
+    "contrast": "ʊ"
+   },
+   {
+    "target": "pool",
+    "other": "pull",
+    "type": "swap",
+    "contrast": "ʊ"
+   },
+   {
+    "target": "boot",
+    "other": "boat",
+    "type": "swap",
+    "contrast": "oʊ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0075-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ʌ",
+  "kind": "vowel",
+  "name_vi": "â ngắn có trọng âm",
+  "tip_vi": "Miệng mở vừa, hàm hạ nhẹ, môi và lưỡi thả lỏng ở giữa khoang miệng, bật hơi ngắn gọn và làm rung cổ họng. Gần giống âm \"â\" ngắn của tiếng Việt.",
+  "avoid_vi": "Không kéo dài thành \"a\" hay tròn môi thành \"ô\" hoặc \"o\" (cup khác cap, luck khác lock).",
+  "examples": [
+   {
+    "word": "duck",
+    "picture_vi": "con vịt cổ xanh đang đứng"
+   },
+   {
+    "word": "bus",
+    "picture_vi": "chiếc xe buýt đang chạy trên đường phố"
+   },
+   {
+    "word": "sun",
+    "picture_vi": "ông mặt trời tỏa nắng vàng rực rỡ"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "cup",
+    "other": "cap",
+    "type": "swap",
+    "contrast": "æ"
+   },
+   {
+    "target": "hut",
+    "other": "hat",
+    "type": "swap",
+    "contrast": "æ"
+   },
+   {
+    "target": "luck",
+    "other": "lock",
+    "type": "swap",
+    "contrast": "ɑ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/028c-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ə",
+  "kind": "vowel",
+  "name_vi": "ơ lướt không trọng âm",
+  "tip_vi": "Thả lỏng hoàn toàn môi, hàm và lưỡi ở vị trí nghỉ tự nhiên, đẩy luồng hơi rất nhẹ và ngắn, cổ họng rung khẽ để tạo tiếng \"ơ\" mờ lướt nhanh.",
+  "avoid_vi": "Không đọc rõ và nặng theo mặt chữ thành \"a\", \"o\", \"u\" hay \"e\" (như đọc banana thành \"ba-na-na\" đều nhau).",
+  "examples": [
+   {
+    "word": "banana",
+    "picture_vi": "quả chuối chín vàng cong cong"
+   },
+   {
+    "word": "sofa",
+    "picture_vi": "chiếc ghế sofa đặt trong phòng khách"
+   },
+   {
+    "word": "panda",
+    "picture_vi": "con gấu trúc trắng đen đang gặm tre"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "mama",
+    "other": "mommy",
+    "type": "swap",
+    "contrast": "i"
+   },
+   {
+    "target": "tuba",
+    "other": "tuber",
+    "type": "swap",
+    "contrast": "ɚ"
+   },
+   {
+    "target": "soda",
+    "other": "sewed",
+    "type": "drop"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0259-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɚ",
+  "kind": "vowel",
+  "name_vi": "ơ cong lưỡi",
+  "tip_vi": "Hơi tròn môi, hàm mở nhẹ, phát âm \"ơ\" đồng thời cuộn đầu lưỡi lên phía sau mà không chạm vòm miệng, đẩy hơi đều và làm rung cổ họng.",
+  "avoid_vi": "Không bỏ phần cuộn lưỡi chữ r ở giữa hay cuối từ (bird khác bud, driver không đọc thành \"đrai-vơ\").",
+  "examples": [
+   {
+    "word": "bird",
+    "picture_vi": "con chim nhỏ đang đậu trên cành cây"
+   },
+   {
+    "word": "shirt",
+    "picture_vi": "chiếc áo sơ mi treo trên móc"
+   },
+   {
+    "word": "hammer",
+    "picture_vi": "chiếc búa đầu sắt cán gỗ"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "bird",
+    "other": "bud",
+    "type": "swap",
+    "contrast": "ʌ"
+   },
+   {
+    "target": "shirt",
+    "other": "shut",
+    "type": "swap",
+    "contrast": "ʌ"
+   },
+   {
+    "target": "hurt",
+    "other": "hut",
+    "type": "swap",
+    "contrast": "ʌ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/025a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "aɪ",
+  "kind": "vowel",
+  "name_vi": "nguyên âm đôi ai",
+  "tip_vi": "Bắt đầu với hàm hạ rộng và lưỡi nằm thấp như âm \"a\", rồi khép hàm và kéo nhẹ môi sang hai bên, nâng thân lưỡi lên phía trước như \"i\", hơi ra liền mạch và cổ họng rung suốt âm.",
+  "avoid_vi": "Không cắt cụt phần trượt sang \"i\" thành \"a\" đơn hoặc đọc dẹt thành \"ê\" (bike khác bake, bite khác bit).",
+  "examples": [
+   {
+    "word": "bike",
+    "picture_vi": "chiếc xe đạp dựng bên lề đường"
+   },
+   {
+    "word": "kite",
+    "picture_vi": "con diều nhiều màu đang bay trên bầu trời"
+   },
+   {
+    "word": "pie",
+    "picture_vi": "chiếc bánh nướng tròn cắt sẵn một miếng"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "bike",
+    "other": "bake",
+    "type": "swap",
+    "contrast": "eɪ"
+   },
+   {
+    "target": "bite",
+    "other": "bit",
+    "type": "swap",
+    "contrast": "ɪ"
+   },
+   {
+    "target": "kite",
+    "other": "cat",
+    "type": "swap",
+    "contrast": "æ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0061-026a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "aʊ",
+  "kind": "vowel",
+  "name_vi": "nguyên âm đôi ao",
+  "tip_vi": "Mở miệng rộng, hàm hạ thấp và lưỡi đặt thấp ở âm \"a\", sau đó khép hàm dần đồng thời chu tròn môi ra trước, nâng gốc lưỡi lên như \"u\", hơi ra đều và cổ họng rung liên tục.",
+  "avoid_vi": "Không lười chu môi ở cuối âm khiến âm bị dẹt thành \"a\" hoặc nhầm sang \"ô\" (loud khác load, now khác no).",
+  "examples": [
+   {
+    "word": "house",
+    "picture_vi": "ngôi nhà có mái ngói đỏ và ống khói"
+   },
+   {
+    "word": "cow",
+    "picture_vi": "con bò sữa đang gặm cỏ trên đồng"
+   },
+   {
+    "word": "cloud",
+    "picture_vi": "đám mây trắng bồng bềnh trên trời xanh"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "loud",
+    "other": "load",
+    "type": "swap",
+    "contrast": "oʊ"
+   },
+   {
+    "target": "now",
+    "other": "no",
+    "type": "swap",
+    "contrast": "oʊ"
+   },
+   {
+    "target": "found",
+    "other": "find",
+    "type": "swap",
+    "contrast": "aɪ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0061-028a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɔɪ",
+  "kind": "vowel",
+  "name_vi": "nguyên âm đôi oi",
+  "tip_vi": "Bắt đầu với môi tròn và hàm mở vừa như âm \"o\", gốc lưỡi kéo lùi, rồi nhanh chóng mở rộng khóe môi sang hai bên và nâng lưỡi lên trước như \"i\", hơi ra mượt và cổ họng rung suốt âm.",
+  "avoid_vi": "Không trượt quá nhanh làm mất phần tròn môi \"o\" ở đầu, khiến từ nghe gần giống \"ai\" hay \"ô\" (boy khác buy, coin khác cone).",
+  "examples": [
+   {
+    "word": "boy",
+    "picture_vi": "cậu bé đang cười tươi vẫy tay"
+   },
+   {
+    "word": "coin",
+    "picture_vi": "đồng tiền xu kim loại màu vàng"
+   },
+   {
+    "word": "toilet",
+    "picture_vi": "chiếc bồn cầu sứ trắng"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "boy",
+    "other": "buy",
+    "type": "swap",
+    "contrast": "aɪ"
+   },
+   {
+    "target": "toy",
+    "other": "tie",
+    "type": "swap",
+    "contrast": "aɪ"
+   },
+   {
+    "target": "coin",
+    "other": "cone",
+    "type": "swap",
+    "contrast": "oʊ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0254-026a-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɪr",
+  "kind": "vowel",
+  "name_vi": "i-ơ cong lưỡi",
+  "tip_vi": "Miệng hơi mở, môi thả lỏng kéo nhẹ sang hai bên ở vị trí \"i\" ngắn, rồi hơi chu môi và cuộn đầu lưỡi lên phía sau không chạm vòm miệng, giữ hơi đều và cổ họng rung.",
+  "avoid_vi": "Không đọc thành \"ia\" tiếng Việt rồi bỏ âm r cuối (beer khác bee, ear khác air).",
+  "examples": [
+   {
+    "word": "ear",
+    "picture_vi": "chiếc tai người vẽ cận cảnh"
+   },
+   {
+    "word": "deer",
+    "picture_vi": "con hươu có cặp sừng nhánh trên đầu"
+   },
+   {
+    "word": "beer",
+    "picture_vi": "ly bia vàng đầy bọt trắng có quai cầm"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "beer",
+    "other": "bear",
+    "type": "swap",
+    "contrast": "ɛr"
+   },
+   {
+    "target": "ear",
+    "other": "air",
+    "type": "swap",
+    "contrast": "ɛr"
+   },
+   {
+    "target": "beer",
+    "other": "bee",
+    "type": "swap",
+    "contrast": "i"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/026a-0072-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɛr",
+  "kind": "vowel",
+  "name_vi": "e-ơ cong lưỡi",
+  "tip_vi": "Mở miệng vừa, hàm hạ nhẹ và lưỡi đặt phía trước như âm \"e\", sau đó hơi chu môi và cuộn đầu lưỡi lên phía sau không chạm vòm miệng, đẩy hơi liền mạch và làm rung cổ họng.",
+  "avoid_vi": "Không đọc thành \"e\" trần hay \"e-a\" bỏ âm r cuối (pear khác pay, bear khác beer).",
+  "examples": [
+   {
+    "word": "chair",
+    "picture_vi": "chiếc ghế gỗ có tựa lưng"
+   },
+   {
+    "word": "bear",
+    "picture_vi": "con gấu nâu to đang đứng"
+   },
+   {
+    "word": "pear",
+    "picture_vi": "quả lê màu xanh vàng có cuống"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "bear",
+    "other": "beer",
+    "type": "swap",
+    "contrast": "ɪr"
+   },
+   {
+    "target": "care",
+    "other": "car",
+    "type": "swap",
+    "contrast": "ɑr"
+   },
+   {
+    "target": "pear",
+    "other": "pay",
+    "type": "swap",
+    "contrast": "eɪ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/025b-0072-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɑr",
+  "kind": "vowel",
+  "name_vi": "a cong lưỡi",
+  "tip_vi": "Hạ hàm mở miệng rộng như âm \"a\" sâu trong họng, rồi thu nhẹ môi và cuộn đầu lưỡi lên phía sau không chạm vòm miệng, đẩy hơi đều và làm rung cổ họng.",
+  "avoid_vi": "Không bỏ phần cuộn lưỡi chữ r ở cuối khiến âm thành \"a\" thường (heart khác hot, car khác core).",
+  "examples": [
+   {
+    "word": "car",
+    "picture_vi": "chiếc ô tô con màu đỏ đang đậu"
+   },
+   {
+    "word": "star",
+    "picture_vi": "ngôi sao vàng năm cánh tỏa sáng"
+   },
+   {
+    "word": "heart",
+    "picture_vi": "hình trái tim màu đỏ"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "car",
+    "other": "core",
+    "type": "swap",
+    "contrast": "ɔr"
+   },
+   {
+    "target": "heart",
+    "other": "hot",
+    "type": "swap",
+    "contrast": "ɑ"
+   },
+   {
+    "target": "park",
+    "other": "pork",
+    "type": "swap",
+    "contrast": "ɔr"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0251-0072-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ },
+ {
+  "ipa": "ɔr",
+  "kind": "vowel",
+  "name_vi": "o cong lưỡi",
+  "tip_vi": "Chu môi tròn vừa, hàm mở nhẹ như âm \"o\", đồng thời kéo lưỡi lùi và cuộn đầu lưỡi lên phía sau không chạm vòm miệng, giữ hơi đều và làm rung cổ họng.",
+  "avoid_vi": "Không bỏ âm r cuối thành \"o\" hay \"ô\" trần (door khác dough, pork khác park).",
+  "examples": [
+   {
+    "word": "door",
+    "picture_vi": "cánh cửa gỗ mở hé có tay nắm tròn"
+   },
+   {
+    "word": "corn",
+    "picture_vi": "bắp ngô vàng còn bẹ lá xanh"
+   },
+   {
+    "word": "horse",
+    "picture_vi": "con ngựa nâu đang phi trên đồng cỏ"
+   }
+  ],
+  "pairs": [
+   {
+    "target": "core",
+    "other": "car",
+    "type": "swap",
+    "contrast": "ɑr"
+   },
+   {
+    "target": "pork",
+    "other": "park",
+    "type": "swap",
+    "contrast": "ɑr"
+   },
+   {
+    "target": "door",
+    "other": "dough",
+    "type": "swap",
+    "contrast": "oʊ"
+   }
+  ],
+  "mouth": {
+   "url": "curriculum/native/s1/media/mouth/0254-0072-side.svg",
+   "license": "Tự vẽ trong dự án"
+  }
+ }
+]

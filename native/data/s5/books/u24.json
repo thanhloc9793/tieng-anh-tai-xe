@@ -1,0 +1,611 @@
+{
+ "unit": 24,
+ "title": "When the Sea Pulls Back",
+ "kind": "Nature nonfiction",
+ "names": [],
+ "keys": [
+  "Water left between rocks",
+  "Hermit crabs borrow shells",
+  "Shore crabs hide",
+  "Shallow pools warm faster",
+  "Mussels hold on",
+  "Sea stars eat mussels",
+  "Rising tide brings food",
+  "Leave shells in place"
+ ],
+ "journal": [
+  "Write two or three sentences about how a tide pool forms.",
+  "Where do you wait when you have time between drives in your city? What makes it a good spot?",
+  "On a hot day, which pool would you watch first? Describe what you might see there.",
+  "When you drive for work in your city, where do you like to stop for lunch? Describe what you eat and why you go there."
+ ],
+ "opinion": [
+  "Do you think a small tide pool could hold your attention for an hour? Why?",
+  "Do you think finding a new shell is the hardest part of a hermit crab’s life? Why?",
+  "If you were a small crab, would you spend the hottest part of the day in deep water or under a wet rock? Why?",
+  "Would you stay to watch a sea star eat, even if it took a long time? Why?"
+ ],
+ "summary_prompt": "Retell the whole book in your own words, from the moment the tide goes out until the sea covers the pool again.",
+ "model_summary": "When the tide goes out, some seawater stays in low places between the rocks. These small pools are full of life. A hermit crab wears an empty shell to protect its soft body. A shore crab can hide under a rock. A shallow pool can get warm fast in the sun. Mussels hold on to rocks with strong threads and close their shells when the water drops. When they are under water, they take tiny bits of food from it. A sea star uses its tiny feet to pull a mussel shell open and eat the animal inside. When the tide comes back, it brings cooler water and more food. Visitors can watch the pool and leave its animals and shells in place.",
+ "chapters": [
+  {
+   "id": "s5-u24-c1",
+   "n": 1,
+   "title": "The Sea Leaves a Pool",
+   "pages": [
+    {
+     "text": "“Do you see anything?”\n“Wait. That stone just moved.”\nImagine you and a friend are standing beside a pool on a rocky shore. You both bend down. A little gray thing on the bottom has stopped moving. There are three gray stones near it, all about the same size. You were sure you knew which one had moved.\n“Which one was it?” your friend asks.\n“The one by the dark line. I think.”\nYou wait for it to move again. A drop falls from the rock above the pool. The drop makes a ring that grows wider and wider. When the water goes still again, the gray thing is in the same place.\nFarther out, a wave breaks with a sound like a long breath. Earlier, waves rolled right over the place where you are standing. Now there is a stretch of wet rock between you and the sea. The pool at your feet is part of the water that stayed behind.\nYour friend starts to stand up. Then you both see a thin line in the sand behind the gray thing."
+    },
+    {
+     "text": "From a dry rock, you can see how the pool was made. The rocks around it are high on three sides. One end is low and open toward the sea. When the sea was higher, water could come in over that low end. As the water level fell, less and less water came in. Then the sea fell below the opening. There was still water in the low place between the rocks, and there it stayed.\nThe slow rise and fall of the sea is called the tide. When people say the tide is going out, they mean the water level is falling. A wave can still run up the shore then. Watch where several waves end, and you may see that, over time, they reach less far up the rocks.\nBelow you, a little stream runs out of a second pool. That pool is still losing water through a space between two rocks. The pool with the gray thing has already stopped losing water that way. A dry band of rock now lies between its low end and the nearest water moving toward the sea."
+    },
+    {
+     "text": "You go back to the first pool and follow its edge with your eyes. At the open end, there is a patch of pale sand. A little farther along, a dark red piece of seaweed lies flat under the water. When a drop lands near it, one end lifts and falls. The gray thing is on the sand just past it.\nOn the far side, the rock bends down into the pool. There is a crack right where rock and water meet. You move to a dry spot where you can see into it. At first, all you see is a black line. After a moment, you can make out three little shells on the wall of the crack. One is so small that you could cover it with the tip of a finger.\nA wet crack can hold water after the sea has gone. On the flat rock beside it, the sun is already drying the high spots. Down inside the crack, the rock is still dark and wet. A small animal could spend the hours before the sea comes back right there."
+    },
+    {
+     "text": "Near the crack are several hard white bumps. They look like tiny hills with flat tops. Each one has a little opening at the top. These are barnacles. The white part is a hard cover. A small animal lives inside and can close the opening when the water goes away.\n“Look at that one,” your friend says.\nYou look where your friend is pointing. A small dark shell sits under the edge of a rock, just below the water. At first it looks like one of the bumps. Then a soft part comes out from under the shell and moves along the rock. The shell goes with it. You are looking at a snail.\nYou pick a little white spot on the rock just ahead of the snail and wait to see if it will get there. A drop hits the pool and breaks up your view. When you can see clearly again, the snail has gone right over the spot. Now you can see the white mark behind it.\nYou turn back to the gray thing. If it moves again, you want to see how."
+    },
+    {
+     "text": "You sit beside the pool where you can see the gray thing from the side. From here, the line behind it is easier to see. It starts beside a round pebble and ends just under the gray thing. You choose the pebble as a mark, the way you chose the white spot when you watched the snail.\nThe two of you wait. A thin piece of seaweed drifts by, and a small ring spreads across the pool. Then the surface goes still. For a few seconds you can see every little stone on the bottom. That is when the gray thing moves again.\nIt goes about as far as the width of your little finger. The pale sand behind it is a little darker where it passed. You can still see the pebble, and you can see that there is more space between it and the gray thing now.\n“You saw it that time?” your friend asks.\n“Yeah. And look at the new line.”\nBefore either of you can get a better look, the gray thing stops at the mouth of another crack."
+    },
+    {
+     "text": "This crack is wider than the first one, and its top hangs out over the water. The gray thing sits halfway under that dark edge. A little light reaches its back. You can see a curved line there, like a line on some of the empty shells higher up the shore.\n“Maybe it’s a shell,” you say.\nYour friend leans closer. “Can you see under it?”\nFrom where you are, you can see the sand right up to the shell. Then the sand goes dark under the rock. If anything is under there, it is keeping very still.\nYou let your eyes go around the pool one more time. You find the wet crack with the little shells, the white barnacles beside it, and the snail, which has almost reached the next bend in the rock. You wonder how often you would have walked past a pool like this without stopping. From up on the shore, all you could see was a bit of seawater between two rocks.\nThen your friend puts a hand on your arm. The shell is coming out of the crack."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "tide",
+     "def": "The slow rise and fall of the sea."
+    },
+    {
+     "word": "seaweed",
+     "def": "Something that grows like a plant in the sea."
+    },
+    {
+     "word": "barnacle",
+     "def": "A small sea animal with a hard cover that stays fixed to a rock or another surface."
+    },
+    {
+     "word": "snail",
+     "def": "A small, soft animal that moves slowly and carries a shell on its back."
+    },
+    {
+     "word": "pebble",
+     "def": "A small stone, often smooth and round."
+    },
+    {
+     "word": "seawater",
+     "def": "Salt water from the sea."
+    }
+   ],
+   "read_aloud": "The two of you wait. A thin piece of seaweed drifts by, and a small ring spreads across the pool. Then the surface goes still. For a few seconds you can see every little stone on the bottom. That is when the gray thing moves again.",
+   "questions": [
+    {
+     "q": "Where did water stay as the sea went out?",
+     "choices": [
+      "On top of a dry rock",
+      "In a low place between rocks",
+      "High on the shore",
+      "In the sand above the rocks"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens to the sea level when the tide goes out?",
+     "choices": [
+      "It rises.",
+      "It stays the same.",
+      "It rises at every wave.",
+      "It falls."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the visitors see on the wall of the first crack?",
+     "choices": [
+      "Three little shells",
+      "A line in the sand",
+      "A round pebble",
+      "A piece of red seaweed"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What can a barnacle close when the water goes away?",
+     "choices": [
+      "A crack in the rock",
+      "The edge of the pool",
+      "The opening in its cover",
+      "A hole in the sand"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the visitor choose a pebble as a mark?",
+     "choices": [
+      "To find the snail again",
+      "To see if the gray thing moved",
+      "To see how deep the pool was",
+      "To find the edge of the sea"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The gray thing moves",
+    "Sea level falls",
+    "Water stays between rocks",
+    "Shells in a crack",
+    "Barnacles and a snail",
+    "A new line appears"
+   ],
+   "dictation": [
+    "A drop falls from the rock above the pool.",
+    "The slow rise and fall of the sea is called the tide.",
+    "The shell is coming out of the crack."
+   ]
+  },
+  {
+   "id": "s5-u24-c2",
+   "n": 2,
+   "title": "A Shell with Legs",
+   "pages": [
+    {
+     "text": "“Wait. That stone just moved.”\n“Where?”\n“Right by the crack. Look at the little dark one.”\nWe lean over the pool. For a while, all we see is a small shell with a pale line around it. Then two thin legs come out of the opening. More legs follow. The shell tips to one side and starts up the rock.\n“Is that a snail?”\n“Look at the legs. I think it's a crab.”\nIt is a hermit crab. It walks with the shell on its back. When it stops, the shell stays up for a second. Then it comes down against the rock with a tiny tap. The crab pulls its legs inside. Now it looks just like an empty shell again.\nWe stay still. A little water runs down the rock and into the pool. One leg comes out. Then another. The crab takes a few steps along the edge of the crack. This time we can see where its legs go. They reach out from the wide end of the shell.\nThe legs are easy to see now. Near the front of the crab, we can also see a pair of claws. A claw can close around a piece of food or pinch something that gets too close. When the crab draws back into its shell, the legs and claws go in after it."
+    },
+    {
+     "text": "“Did it make that shell?”\n“No. A snail made it.”\nThe snail once lived inside the shell. After the snail died, its hard shell was left behind. At some point, this crab found the empty shell and moved in.\nThe front of a hermit crab is hard, but the back of its body is soft. That soft part bends around inside the shell. A pair of small legs helps it hold on from the inside. When the crab walks, the shell goes with it. When a hungry fish comes close, the crab can pull back into the hard shell.\nThe crab in our pool comes out a little farther. Its legs touch the rock again, but we still can't see the soft part of its body.\nAs the crab grows, the old snail shell stays the same size. Think about what happens when your feet grow and your shoes stay the same. At first, you can still get your feet in. After a while, there just isn't enough room. A hermit crab can have the same problem with its shell."
+    },
+    {
+     "text": "It needs to find a bigger empty shell. But size isn't the only thing that matters. The opening has to be wide enough for the crab to get inside. A shell that's much too big may be hard to carry over the rocks. An opening that's too small will be hard to get through, even if there is room farther inside.\nThere are three shells near the edge of the pool. One lies on its side. We can see right into it. Another has its opening down against the rock. A snail is slowly moving in the third one.\n“Which one would the crab pick?”\n“We can tell one thing already. That snail is still using its shell.”\nIf a hermit crab finds an empty shell, it may feel around the opening with its legs and claws. It can turn the shell over, too. If it tries the shell, it pulls the back of its body out of the old one and slips it into the new one. That move can be quick. For a moment, there is nothing hard over the soft part of its body."
+    },
+    {
+     "text": "The crab may move back into its old shell if the new one doesn't fit well. If the new shell fits, the crab can walk away in it. The old shell may be just the right size for a smaller crab.\nWe don't see a move like that today. Our crab walks right past the shell on its side. It stops where the rock drops into deeper water. For a moment, we can still see its legs through the water. Then the shell slides out of sight.\nWe wait for it to come back. While we watch, something flat and dark moves at the far edge of the pool.\n“There's another one. By that big rock.”\nThis crab is wider than the first one. We can see the hard top of its body and the legs sticking out on both sides. It is a shore crab. It takes two quick steps sideways and stops with one claw held out in front.\nA little water moves across the pool. The crab takes off again. Its legs move so fast that it's hard to follow them. It reaches the big rock and slips into a low space under it. All we can see now is the tip of a claw. Then that goes in, too."
+    },
+    {
+     "text": "The shore crab has a hard cover that is part of its own body. It can still get hurt, and other animals can still eat it. Under the rock, its wide body is hard to see and harder to reach. The shade and wet rock also help keep it cool and wet while the sea is out.\nA thin line of water runs out from under the rock. We watch that line for a while, but the crab stays inside.\nThe snail shell and the space under the rock are both kinds of shelter. The hermit crab can carry its shelter across the pool. If something comes near, the crab can pull inside almost anywhere. The shore crab can run under a rock and fit its flat body into a space that looks too low from where we sit.\n“Think it's still under there?”\n“Probably. Look just to the left of that wet line.”\nThere's a small dark space there. As we look, one leg comes into view. It rests against the rock for a moment and then moves back. We leave the rock in place and watch from where we are.\nOn the other side of the pool, a small shell comes into view under the water. It could be the same one we saw before. It stops beside a crack. This time we know where to look. Two legs come out of the opening and touch the rock. The shell lifts, and the crab walks on with its shelter on its back."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "hermit crab",
+     "def": "a crab that lives in an empty snail shell"
+    },
+    {
+     "word": "claw",
+     "def": "a hard part that a crab can open and close to hold things"
+    },
+    {
+     "word": "pinch",
+     "def": "to press something between two hard parts or two fingers"
+    },
+    {
+     "word": "shore crab",
+     "def": "a crab that lives near the edge of the sea"
+    },
+    {
+     "word": "shelter",
+     "def": "a place or cover that helps keep someone or something safe"
+    }
+   ],
+   "read_aloud": "We lean over the pool. For a while, all we see is a small shell with a pale line around it. Then two thin legs come out of the opening. More legs follow. The shell tips to one side and starts up the rock.",
+   "questions": [
+    {
+     "q": "What comes out of the moving shell first?",
+     "choices": [
+      "A fish",
+      "Two thin legs",
+      "A small snail",
+      "A bit of seaweed"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who made the shell the hermit crab carries?",
+     "choices": [
+      "A shore crab",
+      "A fish",
+      "The hermit crab",
+      "A snail"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does the hermit crab need a bigger shell as it grows?",
+     "choices": [
+      "Its old shell stays the same size",
+      "Its old shell gets too cold",
+      "Its old shell fills with food",
+      "Its old shell gets wider"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does the shore crab go when it runs away?",
+     "choices": [
+      "Into a snail shell",
+      "Up the side of the pool",
+      "Under a big rock",
+      "Onto a dry stone"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which shelter moves with the animal?",
+     "choices": [
+      "The big rock",
+      "The hermit crab's shell",
+      "The wet crack",
+      "The low space under the rock"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Legs leave the shell",
+    "A snail’s old shell",
+    "Cover for soft body",
+    "Finding a bigger shell",
+    "Shore crab goes sideways",
+    "Two kinds of shelter"
+   ],
+   "dictation": [
+    "Then two thin legs come out of the opening.",
+    "A thin line of water runs out from under the rock.",
+    "It reaches the big rock and slips into a low space under it."
+   ]
+  },
+  {
+   "id": "s5-u24-c3",
+   "n": 3,
+   "title": "A Hot Hour in the Sun",
+   "pages": [
+    {
+     "text": "An hour ago, the sea covered these rocks. Now the tide is out, and the sun shines right down into the pool where we saw the hermit crab. A line of wet rock shows how high the water was. Above that line, the rock is already dry.\n“Look over here,” your friend says. “There’s another pool.”\nIt lies behind a high rock, out of the sun. You can see the bottom of the first pool as easily as you can see the bottom of a plate. In the second pool, the sides go down into dark water. A little fish swims past, turns, and is gone from sight.\n“Which pool do you think is warmer?” you ask.\n“The one in the sun. I’d pick that one if I wanted a warm bath.”\nYou put a finger into each pool, at the edge where there are no animals. The water in the sun feels warmer. The other pool feels cool. The sun is part of the answer, and the shape of each pool matters too.\nThe first pool is shallow. There are places where the water would hardly cover your toes. The second pool holds much more water. You can see the difference where the rock drops away at the edge."
+    },
+    {
+     "text": "Think of two cups that are the same size. One has just a little water in it. The other is full. If the sun gives both cups the same amount of heat, the little bit of water warms faster. In the full cup, there is more water to warm.\nIn the shallow pool, the sun warms the water and the rocks around it. The warm rock can give some of that heat to the water. In the deeper pool, the high rock blocks the sun for part of the day. We say the pool is in the shade. With less light falling on it, the water warms more slowly.\n“Will it stay cool all day?” your friend asks.\n“Come back a little later and see where the shade is.”\nAs the sun moves across the sky, the shade moves too.\nBetween the two pools is a wide, flat rock. From where you stand, it looks dry all over. But when you bend down, you can see a dark line in it. The line is a crack, a narrow break in the rock. You look into one end. A drop of water shines deep inside."
+    },
+    {
+     "text": "Then two legs move. They belong to a little shore crab. It slips farther in, and you lose sight of it.\n“Where did it go?” your friend asks.\n“Right under that edge. See the drop of water?”\nThe sides of the crack block some of the sun, and there is less wind inside. A thin layer of water can dry fast on the open rock. Down in the crack, the rock can stay damp for much longer. That makes it a good place for a little crab to wait. It can stay wet and cool there until the sea comes back. From above, all you can see is a dark line.\nAt the far end of the flat rock, you see a group of dark shells. They are packed so close together that you could hardly put a finger between them. A few have fine lines that catch the light.\n“Are they all empty?” your friend asks.\n“Look at the ones down by the water.”\nA small wave runs along the foot of the rock. For a moment, water covers the lowest shells. When it runs away, the shells are still in the same places. These animals are mussels. Each mussel has two hard sides to its shell, and its soft body is inside."
+    },
+    {
+     "text": "Look where two of the shells meet the rock. You may see a few thin lines, like short hairs. Each line is a thread that a mussel makes. One end sticks to the rock, and the other end is joined to the mussel. The threads are thin and strong. Several threads together can hold a mussel in place when a wave hits the rock.\nThe wave leaves a bright drop of water on one shell. You watch it slip down the side and fall. Most of the mussels here are above the water now. You can see a line down the edge of each shell where its two sides meet. The two sides fit together so well that you can hardly see a space between them.\n“Can it open that shell again?” your friend asks.\n“Yes. Watch one that’s still under water. You might see a little space open up.”\nWhen the tide drops and leaves a mussel in the air, it can pull the two sides of its shell together. A strong muscle inside holds them shut. A little seawater stays inside the closed shell. That water helps keep the soft body wet until the tide comes back."
+    },
+    {
+     "text": "A mussel may have to wait for hours. The rock around it can dry in the sun while the inside of its shell stays wet. From where you sit, it looks as if nothing is happening.\nBefore you leave, you go back to the place where you stood between the two pools. The sun still shines on the shallow one. But now there is a bright patch on the wall of the deeper pool. The line between sun and shade has moved since you first saw the little fish.\n“Do you think the crab is still in there?” your friend asks.\nYou both look at the crack. The drop of water is harder to see from this side, so you move your head a little. There it is. You wait for a leg to move, but the crab stays out of sight.\nDown on the rock, the mussels are still holding on. Some have water around them. Others have only the little bit they closed inside their shells. From a few steps away, it all looks like one flat rock with some water on it. Now you can point out a whole set of places to spend a hot hour. You point at the crack first. That dark line is where you saw two legs and then nothing at all."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shallow",
+     "def": "With only a short way from the top of the water to the bottom."
+    },
+    {
+     "word": "shade",
+     "def": "A place where something keeps the sun from shining on you."
+    },
+    {
+     "word": "crack",
+     "def": "A thin break in something hard."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "mussel",
+     "def": "A small animal with a shell made of two hard parts. Many live in the sea and hold on to rocks."
+    },
+    {
+     "word": "thread",
+     "def": "A very thin line of something, like a very fine string."
+    },
+    {
+     "word": "muscle",
+     "def": "A part inside a body that pulls to make something move or hold it in place."
+    }
+   ],
+   "read_aloud": "Think of two cups that are the same size. One has just a little water in it. The other is full. If the sun gives both cups the same amount of heat, the little bit of water warms faster. In the full cup, there is more water to warm.",
+   "questions": [
+    {
+     "q": "Which pool feels warmer at first?",
+     "choices": [
+      "The pool behind the high rock",
+      "The shallow pool in the sun",
+      "The pool with the little fish",
+      "Both feel the same"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the little bit of water in the cup warm faster?",
+     "choices": [
+      "The cup is larger",
+      "The water is darker",
+      "The cup is in the shade",
+      "There is less water to warm"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why is the crack a good place for the crab to wait?",
+     "choices": [
+      "It can stay wet and cool there",
+      "A fish brings it food there",
+      "The sun warms it faster there",
+      "The crack is full of shells"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What helps a mussel hold on when a wave hits?",
+     "choices": [
+      "Its little legs",
+      "The drop on its shell",
+      "The strong threads it makes",
+      "The water inside its shell"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does a mussel close its shell when the tide drops?",
+     "choices": [
+      "To catch a wave",
+      "To keep its soft body wet",
+      "To move to another rock",
+      "To let the sun warm it"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Two different pools",
+    "Less water warms faster",
+    "Shade behind the rock",
+    "Crab in a damp crack",
+    "Mussels hold on with threads",
+    "Closed shells keep water"
+   ],
+   "dictation": [
+    "In the full cup, there is more water to warm.",
+    "The sides of the crack block some of the sun, and there is less wind inside.",
+    "A little seawater stays inside the closed shell."
+   ]
+  },
+  {
+   "id": "s5-u24-c4",
+   "n": 4,
+   "title": "Dinner on a Rock",
+   "pages": [
+    {
+     "text": "The tide is still out. On the rock above the pool, the mussels have shut their shells. A little lower down, the mussels are still under water. Put your face close to the pool and look at the place where the rock goes dark. Some of those shells are open a little.\n“Are they waiting for something?” you ask.\n“For dinner, maybe.”\n“What could they catch with their shells open that much?”\nAs you watch, a small bit of seaweed goes by. It gets caught on the rock, comes loose, and goes by again. The mussels let it pass. The things they eat are so small that you could look right at the water and miss them.\nSome of their food is plankton. That is the name for living things that go where the water takes them. Much of the plankton in the pool is too small for you to see. One drop of water can look empty and still have food in it. And there is a way for a mussel to get that food without ever leaving its rock."
+    },
+    {
+     "text": "Look at one mussel with a little space between the two sides of its shell. Water goes in near one end. Inside, it passes over soft parts called gills. The gills help the mussel get what it needs to breathe. They also catch tiny bits of food. The food goes to the mussel's mouth, and the water goes out through another opening.\nWhen a mussel takes food out of the water this way, we say it filters the water. Think of what happens when you wash rice in a bowl and pour the water through a tool with small holes. The water goes through, and the rice stays behind. A mussel's gills catch things much smaller than a piece of rice.\n“So that one could be eating right now?”\n“Yes. See how its shell stays a little open?”\nIt's easy to watch a mussel and think that nothing is going on. Now look at the whole group under the water. Each one with an open shell can take in water and catch its own food. The rock is a busy place at dinner time."
+    },
+    {
+     "text": "As you watch the mussels, you see something pale on the rock below them. At first it looks like part of the rock. Then the tip of one arm bends over a bump. Another arm comes into view. A sea star is making its way up the side of the pool.\n“Is it walking?”\n“Look under that arm. Can you see what's moving?”\nFor a moment, the arm lifts just enough to show two rows of little feet. They are called tube feet. A tube foot can reach out, hold on, and let go. Water inside the sea star helps it move its feet. As some feet reach for a place to hold, others are already pulling. The sea star moves a little farther up the rock.\nYou look away for a moment to watch a shore crab cross the pool. When you look back, the sea star has reached the first mussels. One arm goes over a shell. Then another arm comes around the other side. You wait for the sea star to go on up the rock. It stays where it is."
+    },
+    {
+     "text": "The mussel shuts its shell tight. It has a strong muscle inside that pulls the two sides together. The sea star has to get past those hard sides to reach the soft body inside.\n“Can it really open that?”\n“Let's watch the edge of the shell.”\nSome of the sea star's feet hold one side of the shell. Some hold the other side. The feet pull the two sides away from each other. One little foot could never do the job by itself. With many feet pulling together, the sea star can keep pulling for a long time.\nFor a while the shell looks just as it did when it closed. You look at the dark line where the two sides meet. Then you look at the sea star's arms. They have hardly moved. It would be easy to get up and leave right now.\nThen the mussel's muscle begins to tire. A thin space opens between the two sides of the shell. The sea star keeps its feet in place. That little opening is all it needs.\nYou lean closer. There is room for a little water to pass between the two sides of the shell. There is hardly room for anything else."
+    },
+    {
+     "text": "“How does the sea star get the mussel out?”\n“Watch the space where the shell opened.”\nThe sea star's mouth is under the middle of its body. You might think it would bring dinner to its mouth, the way you do. This sea star sends part of its stomach out through its mouth. The stomach is the part of the body that breaks food down. Part of it slips through the small opening in the mussel's shell. There it begins to break down the soft body of the mussel. The sea star takes in the food and brings its stomach back inside.\nFrom where you sit, the sea star's arms hide most of this. You can see a few feet at the edge of one arm. They still have a good hold on the shell. You saw feet like these help the sea star climb the rock. Now those same little feet are helping it eat.\nWhen the sea star has finished eating, its feet let go of the shell. One arm reaches over bare rock. Then the body follows. You can see the shell it leaves behind. The two sides are still joined at one end, and there is an open space between them."
+    },
+    {
+     "text": "“Look,” you say. “It left the shell right where it found it.”\nThe other mussels are still there, too. Look a little farther down the rock. You can see a mussel with its shell open just a bit. Water still moves past it. A bit of food may go in, get caught on the gills, and go to the mussel's mouth.\nYou saw two animals get dinner on the same rock. One stayed in place and let its food come to it in the water. The other walked up the rock and held its dinner with rows of little feet.\nA sound from farther down the shore makes you look up. A wave has reached a rock that was dry when you got here. Soon more water will come into the pool."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "plankton",
+     "def": "Living things that go where the water takes them. Many are too small to see."
+    },
+    {
+     "word": "gills",
+     "def": "Body parts that help an animal get what it needs to breathe from water."
+    },
+    {
+     "word": "filter",
+     "def": "To take small bits out of water as it passes through something."
+    },
+    {
+     "word": "sea star",
+     "def": "A sea animal with arms that reach out from the middle of its body."
+    },
+    {
+     "word": "tube feet",
+     "def": "The tiny feet under a sea star's arms that help it move and hold on."
+    },
+    {
+     "word": "stomach",
+     "def": "The part of the body that breaks food down."
+    }
+   ],
+   "read_aloud": "For a moment, the arm lifts just enough to show two rows of little feet. They are called tube feet. A tube foot can reach out, hold on, and let go. Water inside the sea star helps it move its feet. As some feet reach for a place to hold, others are already pulling.",
+   "questions": [
+    {
+     "q": "Where does a mussel get its food?",
+     "choices": [
+      "From the dry rock",
+      "From the water",
+      "From its shell",
+      "From the sand"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What catches tiny bits of food inside a mussel?",
+     "choices": [
+      "Its shell",
+      "Its mouth",
+      "Its strong threads",
+      "Its gills"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What helps the sea star move up the rock?",
+     "choices": [
+      "Its tube feet",
+      "A passing wave",
+      "A shore crab",
+      "A bit of seaweed"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the sea star open the mussel's shell?",
+     "choices": [
+      "It bites the edge",
+      "It drops the shell",
+      "It pulls both sides",
+      "It hits the shell"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What goes through the small opening in the shell?",
+     "choices": [
+      "The sea star's whole body",
+      "Part of its stomach",
+      "One of its arms",
+      "Its mouth"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Food in water",
+    "Gills catch food",
+    "Sea star climbs",
+    "Feet pull the shell",
+    "Stomach slips inside",
+    "Empty shell stays"
+   ],
+   "dictation": [
+    "One drop of water can look empty and still have food in it.",
+    "For a moment, the arm lifts just enough to show two rows of little feet.",
+    "A thin space opens between the two sides of the shell."
+   ]
+  },
+  {
+   "id": "s5-u24-c5",
+   "n": 5,
+   "title": "The Sea Comes Back",
+   "pages": [
+    {
+     "text": "For a long time, the sea has been far enough away that you can hear a drop of water fall from one rock to the next. Now there is another sound. You hear it once, then again a little closer.\n“Is the sea coming back?” your friend asks.\n“See that dark line on the rock? A wave just reached it.”\nYou take one last look into the pool and walk back to dry ground. From there, you can see the whole pool and the low rocks between it and the sea. The tide is coming in. Each wave is a little different. One falls back far enough to show a flat rock. The next runs right over it. If you only watched one wave, you might think the sea had gone away again. After a few minutes, you can see how much closer it is.\nA thin line of white foam moves up the rocks. It stops just below the pool, then slips away. Your friend sits down on a dry rock beside you. You both know what you’re waiting for."
+    },
+    {
+     "text": "The first splash sends only a few drops over the rim of the pool. Small rings move out from the places where the drops land. For a moment, you can still see the sea star resting on the side of a rock.\nThen a wave sends a sheet of water over the edge. It runs across the pool, lifts a piece of seaweed, and turns it over. The whole pool seems to move, even though the rocks at the bottom stay right where they are.\n“There goes the sea star,” your friend says.\n“I think it’s still there. Wait for the water to settle.”\nAs the wave falls back, the surface of the pool grows still again. A ripple passes over the rock. There is the sea star, in the same place as before. Its tiny tube feet can hold on even when the water moves around it. You watch the loose piece of seaweed drift past. It gets caught between two rocks, and the end of it waves back and forth until the next wave pulls it free."
+    },
+    {
+     "text": "When the pool was cut off from the sea, the sun had time to warm the water. The shallow water near the edge warmed first. Down between the rocks, where there was shade, the water stayed cooler. Now the sea is sending cooler water into the pool. The new water mixes with the warm water a little at a time.\nYour friend watches a line of foam turn slowly around a rock. On one side, the water moves fast. On the other side, it turns in a small circle. You can follow the foam with your eyes and see where the water goes.\n“Does all the old water go out?” your friend asks.\n“Some goes out when the wave goes back. Then more comes in.”\nFor a while, you can still see where the pool ends. There is a quiet moment between waves when the water falls below the rim. Then a bigger wave comes over, and the pool and the sea are joined again. Soon you can only guess where the edge of the pool used to be.\nThe waves bring food as well as cooler water. Some of it comes in as bits so small you can hardly see them. There is plankton in the water too. A mussel can get food from the water that passes through its shell."
+    },
+    {
+     "text": "You remember the mussels high on the rock. When the tide went out, some were left in the air. They closed their shells and waited. Now water covers them again. A mussel can open its shell a little and take in water. Its gills catch tiny bits of food. The rest of the water goes back out.\n“What if the food goes right past?” your friend asks.\n“More water is coming. There’s food in that water too.”\nYou can see the current carry a small piece of seaweed past the rock. Most of what the water brings is much smaller than that. The mussels stay in one place while the water moves. The strong threads you saw earlier help them hold on while wave after wave passes over the rock. By now, even the mussels at the top are under water.\nWhile you sit on the dry rock, your friend sees a small white shell near one foot. It has a round opening. From where you sit, you can see all the way into it. Nothing moves.\n“That one’s empty,” your friend says. “Could we take it home?”"
+    },
+    {
+     "text": "“Remember the crab we saw? It might need a bigger shell one day.”\nYour friend looks down at the shell again. “I guess it has to find one somewhere.”\nA hermit crab uses a shell that another animal once lived in. As the crab grows, the shell can get too small. A bigger shell with the right opening can give the crab a safe place to pull its soft body inside. A crab might pass right by this white shell, or it might stop and try it. You leave the shell right where you found it.\nThe waves are louder now. Your friend points to the flat rock where you saw the shore crab slip out of sight. You can still see one corner of it between waves. Then the corner goes under too.\n“Next time, I want to see where that crab went,” your friend says.\n“We could watch the edge of its rock. It might come out if we sit still.”\nThe space under the rock gives the shore crab a cool, wet place to hide. If you lift the rock, you can leave the crab out in the open. Other small animals may be living under it too, where you can’t see them. With the rock in place, they still have somewhere to wait when the sea goes out again."
+    },
+    {
+     "text": "You can take a good look without lifting anything. Sit where your feet are on dry ground. Watch an opening between rocks for a little while. You might see the tip of a leg first. If the crab comes out, you can watch which way it goes and see how it fits through such a small space.\nBy the time you stand up to go home, the pool is somewhere under the moving water. From where you stand, it looks like any other part of the sea. But now you know what to look for when the water pulls back again."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "foam",
+     "def": "A lot of little air bubbles together."
+    },
+    {
+     "word": "splash",
+     "def": "Water that flies up or out when something hits it."
+    },
+    {
+     "word": "rim",
+     "def": "The edge around the top of something."
+    },
+    {
+     "word": "ripple",
+     "def": "A very small wave on top of water."
+    },
+    {
+     "word": "drift",
+     "def": "To move slowly because water or air carries you."
+    },
+    {
+     "word": "current",
+     "def": "Water moving in one direction."
+    }
+   ],
+   "read_aloud": "For a while, you can still see where the pool ends. There is a quiet moment between waves when the water falls below the rim. Then a bigger wave comes over, and the pool and the sea are joined again. Soon you can only guess where the edge of the pool used to be.",
+   "questions": [
+    {
+     "q": "Where do the two visitors watch the tide come in?",
+     "choices": [
+      "In the pool",
+      "On dry ground",
+      "Under a rock",
+      "In the sea"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens when cooler seawater enters the pool?",
+     "choices": [
+      "It turns into foam.",
+      "It dries up.",
+      "It warms the rocks.",
+      "It mixes with the warm water."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What do a mussel’s gills catch?",
+     "choices": [
+      "Tiny bits of food",
+      "Empty shells",
+      "Little rocks",
+      "Crab legs"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do the visitors leave the empty shell?",
+     "choices": [
+      "It is too hot.",
+      "A sea star is inside.",
+      "A hermit crab might use it.",
+      "It is stuck to a rock."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How can they look for the shore crab next time?",
+     "choices": [
+      "Lift its rock.",
+      "Watch the edge of its rock.",
+      "Move its rock into the sun.",
+      "Put a shell under its rock."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Watch from dry ground",
+    "Waves reach the pool",
+    "Cooler water comes in",
+    "Mussels get food",
+    "Leave empty shells",
+    "Watch without lifting rocks"
+   ],
+   "dictation": [
+    "The first splash sends only a few drops over the rim of the pool.",
+    "The new water mixes with the warm water a little at a time.",
+    "You leave the shell right where you found it."
+   ]
+  }
+ ]
+}

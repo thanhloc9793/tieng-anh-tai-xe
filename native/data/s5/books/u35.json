@@ -1,0 +1,641 @@
+{
+ "unit": 35,
+ "title": "Before the Street Wakes",
+ "kind": "Realistic fiction",
+ "names": [
+  "Mia",
+  "Eli"
+ ],
+ "keys": [
+  "School movie night",
+  "Bakery before sunrise",
+  "Eli's bread song",
+  "Mia breaks her promise",
+  "Eli leaves the project",
+  "Mia says sorry",
+  "First bus opening",
+  "Friends sing together"
+ ],
+ "journal": [
+  "Why does Mia want to open the movie at the bakery? Describe one detail she could show.",
+  "Think about a workday when you drove through your city early. Who was already working, and what did you see or hear?",
+  "What does Mia learn when she cuts the bakery scene? Write what she might say to Eli if she could try again.",
+  "Write about a time someone helped you during a difficult day of driving for work. What did they do, and how did it help?"
+ ],
+ "opinion": [
+  "Do you think the best time to film the street is before sunrise? Why?",
+  "Do you think Mia should tell Eli herself that she showed the clip? Why?",
+  "Do you think Eli is right to ask Mia to take him out of the movie? Why?",
+  "Do you think you'd help Mia finish the movie if you were Eli? Why?"
+ ],
+ "summary_prompt": "Retell the whole book in your own words, from Mia and Eli's first morning at the bakery to their walk home after movie night.",
+ "model_summary": "Mia and Eli are making a movie about their street for school. One morning, Mia films Eli at his family's bakery. He makes up a funny song about bread and asks her to keep it between them. Mia shows two classmates anyway. When one of them sings the song in class, Eli asks Mia to take him out of the movie. Without the bakery scene, Mia sees how much her movie leaves out about the people who work early. She goes back to the bakery and tells Eli she's sorry. He helps her film a new opening with the first bus of the day. At movie night, a classmate is surprised by how many people start work so early. On the way home, Eli sings his bread song again, and Mia sings with him.",
+ "chapters": [
+  {
+   "id": "s5-u35-c1",
+   "n": 1,
+   "title": "Five in the Morning",
+   "pages": [
+    {
+     "text": "Mia had filmed a tree, a parked car, and a man taking out his trash. The man had looked straight at her phone and said, \"Do you want a bag of your own?\"\nThat was the best part of the movie so far.\nShe sat on the low wall outside her house and played the video for Eli. They had put both their names on the list for school movie night. Beside their names, Mia had written Our Street. Now she wished she'd picked a street with more going on.\nOn the screen, the man went back inside. The tree moved a little in the wind. Then the video ended.\n\"Well?\" Mia said.\n\"I liked the man.\"\n\"Everybody's going to like the man. He's the only thing that moves.\"\nEli held out his hand for the phone. He played the last part again. This time, Mia noticed a small white dog behind the man as he shut his door.\n\"See?\" Eli said. \"Two things move.\"\nMia took back her phone, but she was laughing now. \"We've got three minutes to fill. How long can you watch a dog stand in a door?\""
+    },
+    {
+     "text": "\"Come to the bakery tomorrow,\" Eli said.\n\"I go there all the time.\"\n\"At five in the morning?\"\nMia looked up to see if he was joking. He had already pulled out his phone to check the time for something.\n\"My dad turns on the ovens before I even get there,\" he said. \"By five, it's so warm inside that I open the back door some days. You can stand with one foot in summer and one foot in winter.\"\nAcross the street, his family's bakery was closed for the day. Mia could see herself and Eli in the dark front window. She waved at the two of them.\n\"What's there to film at five?\" she asked.\n\"I don't know. I've never tried. But you can have the first roll if I don't eat it while I'm waiting.\"\n\"Give me until five after.\"\n\"That depends on how good the roll smells.\"\nThat night, Mia put her phone on the floor next to her bed. When it rang in the morning, she'd have to get out of bed to turn it off. Then she'd have to find a very good reason to get back in."
+    },
+    {
+     "text": "At five the next morning, Mia stepped outside with her school bag over one shoulder. She could see her breath. The houses across the street looked like dark shapes against a dark sky. She knew which house was Eli's only because his bike was on its side in the yard again.\nShe lifted her phone. On the screen, she could just make out the light above the bakery door. She started filming and walked toward it. After a few steps, she played the video back. It sounded like someone was walking very fast inside a paper bag.\nThe bakery door opened. Warm air touched her face. From inside came the smell of bread and the sound of metal hitting metal. Eli stood in the light with flour on his shirt. He held up a hand, and for a second Mia thought he was waving. Then she saw the roll in it.\n\"You made it,\" he said.\n\"So did the roll.\"\n\"There were two.\"\nShe took the roll and pulled it apart. It was still hot in the middle. She ate one half right there with the door open and the cold air at her back."
+    },
+    {
+     "text": "Eli's dad was in the back, pressing both hands into a soft ball of dough. He looked up when Mia came in.\n\"If you're filming me, wait till I do something right,\" he said.\nEli pointed to a tray of rolls. \"You got all those right.\"\n\"Then film those. They don't need to comb their hair.\"\nMia set her school bag under a chair. She held her phone close to the tray while Eli moved the rolls to a shelf. When he picked up the last one, a bit of crust fell off and landed on the floor. On the screen it looked like a stone falling off a hill. She played it twice, then showed Eli.\n\"I can drop another one if you want,\" he said.\nHis dad looked over. \"You can pick up that one first.\"\nWhile Eli swept the floor, Mia went to the front window. Across the street, a light came on in a room upstairs. Someone pulled the curtains back. Mia knew that window. She passed it every day on her way to school. She had never seen anyone there before."
+    },
+    {
+     "text": "Eli came to stand next to her. He had the broom in one hand and a piece of bread in the other.\n\"Is that your third roll?\" Mia asked.\n\"This is still my second. I just eat it in a lot of little visits.\"\nThey watched a pair of lights come around the corner. A bus came into view. It was the same bus Mia took when she missed her ride to school, but she'd never seen it so empty. Through the wide front window she could see the driver and, far behind him, one person sitting by a window.\nThe bus pulled up across from the bakery. Its doors opened with a long hiss. A woman stepped down, holding a blue bag close to her side. She waited for the bus to pull away, then crossed the street. Halfway across, she looked at the bakery window and lifted her free hand.\nEli raised his piece of bread to wave back. \"She works at the hospital,\" he said. \"She comes in for something to eat on the way.\"\nHe went to stand behind the counter. Mia slipped her phone into her pocket just as the woman reached the door."
+    },
+    {
+     "text": "A little bell rang above the door. The woman took one step inside and closed her eyes for a second.\n\"I smelled it from the bus stop,\" she said.\n\"The usual?\" Eli asked.\n\"Two today. The woman I work with forgot her lunch yesterday. If I bring her one, she might stop talking about mine.\"\nEli reached for a paper bag. As he dropped the rolls into it, the woman looked down at her blue bag and smiled, as if she could already see her friend opening it.\nAfter she left, Mia took out her phone and opened the video she'd made the day before. She moved past the parked car to the tree. For a moment she watched its leaves moving. Then she put the phone down on the counter.\n\"Does that bus come at the same time every day?\" she asked.\n\"Pretty close. Why?\"\n\"I want to start out there, by the bus stop. You hear the doors open. Then you follow somebody across the street to that little bell.\"\nEli looked up at the bell. \"Think it'll be loud enough?\"\nMia walked to the door and opened it an inch. The bell rang. Outside, the street was still dark.\n\"That's how it starts,\" she said."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bakery",
+     "def": "a place that makes and sells bread"
+    },
+    {
+     "word": "ovens",
+     "def": "spaces with doors that get very hot to cook food"
+    },
+    {
+     "word": "flour",
+     "def": "a soft white powder used to make bread"
+    },
+    {
+     "word": "dough",
+     "def": "a soft mix that you cook to make bread"
+    },
+    {
+     "word": "tray",
+     "def": "a flat thing you can put food on"
+    },
+    {
+     "word": "crust",
+     "def": "the harder outside part of bread"
+    },
+    {
+     "word": "broom",
+     "def": "a long stick with a brush for cleaning the floor"
+    },
+    {
+     "word": "hiss",
+     "def": "a sound like air coming out fast"
+    }
+   ],
+   "read_aloud": "The bakery door opened. Warm air touched her face. From inside came the smell of bread and the sound of metal hitting metal. Eli stood in the light with flour on his shirt. He held up a hand, and for a second Mia thought he was waving. Then she saw the roll in it.",
+   "questions": [
+    {
+     "q": "Why is Mia unhappy with her first video?",
+     "choices": [
+      "The video is too long.",
+      "Very little happens in it.",
+      "Eli won't watch it.",
+      "She can't hear the man."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When does Eli ask Mia to come to the bakery?",
+     "choices": [
+      "After lunch",
+      "At the end of school",
+      "Just before dinner",
+      "At five in the morning"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Eli hold up when he opens the door for Mia?",
+     "choices": [
+      "A roll",
+      "A phone",
+      "A blue bag",
+      "A broom"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the woman buy two rolls?",
+     "choices": [
+      "One is for the bus driver.",
+      "She wants to give one to Eli.",
+      "One is for a woman at work.",
+      "She plans to eat both on the bus."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Mia want the movie to begin?",
+     "choices": [
+      "In the back of the bakery",
+      "By the bus stop",
+      "At the tree",
+      "Outside her school"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mia's first video",
+    "Eli's early invitation",
+    "A warm roll",
+    "Filming the bread",
+    "The first customer",
+    "Mia's new opening"
+   ],
+   "dictation": [
+    "She sat on the low wall outside her house and played the video for Eli.",
+    "At five the next morning, Mia stepped outside with her school bag over one shoulder.",
+    "It sounded like someone was walking very fast inside a paper bag."
+   ]
+  },
+  {
+   "id": "s5-u35-c2",
+   "n": 2,
+   "title": "Just Between Us",
+   "pages": [
+    {
+     "text": "After the first customer left, Mia kept the camera on. She got a shot of the door falling shut. Then she turned toward Eli, who was putting bread on the shelves.\n“Get my hands,” he said. “There's flour on my face.”\n“You have flour on your hands, too.”\n“Yeah, but my hands don't care.”\nMia moved closer. Eli set one piece of bread next to another. There was a space between them, just big enough for one more. He picked up the last piece and held it there for a second.\n“Little bread, little bread,” he sang, “you can sleep when you get home. But till somebody buys you, please don't fall on the floor.”\nThe first part had a tune. The last part had too many words, so he had to sing them fast. He pushed the bread into place with both hands and gave it a little wave.\nMia laughed so hard that the camera went down. The last thing she got was her own shoes.\n“Wait,” Eli said. “Did you get that?”\nMia turned the little screen so he could see it. They watched his hands put the bread in place. When he heard himself sing the last line, he laughed and put his head down on the table. There were crumbs on it. One stuck to his face."
+    },
+    {
+     "text": "“What?” he said when Mia started laughing again.\nShe pointed to her own face, and he brushed the wrong side of his.\n“The song's good,” she said. “We could put it at the end of the movie.”\nEli stood up and brushed his face again. This time he got the crumb.\n“You can keep it, but don't show anybody, okay?”\n“Okay,” Mia said. She turned off the camera and put it in her bag.\nSomeone came in and asked for two pieces of bread. Eli went to get them. He used both hands again, the same way he had in the clip. This time he didn't sing. Mia still had the tune in her head.\nThat afternoon, Mia sat at a table near the back of the classroom. She took out her camera to look at the shot of the bus again. From her place by the bakery door, she had caught the light from its windows moving across the street. She wanted to see how long it stayed on the wall across the road.\nTwo kids from her class, June and Ben, came over to wait with her. They were all going home on the same bus."
+    },
+    {
+     "text": "“Is that for movie night?” June asked.\nMia showed them the bus shot. Ben looked at it for a while.\n“Where is that?” he asked.\n“Right by the school.”\n“Oh,” he said. “I thought it was somewhere else.”\nMia smiled. Yesterday she would have given almost anything to hear him say that. But right next to the bus shot on the screen was the one of Eli's hand holding the bread. She could still hear the way he'd rushed to fit in all the words.\n“What's that one?” June asked.\n“Just Eli putting bread away,” Mia said. She moved her finger back to the bus shot. Then she moved it back to Eli. She knew what he'd asked her. She also wanted to see if the song would make June and Ben laugh the way it had made her laugh.\n“Here,” she said. “Turn it down a little.”\nJune leaned closer. Ben put a hand on the back of Mia's chair. Mia played the clip.\nJune smiled at the first line. Ben didn't make a sound. Then Eli got to the part about the floor, and Ben laughed right over Mia's laugh on the clip. June asked to see it again."
+    },
+    {
+     "text": "“Just once,” Mia said.\nOn the second watch, Ben sang the last two words with Eli. He got them exactly right.\n“You can't tell anyone about that,” Mia said. “He asked me to keep it to myself.”\nJune looked up from the screen. “Then how come you showed us?”\nMia shut off the camera. “I just wanted to see if you'd laugh.”\nOn the bus, Ben sat across from Mia and June. He asked if either of them had done the last math problem. June took out her book. By the time Ben got off, Mia had almost stopped thinking about the song.\nAs he went past her seat, his bag hit the side of it. He caught it with both hands.\n“Please don't fall on the floor,” he sang under his breath.\n“Ben.”\nHe looked back. “I know. I'm just singing it to you.”\nThe bus doors opened. Ben got off, and Mia watched him go up the road. She pressed her bag flat against her legs. The camera inside made a hard square against her knee.\nShe took out her phone and opened a message to Eli. She wrote, “The bus shot looks good.” That was true, but it wasn't why she'd taken out her phone. She tried to add something about the song. She got as far as “I wanted to tell you” before she put the phone away."
+    },
+    {
+     "text": "The next morning, Mia got to class before Ben and Eli. She put her bag under her chair and took out her math book. The last problem was still there, with half an answer she'd written on the bus.\nBen came in with a piece of bread in one hand. He put his books down next to Mia and lifted the bread to take a bite. A piece broke off and landed on the table.\n“Little bread, little bread,” he sang.\nMia looked up. “Ben, stop.”\nHe was looking down at the bread. He sang the next line a little louder. “You can sleep when you get home.”\nMia saw Eli in the open doorway. He had one hand on the door and his other hand in his pocket. For a second she thought he might walk right past them. Then Ben sang the last line in one fast breath, just the way Eli had.\nEli took his hand off the door. “Where'd you hear that?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shelves",
+     "def": "Flat places where you put things to keep them up off the floor."
+    },
+    {
+     "word": "tune",
+     "def": "The part of a song you can sing without using words."
+    },
+    {
+     "word": "crumbs",
+     "def": "Very small pieces that fall from food such as bread."
+    },
+    {
+     "word": "clip",
+     "def": "A short part of a movie or video."
+    },
+    {
+     "word": "leaned",
+     "def": "Moved part of your body closer to something without taking a step."
+    },
+    {
+     "word": "rushed",
+     "def": "Did something very fast."
+    }
+   ],
+   "read_aloud": "Mia moved closer. Eli set one piece of bread next to another. There was a space between them, just big enough for one more. He picked up the last piece and held it there for a second.\n“Little bread, little bread,” he sang, “you can sleep when you get home. But till somebody buys you, please don't fall on the floor.”",
+   "questions": [
+    {
+     "q": "What is Eli doing when he makes up the song?",
+     "choices": [
+      "Opening the door",
+      "Putting bread away",
+      "Cleaning the table",
+      "Waiting for the bus"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Eli ask Mia to do with the clip?",
+     "choices": [
+      "Play it again",
+      "Put it in the movie",
+      "Send it to him",
+      "Keep it to herself"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Mia play the song for June and Ben?",
+     "choices": [
+      "She wants to see if they laugh",
+      "She needs help with the camera",
+      "She forgets how it goes",
+      "She wants them to sing in the movie"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who sings part of the song on the bus?",
+     "choices": [
+      "Eli",
+      "June",
+      "Ben",
+      "Mia"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is Eli when he hears Ben sing?",
+     "choices": [
+      "At the bakery",
+      "In the classroom doorway",
+      "At the bus stop",
+      "At his desk"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Eli's bread song",
+    "Mia's promise",
+    "June and Ben watch",
+    "Ben sings on the bus",
+    "Mia's unfinished message",
+    "Eli hears his song"
+   ],
+   "dictation": [
+    "He pushed the bread into place with both hands and gave it a little wave.",
+    "Someone came in and asked for two pieces of bread.",
+    "She put her bag under her chair and took out her math book."
+   ]
+  },
+  {
+   "id": "s5-u35-c3",
+   "n": 3,
+   "title": "An Empty Chair",
+   "pages": [
+    {
+     "text": "Mia heard Eli's song before she saw him.\nThe boy by the window was singing it to his friend. He got the last line wrong, but it was still Eli's song. Mia knew because she had heard Eli make it up, one line at a time, as he put bread on the shelves.\nThen Eli walked in.\nThe boy by the window stopped singing. His friend looked down at his desk, but Mia could see that he was smiling.\nEli stood by the door for a second. He looked at the two boys. Then he looked at Mia.\nShe wanted to tell him right then. She even opened her mouth. But the teacher came in from the hallway and asked everyone to sit down.\nEli took the chair next to Mia. There was a little squeak as he pulled it out. Most days he said something about that chair. Once he'd said it was trying to talk to him.\nToday he sat without a word. Mia kept her eyes on the board, even though there was nothing on it yet."
+    },
+    {
+     "text": "When class ended, Eli put his book in his bag. Mia waited until the two boys were gone.\n\"I only showed two people,\" she said.\nEli stopped with his hand on the zipper. \"How does that make it any better?\"\n\"I thought they'd laugh. You laughed when I played it for you.\"\n\"Yeah,\" he said. \"I was there.\"\nMia looked down at her desk. There was a little piece of paper under one corner of her book. She pulled it out and folded it in half.\n\"We still have to finish the movie,\" she said. \"Can we talk after school?\"\nEli pulled the zipper shut. \"I'll meet you in the library. I have something to tell you, too.\"\nFor the rest of the morning, Mia kept trying to guess what he meant. Maybe he wanted her to ask the boys to stop singing the song. She could do that. She saw one of them at lunch and almost went over. Then his friend sat down beside him, and Mia went back to her own table.\nAfter school, Mia took their usual table by the library door. She put her bag on the floor so Eli could have the chair next to hers. On Monday they had shared a pair of headphones there, one side for each of them. Eli had kept turning his head to talk, and every time he did, Mia's side fell out."
+    },
+    {
+     "text": "When he came in, he left his bag on his shoulder.\nMia moved the computer so he could see its screen. \"Do you want to watch it from the start?\"\n\"I want you to take me out of the movie.\"\nShe looked up. \"The song? I wasn't going to put that in.\"\n\"All of it,\" he said. \"Me at the door. Me with the bread. All of it.\"\n\"But the part at the bakery is the best part.\"\nEli looked toward the library door. For a second Mia thought he was going to tell her why he wanted to leave, but then she thought of his face when he'd walked into class. He'd already told her enough.\n\"Okay,\" she said. \"I'll take you out.\"\nHe nodded and left.\nMia stayed at the table until the light from the window reached Eli's empty chair. The computer was still open. She could see the first picture of the movie, with the street dark and the bakery windows bright.\nShe closed the computer and took it home.\nAfter dinner, Mia sat on her bed and opened the movie again. In the bakery scene, Eli came to the door with his sleeves pushed up. A bus stopped outside, and a woman stepped down. Eli held the door for her. She said good morning as she went in. Behind her, someone set a tray on the counter."
+    },
+    {
+     "text": "Mia watched it twice. She liked the sound of the woman's voice in the quiet street. She liked that Eli held the door open before the woman even reached it.\nShe tried to find a place to cut where she could keep part of the scene. But even when Eli was out of the picture, she could hear him talking inside. So she took out the whole bakery scene.\nThe movie now began with a stop sign.\nMia played the movie from the start. After the stop sign came a row of dark windows. Then came a paper cup rolling along the edge of the street. She remembered how pleased she'd been when the wind pushed it right past her feet.\nNext came the bus. Its headlights moved across the road. It stopped by the curb, and the door opened. Mia had cut away just as a shoe came into the picture.\nShe went back and stopped on the shoe. It was black and wet at the front. She couldn't remember who it belonged to. That morning, she had been waiting for the bus to pull away so she could get a clear picture of the street again."
+    },
+    {
+     "text": "She played the rest. There was sunlight on the wall of a store. Then there were cars. By the end of the movie, the whole street was bright, but Mia could only remember seeing one person. A man crossed at the corner, so far away that she couldn't see his face.\nMia opened the longer clip of the bus. This time she let it play past the shoe. A woman stepped down with a bag over one arm. A man got off behind her, holding his lunch in a little white bag. He stood back so the woman could pass, then went the other way.\nAt the far end of the picture, a man was putting boxes by a store door. One box started to fall. He caught it with his knee and looked around to see if anyone had seen him. Mia smiled. She'd been there with a camera in her hands, and she'd missed the whole thing.\nShe looked at the time on the computer. By now, she guessed, the man with the lunch bag was home again. She wondered what he did all day. She didn't even know which door he'd gone through."
+    },
+    {
+     "text": "The woman from the bus came back into the picture. She was the first customer at the bakery. Mia knew where she was going because Eli had been there to open the door.\nMia saved the shorter movie. Then she found the song clip by itself. Her finger rested over the button that said Delete. She thought about how Eli had let her keep it. He'd trusted her to decide when to play it. She pressed the button.\nHer phone was on the bed beside her. She picked it up and started a message to Eli.\nI took you out of the movie.\nShe read the line back. It sounded like something she could say while walking past him in the hall, with just enough time to get the words out before she was gone. She set the phone down without sending it.\nOn the computer, the woman from the bus stood with one foot on the street and one foot still on the step. Mia let the picture move. The woman looked both ways and set off toward the warm light. There was someone waiting for her at the door, just as there had been every morning before Mia came with her camera."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "hallway",
+     "def": "a long space inside a building that you walk through to get to different rooms"
+    },
+    {
+     "word": "squeak",
+     "def": "a short, high sound like the sound a mouse makes"
+    },
+    {
+     "word": "zipper",
+     "def": "the part of a bag or coat that you pull to open or close it"
+    },
+    {
+     "word": "headphones",
+     "def": "something you put in or over your ears to listen to sound"
+    },
+    {
+     "word": "headlights",
+     "def": "the lights at the front of a car or bus"
+    },
+    {
+     "word": "curb",
+     "def": "the raised edge between the street and the place where people walk"
+    },
+    {
+     "word": "delete",
+     "def": "to take something off a computer or phone so it is gone"
+    }
+   ],
+   "read_aloud": "Mia heard Eli's song before she saw him.\nThe boy by the window was singing it to his friend. He got the last line wrong, but it was still Eli's song. Mia knew because she had heard Eli make it up, one line at a time, as he put bread on the shelves.",
+   "questions": [
+    {
+     "q": "What does Mia tell Eli after class?",
+     "choices": [
+      "She lost his song.",
+      "She only showed two people.",
+      "She put the song in the movie.",
+      "She asked the boys to sing."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Eli ask Mia to do at the library?",
+     "choices": [
+      "Film him again.",
+      "Show him the song.",
+      "Wait for him outside.",
+      "Take him out of the movie."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What is the first thing in the movie after Mia cuts the bakery scene?",
+     "choices": [
+      "A stop sign",
+      "A paper cup",
+      "A bus door",
+      "A tray of bread"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mia see when she watches more of the bus clip?",
+     "choices": [
+      "Eli gets on the bus.",
+      "The boy from class gets off.",
+      "The bakery's first customer gets off.",
+      "The bus drives past the bakery."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mia do with the message she starts to write to Eli?",
+     "choices": [
+      "She reads it to him.",
+      "She sets her phone down without sending it.",
+      "She sends it right away.",
+      "She shows it to the boys."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The boy sings",
+    "Mia explains herself",
+    "Eli asks to leave",
+    "The bakery scene goes",
+    "People Mia missed",
+    "The message stays unsent"
+   ],
+   "dictation": [
+    "Mia heard Eli's song before she saw him.",
+    "She closed the computer and took it home.",
+    "She set the phone down without sending it."
+   ]
+  },
+  {
+   "id": "s5-u35-c4",
+   "n": 4,
+   "title": "One More Morning",
+   "pages": [
+    {
+     "text": "The clock over the bakery door said five, but Mia could see Eli inside. He had his blue apron on, and he was taking bread out of a tray. She stood on the sidewalk and watched him put each loaf in its place. On the morning she first came to film, he had made a little bow every time he put one down. That was right before he made up the song.\nMia put her hand on the door. The camera was in her bag, under her math book. She left it there and went in.\nEli looked up. For a second, Mia thought he might go into the back. He picked up the empty tray instead.\n“Hi,” she said.\n“Hi.” He set the tray down. “Want something hot?”\nShe thought he was just being nice because she was standing on the side of the counter where customers stood. Still, she said yes. He poured her a cup of hot water and put a little bag of tea in it.\nMia put both hands around the cup, but she did not drink."
+    },
+    {
+     "text": "“I’m sorry I showed them the clip,” Mia said. “You asked me to keep it between us, and I said I would.”\nEli pulled at the end of his apron. “I kept hearing it all day yesterday. Even when nobody was singing it. You know how a song gets stuck in your head?”\n“Yeah,” Mia said.\n“Well, now I don’t even like my own song.”\nShe had come with a whole speech in her head. She’d been going to tell him how funny she thought he was and how sure she’d been that he would laugh about it later. Now she was glad she hadn’t said any of that.\n“I’ll ask them to stop singing it,” she said. “And I took the whole bakery part out of the movie.”\n“What about the clip?”\n“It’s still on the camera. Do you want me to delete it?”\nEli thought for a moment. “Can you just leave it there for now?”\n“Yeah,” Mia said.\nHe looked down at her cup. “Your tea is going to be so strong.”"
+    },
+    {
+     "text": "Mia pulled the bag out. A brown drop fell on her hand. She licked it off and made a face.\n“Told you,” he said.\nEli went back to the bread. Mia took a little drink of tea and looked out the window. Across the street, a light came on above a door. A woman in a green shirt stood under it with a set of keys. Mia had seen her in that same spot from the bus on the way to school. By then the woman was usually already out with her broom.\n“I think I know how the movie could start,” Mia said.\nEli set a loaf down. “How?”\n“With the first bus. There’s a man who gets off in a white shirt and goes straight to the little place that sells eggs and rice. And two people get off with bags they take into the tall building. I think they clean it before everyone else gets there.”\n“How do you know all that?”\n“I watched after I left here that first morning. I wish I’d kept watching.”"
+    },
+    {
+     "text": "“What would we see first?”\n“Maybe just the lights coming down the street. Then the door opens, and we follow some of the people to work. If they say it’s okay.”\nEli looked up at the clock. “You could hear the bus before you see it.”\nMia looked down the street. “How soon does it come?”\n“Any minute.” Eli took off his apron and called to his dad that he was going out front. He held the door for Mia. She brought her tea. Her bag stayed under the counter.\nThey stood by the bakery window. Inside, Eli’s dad was moving trays, and Mia could hear them hit the counter through the glass. From across the street came the soft sound of the woman’s broom.\nThe bus came around the corner. Its lights ran over the windows across the street. Then the brakes made a long, low sound, and the bus stopped. For a second, Mia thought the street had gone quiet. Then the bus door opened, and she heard two people laughing inside.\nThe sound of the bus filled the little space between them. Mia closed her eyes. She could tell when the first person stepped off. One shoe hit the step harder than the other."
+    },
+    {
+     "text": "“That,” she said, opening her eyes. “I want that in the movie.”\n“Then we should stand closer to the stop when we record it,” Eli said. “From here you get the bakery door every time somebody comes in.”\nMia looked back at the bakery door. A man had just come out with a paper bag. The little bell over the door was still moving.\n“I didn’t even hear it,” she said.\n“You hear a lot more when you play things back.” Eli took a step toward the bus stop, then turned around. “I could help you get the sound right.”\n“You would?”\n“I want to hear what it sounds like from down there. The engine might be too loud if we get right up beside it.”\nThe bus pulled away. A man in a white shirt crossed in front of them. He went to the place that sold eggs and rice and took out his keys. Mia and Eli walked over and waited while he opened the door. Warm air came out, and his glasses went white with steam."
+    },
+    {
+     "text": "“Can I help you?” he asked, taking them off.\nMia told him about the movie. “We’d like to show you getting off the bus and coming here. Would that be okay?”\nHe wiped his glasses on his shirt. “Sure. Though I’m usually still waking up.”\n“So are we,” Eli said. The man laughed and asked them to come back the next morning.\nOn the way back, Mia and Eli stopped where they could see both the bus stop and the bakery window. Mia held up her hands to make a little window of her own.\n“Would you want to be in it?” she asked.\nEli looked through the space between her hands. “I’d rather hold the camera.”\nMia dropped her hands. “Want to try it now?”\nHe nodded. They went back for her bag. When Mia took out the camera, she showed him which button to push. Then she put it in his hands.\nOutside again, Eli held it low. On the screen Mia could see the empty bus stop and, just past it, a square of yellow light from the bakery. The woman with the broom had gone inside. Her keys were still in the door, moving a little whenever the wind blew.\n“Right here,” Eli said. “This is where we should stand tomorrow.”\nMia stood beside him and watched the street come into the picture. She could see where the bus would stop and where the man in the white shirt would step down. Then Eli moved over a little to give her a better look."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "apron",
+     "def": "Something you wear over the front of your clothes to keep them clean."
+    },
+    {
+     "word": "sidewalk",
+     "def": "A path for people to walk on beside a street."
+    },
+    {
+     "word": "loaf",
+     "def": "One whole piece of bread before you cut it up."
+    },
+    {
+     "word": "brakes",
+     "def": "The parts of a car or bus that make it slow down or stop."
+    },
+    {
+     "word": "record",
+     "def": "To save sounds or moving pictures so you can play them again."
+    },
+    {
+     "word": "engine",
+     "def": "The part of a car or bus that makes it go."
+    },
+    {
+     "word": "steam",
+     "def": "What you see in the air above very hot water."
+    },
+    {
+     "word": "nodded",
+     "def": "Moved your head down and up, often to show you agree."
+    }
+   ],
+   "read_aloud": "The bus came around the corner. Its lights ran over the windows across the street. Then the brakes made a long, low sound, and the bus stopped. For a second, Mia thought the street had gone quiet. Then the bus door opened, and she heard two people laughing inside.",
+   "questions": [
+    {
+     "q": "Where was Mia’s camera when she went into the bakery?",
+     "choices": [
+      "On the counter",
+      "In her coat",
+      "Under her math book",
+      "Beside the door"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did Mia say she was sorry?",
+     "choices": [
+      "She showed the clip",
+      "She lost the camera",
+      "She missed the bus",
+      "She forgot the tea"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Eli think people could hear at the start of the movie?",
+     "choices": [
+      "The school bell",
+      "The bread song",
+      "A woman talking",
+      "The first bus"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the man in the white shirt ask them to do?",
+     "choices": [
+      "Bring him some tea",
+      "Come back the next morning",
+      "Help him open the door",
+      "Ride the bus with him"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What would Eli rather do than be in the movie?",
+     "choices": [
+      "Drive the bus",
+      "Sell the bread",
+      "Hold the camera",
+      "Sing a song"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Camera stays in bag",
+    "Mia says sorry",
+    "A new opening",
+    "Listening to the bus",
+    "The man says yes",
+    "Eli holds the camera"
+   ],
+   "dictation": [
+    "Mia put both hands around the cup, but she did not drink.",
+    "The sound of the bus filled the little space between them.",
+    "Mia stood beside him and watched the street come into the picture."
+   ]
+  },
+  {
+   "id": "s5-u35-c5",
+   "n": 5,
+   "title": "When the Lights Go Down",
+   "pages": [
+    {
+     "text": "Mia and Eli sat in the last row, with one empty chair between Eli and the door. Mia had picked the back so she could watch the people in front of her. Now she wished she had picked it so she could leave.\n“How much longer?” she asked.\nEli looked at the clock over the door. “You asked me that one minute ago.”\n“And?”\n“It's one minute less.”\nMia pulled her feet back under her chair. On the other side of the room, their teacher was setting up the projector. A white box of light flickered on the wall. Then a list of movie titles came up. Their movie was fourth.\nTwo rows ahead, a girl turned around to put her coat over the back of her chair. It was one of the girls Mia had shown Eli's song to. She saw Mia and gave a little wave. Mia waved back, then looked down at her hands.\nEli held out a paper bag. “Bread?”\n“From this morning?”\n“From my dinner. I saved you half.”\nMia took it. Her half was bigger than his."
+    },
+    {
+     "text": "The lights went down. The first movie was about a dog that kept stealing socks. The second showed two boys trying to make dinner. By the time one of them dropped an egg on his foot, even Eli was laughing with his mouth full.\nMia laughed too. Then the third movie ended, and she forgot all about the egg.\nBefore their movie came up, the wall went black. A few people were still talking. Then came a low rumble. It grew louder and louder until Mia could feel it in her feet. Someone in the front row turned toward the door, as if the bus were coming down the hall.\nTwo headlights came out of the dark. The bus pulled up to the curb, and its doors opened with a long hiss. A woman in a blue coat stepped down first. She stood under the streetlight to tie her shoe while three more people got off behind her.\nMia had wanted to start with music. Eli had asked her to close her eyes and listen to the bus first. Now she was glad she had."
+    },
+    {
+     "text": "On the wall, the woman with the blue coat walked to the little store across from the bakery. She had to pull twice before the door opened. Then she reached inside, and a light came on over the door.\nA man carried a bucket out of the store and washed the front window. Two doors down, another man brought a chair outside. Mia had often seen him sitting in that chair on her way home from school. She had never thought about who put it there.\nThen came Mia's favorite part. The camera stayed on the street while the sky slowly turned from black to gray. In one window, a pair of hands set out the first tray of bread. On the other side of the glass, a boy stopped and stood on his toes to see it. His father took two more steps before he noticed the boy had stopped.\nSomeone near the front laughed. Mia had watched that part so many times that she had stopped looking at the father. This time she saw him turn back and stand on his toes too."
+    },
+    {
+     "text": "At the end of the movie, the same bus came back up the street. This time there was enough light to see the driver. She lifted one hand to the man with the bucket. He lifted his wet brush, and water ran down his arm.\nThen the credits came up. Mia had put both their names on the same line. The room was so quiet that she could hear the paper bag move in Eli's hands. Then a few people began to clap, and the rest joined in.\nMia let out a breath and slumped in her chair.\n“You okay?” Eli asked.\n“I think I forgot to breathe.”\n“You ate all your bread.”\n“That's different.”\nHe looked down at the bag. “You ate some of mine, too.”\nThe teacher turned the lights on after the last movie. Chairs scraped across the floor as people stood up. Mia waited while Eli tried to fold the paper bag small enough to fit in his pocket. When she looked up again, the girl with the coat was standing at the end of their row."
+    },
+    {
+     "text": "“Hey,” the girl said. “I liked your movie.”\n“Thanks,” Mia said. She put her hands in her pockets and waited.\n“I never knew how many people were already at work before I even got out of bed.” The girl slipped one arm into her coat. “I go to that store all the time. I thought the lights were just always on.”\n“Did you see her tie her shoe?” Eli asked.\n“Yeah. Why?”\n“I almost turned the camera away. I thought she'd just stand up again.”\nThe girl put her other arm through her coat. “I liked that part. Everybody had to go around her, and she just took her time.” She smiled at him. “See you Monday.”\nMia watched her join the line at the door. There was something she wanted to say to Eli, but she waited until they were out on the school steps. She put one hand on the cold railing.\n“Were you worried she'd say something about the song?” she asked.\n“A little,” he said. He walked down one step, then stopped. “I wanted to hear what she thought about the movie, though.”"
+    },
+    {
+     "text": "They walked home along the street from their movie. The chair was gone. The little store was dark, and there was a clean square on the front window where the man had washed it. At the bakery, Eli stopped to pull on the door and make sure it was locked.\nThey had almost reached the corner when he began to sing.\n“Good morning, little bread. Did you get out of bed?”\nMia knew the next line. She kept walking, waiting to see if he would sing it. He didn't. He sang the first two lines again, a little louder this time, then looked over at her.\n“You know the next part,” he said.\nMia looked at him. He was already smiling.\n“Put your little shoes on,” she sang.\n“You're going home with Fred,” they finished together.\nThey made it as far as the bus stop before they had to stop laughing. Then a bus came around the corner. As it pulled up, Eli started the song again. This time Mia came in right at the start. By the time the bus drove off, they were halfway down the next block, making up a part about Fred."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "projector",
+     "def": "a machine that uses light to show a picture on a wall"
+    },
+    {
+     "word": "flickered",
+     "def": "shone less and then more again very quickly"
+    },
+    {
+     "word": "rumble",
+     "def": "a low sound that goes on for a little while"
+    },
+    {
+     "word": "credits",
+     "def": "the names of the people who made a movie, shown on the screen"
+    },
+    {
+     "word": "slumped",
+     "def": "sat or fell down with the body loose"
+    },
+    {
+     "word": "scraped",
+     "def": "made a rough sound while moving against something"
+    },
+    {
+     "word": "railing",
+     "def": "a bar you can hold beside steps"
+    }
+   ],
+   "read_aloud": "Two headlights came out of the dark. The bus pulled up to the curb, and its doors opened with a long hiss. A woman in a blue coat stepped down first. She stood under the streetlight to tie her shoe while three more people got off behind her.",
+   "questions": [
+    {
+     "q": "Where do Mia and Eli sit at movie night?",
+     "choices": [
+      "In the front row",
+      "In the last row",
+      "By the teacher",
+      "On the school steps"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do people hear at the start of Mia and Eli's movie?",
+     "choices": [
+      "A dog",
+      "A song",
+      "An egg falling",
+      "A bus"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does the woman in the blue coat stop under the streetlight?",
+     "choices": [
+      "To tie her shoe",
+      "To wash a window",
+      "To buy some bread",
+      "To wave to the driver"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the girl learn from the movie?",
+     "choices": [
+      "The store closes early",
+      "Eli lives near the school",
+      "Many people start work early",
+      "The bus is often late"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who starts singing the bread song on the way home?",
+     "choices": [
+      "Mia",
+      "Eli",
+      "The girl",
+      "The bus driver"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Seats in the back",
+    "First bus arrives",
+    "People start work",
+    "Both names appear",
+    "Girl notices early workers",
+    "Bread song together"
+   ],
+   "dictation": [
+    "A man carried a bucket out of the store and washed the front window.",
+    "They walked home along the street from their movie.",
+    "On the other side of the room, their teacher was setting up the projector."
+   ]
+  }
+ ]
+}

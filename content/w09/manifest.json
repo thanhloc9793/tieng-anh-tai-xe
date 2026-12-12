@@ -1,0 +1,1850 @@
+{
+ "week": 9,
+ "lessons": [
+  {
+   "id": "w09-l01",
+   "week": 9,
+   "unit": 6,
+   "order": 1,
+   "title_vi": "Đến nơi: dừng xe, lấy hành lý",
+   "approved": true,
+   "image": "content/w09/img/w09-l01.png",
+   "note_vi": "Khi dừng xe bên đường đông xe máy ở Việt Nam, hãy dặn khách nhìn phía sau trước khi mở cửa để tránh va quẹt. Luôn nhắc khách kiểm tra điện thoại, ví và túi xách trước khi rời xe.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "We've arrived at your hotel.",
+     "vi": "Mình đã đến khách sạn của bạn rồi ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Great. Can you pull up near the main entrance?",
+     "vi": "Tuyệt. Anh dừng gần cổng chính được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Sure, I'll pull over right here.",
+     "vi": "Được ạ, tôi sẽ tấp vào ngay đây."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Thanks. Can I get out on this side?",
+     "vi": "Cảm ơn anh. Tôi xuống bên này được không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Please watch out for motorbikes when you open the door.",
+     "vi": "Bạn nhớ để ý xe máy khi mở cửa nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Got it. Could you pop the trunk for my suitcase?",
+     "vi": "Tôi hiểu rồi. Anh mở cốp giúp tôi lấy vali nhé?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Let me get your luggage from the trunk. Don't forget your phone and wallet.",
+     "vi": "Để tôi lấy hành lý trong cốp cho bạn. Đừng quên điện thoại và ví nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "I've got everything. Thanks for your help!",
+     "vi": "Tôi cầm đủ hết rồi. Cảm ơn anh đã giúp!"
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w09-l01-p01",
+     "en": "We've arrived at your hotel.",
+     "vi": "Mình đã đến khách sạn của bạn rồi ạ.",
+     "ipa": {
+      "arrived": "/əˈraɪvd/"
+     },
+     "image": "content/w09/img/w09-l01.png",
+     "audio": {
+      "slow": "content/w09/w09-l01/a/w09-l01-p01_slow.mp3",
+      "normal": "content/w09/w09-l01/a/w09-l01-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-p02",
+     "en": "I'll pull over right here.",
+     "vi": "Tôi sẽ tấp vào ngay đây.",
+     "ipa": {
+      "pull": "/pʊl/"
+     },
+     "image": "content/w09/img/w09-l01.png",
+     "audio": {
+      "slow": "content/w09/w09-l01/a/w09-l01-p02_slow.mp3",
+      "normal": "content/w09/w09-l01/a/w09-l01-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-p03",
+     "en": "Please watch out for motorbikes when you open the door.",
+     "vi": "Bạn nhớ để ý xe máy khi mở cửa nhé.",
+     "ipa": {
+      "motorbikes": "/ˈmoʊ.t̬ɚ.baɪks/"
+     },
+     "image": "content/w09/img/w09-l01.png",
+     "audio": {
+      "slow": "content/w09/w09-l01/a/w09-l01-p03_slow.mp3",
+      "normal": "content/w09/w09-l01/a/w09-l01-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-p04",
+     "en": "Let me get your luggage from the trunk.",
+     "vi": "Để tôi lấy hành lý trong cốp cho bạn.",
+     "ipa": {
+      "luggage": "/ˈlʌɡ.ɪdʒ/"
+     },
+     "image": "content/w09/img/w09-l01.png",
+     "audio": {
+      "slow": "content/w09/w09-l01/a/w09-l01-p04_slow.mp3",
+      "normal": "content/w09/w09-l01/a/w09-l01-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-p05",
+     "en": "I'll pop the trunk for you.",
+     "vi": "Tôi sẽ mở cốp cho bạn.",
+     "ipa": {
+      "trunk": "/trʌŋk/"
+     },
+     "image": "content/w09/img/w09-l01.png",
+     "audio": {
+      "slow": "content/w09/w09-l01/a/w09-l01-p05_slow.mp3",
+      "normal": "content/w09/w09-l01/a/w09-l01-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-p06",
+     "en": "Please check if you left anything behind.",
+     "vi": "Bạn kiểm tra xem có để quên đồ gì không nhé.",
+     "ipa": {
+      "behind": "/bɪˈhaɪnd/"
+     },
+     "image": "content/w09/img/w09-l01.png",
+     "audio": {
+      "slow": "content/w09/w09-l01/a/w09-l01-p06_slow.mp3",
+      "normal": "content/w09/w09-l01/a/w09-l01-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-p07",
+     "en": "Don't forget your phone and wallet.",
+     "vi": "Đừng quên điện thoại và ví của bạn nhé.",
+     "ipa": {
+      "wallet": "/ˈwɑː.lɪt/"
+     },
+     "image": "content/w09/img/w09-l01.png",
+     "audio": {
+      "slow": "content/w09/w09-l01/a/w09-l01-p07_slow.mp3",
+      "normal": "content/w09/w09-l01/a/w09-l01-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-p08",
+     "en": "Here are all your bags.",
+     "vi": "Tất cả túi của bạn ở đây ạ.",
+     "ipa": {},
+     "image": "content/w09/img/w09-l01.png",
+     "audio": {
+      "slow": "content/w09/w09-l01/a/w09-l01-p08_slow.mp3",
+      "normal": "content/w09/w09-l01/a/w09-l01-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-p09",
+     "en": "Is this spot okay to stop?",
+     "vi": "Dừng ở chỗ này được không ạ?",
+     "ipa": {},
+     "image": "content/w09/img/w09-l01.png",
+     "audio": {
+      "slow": "content/w09/w09-l01/a/w09-l01-p09_slow.mp3",
+      "normal": "content/w09/w09-l01/a/w09-l01-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w09-l01-r01",
+     "prompts": [
+      "Can you drop me off right in front of the lobby?",
+      "Could you pull up near the entrance, please?"
+     ],
+     "answer": "Sure, I'll pull up right in front of the entrance.",
+     "answer_vi": "Được ạ, tôi sẽ dừng ngay trước cổng vào.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l01/a/w09-l01-r01_q0.mp3",
+       "content/w09/w09-l01/a/w09-l01-r01_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l01/a/w09-l01-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-r02",
+     "prompts": [
+      "Can you pop the boot for me, mate?",
+      "Could you open the trunk? My suitcase is in there.",
+      "I've got two bags in the back."
+     ],
+     "answer": "Of course. Let me get your bags for you.",
+     "answer_vi": "Tất nhiên rồi. Để tôi lấy túi giúp bạn.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l01/a/w09-l01-r02_q0.mp3",
+       "content/w09/w09-l01/a/w09-l01-r02_q1.mp3",
+       "content/w09/w09-l01/a/w09-l01-r02_q2.mp3"
+      ],
+      "answer": "content/w09/w09-l01/a/w09-l01-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-r03",
+     "prompts": [
+      "Is it safe to get out on this side?",
+      "Can I open the door now?"
+     ],
+     "answer": "Wait a second. Please watch out for motorbikes.",
+     "answer_vi": "Đợi một chút ạ. Bạn nhớ để ý xe máy nhé.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l01/a/w09-l01-r03_q0.mp3",
+       "content/w09/w09-l01/a/w09-l01-r03_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l01/a/w09-l01-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l01-r04",
+     "prompts": [
+      "Where should I put my bags while I check in?",
+      "Where do I leave the luggage?"
+     ],
+     "answer": "You can leave them right by the hotel door.",
+     "answer_vi": "Bạn có thể để ngay bên cửa khách sạn ạ.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l01/a/w09-l01-r04_q0.mp3",
+       "content/w09/w09-l01/a/w09-l01-r04_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l01/a/w09-l01-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Please watch out for motorbikes when you open the door.",
+    "examples": [
+     "Please watch out for bikes when you get out.",
+     "Please watch out for traffic on the right side.",
+     "Please watch out for steps near the entrance."
+    ],
+    "explain_vi": "\"Watch out for + cái gì\" nghĩa là \"nhớ để ý / coi chừng...\". Câu này rất cần thiết khi khách sắp mở cửa xe ở đường phố Việt Nam.",
+    "repeat": "Please watch out for motorbikes when you open the door."
+   },
+   "grammar": {
+    "pattern": "Don't forget your + đồ vật",
+    "explain_vi": "\"Don't forget your...\" là \"đừng quên... của bạn\". Dùng để nhắc khách kiểm tra đồ đạc trước khi xuống xe.",
+    "examples": [
+     {
+      "en": "Don't forget your phone.",
+      "vi": "Đừng quên điện thoại của bạn nhé.",
+      "audio": "content/w09/w09-l01/a/g0.mp3"
+     },
+     {
+      "en": "Don't forget your wallet.",
+      "vi": "Đừng quên ví của bạn nhé.",
+      "audio": "content/w09/w09-l01/a/g1.mp3"
+     },
+     {
+      "en": "Don't forget your passport.",
+      "vi": "Đừng quên hộ chiếu của bạn nhé.",
+      "audio": "content/w09/w09-l01/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Don't forget your phone and wallet.",
+     "vi": "Đừng quên điện thoại và ví của bạn nhé."
+    }
+   },
+   "chat": [
+    {
+     "id": "w09-l01-c01",
+     "from": "Please drop me off by the side gate, the main lobby is blocked.",
+     "vi": "Anh cho tôi xuống ở cổng phụ nhé, sảnh chính đang bị chắn.",
+     "options": [
+      "It's very hot today.",
+      "Sure, I'll pull over by the side gate.",
+      "I like pho very much."
+     ],
+     "answer": 1,
+     "answer_vi": "Được ạ, tôi sẽ tấp vào gần cổng phụ."
+    },
+    {
+     "id": "w09-l01-c02",
+     "from": "I have two heavy suitcases in the trunk, could you help me?",
+     "vi": "Tôi có hai vali nặng trong cốp, anh giúp tôi được không?",
+     "options": [
+      "No, the AC is broken.",
+      "We are in District 1.",
+      "Of course. Let me get them out for you."
+     ],
+     "answer": 2,
+     "answer_vi": "Tất nhiên rồi. Để tôi lấy ra giúp bạn."
+    },
+    {
+     "id": "w09-l01-c03",
+     "from": "Can you stop right after the crosswalk?",
+     "vi": "Anh dừng ngay sau vạch qua đường được không?",
+     "options": [
+      "Okay, I'll stop right after the crosswalk.",
+      "My car is white.",
+      "Nice to meet you."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ, tôi sẽ dừng ngay sau vạch qua đường."
+    }
+   ],
+   "video": "content/w09/w09-l01/video.mp4",
+   "subs": {
+    "en": "content/w09/w09-l01/subs.en.vtt",
+    "vi": "content/w09/w09-l01/subs.vi.vtt"
+   },
+   "listen": "content/w09/w09-l01/listen.mp3",
+   "dialogue_audio": [
+    "content/w09/w09-l01/a/d0.mp3",
+    "content/w09/w09-l01/a/d1.mp3",
+    "content/w09/w09-l01/a/d2.mp3",
+    "content/w09/w09-l01/a/d3.mp3",
+    "content/w09/w09-l01/a/d4.mp3",
+    "content/w09/w09-l01/a/d5.mp3",
+    "content/w09/w09-l01/a/d6.mp3",
+    "content/w09/w09-l01/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w09-l02",
+   "week": 9,
+   "unit": 6,
+   "order": 2,
+   "title_vi": "Tiền mặt hay qua app, tiền thối",
+   "approved": true,
+   "image": "content/w09/img/w09-l02.png",
+   "note_vi": "Nhiều khách nước ngoài gắn thẻ vào app Grab nên không cần trả tiền mặt, chỉ cần nói \"It's already paid on the app\" để khách yên tâm. Nếu khách đưa tờ 500 nghìn mà bạn không đủ tiền lẻ, hãy hỏi lịch sự xem khách có tiền nhỏ hơn không.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Do I pay you in cash, or is it on my card?",
+     "vi": "Tôi trả tiền mặt hay trừ qua thẻ vậy anh?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Let me check. This trip is cash payment.",
+     "vi": "Để tôi xem ạ. Chuyến này trả tiền mặt."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Okay, how much is the total?",
+     "vi": "Được, tổng cộng bao nhiêu tiền?"
+    },
+    {
+     "speaker": "driver",
+     "en": "You can see the total on my screen. It's eighty thousand dong.",
+     "vi": "Bạn có thể xem tổng tiền trên màn hình. Tám mươi nghìn đồng ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Sorry, I only have a five hundred thousand note.",
+     "vi": "Xin lỗi, tôi chỉ có tờ năm trăm nghìn."
+    },
+    {
+     "speaker": "driver",
+     "en": "Do you have smaller bills?",
+     "vi": "Bạn có tiền lẻ nhỏ hơn không ạ?"
+    },
+    {
+     "speaker": "passenger",
+     "en": "Oh wait, here is one hundred thousand.",
+     "vi": "À đợi chút, đây là một trăm nghìn."
+    },
+    {
+     "speaker": "driver",
+     "en": "Thank you. Here is your change. Please count your change.",
+     "vi": "Cảm ơn bạn. Tiền thối của bạn đây ạ. Bạn đếm lại nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w09-l02-p01",
+     "en": "It's already paid on the app.",
+     "vi": "Chuyến này đã thanh toán trên app rồi ạ.",
+     "ipa": {
+      "already": "/ɔːlˈred.i/"
+     },
+     "image": "content/w09/img/w09-l02.png",
+     "audio": {
+      "slow": "content/w09/w09-l02/a/w09-l02-p01_slow.mp3",
+      "normal": "content/w09/w09-l02/a/w09-l02-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-p02",
+     "en": "This trip is cash payment.",
+     "vi": "Chuyến này thanh toán bằng tiền mặt ạ.",
+     "ipa": {
+      "payment": "/ˈpeɪ.mənt/"
+     },
+     "image": "content/w09/img/w09-l02.png",
+     "audio": {
+      "slow": "content/w09/w09-l02/a/w09-l02-p02_slow.mp3",
+      "normal": "content/w09/w09-l02/a/w09-l02-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-p03",
+     "en": "You can see the total on my screen.",
+     "vi": "Bạn có thể xem tổng tiền trên màn hình của tôi.",
+     "ipa": {
+      "total": "/ˈtoʊ.t̬əl/"
+     },
+     "image": "content/w09/img/w09-l02.png",
+     "audio": {
+      "slow": "content/w09/w09-l02/a/w09-l02-p03_slow.mp3",
+      "normal": "content/w09/w09-l02/a/w09-l02-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-p04",
+     "en": "Do you have smaller bills?",
+     "vi": "Bạn có tờ tiền nhỏ hơn không ạ?",
+     "ipa": {
+      "smaller": "/ˈsmɔː.lɚ/"
+     },
+     "image": "content/w09/img/w09-l02.png",
+     "audio": {
+      "slow": "content/w09/w09-l02/a/w09-l02-p04_slow.mp3",
+      "normal": "content/w09/w09-l02/a/w09-l02-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-p05",
+     "en": "Sorry, I don't have enough change for five hundred thousand.",
+     "vi": "Xin lỗi, tôi không đủ tiền thối cho tờ năm trăm nghìn.",
+     "ipa": {
+      "enough": "/ɪˈnʌf/"
+     },
+     "image": "content/w09/img/w09-l02.png",
+     "audio": {
+      "slow": "content/w09/w09-l02/a/w09-l02-p05_slow.mp3",
+      "normal": "content/w09/w09-l02/a/w09-l02-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-p06",
+     "en": "Here is your change.",
+     "vi": "Tiền thối của bạn đây ạ.",
+     "ipa": {
+      "change": "/tʃeɪndʒ/"
+     },
+     "image": "content/w09/img/w09-l02.png",
+     "audio": {
+      "slow": "content/w09/w09-l02/a/w09-l02-p06_slow.mp3",
+      "normal": "content/w09/w09-l02/a/w09-l02-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-p07",
+     "en": "Please count your change.",
+     "vi": "Bạn vui lòng đếm lại tiền thối nhé.",
+     "ipa": {
+      "count": "/kaʊnt/"
+     },
+     "image": "content/w09/img/w09-l02.png",
+     "audio": {
+      "slow": "content/w09/w09-l02/a/w09-l02-p07_slow.mp3",
+      "normal": "content/w09/w09-l02/a/w09-l02-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-p08",
+     "en": "You can pay by card on the app next time.",
+     "vi": "Lần sau bạn có thể trả bằng thẻ trên app ạ.",
+     "ipa": {},
+     "image": "content/w09/img/w09-l02.png",
+     "audio": {
+      "slow": "content/w09/w09-l02/a/w09-l02-p08_slow.mp3",
+      "normal": "content/w09/w09-l02/a/w09-l02-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-p09",
+     "en": "Thank you, that's the exact amount.",
+     "vi": "Cảm ơn bạn, vừa đúng số tiền luôn ạ.",
+     "ipa": {
+      "exact": "/ɪɡˈzækt/"
+     },
+     "image": "content/w09/img/w09-l02.png",
+     "audio": {
+      "slow": "content/w09/w09-l02/a/w09-l02-p09_slow.mp3",
+      "normal": "content/w09/w09-l02/a/w09-l02-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w09-l02-r01",
+     "prompts": [
+      "Did this go through on my card?",
+      "Is it already paid on the app, or do I pay cash?"
+     ],
+     "answer": "It's already paid on your card. No cash needed.",
+     "answer_vi": "Đã thanh toán qua thẻ rồi ạ. Không cần trả tiền mặt.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l02/a/w09-l02-r01_q0.mp3",
+       "content/w09/w09-l02/a/w09-l02-r01_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l02/a/w09-l02-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-r02",
+     "prompts": [
+      "Do you have change for a five hundred?",
+      "Sorry mate, I've only got a big note. Got change?"
+     ],
+     "answer": "Let me check. Yes, I have enough change.",
+     "answer_vi": "Để tôi kiểm tra ạ. Có, tôi có đủ tiền thối.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l02/a/w09-l02-r02_q0.mp3",
+       "content/w09/w09-l02/a/w09-l02-r02_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l02/a/w09-l02-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-r03",
+     "prompts": [
+      "How much do I owe you?",
+      "What's the total fare for this ride?"
+     ],
+     "answer": "The total on the app is one hundred thousand dong.",
+     "answer_vi": "Tổng tiền trên app là một trăm nghìn đồng ạ.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l02/a/w09-l02-r03_q0.mp3",
+       "content/w09/w09-l02/a/w09-l02-r03_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l02/a/w09-l02-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l02-r04",
+     "prompts": [
+      "Keep the change, no worries.",
+      "You can keep the rest, cheers."
+     ],
+     "answer": "Thank you very much. I really appreciate it.",
+     "answer_vi": "Cảm ơn bạn nhiều lắm ạ!",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l02/a/w09-l02-r04_q0.mp3",
+       "content/w09/w09-l02/a/w09-l02-r04_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l02/a/w09-l02-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "It's already paid on the app.",
+    "examples": [
+     "It's already paid by card.",
+     "It's already included in your booking.",
+     "It's already shown on the screen."
+    ],
+    "explain_vi": "\"Already paid\" nghĩa là \"đã trả rồi\". Nói câu này giúp khách yên tâm không bị trả tiền hai lần.",
+    "repeat": "It's already paid on the app."
+   },
+   "grammar": {
+    "pattern": "Do you have + danh từ?",
+    "explain_vi": "Dùng \"Do you have...?\" để hỏi lịch sự xem khách có cái gì đó không, ví dụ tiền lẻ hoặc đúng số tiền.",
+    "examples": [
+     {
+      "en": "Do you have smaller bills?",
+      "vi": "Bạn có tiền lẻ nhỏ hơn không ạ?",
+      "audio": "content/w09/w09-l02/a/g0.mp3"
+     },
+     {
+      "en": "Do you have change for two hundred thousand?",
+      "vi": "Bạn có tiền lẻ đổi tờ hai trăm nghìn không?",
+      "audio": "content/w09/w09-l02/a/g1.mp3"
+     },
+     {
+      "en": "Do you have the exact amount?",
+      "vi": "Bạn có đúng số tiền không ạ?",
+      "audio": "content/w09/w09-l02/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Do you have smaller bills?",
+     "vi": "Bạn có tờ tiền nhỏ hơn không ạ?"
+    }
+   },
+   "chat": [
+    {
+     "id": "w09-l02-c01",
+     "from": "I only have a 500k bill, do you have change?",
+     "vi": "Tôi chỉ có tờ 500 nghìn, anh có tiền thối không?",
+     "options": [
+      "Turn left at the bridge.",
+      "The airport is very far.",
+      "Yes, I have enough change for 500k."
+     ],
+     "answer": 2,
+     "answer_vi": "Có ạ, tôi có đủ tiền thối cho tờ 500 nghìn."
+    },
+    {
+     "id": "w09-l02-c02",
+     "from": "My card didn't work, can I pay in cash instead?",
+     "vi": "Thẻ tôi bị lỗi, tôi trả tiền mặt thay được không?",
+     "options": [
+      "Sure, cash is totally fine.",
+      "Please fasten your seatbelt.",
+      "Yes, it's raining outside."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ, trả tiền mặt hoàn toàn ổn."
+    },
+    {
+     "id": "w09-l02-c03",
+     "from": "Did the app already charge my card?",
+     "vi": "App đã trừ tiền thẻ của tôi chưa?",
+     "options": [
+      "The trunk is open.",
+      "Yes, it's already paid on the app.",
+      "See you at Ben Thanh Market."
+     ],
+     "answer": 1,
+     "answer_vi": "Rồi ạ, đã thanh toán trên app rồi."
+    }
+   ],
+   "video": "content/w09/w09-l02/video.mp4",
+   "subs": {
+    "en": "content/w09/w09-l02/subs.en.vtt",
+    "vi": "content/w09/w09-l02/subs.vi.vtt"
+   },
+   "listen": "content/w09/w09-l02/listen.mp3",
+   "dialogue_audio": [
+    "content/w09/w09-l02/a/d0.mp3",
+    "content/w09/w09-l02/a/d1.mp3",
+    "content/w09/w09-l02/a/d2.mp3",
+    "content/w09/w09-l02/a/d3.mp3",
+    "content/w09/w09-l02/a/d4.mp3",
+    "content/w09/w09-l02/a/d5.mp3",
+    "content/w09/w09-l02/a/d6.mp3",
+    "content/w09/w09-l02/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w09-l03",
+   "week": 9,
+   "unit": 6,
+   "order": 3,
+   "title_vi": "Phí cầu đường, phụ phí, giải thích số tiền",
+   "approved": true,
+   "image": "content/w09/img/w09-l03.png",
+   "note_vi": "Phí cổng sân bay Tân Sơn Nhất hoặc phí trạm thu phí thường được cộng thêm vào app Grab ở cuối chuyến. Giải thích rõ ràng và cho khách xem mục phụ phí trên điện thoại sẽ giúp tránh hiểu nhầm.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Wait, why is the final price a bit higher?",
+     "vi": "Khoan đã, sao giá cuối lại cao hơn một chút?"
+    },
+    {
+     "speaker": "driver",
+     "en": "There is a small airport fee. Let me show you the breakdown on my phone.",
+     "vi": "Có một khoản phí sân bay nhỏ ạ. Để tôi cho bạn xem chi tiết trên điện thoại."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Oh, is that for entering Tan Son Nhat Airport?",
+     "vi": "Ồ, đó là phí vào cổng sân bay Tân Sơn Nhất à?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Yes. This is the base fare, and this is the airport fee.",
+     "vi": "Đúng rồi ạ. Đây là giá cước cơ bản, còn đây là phí sân bay."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Okay, what about the highway toll we passed?",
+     "vi": "Được rồi, còn phí cao tốc lúc nãy mình đi qua thì sao?"
+    },
+    {
+     "speaker": "driver",
+     "en": "The toll fee is added to the app at the end.",
+     "vi": "Phí cầu đường được cộng vào app ở cuối chuyến ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "That makes sense. Can I get a receipt for work?",
+     "vi": "Hiểu rồi. Tôi có thể lấy hóa đơn cho công ty không?"
+    },
+    {
+     "speaker": "driver",
+     "en": "Your receipt will be sent to your email by Grab.",
+     "vi": "Hóa đơn sẽ được Grab gửi về email của bạn ạ."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w09-l03-p01",
+     "en": "There is a small airport fee.",
+     "vi": "Có một khoản phí sân bay nhỏ ạ.",
+     "ipa": {
+      "airport": "/ˈer.pɔːrt/"
+     },
+     "image": "content/w09/img/w09-l03.png",
+     "audio": {
+      "slow": "content/w09/w09-l03/a/w09-l03-p01_slow.mp3",
+      "normal": "content/w09/w09-l03/a/w09-l03-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-p02",
+     "en": "The toll fee is added to the app.",
+     "vi": "Phí cầu đường được cộng vào app ạ.",
+     "ipa": {
+      "toll": "/toʊl/"
+     },
+     "image": "content/w09/img/w09-l03.png",
+     "audio": {
+      "slow": "content/w09/w09-l03/a/w09-l03-p02_slow.mp3",
+      "normal": "content/w09/w09-l03/a/w09-l03-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-p03",
+     "en": "This is the base fare, and this is the toll.",
+     "vi": "Đây là giá cước cơ bản, còn đây là phí cầu đường.",
+     "ipa": {
+      "fare": "/fer/"
+     },
+     "image": "content/w09/img/w09-l03.png",
+     "audio": {
+      "slow": "content/w09/w09-l03/a/w09-l03-p03_slow.mp3",
+      "normal": "content/w09/w09-l03/a/w09-l03-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-p04",
+     "en": "The highway toll is about twenty thousand dong.",
+     "vi": "Phí cao tốc khoảng hai mươi nghìn đồng ạ.",
+     "ipa": {
+      "highway": "/ˈhaɪ.weɪ/"
+     },
+     "image": "content/w09/img/w09-l03.png",
+     "audio": {
+      "slow": "content/w09/w09-l03/a/w09-l03-p04_slow.mp3",
+      "normal": "content/w09/w09-l03/a/w09-l03-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-p05",
+     "en": "Let me show you the breakdown on my phone.",
+     "vi": "Để tôi cho bạn xem chi tiết trên điện thoại của tôi.",
+     "ipa": {
+      "breakdown": "/ˈbreɪk.daʊn/"
+     },
+     "image": "content/w09/img/w09-l03.png",
+     "audio": {
+      "slow": "content/w09/w09-l03/a/w09-l03-p05_slow.mp3",
+      "normal": "content/w09/w09-l03/a/w09-l03-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-p06",
+     "en": "Grab calculates the total automatically.",
+     "vi": "Grab tự động tính tổng số tiền ạ.",
+     "ipa": {
+      "automatically": "/ˌɔː.t̬əˈmæt̬.ɪ.kli/"
+     },
+     "image": "content/w09/img/w09-l03.png",
+     "audio": {
+      "slow": "content/w09/w09-l03/a/w09-l03-p06_slow.mp3",
+      "normal": "content/w09/w09-l03/a/w09-l03-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-p07",
+     "en": "There are no extra charges from me.",
+     "vi": "Tôi không thu thêm bất kỳ phụ phí nào đâu ạ.",
+     "ipa": {
+      "charges": "/ˈtʃɑːr.dʒɪz/"
+     },
+     "image": "content/w09/img/w09-l03.png",
+     "audio": {
+      "slow": "content/w09/w09-l03/a/w09-l03-p07_slow.mp3",
+      "normal": "content/w09/w09-l03/a/w09-l03-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-p08",
+     "en": "The parking fee is not included in the base fare.",
+     "vi": "Phí gửi xe không nằm trong giá cước cơ bản ạ.",
+     "ipa": {
+      "included": "/ɪnˈkluː.dɪd/"
+     },
+     "image": "content/w09/img/w09-l03.png",
+     "audio": {
+      "slow": "content/w09/w09-l03/a/w09-l03-p08_slow.mp3",
+      "normal": "content/w09/w09-l03/a/w09-l03-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-p09",
+     "en": "Your receipt will be sent to your email.",
+     "vi": "Hóa đơn của bạn sẽ được gửi qua email ạ.",
+     "ipa": {
+      "receipt": "/rɪˈsiːt/"
+     },
+     "image": "content/w09/img/w09-l03.png",
+     "audio": {
+      "slow": "content/w09/w09-l03/a/w09-l03-p09_slow.mp3",
+      "normal": "content/w09/w09-l03/a/w09-l03-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w09-l03-r01",
+     "prompts": [
+      "Why is the price higher than before?",
+      "Wait, why did the total go up a bit?"
+     ],
+     "answer": "That's the airport entry fee. It's added on the app.",
+     "answer_vi": "Đó là phí vào cổng sân bay ạ. Nó được cộng trên app.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l03/a/w09-l03-r01_q0.mp3",
+       "content/w09/w09-l03/a/w09-l03-r01_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l03/a/w09-l03-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-r02",
+     "prompts": [
+      "Is the toll included in the app price?",
+      "Do I gotta pay the highway toll separately?"
+     ],
+     "answer": "The toll is added to the app total at the end.",
+     "answer_vi": "Phí cầu đường sẽ được cộng vào tổng trên app lúc cuối chuyến ạ.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l03/a/w09-l03-r02_q0.mp3",
+       "content/w09/w09-l03/a/w09-l03-r02_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l03/a/w09-l03-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-r03",
+     "prompts": [
+      "Can I get a receipt for my company?",
+      "Do you give paper receipts?"
+     ],
+     "answer": "Grab sends the e-receipt directly to your email.",
+     "answer_vi": "Grab sẽ gửi hóa đơn điện tử thẳng về email của bạn ạ.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l03/a/w09-l03-r03_q0.mp3",
+       "content/w09/w09-l03/a/w09-l03-r03_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l03/a/w09-l03-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l03-r04",
+     "prompts": [
+      "What is this extra ten thousand dong for?",
+      "What's that extra charge on the screen?"
+     ],
+     "answer": "That is the airport gate fee for entering the terminal.",
+     "answer_vi": "Đó là phí cổng sân bay khi đi vào nhà ga ạ.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l03/a/w09-l03-r04_q0.mp3",
+       "content/w09/w09-l03/a/w09-l03-r04_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l03/a/w09-l03-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "The toll fee is added to the app.",
+    "examples": [
+     "The airport fee is added to the app.",
+     "The parking fee is added to the app.",
+     "The extra stop is added to the app."
+    ],
+    "explain_vi": "\"Is added to the app\" nghĩa là \"được cộng vào app\". Dùng câu này để khách hiểu mọi phụ phí đều minh bạch qua ứng dụng.",
+    "repeat": "The toll fee is added to the app."
+   },
+   "grammar": {
+    "pattern": "There is a + loại phí",
+    "explain_vi": "\"There is a...\" nghĩa là \"có một...\". Dùng để thông báo rõ ràng về các khoản phụ phí phát sinh.",
+    "examples": [
+     {
+      "en": "There is a small airport fee.",
+      "vi": "Có một khoản phí sân bay nhỏ ạ.",
+      "audio": "content/w09/w09-l03/a/g0.mp3"
+     },
+     {
+      "en": "There is a toll fee on this highway.",
+      "vi": "Có phí cầu đường trên cao tốc này ạ.",
+      "audio": "content/w09/w09-l03/a/g1.mp3"
+     },
+     {
+      "en": "There is a parking fee at the mall.",
+      "vi": "Có phí gửi xe ở trung tâm thương mại ạ.",
+      "audio": "content/w09/w09-l03/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "There is a small airport fee.",
+     "vi": "Có một khoản phí sân bay nhỏ ạ."
+    }
+   },
+   "chat": [
+    {
+     "id": "w09-l03-c01",
+     "from": "Does the fare include the airport gate fee?",
+     "vi": "Giá cước đã bao gồm phí cổng sân bay chưa?",
+     "options": [
+      "Not yet, the airport fee is added to the app at the end.",
+      "Yes, I have two children.",
+      "Please open the window."
+     ],
+     "answer": 0,
+     "answer_vi": "Chưa ạ, phí sân bay sẽ được cộng vào app ở cuối chuyến."
+    },
+    {
+     "id": "w09-l03-c02",
+     "from": "I need a receipt for my business trip.",
+     "vi": "Tôi cần hóa đơn cho chuyến công tác.",
+     "options": [
+      "The traffic is very bad.",
+      "Grab will send the e-receipt to your email.",
+      "I'll turn up the AC."
+     ],
+     "answer": 1,
+     "answer_vi": "Grab sẽ gửi hóa đơn điện tử về email của bạn ạ."
+    },
+    {
+     "id": "w09-l03-c03",
+     "from": "Are we taking the toll road? How much is it?",
+     "vi": "Mình có đi đường thu phí không? Hết bao nhiêu tiền?",
+     "options": [
+      "You're welcome.",
+      "My hotel is in District 1.",
+      "Yes, the toll is about twenty thousand dong."
+     ],
+     "answer": 2,
+     "answer_vi": "Có ạ, phí cầu đường khoảng hai mươi nghìn đồng."
+    }
+   ],
+   "video": "content/w09/w09-l03/video.mp4",
+   "subs": {
+    "en": "content/w09/w09-l03/subs.en.vtt",
+    "vi": "content/w09/w09-l03/subs.vi.vtt"
+   },
+   "listen": "content/w09/w09-l03/listen.mp3",
+   "dialogue_audio": [
+    "content/w09/w09-l03/a/d0.mp3",
+    "content/w09/w09-l03/a/d1.mp3",
+    "content/w09/w09-l03/a/d2.mp3",
+    "content/w09/w09-l03/a/d3.mp3",
+    "content/w09/w09-l03/a/d4.mp3",
+    "content/w09/w09-l03/a/d5.mp3",
+    "content/w09/w09-l03/a/d6.mp3",
+    "content/w09/w09-l03/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w09-l04",
+   "week": 9,
+   "unit": 6,
+   "order": 4,
+   "title_vi": "Xin đánh giá 5 sao, lời cảm ơn",
+   "approved": true,
+   "image": "content/w09/img/w09-l04.png",
+   "note_vi": "Khách nước ngoài sẵn sàng đánh giá 5 sao khi chuyến đi an toàn và thoải mái, nhưng họ không thích bị ép buộc. Hãy nhờ thật nhẹ nhàng bằng \"If you enjoyed the ride...\" và luôn cảm ơn lịch sự.",
+   "dialogue": [
+    {
+     "speaker": "passenger",
+     "en": "Thanks so much for the smooth ride!",
+     "vi": "Cảm ơn anh rất nhiều vì chuyến đi êm ái!"
+    },
+    {
+     "speaker": "driver",
+     "en": "Thank you for riding with me today. I'm glad you had a comfortable trip.",
+     "vi": "Cảm ơn bạn đã đi cùng tôi hôm nay. Tôi rất vui vì bạn có chuyến đi thoải mái."
+    },
+    {
+     "speaker": "passenger",
+     "en": "The AC was great, and you drove very safely.",
+     "vi": "Máy lạnh rất mát, và anh lái xe rất an toàn."
+    },
+    {
+     "speaker": "driver",
+     "en": "If you enjoyed the ride, please give me five stars on the app.",
+     "vi": "Nếu bạn hài lòng với chuyến đi, hãy cho tôi năm sao trên app nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Of course! I'll rate you five stars right now.",
+     "vi": "Tất nhiên rồi! Tôi sẽ đánh giá anh năm sao ngay bây giờ."
+    },
+    {
+     "speaker": "driver",
+     "en": "A five-star rating really helps me a lot.",
+     "vi": "Đánh giá năm sao giúp tôi rất nhiều ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Here's a small tip for you too.",
+     "vi": "Gửi anh thêm chút tiền tip nữa nhé."
+    },
+    {
+     "speaker": "driver",
+     "en": "Thank you so much for the tip. That's very kind of you.",
+     "vi": "Cảm ơn bạn rất nhiều vì tiền tip. Bạn thật tốt bụng."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w09-l04-p01",
+     "en": "Thank you for riding with me today.",
+     "vi": "Cảm ơn bạn đã đi cùng tôi hôm nay.",
+     "ipa": {},
+     "image": "content/w09/img/w09-l04.png",
+     "audio": {
+      "slow": "content/w09/w09-l04/a/w09-l04-p01_slow.mp3",
+      "normal": "content/w09/w09-l04/a/w09-l04-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-p02",
+     "en": "If you enjoyed the ride, please give me five stars.",
+     "vi": "Nếu bạn hài lòng với chuyến đi, hãy cho tôi năm sao nhé.",
+     "ipa": {
+      "enjoyed": "/ɪnˈdʒɔɪd/"
+     },
+     "image": "content/w09/img/w09-l04.png",
+     "audio": {
+      "slow": "content/w09/w09-l04/a/w09-l04-p02_slow.mp3",
+      "normal": "content/w09/w09-l04/a/w09-l04-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-p03",
+     "en": "A five-star rating really helps me a lot.",
+     "vi": "Đánh giá năm sao giúp tôi rất nhiều ạ.",
+     "ipa": {
+      "rating": "/ˈreɪ.t̬ɪŋ/"
+     },
+     "image": "content/w09/img/w09-l04.png",
+     "audio": {
+      "slow": "content/w09/w09-l04/a/w09-l04-p03_slow.mp3",
+      "normal": "content/w09/w09-l04/a/w09-l04-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-p04",
+     "en": "I'm glad you had a comfortable trip.",
+     "vi": "Tôi rất vui vì bạn có chuyến đi thoải mái.",
+     "ipa": {
+      "comfortable": "/ˈkʌm.fɚ.tə.bəl/"
+     },
+     "image": "content/w09/img/w09-l04.png",
+     "audio": {
+      "slow": "content/w09/w09-l04/a/w09-l04-p04_slow.mp3",
+      "normal": "content/w09/w09-l04/a/w09-l04-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-p05",
+     "en": "Thank you so much for the tip.",
+     "vi": "Cảm ơn bạn rất nhiều vì tiền tip ạ.",
+     "ipa": {},
+     "image": "content/w09/img/w09-l04.png",
+     "audio": {
+      "slow": "content/w09/w09-l04/a/w09-l04-p05_slow.mp3",
+      "normal": "content/w09/w09-l04/a/w09-l04-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-p06",
+     "en": "That's very kind of you.",
+     "vi": "Bạn thật tốt bụng ạ.",
+     "ipa": {},
+     "image": "content/w09/img/w09-l04.png",
+     "audio": {
+      "slow": "content/w09/w09-l04/a/w09-l04-p06_slow.mp3",
+      "normal": "content/w09/w09-l04/a/w09-l04-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-p07",
+     "en": "It was a pleasure driving you.",
+     "vi": "Rất hân hạnh được chở bạn ạ.",
+     "ipa": {
+      "pleasure": "/ˈpleʒ.ɚ/"
+     },
+     "image": "content/w09/img/w09-l04.png",
+     "audio": {
+      "slow": "content/w09/w09-l04/a/w09-l04-p07_slow.mp3",
+      "normal": "content/w09/w09-l04/a/w09-l04-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-p08",
+     "en": "Hope to see you again on another ride.",
+     "vi": "Hy vọng sẽ gặp lại bạn ở chuyến xe khác.",
+     "ipa": {},
+     "image": "content/w09/img/w09-l04.png",
+     "audio": {
+      "slow": "content/w09/w09-l04/a/w09-l04-p08_slow.mp3",
+      "normal": "content/w09/w09-l04/a/w09-l04-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-p09",
+     "en": "Thanks for being so friendly.",
+     "vi": "Cảm ơn bạn vì đã rất thân thiện.",
+     "ipa": {
+      "friendly": "/ˈfrend.li/"
+     },
+     "image": "content/w09/img/w09-l04.png",
+     "audio": {
+      "slow": "content/w09/w09-l04/a/w09-l04-p09_slow.mp3",
+      "normal": "content/w09/w09-l04/a/w09-l04-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w09-l04-r01",
+     "prompts": [
+      "Thanks for the smooth ride, mate!",
+      "Really appreciate the safe driving, thank you."
+     ],
+     "answer": "You're welcome. It was a pleasure driving you.",
+     "answer_vi": "Không có chi ạ. Rất hân hạnh được chở bạn.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l04/a/w09-l04-r01_q0.mp3",
+       "content/w09/w09-l04/a/w09-l04-r01_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l04/a/w09-l04-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-r02",
+     "prompts": [
+      "I'll definitely give you five stars on the app.",
+      "Gonna leave you a five-star review right now."
+     ],
+     "answer": "Thank you so much. That really helps me.",
+     "answer_vi": "Cảm ơn bạn rất nhiều. Điều đó giúp tôi nhiều lắm ạ.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l04/a/w09-l04-r02_q0.mp3",
+       "content/w09/w09-l04/a/w09-l04-r02_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l04/a/w09-l04-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-r03",
+     "prompts": [
+      "Here's a little tip for you.",
+      "This is for you, thanks for helping with the bags."
+     ],
+     "answer": "That's very kind of you. Thank you!",
+     "answer_vi": "Bạn thật tốt bụng. Cảm ơn bạn ạ!",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l04/a/w09-l04-r03_q0.mp3",
+       "content/w09/w09-l04/a/w09-l04-r03_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l04/a/w09-l04-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l04-r04",
+     "prompts": [
+      "How do I leave a tip on Grab?",
+      "Where do I rate the driver on the app?"
+     ],
+     "answer": "You can rate and tip on the screen after the trip ends.",
+     "answer_vi": "Bạn có thể đánh giá và tip trên màn hình sau khi kết thúc chuyến ạ.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l04/a/w09-l04-r04_q0.mp3",
+       "content/w09/w09-l04/a/w09-l04-r04_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l04/a/w09-l04-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "If you enjoyed the ride, please give me five stars.",
+    "examples": [
+     "If you liked the service, please give me five stars.",
+     "If you had a good trip, please leave a rating.",
+     "If everything was good, a five-star rating helps me."
+    ],
+    "explain_vi": "Mở đầu bằng \"If you enjoyed...\" giúp lời nhờ đánh giá 5 sao nghe rất lịch sự và tự nhiên, không gây áp lực cho khách.",
+    "repeat": "If you enjoyed the ride, please give me five stars."
+   },
+   "grammar": {
+    "pattern": "Thank you for + V-ing",
+    "explain_vi": "Sau \"Thank you for\" ta dùng động từ thêm \"-ing\" để cảm ơn khách vì một việc cụ thể.",
+    "examples": [
+     {
+      "en": "Thank you for riding with me.",
+      "vi": "Cảm ơn bạn đã đi cùng tôi.",
+      "audio": "content/w09/w09-l04/a/g0.mp3"
+     },
+     {
+      "en": "Thank you for waiting for me.",
+      "vi": "Cảm ơn bạn đã chờ tôi.",
+      "audio": "content/w09/w09-l04/a/g1.mp3"
+     },
+     {
+      "en": "Thank you for being so patient.",
+      "vi": "Cảm ơn bạn đã rất kiên nhẫn.",
+      "audio": "content/w09/w09-l04/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Thank you for riding with me.",
+     "vi": "Cảm ơn bạn đã đi cùng tôi."
+    }
+   },
+   "chat": [
+    {
+     "id": "w09-l04-c01",
+     "from": "Thanks for the great ride, I just gave you 5 stars!",
+     "vi": "Cảm ơn anh vì chuyến đi tuyệt vời, tôi vừa cho anh 5 sao rồi!",
+     "options": [
+      "Where is the ATM?",
+      "Thank you so much! That really helps me.",
+      "The road is flooded."
+     ],
+     "answer": 1,
+     "answer_vi": "Cảm ơn bạn rất nhiều! Điều đó giúp tôi nhiều lắm ạ."
+    },
+    {
+     "id": "w09-l04-c02",
+     "from": "Can I tip you through the Grab app?",
+     "vi": "Tôi tip cho anh qua app Grab được không?",
+     "options": [
+      "Yes, you can add a tip on the rating screen. Thank you!",
+      "No, I don't like coffee.",
+      "Please turn right here."
+     ],
+     "answer": 0,
+     "answer_vi": "Được ạ, bạn có thể thêm tiền tip ở màn hình đánh giá. Cảm ơn bạn!"
+    },
+    {
+     "id": "w09-l04-c03",
+     "from": "Thank you for driving so carefully in the rain.",
+     "vi": "Cảm ơn anh đã lái xe rất cẩn thận lúc trời mưa.",
+     "options": [
+      "It's ten thousand dong.",
+      "I'm at the international terminal.",
+      "You're welcome! I'm glad you had a safe trip."
+     ],
+     "answer": 2,
+     "answer_vi": "Không có chi ạ! Tôi rất vui vì bạn có chuyến đi an toàn."
+    }
+   ],
+   "video": "content/w09/w09-l04/video.mp4",
+   "subs": {
+    "en": "content/w09/w09-l04/subs.en.vtt",
+    "vi": "content/w09/w09-l04/subs.vi.vtt"
+   },
+   "listen": "content/w09/w09-l04/listen.mp3",
+   "dialogue_audio": [
+    "content/w09/w09-l04/a/d0.mp3",
+    "content/w09/w09-l04/a/d1.mp3",
+    "content/w09/w09-l04/a/d2.mp3",
+    "content/w09/w09-l04/a/d3.mp3",
+    "content/w09/w09-l04/a/d4.mp3",
+    "content/w09/w09-l04/a/d5.mp3",
+    "content/w09/w09-l04/a/d6.mp3",
+    "content/w09/w09-l04/a/d7.mp3"
+   ]
+  },
+  {
+   "id": "w09-l05",
+   "week": 9,
+   "unit": 6,
+   "order": 5,
+   "title_vi": "Chúc đi vui, tạm biệt",
+   "approved": true,
+   "image": "content/w09/img/w09-l05.png",
+   "note_vi": "Một lời chúc ngắn đúng hoàn cảnh như \"Have a safe flight\" khi tiễn ra sân bay hay \"Enjoy your stay in Vietnam\" khi khách mới tới sẽ tạo ấn tượng rất tốt. Chỉ cần mỉm cười, chúc vui vẻ và chào tạm biệt ngắn gọn.",
+   "dialogue": [
+    {
+     "speaker": "driver",
+     "en": "Here we are at the international departure gate.",
+     "vi": "Mình đã đến cổng ga đi quốc tế rồi ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Awesome, thanks for getting me here on time.",
+     "vi": "Tuyệt quá, cảm ơn anh đã đưa tôi tới đúng giờ."
+    },
+    {
+     "speaker": "driver",
+     "en": "Have a safe flight home.",
+     "vi": "Chúc bạn có chuyến bay về nhà an toàn ạ."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Thank you! I really loved Ho Chi Minh City.",
+     "vi": "Cảm ơn anh! Tôi rất thích Thành phố Hồ Chí Minh."
+    },
+    {
+     "speaker": "driver",
+     "en": "I'm happy to hear that. Come back to Vietnam anytime.",
+     "vi": "Nghe vậy tôi vui lắm. Bạn hãy quay lại Việt Nam bất cứ lúc nào nhé."
+    },
+    {
+     "speaker": "passenger",
+     "en": "I'll definitely come back next year. Take care!",
+     "vi": "Chắc chắn năm sau tôi sẽ quay lại. Anh giữ gìn sức khỏe nhé!"
+    },
+    {
+     "speaker": "driver",
+     "en": "Take care and stay safe. Goodbye and see you again.",
+     "vi": "Bạn giữ gìn sức khỏe và đi cẩn thận nhé. Tạm biệt và hẹn gặp lại."
+    },
+    {
+     "speaker": "passenger",
+     "en": "Bye! Have a great rest of your day.",
+     "vi": "Tạm biệt! Chúc anh cả ngày vui vẻ nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "id": "w09-l05-p01",
+     "en": "Have a wonderful time in Vietnam.",
+     "vi": "Chúc bạn có khoảng thời gian tuyệt vời ở Việt Nam.",
+     "ipa": {
+      "wonderful": "/ˈwʌn.dɚ.fəl/"
+     },
+     "image": "content/w09/img/w09-l05.png",
+     "audio": {
+      "slow": "content/w09/w09-l05/a/w09-l05-p01_slow.mp3",
+      "normal": "content/w09/w09-l05/a/w09-l05-p01_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-p02",
+     "en": "Have a safe flight home.",
+     "vi": "Chúc bạn có chuyến bay về nhà an toàn.",
+     "ipa": {
+      "flight": "/flaɪt/"
+     },
+     "image": "content/w09/img/w09-l05.png",
+     "audio": {
+      "slow": "content/w09/w09-l05/a/w09-l05-p02_slow.mp3",
+      "normal": "content/w09/w09-l05/a/w09-l05-p02_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-p03",
+     "en": "Enjoy your stay in Ho Chi Minh City.",
+     "vi": "Chúc bạn có kỳ nghỉ vui vẻ ở Thành phố Hồ Chí Minh.",
+     "ipa": {
+      "enjoy": "/ɪnˈdʒɔɪ/"
+     },
+     "image": "content/w09/img/w09-l05.png",
+     "audio": {
+      "slow": "content/w09/w09-l05/a/w09-l05-p03_slow.mp3",
+      "normal": "content/w09/w09-l05/a/w09-l05-p03_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-p04",
+     "en": "Have a great rest of your day.",
+     "vi": "Chúc bạn một ngày thật vui vẻ.",
+     "ipa": {},
+     "image": "content/w09/img/w09-l05.png",
+     "audio": {
+      "slow": "content/w09/w09-l05/a/w09-l05-p04_slow.mp3",
+      "normal": "content/w09/w09-l05/a/w09-l05-p04_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-p05",
+     "en": "Have a lovely evening.",
+     "vi": "Chúc bạn một buổi tối thật vui vẻ.",
+     "ipa": {
+      "evening": "/ˈiːv.nɪŋ/"
+     },
+     "image": "content/w09/img/w09-l05.png",
+     "audio": {
+      "slow": "content/w09/w09-l05/a/w09-l05-p05_slow.mp3",
+      "normal": "content/w09/w09-l05/a/w09-l05-p05_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-p06",
+     "en": "Safe travels to your next destination.",
+     "vi": "Chúc bạn thượng lộ bình an đến điểm dừng tiếp theo.",
+     "ipa": {
+      "destination": "/ˌdes.təˈneɪ.ʃən/"
+     },
+     "image": "content/w09/img/w09-l05.png",
+     "audio": {
+      "slow": "content/w09/w09-l05/a/w09-l05-p06_slow.mp3",
+      "normal": "content/w09/w09-l05/a/w09-l05-p06_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-p07",
+     "en": "Take care and stay safe.",
+     "vi": "Bạn giữ gìn sức khỏe và đi cẩn thận nhé.",
+     "ipa": {},
+     "image": "content/w09/img/w09-l05.png",
+     "audio": {
+      "slow": "content/w09/w09-l05/a/w09-l05-p07_slow.mp3",
+      "normal": "content/w09/w09-l05/a/w09-l05-p07_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-p08",
+     "en": "Come back to Vietnam anytime.",
+     "vi": "Bạn hãy quay lại Việt Nam bất cứ lúc nào nhé.",
+     "ipa": {
+      "anytime": "/ˈen.i.taɪm/"
+     },
+     "image": "content/w09/img/w09-l05.png",
+     "audio": {
+      "slow": "content/w09/w09-l05/a/w09-l05-p08_slow.mp3",
+      "normal": "content/w09/w09-l05/a/w09-l05-p08_normal.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-p09",
+     "en": "Goodbye and see you again.",
+     "vi": "Tạm biệt và hẹn gặp lại bạn.",
+     "ipa": {},
+     "image": "content/w09/img/w09-l05.png",
+     "audio": {
+      "slow": "content/w09/w09-l05/a/w09-l05-p09_slow.mp3",
+      "normal": "content/w09/w09-l05/a/w09-l05-p09_normal.mp3"
+     }
+    }
+   ],
+   "reflex": [
+    {
+     "id": "w09-l05-r01",
+     "prompts": [
+      "Alright, I'm off to catch my flight. Bye!",
+      "Time to check in. Thanks again, goodbye!"
+     ],
+     "answer": "Have a safe flight home. Goodbye!",
+     "answer_vi": "Chúc bạn có chuyến bay về nhà an toàn. Tạm biệt!",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l05/a/w09-l05-r01_q0.mp3",
+       "content/w09/w09-l05/a/w09-l05-r01_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l05/a/w09-l05-r01_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-r02",
+     "prompts": [
+      "See ya mate, have a good one!",
+      "Cheers! Have a nice day ahead."
+     ],
+     "answer": "Thank you. Have a wonderful time in Vietnam!",
+     "answer_vi": "Cảm ơn bạn. Chúc bạn có khoảng thời gian tuyệt vời ở Việt Nam!",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l05/a/w09-l05-r02_q0.mp3",
+       "content/w09/w09-l05/a/w09-l05-r02_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l05/a/w09-l05-r02_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-r03",
+     "prompts": [
+      "We're flying to Da Nang tomorrow morning.",
+      "Heading up to Hanoi next."
+     ],
+     "answer": "Safe travels! Enjoy your next destination.",
+     "answer_vi": "Thượng lộ bình an nhé! Chúc bạn vui ở điểm đến tiếp theo.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l05/a/w09-l05-r03_q0.mp3",
+       "content/w09/w09-l05/a/w09-l05-r03_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l05/a/w09-l05-r03_a.mp3"
+     }
+    },
+    {
+     "id": "w09-l05-r04",
+     "prompts": [
+      "What's a good way to say goodbye in Vietnamese?",
+      "How do you say goodbye in Vietnamese?"
+     ],
+     "answer": "You can say Tam biet. It means goodbye.",
+     "answer_vi": "Bạn có thể nói Tạm biệt. Nghĩa là goodbye đó ạ.",
+     "audio": {
+      "prompts": [
+       "content/w09/w09-l05/a/w09-l05-r04_q0.mp3",
+       "content/w09/w09-l05/a/w09-l05-r04_q1.mp3"
+      ],
+      "answer": "content/w09/w09-l05/a/w09-l05-r04_a.mp3"
+     }
+    }
+   ],
+   "script": {
+    "main": "Have a wonderful time in Vietnam.",
+    "examples": [
+     "Have a wonderful time in Ho Chi Minh City.",
+     "Have a wonderful dinner tonight.",
+     "Have a wonderful holiday with your family."
+    ],
+    "explain_vi": "Cấu trúc \"Have a wonderful...\" dùng để chúc khách vui vẻ rất tự nhiên và thân thiện trước khi tạm biệt.",
+    "repeat": "Have a wonderful time in Vietnam."
+   },
+   "grammar": {
+    "pattern": "Have a + tính từ + danh từ",
+    "explain_vi": "Mẫu câu chúc ngắn gọn và phổ biến nhất trong tiếng Anh: \"Have a + tính từ (safe, great, wonderful...) + danh từ (flight, evening, trip...)\".",
+    "examples": [
+     {
+      "en": "Have a safe flight.",
+      "vi": "Chúc bạn bay an toàn.",
+      "audio": "content/w09/w09-l05/a/g0.mp3"
+     },
+     {
+      "en": "Have a great evening.",
+      "vi": "Chúc bạn buổi tối vui vẻ.",
+      "audio": "content/w09/w09-l05/a/g1.mp3"
+     },
+     {
+      "en": "Have a wonderful trip.",
+      "vi": "Chúc bạn chuyến đi tuyệt vời.",
+      "audio": "content/w09/w09-l05/a/g2.mp3"
+     }
+    ],
+    "build": {
+     "en": "Have a safe flight home.",
+     "vi": "Chúc bạn có chuyến bay về nhà an toàn."
+    }
+   },
+   "chat": [
+    {
+     "id": "w09-l05-c01",
+     "from": "Just got to my gate, thanks for getting me here on time!",
+     "vi": "Tôi vừa tới cửa lên máy bay rồi, cảm ơn anh đã đưa tới đúng giờ!",
+     "options": [
+      "Sorry, I don't have change.",
+      "Please wait near the ATM.",
+      "You're welcome! Have a safe flight home."
+     ],
+     "answer": 2,
+     "answer_vi": "Không có chi ạ! Chúc bạn có chuyến bay về nhà an toàn."
+    },
+    {
+     "id": "w09-l05-c02",
+     "from": "Thanks for the ride, we're heading out for dinner now.",
+     "vi": "Cảm ơn anh vì chuyến xe, giờ chúng tôi đi ăn tối đây.",
+     "options": [
+      "This is the base fare.",
+      "Have a lovely evening and enjoy your dinner!",
+      "Watch out for the trunk."
+     ],
+     "answer": 1,
+     "answer_vi": "Chúc các bạn buổi tối vui vẻ và ăn tối ngon miệng nhé!"
+    },
+    {
+     "id": "w09-l05-c03",
+     "from": "We loved Ho Chi Minh City, flying home tonight!",
+     "vi": "Chúng tôi rất thích Thành phố Hồ Chí Minh, tối nay bay về rồi!",
+     "options": [
+      "Safe travels! Come back to Vietnam anytime.",
+      "It's already paid on the app.",
+      "Can you show me on the map?"
+     ],
+     "answer": 0,
+     "answer_vi": "Thượng lộ bình an nhé! Các bạn hãy quay lại Việt Nam bất cứ lúc nào nhé."
+    }
+   ],
+   "video": "content/w09/w09-l05/video.mp4",
+   "subs": {
+    "en": "content/w09/w09-l05/subs.en.vtt",
+    "vi": "content/w09/w09-l05/subs.vi.vtt"
+   },
+   "listen": "content/w09/w09-l05/listen.mp3",
+   "dialogue_audio": [
+    "content/w09/w09-l05/a/d0.mp3",
+    "content/w09/w09-l05/a/d1.mp3",
+    "content/w09/w09-l05/a/d2.mp3",
+    "content/w09/w09-l05/a/d3.mp3",
+    "content/w09/w09-l05/a/d4.mp3",
+    "content/w09/w09-l05/a/d5.mp3",
+    "content/w09/w09-l05/a/d6.mp3",
+    "content/w09/w09-l05/a/d7.mp3"
+   ]
+  }
+ ],
+ "files": [
+  "content/w09/img/w09-l01.png",
+  "content/w09/img/w09-l02.png",
+  "content/w09/img/w09-l03.png",
+  "content/w09/img/w09-l04.png",
+  "content/w09/img/w09-l05.png",
+  "content/w09/w09-l01/a/d0.mp3",
+  "content/w09/w09-l01/a/d1.mp3",
+  "content/w09/w09-l01/a/d2.mp3",
+  "content/w09/w09-l01/a/d3.mp3",
+  "content/w09/w09-l01/a/d4.mp3",
+  "content/w09/w09-l01/a/d5.mp3",
+  "content/w09/w09-l01/a/d6.mp3",
+  "content/w09/w09-l01/a/d7.mp3",
+  "content/w09/w09-l01/a/g0.mp3",
+  "content/w09/w09-l01/a/g1.mp3",
+  "content/w09/w09-l01/a/g2.mp3",
+  "content/w09/w09-l01/a/w09-l01-p01_normal.mp3",
+  "content/w09/w09-l01/a/w09-l01-p01_slow.mp3",
+  "content/w09/w09-l01/a/w09-l01-p02_normal.mp3",
+  "content/w09/w09-l01/a/w09-l01-p02_slow.mp3",
+  "content/w09/w09-l01/a/w09-l01-p03_normal.mp3",
+  "content/w09/w09-l01/a/w09-l01-p03_slow.mp3",
+  "content/w09/w09-l01/a/w09-l01-p04_normal.mp3",
+  "content/w09/w09-l01/a/w09-l01-p04_slow.mp3",
+  "content/w09/w09-l01/a/w09-l01-p05_normal.mp3",
+  "content/w09/w09-l01/a/w09-l01-p05_slow.mp3",
+  "content/w09/w09-l01/a/w09-l01-p06_normal.mp3",
+  "content/w09/w09-l01/a/w09-l01-p06_slow.mp3",
+  "content/w09/w09-l01/a/w09-l01-p07_normal.mp3",
+  "content/w09/w09-l01/a/w09-l01-p07_slow.mp3",
+  "content/w09/w09-l01/a/w09-l01-p08_normal.mp3",
+  "content/w09/w09-l01/a/w09-l01-p08_slow.mp3",
+  "content/w09/w09-l01/a/w09-l01-p09_normal.mp3",
+  "content/w09/w09-l01/a/w09-l01-p09_slow.mp3",
+  "content/w09/w09-l01/a/w09-l01-r01_a.mp3",
+  "content/w09/w09-l01/a/w09-l01-r01_q0.mp3",
+  "content/w09/w09-l01/a/w09-l01-r01_q1.mp3",
+  "content/w09/w09-l01/a/w09-l01-r02_a.mp3",
+  "content/w09/w09-l01/a/w09-l01-r02_q0.mp3",
+  "content/w09/w09-l01/a/w09-l01-r02_q1.mp3",
+  "content/w09/w09-l01/a/w09-l01-r02_q2.mp3",
+  "content/w09/w09-l01/a/w09-l01-r03_a.mp3",
+  "content/w09/w09-l01/a/w09-l01-r03_q0.mp3",
+  "content/w09/w09-l01/a/w09-l01-r03_q1.mp3",
+  "content/w09/w09-l01/a/w09-l01-r04_a.mp3",
+  "content/w09/w09-l01/a/w09-l01-r04_q0.mp3",
+  "content/w09/w09-l01/a/w09-l01-r04_q1.mp3",
+  "content/w09/w09-l01/listen.mp3",
+  "content/w09/w09-l01/subs.en.vtt",
+  "content/w09/w09-l01/subs.vi.vtt",
+  "content/w09/w09-l01/video.mp4",
+  "content/w09/w09-l02/a/d0.mp3",
+  "content/w09/w09-l02/a/d1.mp3",
+  "content/w09/w09-l02/a/d2.mp3",
+  "content/w09/w09-l02/a/d3.mp3",
+  "content/w09/w09-l02/a/d4.mp3",
+  "content/w09/w09-l02/a/d5.mp3",
+  "content/w09/w09-l02/a/d6.mp3",
+  "content/w09/w09-l02/a/d7.mp3",
+  "content/w09/w09-l02/a/g0.mp3",
+  "content/w09/w09-l02/a/g1.mp3",
+  "content/w09/w09-l02/a/g2.mp3",
+  "content/w09/w09-l02/a/w09-l02-p01_normal.mp3",
+  "content/w09/w09-l02/a/w09-l02-p01_slow.mp3",
+  "content/w09/w09-l02/a/w09-l02-p02_normal.mp3",
+  "content/w09/w09-l02/a/w09-l02-p02_slow.mp3",
+  "content/w09/w09-l02/a/w09-l02-p03_normal.mp3",
+  "content/w09/w09-l02/a/w09-l02-p03_slow.mp3",
+  "content/w09/w09-l02/a/w09-l02-p04_normal.mp3",
+  "content/w09/w09-l02/a/w09-l02-p04_slow.mp3",
+  "content/w09/w09-l02/a/w09-l02-p05_normal.mp3",
+  "content/w09/w09-l02/a/w09-l02-p05_slow.mp3",
+  "content/w09/w09-l02/a/w09-l02-p06_normal.mp3",
+  "content/w09/w09-l02/a/w09-l02-p06_slow.mp3",
+  "content/w09/w09-l02/a/w09-l02-p07_normal.mp3",
+  "content/w09/w09-l02/a/w09-l02-p07_slow.mp3",
+  "content/w09/w09-l02/a/w09-l02-p08_normal.mp3",
+  "content/w09/w09-l02/a/w09-l02-p08_slow.mp3",
+  "content/w09/w09-l02/a/w09-l02-p09_normal.mp3",
+  "content/w09/w09-l02/a/w09-l02-p09_slow.mp3",
+  "content/w09/w09-l02/a/w09-l02-r01_a.mp3",
+  "content/w09/w09-l02/a/w09-l02-r01_q0.mp3",
+  "content/w09/w09-l02/a/w09-l02-r01_q1.mp3",
+  "content/w09/w09-l02/a/w09-l02-r02_a.mp3",
+  "content/w09/w09-l02/a/w09-l02-r02_q0.mp3",
+  "content/w09/w09-l02/a/w09-l02-r02_q1.mp3",
+  "content/w09/w09-l02/a/w09-l02-r03_a.mp3",
+  "content/w09/w09-l02/a/w09-l02-r03_q0.mp3",
+  "content/w09/w09-l02/a/w09-l02-r03_q1.mp3",
+  "content/w09/w09-l02/a/w09-l02-r04_a.mp3",
+  "content/w09/w09-l02/a/w09-l02-r04_q0.mp3",
+  "content/w09/w09-l02/a/w09-l02-r04_q1.mp3",
+  "content/w09/w09-l02/listen.mp3",
+  "content/w09/w09-l02/subs.en.vtt",
+  "content/w09/w09-l02/subs.vi.vtt",
+  "content/w09/w09-l02/video.mp4",
+  "content/w09/w09-l03/a/d0.mp3",
+  "content/w09/w09-l03/a/d1.mp3",
+  "content/w09/w09-l03/a/d2.mp3",
+  "content/w09/w09-l03/a/d3.mp3",
+  "content/w09/w09-l03/a/d4.mp3",
+  "content/w09/w09-l03/a/d5.mp3",
+  "content/w09/w09-l03/a/d6.mp3",
+  "content/w09/w09-l03/a/d7.mp3",
+  "content/w09/w09-l03/a/g0.mp3",
+  "content/w09/w09-l03/a/g1.mp3",
+  "content/w09/w09-l03/a/g2.mp3",
+  "content/w09/w09-l03/a/w09-l03-p01_normal.mp3",
+  "content/w09/w09-l03/a/w09-l03-p01_slow.mp3",
+  "content/w09/w09-l03/a/w09-l03-p02_normal.mp3",
+  "content/w09/w09-l03/a/w09-l03-p02_slow.mp3",
+  "content/w09/w09-l03/a/w09-l03-p03_normal.mp3",
+  "content/w09/w09-l03/a/w09-l03-p03_slow.mp3",
+  "content/w09/w09-l03/a/w09-l03-p04_normal.mp3",
+  "content/w09/w09-l03/a/w09-l03-p04_slow.mp3",
+  "content/w09/w09-l03/a/w09-l03-p05_normal.mp3",
+  "content/w09/w09-l03/a/w09-l03-p05_slow.mp3",
+  "content/w09/w09-l03/a/w09-l03-p06_normal.mp3",
+  "content/w09/w09-l03/a/w09-l03-p06_slow.mp3",
+  "content/w09/w09-l03/a/w09-l03-p07_normal.mp3",
+  "content/w09/w09-l03/a/w09-l03-p07_slow.mp3",
+  "content/w09/w09-l03/a/w09-l03-p08_normal.mp3",
+  "content/w09/w09-l03/a/w09-l03-p08_slow.mp3",
+  "content/w09/w09-l03/a/w09-l03-p09_normal.mp3",
+  "content/w09/w09-l03/a/w09-l03-p09_slow.mp3",
+  "content/w09/w09-l03/a/w09-l03-r01_a.mp3",
+  "content/w09/w09-l03/a/w09-l03-r01_q0.mp3",
+  "content/w09/w09-l03/a/w09-l03-r01_q1.mp3",
+  "content/w09/w09-l03/a/w09-l03-r02_a.mp3",
+  "content/w09/w09-l03/a/w09-l03-r02_q0.mp3",
+  "content/w09/w09-l03/a/w09-l03-r02_q1.mp3",
+  "content/w09/w09-l03/a/w09-l03-r03_a.mp3",
+  "content/w09/w09-l03/a/w09-l03-r03_q0.mp3",
+  "content/w09/w09-l03/a/w09-l03-r03_q1.mp3",
+  "content/w09/w09-l03/a/w09-l03-r04_a.mp3",
+  "content/w09/w09-l03/a/w09-l03-r04_q0.mp3",
+  "content/w09/w09-l03/a/w09-l03-r04_q1.mp3",
+  "content/w09/w09-l03/listen.mp3",
+  "content/w09/w09-l03/subs.en.vtt",
+  "content/w09/w09-l03/subs.vi.vtt",
+  "content/w09/w09-l03/video.mp4",
+  "content/w09/w09-l04/a/d0.mp3",
+  "content/w09/w09-l04/a/d1.mp3",
+  "content/w09/w09-l04/a/d2.mp3",
+  "content/w09/w09-l04/a/d3.mp3",
+  "content/w09/w09-l04/a/d4.mp3",
+  "content/w09/w09-l04/a/d5.mp3",
+  "content/w09/w09-l04/a/d6.mp3",
+  "content/w09/w09-l04/a/d7.mp3",
+  "content/w09/w09-l04/a/g0.mp3",
+  "content/w09/w09-l04/a/g1.mp3",
+  "content/w09/w09-l04/a/g2.mp3",
+  "content/w09/w09-l04/a/w09-l04-p01_normal.mp3",
+  "content/w09/w09-l04/a/w09-l04-p01_slow.mp3",
+  "content/w09/w09-l04/a/w09-l04-p02_normal.mp3",
+  "content/w09/w09-l04/a/w09-l04-p02_slow.mp3",
+  "content/w09/w09-l04/a/w09-l04-p03_normal.mp3",
+  "content/w09/w09-l04/a/w09-l04-p03_slow.mp3",
+  "content/w09/w09-l04/a/w09-l04-p04_normal.mp3",
+  "content/w09/w09-l04/a/w09-l04-p04_slow.mp3",
+  "content/w09/w09-l04/a/w09-l04-p05_normal.mp3",
+  "content/w09/w09-l04/a/w09-l04-p05_slow.mp3",
+  "content/w09/w09-l04/a/w09-l04-p06_normal.mp3",
+  "content/w09/w09-l04/a/w09-l04-p06_slow.mp3",
+  "content/w09/w09-l04/a/w09-l04-p07_normal.mp3",
+  "content/w09/w09-l04/a/w09-l04-p07_slow.mp3",
+  "content/w09/w09-l04/a/w09-l04-p08_normal.mp3",
+  "content/w09/w09-l04/a/w09-l04-p08_slow.mp3",
+  "content/w09/w09-l04/a/w09-l04-p09_normal.mp3",
+  "content/w09/w09-l04/a/w09-l04-p09_slow.mp3",
+  "content/w09/w09-l04/a/w09-l04-r01_a.mp3",
+  "content/w09/w09-l04/a/w09-l04-r01_q0.mp3",
+  "content/w09/w09-l04/a/w09-l04-r01_q1.mp3",
+  "content/w09/w09-l04/a/w09-l04-r02_a.mp3",
+  "content/w09/w09-l04/a/w09-l04-r02_q0.mp3",
+  "content/w09/w09-l04/a/w09-l04-r02_q1.mp3",
+  "content/w09/w09-l04/a/w09-l04-r03_a.mp3",
+  "content/w09/w09-l04/a/w09-l04-r03_q0.mp3",
+  "content/w09/w09-l04/a/w09-l04-r03_q1.mp3",
+  "content/w09/w09-l04/a/w09-l04-r04_a.mp3",
+  "content/w09/w09-l04/a/w09-l04-r04_q0.mp3",
+  "content/w09/w09-l04/a/w09-l04-r04_q1.mp3",
+  "content/w09/w09-l04/listen.mp3",
+  "content/w09/w09-l04/subs.en.vtt",
+  "content/w09/w09-l04/subs.vi.vtt",
+  "content/w09/w09-l04/video.mp4",
+  "content/w09/w09-l05/a/d0.mp3",
+  "content/w09/w09-l05/a/d1.mp3",
+  "content/w09/w09-l05/a/d2.mp3",
+  "content/w09/w09-l05/a/d3.mp3",
+  "content/w09/w09-l05/a/d4.mp3",
+  "content/w09/w09-l05/a/d5.mp3",
+  "content/w09/w09-l05/a/d6.mp3",
+  "content/w09/w09-l05/a/d7.mp3",
+  "content/w09/w09-l05/a/g0.mp3",
+  "content/w09/w09-l05/a/g1.mp3",
+  "content/w09/w09-l05/a/g2.mp3",
+  "content/w09/w09-l05/a/w09-l05-p01_normal.mp3",
+  "content/w09/w09-l05/a/w09-l05-p01_slow.mp3",
+  "content/w09/w09-l05/a/w09-l05-p02_normal.mp3",
+  "content/w09/w09-l05/a/w09-l05-p02_slow.mp3",
+  "content/w09/w09-l05/a/w09-l05-p03_normal.mp3",
+  "content/w09/w09-l05/a/w09-l05-p03_slow.mp3",
+  "content/w09/w09-l05/a/w09-l05-p04_normal.mp3",
+  "content/w09/w09-l05/a/w09-l05-p04_slow.mp3",
+  "content/w09/w09-l05/a/w09-l05-p05_normal.mp3",
+  "content/w09/w09-l05/a/w09-l05-p05_slow.mp3",
+  "content/w09/w09-l05/a/w09-l05-p06_normal.mp3",
+  "content/w09/w09-l05/a/w09-l05-p06_slow.mp3",
+  "content/w09/w09-l05/a/w09-l05-p07_normal.mp3",
+  "content/w09/w09-l05/a/w09-l05-p07_slow.mp3",
+  "content/w09/w09-l05/a/w09-l05-p08_normal.mp3",
+  "content/w09/w09-l05/a/w09-l05-p08_slow.mp3",
+  "content/w09/w09-l05/a/w09-l05-p09_normal.mp3",
+  "content/w09/w09-l05/a/w09-l05-p09_slow.mp3",
+  "content/w09/w09-l05/a/w09-l05-r01_a.mp3",
+  "content/w09/w09-l05/a/w09-l05-r01_q0.mp3",
+  "content/w09/w09-l05/a/w09-l05-r01_q1.mp3",
+  "content/w09/w09-l05/a/w09-l05-r02_a.mp3",
+  "content/w09/w09-l05/a/w09-l05-r02_q0.mp3",
+  "content/w09/w09-l05/a/w09-l05-r02_q1.mp3",
+  "content/w09/w09-l05/a/w09-l05-r03_a.mp3",
+  "content/w09/w09-l05/a/w09-l05-r03_q0.mp3",
+  "content/w09/w09-l05/a/w09-l05-r03_q1.mp3",
+  "content/w09/w09-l05/a/w09-l05-r04_a.mp3",
+  "content/w09/w09-l05/a/w09-l05-r04_q0.mp3",
+  "content/w09/w09-l05/a/w09-l05-r04_q1.mp3",
+  "content/w09/w09-l05/listen.mp3",
+  "content/w09/w09-l05/subs.en.vtt",
+  "content/w09/w09-l05/subs.vi.vtt",
+  "content/w09/w09-l05/video.mp4"
+ ]
+}

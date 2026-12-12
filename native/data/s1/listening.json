@@ -1,0 +1,265 @@
+{
+ "sources": [
+  {
+   "id": "ci-001",
+   "title": "English Comprehensible Input for ESL Beginners",
+   "url": "https://www.youtube.com/@ComprehensibleEnglish",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 1,
+   "est_hours": 14.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem tranh vẽ và cử chỉ để hiểu thẳng câu chuyện, không bật phụ đề. Bỏ qua hai video \"Bob Wants to Swim\" và \"Dan Goes to Work\": đó là video để dành cho bài kiểm tra cuối giai đoạn."
+  },
+  {
+   "id": "ci-002",
+   "title": "English on Autopilot",
+   "url": "https://www.youtube.com/@EnglishonAutopilot.Official",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 1,
+   "est_hours": 8.0,
+   "reserved_for_test": false,
+   "note_vi": "Nghe truyện ngắn và vlog sinh hoạt chậm rãi theo kiểu nhập liệu dễ hiểu, tập trung đoán ý qua bối cảnh."
+  },
+  {
+   "id": "ci-003",
+   "title": "Learn English with Jessica",
+   "url": "https://www.youtube.com/@LearnEnglishwithJessica",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 12.0,
+   "reserved_for_test": false,
+   "note_vi": "Chọn các video hội thoại và truyện ngắn trình độ A1, nghe lặp lại theo tình huống hằng ngày và hạn chế nhìn chữ."
+  },
+  {
+   "id": "ci-004",
+   "title": "VOA Learning English — Let's Learn English",
+   "url": "https://www.youtube.com/@voalearningenglish",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 6.0,
+   "reserved_for_test": false,
+   "note_vi": "Vào danh sách phát Let's Learn English Level 1 để xem chuỗi tập phim ngắn có hình minh họa rõ ràng bằng giọng Mỹ chậm."
+  },
+  {
+   "id": "ci-005",
+   "title": "Learn English by Pocket Passport",
+   "url": "https://www.youtube.com/@LearnEnglishbyPocketPassport",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 6.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem các video ngắn theo tình huống đời sống có hình ảnh dẫn dắt, nghe trọn đoạn để quen nhịp nói tự nhiên giọng Mỹ."
+  },
+  {
+   "id": "ci-006",
+   "title": "ESL Fast — Beginner Listening",
+   "url": "https://www.eslfast.com/",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 5.0,
+   "reserved_for_test": false,
+   "note_vi": "Nghe các đoạn truyện và hội thoại ngắn ở mục Level 1–2 bằng giọng Mỹ, ưu tiên nghe hiểu trước khi nhìn chữ."
+  },
+  {
+   "id": "ci-007",
+   "title": "EnglishSponge",
+   "url": "https://www.youtube.com/@EnglishSpongeCI",
+   "kind": "learner_ci",
+   "accent": "UK",
+   "level": 1,
+   "est_hours": 6.0,
+   "reserved_for_test": false,
+   "note_vi": "Chọn danh sách phát A0–A1 để nghe nhập liệu chậm có hình minh họa, dùng xen kẽ cho tai quen thêm giọng Anh."
+  },
+  {
+   "id": "ci-008",
+   "title": "Easy English",
+   "url": "https://www.youtube.com/@easyenglish551",
+   "kind": "learner_ci",
+   "accent": "other",
+   "level": 2,
+   "est_hours": 5.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem các đoạn hội thoại hoạt hình ngắn theo chủ đề quen thuộc để đoán nghĩa qua hành động nhân vật."
+  },
+  {
+   "id": "songs-001",
+   "title": "Ms. Rachel — Songs for Littles",
+   "url": "https://www.youtube.com/@msrachel",
+   "kind": "songs",
+   "accent": "US",
+   "level": 1,
+   "est_hours": 12.0,
+   "reserved_for_test": false,
+   "note_vi": "Bật nghe và quan sát khẩu hình, cử chỉ theo các bài hát thiếu nhi giọng Mỹ rất chậm và rõ từng âm."
+  },
+  {
+   "id": "songs-002",
+   "title": "CoComelon — Nursery Rhymes",
+   "url": "https://www.youtube.com/@CoComelon",
+   "kind": "songs",
+   "accent": "US",
+   "level": 1,
+   "est_hours": 12.0,
+   "reserved_for_test": false,
+   "note_vi": "Nghe các bài hát thiếu nhi lặp từ ngắn gọn để làm quen giai điệu, vần điệu và nhịp nhấn tiếng Anh Mỹ."
+  },
+  {
+   "id": "songs-003",
+   "title": "Mother Goose Club",
+   "url": "https://www.youtube.com/@MotherGooseClub",
+   "kind": "songs",
+   "accent": "US",
+   "level": 1,
+   "est_hours": 8.0,
+   "reserved_for_test": false,
+   "note_vi": "Nghe các bài đồng dao Mỹ quen thuộc kèm diễn xuất trực quan, thích hợp mở nghe nhẹ nhàng mỗi ngày."
+  },
+  {
+   "id": "songs-004",
+   "title": "Gracie's Corner",
+   "url": "https://www.youtube.com/@graciescorner",
+   "kind": "songs",
+   "accent": "US",
+   "level": 1,
+   "est_hours": 6.0,
+   "reserved_for_test": false,
+   "note_vi": "Nghe các bài hát thiếu nhi giọng Mỹ vui nhộn về số đếm, chữ cái và thói quen hằng ngày để dễ nhớ cụm từ."
+  },
+  {
+   "id": "songs-005",
+   "title": "Jack Hartmann Kids Music Channel",
+   "url": "https://www.youtube.com/@JackHartmann",
+   "kind": "songs",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 8.0,
+   "reserved_for_test": false,
+   "note_vi": "Chọn các bài hát vận động và luyện âm giọng Mỹ có tiết tấu đều để rèn tai nghe nhịp và âm cuối."
+  },
+  {
+   "id": "songs-006",
+   "title": "Super Simple Songs",
+   "url": "https://www.youtube.com/@SuperSimpleSongs",
+   "kind": "songs",
+   "accent": "other",
+   "level": 1,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Nghe các bài hát thiếu nhi Bắc Mỹ câu ngắn, lời lặp lại nhiều và hình ảnh minh họa khớp sát từng câu."
+  },
+  {
+   "id": "kids-001",
+   "title": "Sesame Street",
+   "url": "https://www.youtube.com/@SesameStreet",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 15.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem các đoạn phim ngắn và tiểu phẩm rối ở dải 100–200 giờ để nghe hội thoại giọng Mỹ chậm và rõ."
+  },
+  {
+   "id": "kids-002",
+   "title": "PBS KIDS",
+   "url": "https://www.youtube.com/@PBSKIDS",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 12.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem các tập và trích đoạn hoạt hình mầm non Mỹ có cốt truyện đơn giản để chuyển dần sang tốc độ nói tự nhiên."
+  },
+  {
+   "id": "kids-003",
+   "title": "Blue's Clues & You!",
+   "url": "https://www.youtube.com/@bluesclues",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem chương trình tương tác hỏi-đáp chậm rãi giọng Mỹ, tận dụng khoảng dừng để đoán ý theo manh mối hình ảnh."
+  },
+  {
+   "id": "kids-004",
+   "title": "Curious George",
+   "url": "https://www.youtube.com/@CuriousGeorge",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 10.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem hoạt hình kể chuyện đời thường giọng Mỹ với lời dẫn rõ ràng và hình ảnh giải thích trực tiếp hành động."
+  },
+  {
+   "id": "kids-005",
+   "title": "Clifford the Big Red Dog Classic",
+   "url": "https://www.youtube.com/@CliffordtheBigRedDogClassic",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 3,
+   "est_hours": 8.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem các tập hoạt hình ngắn về chú chó Clifford để nghe hội thoại gia đình và bạn bè bằng giọng Mỹ dễ hiểu."
+  },
+  {
+   "id": "kids-006",
+   "title": "Dora the Explorer Official",
+   "url": "https://www.youtube.com/@DoraOfficial",
+   "kind": "kids_show",
+   "accent": "US",
+   "level": 2,
+   "est_hours": 8.0,
+   "reserved_for_test": false,
+   "note_vi": "Xem các trích đoạn phiêu lưu ngắn có cấu trúc câu lặp lại đều đặn, giúp dễ theo kịp khi mới sang phim hoạt hình."
+  },
+  {
+   "id": "ci-test-1",
+   "title": "Bob Wants to Swim | Easy Simple Beginner English Listening Story",
+   "url": "https://www.youtube.com/watch?v=2V5W4yF_Yqo",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 1,
+   "est_hours": 0.1,
+   "reserved_for_test": true,
+   "note_vi": "Video truyện ngắn để dành riêng cho bài kiểm tra cuối GĐ1, không mở xem trước."
+  },
+  {
+   "id": "ci-test-2",
+   "title": "Dan Goes to Work | Easy Story for Adult ESL",
+   "url": "https://www.youtube.com/watch?v=yYDvCPPEL_4",
+   "kind": "learner_ci",
+   "accent": "US",
+   "level": 1,
+   "est_hours": 0.28,
+   "reserved_for_test": true,
+   "note_vi": "Video truyện ngắn để dành riêng cho bài kiểm tra cuối GĐ1, không mở xem trước."
+  }
+ ],
+ "bands": [
+  {
+   "from": 0,
+   "to": 100,
+   "mix": {
+    "learner_ci": 0.8,
+    "songs": 0.2
+   }
+  },
+  {
+   "from": 100,
+   "to": 200,
+   "mix": {
+    "learner_ci": 0.4,
+    "kids_show": 0.4,
+    "songs": 0.2
+   }
+  }
+ ]
+}

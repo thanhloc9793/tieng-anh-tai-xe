@@ -1,0 +1,4089 @@
+{
+ "items": [
+  {
+   "id": "q-1-1",
+   "unit": 1,
+   "q": "How are you today?",
+   "emoji": "😊👍",
+   "answers": [
+    "fine",
+    "good",
+    "great",
+    "I'm fine",
+    "I'm good",
+    "I'm great"
+   ],
+   "keys": [
+    "fine",
+    "good"
+   ],
+   "model": "I'm fine"
+  },
+  {
+   "id": "q-1-2",
+   "unit": 1,
+   "q": "Is it morning? Good morning!",
+   "emoji": "🌅👋",
+   "answers": [
+    "good morning",
+    "morning",
+    "hi",
+    "hello"
+   ],
+   "keys": [
+    "good morning",
+    "morning"
+   ],
+   "model": "Good morning"
+  },
+  {
+   "id": "q-1-3",
+   "unit": 1,
+   "q": "Is it night? Good night!",
+   "emoji": "🌙😴",
+   "answers": [
+    "good night",
+    "night",
+    "good night mom",
+    "good night dad"
+   ],
+   "keys": [
+    "good night",
+    "night"
+   ],
+   "model": "Good night"
+  },
+  {
+   "id": "q-1-4",
+   "unit": 4,
+   "q": "Do you want a cookie?",
+   "emoji": "🍪🙏",
+   "answers": [
+    "yes",
+    "please",
+    "yes please",
+    "yeah",
+    "yes I do"
+   ],
+   "keys": [
+    "yes please",
+    "please"
+   ],
+   "model": "Yes, please"
+  },
+  {
+   "id": "q-1-5",
+   "unit": 2,
+   "q": "This is my friend! Can you wave?",
+   "emoji": "👋🤝",
+   "answers": [
+    "hi",
+    "hello",
+    "nice to meet you",
+    "hi friend"
+   ],
+   "keys": [
+    "hi",
+    "nice to meet you"
+   ],
+   "model": "Nice to meet you"
+  },
+  {
+   "id": "q-1-6",
+   "unit": 1,
+   "q": "Can you wave goodbye?",
+   "emoji": "👋🚪",
+   "answers": [
+    "bye",
+    "goodbye",
+    "see you",
+    "okay"
+   ],
+   "keys": [
+    "bye",
+    "see you"
+   ],
+   "model": "See you"
+  },
+  {
+   "id": "q-1-7",
+   "unit": 1,
+   "q": "Are you sorry?",
+   "emoji": "😢🙏",
+   "answers": [
+    "sorry",
+    "I'm sorry",
+    "yes",
+    "yes I'm sorry"
+   ],
+   "keys": [
+    "sorry",
+    "I'm sorry"
+   ],
+   "model": "I'm sorry"
+  },
+  {
+   "id": "q-1-8",
+   "unit": 1,
+   "q": "Can you wait for me?",
+   "emoji": "✋⏳",
+   "answers": [
+    "okay",
+    "yes",
+    "yeah",
+    "yes I can",
+    "I can wait"
+   ],
+   "keys": [
+    "okay",
+    "wait"
+   ],
+   "model": "Okay"
+  },
+  {
+   "id": "q-2-1",
+   "unit": 2,
+   "q": "Who is that?",
+   "emoji": "👩❤️",
+   "answers": [
+    "mom",
+    "my mom",
+    "that's my mom",
+    "this is my mom"
+   ],
+   "keys": [
+    "mom",
+    "my mom"
+   ],
+   "model": "That's my mom"
+  },
+  {
+   "id": "q-2-2",
+   "unit": 2,
+   "q": "Who is that man?",
+   "emoji": "👨❤️",
+   "answers": [
+    "dad",
+    "my dad",
+    "that's my dad",
+    "this is my dad"
+   ],
+   "keys": [
+    "dad",
+    "my dad"
+   ],
+   "model": "That's my dad"
+  },
+  {
+   "id": "q-2-3",
+   "unit": 2,
+   "q": "Who is that?",
+   "emoji": "👵❤️",
+   "answers": [
+    "grandma",
+    "my grandma",
+    "that's my grandma",
+    "a woman"
+   ],
+   "keys": [
+    "grandma",
+    "my grandma"
+   ],
+   "model": "My grandma"
+  },
+  {
+   "id": "q-2-4",
+   "unit": 2,
+   "q": "Is that your brother?",
+   "emoji": "👦😊",
+   "answers": [
+    "yes",
+    "yeah",
+    "my brother",
+    "yes my brother",
+    "that's my brother"
+   ],
+   "keys": [
+    "yes",
+    "brother"
+   ],
+   "model": "Yes, my brother"
+  },
+  {
+   "id": "q-2-5",
+   "unit": 2,
+   "q": "Who is that?",
+   "emoji": "🩺👩‍⚕️",
+   "answers": [
+    "doctor",
+    "a doctor",
+    "the doctor",
+    "that's a doctor"
+   ],
+   "keys": [
+    "doctor"
+   ],
+   "model": "A doctor"
+  },
+  {
+   "id": "q-2-6",
+   "unit": 2,
+   "q": "Who is that?",
+   "emoji": "👩‍🏫📚",
+   "answers": [
+    "teacher",
+    "a teacher",
+    "my teacher",
+    "that's my teacher"
+   ],
+   "keys": [
+    "teacher"
+   ],
+   "model": "My teacher"
+  },
+  {
+   "id": "q-2-7",
+   "unit": 2,
+   "q": "Do you love your family?",
+   "emoji": "👨‍👩‍👧‍👦❤️",
+   "answers": [
+    "yes",
+    "I love you",
+    "I love my family",
+    "yes I do",
+    "yeah"
+   ],
+   "keys": [
+    "love",
+    "I love you"
+   ],
+   "model": "I love my family"
+  },
+  {
+   "id": "q-2-8",
+   "unit": 4,
+   "q": "Do you want to play?",
+   "emoji": "⚽😄",
+   "answers": [
+    "yes",
+    "let's play",
+    "yeah",
+    "yes let's play",
+    "okay"
+   ],
+   "keys": [
+    "let's play",
+    "play"
+   ],
+   "model": "Yes, let's play"
+  },
+  {
+   "id": "q-3-1",
+   "unit": 3,
+   "q": "Where is your nose?",
+   "emoji": "👃👆",
+   "answers": [
+    "my nose",
+    "here",
+    "this is my nose",
+    "nose"
+   ],
+   "keys": [
+    "nose",
+    "my nose"
+   ],
+   "model": "Here is my nose"
+  },
+  {
+   "id": "q-3-2",
+   "unit": 3,
+   "q": "Where is your head?",
+   "emoji": "🙆👆",
+   "answers": [
+    "my head",
+    "here",
+    "this is my head",
+    "head"
+   ],
+   "keys": [
+    "head",
+    "my head"
+   ],
+   "model": "This is my head"
+  },
+  {
+   "id": "q-3-3",
+   "unit": 3,
+   "q": "Are your hands clean?",
+   "emoji": "✨👐",
+   "answers": [
+    "yes",
+    "clean",
+    "yes clean",
+    "they are clean",
+    "my hands are clean"
+   ],
+   "keys": [
+    "yes",
+    "clean"
+   ],
+   "model": "My hands are clean"
+  },
+  {
+   "id": "q-3-4",
+   "unit": 3,
+   "q": "Can you wash your hands?",
+   "emoji": "🧼💧👐",
+   "answers": [
+    "yes",
+    "okay",
+    "yeah",
+    "wash my hands",
+    "yes I can"
+   ],
+   "keys": [
+    "okay",
+    "wash"
+   ],
+   "model": "Yes, I can"
+  },
+  {
+   "id": "q-3-5",
+   "unit": 3,
+   "q": "Can you brush your teeth?",
+   "emoji": "🪥😁",
+   "answers": [
+    "yes",
+    "okay",
+    "yeah",
+    "yes I can",
+    "brush my teeth"
+   ],
+   "keys": [
+    "yes",
+    "brush"
+   ],
+   "model": "Yes, I can"
+  },
+  {
+   "id": "q-3-6",
+   "unit": 3,
+   "q": "Does your leg hurt?",
+   "emoji": "🦵😢",
+   "answers": [
+    "yes",
+    "it hurts",
+    "my leg hurts",
+    "yes it hurts"
+   ],
+   "keys": [
+    "it hurts",
+    "hurts"
+   ],
+   "model": "Yes, it hurts"
+  },
+  {
+   "id": "q-3-7",
+   "unit": 3,
+   "q": "Can you open your mouth?",
+   "emoji": "😮👄",
+   "answers": [
+    "yes",
+    "okay",
+    "yeah",
+    "open my mouth",
+    "yes I can"
+   ],
+   "keys": [
+    "okay",
+    "open"
+   ],
+   "model": "Okay"
+  },
+  {
+   "id": "q-3-8",
+   "unit": 3,
+   "q": "Can you hold my hand?",
+   "emoji": "🤝❤️",
+   "answers": [
+    "yes",
+    "okay",
+    "yeah",
+    "yes I can",
+    "hold your hand"
+   ],
+   "keys": [
+    "yes",
+    "okay"
+   ],
+   "model": "Yes, mom"
+  },
+  {
+   "id": "q-4-1",
+   "unit": 4,
+   "q": "What do you want to eat?",
+   "emoji": "🍎😋",
+   "answers": [
+    "apple",
+    "an apple",
+    "I want an apple",
+    "apple please",
+    "can I have an apple"
+   ],
+   "keys": [
+    "apple",
+    "an apple"
+   ],
+   "model": "An apple, please"
+  },
+  {
+   "id": "q-4-2",
+   "unit": 4,
+   "q": "Do you like pizza?",
+   "emoji": "🍕😄",
+   "answers": [
+    "yes",
+    "yeah",
+    "I like pizza",
+    "yes I do",
+    "so good"
+   ],
+   "keys": [
+    "yes",
+    "I like"
+   ],
+   "model": "Yes, I like pizza"
+  },
+  {
+   "id": "q-4-3",
+   "unit": 4,
+   "q": "Is the soup hot?",
+   "emoji": "🍲🔥",
+   "answers": [
+    "yes",
+    "hot",
+    "it's hot",
+    "yes it's hot"
+   ],
+   "keys": [
+    "hot",
+    "it's hot"
+   ],
+   "model": "Yes, it's hot"
+  },
+  {
+   "id": "q-4-4",
+   "unit": 4,
+   "q": "Is the cake sweet?",
+   "emoji": "🍰😋",
+   "answers": [
+    "yes",
+    "sweet",
+    "so good",
+    "yes it's sweet",
+    "it's sweet"
+   ],
+   "keys": [
+    "sweet",
+    "so good"
+   ],
+   "model": "Yes, so good"
+  },
+  {
+   "id": "q-4-5",
+   "unit": 4,
+   "q": "Do you want more rice?",
+   "emoji": "🍚🙏",
+   "answers": [
+    "yes",
+    "more",
+    "more please",
+    "yes please",
+    "yes more please"
+   ],
+   "keys": [
+    "more please",
+    "more"
+   ],
+   "model": "More, please"
+  },
+  {
+   "id": "q-4-6",
+   "unit": 4,
+   "q": "Do you want more chicken?",
+   "emoji": "🍗🙅",
+   "answers": [
+    "no",
+    "no more",
+    "no thank you",
+    "I don't want more"
+   ],
+   "keys": [
+    "no more",
+    "no"
+   ],
+   "model": "No more"
+  },
+  {
+   "id": "q-4-7",
+   "unit": 4,
+   "q": "What do you want?",
+   "emoji": "🍦😋",
+   "answers": [
+    "ice cream",
+    "I want ice cream",
+    "ice cream please",
+    "can I have ice cream"
+   ],
+   "keys": [
+    "ice cream"
+   ],
+   "model": "Can I have ice cream"
+  },
+  {
+   "id": "q-4-8",
+   "unit": 4,
+   "q": "Is the food good?",
+   "emoji": "🍽️😍",
+   "answers": [
+    "yes",
+    "good",
+    "so good",
+    "yes it's good",
+    "yummy"
+   ],
+   "keys": [
+    "so good",
+    "good"
+   ],
+   "model": "So good"
+  },
+  {
+   "id": "q-5-1",
+   "unit": 5,
+   "q": "Are you hungry?",
+   "emoji": "🍽️😋",
+   "answers": [
+    "yes",
+    "hungry",
+    "I'm hungry",
+    "yes I'm hungry",
+    "time to eat"
+   ],
+   "keys": [
+    "hungry",
+    "I'm hungry"
+   ],
+   "model": "Yes, I'm hungry"
+  },
+  {
+   "id": "q-5-2",
+   "unit": 5,
+   "q": "Are you thirsty?",
+   "emoji": "💧🥤",
+   "answers": [
+    "yes",
+    "thirsty",
+    "I'm thirsty",
+    "some water",
+    "water please"
+   ],
+   "keys": [
+    "thirsty",
+    "I'm thirsty"
+   ],
+   "model": "Yes, I'm thirsty"
+  },
+  {
+   "id": "q-5-3",
+   "unit": 5,
+   "q": "What do you want to drink?",
+   "emoji": "🥛😊",
+   "answers": [
+    "milk",
+    "milk please",
+    "I want milk",
+    "can I have milk"
+   ],
+   "keys": [
+    "milk"
+   ],
+   "model": "Milk, please"
+  },
+  {
+   "id": "q-5-4",
+   "unit": 5,
+   "q": "Do you want some water?",
+   "emoji": "🚰💧",
+   "answers": [
+    "yes",
+    "some water",
+    "yes please",
+    "water please",
+    "I want some water"
+   ],
+   "keys": [
+    "some water",
+    "yes"
+   ],
+   "model": "Yes, some water"
+  },
+  {
+   "id": "q-5-5",
+   "unit": 5,
+   "q": "Are you full?",
+   "emoji": "😌🍽️",
+   "answers": [
+    "yes",
+    "full",
+    "I'm full",
+    "all done",
+    "yes I'm full"
+   ],
+   "keys": [
+    "I'm full",
+    "all done"
+   ],
+   "model": "I'm full, all done"
+  },
+  {
+   "id": "q-5-6",
+   "unit": 5,
+   "q": "Where is your bowl?",
+   "emoji": "🥣🪑",
+   "answers": [
+    "at the table",
+    "on the table",
+    "the table",
+    "table",
+    "here"
+   ],
+   "keys": [
+    "table",
+    "on the table"
+   ],
+   "model": "On the table"
+  },
+  {
+   "id": "q-5-7",
+   "unit": 5,
+   "q": "Is the juice cold?",
+   "emoji": "🧃❄️",
+   "answers": [
+    "yes",
+    "cold",
+    "it's cold",
+    "yes it's cold",
+    "yummy"
+   ],
+   "keys": [
+    "cold",
+    "it's cold"
+   ],
+   "model": "Yes, it's cold"
+  },
+  {
+   "id": "q-5-8",
+   "unit": 5,
+   "q": "What do you want for breakfast?",
+   "emoji": "🍳🍞",
+   "answers": [
+    "egg",
+    "bread",
+    "an egg",
+    "egg and bread",
+    "bread please"
+   ],
+   "keys": [
+    "egg",
+    "bread"
+   ],
+   "model": "An egg and bread"
+  },
+  {
+   "id": "q-6-1",
+   "unit": 6,
+   "q": "Where is Mom?",
+   "emoji": "👩‍🍳🍳",
+   "answers": [
+    "in the kitchen",
+    "kitchen",
+    "the kitchen",
+    "she is in the kitchen"
+   ],
+   "keys": [
+    "in the kitchen",
+    "kitchen"
+   ],
+   "model": "In the kitchen."
+  },
+  {
+   "id": "q-6-2",
+   "unit": 6,
+   "q": "Where do you sleep?",
+   "emoji": "🛏️😴",
+   "answers": [
+    "in my room",
+    "bedroom",
+    "in the bedroom",
+    "bed",
+    "my bed"
+   ],
+   "keys": [
+    "in my room",
+    "bed"
+   ],
+   "model": "In my room."
+  },
+  {
+   "id": "q-6-3",
+   "unit": 6,
+   "q": "It is night. Time to go to bed?",
+   "emoji": "🌙🛏️",
+   "answers": [
+    "yes",
+    "go to bed",
+    "yes go to bed",
+    "good night"
+   ],
+   "keys": [
+    "go to bed",
+    "yes"
+   ],
+   "model": "Yes, go to bed."
+  },
+  {
+   "id": "q-6-4",
+   "unit": 6,
+   "q": "Where is Dad?",
+   "emoji": "🚿🪥",
+   "answers": [
+    "in the bathroom",
+    "bathroom",
+    "the bathroom",
+    "he is in the bathroom"
+   ],
+   "keys": [
+    "in the bathroom",
+    "bathroom"
+   ],
+   "model": "In the bathroom."
+  },
+  {
+   "id": "q-6-5",
+   "unit": 6,
+   "q": "Can you open the door?",
+   "emoji": "🚪👋",
+   "answers": [
+    "yes",
+    "okay",
+    "yes I can",
+    "open the door"
+   ],
+   "keys": [
+    "yes",
+    "open the door"
+   ],
+   "model": "Yes, I can."
+  },
+  {
+   "id": "q-6-6",
+   "unit": 6,
+   "q": "Do you want to go outside?",
+   "emoji": "☀️🌳",
+   "answers": [
+    "yes",
+    "yes I do",
+    "go outside",
+    "I want to go outside"
+   ],
+   "keys": [
+    "go outside",
+    "yes"
+   ],
+   "model": "Yes, go outside!"
+  },
+  {
+   "id": "q-6-7",
+   "unit": 6,
+   "q": "What is in the garden?",
+   "emoji": "🌸🌳",
+   "answers": [
+    "flower",
+    "a flower",
+    "tree",
+    "a tree",
+    "grass"
+   ],
+   "keys": [
+    "flower",
+    "tree"
+   ],
+   "model": "A flower."
+  },
+  {
+   "id": "q-6-8",
+   "unit": 6,
+   "q": "Are we at home?",
+   "emoji": "🏠😊",
+   "answers": [
+    "yes",
+    "at home",
+    "yes at home",
+    "we are at home"
+   ],
+   "keys": [
+    "at home",
+    "yes"
+   ],
+   "model": "Yes, at home."
+  },
+  {
+   "id": "q-7-1",
+   "unit": 7,
+   "q": "Where is the key?",
+   "emoji": "🔑👉",
+   "answers": [
+    "over there",
+    "it is over there",
+    "there",
+    "in the bag"
+   ],
+   "keys": [
+    "over there",
+    "there"
+   ],
+   "model": "Over there."
+  },
+  {
+   "id": "q-7-2",
+   "unit": 7,
+   "q": "Where is my book?",
+   "emoji": "📖🎒",
+   "answers": [
+    "in the bag",
+    "the bag",
+    "bag",
+    "it's in the bag"
+   ],
+   "keys": [
+    "in the bag",
+    "bag"
+   ],
+   "model": "In the bag."
+  },
+  {
+   "id": "q-7-3",
+   "unit": 7,
+   "q": "Can you turn on the light?",
+   "emoji": "💡👆",
+   "answers": [
+    "yes",
+    "okay",
+    "yes I can",
+    "turn on"
+   ],
+   "keys": [
+    "yes",
+    "turn on"
+   ],
+   "model": "Okay, turn on."
+  },
+  {
+   "id": "q-7-4",
+   "unit": 7,
+   "q": "Do you want to read a book?",
+   "emoji": "📚😊",
+   "answers": [
+    "yes",
+    "yes I do",
+    "read a book",
+    "I want to read a book"
+   ],
+   "keys": [
+    "read a book",
+    "yes"
+   ],
+   "model": "Yes, read a book!"
+  },
+  {
+   "id": "q-7-5",
+   "unit": 9,
+   "q": "Where do you put the toy?",
+   "emoji": "🧸📦",
+   "answers": [
+    "in the box",
+    "the box",
+    "box",
+    "put it away"
+   ],
+   "keys": [
+    "in the box",
+    "put it away"
+   ],
+   "model": "In the box."
+  },
+  {
+   "id": "q-7-6",
+   "unit": 7,
+   "q": "Can you turn off the TV?",
+   "emoji": "📺❌",
+   "answers": [
+    "yes",
+    "okay",
+    "yes I can",
+    "turn off"
+   ],
+   "keys": [
+    "yes",
+    "turn off"
+   ],
+   "model": "Okay, I can."
+  },
+  {
+   "id": "q-7-7",
+   "unit": 7,
+   "q": "Where do you sit?",
+   "emoji": "🪑🛋️",
+   "answers": [
+    "chair",
+    "on the chair",
+    "couch",
+    "on the couch",
+    "sit down"
+   ],
+   "keys": [
+    "chair",
+    "couch"
+   ],
+   "model": "On the couch."
+  },
+  {
+   "id": "q-7-8",
+   "unit": 8,
+   "q": "It is dirty. What do we do?",
+   "emoji": "🧹🗑️",
+   "answers": [
+    "clean up",
+    "put it away",
+    "clean",
+    "trash"
+   ],
+   "keys": [
+    "clean up",
+    "put it away"
+   ],
+   "model": "Clean up!"
+  },
+  {
+   "id": "q-8-1",
+   "unit": 8,
+   "q": "It is cold. What do you wear?",
+   "emoji": "🥶🧥",
+   "answers": [
+    "coat",
+    "a coat",
+    "sweater",
+    "my coat",
+    "put on your coat"
+   ],
+   "keys": [
+    "coat",
+    "sweater"
+   ],
+   "model": "My coat."
+  },
+  {
+   "id": "q-8-2",
+   "unit": 8,
+   "q": "Time to go outside. Put on your shoes?",
+   "emoji": "👟🚪",
+   "answers": [
+    "yes",
+    "okay",
+    "my shoes",
+    "put on"
+   ],
+   "keys": [
+    "yes",
+    "my shoes"
+   ],
+   "model": "Okay, my shoes."
+  },
+  {
+   "id": "q-8-3",
+   "unit": 8,
+   "q": "We are home. What do you do?",
+   "emoji": "🏠👟",
+   "answers": [
+    "take off",
+    "take off your shoes",
+    "shoes",
+    "my shoes"
+   ],
+   "keys": [
+    "take off",
+    "shoes"
+   ],
+   "model": "Take off my shoes."
+  },
+  {
+   "id": "q-8-4",
+   "unit": 8,
+   "q": "How is the hat?",
+   "emoji": "👒😆",
+   "answers": [
+    "too big",
+    "big",
+    "it's too big",
+    "too small"
+   ],
+   "keys": [
+    "too big",
+    "big"
+   ],
+   "model": "It's too big!"
+  },
+  {
+   "id": "q-8-5",
+   "unit": 8,
+   "q": "How is your sweater?",
+   "emoji": "🧶☺️",
+   "answers": [
+    "so warm",
+    "warm",
+    "it's so warm",
+    "good",
+    "nice"
+   ],
+   "keys": [
+    "so warm",
+    "warm"
+   ],
+   "model": "So warm!"
+  },
+  {
+   "id": "q-8-6",
+   "unit": 8,
+   "q": "It is night. What do you wear?",
+   "emoji": "🌙🛏️👕",
+   "answers": [
+    "pajamas",
+    "my pajamas",
+    "I wear pajamas"
+   ],
+   "keys": [
+    "pajamas"
+   ],
+   "model": "My pajamas."
+  },
+  {
+   "id": "q-8-7",
+   "unit": 8,
+   "q": "Are your socks wet?",
+   "emoji": "🧦💧",
+   "answers": [
+    "yes",
+    "wet",
+    "yes wet",
+    "no",
+    "dry"
+   ],
+   "keys": [
+    "wet",
+    "yes"
+   ],
+   "model": "Yes, wet."
+  },
+  {
+   "id": "q-8-8",
+   "unit": 8,
+   "q": "Good morning! Time to get dressed?",
+   "emoji": "☀️👕👖",
+   "answers": [
+    "yes",
+    "okay",
+    "get dressed",
+    "my clothes"
+   ],
+   "keys": [
+    "get dressed",
+    "yes"
+   ],
+   "model": "Yes, get dressed!"
+  },
+  {
+   "id": "q-9-1",
+   "unit": 9,
+   "q": "Do you want to play hide and seek?",
+   "emoji": "🙈🌳",
+   "answers": [
+    "yes",
+    "yes I do",
+    "hide and seek",
+    "let's play"
+   ],
+   "keys": [
+    "hide and seek",
+    "yes"
+   ],
+   "model": "Yes, hide and seek!"
+  },
+  {
+   "id": "q-9-2",
+   "unit": 9,
+   "q": "Can you catch the ball?",
+   "emoji": "⚽🙌",
+   "answers": [
+    "yes",
+    "yes I can",
+    "catch the ball",
+    "watch me"
+   ],
+   "keys": [
+    "catch the ball",
+    "yes"
+   ],
+   "model": "Yes, watch me!"
+  },
+  {
+   "id": "q-9-3",
+   "unit": 9,
+   "q": "What toy do you like?",
+   "emoji": "🧸🚗",
+   "answers": [
+    "teddy",
+    "car",
+    "doll",
+    "train",
+    "bike",
+    "ball"
+   ],
+   "keys": [
+    "teddy",
+    "car"
+   ],
+   "model": "My teddy."
+  },
+  {
+   "id": "q-9-4",
+   "unit": 9,
+   "q": "Is it my turn?",
+   "emoji": "🎲👉",
+   "answers": [
+    "yes",
+    "your turn",
+    "no",
+    "my turn"
+   ],
+   "keys": [
+    "your turn",
+    "my turn"
+   ],
+   "model": "Yes, your turn."
+  },
+  {
+   "id": "q-9-5",
+   "unit": 9,
+   "q": "Can you share your toy?",
+   "emoji": "🤝🧸",
+   "answers": [
+    "yes",
+    "okay",
+    "yes I can",
+    "share"
+   ],
+   "keys": [
+    "yes",
+    "share"
+   ],
+   "model": "Okay, I can share."
+  },
+  {
+   "id": "q-9-6",
+   "unit": 9,
+   "q": "Do you want to play with me?",
+   "emoji": "🧒⚽😊",
+   "answers": [
+    "yes",
+    "yes I do",
+    "let's play",
+    "have fun"
+   ],
+   "keys": [
+    "yes",
+    "let's play"
+   ],
+   "model": "Yes, let's play!"
+  },
+  {
+   "id": "q-9-7",
+   "unit": 9,
+   "q": "What do you do on the slide?",
+   "emoji": "🛝😄",
+   "answers": [
+    "have fun",
+    "play",
+    "fun",
+    "watch me"
+   ],
+   "keys": [
+    "have fun",
+    "play"
+   ],
+   "model": "Have fun!"
+  },
+  {
+   "id": "q-9-8",
+   "unit": 9,
+   "q": "Can you throw the ball?",
+   "emoji": "⚾💨",
+   "answers": [
+    "yes",
+    "yes I can",
+    "throw the ball",
+    "watch me"
+   ],
+   "keys": [
+    "throw the ball",
+    "yes"
+   ],
+   "model": "Yes, throw the ball!"
+  },
+  {
+   "id": "q-10-1",
+   "unit": 10,
+   "q": "Look at that! What's that?",
+   "emoji": "🐶👀",
+   "answers": [
+    "dog",
+    "a dog",
+    "that's a dog",
+    "good dog"
+   ],
+   "keys": [
+    "dog",
+    "good dog"
+   ],
+   "model": "That's a dog!"
+  },
+  {
+   "id": "q-10-2",
+   "unit": 10,
+   "q": "Where is the little bird?",
+   "emoji": "🐦🌳",
+   "answers": [
+    "in the tree",
+    "the tree",
+    "tree",
+    "up in the tree"
+   ],
+   "keys": [
+    "in the tree",
+    "tree"
+   ],
+   "model": "In the tree."
+  },
+  {
+   "id": "q-10-3",
+   "unit": 10,
+   "q": "Where is the cow?",
+   "emoji": "🐄🚜",
+   "answers": [
+    "on the farm",
+    "the farm",
+    "farm",
+    "in the grass"
+   ],
+   "keys": [
+    "on the farm",
+    "farm"
+   ],
+   "model": "On the farm."
+  },
+  {
+   "id": "q-10-4",
+   "unit": 10,
+   "q": "Can a bird fly?",
+   "emoji": "🐦✈️",
+   "answers": [
+    "yes",
+    "yes it can",
+    "fly",
+    "it can fly"
+   ],
+   "keys": [
+    "yes",
+    "fly"
+   ],
+   "model": "Yes, it can fly."
+  },
+  {
+   "id": "q-10-5",
+   "unit": 10,
+   "q": "Can a duck swim?",
+   "emoji": "🦆💧",
+   "answers": [
+    "yes",
+    "yes it can",
+    "swim",
+    "it can swim"
+   ],
+   "keys": [
+    "yes",
+    "swim"
+   ],
+   "model": "Yes, it can swim."
+  },
+  {
+   "id": "q-10-6",
+   "unit": 10,
+   "q": "Look at the cat! Is it cute?",
+   "emoji": "🐱😍",
+   "answers": [
+    "yes",
+    "so cute",
+    "cute",
+    "it's so cute"
+   ],
+   "keys": [
+    "so cute",
+    "cute"
+   ],
+   "model": "Yes, so cute!"
+  },
+  {
+   "id": "q-10-7",
+   "unit": 10,
+   "q": "Can you pet the dog?",
+   "emoji": "🐶🤚",
+   "answers": [
+    "yes",
+    "yes I can",
+    "pet the dog",
+    "good dog"
+   ],
+   "keys": [
+    "pet the dog",
+    "yes"
+   ],
+   "model": "Yes, good dog!"
+  },
+  {
+   "id": "q-10-8",
+   "unit": 10,
+   "q": "What animal is big?",
+   "emoji": "🐻🐘",
+   "answers": [
+    "bear",
+    "big bear",
+    "elephant",
+    "a big bear",
+    "lion"
+   ],
+   "keys": [
+    "bear",
+    "elephant"
+   ],
+   "model": "A big bear."
+  },
+  {
+   "id": "q-11-1",
+   "unit": 11,
+   "q": "What color is the apple?",
+   "emoji": "🍎❓",
+   "answers": [
+    "red",
+    "it's red",
+    "red apple",
+    "a red apple"
+   ],
+   "keys": [
+    "red"
+   ],
+   "model": "It's red."
+  },
+  {
+   "id": "q-11-2",
+   "unit": 11,
+   "q": "What color is the water?",
+   "emoji": "💧🔵",
+   "answers": [
+    "blue",
+    "it's blue",
+    "blue water"
+   ],
+   "keys": [
+    "blue"
+   ],
+   "model": "It's blue."
+  },
+  {
+   "id": "q-11-3",
+   "unit": 11,
+   "q": "What color is the grass?",
+   "emoji": "🌿🟢",
+   "answers": [
+    "green",
+    "it's green",
+    "green grass"
+   ],
+   "keys": [
+    "green"
+   ],
+   "model": "It's green."
+  },
+  {
+   "id": "q-11-4",
+   "unit": 11,
+   "q": "What color is the banana?",
+   "emoji": "🍌🟡",
+   "answers": [
+    "yellow",
+    "it's yellow",
+    "a yellow banana"
+   ],
+   "keys": [
+    "yellow"
+   ],
+   "model": "It's yellow."
+  },
+  {
+   "id": "q-11-5",
+   "unit": 11,
+   "q": "What shape is the ball?",
+   "emoji": "⚽⭕",
+   "answers": [
+    "circle",
+    "round",
+    "a circle",
+    "it's round",
+    "it's a circle"
+   ],
+   "keys": [
+    "circle",
+    "round"
+   ],
+   "model": "It's a circle."
+  },
+  {
+   "id": "q-11-6",
+   "unit": 11,
+   "q": "What is that big shape?",
+   "emoji": "⭐✨",
+   "answers": [
+    "star",
+    "a star",
+    "a big star",
+    "it's a big star",
+    "it's a star"
+   ],
+   "keys": [
+    "star",
+    "big star"
+   ],
+   "model": "A big star."
+  },
+  {
+   "id": "q-11-7",
+   "unit": 11,
+   "q": "What do you want to draw?",
+   "emoji": "✏️❤️",
+   "answers": [
+    "heart",
+    "a heart",
+    "draw a heart",
+    "a pink heart"
+   ],
+   "keys": [
+    "heart"
+   ],
+   "model": "Draw a heart."
+  },
+  {
+   "id": "q-11-8",
+   "unit": 11,
+   "q": "Look at the rainbow. Is it dark?",
+   "emoji": "🌈☀️",
+   "answers": [
+    "no",
+    "bright",
+    "so bright",
+    "it's bright",
+    "it's so bright"
+   ],
+   "keys": [
+    "bright",
+    "so bright"
+   ],
+   "model": "No, it's so bright."
+  },
+  {
+   "id": "q-12-1",
+   "unit": 12,
+   "q": "How many eyes do you have?",
+   "emoji": "👀2️⃣",
+   "answers": [
+    "two",
+    "two eyes",
+    "I have two",
+    "I have two eyes"
+   ],
+   "keys": [
+    "two"
+   ],
+   "model": "Two eyes."
+  },
+  {
+   "id": "q-12-2",
+   "unit": 12,
+   "q": "How many hands do you have?",
+   "emoji": "🙌2️⃣",
+   "answers": [
+    "two",
+    "two hands",
+    "I have two",
+    "I have two hands"
+   ],
+   "keys": [
+    "two"
+   ],
+   "model": "Two hands."
+  },
+  {
+   "id": "q-12-3",
+   "unit": 12,
+   "q": "How old are you?",
+   "emoji": "🎂5️⃣",
+   "answers": [
+    "five",
+    "I'm five",
+    "five today"
+   ],
+   "keys": [
+    "five",
+    "I'm five"
+   ],
+   "model": "I'm five."
+  },
+  {
+   "id": "q-12-4",
+   "unit": 12,
+   "q": "Do you want one more cookie?",
+   "emoji": "🍪➕",
+   "answers": [
+    "yes",
+    "one more",
+    "yes please",
+    "one more please"
+   ],
+   "keys": [
+    "one more",
+    "yes"
+   ],
+   "model": "Yes, one more please."
+  },
+  {
+   "id": "q-12-5",
+   "unit": 12,
+   "q": "Can you count to ten?",
+   "emoji": "🔢🔟",
+   "answers": [
+    "yes",
+    "yes I can",
+    "one two three",
+    "count to ten"
+   ],
+   "keys": [
+    "yes",
+    "can"
+   ],
+   "model": "Yes, I can."
+  },
+  {
+   "id": "q-12-6",
+   "unit": 12,
+   "q": "How many sheep do you see?",
+   "emoji": "🐑🐑🐑",
+   "answers": [
+    "three",
+    "three sheep",
+    "I see three"
+   ],
+   "keys": [
+    "three"
+   ],
+   "model": "Three sheep."
+  },
+  {
+   "id": "q-12-7",
+   "unit": 12,
+   "q": "Do you want a lot of water?",
+   "emoji": "💧🤏",
+   "answers": [
+    "no",
+    "a little",
+    "some water",
+    "a little water"
+   ],
+   "keys": [
+    "a little",
+    "some"
+   ],
+   "model": "No, a little."
+  },
+  {
+   "id": "q-12-8",
+   "unit": 12,
+   "q": "Do you want more candy?",
+   "emoji": "🍬🙅",
+   "answers": [
+    "no",
+    "no more",
+    "that's all",
+    "no thank you"
+   ],
+   "keys": [
+    "no more",
+    "that's all"
+   ],
+   "model": "No more, that's all."
+  },
+  {
+   "id": "q-13-1",
+   "unit": 13,
+   "q": "Good morning! Can you wake up?",
+   "emoji": "☀️🛏️",
+   "answers": [
+    "yes",
+    "wake up",
+    "get up",
+    "okay",
+    "I'm up"
+   ],
+   "keys": [
+    "wake up",
+    "get up"
+   ],
+   "model": "Okay, get up."
+  },
+  {
+   "id": "q-13-2",
+   "unit": 13,
+   "q": "It is night. What do we do?",
+   "emoji": "🌙😴",
+   "answers": [
+    "sleep",
+    "go to sleep",
+    "go to bed",
+    "nap"
+   ],
+   "keys": [
+    "sleep",
+    "go to sleep"
+   ],
+   "model": "Go to sleep."
+  },
+  {
+   "id": "q-13-3",
+   "unit": 13,
+   "q": "Your face is dirty. What do you do?",
+   "emoji": "🧼😊",
+   "answers": [
+    "wash",
+    "wash my face",
+    "wash your face",
+    "clean my face"
+   ],
+   "keys": [
+    "wash",
+    "face"
+   ],
+   "model": "Wash my face."
+  },
+  {
+   "id": "q-13-4",
+   "unit": 13,
+   "q": "Look at your hair. What do you do?",
+   "emoji": "🪮💇",
+   "answers": [
+    "brush",
+    "brush my hair",
+    "brush your hair"
+   ],
+   "keys": [
+    "brush",
+    "hair"
+   ],
+   "model": "Brush my hair."
+  },
+  {
+   "id": "q-13-5",
+   "unit": 13,
+   "q": "You are dirty. Do you want a bath?",
+   "emoji": "🛁🫧",
+   "answers": [
+    "yes",
+    "bath",
+    "take a bath",
+    "a bath please"
+   ],
+   "keys": [
+    "bath",
+    "take a bath"
+   ],
+   "model": "Yes, take a bath."
+  },
+  {
+   "id": "q-13-6",
+   "unit": 13,
+   "q": "What do you want to do on the couch?",
+   "emoji": "🛋️📺",
+   "answers": [
+    "watch TV",
+    "TV",
+    "rest",
+    "nap",
+    "sit"
+   ],
+   "keys": [
+    "watch TV",
+    "TV"
+   ],
+   "model": "Watch TV."
+  },
+  {
+   "id": "q-13-7",
+   "unit": 13,
+   "q": "Can you sing a song for mom?",
+   "emoji": "🎤🎵",
+   "answers": [
+    "yes",
+    "sing",
+    "sing a song",
+    "yes I can"
+   ],
+   "keys": [
+    "sing",
+    "yes"
+   ],
+   "model": "Yes, I can sing."
+  },
+  {
+   "id": "q-13-8",
+   "unit": 13,
+   "q": "Put on your shoes. Are we good to go?",
+   "emoji": "👟🚪",
+   "answers": [
+    "yes",
+    "let's go",
+    "come on",
+    "go"
+   ],
+   "keys": [
+    "let's go",
+    "come on"
+   ],
+   "model": "Yes, let's go!"
+  },
+  {
+   "id": "q-14-1",
+   "unit": 14,
+   "q": "You drop your toy. What do you do?",
+   "emoji": "🧸⬇️",
+   "answers": [
+    "pick it up",
+    "pick up",
+    "lift it",
+    "hold it"
+   ],
+   "keys": [
+    "pick it up",
+    "pick"
+   ],
+   "model": "Pick it up."
+  },
+  {
+   "id": "q-14-2",
+   "unit": 14,
+   "q": "That cup is hot! What do you do?",
+   "emoji": "☕🔥",
+   "answers": [
+    "put it down",
+    "drop it",
+    "don't touch",
+    "stop"
+   ],
+   "keys": [
+    "put it down",
+    "down"
+   ],
+   "model": "Put it down."
+  },
+  {
+   "id": "q-14-3",
+   "unit": 14,
+   "q": "You run too fast! Can you walk?",
+   "emoji": "🏃💨🐢",
+   "answers": [
+    "slow down",
+    "slow",
+    "walk",
+    "okay",
+    "yes"
+   ],
+   "keys": [
+    "slow down",
+    "walk"
+   ],
+   "model": "Okay, slow down."
+  },
+  {
+   "id": "q-14-4",
+   "unit": 14,
+   "q": "Can you jump up like a frog?",
+   "emoji": "🐸⬆️",
+   "answers": [
+    "yes",
+    "jump up",
+    "hop",
+    "yes I can"
+   ],
+   "keys": [
+    "jump up",
+    "hop"
+   ],
+   "model": "Yes, jump up!"
+  },
+  {
+   "id": "q-14-5",
+   "unit": 14,
+   "q": "Look at that big tree. What does the monkey do?",
+   "emoji": "🐒🌳",
+   "answers": [
+    "climb",
+    "climb up",
+    "swing",
+    "jump"
+   ],
+   "keys": [
+    "climb",
+    "climb up"
+   ],
+   "model": "Climb up."
+  },
+  {
+   "id": "q-14-6",
+   "unit": 14,
+   "q": "Open the door. Do you push it?",
+   "emoji": "🚪👐",
+   "answers": [
+    "yes",
+    "push",
+    "push it",
+    "pull",
+    "pull it"
+   ],
+   "keys": [
+    "push",
+    "pull"
+   ],
+   "model": "Yes, push it."
+  },
+  {
+   "id": "q-14-7",
+   "unit": 14,
+   "q": "Can you spin and turn around?",
+   "emoji": "🔄💃",
+   "answers": [
+    "yes",
+    "turn around",
+    "spin",
+    "yes I can",
+    "watch me"
+   ],
+   "keys": [
+    "turn around",
+    "spin"
+   ],
+   "model": "Yes, watch me!"
+  },
+  {
+   "id": "q-14-8",
+   "unit": 14,
+   "q": "Watch out! Do not fall. What do you do?",
+   "emoji": "⚠️🤝",
+   "answers": [
+    "hold on",
+    "stop",
+    "hold my hand",
+    "slow down"
+   ],
+   "keys": [
+    "hold on",
+    "stop"
+   ],
+   "model": "Hold on!"
+  },
+  {
+   "id": "q-15-1",
+   "unit": 15,
+   "q": "Where do we see the elephant and the lion?",
+   "emoji": "🐘🦁",
+   "answers": [
+    "zoo",
+    "the zoo",
+    "at the zoo"
+   ],
+   "keys": [
+    "zoo"
+   ],
+   "model": "At the zoo."
+  },
+  {
+   "id": "q-15-2",
+   "unit": 15,
+   "q": "Where do we go to swim?",
+   "emoji": "🏊💦",
+   "answers": [
+    "pool",
+    "beach",
+    "the pool",
+    "the beach",
+    "at the pool",
+    "at the beach"
+   ],
+   "keys": [
+    "pool",
+    "beach"
+   ],
+   "model": "The pool."
+  },
+  {
+   "id": "q-15-3",
+   "unit": 15,
+   "q": "It is morning. Where do you go?",
+   "emoji": "🎒🏫",
+   "answers": [
+    "school",
+    "go to school",
+    "to school"
+   ],
+   "keys": [
+    "school",
+    "go to school"
+   ],
+   "model": "Go to school."
+  },
+  {
+   "id": "q-15-4",
+   "unit": 15,
+   "q": "Where can we play on the slide?",
+   "emoji": "🛝🌳",
+   "answers": [
+    "park",
+    "the park",
+    "at the park"
+   ],
+   "keys": [
+    "park",
+    "at the park"
+   ],
+   "model": "At the park."
+  },
+  {
+   "id": "q-15-5",
+   "unit": 15,
+   "q": "What do you want to ride at the park?",
+   "emoji": "🚲🌳",
+   "answers": [
+    "bike",
+    "a bike",
+    "my bike",
+    "ride a bike",
+    "ride my bike"
+   ],
+   "keys": [
+    "bike",
+    "ride a bike"
+   ],
+   "model": "Ride a bike."
+  },
+  {
+   "id": "q-15-6",
+   "unit": 15,
+   "q": "The car is here! What do you do?",
+   "emoji": "🚗🚪",
+   "answers": [
+    "get in",
+    "in the car",
+    "get in the car",
+    "drive"
+   ],
+   "keys": [
+    "get in",
+    "in the car"
+   ],
+   "model": "Get in the car."
+  },
+  {
+   "id": "q-15-7",
+   "unit": 15,
+   "q": "Look up! What can fly?",
+   "emoji": "✈️☁️",
+   "answers": [
+    "plane",
+    "a plane",
+    "the plane",
+    "a big plane"
+   ],
+   "keys": [
+    "plane"
+   ],
+   "model": "A plane!"
+  },
+  {
+   "id": "q-15-8",
+   "unit": 15,
+   "q": "Where do we go to read a book?",
+   "emoji": "📚🏛️",
+   "answers": [
+    "library",
+    "the library",
+    "at the library",
+    "school"
+   ],
+   "keys": [
+    "library"
+   ],
+   "model": "The library."
+  },
+  {
+   "id": "q-16-1",
+   "unit": 16,
+   "q": "How is the weather today?",
+   "emoji": "☀️😊",
+   "answers": [
+    "sunny",
+    "it's sunny",
+    "it's sunny today",
+    "nice weather"
+   ],
+   "keys": [
+    "sunny",
+    "nice weather"
+   ],
+   "model": "It's sunny today."
+  },
+  {
+   "id": "q-16-2",
+   "unit": 16,
+   "q": "Look outside! How is the weather?",
+   "emoji": "🌧️☂️",
+   "answers": [
+    "rainy",
+    "it's rainy",
+    "rain",
+    "it's rainy today"
+   ],
+   "keys": [
+    "rainy",
+    "rain"
+   ],
+   "model": "It's rainy."
+  },
+  {
+   "id": "q-16-3",
+   "unit": 16,
+   "q": "Where is the sun?",
+   "emoji": "☀️🌤️",
+   "answers": [
+    "in the sky",
+    "up in the sky",
+    "the sky",
+    "sky"
+   ],
+   "keys": [
+    "in the sky",
+    "sky"
+   ],
+   "model": "In the sky."
+  },
+  {
+   "id": "q-16-4",
+   "unit": 16,
+   "q": "Look up! What is in the sky at night?",
+   "emoji": "🌙✨",
+   "answers": [
+    "moon",
+    "the moon",
+    "a moon",
+    "it's the moon"
+   ],
+   "keys": [
+    "moon"
+   ],
+   "model": "The moon."
+  },
+  {
+   "id": "q-16-5",
+   "unit": 16,
+   "q": "Is it hot outside?",
+   "emoji": "🥶❄️",
+   "answers": [
+    "no",
+    "it's cold",
+    "so cold",
+    "no it's cold",
+    "no it's snowy"
+   ],
+   "keys": [
+    "cold",
+    "snowy"
+   ],
+   "model": "No, it's cold."
+  },
+  {
+   "id": "q-16-6",
+   "unit": 16,
+   "q": "Look at the tree! How is the weather?",
+   "emoji": "💨🍃",
+   "answers": [
+    "windy",
+    "it's windy",
+    "wind",
+    "it's windy today"
+   ],
+   "keys": [
+    "windy",
+    "wind"
+   ],
+   "model": "It's windy."
+  },
+  {
+   "id": "q-16-7",
+   "unit": 16,
+   "q": "What is white in the sky?",
+   "emoji": "☁️",
+   "answers": [
+    "cloud",
+    "a cloud",
+    "the cloud",
+    "it's a cloud"
+   ],
+   "keys": [
+    "cloud"
+   ],
+   "model": "A cloud."
+  },
+  {
+   "id": "q-16-8",
+   "unit": 16,
+   "q": "What is at the beach?",
+   "emoji": "🏖️🌊",
+   "answers": [
+    "sand",
+    "the sea",
+    "sea",
+    "sand and sea",
+    "water"
+   ],
+   "keys": [
+    "sand",
+    "sea"
+   ],
+   "model": "Sand and sea."
+  },
+  {
+   "id": "q-17-1",
+   "unit": 17,
+   "q": "Do you eat breakfast in the morning?",
+   "emoji": "🌅🥣",
+   "answers": [
+    "yes",
+    "yes I do",
+    "in the morning",
+    "every day"
+   ],
+   "keys": [
+    "yes",
+    "in the morning"
+   ],
+   "model": "Yes, in the morning."
+  },
+  {
+   "id": "q-17-2",
+   "unit": 17,
+   "q": "Do we sleep in the morning?",
+   "emoji": "🌙🛏️",
+   "answers": [
+    "no",
+    "at night",
+    "no at night",
+    "we sleep at night"
+   ],
+   "keys": [
+    "at night",
+    "night"
+   ],
+   "model": "No, at night."
+  },
+  {
+   "id": "q-17-3",
+   "unit": 17,
+   "q": "What time is it?",
+   "emoji": "⏰🎒",
+   "answers": [
+    "time to go",
+    "it's time to go",
+    "time to go to school",
+    "late"
+   ],
+   "keys": [
+    "time to go"
+   ],
+   "model": "It's time to go."
+  },
+  {
+   "id": "q-17-4",
+   "unit": 17,
+   "q": "Can we play now?",
+   "emoji": "⏳🧸",
+   "answers": [
+    "later",
+    "not now",
+    "one minute",
+    "soon"
+   ],
+   "keys": [
+    "later",
+    "one minute"
+   ],
+   "model": "One minute."
+  },
+  {
+   "id": "q-17-5",
+   "unit": 17,
+   "q": "Do you want your snack now?",
+   "emoji": "🍪😋",
+   "answers": [
+    "yes",
+    "now",
+    "right now",
+    "yes right now"
+   ],
+   "keys": [
+    "right now",
+    "now"
+   ],
+   "model": "Yes, right now."
+  },
+  {
+   "id": "q-17-6",
+   "unit": 17,
+   "q": "Bye! See you soon?",
+   "emoji": "👋😊",
+   "answers": [
+    "see you later",
+    "see you tomorrow",
+    "see you",
+    "bye"
+   ],
+   "keys": [
+    "see you later",
+    "see you tomorrow"
+   ],
+   "model": "See you later."
+  },
+  {
+   "id": "q-17-7",
+   "unit": 17,
+   "q": "What day is today?",
+   "emoji": "🎂🎉",
+   "answers": [
+    "my birthday",
+    "birthday",
+    "it's my birthday",
+    "a birthday"
+   ],
+   "keys": [
+    "birthday"
+   ],
+   "model": "It's my birthday."
+  },
+  {
+   "id": "q-17-8",
+   "unit": 17,
+   "q": "Are we late for school?",
+   "emoji": "⏱️✅",
+   "answers": [
+    "no",
+    "on time",
+    "early",
+    "we are on time",
+    "no on time"
+   ],
+   "keys": [
+    "on time",
+    "early"
+   ],
+   "model": "No, on time."
+  },
+  {
+   "id": "q-18-1",
+   "unit": 18,
+   "q": "Are you okay?",
+   "emoji": "👍🙂",
+   "answers": [
+    "yes",
+    "okay",
+    "I'm okay",
+    "yes I'm okay",
+    "I'm fine"
+   ],
+   "keys": [
+    "okay",
+    "fine"
+   ],
+   "model": "Yes, I'm okay."
+  },
+  {
+   "id": "q-18-2",
+   "unit": 18,
+   "q": "Are you happy?",
+   "emoji": "😢💧",
+   "answers": [
+    "no",
+    "sad",
+    "I'm sad",
+    "no I'm sad"
+   ],
+   "keys": [
+    "sad"
+   ],
+   "model": "No, I'm sad."
+  },
+  {
+   "id": "q-18-3",
+   "unit": 18,
+   "q": "How do you feel?",
+   "emoji": "🥱😴",
+   "answers": [
+    "tired",
+    "sleepy",
+    "I'm tired",
+    "I'm sleepy"
+   ],
+   "keys": [
+    "tired",
+    "sleepy"
+   ],
+   "model": "I'm tired."
+  },
+  {
+   "id": "q-18-4",
+   "unit": 18,
+   "q": "Is it dark in your room? How do you feel?",
+   "emoji": "😨🌙",
+   "answers": [
+    "scared",
+    "I'm scared",
+    "so scared"
+   ],
+   "keys": [
+    "scared"
+   ],
+   "model": "I'm scared."
+  },
+  {
+   "id": "q-18-5",
+   "unit": 18,
+   "q": "Do you want a big hug?",
+   "emoji": "🤗❤️",
+   "answers": [
+    "yes",
+    "yes please",
+    "a big hug",
+    "hug",
+    "yes I do"
+   ],
+   "keys": [
+    "yes",
+    "hug"
+   ],
+   "model": "Yes, a big hug."
+  },
+  {
+   "id": "q-18-6",
+   "unit": 18,
+   "q": "How do you feel on your birthday?",
+   "emoji": "🤩🎂",
+   "answers": [
+    "excited",
+    "happy",
+    "I'm excited",
+    "I'm happy",
+    "glad"
+   ],
+   "keys": [
+    "excited",
+    "happy"
+   ],
+   "model": "I'm excited."
+  },
+  {
+   "id": "q-18-7",
+   "unit": 18,
+   "q": "Are you mad?",
+   "emoji": "😠💢",
+   "answers": [
+    "yes",
+    "mad",
+    "angry",
+    "I'm mad",
+    "I'm angry"
+   ],
+   "keys": [
+    "mad",
+    "angry"
+   ],
+   "model": "Yes, I'm mad."
+  },
+  {
+   "id": "q-18-8",
+   "unit": 18,
+   "q": "Is the monkey funny?",
+   "emoji": "🐒😂",
+   "answers": [
+    "yes",
+    "funny",
+    "so funny",
+    "silly",
+    "yes it's funny"
+   ],
+   "keys": [
+    "funny",
+    "silly"
+   ],
+   "model": "Yes, so funny."
+  },
+  {
+   "id": "q-19-1",
+   "unit": 19,
+   "q": "Can you lift the box?",
+   "emoji": "📦😣",
+   "answers": [
+    "no",
+    "heavy",
+    "too heavy",
+    "it's too heavy",
+    "it's heavy"
+   ],
+   "keys": [
+    "heavy"
+   ],
+   "model": "No, it's too heavy."
+  },
+  {
+   "id": "q-19-2",
+   "unit": 19,
+   "q": "Is the TV okay?",
+   "emoji": "📺🔊🙉",
+   "answers": [
+    "no",
+    "loud",
+    "too loud",
+    "it's too loud"
+   ],
+   "keys": [
+    "loud"
+   ],
+   "model": "No, it's too loud."
+  },
+  {
+   "id": "q-19-3",
+   "unit": 19,
+   "q": "Touch the pillow! How is it?",
+   "emoji": "🛏️☁️",
+   "answers": [
+    "soft",
+    "so soft",
+    "it's soft",
+    "it's so soft"
+   ],
+   "keys": [
+    "soft"
+   ],
+   "model": "It's so soft."
+  },
+  {
+   "id": "q-19-4",
+   "unit": 19,
+   "q": "Look at the tree! Is it short?",
+   "emoji": "🌲⬆️",
+   "answers": [
+    "no",
+    "tall",
+    "so tall",
+    "it's so tall",
+    "very big"
+   ],
+   "keys": [
+    "tall"
+   ],
+   "model": "No, it's so tall."
+  },
+  {
+   "id": "q-19-5",
+   "unit": 19,
+   "q": "Look at the flower! Is it pretty?",
+   "emoji": "🌸✨",
+   "answers": [
+    "yes",
+    "pretty",
+    "so pretty",
+    "beautiful",
+    "yes so pretty"
+   ],
+   "keys": [
+    "pretty",
+    "beautiful"
+   ],
+   "model": "Yes, so pretty."
+  },
+  {
+   "id": "q-19-6",
+   "unit": 19,
+   "q": "Are your shoes old?",
+   "emoji": "👟✨",
+   "answers": [
+    "no",
+    "new",
+    "brand new",
+    "no brand new"
+   ],
+   "keys": [
+    "new"
+   ],
+   "model": "No, brand new."
+  },
+  {
+   "id": "q-19-7",
+   "unit": 19,
+   "q": "Is your cup full?",
+   "emoji": "🥛🫙",
+   "answers": [
+    "no",
+    "empty",
+    "it's empty",
+    "all done"
+   ],
+   "keys": [
+    "empty"
+   ],
+   "model": "No, it's empty."
+  },
+  {
+   "id": "q-19-8",
+   "unit": 19,
+   "q": "Is the elephant small?",
+   "emoji": "🐘😮",
+   "answers": [
+    "no",
+    "big",
+    "very big",
+    "it's very big",
+    "so tall"
+   ],
+   "keys": [
+    "very big",
+    "big"
+   ],
+   "model": "No, it's very big."
+  },
+  {
+   "id": "q-20-1",
+   "unit": 20,
+   "q": "Where is the cat?",
+   "emoji": "🛏️🐱",
+   "answers": [
+    "under the bed",
+    "under",
+    "it's under the bed",
+    "down there"
+   ],
+   "keys": [
+    "under the bed",
+    "under"
+   ],
+   "model": "Under the bed."
+  },
+  {
+   "id": "q-20-2",
+   "unit": 20,
+   "q": "Where is the dog?",
+   "emoji": "🚪🐶",
+   "answers": [
+    "behind the door",
+    "behind",
+    "it's behind the door"
+   ],
+   "keys": [
+    "behind the door",
+    "behind"
+   ],
+   "model": "Behind the door."
+  },
+  {
+   "id": "q-20-3",
+   "unit": 20,
+   "q": "Where is my phone?",
+   "emoji": "📱👉",
+   "answers": [
+    "right there",
+    "there",
+    "right here",
+    "over there"
+   ],
+   "keys": [
+    "right there",
+    "right here"
+   ],
+   "model": "Right there."
+  },
+  {
+   "id": "q-20-4",
+   "unit": 20,
+   "q": "Where is the ball?",
+   "emoji": "📦⚽⬆️",
+   "answers": [
+    "on top",
+    "on the box",
+    "on",
+    "top",
+    "it's on top"
+   ],
+   "keys": [
+    "on top",
+    "on"
+   ],
+   "model": "On top."
+  },
+  {
+   "id": "q-20-5",
+   "unit": 20,
+   "q": "Where is your teddy?",
+   "emoji": "🧸👈",
+   "answers": [
+    "right here",
+    "here",
+    "next to me",
+    "it's right here"
+   ],
+   "keys": [
+    "right here",
+    "here"
+   ],
+   "model": "Right here."
+  },
+  {
+   "id": "q-20-6",
+   "unit": 20,
+   "q": "Where do we go?",
+   "emoji": "⬅️🚗",
+   "answers": [
+    "left",
+    "turn left",
+    "go left"
+   ],
+   "keys": [
+    "turn left",
+    "left"
+   ],
+   "model": "Turn left."
+  },
+  {
+   "id": "q-20-7",
+   "unit": 20,
+   "q": "Where do we turn?",
+   "emoji": "➡️🚲",
+   "answers": [
+    "right",
+    "turn right",
+    "go right"
+   ],
+   "keys": [
+    "turn right",
+    "right"
+   ],
+   "model": "Turn right."
+  },
+  {
+   "id": "q-20-8",
+   "unit": 20,
+   "q": "Where is the table?",
+   "emoji": "🪑🍽️🪑",
+   "answers": [
+    "in the middle",
+    "middle",
+    "in the room",
+    "right here"
+   ],
+   "keys": [
+    "in the middle",
+    "middle"
+   ],
+   "model": "In the middle."
+  },
+  {
+   "id": "q-21-1",
+   "unit": 21,
+   "q": "Where is my key?",
+   "emoji": "🔑🤷",
+   "answers": [
+    "I don't know",
+    "don't know",
+    "maybe in the bag",
+    "I don't know where"
+   ],
+   "keys": [
+    "don't know",
+    "I don't know"
+   ],
+   "model": "I don't know."
+  },
+  {
+   "id": "q-21-2",
+   "unit": 21,
+   "q": "A friend is at the door. What do you ask?",
+   "emoji": "🚪👀",
+   "answers": [
+    "who is it",
+    "who",
+    "who is that",
+    "who is at the door"
+   ],
+   "keys": [
+    "who is it",
+    "who"
+   ],
+   "model": "Who is it?"
+  },
+  {
+   "id": "q-21-3",
+   "unit": 21,
+   "q": "I have a surprise in the box. What do you ask?",
+   "emoji": "📦❓",
+   "answers": [
+    "what is it",
+    "what's that",
+    "what",
+    "tell me"
+   ],
+   "keys": [
+    "what is it",
+    "what's that"
+   ],
+   "model": "What is it?"
+  },
+  {
+   "id": "q-21-4",
+   "unit": 21,
+   "q": "Is it rainy outside today?",
+   "emoji": "🌧️🤔",
+   "answers": [
+    "I think so",
+    "maybe",
+    "yes I think so",
+    "sure"
+   ],
+   "keys": [
+    "I think so",
+    "maybe"
+   ],
+   "model": "I think so."
+  },
+  {
+   "id": "q-21-5",
+   "unit": 21,
+   "q": "You see a red cup and a blue cup. What do you ask?",
+   "emoji": "🔴🔵❓",
+   "answers": [
+    "which one",
+    "which",
+    "which cup",
+    "which one do I take"
+   ],
+   "keys": [
+    "which one",
+    "which"
+   ],
+   "model": "Which one?"
+  },
+  {
+   "id": "q-21-6",
+   "unit": 21,
+   "q": "No candy now. What do you ask?",
+   "emoji": "🍬🚫❓",
+   "answers": [
+    "why not",
+    "why",
+    "why no candy",
+    "tell me why"
+   ],
+   "keys": [
+    "why not",
+    "why"
+   ],
+   "model": "Why not?"
+  },
+  {
+   "id": "q-21-7",
+   "unit": 21,
+   "q": "I have a good idea. Do you want to guess?",
+   "emoji": "💡🗣️",
+   "answers": [
+    "tell me",
+    "no tell me",
+    "yes I can guess",
+    "sure"
+   ],
+   "keys": [
+    "tell me",
+    "guess"
+   ],
+   "model": "No, tell me!"
+  },
+  {
+   "id": "q-21-8",
+   "unit": 21,
+   "q": "We play hide and seek. You look for mom. What do you say?",
+   "emoji": "🙈🔍",
+   "answers": [
+    "where are you",
+    "where",
+    "mom where are you",
+    "where is mom"
+   ],
+   "keys": [
+    "where are you",
+    "where"
+   ],
+   "model": "Where are you?"
+  },
+  {
+   "id": "q-22-1",
+   "unit": 22,
+   "q": "You are thirsty. What do you need?",
+   "emoji": "💧🥤",
+   "answers": [
+    "water",
+    "I need water",
+    "some water",
+    "I want water"
+   ],
+   "keys": [
+    "I need",
+    "water"
+   ],
+   "model": "I need water."
+  },
+  {
+   "id": "q-22-2",
+   "unit": 22,
+   "q": "Is this red cup mine?",
+   "emoji": "🥤🙋",
+   "answers": [
+    "no mine",
+    "mine",
+    "it is mine",
+    "no it's mine"
+   ],
+   "keys": [
+    "mine"
+   ],
+   "model": "No, it's mine!"
+  },
+  {
+   "id": "q-22-3",
+   "unit": 22,
+   "q": "Can I have my phone, please?",
+   "emoji": "📱🤲",
+   "answers": [
+    "here you are",
+    "take it",
+    "here",
+    "for you"
+   ],
+   "keys": [
+    "here you are",
+    "take it"
+   ],
+   "model": "Here you are."
+  },
+  {
+   "id": "q-22-4",
+   "unit": 22,
+   "q": "Do you have your hat?",
+   "emoji": "🧢✅",
+   "answers": [
+    "yes",
+    "I have it",
+    "yes I have it",
+    "I have my hat"
+   ],
+   "keys": [
+    "I have",
+    "yes"
+   ],
+   "model": "Yes, I have it."
+  },
+  {
+   "id": "q-22-5",
+   "unit": 22,
+   "q": "Who is this gift for?",
+   "emoji": "🎁👉👩",
+   "answers": [
+    "for you",
+    "you",
+    "for mom",
+    "it's for you"
+   ],
+   "keys": [
+    "for you",
+    "for mom"
+   ],
+   "model": "It's for you!"
+  },
+  {
+   "id": "q-22-6",
+   "unit": 22,
+   "q": "We are at the store. What do we need to pay?",
+   "emoji": "🏪💵",
+   "answers": [
+    "money",
+    "some money",
+    "we need money",
+    "I need money"
+   ],
+   "keys": [
+    "money"
+   ],
+   "model": "We need money."
+  },
+  {
+   "id": "q-22-7",
+   "unit": 22,
+   "q": "Do you want more rice?",
+   "emoji": "🍚✋",
+   "answers": [
+    "no",
+    "enough",
+    "that's enough",
+    "no more"
+   ],
+   "keys": [
+    "enough",
+    "no more"
+   ],
+   "model": "No, that's enough."
+  },
+  {
+   "id": "q-22-8",
+   "unit": 22,
+   "q": "Do you want the apple?",
+   "emoji": "🍎😋",
+   "answers": [
+    "yes",
+    "yes I do",
+    "I want it",
+    "give me the apple"
+   ],
+   "keys": [
+    "I want",
+    "yes"
+   ],
+   "model": "Yes, I want it!"
+  },
+  {
+   "id": "q-23-1",
+   "unit": 23,
+   "q": "Do you like the ice cream?",
+   "emoji": "🍦😍",
+   "answers": [
+    "yes",
+    "I like it",
+    "I love it",
+    "so yummy",
+    "yes I do"
+   ],
+   "keys": [
+    "I like it",
+    "I love it"
+   ],
+   "model": "Yes, I love it!"
+  },
+  {
+   "id": "q-23-2",
+   "unit": 23,
+   "q": "Do you like this soup?",
+   "emoji": "🥣🤢",
+   "answers": [
+    "no",
+    "yuck",
+    "I don't like it",
+    "gross",
+    "not good"
+   ],
+   "keys": [
+    "don't like",
+    "yuck"
+   ],
+   "model": "Yuck, I don't like it."
+  },
+  {
+   "id": "q-23-3",
+   "unit": 23,
+   "q": "What is your favorite color?",
+   "emoji": "🎨💙",
+   "answers": [
+    "blue",
+    "it's blue",
+    "my favorite is blue",
+    "red"
+   ],
+   "keys": [
+    "blue",
+    "favorite"
+   ],
+   "model": "My favorite is blue."
+  },
+  {
+   "id": "q-23-4",
+   "unit": 23,
+   "q": "I love pizza! What do you say?",
+   "emoji": "🍕🙌",
+   "answers": [
+    "me too",
+    "I love it",
+    "I like pizza",
+    "so yummy"
+   ],
+   "keys": [
+    "me too"
+   ],
+   "model": "Me too!"
+  },
+  {
+   "id": "q-23-5",
+   "unit": 23,
+   "q": "Do you want a cookie?",
+   "emoji": "🍪😊",
+   "answers": [
+    "yes please",
+    "yes",
+    "please",
+    "yes I do"
+   ],
+   "keys": [
+    "yes please",
+    "yes"
+   ],
+   "model": "Yes, please!"
+  },
+  {
+   "id": "q-23-6",
+   "unit": 23,
+   "q": "How is the park today?",
+   "emoji": "🛝😄",
+   "answers": [
+    "so fun",
+    "awesome",
+    "fun",
+    "it's so fun",
+    "wonderful"
+   ],
+   "keys": [
+    "so fun",
+    "awesome"
+   ],
+   "model": "It's so fun!"
+  },
+  {
+   "id": "q-23-7",
+   "unit": 23,
+   "q": "Why do you drink water? Is the food spicy?",
+   "emoji": "🌶️🥵",
+   "answers": [
+    "yes",
+    "spicy",
+    "it's spicy",
+    "yes it's spicy",
+    "too spicy"
+   ],
+   "keys": [
+    "spicy"
+   ],
+   "model": "Yes, it's spicy!"
+  },
+  {
+   "id": "q-23-8",
+   "unit": 23,
+   "q": "How is the cake?",
+   "emoji": "🍰👍",
+   "answers": [
+    "tasty",
+    "not bad",
+    "so yummy",
+    "it's the best",
+    "good"
+   ],
+   "keys": [
+    "tasty",
+    "not bad"
+   ],
+   "model": "It's tasty!"
+  },
+  {
+   "id": "q-24-1",
+   "unit": 24,
+   "q": "The box is too heavy. What do you say?",
+   "emoji": "📦😓",
+   "answers": [
+    "help me",
+    "help",
+    "can you help me",
+    "help me please"
+   ],
+   "keys": [
+    "help me",
+    "help"
+   ],
+   "model": "Help me, please!"
+  },
+  {
+   "id": "q-24-2",
+   "unit": 24,
+   "q": "Can you help me clean up?",
+   "emoji": "🧹🤝",
+   "answers": [
+    "yes",
+    "I can help",
+    "of course",
+    "sure",
+    "no problem"
+   ],
+   "keys": [
+    "I can help",
+    "of course"
+   ],
+   "model": "Of course, I can help!"
+  },
+  {
+   "id": "q-24-3",
+   "unit": 24,
+   "q": "I walk too fast. What do you say?",
+   "emoji": "🚶‍♀️🏃",
+   "answers": [
+    "wait for me",
+    "wait",
+    "slow down",
+    "wait please"
+   ],
+   "keys": [
+    "wait for me",
+    "wait"
+   ],
+   "model": "Wait for me!"
+  },
+  {
+   "id": "q-24-4",
+   "unit": 24,
+   "q": "Thanks for your help! What do you say?",
+   "emoji": "🙏😊",
+   "answers": [
+    "no problem",
+    "you're welcome",
+    "of course",
+    "sure"
+   ],
+   "keys": [
+    "no problem",
+    "you're welcome"
+   ],
+   "model": "No problem!"
+  },
+  {
+   "id": "q-24-5",
+   "unit": 24,
+   "q": "Time to go to school. Are you ready?",
+   "emoji": "🎒✅",
+   "answers": [
+    "yes",
+    "I'm ready",
+    "ready",
+    "yes I'm ready",
+    "let's go"
+   ],
+   "keys": [
+    "ready"
+   ],
+   "model": "Yes, I'm ready!"
+  },
+  {
+   "id": "q-24-6",
+   "unit": 24,
+   "q": "I have a new puzzle. What do you say?",
+   "emoji": "🧩👀",
+   "answers": [
+    "show me",
+    "let me see",
+    "can I see",
+    "look"
+   ],
+   "keys": [
+    "show me",
+    "let me"
+   ],
+   "model": "Show me!"
+  },
+  {
+   "id": "q-24-7",
+   "unit": 24,
+   "q": "The floor is wet. What do you say?",
+   "emoji": "💧⚠️",
+   "answers": [
+    "be careful",
+    "careful",
+    "watch out",
+    "slow down"
+   ],
+   "keys": [
+    "be careful",
+    "careful"
+   ],
+   "model": "Be careful!"
+  },
+  {
+   "id": "q-24-8",
+   "unit": 24,
+   "q": "Do you want to play together?",
+   "emoji": "👧👦🎈",
+   "answers": [
+    "yes",
+    "come with me",
+    "of course",
+    "let's play together",
+    "sure"
+   ],
+   "keys": [
+    "come with me",
+    "together"
+   ],
+   "model": "Yes, come with me!"
+  },
+  {
+   "id": "q-25-1",
+   "unit": 25,
+   "q": "Where is your notebook?",
+   "emoji": "📓🎒",
+   "answers": [
+    "backpack",
+    "in my backpack",
+    "in the backpack",
+    "it's in my backpack"
+   ],
+   "keys": [
+    "backpack"
+   ],
+   "model": "In my backpack."
+  },
+  {
+   "id": "q-25-2",
+   "unit": 25,
+   "q": "What do you draw with?",
+   "emoji": "🖍️🎨",
+   "answers": [
+    "crayon",
+    "a crayon",
+    "my crayon",
+    "pencil"
+   ],
+   "keys": [
+    "crayon",
+    "pencil"
+   ],
+   "model": "A crayon."
+  },
+  {
+   "id": "q-25-3",
+   "unit": 25,
+   "q": "Do you understand the story?",
+   "emoji": "📖💡",
+   "answers": [
+    "yes",
+    "I understand",
+    "yes I understand",
+    "yes I do"
+   ],
+   "keys": [
+    "I understand",
+    "understand"
+   ],
+   "model": "Yes, I understand."
+  },
+  {
+   "id": "q-25-4",
+   "unit": 25,
+   "q": "What number is this? Do you know?",
+   "emoji": "🔢🙋",
+   "answers": [
+    "I know",
+    "yes I know",
+    "yes",
+    "five"
+   ],
+   "keys": [
+    "I know",
+    "know"
+   ],
+   "model": "Yes, I know!"
+  },
+  {
+   "id": "q-25-5",
+   "unit": 25,
+   "q": "Where is the teacher?",
+   "emoji": "👩‍🏫🏫",
+   "answers": [
+    "in class",
+    "class",
+    "at school",
+    "she is in class"
+   ],
+   "keys": [
+    "in class",
+    "at school"
+   ],
+   "model": "She is in class."
+  },
+  {
+   "id": "q-25-6",
+   "unit": 25,
+   "q": "I have a new book. What do you say?",
+   "emoji": "📚😊",
+   "answers": [
+    "let's read",
+    "read",
+    "read a story",
+    "open your book"
+   ],
+   "keys": [
+    "let's read",
+    "read"
+   ],
+   "model": "Let's read!"
+  },
+  {
+   "id": "q-25-7",
+   "unit": 25,
+   "q": "Where is your pen?",
+   "emoji": "🖊️🪑",
+   "answers": [
+    "on the desk",
+    "desk",
+    "on my desk",
+    "it's on the desk"
+   ],
+   "keys": [
+    "desk"
+   ],
+   "model": "On the desk."
+  },
+  {
+   "id": "q-25-8",
+   "unit": 25,
+   "q": "Wrong letter! What do you need?",
+   "emoji": "✏️🧽",
+   "answers": [
+    "eraser",
+    "an eraser",
+    "I need an eraser",
+    "my eraser"
+   ],
+   "keys": [
+    "eraser"
+   ],
+   "model": "I need an eraser."
+  },
+  {
+   "id": "q-26-1",
+   "unit": 26,
+   "q": "Where is dad today?",
+   "emoji": "💼🏢",
+   "answers": [
+    "at work",
+    "in the office",
+    "office",
+    "at the office"
+   ],
+   "keys": [
+    "at work",
+    "office"
+   ],
+   "model": "at work"
+  },
+  {
+   "id": "q-26-2",
+   "unit": 26,
+   "q": "Is the toy store open?",
+   "emoji": "🏪🔒",
+   "answers": [
+    "no",
+    "closed",
+    "it's closed",
+    "no it's closed"
+   ],
+   "keys": [
+    "closed",
+    "it's closed"
+   ],
+   "model": "no it's closed"
+  },
+  {
+   "id": "q-26-3",
+   "unit": 26,
+   "q": "Is this toy cheap?",
+   "emoji": "🧸💸😱",
+   "answers": [
+    "no",
+    "expensive",
+    "too expensive",
+    "no it's too expensive"
+   ],
+   "keys": [
+    "expensive",
+    "too expensive"
+   ],
+   "model": "no it's too expensive"
+  },
+  {
+   "id": "q-26-4",
+   "unit": 26,
+   "q": "Is this hat cheap?",
+   "emoji": "🧢🏷️😊",
+   "answers": [
+    "yes",
+    "so cheap",
+    "on sale",
+    "it's on sale",
+    "yes it's so cheap"
+   ],
+   "keys": [
+    "so cheap",
+    "on sale"
+   ],
+   "model": "yes it's so cheap"
+  },
+  {
+   "id": "q-26-5",
+   "unit": 26,
+   "q": "Where can we eat dinner?",
+   "emoji": "🍽️🏠",
+   "answers": [
+    "restaurant",
+    "a restaurant",
+    "at a restaurant",
+    "the restaurant"
+   ],
+   "keys": [
+    "restaurant"
+   ],
+   "model": "at a restaurant"
+  },
+  {
+   "id": "q-26-6",
+   "unit": 26,
+   "q": "Do we pay with cash or card?",
+   "emoji": "💵",
+   "answers": [
+    "cash",
+    "with cash",
+    "pay with cash"
+   ],
+   "keys": [
+    "cash"
+   ],
+   "model": "with cash"
+  },
+  {
+   "id": "q-26-7",
+   "unit": 26,
+   "q": "What do you want to do at the market?",
+   "emoji": "🛒🛍️",
+   "answers": [
+    "go shopping",
+    "buy food",
+    "shop",
+    "buy some food"
+   ],
+   "keys": [
+    "go shopping",
+    "shop"
+   ],
+   "model": "go shopping"
+  },
+  {
+   "id": "q-26-8",
+   "unit": 26,
+   "q": "What is in your hand?",
+   "emoji": "🪙",
+   "answers": [
+    "coin",
+    "a coin",
+    "one coin",
+    "money"
+   ],
+   "keys": [
+    "coin"
+   ],
+   "model": "a coin"
+  },
+  {
+   "id": "q-27-1",
+   "unit": 27,
+   "q": "Are you okay?",
+   "emoji": "🤒🛌",
+   "answers": [
+    "no",
+    "I'm sick",
+    "I feel sick",
+    "feel sick",
+    "no I'm sick"
+   ],
+   "keys": [
+    "I'm sick",
+    "feel sick"
+   ],
+   "model": "no I'm sick"
+  },
+  {
+   "id": "q-27-2",
+   "unit": 27,
+   "q": "Your head is so hot. Do you have a fever?",
+   "emoji": "🌡️🥵",
+   "answers": [
+    "yes",
+    "a fever",
+    "I have a fever",
+    "yes I have a fever"
+   ],
+   "keys": [
+    "fever",
+    "have a fever"
+   ],
+   "model": "yes I have a fever"
+  },
+  {
+   "id": "q-27-3",
+   "unit": 27,
+   "q": "A cut on your finger! What do you need?",
+   "emoji": "🩹👆",
+   "answers": [
+    "bandage",
+    "a bandage",
+    "I need a bandage"
+   ],
+   "keys": [
+    "bandage"
+   ],
+   "model": "a bandage"
+  },
+  {
+   "id": "q-27-4",
+   "unit": 27,
+   "q": "You feel sick. What do you need to take?",
+   "emoji": "💊🥄",
+   "answers": [
+    "medicine",
+    "take medicine",
+    "a pill",
+    "my medicine"
+   ],
+   "keys": [
+    "medicine",
+    "pill"
+   ],
+   "model": "take medicine"
+  },
+  {
+   "id": "q-27-5",
+   "unit": 27,
+   "q": "Who can help you at the hospital?",
+   "emoji": "👩‍⚕️🏥",
+   "answers": [
+    "nurse",
+    "a nurse",
+    "doctor",
+    "a doctor",
+    "the nurse"
+   ],
+   "keys": [
+    "nurse",
+    "doctor"
+   ],
+   "model": "a nurse"
+  },
+  {
+   "id": "q-27-6",
+   "unit": 27,
+   "q": "You are so tired and weak. What do you need?",
+   "emoji": "😴🛏️",
+   "answers": [
+    "rest",
+    "a rest",
+    "take a rest",
+    "I need a rest"
+   ],
+   "keys": [
+    "rest",
+    "take a rest"
+   ],
+   "model": "take a rest"
+  },
+  {
+   "id": "q-27-7",
+   "unit": 27,
+   "q": "Do you feel better now?",
+   "emoji": "😊💪",
+   "answers": [
+    "yes",
+    "feel better",
+    "I feel better",
+    "yes I feel better"
+   ],
+   "keys": [
+    "feel better",
+    "yes"
+   ],
+   "model": "yes I feel better"
+  },
+  {
+   "id": "q-27-8",
+   "unit": 27,
+   "q": "Is an apple good for your health?",
+   "emoji": "🍎💪",
+   "answers": [
+    "yes",
+    "healthy",
+    "it's healthy",
+    "yes it's healthy"
+   ],
+   "keys": [
+    "healthy",
+    "yes"
+   ],
+   "model": "yes it's healthy"
+  },
+  {
+   "id": "q-28-1",
+   "unit": 28,
+   "q": "Do you remember my friend?",
+   "emoji": "💡😊",
+   "answers": [
+    "yes",
+    "I remember",
+    "yes I remember",
+    "remember"
+   ],
+   "keys": [
+    "remember",
+    "I remember"
+   ],
+   "model": "yes I remember"
+  },
+  {
+   "id": "q-28-2",
+   "unit": 28,
+   "q": "Where is your hat? Do you remember?",
+   "emoji": "🤷‍♂️❓",
+   "answers": [
+    "no",
+    "I forget",
+    "no I forget",
+    "I don't know"
+   ],
+   "keys": [
+    "I forget",
+    "forget"
+   ],
+   "model": "no I forget"
+  },
+  {
+   "id": "q-28-3",
+   "unit": 28,
+   "q": "Can we go to the park? What do you think?",
+   "emoji": "🏞️👍",
+   "answers": [
+    "good idea",
+    "I agree",
+    "yes",
+    "yes good idea"
+   ],
+   "keys": [
+    "good idea",
+    "I agree"
+   ],
+   "model": "good idea"
+  },
+  {
+   "id": "q-28-4",
+   "unit": 28,
+   "q": "Which cake do you want?",
+   "emoji": "🤔🍰",
+   "answers": [
+    "let me think",
+    "wait",
+    "let me decide",
+    "one minute"
+   ],
+   "keys": [
+    "let me think",
+    "decide"
+   ],
+   "model": "let me think"
+  },
+  {
+   "id": "q-28-5",
+   "unit": 28,
+   "q": "Is it sunny tomorrow?",
+   "emoji": "☀️🤞",
+   "answers": [
+    "I hope so",
+    "hope so",
+    "maybe",
+    "yes I hope so"
+   ],
+   "keys": [
+    "I hope so",
+    "hope so"
+   ],
+   "model": "I hope so"
+  },
+  {
+   "id": "q-28-6",
+   "unit": 28,
+   "q": "Baby is in bed. Do we shout or whisper?",
+   "emoji": "🤫👶",
+   "answers": [
+    "whisper",
+    "we whisper",
+    "don't shout"
+   ],
+   "keys": [
+    "whisper"
+   ],
+   "model": "whisper"
+  },
+  {
+   "id": "q-28-7",
+   "unit": 28,
+   "q": "Is it a lie?",
+   "emoji": "✋😇",
+   "answers": [
+    "no",
+    "truth",
+    "the truth",
+    "I tell the truth",
+    "no it's true"
+   ],
+   "keys": [
+    "truth",
+    "tell the truth"
+   ],
+   "model": "no I tell the truth"
+  },
+  {
+   "id": "q-28-8",
+   "unit": 28,
+   "q": "Can you clean your room today?",
+   "emoji": "🤝🧹",
+   "answers": [
+    "yes",
+    "I promise",
+    "yes I promise",
+    "okay I promise"
+   ],
+   "keys": [
+    "I promise",
+    "promise"
+   ],
+   "model": "yes I promise"
+  },
+  {
+   "id": "q-29-1",
+   "unit": 29,
+   "q": "Are you all done?",
+   "emoji": "⏳🙅",
+   "answers": [
+    "no",
+    "not yet",
+    "almost",
+    "almost done",
+    "no not yet"
+   ],
+   "keys": [
+    "not yet",
+    "almost done"
+   ],
+   "model": "no not yet"
+  },
+  {
+   "id": "q-29-2",
+   "unit": 29,
+   "q": "Are you ready to go?",
+   "emoji": "👟⏱️",
+   "answers": [
+    "almost",
+    "almost done",
+    "not yet",
+    "one minute"
+   ],
+   "keys": [
+    "almost",
+    "almost done"
+   ],
+   "model": "almost done"
+  },
+  {
+   "id": "q-29-3",
+   "unit": 29,
+   "q": "When do we read a story?",
+   "emoji": "📖🌙🛏️",
+   "answers": [
+    "before bed",
+    "at night",
+    "before sleep"
+   ],
+   "keys": [
+    "before bed"
+   ],
+   "model": "before bed"
+  },
+  {
+   "id": "q-29-4",
+   "unit": 29,
+   "q": "When do you play at the park?",
+   "emoji": "🏫➡️🛝",
+   "answers": [
+    "after school",
+    "in the afternoon",
+    "today"
+   ],
+   "keys": [
+    "after school"
+   ],
+   "model": "after school"
+  },
+  {
+   "id": "q-29-5",
+   "unit": 29,
+   "q": "Do you want to play that game again?",
+   "emoji": "🔁😄",
+   "answers": [
+    "yes",
+    "again",
+    "once more",
+    "yes once more",
+    "yes again"
+   ],
+   "keys": [
+    "again",
+    "once more"
+   ],
+   "model": "yes once more"
+  },
+  {
+   "id": "q-29-6",
+   "unit": 29,
+   "q": "Who is in front of the line?",
+   "emoji": "🥇🙋",
+   "answers": [
+    "me",
+    "I am first",
+    "first",
+    "I'm first"
+   ],
+   "keys": [
+    "first"
+   ],
+   "model": "I'm first"
+  },
+  {
+   "id": "q-29-7",
+   "unit": 29,
+   "q": "Can you wash your hands now?",
+   "emoji": "🧼🏃",
+   "answers": [
+    "yes",
+    "right away",
+    "okay right away",
+    "yes right away"
+   ],
+   "keys": [
+    "right away"
+   ],
+   "model": "yes right away"
+  },
+  {
+   "id": "q-29-8",
+   "unit": 29,
+   "q": "Can we buy ice cream today? No money!",
+   "emoji": "🍦📅",
+   "answers": [
+    "next time",
+    "okay next time",
+    "later",
+    "tomorrow"
+   ],
+   "keys": [
+    "next time"
+   ],
+   "model": "okay next time"
+  },
+  {
+   "id": "q-30-1",
+   "unit": 30,
+   "q": "Do you like this soup?",
+   "emoji": "🍲😕",
+   "answers": [
+    "no",
+    "not really",
+    "no not really",
+    "not good"
+   ],
+   "keys": [
+    "not really"
+   ],
+   "model": "not really"
+  },
+  {
+   "id": "q-30-2",
+   "unit": 30,
+   "q": "Do you want ice cream?",
+   "emoji": "🍦🤩",
+   "answers": [
+    "yes",
+    "for sure",
+    "totally",
+    "yes for sure",
+    "really"
+   ],
+   "keys": [
+    "for sure",
+    "totally"
+   ],
+   "model": "yes for sure"
+  },
+  {
+   "id": "q-30-3",
+   "unit": 30,
+   "q": "Your brother can stay up late. You go to bed.",
+   "emoji": "😠⚖️",
+   "answers": [
+    "not fair",
+    "that's not fair",
+    "no",
+    "no way"
+   ],
+   "keys": [
+    "not fair"
+   ],
+   "model": "that's not fair"
+  },
+  {
+   "id": "q-30-4",
+   "unit": 30,
+   "q": "Can a pig fly in the sky?",
+   "emoji": "🐷☁️😂",
+   "answers": [
+    "no",
+    "no way",
+    "no not real",
+    "not real"
+   ],
+   "keys": [
+    "no way",
+    "no"
+   ],
+   "model": "no way"
+  },
+  {
+   "id": "q-30-5",
+   "unit": 30,
+   "q": "Is two and two four?",
+   "emoji": "2️⃣➕2️⃣✅",
+   "answers": [
+    "yes",
+    "that's right",
+    "that's true",
+    "for sure"
+   ],
+   "keys": [
+    "that's right",
+    "that's true"
+   ],
+   "model": "yes that's right"
+  },
+  {
+   "id": "q-30-6",
+   "unit": 30,
+   "q": "Is that bear real?",
+   "emoji": "🧸🤔",
+   "answers": [
+    "no",
+    "not real",
+    "no it's a toy",
+    "it's a toy"
+   ],
+   "keys": [
+    "not real",
+    "toy"
+   ],
+   "model": "no it's not real"
+  },
+  {
+   "id": "q-30-7",
+   "unit": 30,
+   "q": "Is it rainy today? Maybe?",
+   "emoji": "🌧️🤷",
+   "answers": [
+    "I guess",
+    "probably",
+    "maybe",
+    "I guess so"
+   ],
+   "keys": [
+    "I guess",
+    "probably"
+   ],
+   "model": "I guess so"
+  },
+  {
+   "id": "q-30-8",
+   "unit": 30,
+   "q": "No pizza today. What can we eat instead?",
+   "emoji": "🍜💡",
+   "answers": [
+    "how about soup",
+    "soup",
+    "soup instead",
+    "how about rice"
+   ],
+   "keys": [
+    "how about",
+    "instead"
+   ],
+   "model": "how about soup"
+  }
+ ]
+}

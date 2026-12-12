@@ -1,0 +1,664 @@
+{
+ "unit": 52,
+ "title": "The Road Back",
+ "kind": "Short story",
+ "names": [
+  "Minh",
+  "Lan",
+  "Mai"
+ ],
+ "keys": [
+  "A fall at work",
+  "Worry about lost pay",
+  "Paid office work",
+  "A useful map",
+  "Pain comes back",
+  "Short walks with Lan",
+  "A shorter route",
+  "Asking for help"
+ ],
+ "journal": [
+  "Why does Minh leave his keys on the table? What do you think he feels?",
+  "Think about a day when traffic or rain made your driving work hard. Who helped you, or what help would you have liked?",
+  "What does Minh tell Lan after his knee starts to hurt again? Why was it hard for him to say it?",
+  "Think about a busy day driving in your city. When could you ask someone for help, and what would you say?"
+ ],
+ "opinion": [
+  "Do you think Minh should tell Lan that he is worried about money? Why?",
+  "Do you think you would take the office work if you were Minh? Why?",
+  "Do you think Minh was right to stay late and help with the boxes? Why?",
+  "Do you think Minh made a good choice when he asked for the short route? Why?"
+ ],
+ "summary_prompt": "Summarize the whole story, from Minh's fall to his first day back in the truck.",
+ "model_summary": "Minh drives a small truck for work. One rainy morning, he slips while carrying a box and hurts his knee. He has to take time off, and he worries about losing pay. His boss, Mai, offers him a few hours of work at the office. Minh turns her down at first, but he changes his mind when he hears that the drivers need help. He draws a map to show a new driver where to go. When his knee feels better, he tries to carry boxes again, and the pain comes back. He tells his wife, Lan, how scared he is. After another visit to the clinic, he starts taking short walks with Lan and slowly gets better. On his first day back, he takes a short route and asks for help with a heavy box. When he gets home, he is ready to tell Lan how he feels.",
+ "chapters": [
+  {
+   "id": "s5-u52-c1",
+   "n": 1,
+   "title": "The Keys on the Table",
+   "pages": [
+    {
+     "text": "Minh could tell how hard it was raining by the sound on the roof of his truck. A soft rain sounded like rice falling into a bowl. This morning it sounded like someone throwing little stones. He turned off the radio so he could hear it better.\nAt the next light, he waited behind a white car. It had been sitting there a long time with its left light going on and off. Across the street, water was already running over the curb. There was a drain there, but leaves had covered it in the night.\n“Go on,” Minh said to the car. “You can still make it.”\nThe light changed. The car turned left, and Minh went straight. The street on the left dipped just past the corner, where the driver couldn't see it yet. In another hour, the water there would come up to the doors of a small car. Minh knew because he'd once had to take off his shoes and push his own car out.\nHis phone rang as he pulled up behind a shop. It was Mai, his boss."
+    },
+    {
+     "text": "“Where are you?” she asked.\n“Behind the shop on Bell Street.”\n“How did you get there?”\n“Past the school. Tell the others to stay off Lake Street.”\n“Is it that bad?”\n“It will be by the time they get there.”\nHe heard her set down the phone for a moment. She called across the room to someone, “Go past the school. Minh says so.” Then she came back and asked if he could take one more delivery that afternoon.\n“Where to?”\n“The place that gave you those sweet rolls last week.”\n“I was going to say yes anyway.”\n“You can bring me a roll anyway.”\nHe was still smiling when he got out of the truck. He put his keys in his right pocket, where he could reach them with one hand when he came back. Then he opened the back of the truck and looked at the boxes. There were only three for this stop. He picked up the big one first.\nThe box was light for its size. The shop sold lamps, and most of what was inside was air and paper. But the box was so wide that Minh couldn't see his feet. He knew there was a low step at the back door. He thought he still had one more step before he reached it."
+    },
+    {
+     "text": "His left foot hit the edge. It slid out, and his right leg bent under him. He let go of the box. For a moment he heard the box slide across the ground and then nothing at all, though the rain was still coming down.\nThe shop door opened. A man in a blue shirt looked out.\n“Are you all right?”\nMinh put both hands on the ground and tried to stand. A sharp pain went through his knee, and he sat down again.\n“Is the box all right?” he asked.\nThe man looked down at it. “It's a box,” he said. Then he held the door open with a brick and went inside to find Minh a chair.\nBy the time Mai got there, Minh was sitting just inside the door with his right leg out in front of him. He'd wiped his hands on his pants, but there was still dirt under his nails. The man in the blue shirt had brought him a cup of hot water. Minh held it with both hands.\n“I can sit here a bit longer,” he told Mai. “Then I'll see if I can drive.”"
+    },
+    {
+     "text": "“Show me how you'd move your foot from one pedal to the other.”\nHe moved his foot a little on the floor. His knee hurt before he'd even lifted his shoe. He put the cup down.\n“Do you want me to call Lan?” Mai asked.\n“I'll do it.”\nLan picked up on the second ring. “Did you leave your lunch here?”\n“No. I left it in the truck.” He looked down at his leg. “I fell at work. Mai's taking me to the clinic.”\nThere was a short silence. Then Lan asked which clinic, and he heard her pull open the drawer where they kept the house keys.\nAt the clinic, Lan was waiting just inside the door. She took one look at Minh's wet shirt and asked Mai to help her get his coat off. Minh could have done it himself, but it was good to have something to look at besides his knee. He watched Lan fold the wet coat so the inside stayed dry.\nWhen the doctor called him in, Lan went with him. His knee was swollen now. It looked strange next to the other one, as if it belonged to someone else. The doctor asked how he'd fallen and where it hurt. Later, she showed him a picture of his knee on a screen."
+    },
+    {
+     "text": "“I don't see a broken bone,” she said. “It looks like a sprain.”\n“So I can go back tomorrow?”\n“Tomorrow I'd like you to stay home.”\n“I drive for work. I sit most of the day.”\n“How many times do you get out of the truck?” she asked.\nMinh started to count his stops. He got to six before he remembered that six was only the morning.\nThe doctor asked him to come back the next week. She said it was too soon to give him a date for going back to work. Minh wanted to ask her for a number anyway, even if it was only her best guess. But Lan was writing the date of the next visit on the back of an old shopping list, and he could see how hard she was pressing the pen into the paper.\nOutside, Mai held out his lunch bag. She'd gone back to the truck for it while he was with the doctor.\n“I'll take your afternoon stops,” she said.\n“You don't have to do them yourself.”\n“I know. I want a sweet roll.”"
+    },
+    {
+     "text": "He smiled a little. Then he remembered his truck keys and reached for them.\n“Keep those,” Mai said. “I have another set.”\nMinh closed his hand around them anyway. He could tell one key from the other by touch. The house key had a round head. The truck key had a square one with a corner worn smooth.\nLan drove them home. At first Minh watched the road out of habit. When she turned toward Lake Street, he touched her arm.\n“Go past the school,” he said.\nShe put on her light and turned at the next corner. As they passed the school, a man stood under a tree with a little girl. He held a newspaper over her head. The girl kept trying to move it over his head too. Minh watched them until the car turned again.\nThen he began to count what he might lose in pay. Today was Tuesday. If he missed the rest of the week, that would be three full days and part of today. Next week the rent was due. They had enough for it now, but there was also the light bill, and Lan had said the rice bag was nearly empty."
+    },
+    {
+     "text": "“Can we stop for rice?” he asked.\n“I bought some yesterday,” Lan said. “It's under the sink.”\nHe looked out the window. The girl and the man were long gone. He started counting again from Tuesday.\nAt home, Lan took his lunch bag to the kitchen. Minh sat at the table in the chair he always used. From there he could see the truck keys in the dark glass of the window when he left for work before sunrise. He liked their small flash of light as he picked them up. This afternoon, he still had them in his pocket.\nLan brought him his lunch. She had cut an apple into four pieces that morning, and the edges had gone a little brown. She took one piece for herself and sat down across from him.\n“Mai said she'll call tomorrow,” Lan said.\n“What time?”\n“She didn't say.”\nHe nodded. He usually knew by now what his first stop would be the next morning. Sometimes he knew where he'd buy his coffee, too, if there was time.\nRain tapped on the kitchen window. Lan waited until he looked at her.\n“How do you feel?” she asked.\nMinh took the keys out of his pocket and set them on the table between them.\n“Ask me again when I can pick those up.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "curb",
+     "def": "the raised edge between the road and the place where people walk"
+    },
+    {
+     "word": "drain",
+     "def": "a hole or pipe where water goes away"
+    },
+    {
+     "word": "delivery",
+     "def": "a job that takes something to a person or place"
+    },
+    {
+     "word": "pedal",
+     "def": "a part you push with your foot to make a car go or stop"
+    },
+    {
+     "word": "clinic",
+     "def": "a place where you go to see a doctor"
+    },
+    {
+     "word": "swollen",
+     "def": "bigger than usual because it is hurt or sick"
+    },
+    {
+     "word": "sprain",
+     "def": "an injury from bending or turning a body part too far"
+    }
+   ],
+   "read_aloud": "Minh could tell how hard it was raining by the sound on the roof of his truck. A soft rain sounded like rice falling into a bowl. This morning it sounded like someone throwing little stones. He turned off the radio so he could hear it better.",
+   "questions": [
+    {
+     "q": "Why does Minh tell Mai to keep the drivers off Lake Street?",
+     "choices": [
+      "A truck is stuck there.",
+      "The street will fill with water.",
+      "A shop is closed there.",
+      "The school is on that street."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why can't Minh see his feet when he gets to the shop door?",
+     "choices": [
+      "The rain gets in his eyes.",
+      "The light is off.",
+      "He is looking at his phone.",
+      "The box is too wide."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "When does the doctor ask Minh to come back?",
+     "choices": [
+      "The next week",
+      "That evening",
+      "The next morning",
+      "In a month"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Minh count on the way home?",
+     "choices": [
+      "The trucks he sees",
+      "The boxes in his truck",
+      "The days of pay he may lose",
+      "The streets near the school"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Minh set on the table when Lan asks how he feels?",
+     "choices": [
+      "His phone",
+      "His keys",
+      "His lunch bag",
+      "A piece of apple"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Streets in the rain",
+    "A fall at work",
+    "Mai takes Minh",
+    "The doctor finds a sprain",
+    "Counting days of pay",
+    "Keys on the table"
+   ],
+   "dictation": [
+    "He turned off the radio so he could hear it better.",
+    "He thought he still had one more step before he reached it.",
+    "She'd gone back to the truck for it while he was with the doctor."
+   ]
+  },
+  {
+   "id": "s5-u52-c2",
+   "n": 2,
+   "title": "A Day in the Office",
+   "pages": [
+    {
+     "text": "Minh woke before his alarm. He knew it was early because the room was still dark and because, for a few seconds, his knee did not hurt. Then he turned to look at the clock.\nFive twenty. On a workday, he would give himself ten more minutes. First he would lie there and think about the first three stops on his route. Then he would get up and wash his face while Lan made tea.\nLan's side of the bed was cool. She had gone in early to help open the shop. She had left his cup beside the pot, with a small plate over the top to keep the tea warm.\nMinh sat on the edge of the bed. He put both feet flat on the floor and waited. Yesterday he had stood up too fast. Today he had all the time in the world, which was just what he did not want.\nBehind him, the alarm went off. He reached back and turned it off with one finger.\nHe ate breakfast alone at the kitchen table. A truck went by as he lifted his cup. Then came another one, with a deep sound that he felt through the floor. He knew that sound. A full truck made it when the driver took the corner too fast."
+    },
+    {
+     "text": "“Easy,” he said, as if the driver could hear him.\nHis keys lay where he had left them the night before. He moved his plate a little to the left so he could stop looking at them.\nThe rain had gone, but there would still be water under the bridge. If the water covered the first white line in the road, the driver taking his route would have to go around. That would put the school on his right just as the children were coming in. Minh would have told him to make the stop by the river first.\nHe picked up his phone. He had no idea who was driving his truck. He could call Mai and ask. Then again, she had enough to do before six.\nMinh opened the little book where he and Lan wrote down what they had to pay each month. He ran his finger down the page. Rent came first. Then there was the phone bill and the money they had set aside for food. He could do without a few things, but he could not see much on that page that they could do without."
+    },
+    {
+     "text": "He wrote down what he usually made in a day. Under it, he wrote the same number again. He was about to write it a third time when his phone rang.\n“Are you up?” Mai asked.\n“I've had breakfast.”\n“That was a yes or no question.”\n“Yes, I'm up.” He heard a truck start on her end of the call. “Is that mine?”\n“Yours is out by the river already,” she said. “I sent him there first. The road under the bridge still has water on it.”\nMinh looked down at the two numbers he had written. “Good,” he said. “That's what I would have done.”\n“Listen,” Mai said. “Could you come in for a few hours today? I need someone to answer the phone while I get the trucks out.”\nMinh looked at his knee. “I can't stand at that window all morning.”\n“You can use my chair. The phone will reach.”\n“Your chair goes down by itself.”\n“Only if you sit in it.”\nHe laughed. It took him by surprise. He had not laughed since he fell.\n“Three hours,” Mai said. “I'll pay you your usual rate for the time you're here.”"
+    },
+    {
+     "text": "That was when he stopped smiling. He had been on the phone with her for less than a minute. How had she known he was sitting there doing the math?\n“Thanks,” he said. “But I think I'll stay home.”\n“All right. Is it your knee?”\n“No. I mean, yes, it hurts. But that's not it.” He could hear her waiting. “You don't have to find me something to do just because you feel bad for me.”\nSomeone called Mai's name. She said, “Give me a minute,” and Minh wasn't sure which of them she meant.\nMinh could hear her put the phone down. He could also hear the office door. It made a little cry every time it opened. He had been meaning to fix it for months.\nFrom far off, Mai said, “Tell him to stay where he is. I'll call him back.”\nThen she was close again. “Do you know the back gate at the big food store?”\n“Of course.”\n“Can you tell me how to get there from the front?”\n“You can't get there from the front.”"
+    },
+    {
+     "text": "“I know that now,” Mai said.\nMinh leaned back in his chair. “Go past the store. Turn left just after the bus stop. There's a narrow alley between two gray walls.”\n“Wait. Is that the one with the red door?”\n“No. If you see the red door, you've gone too far. And tell him to take it slow. There are people coming out of the side door with bags of food.”\nMai was quiet for a moment. Then she said, “You got all that from ‘the big food store.’ I spent ten minutes on it yesterday.”\n“How many drivers do you think got lost looking for that gate this week?” Mai asked.\n“Two?” Minh said.\n“Five. And it's only Thursday. One of them called me twice. The second time, he was in the same place as the first time. He just thought he'd try me again.”\nMinh smiled at that. He had been new once. On his first day, he went to the wrong end of a long street and found two men having lunch outside a closed shop. They moved their chairs so he could turn the truck. Then they moved them again when he came back the other way."
+    },
+    {
+     "text": "“There's a sign at the food store,” Mai said. “I don't know why nobody sees it.”\n“You can see it fine if you're walking. From a truck, there's a tree in the way.”\n“A tree,” she said. “Well, that explains three of my phone calls.”\nMinh looked at the keys beside his plate. He could show someone where to turn without ever touching them.\n“What else do they call about?” Minh asked.\n“Where to leave a box when a shop is closed. Who to ask for when the person at the front says they aren't waiting for anything. You know what it's like. They call me, I call the shop, the shop tells me to ask for the man in the blue shirt. By the time I call back, he's gone to lunch.”\n“Is this the shop next to the flower place?”\n“Yes.”\n“Tell them to ask the woman at the side door. She has the book they need to sign. The man in the blue shirt works next door.”\nMai let out a long breath. “I wish I'd called you on Monday.”"
+    },
+    {
+     "text": "On Monday, Minh would have been out in his truck. He would have told her what he knew and gone on to the next stop. He had never thought much about how many times a day he did that.\nHe closed the little book with the two numbers in it. “Did you say three hours?”\n“Three,” Mai said. “The busiest part of the morning. After that, I can take the phone.”\nThrough the kitchen window, Minh could see a woman stop at the corner. A truck was turning into her street, and she stepped back to let it pass. After it went by, she went on walking with her shopping bag. In a minute the street was quiet again.\n“Could I sit by the window?” he asked. “I can see who's still in the yard from there. Sometimes they call before they've even left.”\n“Sure. Take the chair next to mine. It stays where you put it.”\nMinh picked up his cup. The tea had gone cold, but he drank it anyway. He could call Lan at the shop and tell her where he'd be. He could take a ride to the office. The front steps were low, and there was a rail he could hold on to.\nHe set his cup down beside his keys. “So,” he said, “what time do you want me to come in?”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "alarm",
+     "def": "A sound that tells you it is time to wake up."
+    },
+    {
+     "word": "route",
+     "def": "The way you go from one place to another."
+    },
+    {
+     "word": "rent",
+     "def": "Money you pay to live in a place someone else owns."
+    },
+    {
+     "word": "rate",
+     "def": "The amount of money you are paid for each hour of work."
+    },
+    {
+     "word": "gate",
+     "def": "A door in a wall or fence outside."
+    },
+    {
+     "word": "alley",
+     "def": "A small street between buildings or walls."
+    },
+    {
+     "word": "rail",
+     "def": "A long bar you can hold as you go up or down steps."
+    }
+   ],
+   "read_aloud": "He ate breakfast alone at the kitchen table. A truck went by as he lifted his cup. Then came another one, with a deep sound that he felt through the floor. He knew that sound. A full truck made it when the driver took the corner too fast.",
+   "questions": [
+    {
+     "q": "What does Minh hear while he eats breakfast?",
+     "choices": [
+      "Lan opening the door",
+      "Trucks going by",
+      "Children singing",
+      "Rain on the roof"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Minh write down what he usually makes in a day?",
+     "choices": [
+      "He wants to buy a truck.",
+      "Lan needs the number for work.",
+      "Mai asks him to check it.",
+      "He is working out how much pay he may lose."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What work does Mai offer Minh?",
+     "choices": [
+      "Answering the office phone",
+      "Driving by the river",
+      "Carrying boxes into a shop",
+      "Fixing the office door"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Minh turn down the work at first?",
+     "choices": [
+      "He has to open the shop.",
+      "He wants to work at night.",
+      "He thinks Mai feels sorry for him.",
+      "He thinks the office is closed."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many drivers got lost looking for the back gate that week?",
+     "choices": [
+      "Two",
+      "Five",
+      "Three",
+      "Four"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Awake before the alarm",
+    "Breakfast and passing trucks",
+    "Counting the lost pay",
+    "Mai offers office work",
+    "Five drivers get lost",
+    "Minh asks when to come"
+   ],
+   "dictation": [
+    "He ate breakfast alone at the kitchen table.",
+    "He wrote down what he usually made in a day.",
+    "He could show someone where to turn without ever touching them."
+   ]
+  },
+  {
+   "id": "s5-u52-c3",
+   "n": 3,
+   "title": "Too Much in One Day",
+   "pages": [
+    {
+     "text": "By ten, Minh had told three people how to find the back gate. The first two said thank you and hung up. The third called back.\n\"I'm by the blue door,\" the man said.\nMinh looked out the office window. Across the street, every door on the old store was blue.\n\"How many blue doors can you see?\"\nThere was a short wait. \"Oh,\" the man said. \"I see what you mean.\"\nMinh smiled. \"Stay where you are. Can you see a man in a white shirt at a window?\"\nHe stood up and raised one hand. On the other side of the street, a man in a small truck raised his hand, too.\n\"That's me,\" Minh said. \"Now look to your left. See the road that goes down beside the store? Take that road, then turn right at the tree.\"\nWhen the truck was gone, Minh sat down again. He had stood up without thinking about his knee. That hadn't happened all week.\nThe driver came into the office a few minutes later. He was new and had a list of places to go before lunch. He put the list on Minh's desk and ran his finger down it."
+    },
+    {
+     "text": "\"I have to come back here at three,\" he said. \"Think I'll find it by myself this time?\"\n\"Depends,\" Minh said. \"How much do you like those blue doors?\"\nThe driver laughed. Minh turned over a piece of paper and drew the main road. He added the store, the little road beside it, and the tree. Then he drew a big black X where rain water often covered a hole in the road.\n\"Go slow past here,\" he said. \"That puddle is deeper than it looks.\"\nThe driver took a picture of the map with his phone. \"Can I send this to the other new guy?\"\n\"Sure. Tell him the tree looks better in real life.\"\nAfter the driver left, Minh made another map and put it by the phone. The second tree looked even worse.\nAt two, Mai came in with a cup of tea in each hand. She set one down by Minh's map and looked at the tree.\n\"Is that a dog?\"\n\"It's a tree.\"\nShe turned the paper around. \"Of course it is.\"\nMinh took a drink of tea. He had meant to tell her he was going home at two, as they had agreed. Then the phone rang. While he was on the phone, Mai picked up her cup and went back outside."
+    },
+    {
+     "text": "When he hung up, the office was quiet. He could hear rain falling on the truck nearest the window. He moved his foot back and forth under the desk. His knee still felt a little stiff, but it didn't hurt the way it had that morning.\nHe sent Lan a message to say he'd be a little late. Then he picked up the phone to call a driver who was waiting for news about a delivery. He liked having an answer ready when someone needed one.\nIt was almost four when Minh looked up and saw a stack of boxes beside the back door. The rain came down at an angle, right onto the top box. Someone had left them there while the sun was out.\nHe went to the door and called for Mai. A truck was leaving, and the sound of its engine filled the yard. He couldn't see her anywhere.\nThe top box was small. Minh picked it up and set it just inside the door. The cardboard was damp, but the box held together. He could do one more, he thought. The next box was a little bigger. He carried it in and went back for the one below it."
+    },
+    {
+     "text": "This one was heavier than he expected. He had to put it down again and get both hands under it. As he stood up with it, he felt a sharp pain in his knee. He set the box down just inside the door. Then he held on to the door until the pain went away.\nMai found him standing there with one hand on the door. Rain had left dark spots all down the front of his shirt.\n\"Did you move those?\" she asked.\n\"Just three. There are two more out there.\"\nMai looked past him. \"Those two are empty. I put them out for someone to take.\"\nMinh looked at the boxes he had brought in. \"Well, I hope someone wants the heavy one, too.\"\nMai smiled, then looked down at his leg. \"Come sit a minute. I'll close up.\"\nHe wanted to tell her he could close a door. When he took a step, though, he felt a dull ache in his knee. It was there on the next step, too. He went back to his desk and sat down."
+    },
+    {
+     "text": "The map was still beside the phone. He put his finger on the black X. He'd told a man to go slow there, and the man had listened. Outside, Mai picked up the two empty boxes together. One fit right inside the other.\nAt home, Minh took off one shoe by the door. He had to stop before he could take off the other. Lan came out of the kitchen and saw him with one hand against the wall. She pulled a chair closer to him.\n\"I can get my own chair,\" he said. It came out much louder than he meant it to.\nLan let go of the chair. One of its legs was on the little mat by the door, and the chair rocked when Minh put his hand on it. He moved it a little to make it steady. Then he sat down and took off his other shoe.\nFrom the kitchen, Lan said, \"Do you want rice?\"\n\"Yes, please.\"\nShe brought two bowls to the table. Minh stayed by the door for a moment. He could think of plenty to say about the boxes and the rain. What he needed to say first was much shorter."
+    },
+    {
+     "text": "\"Lan? I'm sorry I spoke to you like that.\"\nShe turned to look at him. \"I know you can move a chair, Minh.\"\nThey ate while the rain hit the kitchen window. Minh told Lan about the new driver and the map. He picked up a grain of rice with the end of his finger and set it on the table.\n\"Here's the tree,\" he said.\nLan leaned over to look. \"That looks like a grain of rice.\"\n\"You and Mai should talk.\"\nLan laughed. Then she asked what had happened to his knee. He told her about the boxes. When he got to the heavy one, he stopped and looked down at his bowl.\n\"This morning I stood up without even thinking,\" he said. \"And tonight I couldn't get my shoe off.\"\nLan waited. Minh could hear water running down the window behind him.\n\"I'm scared that every time I have a bad day, I'm back where I started,\" he said. \"Like all those days when it got a little better don't count anymore.\"\nLan moved her bowl to one side. \"Is that what you were thinking when you came in?\""
+    },
+    {
+     "text": "\"It's what I've been thinking since the yard.\"\nFor a while neither of them spoke. Lan picked up the grain of rice and put it on the side of her bowl.\n\"Do you want to tell them that at the clinic?\" she asked.\nMinh looked across the table. \"About the boxes?\"\n\"About being scared. You can tell them about the boxes, too.\"\nHe thought about it. At his last visit, when someone asked how he was doing, he'd said, \"Fine.\" He'd said it before the door had even closed behind him.\n\"Will you come with me?\" he asked.\n\"Yes,\" Lan said. \"What time is it again?\"\nHe got out his phone to check. There was a message from Mai. The new driver had found the back gate on his own at three. He had asked her to put a copy of the map on the wall.\nMinh turned the phone so Lan could read it. Then he looked at the chair by the door.\n\"Could you bring that over here?\" he asked. \"I'd like to put my foot up.\"\nLan brought it over, and he made room for it under the table."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "stiff",
+     "def": "Hard to move or bend."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things set one on top of another."
+    },
+    {
+     "word": "cardboard",
+     "def": "Thick, hard paper used to make boxes."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    },
+    {
+     "word": "ache",
+     "def": "A pain that goes on for some time."
+    },
+    {
+     "word": "steady",
+     "def": "Firm in place and able to stay still."
+    }
+   ],
+   "read_aloud": "The top box was small. Minh picked it up and set it just inside the door. The cardboard was damp, but the box held together. He could do one more, he thought. The next box was a little bigger. He carried it in and went back for the one below it.",
+   "questions": [
+    {
+     "q": "Why did Minh draw a map?",
+     "choices": [
+      "To help a driver find the back gate",
+      "To show Lan where he worked",
+      "To find a place to eat lunch",
+      "To show Mai where the boxes were"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the black X on the map show?",
+     "choices": [
+      "A place to park",
+      "A blue door",
+      "A hole that rain water could cover",
+      "The back gate"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When did Minh feel a sharp pain in his knee?",
+     "choices": [
+      "When he stood by the window",
+      "When he lifted the heavy box",
+      "When he got out his phone",
+      "When he sat down to eat"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Lan do just before Minh spoke loudly to her?",
+     "choices": [
+      "She called Mai.",
+      "She turned off the light.",
+      "She took his shoes away.",
+      "She pulled a chair closer."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What was Minh afraid a bad day meant?",
+     "choices": [
+      "He was back where he started.",
+      "Mai would give away his map.",
+      "The driver would get lost again.",
+      "Lan would call the office."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Map for the driver",
+    "A little extra time",
+    "Boxes in the rain",
+    "Pain in his knee",
+    "Sharp words to Lan",
+    "Fear of starting over"
+   ],
+   "dictation": [
+    "He put the list on Minh's desk and ran his finger down it.",
+    "He set the box down just inside the door.",
+    "Lan brought it over, and he made room for it under the table."
+   ]
+  },
+  {
+   "id": "s5-u52-c4",
+   "n": 4,
+   "title": "A Walk to the Corner",
+   "pages": [
+    {
+     "text": "At the clinic, the doctor pulled her chair close to Minh's.\n\"Tell me about the day your knee started to hurt again,\" she said.\n\"I was feeling pretty good. I stayed late at work.\"\n\"What did you do after the other people left?\"\nMinh looked down at his shoes. \"There were some boxes out in the rain. I brought them in.\"\n\"How many?\"\n\"Three. The first one was light. I should have left the other two where they were.\"\nThe doctor asked him to bend his knee. He did it slowly. It still felt stiff, but he could move it more than he could at his last visit.\n\"Does this mean I have to start all over?\" he asked.\n\"Think about your first visit. Could you put your shoe on by yourself that day?\"\n\"Lan had to do it for me.\"\n\"And today?\"\n\"I did it before she even got out of bed.\"\nAs he said it, Minh looked at his shoes again. He had put both of them on without thinking about it.\nThe doctor asked how far he usually walked on a good day. Minh said he took the trash out to the street. Some days he did that twice because he forgot the bag by the back door."
+    },
+    {
+     "text": "\"What about a walk to the corner shop?\" he asked. \"It's only three doors down.\"\nThey made a plan. He would try the shop and back. If his knee felt all right later that day and the next morning, he could take the same walk again. When that walk got easier, he could go a little farther. If his knee got sore again, he could ease up and take a shorter walk.\nMinh folded the paper with the plan on it and put it in his pocket.\nAt home, Lan was about to go out for eggs.\n\"I'll go with you,\" he said.\nShe looked at his feet. \"In those?\"\nHe had already taken one shoe off. It lay on its side under the table.\n\"Give me a minute,\" he said. \"I can put it back on.\"\nLan waited while Minh locked the door. Then she took two quick steps down the street and stopped.\n\"I forgot you walk that fast,\" he said.\n\"I forgot too. I'm usually trying to get there before they run out of eggs.\"\n\"We can have rice if they do.\""
+    },
+    {
+     "text": "\"We were going to have rice anyway.\"\nThey passed the house with the blue door. Someone inside was singing while they washed the dishes. Minh had driven past that house for years. With the truck windows up, he'd never heard a thing.\nHalfway to the shop, Lan asked, \"How's your knee?\"\nMinh took another step before he answered. \"Ask me when we get there. I want to hear the end of this song.\"\nThey walked a little slower. The song ended before they reached the shop, and then the person inside started it all over again. This time Lan sang the first line under her breath.\n\"You know that one?\" Minh asked.\n\"You used to sing it when you made dinner,\" she said. \"You always got the second line wrong.\"\nThe shop owner was sitting by the door with a box of oranges at his feet. He picked one up and held it out to Minh.\n\"Here. Tell me if this one's sweet.\"\n\"What if it isn't?\"\n\"Then I'll give your wife a different one.\"\nMinh sat on the bench by the door and opened the orange with his fingers. He gave Lan half. It was sweet, and the juice ran down his hand. The owner brought him a bit of paper to wipe it off."
+    },
+    {
+     "text": "\"I haven't heard your truck in a while,\" the owner said. \"I used to know it was time to open when you went by.\"\n\"What do you do now?\"\n\"My wife tells me it's time. She's louder.\"\nBy the time Lan came out with the eggs, Minh had heard about the owner's new back door and the cat that still came in through the front. He stood up and waited a moment to see how his knee felt.\n\"Home?\" Lan asked.\n\"Home,\" he said, and took the eggs from her.\nThe next morning, Minh sat on the side of the bed. He put both feet down and stood up. His knee felt about the same as it had the day before. So after work, he and Lan walked to the shop again. This time they bought a bag of rice. Lan carried it home, and Minh carried the change.\nOn Friday, his knee was sore when he got home from the office. He had spent most of the day sitting, but he'd stood up every time the phone rang because the cord was so short. There had been a lot of calls."
+    },
+    {
+     "text": "Lan was tying her shoes. \"Ready?\"\nMinh looked down the street. He wanted to get to the shop before the owner went in for dinner. They'd been talking about where the cat went when it rained, and the owner said he thought he'd found out.\n\"Just to the blue door today,\" Minh said.\nOn the way back they saw the cat under a parked car. Lan said that probably answered the question, but Minh still wanted to hear the owner's story.\nOver the next few weeks, the corner shop went from being the end of the walk to being a place they passed on the way to the next street. One evening Lan had dinner on the stove, so Minh went out by himself. He walked as far as the little park, where all the seats were taken. By the time one was free, he felt like walking home.\nAt his next check, the doctor asked him about driving. Minh told her how high the first step into the truck was. He showed her how he moved his foot from one pedal to the other. She asked him to do it again, faster this time, and asked if it hurt."
+    },
+    {
+     "text": "\"It feels fine,\" he said. He tried it once more before he put his foot back down.\nThe doctor said he was ready to drive again. They talked about what he could carry and what he should get help with. Outside the clinic, Minh took out his phone to call Mai. Then he put it back in his pocket. He wanted to tell Lan first.\nLan was washing a pot when Minh got home. When he told her what the doctor had said, she turned off the water and smiled.\n\"Did you call Mai?\"\n\"I came home to tell you.\"\n\"Well, I'm glad you did.\" She handed him the pot. \"You can dry this while you tell me again.\"\nHe called Mai after dinner. She said he could take the long route on Monday. It went past the river and out to the far side of town. It had been his favorite before he hurt his knee. There was a place by the water where he used to stop to eat his lunch.\n\"I thought you'd want that one,\" Mai said when he didn't answer right away."
+    },
+    {
+     "text": "\"I do,\" he said. He could almost see the place by the river. Then he thought of all the times he'd have to get in and out of the truck before he got there. \"Can I have the short one on Monday?\"\n\"Sure. I'll put you down for it.\"\n\"And if there's a heavy load?\"\n\"Ask for a hand,\" she said. \"I'll tell the shops you're coming.\"\nWhen Minh set his phone down, Lan was still at the table, cutting an apple. She moved a piece over to his side of the plate.\n\"Which one did you take?\" she asked.\n\"The short one. I'll be home for lunch if the shops are ready for me.\"\n\"I'll make enough for two.\"\nMinh took a bite of apple. From where he sat, he could see his truck keys at the end of the table. There was still a little dirt on the ring from the day he fell. He rubbed it off with his finger and slipped the keys into his pocket.\n\"Do we need anything from the shop?\" he asked.\nLan looked at the fruit on the plate. \"We've got eggs. We've got rice. I think we're all right.\"\n\"I might go down there anyway. I never did hear where that cat goes in the rain.\"\nLan ate the last piece of apple and got up to find her shoes. At the front door, Minh waited for her to catch up. This time he was the one who'd gone ahead."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bend",
+     "def": "To move a part of your body so it is less straight."
+    },
+    {
+     "word": "sore",
+     "def": "Hurting, often after you use a part of your body a lot."
+    },
+    {
+     "word": "ease up",
+     "def": "To do a little less or slow down."
+    },
+    {
+     "word": "halfway",
+     "def": "At the middle of the way from one place to another."
+    },
+    {
+     "word": "bench",
+     "def": "A long seat with room for two or more people."
+    },
+    {
+     "word": "cord",
+     "def": "A line that can carry power or join one part of a phone to another."
+    },
+    {
+     "word": "load",
+     "def": "The things that a person or truck carries."
+    }
+   ],
+   "read_aloud": "Over the next few weeks, the corner shop went from being the end of the walk to being a place they passed on the way to the next street. One evening Lan had dinner on the stove, so Minh went out by himself. He walked as far as the little park, where all the seats were taken.",
+   "questions": [
+    {
+     "q": "What did Minh do before his knee started to hurt again?",
+     "choices": [
+      "He drove to the river.",
+      "He carried boxes inside.",
+      "He walked to the park.",
+      "He stood in line for eggs."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Minh and Lan go on their first walk?",
+     "choices": [
+      "The park",
+      "The office",
+      "The clinic",
+      "The corner shop"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the shop owner give Minh to try?",
+     "choices": [
+      "An orange",
+      "An apple",
+      "Some rice",
+      "An egg"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Minh decide to walk on Friday when his knee was sore?",
+     "choices": [
+      "To the river",
+      "To the shop",
+      "To the blue door",
+      "To the next street"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which route did Minh ask for on his first day back?",
+     "choices": [
+      "The long route",
+      "The short route",
+      "The river route",
+      "The route out of town"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Boxes in the rain",
+    "A plan to walk",
+    "An orange at the shop",
+    "A shorter Friday walk",
+    "Ready to drive again",
+    "The short route"
+   ],
+   "dictation": [
+    "He had put both of them on without thinking about it.",
+    "The doctor said he was ready to drive again.",
+    "He wanted to get to the shop before the owner went in for dinner."
+   ]
+  },
+  {
+   "id": "s5-u52-c5",
+   "n": 5,
+   "title": "The Short Route",
+   "pages": [
+    {
+     "text": "The truck was right where Minh had left it on the day he hurt his knee. Someone had moved the seat. He put it back where he liked it and checked the mirror. Then he pulled the seat belt across his chest. His hands knew what to do before he had time to think.\nWhen he turned the key, the engine came to life. Minh laughed. For weeks, he had heard trucks go by while he ate his breakfast. Now it was his truck making that sound.\nMai came out of the office with a piece of paper in her hand. Minh opened his window.\n“You left this on my desk,” she said.\nIt was the list of shops for the short route. There were three of them, all on streets he knew well.\n“Good start,” he said. “I almost went to work without knowing where I was going.”\n“You knew,” Mai said. “But the people at the shops still have to sign that paper.”\nMai rested one hand on the open window. “What are you going to do if a box is too heavy?”"
+    },
+    {
+     "text": "“Ask someone at the shop to help.”\n“You said that a lot faster yesterday.”\n“Yesterday I was sitting at a desk.”\nMai smiled and took her hand off the window. “See you when you get back.”\nAt the first red light, Minh felt a pain in both hands. He looked down. He was holding the wheel so hard that the ends of his fingers had gone white. He let go with one hand and opened it on his leg. Then he did the same with the other.\nA man on a bike went past the truck with a bag of bread. Minh watched him turn down a street that filled with water every time it rained. Today, the road was dry all the way to the corner. When the light changed, Minh put both hands back on the wheel. This time he held it the way he used to.\nA woman in a blue apron came out of the first shop as Minh opened the back of the truck.\n“Good to see you,” she said. “How’s the knee?”\n“Good enough to get here.”"
+    },
+    {
+     "text": "She looked inside the truck. “Is that big box mine?”\nMinh looked at the name on it. It was hers. There was a time when he would have picked it up while they were still talking. He put one hand on the side of the box and felt how much it would take just to move it to the edge.\n“Would you give me a hand with this?” he asked.\n“Sure. Let me get the cart.”\nShe went back inside. Minh heard her finish talking to a man who was buying eggs. A moment later she came out with a small cart. She pushed it up the ramp beside the shop door and turned it so the front was next to the truck.\n“Have you got your end?” she asked.\n“I have now,” Minh said.\nThey set the box on the cart together. One of the wheels caught on the door mat. Minh held the box while the woman pulled the mat away with her foot. Then she pushed the cart the rest of the way into the shop.\n“You can leave it here,” she said. “I’ll open it after lunch.”"
+    },
+    {
+     "text": "She signed his paper on top of the box. Minh had worried about asking for help all the way from the office. The woman had already turned to see what the next person in line wanted.\nBack in the truck, Minh sat for a minute before he started the engine. His knee felt a little stiff, so he moved his foot back and forth. Then he took a drink of water. He had left his bottle in the truck on the day he fell. Lan had washed it and filled it that morning while he looked for his keys.\n“Drink some before you get home,” she had said. This time, he did.\nAt the second shop, a man was waiting at the front door. He pointed to three small boxes on the truck.\n“I’ve got those,” Minh said. “Where do you want them?”\n“By the window is fine.”\nMinh took the boxes in one at a time. On the last trip, the man held the door open with his foot and went on talking about how hot the shop got in the afternoon. Minh knew the shop well. In summer, he had often stood right where the man was standing to catch a little air."
+    },
+    {
+     "text": "At the third shop, he had only one box to leave. The owner signed the paper and asked if he had time for tea. Minh looked at the clock above the door. He was early. He almost said he had to get back, just as he always did.\n“A small cup,” he said.\nHe sat by the door and drank it while it was still hot. By the time he got up, his knee felt better.\nOn the way back to the office, Minh heard the new driver’s voice on the truck radio. Someone was looking for the back gate again.\n“See the little shop with the red door?” the new driver said. “Go past it. Take the next left.”\n“I took that left,” a voice said. “There’s a wall in front of me.”\n“Right. Keep the wall on your left and go all the way to the end. You’ll see the gate when you get there.”\nMinh remembered drawing that wall on the map. He had almost left it out. Then he remembered how sure he had been, the first time he went that way, that he had taken a wrong turn."
+    },
+    {
+     "text": "There was a short stretch of quiet on the radio. Minh turned onto the street where the office was. Before he reached the front door, the other driver spoke again.\n“I see it now. Thanks.”\nMinh smiled and turned off the radio. He had heard what he wanted to hear.\nMai was eating lunch at her desk when Minh came in. He set the paper beside her bowl.\n“All three?” she asked.\n“All three. And I asked for help with the big one.”\n“How did that go?”\n“She got a cart. Took about a minute.”\nMai looked at the names on the paper. Then she opened the book where she wrote down the next day’s work.\n“Can I have the short one again tomorrow?” Minh asked.\n“Of course,” she said. “Do you want to take it at the same time?”\n“A little later, if I can. Lan and I have been walking to the corner in the morning.”\nMai looked down the page. “Half an hour later work for you?”\n“That’ll do.”\nOn his way out, Minh passed the desk where he had answered the phone. His map was still there, under a clear sheet so it would stay clean. Someone had drawn a little square at the turn and written RED DOOR next to it. He was glad they had."
+    },
+    {
+     "text": "That evening, Minh dropped his keys on the table. Lan was sitting by the window, looking through the money she had brought home from work. She moved the money to one side. Minh sat beside her.\n“Go on. Ask me how I feel.”\nLan looked at him for a moment. “How do you feel?”\nHe put a hand on his knee. “A little sore. And hungry.”\n“I can do something about one of those,” she said. “There’s rice in the pot.”\nHe got up to get two bowls. As he set them on the table, he told her about the woman at the shop and how little time it had taken to move the heavy box. Then he told her about the map and the voice on the radio.\n“And tomorrow?” Lan asked.\n“The same three shops,” he said. “But I start half an hour later.”\nShe picked up her bowl. “We’ll have time to talk at the corner, then.”\n“We had time this morning,” he said. “I was just in a hurry.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "mirror",
+     "def": "a piece of glass you can look into to see yourself or what is behind you"
+    },
+    {
+     "word": "seat belt",
+     "def": "a long, flat piece that holds you in your seat in a car or truck"
+    },
+    {
+     "word": "engine",
+     "def": "the part of a car or truck that gives it the power to move"
+    },
+    {
+     "word": "wheel",
+     "def": "a round part that turns, like the one you hold to turn a truck"
+    },
+    {
+     "word": "apron",
+     "def": "a piece of cloth you wear over the front of your clothes to keep them clean"
+    },
+    {
+     "word": "cart",
+     "def": "something with wheels that you push to move things"
+    },
+    {
+     "word": "ramp",
+     "def": "a path that goes up or down so you can move between two levels"
+    },
+    {
+     "word": "mat",
+     "def": "a small piece of thick material that covers part of the floor"
+    },
+    {
+     "word": "radio",
+     "def": "a small machine people can use to talk to each other from far away"
+    }
+   ],
+   "read_aloud": "At the first red light, Minh felt a pain in both hands. He looked down. He was holding the wheel so hard that the ends of his fingers had gone white. He let go with one hand and opened it on his leg. Then he did the same with the other.",
+   "questions": [
+    {
+     "q": "Why did Minh’s hands start to hurt?",
+     "choices": [
+      "The truck was cold.",
+      "He held the wheel too hard.",
+      "He dropped a box.",
+      "He closed the door on them."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the woman bring to move the heavy box?",
+     "choices": [
+      "A chair",
+      "A bag",
+      "A long board",
+      "A cart"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the new driver help someone find?",
+     "choices": [
+      "The back gate",
+      "A place to buy eggs",
+      "Minh’s truck",
+      "The front desk"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did Minh ask to start later the next day?",
+     "choices": [
+      "To drink tea at a shop",
+      "To draw a new map",
+      "To walk with Lan",
+      "To give Mai a ride"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did Minh say he felt when Lan asked?",
+     "choices": [
+      "Cold and tired",
+      "A little sore and hungry",
+      "Angry and afraid",
+      "Too sick to eat"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The engine starts",
+    "Hands on the wheel",
+    "Help with the box",
+    "Directions from the map",
+    "Another short route",
+    "Keys on the table"
+   ],
+   "dictation": [
+    "Then he pulled the seat belt across his chest.",
+    "They set the box on the cart together.",
+    "That evening, Minh dropped his keys on the table."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "unit": 6,
+ "title": "The Bell Across the Water",
+ "kind": "Adventure",
+ "names": [
+  "Nina",
+  "Ben",
+  "Ada"
+ ],
+ "keys": [
+  "The flooded mill",
+  "Ada and three neighbors",
+  "The hidden rescue boat",
+  "The old bell",
+  "The washed-out path",
+  "The fallen bell piece",
+  "Three loud knocks",
+  "The upstairs window"
+ ],
+ "journal": [
+  "What does Nina see at the mill? Write about the moment she knows Ada needs help.",
+  "Think of a time a street was blocked while you were driving for work. How did you find another way?",
+  "What would you say to Nina and Ben when they find the broken bell?",
+  "Think of a time you noticed a small clue while driving for work. What did it tell you, and what did you do?"
+ ],
+ "opinion": [
+  "Do you think Nina was right to head for the bell? Why?",
+  "Do you think Ben was right to trust the fallen sign? Why?",
+  "Do you think Ben should have run after the boat? Why?",
+  "Do you think Ben's wet shoe helped as much as Nina's idea? Why?"
+ ],
+ "summary_prompt": "Tell the story in your own words, from the flood at the mill to the rescue.",
+ "model_summary": "After a night of rain, Nina and Ben find Aunt Ada and three neighbors trapped upstairs in the old mill. The rescue crew can't see the mill from below the bend, so the friends go to ring the bell on the hill. Part of the path has fallen into the river, and they find another way up. The bell is broken, but Ben knocks a board against it by chance. That gives Nina an idea. Together they swing the heavy piece that fell out of the bell and make three loud knocks. The crew hears them and brings everyone out through an upstairs window.",
+ "chapters": [
+  {
+   "id": "s5-u6-c1",
+   "n": 1,
+   "title": "Water on the Steps",
+   "pages": [
+    {
+     "text": "The rain had been so loud in the night that Nina had put her head under her pillow. Now it had stopped, but she could still hear water. It was running down the street past her house, carrying leaves and bits of wood.\nAt the kitchen table, Mom had her phone in one hand and a cup of tea in the other.\n“Did Aunt Ada call?” Nina asked.\n“At six. She stayed at the old mill last night. A few people went there when water got into their houses.”\n“Is she coming home?”\n“She said she’d come as soon as the rain stopped.” Mom looked at the phone again. “I’ve called twice since then.”\nNina looked out and saw Ben coming up the street. He was walking with one shoe on the road and one on the grass, trying to keep both feet dry.\n“Ben and I can go meet her,” Nina said. “We’ll take the high road.”\nMom looked out at the water running past the house. “Stay on that road. If there’s water over it, come straight back.”"
+    },
+    {
+     "text": "Nina took Ada’s red coat from the hook by the door.\nBen was at the gate by the time Nina came out.\n“Is that for me?” he asked.\n“It’s Ada’s. I’m going to bring her home from the mill.”\n“Oh, good. I was going to ask if she had any of that apple cake left.”\n“She might have eaten it for breakfast.”\n“I would,” said Ben. He opened the gate for her.\nThe high road ran behind the houses. From there Nina could usually see a strip of grass along the river bank. Today the grass was gone. A white garden chair went past on its side. It turned all the way around and kept going.\n“That looks like our chair,” said Ben.\nNina stopped. “Is it?”\n“No. Ours has a broken leg.” He watched it for another second. “I hope ours is still there.”\nAt the next turn they could see the old mill. Its big wooden wheel was half under water. The front steps were brown from top to bottom, and the water had reached the door."
+    },
+    {
+     "text": "Nina held Ada’s coat a little tighter. She had thought she might meet her aunt on the road.\nThe road was still dry where it passed the mill. Nina stopped at the low rail on the side of the road. From there she could look across the yard to the front door. The yard was full of brown water. A black boot went by with its open end up.\n“Ada!” she called.\nFor a moment the only answer was the sound of water against the mill wheel. Then a window opened upstairs, and Ada pushed her hair out of her eyes.\n“Nina? What are you doing here?”\n“Bringing you home.” Nina held up the coat. It seemed like a silly thing to do, but Ada smiled when she saw it.\n“I wondered where I’d left that,” she said. “Is Ben with you?”\n“Right here,” Ben called.\nThree faces came to the window behind Ada. Nina knew all of them from the houses near the mill, though she had never seen the man from the last house without his hat. He gave her a little wave."
+    },
+    {
+     "text": "“Are you all right?” Nina asked.\n“We’re all right up here,” Ada said. “But we can’t get out through the front door.”\nBen looked down the road. “Is somebody coming to get you?”\n“There’s a rescue boat on the river,” Ada called. “We saw it go by early this morning. The crew is working below the bend. There are houses down there with water up to the windows.”\n“Can they see you from there?” Nina asked.\nAda shook her head. “The river turns behind those trees. They can’t see the mill.”\nNina looked along the river until it went out of sight. She could hear the rush of the water past the wheel. She couldn’t hear a boat at all.\n“Maybe we could go down there and tell them,” Ben said.\n“The road down there is under water,” Ada called. “You two stay where it’s dry.”\nBehind Ada, the man without his hat pulled up a chair for his wife. Nina watched her sit down very slowly. The last time Nina had seen her, she had been out in her garden with her sleeves rolled up, pulling carrots."
+    },
+    {
+     "text": "Ada leaned out again. “Your mom will be looking for you soon.”\nNina had started to turn back when she saw the top of the hill above the gardens. She couldn’t see the bell itself from the road, but she knew where it was. Ada had taken her up there one hot day and let her stand in the shade right under it.\n“People used to ring it when somebody needed help,” Ada had told her.\n“Even people across the river could hear it?” Nina had asked.\n“Oh, yes,” Ada had said. “The sound goes a long way over water.”\nNow Nina turned to Ben. “The bell on the hill.”\nBen looked up. “Can you ring that thing?”\n“There’s a rope. I’ve seen it.”\n“Can the boat hear it from below the bend?”\nNina looked at the trees that hid the river. “I think so.”\nShe lifted her head and called up to Ada. “We’re going to try the bell!”\nFor a second Ada just looked at her. Then she put both hands on the window and called, “Give it a good pull!”\nNina tucked the red coat under her arm. Ben was already running toward the hill path."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "mill",
+     "def": "A building with machines that do work such as making flour."
+    },
+    {
+     "word": "strip",
+     "def": "A long, thin piece or part of something."
+    },
+    {
+     "word": "bank",
+     "def": "The land at the side of a river."
+    },
+    {
+     "word": "rail",
+     "def": "A long bar that you can hold or that keeps you from falling."
+    },
+    {
+     "word": "rescue",
+     "def": "The act of saving someone from danger."
+    },
+    {
+     "word": "crew",
+     "def": "The people who work together on a boat."
+    },
+    {
+     "word": "bend",
+     "def": "A place where a river or road turns."
+    }
+   ],
+   "read_aloud": "The road was still dry where it passed the mill. Nina stopped at the low rail on the side of the road. From there she could look across the yard to the front door. The yard was full of brown water. A black boot went by with its open end up.",
+   "questions": [
+    {
+     "q": "What does Nina bring for Ada?",
+     "choices": [
+      "A pair of shoes",
+      "A red coat",
+      "An apple cake",
+      "A garden chair"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many neighbors are upstairs with Ada?",
+     "choices": [
+      "One",
+      "Two",
+      "Four",
+      "Three"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why can’t Ada leave through the front door?",
+     "choices": [
+      "Water has reached it",
+      "The door is locked",
+      "A chair blocks it",
+      "The steps are broken"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why can’t the rescue crew see the mill?",
+     "choices": [
+      "It’s too dark",
+      "The rain is too hard",
+      "Trees hide it at the bend",
+      "They’re looking uphill"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nina want to do on the hill?",
+     "choices": [
+      "Look for Ada’s coat",
+      "Ring the bell",
+      "Watch the mill wheel",
+      "Wait for Mom"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rain all night",
+    "Ada’s red coat",
+    "Water over the steps",
+    "Four people upstairs",
+    "Boat below the bend",
+    "Bell on the hill"
+   ],
+   "dictation": [
+    "A white garden chair went past on its side.",
+    "Ben was already running toward the hill path.",
+    "Nina looked along the river until it went out of sight."
+   ]
+  },
+  {
+   "id": "s5-u6-c2",
+   "n": 2,
+   "title": "The Way Around",
+   "pages": [
+    {
+     "text": "“The bell!” Nina said. “If we ring it, someone on the boat might hear.”\n“Come on, then,” said Ben.\nThey ran up the road, away from the mill. At the last house, Nina looked back. Aunt Ada was still at the upstairs window. She held up one hand. Nina held up hers, too, then ran to catch Ben.\nThe path to the bell began beside the river. Nina knew it well. There was a tree that grew out over the water. Just past it, the path turned and went straight up the hill. On a dry day, she and Ben could race each other all the way to the top.\nBen got to the tree first. He stopped so fast that Nina almost ran into him.\n“Where's the path?” he said.\nNina could see where it began to turn. But the next part had fallen into the river. Brown water ran fast below the broken edge. The tree stood with some of its roots out in the air.\n“Back up, Ben,” she said. “The ground under your feet is moving.”"
+    },
+    {
+     "text": "Ben took two slow steps back. A little piece of earth broke off and fell into the river. Nina tried to see where it went, but the brown water closed over it at once.\nThey went back to the road. Nina looked up the hill. She could see the top of the bell tower above the trees. It looked so close. She wanted to call to Ada and tell her they were nearly there. But they were still at the bottom.\n“Look behind those gardens,” Ben said.\nNina looked past the last house. An old stone wall ran uphill behind the gardens. Partway up, it went out of sight behind some trees.\n“We could follow it,” Ben said.\n“Does it go all the way up?”\n“I don't know,” he said. “But it goes farther than this road.”\nThey went around the last garden and found the end of the wall. On the other side, the hill rose steeply. The grass was so long that Nina couldn't see the ground.\nThe grass came up to Nina's knees. After three steps, her socks were wet. After six, she could feel water between her toes. Ben went first, with one hand on the wall. Nina stepped where he stepped, and that worked until he put his foot in a hole."
+    },
+    {
+     "text": "“Don't put your foot there,” he said.\n“I worked that out,” Nina said. She took his hand and helped him pull his foot free. His shoe came out with a loud, wet sound. They both laughed.\nThen Nina heard a low sound from down by the river. She stopped laughing and held up a hand. The sound came again. It might have been the rescue boat, but she couldn't see past the trees.\n“We'd better hurry,” she said.\nThey went on with their hands against the cold stones. Near the trees, the grass grew shorter. Nina could see where she was putting her feet again. Then the wall ended, and Ben stopped. Two tracks went into the trees ahead of them.\nAt the fork, the track on the left was wide enough for them to walk side by side. The one on the right was so narrow that its grass brushed Nina's legs on both sides when she took a step into it.\n“Let's take the wide one,” she said. “We can run on that.”\nShe started along it. After a few steps, she looked back. Ben was pulling a flat piece of wood out of the grass."
+    },
+    {
+     "text": "“It's a sign,” he said.\n“It looks like a board.”\n“This side does.” Ben turned it over. There was a small picture of a bell at the top. Under it was a white arrow pointing to the right.\nBen held the sign up so Nina could see the bell the right way up. The arrow pointed across the fork, toward the narrow track.\nNina walked back to him. She looked down the wide track once more. It would have been nice to run side by side.\n“You go first,” she told Ben. “You're good at finding things in the grass.”\nBen set the sign against the end of the wall, with the bell at the top and the arrow pointing to the narrow track. Then he went first, and Nina followed close behind.\nFor a while all she could see was the back of Ben's shirt and the trees on either side. The track turned sharply. Just past the turn, the trees opened up, and there was the top of the hill.\n“There it is,” said Ben.\nThe bell hung in a wooden tower. Nina had never been so glad to see anything in her life. A rope hung down from the bell, all the way to the ground. It moved a little in the wind.\nBelow them, the old mill looked small. The water around it looked bigger than it had from the road. Nina could just make out a hand at the upstairs window.\nBen took off at a run. Nina ran after him.\n“Get the rope!” she called, hoping Ada could see them from the window."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "roots",
+     "def": "The parts of a plant that usually grow under the ground."
+    },
+    {
+     "word": "uphill",
+     "def": "Up a hill."
+    },
+    {
+     "word": "steeply",
+     "def": "At a sharp angle that makes a hill hard to climb."
+    },
+    {
+     "word": "track",
+     "def": "A path people can walk along."
+    },
+    {
+     "word": "fork",
+     "def": "A place where one path divides into two."
+    },
+    {
+     "word": "narrow",
+     "def": "With very little space from one side to the other."
+    },
+    {
+     "word": "arrow",
+     "def": "A mark with a point that shows which way to go."
+    }
+   ],
+   "read_aloud": "The grass came up to Nina's knees. After three steps, her socks were wet. After six, she could feel water between her toes. Ben went first, with one hand on the wall. Nina stepped where he stepped, and that worked until he put his foot in a hole.",
+   "questions": [
+    {
+     "q": "Why do Nina and Ben want to ring the bell?",
+     "choices": [
+      "To call Aunt Ada outside",
+      "To get the boat crew's attention",
+      "To tell people the rain stopped",
+      "To find the way home"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened to part of the hill path?",
+     "choices": [
+      "A tree fell across it.",
+      "Long grass covered it.",
+      "A wall blocked it.",
+      "It fell into the river."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where does Ben see the stone wall?",
+     "choices": [
+      "Behind the gardens",
+      "Beside the mill",
+      "Under the bell",
+      "Across the river"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Nina want to take the wide track?",
+     "choices": [
+      "She can see Ada.",
+      "It looks dry.",
+      "They can run on it.",
+      "Ben has gone ahead."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What shows them which track to take?",
+     "choices": [
+      "A picture on the wall",
+      "An arrow on a sign",
+      "A light in the trees",
+      "A hand at the window"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Path in the river",
+    "Wall behind the gardens",
+    "Wet grass to their knees",
+    "Two tracks ahead",
+    "Arrow toward narrow track",
+    "Bell at the top"
+   ],
+   "dictation": [
+    "A little piece of earth broke off and fell into the river.",
+    "Ben went first, with one hand on the wall.",
+    "A rope hung down from the bell, all the way to the ground."
+   ]
+  },
+  {
+   "id": "s5-u6-c3",
+   "n": 3,
+   "title": "A Bell That Won't Ring",
+   "pages": [
+    {
+     "text": "The narrow track took one last turn, and there was the bell. It hung in a wooden tower at the top of the hill. Nina could see the sky right through the tower. There were four thick legs, a roof, and a set of steps up one side.\n\"You were right about the sign,\" Nina said.\nBen bent over with his hands on his knees. \"Tell me again when I can breathe.\"\nNina would have laughed on any other day. From here she could see the roof of the old mill above the trees. Aunt Ada and the three neighbors were still up there, waiting for a boat they couldn't see.\nA rope hung from the bell. There was a big knot at the end, just right for someone to get both hands around.\nBen stood up. \"Want me to do it?\"\n\"Go on,\" Nina said. Then she put her hands over her ears. Ada had once told her you could hear this bell from the other side of the river. Nina hoped you still could.\nBen took hold of the rope and pulled. Above him, the bell moved a little. Nina waited for the sound to come down over them. All she heard was rain falling from the roof."
+    },
+    {
+     "text": "\"Did it move?\" Ben asked.\n\"A little. Try harder.\"\nBen set his feet wide. He pulled so hard that both shoes slid right out from under him. He sat down in the mud with a soft thud. The rope flew out of his hands, and the bell swung so far that Nina could see up inside it.\nStill, it made no sound.\nBen looked down at his school pants. \"Well, that's the clean side gone.\"\nNina held out a hand and helped him up. When he turned around, she saw two long marks in the mud where his feet had been. He'd pulled as hard as anyone could.\n\"I could try with you,\" she said. Then she looked up. She had seen a dark space inside the bell when it swung. Something about that empty space didn't seem right.\n\"Wait here a minute,\" she said.\nThe first step was wet, and the next one gave a creak when Nina put her foot on it. She held the side of the steps and kept going. Halfway up, she looked down. Ben had one foot in the grass and was trying to get the mud off his other shoe."
+    },
+    {
+     "text": "\"Leave it,\" she called. \"You can wash it later.\"\n\"It's coming in over the top,\" he said.\nAt the top, Nina had to put her head down to get past a low beam. The bell was so close she could have touched it with her nose. She bent her knees and looked up inside.\nThere was a hook at the very top. Nothing hung from it.\nNina had a little bell at home that Ada rang when dinner was ready. Once, Nina had held the small piece inside it still with one finger. Ada had shaken the bell, and they'd both laughed when it made no sound. Now Nina knew what was wrong with the big bell. Its heavy piece had fallen off.\n\"Look in the corners!\" Nina called down. \"Do you see a piece of metal anywhere?\"\nBen took a few steps back and looked through the grass. Nina turned around on the top step to look behind her. That was when she saw the boat.\nIt came out from behind the trees below the bend. For a moment Nina thought it was coming toward the mill. Then it turned, and she saw the white water behind it. The boat was moving away from the bend."
+    },
+    {
+     "text": "\"Ben! The boat!\"\n\"Where?\"\n\"Down there, past the trees. It's going the other way.\"\nNina waved both arms. One person in the boat was looking straight ahead. The other had their back to the hill. She shouted anyway. From down by the grass, Ben shouted too.\nThe boat kept going. Nina could still see the two people, but she couldn't see their faces anymore. She lowered her arms. She wondered if Ada could hear the boat from the mill. It would be hard to sit there and listen to it go by.\n\"Should we run after it?\" Ben called.\nNina could see a bit of the road beside the river. Brown water covered part of it. Even if they got down the hill without falling, she didn't know how far they could go.\n\"How far can you see it?\" Ben asked.\n\"I can still see it,\" Nina said. \"Just past that big tree.\"\nShe was about to go down when she looked at the floor beside her feet. In the far corner lay a long, dark piece of metal. It was thick at one end and had a little hole at the other. That was where the hook went. She wondered how many times the piece had hit the inside of the bell before it fell.\nBen put one foot on the bottom step. \"Nina? Are we going?\"\nShe looked once more at the river. The boat was getting smaller, but the people on it were still close enough to hear a sound that could cross the water.\n\"Come up here,\" she said, looking down at the piece in the corner."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "tower",
+     "def": "a tall building or a tall part of one"
+    },
+    {
+     "word": "rope",
+     "def": "a thick, strong string"
+    },
+    {
+     "word": "knot",
+     "def": "a place where string is tied"
+    },
+    {
+     "word": "thud",
+     "def": "the low sound something heavy makes when it falls"
+    },
+    {
+     "word": "creak",
+     "def": "the sound old wood can make when you step on it"
+    },
+    {
+     "word": "beam",
+     "def": "a long, strong piece that holds part of a building up"
+    },
+    {
+     "word": "hook",
+     "def": "a bent piece that holds something up"
+    }
+   ],
+   "read_aloud": "It came out from behind the trees below the bend. For a moment Nina thought it was coming toward the mill. Then it turned, and she saw the white water behind it. The boat was moving away from the bend.",
+   "questions": [
+    {
+     "q": "Where do Nina and Ben find the bell?",
+     "choices": [
+      "Behind the mill",
+      "At the top of the hill",
+      "Beside the river",
+      "Inside Ada's house"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens when Ben pulls hard on the rope?",
+     "choices": [
+      "The rope breaks.",
+      "The bell rings.",
+      "A step breaks.",
+      "He falls in the mud."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does the bell stay quiet when it swings?",
+     "choices": [
+      "The piece inside has fallen off.",
+      "The rope is too short.",
+      "Ben holds the bell still.",
+      "The rain is too loud."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which way is the boat going when Nina sees the white water behind it?",
+     "choices": [
+      "Toward the mill",
+      "Behind the mill",
+      "Away from the bend",
+      "Across to the hill"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Nina find the piece from inside the bell?",
+     "choices": [
+      "Under the bottom step",
+      "In a corner near her feet",
+      "In the grass",
+      "In the mud by Ben"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Bell on the hill",
+    "Ben falls in mud",
+    "Nina climbs the steps",
+    "Nothing on the hook",
+    "Boat moving away",
+    "Metal in the corner"
+   ],
+   "dictation": [
+    "It hung in a wooden tower at the top of the hill.",
+    "Nina held out a hand and helped him up.",
+    "The boat was moving away from the bend."
+   ]
+  },
+  {
+   "id": "s5-u6-c4",
+   "n": 4,
+   "title": "One Loud Knock",
+   "pages": [
+    {
+     "text": "“Should we run after the boat?” Ben called.\nNina watched it get smaller in the gray light. Even if they ran all the way down the hill, how would they get close enough to shout? The road by the river was under water.\n“Come up here,” she said. “I want to try something first.”\nWhile Ben climbed, Nina went back to the corner. The piece that had fallen out of the bell was as long as her arm, with a round end as big as an apple. Aunt Ada had once called it the clapper. Nina had liked the name. It made her think of two hands coming together. Now she wished it weighed as little as a pair of hands.\nShe bent down and got both hands under it. She pulled until her face felt hot. The round end came up, but the other end hardly moved. Then the metal slipped and hit the floor with a thud.\nBen's head came up past the top step. “Was that the bell?”\n“That was me dropping it,” Nina said. “Come see what we have to lift.”"
+    },
+    {
+     "text": "Ben stepped onto the floor beside her and looked up inside the bell. Nina showed him the little hook where the clapper had hung.\n“How did anybody get it up there in the first place?” he asked.\n“Maybe they had three Bens.”\n“One Ben would like to sit down.”\n“After we ring it.”\nBen put both hands on the side of the bell. “What if I push it? Maybe I can get the hook a little closer to you.”\nNina bent to get her hands under the clapper again. Ben leaned into the bell. It moved about as much as the hill did. Then his wet shoe slipped. He caught himself with both hands, but the side of his shoe sent a loose board up against the bell.\nTing.\nBen looked down at his foot. “Well, my shoe did something.”\nNina held up a hand. She could still hear the little sound. It hung in the air even after the board fell flat again. She looked at the place where the board had hit, right at the bottom of the bell."
+    },
+    {
+     "text": "“Ben,” she said, “do that again.”\nBen picked up the board and tapped the bottom edge of the bell. There it was again, that thin, clear sound. Nina leaned out just far enough to see the boat. From up here she could cover it with the end of her thumb.\n“Do you think they heard that?” Ben asked.\n“I could just hear it from here.” Nina pointed at the clapper on the floor. “But think what that would sound like.”\nBen looked up at the hook again.\n“Forget the hook,” she said. “We can hit the bell from the outside.”\nHe set the board down. “You take the round end. I'll take this end. Ready?”\nNina got a good grip with both hands. On three, they stood up together. The clapper came with them. It only came as high as Nina's knees, but that was high enough to reach the rim of the bell.\n“Can you hold it?” Ben asked.\n“For a little while.”\n“Good. My nose is wet, and I can't do a thing about it.”\nNina let out a short laugh. Then she took one small step toward the bell."
+    },
+    {
+     "text": "The clapper began to wobble between them. Nina held it close until it was still again.\n“We have to swing at the same time,” she said. “Watch me.”\nBen watched her hands. They drew the clapper back a little. Then they swung the round end into the rim.\nThe sound went right through Nina. She felt it in her chest and in the wood under her feet. For a moment she forgot to look at the river.\n“Again?” Ben asked. He had to say it twice.\nNina nodded. Together they pulled back and swung a second time. Below them, the wet trees hid part of the river. Nina could see the back of the boat past the last tree. It was still going away.\nHer fingers began to slide. She wanted to put the clapper down and get a better grip, but she was afraid she would never pick it up again.\n“One more,” she said.\nBen moved half a step closer to her. They swung the clapper into the bell a third time. Then they set it down between their feet and ran to look."
+    },
+    {
+     "text": "Someone at the back of the boat turned and looked up. Nina could see a pale face under a dark blue hat.\n“Up here!” she called. Her voice sounded so small after the bell that she almost laughed again. She waved anyway.\nThe person in the blue hat lifted one arm.\n“They see us,” Ben said.\nHe pointed toward the mill. Then he put both arms out in the same direction and held them there. Nina looked along his arms. Above the trees she could see the roof of the mill. Aunt Ada was somewhere under that roof, waiting.\nThe person in the blue hat turned to the front of the boat. For a long second Nina could only see the white water behind it. Then the boat began to turn.\n“Look, Ben.”\n“I'm looking.”\n“You can put your arms down now.”\nBen kept them up a little longer. The front of the boat came around until it pointed back toward the bend. Only then did Ben let his arms drop.\nBehind them, the bell still gave a low hum. Nina put her hand against the wood and watched the boat come back."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "clapper",
+     "def": "the heavy piece that hits a bell to make it ring"
+    },
+    {
+     "word": "grip",
+     "def": "the way you hold something tightly"
+    },
+    {
+     "word": "rim",
+     "def": "the edge around a round opening"
+    },
+    {
+     "word": "wobble",
+     "def": "move a little from side to side"
+    },
+    {
+     "word": "hum",
+     "def": "a low sound that goes on for a while"
+    }
+   ],
+   "read_aloud": "Someone at the back of the boat turned and looked up. Nina could see a pale face under a dark blue hat.\n“Up here!” she called. Her voice sounded so small after the bell that she almost laughed again. She waved anyway.\nThe person in the blue hat lifted one arm.",
+   "questions": [
+    {
+     "q": "What does Nina try to do with the clapper at first?",
+     "choices": [
+      "Roll it down the hill",
+      "Lift it to its hook",
+      "Push it under a board",
+      "Throw it to Ben"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What makes the first little sound?",
+     "choices": [
+      "The rope hits the wall",
+      "Ben calls to the boat",
+      "Nina drops the clapper",
+      "A board hits the bell"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where do Nina and Ben hit the bell with the clapper?",
+     "choices": [
+      "On the bottom edge",
+      "On the top",
+      "Right by the hook",
+      "High up inside"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many loud knocks do they make?",
+     "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does Ben show the people on the boat where to go?",
+     "choices": [
+      "He waves his hat",
+      "He points both arms",
+      "He holds up the board",
+      "He runs to the river"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Clapper too heavy",
+    "Ben's wet shoe",
+    "Board hits bell",
+    "Lift and swing together",
+    "Three loud knocks",
+    "Ben points toward mill"
+   ],
+   "dictation": [
+    "Nina watched it get smaller in the gray light.",
+    "Ben put both hands on the side of the bell.",
+    "Then they set it down between their feet and ran to look."
+   ]
+  },
+  {
+   "id": "s5-u6-c5",
+   "n": 5,
+   "title": "Room for One More",
+   "pages": [
+    {
+     "text": "The rescue boat turned toward the mill. Ben kept both arms in the air until a woman in the boat waved back.\n“She saw us,” he said. “I can put my arms down now, right?”\n“You can use them to run,” Nina said.\nThey went down the narrow track and along the old stone wall. Ben got ahead of Nina in the wet grass. Then one of his shoes nearly came off, and she had to wait while he pushed his foot back into it.\n“After all that shoe's done for us,” he said, “I can't leave it here.”\nAt the bottom of the hill, they ran to the dry road above the water. From there, Nina could see the mill. Only the top of the front door was still above the river. Aunt Ada stood at an upstairs window. She put one hand up when she saw them.\nNina lifted her hand, too. She wanted to call out, but her mouth felt dry. Behind Ada, three faces looked out. The boat was almost there.\nThe boat came up beside the mill. One of the crew held it against the wall with an oar. The woman who had waved to Ben stood up and reached for the bottom of the window."
+    },
+    {
+     "text": "“One at a time,” she called. “Sit on the sill and let your feet hang down. I'll show you where to put them.”\nThe first neighbor was a woman with a yellow scarf. She sat on the sill, put one foot down, and pulled it right back up.\n“I can't see where my foot goes,” she said.\n“Look at me,” said the woman in the boat. “I'll take care of your feet.”\nThe neighbor looked up. A second later, she was sitting in the boat. She held on to both sides of her seat and gave a little laugh.\n“I could do it again now,” she said.\n“Good,” said Ada from the window. “Only three more trips up to go.”\nThe woman in the yellow scarf looked up at her.\n“I didn't say I'd do it again.”\nA man came through the window next. He was so tall that he had to bend his head and turn to one side. The third neighbor was a boy. He got as far as sitting in the window. Then he looked down at the boat and pulled his feet up under him."
+    },
+    {
+     "text": "“Is there room for Aunt Ada?” he asked.\nThe boy called her Aunt Ada, too. So did half the children on their road.\n“Right here,” said the man in the boat. He moved over and put his hand on the seat beside him.\n“See?” Ada said. “You go down first and save it for me.”\nThe boy put out one foot. The woman in the boat helped him find a place to stand. As soon as he sat down, he put one hand flat on the seat beside him.\nAda looked back into the room. She had spent the whole night there. Nina wondered what Ada was looking at. Then Ada turned around, sat down on the sill, and let her feet hang. In a moment, she was in the boat, right where the boy had saved her a place.\nThe boat pulled away from the mill. For a moment it began to drift with the river. Then it turned and came toward the road. Nina walked along the dry part as the boat came closer, trying to keep up with Ada. Ben walked just behind her."
+    },
+    {
+     "text": "The woman in the yellow scarf stepped out first. The tall man followed and helped the boy onto the road. Then Ada stood up. She took one step out of the boat and made a face.\n“Water in both shoes,” she said. “I was hoping I'd kept one dry.”\nNina threw her arms around her. Ada's coat was soaked, and when Nina let go, the front of her shirt was wet, too.\n“Did the whole hill shake when you rang that bell?” Ada asked.\n“Some of it was Ben falling down,” said Nina.\n“Only the first time,” Ben said.\nAda laughed. Then she gave a shiver and put an arm around Nina. “Come on. Tell me the rest where there's a door we can close.”\nBack home, they put their wet shoes by the door. Ada brought hot soup to the table, and Nina moved over on the long seat to make room for her. Ben took a big gulp and put his spoon down.\n“So I pulled the rope,” he said. “I pulled it as hard as I could.”"
+    },
+    {
+     "text": "“And fell down,” Nina said.\n“I was getting to that.”\nAda took a piece of bread. “Take your time. I've got all night.”\nBen told how Nina went up the tower and found the clapper on the floor. Then he picked up his bowl again.\n“Wait,” Nina said. “Tell them what your shoe did.”\n“My shoe?”\n“Your wet shoe hit a loose board, and the board hit the bell. It made this little sound.” She tapped her spoon against her bowl. “That's how I knew we could hit the bell from the outside.”\n“So it was the shoe's idea,” said Ben.\n“Your shoe can tell the story next time,” Ada said. She reached for the bread again. “Now let Nina finish. I want to hear the part where you both made it ring.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "oar",
+     "def": "A long piece of wood with a wide, flat end that you use to move a boat through water."
+    },
+    {
+     "word": "sill",
+     "def": "The flat part at the bottom of a window."
+    },
+    {
+     "word": "scarf",
+     "def": "A piece of cloth you wear around your neck or head."
+    },
+    {
+     "word": "drift",
+     "def": "To be carried along by water or wind."
+    },
+    {
+     "word": "soaked",
+     "def": "Wet all the way through."
+    },
+    {
+     "word": "shiver",
+     "def": "A small shake of your body when you are cold or afraid."
+    },
+    {
+     "word": "gulp",
+     "def": "A big drink that you take very fast."
+    }
+   ],
+   "read_aloud": "The boy put out one foot. The woman in the boat helped him find a place to stand. As soon as he sat down, he put one hand flat on the seat beside him.\nAda looked back into the room. She had spent the whole night there. Nina wondered what Ada was looking at.",
+   "questions": [
+    {
+     "q": "Where did Nina and Ben wait for the boat?",
+     "choices": [
+      "Inside the mill",
+      "On the dry road",
+      "At the bell tower",
+      "Behind the window"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did the people get out of the mill?",
+     "choices": [
+      "Through the front door",
+      "Down a rope",
+      "Across the roof",
+      "Through an upstairs window"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who saved a place in the boat for Ada?",
+     "choices": [
+      "The boy",
+      "Ben",
+      "Nina",
+      "The woman in the scarf"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Ada ask about when she got out of the boat?",
+     "choices": [
+      "The way down the hill",
+      "The hot soup at home",
+      "Whether the hill shook",
+      "Where Ben lost his shoe"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What gave Nina the idea to hit the bell from the outside?",
+     "choices": [
+      "Ada called from the window.",
+      "Ben's shoe knocked a board against the bell.",
+      "The boat hit the mill wall.",
+      "Ben pulled the rope again."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Boat turns toward mill",
+    "Waiting on dry road",
+    "Out through the window",
+    "Boy saves Ada's seat",
+    "Ada's two wet shoes",
+    "Shoe story over soup"
+   ],
+   "dictation": [
+    "At the bottom of the hill, they ran to the dry road above the water.",
+    "The first neighbor was a woman with a yellow scarf.",
+    "Ben took a big gulp and put his spoon down."
+   ]
+  }
+ ]
+}

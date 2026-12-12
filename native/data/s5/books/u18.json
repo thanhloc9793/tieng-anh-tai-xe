@@ -1,0 +1,598 @@
+{
+ "unit": 18,
+ "title": "A Town Made of Chalk",
+ "kind": "School story",
+ "names": [
+  "Nora",
+  "Ben",
+  "Mia"
+ ],
+ "keys": [
+  "A box of chalk",
+  "A playground town",
+  "Ben's pet shop",
+  "Nora's bigger road",
+  "Rain washes it away",
+  "Nora says she's sorry",
+  "Friends rebuild together",
+  "First graders add stops"
+ ],
+ "journal": [
+  "What would you add to the town in Chapter 1? Write where you would put it.",
+  "Think of a time you had to take a different road while driving for work in your city. Write about what happened.",
+  "Write what Nora could say if Ben asked why she drew the road through his shop.",
+  "Write about a place in your city where it's hard to drive past another vehicle. What do you do there?"
+ ],
+ "opinion": [
+  "Do you think Nora and Ben were right to let other kids draw in their town? Why?",
+  "Do you think Ben was right to go play ball? Why?",
+  "Do you think it was hard for Nora to say she was sorry? Why?",
+  "Do you think walking along the road was a good way to test it? Why?"
+ ],
+ "summary_prompt": "In your own words, tell how the chalk town began, what went wrong, and how the friends built it again.",
+ "model_summary": "Nora and Ben draw a town with chalk at recess. Ben makes a pet shop, and Mia adds a park. When the town gets crowded, Nora draws a bigger road right through Ben's shop. Ben gets upset and goes to play ball. Then rain washes the whole town away. Nora tells Ben she's sorry, and they agree to plan the new town together. This time they leave room for the shop and make the road wide enough for two kids to walk side by side. On Friday, they invite some first graders to play. One girl draws three bus stops, and she puts one by the pet shop so the duck can ride.",
+ "chapters": [
+  {
+   "id": "s5-u18-c1",
+   "n": 1,
+   "title": "One Box of Chalk",
+   "pages": [
+    {
+     "text": "At recess, Nora and Ben went out to the playground together. They did almost everything together at school. That morning, Ben had saved Nora a seat, and Nora had helped him find his math book. It had been under his lunch bag the whole time.\n“What do you want to do?” Ben asked.\nBefore Nora could answer, something under the steps caught her eye. It was a little blue box with a duck on the front. She picked it up and opened it. Inside were six fat pieces of chalk.\n“Can we use these?” Nora called to the teacher by the door.\n“Yes,” the teacher said. “Somebody must have left the box out yesterday.”\nNora took a white piece and drew two long lines on the pavement. The space between them was just wide enough for her shoes.\n“Where does that go?” Ben asked.\n“To town,” said Nora.\n“What town?”\n“This one.” Nora drew another road across the first one. Ben stepped over both lines, even though there were no cars yet.\nNora made a road that turned at the bottom of the steps. Anyone coming down could walk right into town. Then she drew a short road that went nowhere."
+    },
+    {
+     "text": "“That one needs something at the end,” she said.\nBen took the yellow chalk and drew a big square. He put a door in the middle and a window on each side. In one window, he drew a duck. It had two round eyes and feet as big as its head.\n“That's my pet shop,” he said.\nNora bent down to look. “Why is the duck in the window?”\n“So it can see who's coming.”\nNora walked down the short road and stopped in front of the shop. “Do you sell dogs?” she asked.\n“Come back tomorrow,” said Ben. “I only know how to draw ducks today.”\nNora laughed so hard that she stepped right on the door. When she moved her foot, half the door was gone. Ben drew it again and made it a little wider.\n“There,” he said. “Now two ducks can come out at once.”\nMia came over with a ball under one arm. She stood at the corner and looked down both roads.\n“Is that a duck?” she asked.\n“That's the man who runs the pet shop,” Ben said."
+    },
+    {
+     "text": "“Then he's having a slow day.”\n“He sold one duck,” said Ben. “It was himself. Then he came back.”\nMia put her ball down by the steps. “Could I draw a park?”\nNora looked at the big open space next to her longest road. She had been saving it for houses. She even knew where she wanted her own house, right on the corner. Then she saw a place on the other side of the road. If she made her town a little bigger, the houses could go there.\n“Sure,” she said. “How much room do you need?”\nMia held out her arms. “About this much. I want a pond in the middle.”\nNora handed her the green chalk and finished the road past the park. She left a wide opening where people could walk in. “Can the duck come?” she asked.\n“If he takes a day off,” Mia said.\nMia drew the pond in blue and made a green path all the way around it. Nora walked along the path one foot at a time. When she got to the far side, she had to put both arms out to keep from stepping into the water."
+    },
+    {
+     "text": "“It's deep there,” Mia said.\n“How deep?”\n“Past your socks.”\nNora jumped to the other side. Two kids who had been playing ball came over to see what she was doing. One asked if there was a bridge. Mia looked down at the pond.\n“There could be,” she said. “Do you want to draw one?”\nThe other kid wanted to make a place that sold ice cream. Nora showed him an empty spot by the steps. By then, Ben had added a second duck to his window. The new one was so tall that its head stuck out over the top.\n“That's the first duck's sister,” he told Nora. “She comes in when he goes to the park.”\n“Good,” said Nora. “I think he's ready for a swim.”\nSoon there were kids on both sides of the longest road. Nora had to wait for a girl to finish an ice cream sign before she could walk past. A boy drew a house with a bed right by the front door.\n“That way I can get in fast when I'm tired,” he told her."
+    },
+    {
+     "text": "Nora found a small space across from the park. She drew her own house there. From her front window, she could see the pond, the bridge, and a little bit of the pet shop. She added a chair by the window so she could sit and watch.\nThen the bell rang.\n“Wait!” Ben said. “Nobody saw the duck go for his swim.”\nHe put his hands behind his back and took three funny little steps into the park. Mia laughed and followed him, and Nora followed Mia. All three of them went around the pond before they ran to get in line.\nNora put the chalk back in its box. As she picked it up, another girl came over and asked if she could draw a library tomorrow.\nNora looked back at the town. There was still a lot of playground left."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "recess",
+     "def": "a short time at school when kids can stop working and play"
+    },
+    {
+     "word": "chalk",
+     "def": "a soft stick used to write or draw on a board or on the ground"
+    },
+    {
+     "word": "pavement",
+     "def": "the hard, flat ground people make for roads and places to walk"
+    },
+    {
+     "word": "duck",
+     "def": "a bird with a wide mouth and flat feet that swims"
+    },
+    {
+     "word": "pond",
+     "def": "a small area of water with land all around it"
+    },
+    {
+     "word": "bridge",
+     "def": "something built over water or a road so people can cross"
+    }
+   ],
+   "read_aloud": "Ben took the yellow chalk and drew a big square. He put a door in the middle and a window on each side. In one window, he drew a duck. It had two round eyes and feet as big as its head.",
+   "questions": [
+    {
+     "q": "Where did Nora find the box?",
+     "choices": [
+      "By the wall",
+      "Under the steps",
+      "In her desk",
+      "On a chair"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Ben put in the pet shop window first?",
+     "choices": [
+      "A dog",
+      "A sign",
+      "A ball",
+      "A duck"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where did Nora decide the houses could go when Mia asked for room?",
+     "choices": [
+      "Across the road",
+      "On the steps",
+      "Inside the park",
+      "Behind the school"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mia draw in the middle of her park?",
+     "choices": [
+      "A house",
+      "A shop",
+      "A pond",
+      "A road"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did a girl ask to draw tomorrow?",
+     "choices": [
+      "A bus stop",
+      "A library",
+      "A pet shop",
+      "A house"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "A box under the steps",
+    "Nora draws roads",
+    "Ben's pet shop",
+    "Room for Mia's park",
+    "More kids join in",
+    "A library tomorrow"
+   ],
+   "dictation": [
+    "Nora took a white piece and drew two long lines on the pavement.",
+    "Mia drew the pond in blue and made a green path all the way around it.",
+    "Nora found a small space across from the park."
+   ]
+  },
+  {
+   "id": "s5-u18-c2",
+   "n": 2,
+   "title": "The Road Through the Shop",
+   "pages": [
+    {
+     "text": "When the bell rang for recess the next day, Nora and Ben ran out to see their town. The roads were still there, and so was the duck in the pet shop window. Someone had stepped on one of its feet. There was a yellow smudge where its toes used to be.\n“I think it walked in its own water bowl,” Ben said.\nHe got down and gave the duck a new foot. Nora drew a short road to the park, where Mia was putting little green leaves on a tree.\n“Can I make a school?” a girl asked.\n“Sure. Put it right here,” Nora said, pointing to an empty spot by the road.\nTwo boys drew a bus. It had six wheels on one side and two on the other. Then a boy with a piece of red chalk made a fire station. By the time he finished the door, there was a line of kids waiting to drive the fire truck.\nThe town had never been this busy before.\nNora walked down the road to see how far it went. At the park, she had to squeeze between two kids going the other way. One of them stepped into the grass Mia had just drawn."
+    },
+    {
+     "text": "“Watch out for my baby trees!” Mia called.\n“Sorry,” the boy said. “My bus is too big.” He held his arms close to his sides and took two tiny steps. “Now it's a little bus.”\nNora laughed. Then she looked down at the road again. It had one lane, just wide enough for one pair of feet. She picked up the white chalk.\n“I'm going to make a bigger road,” she told Mia.\n“Can it go around the trees?” Mia asked.\nNora looked at the park. The green trees filled almost every bit of it. Ben was on his knees next to Mia, drawing little lines on a tree so it would look more like the big one by the school door.\n“I can go this way,” Nora said. She started her new road on the other side.\nNora drew one long white line. Then she stood with her feet far apart and made a little mark by each shoe. That was how wide the road would be. Two kids could walk side by side, even if one of them was a big bus."
+    },
+    {
+     "text": "She drew the second line past the school and past the fire station. Then she came to the pet shop. The duck looked out at her from its square window.\nNora lifted the chalk. She could ask Ben to move the shop. But the boy with the fire truck was already right behind her.\n“Can I drive down it yet?” he asked.\n“Almost,” Nora said.\nShe drew right through the pet shop. The chalk made a white stripe across the bottom of the window. Then Nora rubbed out a bit of the shop wall with her shoe so the boy could drive in a straight line.\nHe ran down the new road, making a loud truck sound. Nora stood up and brushed her dusty hands on her pants. The road worked.\n“What happened to my shop?” Ben asked.\nNora turned around. Ben still had green chalk in his hand. He put one foot on the new road, then took it off again.\n“The old road was too small,” Nora said. “Everybody kept bumping into each other.”\nBen pointed at the window. The white line went right over the duck's new foot."
+    },
+    {
+     "text": "“You could have asked me.”\nNora looked toward the park. Ben had been close enough to hear her if she'd called. She looked down at the chalk in her hand. There was still a good piece left.\n“Here,” she said, holding it out. “You can draw a new shop. There's room by the school.”\nBen looked at the place she was pointing to.\n“I liked it here,” he said.\nFor a moment, Nora thought he might take the chalk anyway. Then a ball rolled past the fire station. A kid called Ben's name from across the playground. Ben put his green chalk down beside Nora's shoe and ran after the ball.\nMia came over with a piece of green chalk in each hand. She held them up for Nora to see. One was so small that Nora could hardly see it between Mia's fingers.\n“Ben was going to draw a little tree with this one,” Mia said. She looked past Nora. “Is he coming back?”\n“I don't know,” Nora said.\nTwo kids walked past them on the new road. They had plenty of room. When they got to the park, one of them turned to the other and said, “Race you to the school.”"
+    },
+    {
+     "text": "Nora picked up the green chalk Ben had left. From where she stood, she could see him pass the ball to another kid. The kid missed it, and Ben ran to get it himself. He was fast. Usually, when they played ball, he called for Nora to run with him.\nThe bell rang. Nora put the green chalk in the box and carried it to the door. Just before she went inside, she looked back at the shop. She could still see the top half of the duck in its window."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "smudge",
+     "def": "A dirty or messy mark made when something rubs against a surface."
+    },
+    {
+     "word": "squeeze",
+     "def": "To push through a small space."
+    },
+    {
+     "word": "lane",
+     "def": "A part of a road with room for one line of people or cars."
+    },
+    {
+     "word": "stripe",
+     "def": "A long, narrow line of color."
+    },
+    {
+     "word": "dusty",
+     "def": "Covered with a dry powder that looks like very fine dirt."
+    }
+   ],
+   "read_aloud": "Nora drew one long white line. Then she stood with her feet far apart and made a little mark by each shoe. That was how wide the road would be. Two kids could walk side by side, even if one of them was a big bus.",
+   "questions": [
+    {
+     "q": "What does Ben fix when he gets to the town?",
+     "choices": [
+      "The bus door",
+      "The duck's foot",
+      "A tree",
+      "The school wall"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Nora want a bigger road?",
+     "choices": [
+      "The chalk is hard to see.",
+      "The road ends at the school.",
+      "The duck needs more room.",
+      "Kids keep bumping into each other."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What is Ben doing when Nora starts the new road?",
+     "choices": [
+      "Helping Mia draw a tree",
+      "Driving the bus",
+      "Playing ball",
+      "Drawing a new shop"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Nora offer Ben when he sees his shop?",
+     "choices": [
+      "A ball",
+      "A toy duck",
+      "A piece of chalk",
+      "A new box"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Ben do after Nora offers him the chalk?",
+     "choices": [
+      "He draws a new shop.",
+      "He goes to play ball.",
+      "He rubs out the road.",
+      "He goes inside."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The town grows",
+    "A bigger road",
+    "Through the pet shop",
+    "Ben wanted to be asked",
+    "Nora offers chalk",
+    "Ben goes to play ball"
+   ],
+   "dictation": [
+    "Nora walked down the road to see how far it went.",
+    "The duck looked out at her from its square window.",
+    "Nora picked up the green chalk Ben had left."
+   ]
+  },
+  {
+   "id": "s5-u18-c3",
+   "n": 3,
+   "title": "After the Rain",
+   "pages": [
+    {
+     "text": "It rained all night. Nora heard it when she went to bed, and she heard it again when she woke up to get a drink of water. By breakfast the rain had stopped. She put the box of chalk in her bag anyway.\nAt recess, Mia was waiting for her by the door. They walked out together. A few puddles lay on the playground. In the biggest one, Nora could see the top of the school and a little piece of blue sky.\nShe looked down at the place where her road had been. There was no road. There were no trees from Mia's park. Even the white line she had drawn through Ben's pet shop was gone.\nMia put one foot out over a puddle. A drop fell from the bottom of her shoe.\n“That's where my big tree was,” she said.\n“Your tree had a bird in it.”\n“Two birds. The little one was hard to see.”\nNora looked at the water again. Yesterday she had thought there would always be time to look at the trees.\nMia took a step back from the water. “Are we going to draw it again?”"
+    },
+    {
+     "text": "Nora put her hand in her coat pocket. She had brought out one piece of yellow chalk, and she turned it over between her fingers.\n“I don't know if Ben wants to play with me,” she said.\nMia looked across the playground. Ben was playing ball with some kids from their class. When the ball came his way, he caught it against his chest.\n“Did he say that?” Mia asked.\n“No. Yesterday I gave him chalk to make a new shop, and he just walked away.”\nMia thought for a moment. “I liked the old shop. That duck in the window looked like it was waiting for a bus.”\n“It was waiting for its lunch,” Nora said. “Ben told me. The shop sold bread for ducks on Tuesdays.”\n“What did it sell on Wednesdays?”\n“I never asked.”\nThe ball rolled past them. Nora stopped it with her shoe. She sent it back to Ben, and he called, “Thanks!” Then he turned around for the next throw.\nAt lunch, Nora kept thinking about what she had said to Ben the day before. She had held out a piece of chalk and said, “Here. You can make another one.” At the time it had seemed like an easy thing to do. Now she thought about Ben sitting on the ground, drawing that little duck. He had wiped away its feet twice before he got them the way he wanted."
+    },
+    {
+     "text": "When lunch was over, Nora found Ben on a bench outside. He was shaking small stones out of one of his sneakers. One stone fell between his feet, and he bent to pick it up.\n“Can I sit here?” Nora asked.\nBen moved his shoe so there was room.\nFor a moment all Nora could think of was the stone in his hand. She almost asked how it had got into his shoe. Then she took a breath.\n“I'm sorry I drew over your shop,” she said. “I wanted a bigger road, and I didn't even ask you.”\nBen set the stone down beside him. “I would have helped you make it bigger.”\n“You would?” Nora asked.\n“Sure. It was hard to get past the park. But I liked where my shop was.”\n“By the corner?”\n“Yeah. If you came up the road from the school, you could see the duck all the way from the end.” Ben pulled his sneaker back on. “Well, if you got down on your hands and knees.”\nNora laughed. She remembered doing just that on the first day. Ben had told her to come down and see what the town looked like to a person who could fit inside it. From there, even Mia's first tree had looked big."
+    },
+    {
+     "text": "“I went out to look for the shop this morning,” Ben said. “I knew the rain would wash it off, but I thought maybe a bit of the duck would still be there.”\n“I looked too,” Nora said.\nBen rubbed a wet spot on the bench with his sleeve. “I miss the town,” he said. “If we make it again, can we decide together where things go this time?”\n“Yes,” Nora said. “And we should ask Mia where she wants her park.”\nThey found Mia by the school door. She was trying to tiptoe around a puddle with her arms out. When she saw them, she put both feet down.\n“Did you know the duck was waiting for lunch?” she asked Ben.\n“On Tuesdays,” he said.\n“What did the shop sell on Wednesdays?” Nora asked.\n“Nothing. The duck ran the shop on Wednesdays, and it ate everything before anyone came in.”\nMia laughed so hard she had to grab Nora's arm. Then she asked, “Are we making another town?”\n“If you want to,” Ben said. “We haven't picked a place for anything yet.”"
+    },
+    {
+     "text": "“Good,” Mia said. “I want to walk around first. I think I saw a dry spot.”\nThe bell rang before she could show them. Nora took the yellow chalk out of her pocket. It was warm from her hand.\n“Do you want to keep this one?” she asked Ben.\nBen looked at the chalk, then out at the playground. “Can you bring the whole box tomorrow?”\n“Sure,” said Nora. She put the yellow piece away. The three of them went in together."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "puddle",
+     "def": "a little water on the ground, often after rain"
+    },
+    {
+     "word": "bench",
+     "def": "a long seat for two or more people"
+    },
+    {
+     "word": "sneakers",
+     "def": "shoes you can wear to run and play"
+    },
+    {
+     "word": "sleeve",
+     "def": "the part of a shirt or coat that goes over your arm"
+    },
+    {
+     "word": "tiptoe",
+     "def": "to walk on the front part of your feet with your heels up"
+    }
+   ],
+   "read_aloud": "For a moment all Nora could think of was the stone in his hand. She almost asked how it had got into his shoe. Then she took a breath.\n“I'm sorry I drew over your shop,” she said. “I wanted a bigger road, and I didn't even ask you.”",
+   "questions": [
+    {
+     "q": "What washed the town away?",
+     "choices": [
+      "A game of ball",
+      "The rain",
+      "Water from a cup",
+      "Someone's shoe"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the duck in the window wait for on Tuesdays?",
+     "choices": [
+      "A bus",
+      "A friend",
+      "The bell",
+      "Its lunch"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Nora say she was sorry for?",
+     "choices": [
+      "Drawing over Ben's shop",
+      "Losing the chalk",
+      "Moving Mia's trees",
+      "Keeping the ball"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Ben want to plan the new town?",
+     "choices": [
+      "Draw it by himself",
+      "Use the old plan",
+      "Decide together",
+      "Let Mia choose everything"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Ben ask Nora to bring tomorrow?",
+     "choices": [
+      "A ball",
+      "The whole box of chalk",
+      "Some bread",
+      "A picture of a duck"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rain washes town away",
+    "Mia asks about drawing",
+    "Nora worries about Ben",
+    "Nora says she's sorry",
+    "Ben wants to decide together",
+    "Chalk for tomorrow"
+   ],
+   "dictation": [
+    "She looked down at the place where her road had been.",
+    "When lunch was over, Nora found Ben on a bench outside.",
+    "The bell rang before she could show them."
+   ]
+  },
+  {
+   "id": "s5-u18-c4",
+   "n": 4,
+   "title": "Room for a Duck",
+   "pages": [
+    {
+     "text": "At recess, Nora set the box of chalk down by the wall. She took out a piece of white chalk and bent down.\nThen she stood up again.\n“Want to look around first?” she asked Ben.\nBen looked down at the chalk in her hand. For a second, neither of them said anything. Then he put his hands in his pockets and said, “Yeah. Let’s see how much room we have.”\nMia came running over. “Did you start without me?”\n“We haven’t even made a dot,” said Nora. She held up the chalk to show Mia.\nThe three of them walked across the playground. They took big steps at first, as if they could find out how wide it was by counting. But Ben had longer legs than Mia, and Nora lost count when a ball rolled past her feet.\n“I got twenty-one,” said Mia.\n“I got a wet foot,” said Ben.\nHe had stepped right in the middle of a puddle. He took one more step, and his shoe left a dark mark on the ground."
+    },
+    {
+     "text": "“Good place for a pond,” said Mia.\nThey kept walking until Mia stopped near the wall. “Look. It’s dry all the way over here.”\nBen put his foot down. This time his shoe left a wet mark on the dry ground. He looked at it for a moment.\n“That can be the first customer,” he said. “My shop can go right here.”\nHe got a piece of yellow chalk from the box and drew the pet shop around his wet shoe mark. He left a space for a doorway and added a big front window. Then he drew a duck in the window, with one foot up in the air.\n“Why’s it standing like that?” asked Mia.\n“It’s waiting for the other foot to dry,” said Ben.\nMia looked down at Ben’s wet shoe. “I know how it feels.”\nNora had been sitting by the box, turning the white chalk over in her fingers. Ben looked up at her.\n“Can you help me get from the shop to the road?” he asked.\nNora got up so fast that she almost left the chalk behind. “Sure. Which way do you want to go?”"
+    },
+    {
+     "text": "Ben stood in the doorway of his shop and looked out. “What if we go straight for a bit and then turn?”\nThey walked it first. Ben stopped where he wanted the turn to be and put one foot down hard.\n“Here,” he said.\n“Keep your foot there,” said Nora. “I’ll draw up to it.”\nShe drew one side of the road, and Ben drew the other. Ben’s side was a little crooked, but Nora liked the way it looked. It made the road seem to turn right where it wanted to.\nThen Mia came out of the shop with her hands held out in front of her.\n“What are you carrying?” Ben asked.\n“A very big bag of duck food.” She took a few steps along the road. “Come on, Nora. Walk with me.”\nNora stepped in beside her. They made it as far as the turn before their arms hit. Mia went sideways, and Nora put one foot right over Ben’s line.\n“Watch it!” Mia cried. “I almost dropped the duck food.”\nNora looked down. “This road’s too narrow for us.”"
+    },
+    {
+     "text": "Ben knelt down by his line with a piece of chalk.\n“Wait,” said Nora. “Mia, can you bring that bag back?”\nMia went back to the shop and picked up the bag again. This time Nora walked a little farther from her, with both feet outside the road. At the turn, there was room for their arms to swing. There was even room for Mia to hold the bag out to Nora.\n“Want some?” Mia asked.\n“Save it for the duck,” said Nora.\nBen walked back with them to see where Nora was putting her feet. He made a few short marks by her shoes. Then Nora held the chalk box while he drew a new line through the marks. They rubbed out the old line with the bottoms of their shoes.\n“Let’s try it from this end,” said Ben.\nHe and Nora walked all the way to the shop without touching arms. At the doorway, Ben stepped back to let Nora go in first.\n“Two people fit on the road,” he said. “I think the shop still has one door’s worth of room.”"
+    },
+    {
+     "text": "Ben was about to put his chalk back when he looked at the duck in the window.\n“How does the duck get across?” he asked.\nNora had never thought about that. “It could walk right out of the shop.”\n“What if a car comes?” said Mia.\nBen drew a row of short white lines across the road, right in front of the shop. “A duck crossing,” he said. “The cars have to wait here.”\nMia put her hands behind her back and stuck her head out. She began to waddle across the road, going so slowly that Nora could have walked around the shop and back before Mia got to the other side. Halfway across, Mia stopped. She looked down at her feet.\n“What’s the matter?” asked Ben.\n“I’m looking for my food,” said Mia.\nNora ran to pick up the bag they’d left by the shop. She brought it back with both hands. Mia put her whole face into it and made little eating sounds.\nThe bell rang. Mia lifted her head. A bit of white chalk from her hand was on the end of her nose.\n“Don’t tell me,” said Ben. “You want that to go.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "doorway",
+     "def": "The open space you walk through to get into a room or building."
+    },
+    {
+     "word": "crooked",
+     "def": "Bent or turned when it could be straight."
+    },
+    {
+     "word": "sideways",
+     "def": "Toward one side."
+    },
+    {
+     "word": "narrow",
+     "def": "With only a little space from one side to the other."
+    },
+    {
+     "word": "knelt",
+     "def": "Went down on one or both knees."
+    },
+    {
+     "word": "crossing",
+     "def": "A place where people or animals can go from one side of a road to the other."
+    },
+    {
+     "word": "waddle",
+     "def": "To walk with short steps while moving from side to side."
+    }
+   ],
+   "read_aloud": "Mia put her hands behind her back and stuck her head out. She began to waddle across the road, going so slowly that Nora could have walked around the shop and back before Mia got to the other side. Halfway across, Mia stopped. She looked down at her feet.",
+   "questions": [
+    {
+     "q": "What do the three friends do before they start drawing?",
+     "choices": [
+      "Draw a pond",
+      "Walk around the playground",
+      "Play ball",
+      "Go back inside"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Ben draw his pet shop?",
+     "choices": [
+      "In a puddle",
+      "At the turn",
+      "Under a bench",
+      "On dry ground near the wall"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happens when Nora and Mia try the first road together?",
+     "choices": [
+      "Their arms hit",
+      "They lose the chalk",
+      "They slip in a puddle",
+      "The bell rings"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Ben find out where to draw the new line?",
+     "choices": [
+      "He asks Mia to count",
+      "He uses the wall",
+      "He watches where Nora puts her feet",
+      "He follows his wet shoe marks"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who tries out the duck crossing?",
+     "choices": [
+      "Ben",
+      "Mia",
+      "Nora",
+      "Another kid"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Walk the playground",
+    "Dry spot near wall",
+    "Ben asks Nora",
+    "Arms hit at turn",
+    "Test a wider road",
+    "Mia crosses like a duck"
+   ],
+   "dictation": [
+    "He had stepped right in the middle of a puddle.",
+    "At the turn, there was room for their arms to swing.",
+    "Nora had been sitting by the box, turning the white chalk over in her fingers."
+   ]
+  },
+  {
+   "id": "s5-u18-c5",
+   "n": 5,
+   "title": "The Best Way In",
+   "pages": [
+    {
+     "text": "On Friday at recess, Nora was walking down the road with Ben when she saw three first graders on the sidewalk. They stood at the edge of the chalk town and watched Mia do her duck walk.\nOne of the boys put a foot on the road. Then he pulled it back.\n“You can come in,” Nora said.\n“Even here?” he asked. His foot hung over a blue line.\n“That's the curb,” Nora said. “I put it there this morning. You can step over it.”\nBen waved from his pet shop. “Come see my duck. He hasn't had a single visitor today.”\n“I came to see him,” said Mia.\n“He thought you were another duck.”\nMia made a sound like an angry duck, and the two boys ran over to the shop to see what Ben had drawn. The girl stayed by the blue line. Nora went back and stood beside her. From there, she could see why the girl had waited. There were kids on both sides of the road, and they were all busy with their own games."
+    },
+    {
+     "text": "“Where does the bus stop?” the girl asked.\nNora looked down the road. She had made a place for cars to turn and a bridge that went over a little pond. She had never thought about a bus.\nShe picked up a piece of yellow chalk. Her hand was already going down toward the road when she looked at the girl. It was her bus, after all. Nora held out the chalk.\n“Where do you think it should stop?”\nThe girl looked at the road for a while. One of the boys called to her from the shop, but she kept looking. Then she pointed to the place just past the blue line. There was enough room for two people to stand there without getting in anybody's way.\n“Here,” she said. “So if you just got here, you could get on.”\nShe drew a yellow box with a line for a seat. Nora sat down in it. The girl looked at her and laughed.\n“You have to wait,” she said. “I haven't got a bus yet.”\n“I'll be the bus,” Nora said. She got up and held her hands out as if she had a wheel between them. “Where do I go after this?”"
+    },
+    {
+     "text": "“The park,” said the girl. She took two steps down the road, then looked back. “But can we pick up my brothers? They haven't seen the park.”\n“Let's see if the bus can get there,” Nora said.\nThey walked the whole route together. At the bridge, the girl stopped and held up one hand.\n“Brake!” she called.\nNora stopped so fast that one of her feet went into the pond.\n“Now your shoe's wet,” the girl said.\n“Good thing it's Friday,” Nora said. “It can dry all weekend.”\nAt the park, Mia was drawing a tree with branches that reached right across the path. The girl held up the yellow chalk.\n“Can I put a bus stop by your tree?”\n“Sure,” said Mia. “Put it under that big branch. Then people can sit out of the sun.”\nThe girl drew a seat there and put two little circles on it. “That's where my brothers can sit.”\nOne of the boys came down the road with Ben right behind him.\n“Can the duck come to the park?” the boy asked. “He wants to see the pond.”"
+    },
+    {
+     "text": "“The pond's on the way,” said his sister. “He can look out the window.”\nBen looked from his shop to the yellow box at the park. “That's a long walk for a duck,” he said.\nThe girl went back with him to look at the shop. The duck in the window had one round eye and a foot that stuck out a little. Just outside the shop was a clean piece of pavement.\n“Can I put a stop right here?” she asked Ben. “Then he only has to walk out the door.”\nBen moved his foot so she could draw. “I'll get him ready,” he said, and went into the shop.\nThe girl drew her third yellow box and called for the bus. Nora came around the corner, making the low sound of a bus. She opened and shut her hands like doors.\n“One passenger,” said Ben. He came out holding both hands together as if there really were a duck in them.\nThe girl climbed on behind Nora, and Ben came after her with the duck. Her brothers ran to the first stop so they could get on there. They waited in the yellow box until Nora opened the doors. Then all five of them went down the road in a line."
+    },
+    {
+     "text": "At the pond, Ben held the duck up high so it could see out. When they got to the park, Mia was sitting under her tree.\n“How was the ride?” she asked.\n“Pretty good,” Ben said. “He wants to know if he can drive next time.”\nThe girl thought for a second. “Can his feet reach?”\nBen looked down at his hands. “Oh. Maybe when he's bigger.”\nThe bell rang, and the two boys ran toward the school. Their sister started after them, then ran back to give Nora the chalk.\n“Can I come on Monday?” she asked.\n“Sure,” Nora said. “We know where to pick you up.”\nThe girl ran off. On her way, she jumped right over the blue line."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sidewalk",
+     "def": "a path beside a road where people walk"
+    },
+    {
+     "word": "curb",
+     "def": "the raised edge between a road and the path beside it"
+    },
+    {
+     "word": "route",
+     "def": "the way you go to get from one place to another"
+    },
+    {
+     "word": "brake",
+     "def": "to make a car, bus, or bike slow down or stop"
+    },
+    {
+     "word": "passenger",
+     "def": "someone who rides in a car or bus while someone else drives"
+    }
+   ],
+   "read_aloud": "The girl looked at the road for a while. One of the boys called to her from the shop, but she kept looking. Then she pointed to the place just past the blue line. There was enough room for two people to stand there without getting in anybody's way.",
+   "questions": [
+    {
+     "q": "Where are the first graders when Nora first sees them?",
+     "choices": [
+      "By the pond",
+      "On the sidewalk",
+      "Under Mia's tree",
+      "Inside the shop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Nora give the girl?",
+     "choices": [
+      "A toy bus",
+      "A picture of a duck",
+      "A ball",
+      "A piece of yellow chalk"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who pretends to drive the bus?",
+     "choices": [
+      "Nora",
+      "Ben",
+      "Mia",
+      "One of the brothers"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the girl draw a stop outside the pet shop?",
+     "choices": [
+      "To give Mia a seat",
+      "To make the road wider",
+      "To help the duck get on",
+      "To keep the shop dry"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the girl ask before she goes inside?",
+     "choices": [
+      "Can I take the duck?",
+      "Can I come on Monday?",
+      "Can I draw a bridge?",
+      "Can I drive home?"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "First graders watch",
+    "Nora offers chalk",
+    "First stop by curb",
+    "A stop at Mia's park",
+    "The duck gets on",
+    "See you Monday"
+   ],
+   "dictation": [
+    "Ben moved his foot so she could draw.",
+    "On her way, she jumped right over the blue line.",
+    "Then she pointed to the place just past the blue line."
+   ]
+  }
+ ]
+}

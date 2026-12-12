@@ -1,0 +1,730 @@
+{
+ "items": [
+  {
+   "unit": 1,
+   "text": "thank you",
+   "mark": "thang-kyu",
+   "note_vi": "Âm 'k' cuối 'thank' nối thẳng sang 'you', nghe gọn như một cụm."
+  },
+  {
+   "unit": 1,
+   "text": "good morning",
+   "mark": "goo-mor-ning",
+   "note_vi": "Âm 'd' cuối 'good' bị nuốt nhẹ trước âm 'm' của 'morning'."
+  },
+  {
+   "unit": 1,
+   "text": "how are you",
+   "mark": "how-er-ya",
+   "note_vi": "'are' rút gọn thành âm nhẹ 'er', còn 'you' lướt nhanh thành 'ya'."
+  },
+  {
+   "unit": 1,
+   "text": "nice to meet you",
+   "mark": "nice-ta-mee-chu",
+   "note_vi": "'to' lướt nhẹ thành 'ta', còn 't' cuối 'meet' nối với 'you' thành âm 'chu'."
+  },
+  {
+   "unit": 2,
+   "text": "what's your name",
+   "mark": "wha-cher-name",
+   "note_vi": "Âm 'ts' của 'what's' nối với 'your' thành âm 'cher' rất nhanh."
+  },
+  {
+   "unit": 2,
+   "text": "this is my",
+   "mark": "thi-siz-my",
+   "note_vi": "Âm 's' cuối 'this' nối liền sang 'is' thành 'thi-siz'."
+  },
+  {
+   "unit": 2,
+   "text": "come here",
+   "mark": "ku-mere",
+   "note_vi": "Âm 'h' đầu 'here' lướt rất nhẹ nên 'm' cuối 'come' nối thẳng sang 'ere'."
+  },
+  {
+   "unit": 2,
+   "text": "I love you",
+   "mark": "i-lu-vyu",
+   "note_vi": "Âm 'v' cuối 'love' nối mượt sang 'you' thành 'lu-vyu'."
+  },
+  {
+   "unit": 3,
+   "text": "wash your hands",
+   "mark": "wa-sher-hands",
+   "note_vi": "Âm 'ʃ' cuối 'wash' nối liền vào 'your' rút gọn thành 'sher'."
+  },
+  {
+   "unit": 3,
+   "text": "close your eyes",
+   "mark": "clo-zher-eyes",
+   "note_vi": "Âm 'z' cuối 'close' nối với 'your' thành 'zher', rồi âm 'r' nối sang 'eyes'."
+  },
+  {
+   "unit": 3,
+   "text": "open your mouth",
+   "mark": "o-pen-yer-mouth",
+   "note_vi": "'your' không nhấn nên rút gọn thành 'yer' và dính liền sau 'open'."
+  },
+  {
+   "unit": 3,
+   "text": "hold my hand",
+   "mark": "hol-my-hand",
+   "note_vi": "Âm 'd' cuối 'hold' thường bị nuốt nhẹ khi đứng trước âm 'm' của 'my'."
+  },
+  {
+   "unit": 4,
+   "text": "can I have",
+   "mark": "ka-nai-hav",
+   "note_vi": "Âm 'n' cuối 'can' nối thẳng sang 'I' thành 'ka-nai'."
+  },
+  {
+   "unit": 4,
+   "text": "eat your food",
+   "mark": "ee-cher-food",
+   "note_vi": "Âm 't' cuối 'eat' nối với 'your' tạo thành âm 'cher' tự nhiên."
+  },
+  {
+   "unit": 4,
+   "text": "let's eat",
+   "mark": "let-seet",
+   "note_vi": "Âm 's' cuối 'let's' nối liền sang nguyên âm đầu của 'eat' thành 'seet'."
+  },
+  {
+   "unit": 4,
+   "text": "it's hot",
+   "mark": "it-sot",
+   "note_vi": "Âm 's' cuối 'it's' nối nhanh sang 'hot', âm 'h' nghe rất nhẹ."
+  },
+  {
+   "unit": 5,
+   "text": "drink your milk",
+   "mark": "dring-kyer-milk",
+   "note_vi": "Âm 'k' cuối 'drink' nối sang 'your' rút gọn thành 'kyer'."
+  },
+  {
+   "unit": 5,
+   "text": "time to eat",
+   "mark": "time-ta-eet",
+   "note_vi": "'to' không nhấn nên rút gọn thành âm nhẹ 'ta' nối liền hai từ."
+  },
+  {
+   "unit": 5,
+   "text": "at the table",
+   "mark": "a-the-ta-ble",
+   "note_vi": "Âm 't' cuối 'at' chặn nhẹ rồi lướt thẳng vào 'the'."
+  },
+  {
+   "unit": 5,
+   "text": "for breakfast",
+   "mark": "fer-brek-fast",
+   "note_vi": "'for' ở vị trí không nhấn rút gọn thành 'fer' dính sát vào 'breakfast'."
+  },
+  {
+   "unit": 6,
+   "text": "come inside",
+   "mark": "cu-min-side",
+   "note_vi": "Âm cuối 'm' của come nối liền sang nguyên âm 'ɪ' của inside."
+  },
+  {
+   "unit": 6,
+   "text": "go outside",
+   "mark": "go-wout-side",
+   "note_vi": "Âm 'oʊ' của go nối sang outside bằng âm lướt nhẹ 'w'."
+  },
+  {
+   "unit": 6,
+   "text": "go to bed",
+   "mark": "go-da-bed",
+   "note_vi": "Từ to đọc lướt nhanh thành 'də' rất nhẹ giữa go và bed."
+  },
+  {
+   "unit": 6,
+   "text": "at home",
+   "mark": "a-thome",
+   "note_vi": "Âm cuối 't' của at đọc nhẹ và nối liền sang home."
+  },
+  {
+   "unit": 7,
+   "text": "put it away",
+   "mark": "pu-di-da-way",
+   "note_vi": "Hai âm 't' kẹp giữa nguyên âm biến thành âm vỗ nhẹ 'd' và nối liền."
+  },
+  {
+   "unit": 7,
+   "text": "turn on",
+   "mark": "tur-non",
+   "note_vi": "Âm cuối 'n' của turn nối liền sang nguyên âm đầu của on."
+  },
+  {
+   "unit": 7,
+   "text": "turn off",
+   "mark": "tur-noff",
+   "note_vi": "Âm cuối 'n' của turn nối liền sang nguyên âm đầu của off."
+  },
+  {
+   "unit": 7,
+   "text": "read a book",
+   "mark": "ree-da-book",
+   "note_vi": "Âm cuối 'd' của read nối sang a đọc lướt nhẹ thành 'də'."
+  },
+  {
+   "unit": 7,
+   "text": "clean up",
+   "mark": "clea-nup",
+   "note_vi": "Âm cuối 'n' của clean nối trực tiếp sang nguyên âm của up."
+  },
+  {
+   "unit": 8,
+   "text": "put on",
+   "mark": "pu-don",
+   "note_vi": "Âm cuối 't' của put biến thành âm vỗ nhẹ 'd' rồi nối sang on."
+  },
+  {
+   "unit": 8,
+   "text": "take off",
+   "mark": "tay-koff",
+   "note_vi": "Âm cuối 'k' của take nối liền sang nguyên âm đầu của off."
+  },
+  {
+   "unit": 8,
+   "text": "put on your shoes",
+   "mark": "pu-don-yer-shoes",
+   "note_vi": "Âm 't' nối thành 'd' với on và your đọc lướt nhẹ thành 'jər'."
+  },
+  {
+   "unit": 8,
+   "text": "take off your shoes",
+   "mark": "tay-koff-yer-shoes",
+   "note_vi": "Âm 'k' của take nối sang off và your giảm âm thành 'jər'."
+  },
+  {
+   "unit": 9,
+   "text": "hide and seek",
+   "mark": "hi-dn-seek",
+   "note_vi": "Từ and rút gọn thành 'n' nối liền ngay sau âm 'd' của hide."
+  },
+  {
+   "unit": 9,
+   "text": "try again",
+   "mark": "try-ya-gen",
+   "note_vi": "Âm cuối của try nối sang again bằng âm lướt nhẹ 'j'."
+  },
+  {
+   "unit": 9,
+   "text": "good job",
+   "mark": "goo-job",
+   "note_vi": "Âm cuối 'd' của good nuốt nhẹ, không bật hơi trước âm của job."
+  },
+  {
+   "unit": 9,
+   "text": "your turn",
+   "mark": "yer-turn",
+   "note_vi": "Từ your đọc lướt nhẹ thành 'jər' khi đứng trước turn."
+  },
+  {
+   "unit": 10,
+   "text": "look at",
+   "mark": "loo-kat",
+   "note_vi": "Âm cuối 'k' của look nối liền sang nguyên âm đầu của at."
+  },
+  {
+   "unit": 10,
+   "text": "what's that",
+   "mark": "wha-tsat",
+   "note_vi": "Âm 's' của what's nuốt nhẹ âm 'ð' của that thành cụm nối nhanh."
+  },
+  {
+   "unit": 10,
+   "text": "good dog",
+   "mark": "goo-dog",
+   "note_vi": "Hai âm 'd' gặp nhau gộp thành một âm 'd' kéo nhẹ giữa good và dog."
+  },
+  {
+   "unit": 10,
+   "text": "little bird",
+   "mark": "li-dl-bird",
+   "note_vi": "Âm 't' trong little đọc vỗ nhẹ thành 'd' trong giọng Mỹ."
+  },
+  {
+   "unit": 11,
+   "text": "red and yellow",
+   "mark": "red-n-yel-low",
+   "note_vi": "Từ and rút gọn thành âm n nối liền giữa red và yellow."
+  },
+  {
+   "unit": 11,
+   "text": "black and white",
+   "mark": "bla-kn-white",
+   "note_vi": "Âm k cuối black nối sang âm n rút gọn của and."
+  },
+  {
+   "unit": 11,
+   "text": "blue and green",
+   "mark": "bloo-wn-green",
+   "note_vi": "Âm u cuối blue nối nhẹ bằng âm w sang âm n của and."
+  },
+  {
+   "unit": 11,
+   "text": "draw a circle",
+   "mark": "draw-wuh-sir-kuhl",
+   "note_vi": "Từ a đọc nhẹ thành uh và nối liền ngay sau draw."
+  },
+  {
+   "unit": 12,
+   "text": "all of it",
+   "mark": "aw-luh-vit",
+   "note_vi": "Âm l cuối all nối sang of đọc nhẹ là uhv rồi âm v nối tiếp sang it."
+  },
+  {
+   "unit": 12,
+   "text": "that's all",
+   "mark": "that-sawl",
+   "note_vi": "Âm s cuối that's nối trực tiếp vào nguyên âm đầu của all."
+  },
+  {
+   "unit": 12,
+   "text": "count to ten",
+   "mark": "coun-tuh-ten",
+   "note_vi": "Hai âm t ở cuối count và đầu to gộp làm một, to giảm âm thành tuh."
+  },
+  {
+   "unit": 12,
+   "text": "a lot",
+   "mark": "uh-lot",
+   "note_vi": "Từ a đọc rất nhẹ thành uh và dính liền trước lot."
+  },
+  {
+   "unit": 13,
+   "text": "wake up",
+   "mark": "way-kup",
+   "note_vi": "Âm k cuối wake nối liền sang nguyên âm u của up."
+  },
+  {
+   "unit": 13,
+   "text": "get up",
+   "mark": "ge-dup",
+   "note_vi": "Âm t cuối get đứng giữa hai nguyên âm nên đọc nhẹ thành d nối sang up."
+  },
+  {
+   "unit": 13,
+   "text": "come on",
+   "mark": "cu-mon",
+   "note_vi": "Âm m cuối come nối trực tiếp sang nguyên âm o của on."
+  },
+  {
+   "unit": 13,
+   "text": "take a bath",
+   "mark": "tay-kuh-bath",
+   "note_vi": "Âm k cuối take nối vào từ a đọc nhẹ thành uh."
+  },
+  {
+   "unit": 14,
+   "text": "pick it up",
+   "mark": "pi-ki-dup",
+   "note_vi": "Âm k nối sang it, còn âm t cuối it thành d nhẹ nối sang up."
+  },
+  {
+   "unit": 14,
+   "text": "put it down",
+   "mark": "pu-di-down",
+   "note_vi": "Âm t cuối put thành d nhẹ nối sang it, còn âm t cuối it gần như nuốt trước down."
+  },
+  {
+   "unit": 14,
+   "text": "turn around",
+   "mark": "tur-nuh-round",
+   "note_vi": "Âm n cuối turn nối liền sang âm uh đầu của around."
+  },
+  {
+   "unit": 14,
+   "text": "watch out",
+   "mark": "wa-chout",
+   "note_vi": "Âm ch cuối watch nối trực tiếp sang nguyên âm của out."
+  },
+  {
+   "unit": 15,
+   "text": "get in",
+   "mark": "ge-din",
+   "note_vi": "Âm t cuối get nằm giữa hai nguyên âm nên đọc nhẹ thành d nối sang in."
+  },
+  {
+   "unit": 15,
+   "text": "get out",
+   "mark": "ge-dout",
+   "note_vi": "Âm t cuối get đọc nhẹ thành d và nối liền sang out."
+  },
+  {
+   "unit": 15,
+   "text": "ride a bike",
+   "mark": "ry-duh-bike",
+   "note_vi": "Âm d cuối ride nối sang từ a đọc nhẹ thành uh."
+  },
+  {
+   "unit": 15,
+   "text": "go to school",
+   "mark": "go-duh-skool",
+   "note_vi": "Từ to ở giữa giảm âm nhanh thành duh hoặc tuh rất nhẹ."
+  },
+  {
+   "unit": 16,
+   "text": "look up",
+   "mark": "loo-kup",
+   "note_vi": "Âm 'k' cuối 'look' nối sang nguyên âm đầu của 'up'."
+  },
+  {
+   "unit": 16,
+   "text": "it's sunny",
+   "mark": "it-sun-ny",
+   "note_vi": "Âm 's' cuối 'it's' gộp liền vào âm 's' đầu 'sunny'."
+  },
+  {
+   "unit": 16,
+   "text": "it's snowy",
+   "mark": "it-snow-y",
+   "note_vi": "Âm 's' cuối 'it's' nối liền vào âm 's' đầu 'snowy'."
+  },
+  {
+   "unit": 16,
+   "text": "it's cold",
+   "mark": "its-col",
+   "note_vi": "Âm 'd' cuối 'cold' thường đọc rất nhẹ hoặc nuốt nhẹ khi nói nhanh."
+  },
+  {
+   "unit": 17,
+   "text": "right now",
+   "mark": "righ-now",
+   "note_vi": "Âm 't' cuối 'right' bị chặn lại không bật hơi trước 'now'."
+  },
+  {
+   "unit": 17,
+   "text": "see you later",
+   "mark": "see-ya-la-der",
+   "note_vi": "'you' rút gọn thành 'ya' và chữ 't' trong 'later' đọc mềm như 'd' kiểu Mỹ."
+  },
+  {
+   "unit": 17,
+   "text": "what time",
+   "mark": "wha-time",
+   "note_vi": "Âm 't' cuối 'what' gộp vào âm 't' đầu 'time' nên chỉ bật một lần."
+  },
+  {
+   "unit": 17,
+   "text": "time to go",
+   "mark": "time-da-go",
+   "note_vi": "'to' đọc lướt nhẹ thành 'da' khi đứng giữa 'time' và 'go'."
+  },
+  {
+   "unit": 18,
+   "text": "I'm okay",
+   "mark": "i-mo-kay",
+   "note_vi": "Âm 'm' cuối 'I'm' nối trực tiếp sang nguyên âm đầu của 'okay'."
+  },
+  {
+   "unit": 18,
+   "text": "don't worry",
+   "mark": "don-wor-ry",
+   "note_vi": "Âm 't' cuối 'don't' thường nuốt nhẹ trước âm 'w' của 'worry'."
+  },
+  {
+   "unit": 18,
+   "text": "are you okay",
+   "mark": "ar-you-wo-kay",
+   "note_vi": "Giữa 'you' và 'okay' tự nối bằng một âm lướt 'w' nhẹ."
+  },
+  {
+   "unit": 18,
+   "text": "I miss you",
+   "mark": "i-mi-shoo",
+   "note_vi": "Âm 's' cuối 'miss' gặp 'you' hay hóa mềm thành âm 'ʃ' nghe như 'mi-shoo'."
+  },
+  {
+   "unit": 19,
+   "text": "brand new",
+   "mark": "bran-new",
+   "note_vi": "Âm 'd' cuối 'brand' biến mất khi nối liền sang 'new'."
+  },
+  {
+   "unit": 19,
+   "text": "so pretty",
+   "mark": "so-pri-dy",
+   "note_vi": "Cụm 'tt' trong 'pretty' đọc mềm thành âm 'd' kiểu Mỹ."
+  },
+  {
+   "unit": 19,
+   "text": "too heavy",
+   "mark": "too-whe-vy",
+   "note_vi": "Âm 'uː' cuối 'too' trượt nhẹ sang 'heavy' thành một nhịp liền."
+  },
+  {
+   "unit": 19,
+   "text": "very good",
+   "mark": "ve-ry-goo",
+   "note_vi": "Âm 'd' cuối 'good' thường thả rất nhẹ, không bật hơi mạnh."
+  },
+  {
+   "unit": 20,
+   "text": "next to",
+   "mark": "neks-to",
+   "note_vi": "Âm 't' cuối 'next' gộp vào âm 't' đầu 'to' nên chỉ nghe một âm 't'."
+  },
+  {
+   "unit": 20,
+   "text": "in front of",
+   "mark": "in-frun-tuv",
+   "note_vi": "Âm 't' cuối 'front' nối sang 'of', đọc lướt thành 'tuv'."
+  },
+  {
+   "unit": 20,
+   "text": "right here",
+   "mark": "righ-teer",
+   "note_vi": "Âm 'h' đầu 'here' rơi nhẹ, âm 't' cuối 'right' nối sang thành 'teer'."
+  },
+  {
+   "unit": 20,
+   "text": "behind the door",
+   "mark": "be-hine-the-door",
+   "note_vi": "Âm 'd' cuối 'behind' bị nuốt nhẹ khi đứng trước 'the'."
+  },
+  {
+   "unit": 21,
+   "text": "who is it",
+   "mark": "hoo-wi-zit",
+   "note_vi": "Âm 'w' nối who với is, rồi âm 'z' của is nối liền sang it."
+  },
+  {
+   "unit": 21,
+   "text": "what is it",
+   "mark": "wha-di-zit",
+   "note_vi": "Âm 't' trong what thành âm vỗ nhẹ 'd' nối sang is, rồi nối tiếp sang it."
+  },
+  {
+   "unit": 21,
+   "text": "I don't know",
+   "mark": "i-dun-no",
+   "note_vi": "Âm 't' của don't rơi mất, don't know rút gọn nghe như dunno."
+  },
+  {
+   "unit": 21,
+   "text": "what else",
+   "mark": "wha-dels",
+   "note_vi": "Âm 't' cuối what thành âm vỗ nhẹ 'd' và nối liền sang else."
+  },
+  {
+   "unit": 22,
+   "text": "do you want",
+   "mark": "dya-want",
+   "note_vi": "Do you nói nhanh rút gọn thành âm nhẹ dya trước want."
+  },
+  {
+   "unit": 22,
+   "text": "give me",
+   "mark": "gim-me",
+   "note_vi": "Âm 'v' của give nuốt vào âm 'm' của me, nghe gọn thành gimme."
+  },
+  {
+   "unit": 22,
+   "text": "take it",
+   "mark": "tay-kit",
+   "note_vi": "Âm 'k' cuối take nối liền sang nguyên âm của it."
+  },
+  {
+   "unit": 22,
+   "text": "get it",
+   "mark": "ge-dit",
+   "note_vi": "Âm 't' giữa hai nguyên âm thành âm vỗ nhẹ 'd', nối liền get với it."
+  },
+  {
+   "unit": 23,
+   "text": "I love it",
+   "mark": "i-lu-vit",
+   "note_vi": "Âm 'v' cuối love nối trực tiếp sang nguyên âm của it."
+  },
+  {
+   "unit": 23,
+   "text": "I like it",
+   "mark": "i-ly-kit",
+   "note_vi": "Âm 'k' cuối like nối liền sang nguyên âm của it."
+  },
+  {
+   "unit": 23,
+   "text": "I don't like",
+   "mark": "i-don-like",
+   "note_vi": "Âm 't' cuối don't thường được giữ nhẹ hoặc nuốt trước âm 'l' của like."
+  },
+  {
+   "unit": 23,
+   "text": "not bad",
+   "mark": "na-bad",
+   "note_vi": "Âm 't' cuối not bị chặn lại không bật hơi trước âm 'b' của bad."
+  },
+  {
+   "unit": 24,
+   "text": "let me",
+   "mark": "lem-me",
+   "note_vi": "Âm 't' cuối let nuốt vào âm 'm' của me, nghe gọn như lemme."
+  },
+  {
+   "unit": 24,
+   "text": "can you",
+   "mark": "kan-ya",
+   "note_vi": "You nói nhanh giảm âm thành ya và nối liền sau can."
+  },
+  {
+   "unit": 24,
+   "text": "wait for me",
+   "mark": "way-fer-me",
+   "note_vi": "Âm 't' cuối wait bị chặn nhẹ và for giảm âm thành fer."
+  },
+  {
+   "unit": 24,
+   "text": "of course",
+   "mark": "uv-kors",
+   "note_vi": "Of giảm âm nhẹ thành uv và dính liền vào course."
+  },
+  {
+   "unit": 25,
+   "text": "listen to me",
+   "mark": "li-sen-ta-me",
+   "note_vi": "Âm 't' trong listen câm và to nói nhanh giảm âm thành ta."
+  },
+  {
+   "unit": 25,
+   "text": "open your book",
+   "mark": "o-pen-yer-buk",
+   "note_vi": "Your trong câu nói tự nhiên giảm âm nhẹ thành yer."
+  },
+  {
+   "unit": 25,
+   "text": "write your name",
+   "mark": "ry-cher-naym",
+   "note_vi": "Âm 't' cuối write gặp âm 'j' của your biến thành âm 'ch', nối liền như cher."
+  },
+  {
+   "unit": 25,
+   "text": "good work",
+   "mark": "gud-werk",
+   "note_vi": "Âm 'd' cuối good chặn nhẹ không bật mạnh khi chuyển sang work."
+  },
+  {
+   "unit": 26,
+   "text": "go to work",
+   "mark": "go-da-work",
+   "note_vi": "Từ 'to' đọc lướt nhẹ thành 'da' và nối liền giữa 'go' với 'work'."
+  },
+  {
+   "unit": 26,
+   "text": "it's open",
+   "mark": "it-so-pen",
+   "note_vi": "Âm 's' cuối 'it's' nối mượt sang nguyên âm đầu của 'open'."
+  },
+  {
+   "unit": 26,
+   "text": "pay for it",
+   "mark": "pay-fo-rit",
+   "note_vi": "Âm 'r' cuối 'for' nối liền sang nguyên âm của 'it' thành 'rit'."
+  },
+  {
+   "unit": 26,
+   "text": "too expensive",
+   "mark": "too-wek-spen-siv",
+   "note_vi": "Âm tròn môi cuối 'too' nối sang 'expensive' bằng âm lướt nhẹ 'w'."
+  },
+  {
+   "unit": 27,
+   "text": "take a rest",
+   "mark": "tay-ka-rest",
+   "note_vi": "Âm 'k' cuối 'take' nối sang 'a' nghe liền thành 'ka'."
+  },
+  {
+   "unit": 27,
+   "text": "have a cold",
+   "mark": "ha-va-cold",
+   "note_vi": "Âm 'v' cuối 'have' nối sang 'a' nghe liền thành 'va'."
+  },
+  {
+   "unit": 27,
+   "text": "have a fever",
+   "mark": "ha-va-fee-ver",
+   "note_vi": "Âm 'v' cuối 'have' nối mượt sang 'a' trước khi sang 'fever'."
+  },
+  {
+   "unit": 27,
+   "text": "see a doctor",
+   "mark": "see-ya-doc-ter",
+   "note_vi": "Âm 'i' cuối 'see' nối sang 'a' bằng âm lướt nhẹ 'j' nghe như 'ya'."
+  },
+  {
+   "unit": 28,
+   "text": "what do you think",
+   "mark": "wha-da-ya-think",
+   "note_vi": "Cụm 'what do you' rút gọn và nối nhanh thành 'wha-da-ya'."
+  },
+  {
+   "unit": 28,
+   "text": "let me think",
+   "mark": "lem-me-think",
+   "note_vi": "Âm 't' cuối 'let' nuốt vào 'm' của 'me', nghe tự nhiên như 'lem-me'."
+  },
+  {
+   "unit": 28,
+   "text": "don't forget",
+   "mark": "don-for-get",
+   "note_vi": "Âm 't' cuối 'don't' thường được nuốt nhẹ trước phụ âm 'f' của 'forget'."
+  },
+  {
+   "unit": 28,
+   "text": "good idea",
+   "mark": "goo-di-de-a",
+   "note_vi": "Âm 'd' cuối 'good' nối liền sang nguyên âm đầu của 'idea'."
+  },
+  {
+   "unit": 29,
+   "text": "not yet",
+   "mark": "na-chet",
+   "note_vi": "Âm 't' cuối 'not' gặp 'j' đầu 'yet' hòa thành âm 'ch' nghe như 'na-chet'."
+  },
+  {
+   "unit": 29,
+   "text": "right away",
+   "mark": "ry-da-way",
+   "note_vi": "Âm 't' cuối 'right' nối sang nguyên âm đầu 'away' biến thành âm 'd' nhẹ."
+  },
+  {
+   "unit": 29,
+   "text": "next time",
+   "mark": "neks-time",
+   "note_vi": "Âm 't' cuối 'next' gộp chung với 't' đầu 'time', chỉ bật một lần."
+  },
+  {
+   "unit": 29,
+   "text": "last night",
+   "mark": "las-night",
+   "note_vi": "Âm 't' cuối 'last' thường lược nhẹ trước phụ âm 'n' của 'night'."
+  },
+  {
+   "unit": 30,
+   "text": "how about",
+   "mark": "how-wa-bout",
+   "note_vi": "Âm tròn môi cuối 'how' nối sang 'about' bằng âm lướt 'w' nghe như 'wa'."
+  },
+  {
+   "unit": 30,
+   "text": "or else",
+   "mark": "o-rels",
+   "note_vi": "Âm 'r' cuối 'or' nối liền sang nguyên âm đầu của 'else' thành 'rels'."
+  },
+  {
+   "unit": 30,
+   "text": "for sure",
+   "mark": "fer-shur",
+   "note_vi": "Từ 'for' đọc lướt nhẹ thành 'fer' và nối nhanh sang 'sure'."
+  },
+  {
+   "unit": 30,
+   "text": "good point",
+   "mark": "goo-point",
+   "note_vi": "Âm 'd' cuối 'good' thường ngắt nhẹ hoặc nuốt trước âm môi 'p' của 'point'."
+  }
+ ]
+}

@@ -1,0 +1,643 @@
+{
+ "unit": 40,
+ "title": "Where Does the Rain Go?",
+ "kind": "Nature",
+ "names": [],
+ "keys": [
+  "Rain runs off roads",
+  "Puddles dry up",
+  "Soil takes in water",
+  "Roots take up water",
+  "Streams rise after storms",
+  "Animals find calmer water",
+  "Wetlands hold extra water",
+  "Rain gardens catch water"
+ ],
+ "journal": [
+  "Day 1. Describe what happens to rain when it lands on a roof, a road, or a patch of grass.",
+  "Day 2. Think of a street you drive on for work in your city. What do you notice there after heavy rain?",
+  "Day 3. Describe how the stream changes during a storm. Where might a small fish go?",
+  "Day 4. Write about a rainy drive at work in your city. Did you change your route or the way you drove? What made you decide?"
+ ],
+ "opinion": [
+  "Do you think a city street is a good place to watch what rain does? Why?",
+  "Do you think it's worth leaving small patches of grass beside sidewalks? Why?",
+  "Do you think people would drop less litter if they saw where it went after a storm? Why?",
+  "Do you think a city should keep some land beside a river open for floodwater? Why?"
+ ],
+ "summary_prompt": "Summarize the whole book in your own words, following the rain from a city street to a river and back to a city garden.",
+ "model_summary": "When rain falls on a city, it runs off roofs and along roads. Some of it makes puddles that dry up when the water goes back into the air. Rain that lands on grass can sink into tiny spaces in the soil. Plant roots take up some of this water. After a storm, water from many streets can reach the same stream. The stream rises and moves faster, carrying dirt and litter with it. Small fish and insects can find places where the water is calmer. Farther down, the stream joins a river. If the river gets high enough, it can spread into wet land beside it. That land can hold some of the extra water for a while. In the city, a low rain garden can catch water from a roof or sidewalk and give it time to sink into the ground.",
+ "chapters": [
+  {
+   "id": "s5-u40-c1",
+   "n": 1,
+   "title": "A Race Down the Street",
+   "pages": [
+    {
+     "text": "The first drop hits the back of your hand. It's cold enough to make you look up. The next one leaves a dark spot on the sidewalk. Then there are too many spots to count.\n\"Under the roof!\" your friend calls.\nYou make it to the little bit of roof over a closed shop door. Across the street, rain hits the tops of parked cars and jumps back up. The road changes from light gray to dark gray. You can still see a bright piece of sky at the end of the street, but right here the rain is coming down hard.\n\"Think it'll be over soon?\" your friend asks.\n\"I hope so. My socks are already wet.\"\nThe two of you move back to make room for someone else under the roof. From where you stand, you can see both the road and a small patch of grass beside it. Two drops fall almost side by side. One lands on the road. The other lands in the grass. They start out only a step apart, but the ground sends them in different directions."
+    },
+    {
+     "text": "The drop on the road hits hard and breaks into smaller drops. Then more rain falls, and soon the water is all mixed together. You'd have a hard time picking out that first drop now. But you can follow the thin line of water it joined.\nAt first, the line is no wider than your finger. Then water from farther up the street joins it. Water falls off a roof and crosses the sidewalk to the road. The line grows wide enough to carry a little brown leaf.\n\"Look at that leaf go,\" your friend says.\nYou watch it turn once, get stuck against a stone, and break free when more water comes down. The leaf moves toward the side of the road. The water takes the same path. The road is a little higher in the middle, so water runs toward its sides.\nAt the edge, the water meets the curb, the raised edge of the sidewalk. It can't easily go up and over, so it turns and follows the curb down the street. Now you can hear it over the sound of the rain."
+    },
+    {
+     "text": "At the corner, there's a metal cover with long, narrow holes. It's called a grate. Water slips through the holes and falls out of sight. You can hear it below the street even after the rain grows quiet.\n\"So where does it go from there?\" your friend asks.\nYou can't see the whole path from the corner. In many cities, pipes under the street carry rainwater away. Some of those pipes lead to a stream. Water that fell on a roof or road can end up in the same stream as water from streets you can't see from here.\nBut some of the water from the road has come to a stop close to where it fell. The road has a low spot, and water has filled it. If you've ever stepped in a puddle that looked too small to get your foot wet, you know how well a low spot can hide its depth.\nYour friend bends down to look. In the puddle, a piece of sky shakes each time a drop falls. Then the last few drops hit, and the sky in the water goes still."
+    },
+    {
+     "text": "By the time you step out from under the roof, the shower is over. The sun comes out, and you can feel it on your arms. You walk down to the corner and back. The puddle is still there. You go inside for a while. When you come back out later, there's only a small wet spot where the puddle was.\n\"Did it all go down that hole?\" your friend asks.\n\"Some water did. But look. The road between here and the hole is dry.\"\nWater can leave a puddle right from its surface. Tiny bits of water move from the surface into the air. In the air, the water is a gas called water vapor. You can't see it, but it's there, mixed with the air around you.\nWe say the water *evaporates* when it changes into a gas. That can happen even on a cool day. Warmth from the sun usually helps it happen faster. A little wind can help, too. It moves the wet air just above the puddle away, and more water can escape into the air in its place."
+    },
+    {
+     "text": "What about the drop that landed in the grass? While the water on the road was picking up speed, this drop hit a blade of grass. For a moment it hung from the green tip. Then the blade bent and the drop fell to the ground.\nWhen you look down at the grass later, you can still see little drops holding on. You touch one, and your finger comes away wet. Your friend parts the grass so you can see the dark ground under it.\n\"It's wet down here, too,\" your friend says.\nWater can go into the soil through tiny spaces. There's no need for it to find a big hole like the one under the grate. The spaces in the soil are so small that you may see the water disappear without seeing where it went.\nOn this street, the hard surface of the road gives most of the rain little room to get in. In the grass, some of it has a way down. The two drops landed close together, but one joined water racing down the street while the other slipped into the ground."
+    },
+    {
+     "text": "You go back to the low spot in the road. Your friend puts one shoe where the puddle was and looks down.\n\"I could've done that an hour ago,\" your friend says. \"I'd just have a wet shoe.\"\nYou look up the street. A little while ago, there was water moving along the curb. Now the only sign of it is the brown leaf, lying flat beside the grate. The water that carried it has moved on. Some of the water that stayed in the puddle has joined the air. And under the grass, the ground is still wet.\nNext time it rains, you can watch the same thing from a door or window. Pick one spot where water is moving and one spot where it's standing still. Watch where the moving water goes. When the rain ends, look again at the water that stayed. Where is its edge now? Can you see any wet ground around it? Then find a patch of grass. From where you stand, it may already look dry. Down among the roots, there's more of the story to follow."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "sidewalk",
+     "def": "A path beside a road where people walk."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the road and the path beside it."
+    },
+    {
+     "word": "grate",
+     "def": "A cover with holes that let water through."
+    },
+    {
+     "word": "puddle",
+     "def": "A small pool of water on the ground."
+    },
+    {
+     "word": "shower",
+     "def": "Rain that falls for a short time."
+    },
+    {
+     "word": "vapor",
+     "def": "Water in the air as a gas you can't see."
+    },
+    {
+     "word": "evaporates",
+     "def": "Changes from water you can touch into a gas in the air."
+    },
+    {
+     "word": "blade",
+     "def": "One long, narrow leaf of grass."
+    },
+    {
+     "word": "soil",
+     "def": "The loose earth where plants grow."
+    }
+   ],
+   "read_aloud": "At first, the line is no wider than your finger. Then water from farther up the street joins it. Water falls off a roof and crosses the sidewalk to the road. The line grows wide enough to carry a little brown leaf.\n\"Look at that leaf go,\" your friend says.",
+   "questions": [
+    {
+     "q": "Where do the two drops land?",
+     "choices": [
+      "On the road and in the grass",
+      "On a roof and a car",
+      "In a stream and a pipe",
+      "On a leaf and a shoe"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What makes water move toward the sides of the road?",
+     "choices": [
+      "Cars push it there",
+      "The wind blows it there",
+      "The road is higher in the middle",
+      "The curb pulls it there"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happens when water reaches the grate?",
+     "choices": [
+      "It waits in a puddle",
+      "It falls through the holes",
+      "It runs up the road",
+      "It jumps over the curb"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens when water from a puddle evaporates?",
+     "choices": [
+      "It turns into ice",
+      "It fills a pipe",
+      "It sinks into the road",
+      "It becomes a gas in the air"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How does rainwater get into the soil?",
+     "choices": [
+      "Through tiny spaces",
+      "Through plant leaves",
+      "Along the curb",
+      "Over the roof"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "A sudden shower",
+    "Two drops land",
+    "Water follows the curb",
+    "Water through the grate",
+    "The puddle gets smaller",
+    "Water enters the soil"
+   ],
+   "dictation": [
+    "Across the street, rain hits the tops of parked cars and jumps back up.",
+    "Water slips through the holes and falls out of sight.",
+    "Water can go into the soil through tiny spaces."
+   ]
+  },
+  {
+   "id": "s5-u40-c2",
+   "n": 2,
+   "title": "Under the Grass",
+   "pages": [
+    {
+     "text": "Remember the two drops from the last chapter? One landed on the road and joined the water running down the street. The other landed in a patch of grass. That second drop is the one we'll follow today.\nIt sits for a moment on a blade of grass. Another drop hits the same blade, and the two roll off together. They land at the foot of the grass, where the ground is dark and soft. A moment later, there's no drop to see.\n\"Where did it go?\" you ask.\n\"Put your finger right there,\" says your friend.\nYou touch the ground. It's wet. When you lift your finger, a little soil sticks to it.\nIt's easy to see water move when it runs down a street. Here, some of the action is going on under your feet. To follow the water any farther, you would have to be small enough to stand between two bits of soil. Down there, a space that looks like nothing from above is big enough for water to pass through.\nPick up a little soil and let it fall from your hand. It breaks into pieces. Some are so small you can hardly see them. One tiny piece is called a grain. When those pieces sit together on the ground, there are little spaces between them. Before the rain, some of those spaces held air."
+    },
+    {
+     "text": "Now water slips into one space and then into another. Some spaces are wide enough for water to move through easily. Other spaces are so small that the water moves through them much more slowly. Some water stays close to the surface. Some makes its way deeper into the ground.\nThen what happened to our drop? It mixed with water from other drops. You couldn't pick it out again, even if you could see right through the ground. But you can still follow the water it joined.\nOn the street, you could watch the water move away. Here, you can look for a different clue. Break open a bit of ground and see how far down the dark, wet soil goes.\nThe next day, you come back with your friend. The tops of the grass blades are dry. Near the edge of the patch, you lift a small piece of soil with a stick. Thin white lines hang from it.\n\"I thought grass was just the green part,\" you say.\n\"That's the part we usually see,\" your friend says. \"Those white lines are roots.\""
+    },
+    {
+     "text": "Some of the rainwater is still there, in spaces the roots can reach. Even after water has moved deeper, a thin layer of it can stay on the little pieces of soil. The ground may feel wet without having enough water in it to drip when you pick it up.\nGrass can take in water through its roots. The water moves up through the plant and reaches the blades. Some of it can later go back into the air from the blades.\nA bit of yesterday's rain might be moving through the grass as you stand there. You set the piece of soil back in place and press it down gently with your hand.\nA few days later, rain comes down so hard you can hear it from inside. From your window, you watch the patch of grass. At first, the rain seems to go straight into the ground. Then a bright spot appears between the grass blades. It gets wider until several blades are standing in a puddle.\n\"Look at that,\" your friend says. \"I thought the grass would drink it all.\""
+    },
+    {
+     "text": "\"Maybe it's coming down too fast,\" you say.\nThink about pouring water into a pot with a small hole in the bottom. If you pour slowly, water can leave through the hole as fast as you add it. Pour faster, and water builds up in the pot even while some is getting out.\nSomething like that can happen on the grass. Water is still finding its way into the soil, but new rain is arriving faster than the ground can take it in. The extra water gathers in a low spot. If it gets deep enough, some can spill out of that spot and run across the grass.\nWhen the rain lets up, you and your friend go outside. The puddle is widest near the corner where people cut across the grass on their way down the street. There's a narrow path there. You can see bits of grass along its edges, but the middle is mostly bare.\nYour friend pushes a stick into the ground beside the path. It goes in easily. In the middle of the path, the stick barely goes in at all."
+    },
+    {
+     "text": "\"Everybody steps right here,\" you say.\nAll those feet have pressed the soil together. When soil is packed tightly, it often has fewer large spaces for water to move through. Rain can take longer to soak in there. The ground can also take in new rain more slowly when many of its spaces are already full of water.\nYou look back at the part of the patch where hardly anyone walks. There's a little puddle there, too. That spot is lower than the ground around it. Even a small dip can catch water that runs down from both sides.\nYou pick a blade of grass at the edge of the puddle to watch. The bottom of the blade is under water. By the time you come back after lunch, the water has pulled away from it. Only the middle of the puddle is left. You can see a small brown leaf lying flat on the bottom.\n\"Is the water still going down?\" your friend asks.\n\"Some of it is,\" you say. \"Feel the ground here.\"\nYour friend touches the spot where the water used to reach. The soil is still damp. Some water from the puddle has gone into the ground. Some may also have gone back into the air, just like water from the puddle on the street in the last chapter.\nAs you head home, you see a thin line of water moving from the grass toward the curb. The water under the grass will be harder to follow. The wet soil tells you where some of it went. You can follow the rest with your eyes as it slips over the curb and joins the water from the street."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "grain",
+     "def": "A very small piece of something, like a bit of sand."
+    },
+    {
+     "word": "roots",
+     "def": "Parts of a plant that usually grow under the ground and take in water."
+    },
+    {
+     "word": "layer",
+     "def": "An amount of something that lies over or under something else."
+    },
+    {
+     "word": "packed",
+     "def": "Pressed close together, with little space between the pieces."
+    },
+    {
+     "word": "soak in",
+     "def": "Go into something a little at a time, as water does."
+    },
+    {
+     "word": "damp",
+     "def": "A little wet."
+    }
+   ],
+   "read_aloud": "Something like that can happen on the grass. Water is still finding its way into the soil, but new rain is arriving faster than the ground can take it in. The extra water gathers in a low spot. If it gets deep enough, some can spill out of that spot and run across the grass.",
+   "questions": [
+    {
+     "q": "Where did the second drop land?",
+     "choices": [
+      "On a roof",
+      "On the road",
+      "On a blade of grass",
+      "On a brown leaf"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does water move into the ground?",
+     "choices": [
+      "Through spaces in the soil",
+      "Along the tops of leaves",
+      "Over the curb",
+      "Through the air"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which part of grass takes in water from the soil?",
+     "choices": [
+      "The tips",
+      "The dry blades",
+      "The seeds",
+      "The roots"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did a puddle form during the hard rain?",
+     "choices": [
+      "The grass grew taller",
+      "Rain fell faster than the soil could take it in",
+      "The air got warmer",
+      "The ground rose"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why can water take longer to go into the path?",
+     "choices": [
+      "Leaves cover the path",
+      "The path gets more sun",
+      "Feet press the soil together",
+      "The grass is taller there"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "A drop lands",
+    "Spaces in the soil",
+    "Roots take in water",
+    "Hard rain makes puddles",
+    "Feet press soil together",
+    "The puddle gets smaller"
+   ],
+   "dictation": [
+    "They land at the foot of the grass, where the ground is dark and soft.",
+    "Grass can take in water through its roots.",
+    "The extra water gathers in a low spot."
+   ]
+  },
+  {
+   "id": "s5-u40-c3",
+   "n": 3,
+   "title": "A Stream After the Storm",
+   "pages": [
+    {
+     "text": "The rain had stopped by the time my friend and I reached the bridge. We stopped in the middle, where we could look down at the stream. Yesterday we could see the stones at the bottom. Today the water was brown, and a stick went under the bridge so fast that we had to cross to the other side to see it come out.\n“Was it this loud yesterday?” my friend asked.\n“Yesterday we could hear each other,” I said.\nWe both laughed, then leaned a little closer to hear what the other was saying. The stream usually made a soft sound as it went over the stones. Now it was so high that we could see only the top of the big rock in the middle.\nI thought about the drop that had landed on the road when the rain began. It had joined other drops at the curb. By now it could be down there in the brown water, already past our bridge. And the road we’d walked down was just one of several streets near the stream."
+    },
+    {
+     "text": "From the bridge we could see the open end of a pipe. Water was still pouring from it into the stream. During the storm, water had run along the curb on our street. Some of it fell through a grate into a drain. From there, it could travel through pipes under the street.\n“Does all this come from our street?” my friend asked.\nI pointed farther up the stream. There was another pipe, with water coming out of that one, too. Around the next turn there were more streets. Rain that fell on those streets could reach the same stream. Some water also ran down the hill beside us and went straight in.\nWater from several streets can reach the stream at the same time. All that extra water needs room. When water comes in faster than it can move away, the stream gets deeper and spreads out at the sides. That was why the rock we knew so well looked so small. Most of it was under water. Even the grass that usually grew beside the stream was wet and flat."
+    },
+    {
+     "text": "Something white came down the stream. For a second I thought it was a bird sitting on the water. Then it turned over, and I saw that it was a paper cup. It went around the big rock and was gone.\n“It could have come from any of those streets,” my friend said.\nThe cup was litter. On a dry day, it might have stayed where it fell. In the storm, water running down a street could pick it up and carry it away. We saw a bit of plastic go by next. There was dirt in the water, too. Some had washed in from the land, and some had come from the sides and bottom of the stream. Fast water can pick up and carry bits of dirt that would settle to the bottom in slow water. Those little bits helped turn the stream brown.\nA small branch came down the middle. Then a leaf came by close to the bank. I watched the branch go under the bridge while the leaf was still right beside us. The water didn’t move at the same speed everywhere."
+    },
+    {
+     "text": "We followed the leaf with our eyes. Near the bank, it turned behind a rock and went around in a small circle. Out in the middle, the current was strong. Behind that rock, the leaf took so long to go past that my friend had time to tie a shoe and look down again.\n“If I were a fish, I’d go there,” my friend said.\nA small fish may have trouble staying in one place when the water moves fast. In a spot where the current is weaker, the fish can stay there without swimming so hard. Behind a big rock or close to the bank, the water may move more slowly. Some insects that live in the stream can find slow water between stones or close to the bottom. Some hold on to stones while the water passes over them.\nWe couldn’t see any fish in the brown water. But we could see where the moving water slowed down. The leaf went around once more. Then it slipped out from behind the rock, caught the faster current, and went under the bridge."
+    },
+    {
+     "text": "We came back the next afternoon. The stream had gone down. We could see most of the big rock again, and on our side a narrow strip of wet stones showed along the bank. My friend pointed at a low branch on a tree beside the stream. A line of wet leaves hung from it, about as high as my knee. The leaves were the kind we’d seen floating past the day before.\n“How did they get up there?” my friend asked.\n“Think about where the water was yesterday,” I said.\nWhile the stream was high, leaves floated into the low branches. Some leaves caught there and stayed when the water went down. Now they were hanging in the air. They showed that the water had reached at least that high in that spot.\nWe looked along the bank and found more leaves caught in the grass. A little higher up, the grass stood straight. Lower down, the grass lay flat, with its tops all pointing the way the stream flowed. There was a thin line of mud on some of the stones."
+    },
+    {
+     "text": "We went back to the middle of the bridge. This time we could talk in our usual voices. Near the bank, the water was clear enough to see a small fish. It held almost still behind a stone. Every now and then it moved its tail. A little way beyond it, the water was moving fast enough to carry a leaf past before I could point it out.\n“I used to look at the water and see just one stream,” my friend said. “Now I keep looking for the slow places.”\nI looked back at the pipe. A little water was still coming out. I could picture it running along a curb, falling through a grate, and going under a street where people were walking home. Out here it joined water from other streets and from the hill. The stream was still carrying it all away.\n“Where does it go from here?” my friend asked.\n“Into the river,” I said. We stood for a little longer and watched the water go around the bend."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "stream",
+     "def": "A small river."
+    },
+    {
+     "word": "storm",
+     "def": "A time of very bad weather, often with heavy rain or strong wind."
+    },
+    {
+     "word": "drain",
+     "def": "An opening that lets water run away."
+    },
+    {
+     "word": "litter",
+     "def": "Trash people leave on the ground or in the water."
+    },
+    {
+     "word": "bank",
+     "def": "The land along the side of a river or stream."
+    },
+    {
+     "word": "branch",
+     "def": "A part of a tree that grows out from its main part."
+    },
+    {
+     "word": "current",
+     "def": "The flow of water as it moves in one direction."
+    },
+    {
+     "word": "insects",
+     "def": "Small animals with six legs, such as ants and flies."
+    },
+    {
+     "word": "mud",
+     "def": "Soft, wet dirt."
+    }
+   ],
+   "read_aloud": "Water from several streets can reach the stream at the same time. All that extra water needs room. When water comes in faster than it can move away, the stream gets deeper and spreads out at the sides. That was why the rock we knew so well looked so small.",
+   "questions": [
+    {
+     "q": "Why did the stream rise during the storm?",
+     "choices": [
+      "A rock fell in.",
+      "Water came in faster than it left.",
+      "Leaves covered the water.",
+      "Water sank into the hill."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the friends see the fast water carry past the big rock?",
+     "choices": [
+      "A shoe",
+      "A bird",
+      "A fish",
+      "A paper cup"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where can a small fish find slower water?",
+     "choices": [
+      "Behind a rock",
+      "Above the bridge",
+      "On the street",
+      "In the fastest current"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the leaves caught in the low branches show?",
+     "choices": [
+      "When the wind stopped",
+      "Where the fish fed",
+      "How high the water had reached",
+      "Which street the water came from"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does the stream go after it passes the bridge?",
+     "choices": [
+      "Into a river",
+      "Onto the bridge",
+      "Up the hill",
+      "Back into the pipe"
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Water from several streets",
+    "The stream rises",
+    "Fast water carries litter",
+    "Fish and insects shelter",
+    "Leaves mark high water",
+    "Water reaches the river"
+   ],
+   "dictation": [
+    "Water from several streets can reach the stream at the same time.",
+    "Some leaves caught there and stayed when the water went down.",
+    "Yesterday we could see the stones at the bottom."
+   ]
+  },
+  {
+   "id": "s5-u40-c4",
+   "n": 4,
+   "title": "Room for the River",
+   "pages": [
+    {
+     "text": "It has rained for three days. On the fourth morning, the rain stops. You and a friend walk down to the bridge to see the stream. Last time you came, you could see the tops of three flat rocks in the middle. Today you can see only one. Water breaks around it and runs on.\n\"Let's see where it goes,\" your friend says.\nYou follow the path beside the stream. It takes you past the last houses and down a long hill. At the bottom, the stream meets a river. For a few steps, you can see a line in the water. The stream is brown from the dirt it picked up in the storm. The river is a little less brown. Then the line breaks up, and before long you can't tell which water came from the stream.\nThis is only one of the streams that feed the river. Some come from streets like yours. Others come down from hills you can't see from here. After days of rain, they all bring more water than usual.\nThe path goes up a little. From there you can see across the river to a wide, flat field. At least, it looked like a field the last time you were here. Now there is water between the trees, and only the tops of the low plants stick out."
+    },
+    {
+     "text": "\"Is all that the river?\" your friend asks.\n\"See that line of trees? I think the bank is somewhere under them.\"\nYou watch a leaf go past the trees. In the main part of the river, it moves fast. Then it turns with the water and slips out over the flat land. It slows down there. You can follow it with your eyes until it comes to rest against a plant.\nAs the river rose, it reached the top of its bank. Then water began to run over the bank and across the low ground. When water covers land that is usually dry, we call it a flood. Here, some of the land beside the river was wet even before the water rose. The two of you take the path toward it.\nThe path ends at a wooden walk that stands above the ground. You step onto it and look down. On one side, there is brown water. On the other, you can see dark soil with little pools here and there. Tall plants called reeds grow in thick groups. When the wind blows, their tops brush against one another."
+    },
+    {
+     "text": "This is a wetland. The ground here stays wet for much of the year, even when the river is low. In some spots, the water is shallow enough for you to see a fallen leaf lying flat on the bottom. In other spots, the ground looks dry until you see water shine around the feet of the plants.\nYour friend points under the wooden walk. \"Did that leaf just jump?\"\nYou both lean over. Two round eyes are just above the water. For a moment, they stay quite still. Then a frog pushes off with its back legs and slips between the reeds. A few small rings spread across the water. The two of you wait, but the frog stays out of sight.\nFarther along the wooden walk, you hear another frog before you see it. It calls three times. A frog across the water calls back. Then both go quiet, and you can hear the little sounds of water moving through the plants again.\nA frog can find plenty to eat here. Small insects move on the water and climb the wet plants. From a low leaf, a frog can wait for one to come close. The thick plants also give frogs shelter. A hungry bird may walk right past a frog that's hiding there."
+    },
+    {
+     "text": "Then your friend touches your arm. \"Look. By that tree.\"\nA tall gray bird is standing in the shallow water. It has long legs and a long neck. It's a heron. For a while it stands so still that the water around its legs goes smooth. Then its head shoots down. When it lifts its head again, a small fish shines in its mouth. One quick move and the fish is gone.\n\"I thought it was looking at us,\" your friend says.\n\"So did I.\"\nAt the end of the walk, you stop beside a post that holds up the wooden boards. The water is high enough to cover the bottom of the post. A little leaf goes by, so slowly that you have to watch it for a few seconds to be sure it is moving.\nOut in the river, water is still moving fast. Here it has spread out. Some of it sits in low places among the plants. Some moves slowly between the reeds. Where the soil has room for more water, some of it can soak in. But much of the ground is already wet, so pools can stay well after the rain stops."
+    },
+    {
+     "text": "\"Will all this go back to the river?\" your friend asks.\n\"Some of it will. Those little pools might be here for days.\"\nWhen the river goes down, water that can flow back does. Water in low spots may stay there for a while. Some of it goes back into the air. For now, the wetland is giving some of the extra river water a place to stay.\nYou come back two days later. This time you can see the riverbank beneath the line of trees. Across the flat land, the water has pulled back from the foot of one tree. Bits of leaf and grass are caught against it, a little above the ground. They show where the water reached.\nAt the wooden walk, your friend stops by the same post. \"Look how much of it we can see now.\"\nThere's a dark mark on the wood where the water was. Below it, a small pool still reaches the post. You look for the frog that jumped, but the only thing you see moving is a tiny insect on the water. Then a frog calls from deep in the reeds. A second one calls from farther away.\nOn the way home, you cross the bridge again. All three flat rocks are back in sight. Water still runs between them and heads down the hill. Some of the rain that came this way has already gone farther down the river. Some is still in the quiet pools you just left."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "flood",
+     "def": "A time when water covers land that is usually dry."
+    },
+    {
+     "word": "reeds",
+     "def": "Tall plants like grass that grow in or near water."
+    },
+    {
+     "word": "wetland",
+     "def": "Land where the ground stays wet for much of the year."
+    },
+    {
+     "word": "shallow",
+     "def": "With only a little water between the top and the bottom."
+    },
+    {
+     "word": "frog",
+     "def": "A small animal with strong back legs for jumping, often found near water."
+    },
+    {
+     "word": "shelter",
+     "def": "A place to stay safe or hide."
+    },
+    {
+     "word": "heron",
+     "def": "A tall bird with long legs and a long neck that often catches fish."
+    },
+    {
+     "word": "riverbank",
+     "def": "The land right beside a river."
+    }
+   ],
+   "read_aloud": "A tall gray bird is standing in the shallow water. It has long legs and a long neck. It's a heron. For a while it stands so still that the water around its legs goes smooth. Then its head shoots down. When it lifts its head again, a small fish shines in its mouth.",
+   "questions": [
+    {
+     "q": "Where does the stream go at the bottom of the hill?",
+     "choices": [
+      "Into a garden",
+      "Into a river",
+      "Under a house",
+      "Into a lake"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does river water reach the flat land?",
+     "choices": [
+      "It falls from trees.",
+      "It comes up through rocks.",
+      "It runs down the path.",
+      "It rises over the bank."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How do the reeds help the frog?",
+     "choices": [
+      "They give it a place to hide.",
+      "They carry it down the river.",
+      "They keep insects away.",
+      "They make the water move faster."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the heron catch?",
+     "choices": [
+      "A leaf",
+      "A frog",
+      "A small fish",
+      "A flying insect"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What shows how high the water reached by the wooden walk?",
+     "choices": [
+      "A flat rock",
+      "A dark mark on a post",
+      "A group of reeds",
+      "A small fish"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Stream meets the river",
+    "Water crosses the bank",
+    "Wet ground and reeds",
+    "Frogs hide and call",
+    "Heron catches a fish",
+    "Extra water stays awhile"
+   ],
+   "dictation": [
+    "At the bottom, the stream meets a river.",
+    "When the river goes down, water that can flow back does.",
+    "Farther along the wooden walk, you hear another frog before you see it."
+   ]
+  },
+  {
+   "id": "s5-u40-c5",
+   "n": 5,
+   "title": "A Garden for Rain",
+   "pages": [
+    {
+     "text": "The first drops hit the steps just as Mai and Ben came out of the library. Ben pulled his book out from under his arm and held it over his head.\n“You could stand under the roof,” Mai said.\n“Oh. Right.” He took two steps back and checked his book. “I only got the duck wet.”\nThere was a duck on the cover. Mai was about to ask why he had picked a book about ducks when she heard water hitting stones.\nBeside the steps, a pipe came down from the roof. It was a downspout. At the bottom, water came out over a bed of small stones called gravel. Then it ran into a garden.\n“Look at that,” Ben said. “They’re watering the plants from the roof.”\nMai leaned over the low wall beside the steps. The plants in the middle of the garden grew lower than the ones along the edge. Even the ground in the middle was lower.\nShe had walked past this spot all summer. Until now, she had only looked at the flowers.\nA woman in a green raincoat came around the corner. Mai knew her from the library. Her name was Rosa, and she often worked in the garden before the library opened."
+    },
+    {
+     "text": "“Is that pipe meant to do that?” Mai asked.\n“I hope so,” said Rosa. “I helped put it there.”\nShe pointed to the gravel. The water hit the little stones and spread out. The stones kept it from cutting a hole in the soil right under the pipe.\n“Watch where it goes next,” Rosa said.\nThe water ran down a short slope. A few thin lines of water met at the bottom. Now there was one wide puddle, with green stems coming up through it.\n“That’s a rain garden,” Rosa said. “We made a dip in the ground so the water would have a place to stop.”\nMai looked back up at the roof. From there to the bottom of the pipe, the water had been moving fast. Down among the plants, it spread out and stayed.\nA drop fell off the end of a leaf. Mai watched the rings it made grow wide enough to touch three stems.\n“Will it keep getting deeper?” Ben asked.\n“For a while, if the rain keeps coming this fast,” Rosa said. “Some of the water is going into the soil right now.”"
+    },
+    {
+     "text": "Ben bent down to look. “I can’t see it going in.”\n“Pick a spot near the edge,” said Mai. “See that little white stone? The water’s just touching it.”\nThey watched the stone. More water came down the pipe. A moment later, the stone was under water.\n“From up here, we can only see the water that’s still on top,” Rosa said. “Down below, it’s moving into tiny spaces in the soil. That takes time.”\nMai thought of how the grass in the park could be wet long after the path had dried. Water could stay in the soil around the roots. The plants could take up some of it later, even on a day with no rain. Some of the water could move deeper into the ground.\nBen turned his book over. The duck on the front had its feet in a pond.\n“How long before this duck gets a pond of its own?” he asked.\nRosa smiled. “Come back tomorrow and see how much water is here.”\n“What if it rains all night?” Ben asked."
+    },
+    {
+     "text": "Rosa walked to the far end of the garden. Mai and Ben followed along the edge. Rosa showed them a low spot between two big stones.\n“If the water gets this high, it can overflow here,” she said. “See how the ground goes down from here toward the street?”\nMai could see it now. The low spot gave any extra water a way out. From there, it could run toward the street and reach a drain. By then, some of the rain from the roof would already be in the ground.\nThe rain grew softer. Mai could hear drops hitting leaves one at a time. The sound at the pipe changed, too. The rush of water faded until she could hear each little splash.\n“Let’s walk around the block,” Mai said. “I want to see where the rest of the rain went.”\nBen put his book inside his jacket. “This time the duck stays dry.”\nAt the next corner, a wet line hugged the curb. A leaf floated past Mai’s shoe. She walked beside it until the water slipped through a grate. The leaf caught on one of the bars and stayed there, shaking a little as the water went by."
+    },
+    {
+     "text": "“Here’s where the rain from this street went,” she said.\n“Some of it,” Ben said. He pointed to a puddle near the middle of the road. The water there lay still. In the puddle, Mai could see a piece of blue sky between two clouds. As the air warmed, some of that water would go back into the air.\nOn the next block, drops still fell from a tree, even though the shower had ended. One drop hit Ben on the nose. He looked up just in time to get another one on his chin.\n“Keep walking,” Mai said, laughing.\nThere was grass under the tree. The dark soil showed through in one bare spot. Mai pressed it lightly with her finger. It felt cool and damp. She wiped her finger on a wet leaf and followed Ben down the block.\nBy the time they came back to the library, the pipe had stopped running. There was still water between the plants, but the puddle had pulled back from the edges. Near the middle, the little white stone showed again. Mai could see its top and one wet side."
+    },
+    {
+     "text": "“There you are,” she said.\n“You’re talking to a rock,” Ben said.\n“I was waiting for it.”\nThey stood for a little while by the steps. A drop hung from a leaf over the water. Ben held up a hand like he was about to count. The drop fell before he got to one.\nOn your next walk after a shower, try following a wet line along the curb. See where it ends. Then look for a place where the water has slowed down. It might be a low garden, a patch of grass, or a spot where a few leaves have caught against a stone.\nMai and Ben set off again. Halfway down the block, Mai saw a narrow wet line coming from under a gate. She slowed down to see where it led."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "downspout",
+     "def": "A pipe that carries rainwater down from a roof."
+    },
+    {
+     "word": "gravel",
+     "def": "Small, loose stones."
+    },
+    {
+     "word": "slope",
+     "def": "Ground that goes up or down."
+    },
+    {
+     "word": "rain garden",
+     "def": "A low place with plants that holds rainwater while it goes into the ground."
+    },
+    {
+     "word": "dip",
+     "def": "A place where the ground is lower than the ground around it."
+    },
+    {
+     "word": "overflow",
+     "def": "To run out over the edge when a place gets too full."
+    }
+   ],
+   "read_aloud": "By the time they came back to the library, the pipe had stopped running. There was still water between the plants, but the puddle had pulled back from the edges. Near the middle, the little white stone showed again. Mai could see its top and one wet side.",
+   "questions": [
+    {
+     "q": "Where does the water in the pipe by the library come from?",
+     "choices": [
+      "The street",
+      "The roof",
+      "The park",
+      "The river"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do the small stones under the pipe help do?",
+     "choices": [
+      "Keep leaves on the plants",
+      "Make the rain fall faster",
+      "Hold the pipe up",
+      "Keep the water from making a hole"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Rosa and the others make a dip in the garden?",
+     "choices": [
+      "To give water a place to stop",
+      "To make the steps higher",
+      "To give ducks a home",
+      "To keep the flowers dry"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where can extra water go if the garden fills up?",
+     "choices": [
+      "Back up the pipe",
+      "Into the library",
+      "Through a low spot toward the street",
+      "Over the roof"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What showed Mai that the water in the garden had gone down?",
+     "choices": [
+      "A leaf fell from the tree",
+      "The white stone showed again",
+      "A blue patch of sky appeared",
+      "The grate stopped shaking"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Rain from the roof",
+    "Water over small stones",
+    "A dip holds water",
+    "Water enters the soil",
+    "A way for overflow",
+    "Clues after the shower"
+   ],
+   "dictation": [
+    "At the bottom, water came out over a bed of small stones called gravel.",
+    "Mai could see its top and one wet side.",
+    "On your next walk after a shower, try following a wet line along the curb."
+   ]
+  }
+ ]
+}

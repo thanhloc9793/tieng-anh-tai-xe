@@ -1,0 +1,635 @@
+{
+ "unit": 33,
+ "title": "The Last Bus Home",
+ "kind": "Realistic fiction",
+ "names": [
+  "Mai",
+  "Nam"
+ ],
+ "keys": [
+  "Grandmother's bike story",
+  "Recorder goes missing",
+  "Mai blames Nam",
+  "Torn bag pocket",
+  "Mai says sorry",
+  "Red bicycle clue",
+  "Recorder under seat",
+  "Mai shares both stories"
+ ],
+ "journal": [
+  "What part of her grandmother's story does Mai most want to hear again? Why?",
+  "Write about a time you lost something during a workday on city roads. What did you do?",
+  "How does Nam remember which bus they rode? What did you notice about their ride?",
+  "Write about a time someone helped you while you were driving for work. What did they do?"
+ ],
+ "opinion": [
+  "Do you think Mai's project is better because you can hear her grandmother laugh? Why?",
+  "Do you think Mai should have stopped asking when Nam said he gave the recorder back? Why?",
+  "Do you think Nam did the right thing by telling Mai how he felt? Why?",
+  "Do you think the driver did the right thing by letting Mai and Nam look for the recorder? Why?"
+ ],
+ "summary_prompt": "Tell the story from Mai's first recording to the day she shares her project in class.",
+ "model_summary": "Mai records her grandmother telling a funny story about learning to ride a bike. She lets her friend Nam listen on the bus, but when she gets home, the recorder is gone. Mai thinks Nam took it. Then a coin falls through a hole in her bag, and she tells him she is sorry. Nam helps her find the right bus by remembering a red bicycle at the market stop. The driver looks for the recorder, then lets them search when the bus comes back. Nam uses his phone light, and Mai finds the recorder under the seat. For her school project, Mai plays her grandmother's bike story and tells her own story about losing the recorder and getting it back with Nam's help.",
+ "chapters": [
+  {
+   "id": "s5-u33-c1",
+   "n": 1,
+   "title": "Tell It Again",
+   "pages": [
+    {
+     "text": "Mai put the recorder on the kitchen table, between two cups of tea. It was smaller than her hand, with a red button and a thin black cord. Her grandmother picked it up by the cord.\n“Does this go around my neck?” she asked.\n“Only if you want to take it home.”\n“I am home.”\nMai laughed. She was fifteen, but in this kitchen she still felt like the little girl who used to sit under the table and listen to the grown-ups talk. Now she had a school project that gave her a reason to ask for a story of her own.\n“What do I have to say?” her grandmother asked.\n“Tell me about the day you learned to ride a bike.”\n“You know that one.”\n“I know you fell. You always stop there.”\n“Well, you always laugh there.”\nMai moved her cup away from the recorder so she wouldn't knock it over. “This time I'll let you finish.”\nHer grandmother looked at her over the top of her cup. “Let's see how long that lasts.”\nMai pressed the red button. A little light came on. Her grandmother sat up straight and put both hands flat on the table."
+    },
+    {
+     "text": "“I was twelve years of age,” she said in a deep voice.\n“Grandma, you can talk like you talk to me.”\n“I am talking to you.”\n“You sound like the woman who reads the news.”\nHer grandmother laughed and sat back. “All right. I was twelve. My big sister had a bike, and she said I could try it while our mother was out. It was too big for me. I could only get one foot on a pedal at a time.”\n“Then how did you start?”\n“My sister held the back of the seat and ran with me. I held on to the handlebars so hard my hands hurt. I kept telling her to run faster.”\n“Why?”\n“I thought faster would make it easier. For a little while, it did.”\nOutside, a door shut. Her grandmother waited for the sound to pass. Then she leaned closer to the recorder. “Here's the part I never tell you.”\n“My sister called out, ‘You're doing it!’ And I called back, ‘Of course I am!’ I said it like I'd been riding all my life. Then I turned to see how far behind me she was.”"
+    },
+    {
+     "text": "“That's when you fell,” Mai said.\n“Wait. You said you'd let me finish. The bike began to wobble. There was a ditch on one side of the road, so I turned the other way. Right into our front yard. And there was my mother, with a whole bowl of eggs. I took one look at her face and said—”\nHer grandmother put a hand over her mouth, but the laugh came out anyway. She tried to pick up her tea and had to put it down again. Mai let the recorder run. She wanted to hear exactly how her grandmother would try to get through the sentence a second time.\n“I took one look at her face,” her grandmother began again, “and said, ‘Don't worry, I know how to stop!’ Then I rode right past her and fell into the beans.”\n“Did she drop the eggs?”\n“No. She put them down so she could laugh.”\nBy the time Mai left, the light was going out of the sky. Her grandmother stood at the door and called after her.\n“Tell them I rode all the way to the market the next day!”"
+    },
+    {
+     "text": "“Did you really?”\n“No. But you can tell them I did.”\nMai was still smiling when she got on the bus. She paid and looked down the line of seats. Nam was in the last row, by the window. He moved his feet so she could get past.\n“What are you smiling at?” he asked.\n“My grandma. Want to hear something?”\nShe took the recorder out of her bag and showed him which button to press. He held it close to his ear so they wouldn't bother anyone. At first he just watched the shops go by. Then he looked at Mai and grinned. She knew he'd reached the part about the beans.\n“Is she always like that?” he asked.\n“Only when she gets going. Sometimes you have to ask twice.”\nNam looked down at the recorder. “Can I hear the last part again?”\nMai put her bag on her lap. “Go ahead.”\nAt the market, the bus stood with its doors open. The driver leaned out of her seat.\n“Could someone move that red bike away from the door, please?” she called."
+    },
+    {
+     "text": "A man with two bags turned around and went back for the bike. Nam waited until the doors shut before he played the last part again. Mai could just hear her grandmother laughing over the sound of the bus.\n“I wish I'd asked my grandpa questions like that,” Nam said. “He'd tell me things while we washed the dishes, and I'd just say, ‘Yeah,’ so I could go back to what I was doing.”\n“Ask him next time you wash the dishes.”\n“He'll make me dry them, too.”\n“Then you'll get a longer story.”\nNam handed the recorder back to her, and Mai slipped it into the outside pocket of her bag. She left the bag on her lap for the rest of the ride. When her stop came, she lifted it by one strap and stood up.\n“See you tomorrow,” Nam said.\nThe doors opened, and Mai stepped down into the warm night.\nAt home, Mai dropped her bag next to her desk and went to get a glass of water. She meant to leave the school project until morning. But as she stood at the kitchen window, she thought of the way her grandmother had said, “I am home,” and laughed to herself. She wished she'd started recording a little sooner."
+    },
+    {
+     "text": "She took her glass back to her room. She would listen once more and write down the time when the bike story started. That would save her from looking for it in class, with everyone waiting.\nMai reached into the outside pocket of her bag. Her fingers went right to the bottom. She tried the big pocket and found her school books, a pen with no top, and the piece of paper where she'd written the question for her grandmother.\nThe recorder was small. It could be between two books. She took them out one by one and set them on the desk. Then she put her hand back into the outside pocket, the place where she remembered putting it.\nThe pocket was empty."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "recorder",
+     "def": "A small machine that saves sounds so you can hear them again."
+    },
+    {
+     "word": "cord",
+     "def": "A thin piece of string."
+    },
+    {
+     "word": "pedal",
+     "def": "The part of a bike you push with your foot to make it go."
+    },
+    {
+     "word": "handlebars",
+     "def": "The part you hold to turn a bike."
+    },
+    {
+     "word": "wobble",
+     "def": "To move from side to side as if you might fall."
+    },
+    {
+     "word": "ditch",
+     "def": "A long hole in the ground beside a road or field."
+    },
+    {
+     "word": "strap",
+     "def": "A long, thin piece you can use to carry a bag."
+    }
+   ],
+   "read_aloud": "Her grandmother put a hand over her mouth, but the laugh came out anyway. She tried to pick up her tea and had to put it down again. Mai let the recorder run. She wanted to hear exactly how her grandmother would try to get through the sentence a second time.",
+   "questions": [
+    {
+     "q": "Why does Mai record her grandmother?",
+     "choices": [
+      "For a class show",
+      "For a school project",
+      "For Nam's birthday",
+      "For the bus ride"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who helps Grandmother start riding the bike?",
+     "choices": [
+      "Her mother",
+      "Mai",
+      "The bus driver",
+      "Her sister"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Grandmother start her sentence again?",
+     "choices": [
+      "She laughs too hard",
+      "Mai stops the recorder",
+      "She hears the bus",
+      "She forgets the story"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Mai put the recorder after Nam gives it back?",
+     "choices": [
+      "On the seat",
+      "In her big pocket",
+      "In her outside pocket",
+      "By the bus window"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai want to write down at home?",
+     "choices": [
+      "Where Nam sat",
+      "When the story starts",
+      "When her bus came",
+      "What her teacher said"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mai's school project",
+    "Grandmother's first bike ride",
+    "A fall into beans",
+    "Nam listens twice",
+    "The outside pocket",
+    "An empty pocket"
+   ],
+   "dictation": [
+    "Mai moved her cup away from the recorder so she wouldn't knock it over.",
+    "She left the bag on her lap for the rest of the ride.",
+    "She took them out one by one and set them on the desk."
+   ]
+  },
+  {
+   "id": "s5-u33-c2",
+   "n": 2,
+   "title": "You Had It Last",
+   "pages": [
+    {
+     "text": "Mai put her bag on the kitchen table and looked in the outside pocket one more time. She could fit her whole hand in it. The only thing she pulled out was a bit of paper with an old math problem on it.\nShe read the problem twice without taking in a word.\nHer grandmother had asked, “Will the whole class hear this?”\n“Only if you say yes,” Mai had told her.\n“Then yes. But leave my laugh in.”\nMai had said she would. Now she could hear just a bit of that laugh in her head. The harder she tried to hear the rest, the faster it seemed to go away.\nShe took out her phone. At the top of her messages was one from Nam, sent just after she got off the bus.\nYour grandma sounds like she was a fun kid.\nMai had been walking home when she read it. She'd smiled all the way to her front door. Now she looked at his name and thought about the time he'd taken her recorder to see what he could do with it."
+    },
+    {
+     "text": "That time, she had spent ten minutes looking for the recorder before Nam came back with it. He'd put it in front of her and said, “Play the last thing on there.”\nIt was the sound of him eating an apple. After three loud bites, he said, “This is what boys sound like when they study.”\nThey'd both laughed. But he could have asked first.\nMai took her phone into the hallway and called him.\n“Hey,” he said. “Did you play it for your mom?”\n“Do you have it?”\n“Have what?”\n“The recorder. Did you take it to play with it? Like that time with the apple?”\nFor a second she could hear a TV behind him. Then it got quiet.\n“You watched me give it back,” he said.\n“I did?”\n“Yeah. You said, ‘Careful with the cord,’ and then you put it away.”\nMai could hear herself saying those words. She said them to anyone who held the recorder. That was the trouble. She could hear them so well that she didn't know if she was thinking about today or some other day."
+    },
+    {
+     "text": "“Could you look in your bag anyway?” Mai asked.\n“My bag's by the door. Why would it be in there?”\n“Maybe you put it in without thinking.”\n“Mai. I gave it back.”\nShe sat down on the floor and picked at the edge of the rug. “You had it last.”\nThere was a long quiet. Mai pulled the phone away from her ear to see if the call had ended. Nam's name was still on the screen.\n“Are you there?” she asked.\n“Yeah,” he said. “I'm waiting to see if you're going to ask me again.”\nMai felt her face get hot. If he would just look, she thought, then they could stop talking about it.\n“It would only take a minute,” she said.\nNam hung up.\nShe kept the phone at her ear for a second, as if he might still say something. She heard the TV in her own house. On it, a boy was trying to teach a dog to sit. Mai could hear the boy say the dog's name three times, each time a little louder."
+    },
+    {
+     "text": "Mai went back to the kitchen. She took everything out of the big part of her bag and set it on the table. Then she checked under the cushion on the chair where she sometimes dropped her bag. She found a pencil she had lost in May.\n“Did you lose something?” her mom called from the next room.\n“The recorder.”\n“Where did you use it last?”\n“On the bus.”\nShe said it before she had time to think about it. She had been so sure the answer was that Nam had it.\nOn the bus, he'd handed her one end of his earphones so they could both listen. When her grandmother got to the part about the bike going down the hill, Mai had watched Nam's face. He hadn't laughed right away. Then her grandmother tried to start the sentence again, and Nam had to put his hand over his mouth.\nMai remembered taking out the earphone when her stop came. She could see Nam holding out the recorder. She could see her own hand reaching for it.\nMai still had to pack for school. She put her books back in her bag and slid her math work in between them so it wouldn't get bent. Then she found a coin on the table for the bus in the morning. She dropped it into the outside pocket, where she could get to it fast."
+    },
+    {
+     "text": "She picked up the bag. The coin hit the floor and rolled under her chair.\nFor a second, Mai just stood there. Then she put the bag on the table and pushed her hand into the pocket. She felt along the bottom, all the way to one corner. The cloth gave way. She could see the end of her finger on the other side.\nShe tugged at the cloth on either side of the tear. It opened wide enough for the recorder to slip through. When she let go, the edges came together again. She had looked into that pocket so many times. From the top, all she'd seen was a dark corner.\nThe coin was still under the chair. Mai sat down without picking it up.\nNow Mai could picture what happened after Nam held out the recorder. She'd taken it and pushed it into that pocket. The bus was coming up to her stop, and she hadn't wanted to make the driver wait while she opened the big part of her bag.\nShe tried to remember hearing something fall. She remembered the sound of the bus door and a man on the street calling to someone across the road. The recorder could have fallen anywhere between the seat and her front door."
+    },
+    {
+     "text": "She opened her messages to Nam. She started to write that she'd been worried about the school project. Then she read his message about her grandmother again. He'd sent it because he liked her story. He'd even remembered which part made him laugh when they talked about it on the bus.\nMai took her hands off the phone for a moment. She thought about what it must have felt like to answer a friend and hear the same question come right back. Then she picked up the phone and sent him two sentences.\nI found a hole in my bag. I should have listened to you."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "hallway",
+     "def": "A long space inside a building with doors to rooms."
+    },
+    {
+     "word": "rug",
+     "def": "A piece of thick cloth that covers part of a floor."
+    },
+    {
+     "word": "cushion",
+     "def": "A soft thing you sit on or put behind your back."
+    },
+    {
+     "word": "earphones",
+     "def": "Small things you wear in your ears to listen to sound."
+    },
+    {
+     "word": "coin",
+     "def": "A small, round piece of money made of metal."
+    },
+    {
+     "word": "tugged",
+     "def": "Pulled with a short, hard move."
+    },
+    {
+     "word": "tear",
+     "def": "A hole or opening where something has been pulled apart."
+    },
+    {
+     "word": "slip",
+     "def": "To move easily through or out of a place."
+    }
+   ],
+   "read_aloud": "She picked up the bag. The coin hit the floor and rolled under her chair.\nFor a second, Mai just stood there. Then she put the bag on the table and pushed her hand into the pocket. She felt along the bottom, all the way to one corner. The cloth gave way.",
+   "questions": [
+    {
+     "q": "What does Mai think Nam may have taken?",
+     "choices": [
+      "Her phone",
+      "Her recorder",
+      "Her math work",
+      "Her bus money"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Nam say he did with the recorder?",
+     "choices": [
+      "He left it on the seat.",
+      "He put it in his bag.",
+      "He gave it back.",
+      "He took it home."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nam do when Mai keeps asking?",
+     "choices": [
+      "He hangs up.",
+      "He checks his bag.",
+      "He comes over.",
+      "He turns up the TV."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What falls through the hole in Mai's bag?",
+     "choices": [
+      "A pencil",
+      "A piece of paper",
+      "An earphone",
+      "A coin"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai tell Nam she should have done?",
+     "choices": [
+      "Called him sooner",
+      "Listened to him",
+      "Checked her math work",
+      "Stayed on the bus"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The empty pocket",
+    "A call to Nam",
+    "He gave it back",
+    "Nam hangs up",
+    "A coin falls through",
+    "Mai sends a message"
+   ],
+   "dictation": [
+    "For a second she could hear a TV behind him.",
+    "The coin hit the floor and rolled under her chair.",
+    "She could see the end of her finger on the other side."
+   ]
+  },
+  {
+   "id": "s5-u33-c3",
+   "n": 3,
+   "title": "Which Bus?",
+   "pages": [
+    {
+     "text": "After school, Mai stood at the bus stop with her bag between her feet. She had put a book in front of the hole in the outside pocket. Then she had taken it out again. From now on, that pocket could stay empty.\nNam came down the street with his school shirt half out of his pants. He stopped beside her and looked down at the bag.\n“How big is the hole?” he asked.\nMai held up two fingers. “Big enough.”\nA car went by. Nam watched it turn at the end of the street.\n“I was going to call you back last night,” he said. “Then I got mad all over again.”\nMai looked at him. “Because I thought you took it?”\n“Because I told you I gave it back. You asked me again like my answer didn't count.”\nMai had spent all morning thinking about what she would say. Now the words she'd planned sounded wrong in her head.\n“I heard you,” she said at last. “I just kept asking because I wanted the recorder to be somewhere I could get it back. I'm sorry, Nam.”"
+    },
+    {
+     "text": "Nam moved his bag from one shoulder to the other. “I wanted it to be in my bag, too,” he said. “Then I could hand it to you and go eat dinner.”\n“Did you check?”\n“Twice.” He looked at her. “Don't ask me a third time.”\nMai let out a little laugh. Nam smiled and sat down on the low wall behind the stop. Mai sat beside him.\nA bus came around the corner with a big green 6 in the front window. Mai stood up so fast that her bag fell over. By the time she picked it up, the bus had gone past. She saw a small white 24 on the back.\n“What was that little number?” she asked.\n“That's the number of the bus itself,” Nam said. “The big one tells you where it goes.”\nBefore she could sit down again, another bus came by. It had the same big green 6 in the window. On the back of this one was a white 28.\nMai had always looked for the big green number. Yesterday she hadn't even seen the little white one."
+    },
+    {
+     "text": "“I was going to tell the bus office it was number six,” Mai said.\nNam watched the second bus go around the corner. “Well, that gives them two buses to look in already.”\n“Maybe more. We haven't even been here ten minutes.”\nMai tried to picture the bus from yesterday. She could see the back of the seat in front of her. There had been a little star drawn on it. She could hear her grandmother's laugh, too. Nam had smiled before he even got to the funny part. But Mai couldn't see the outside of the bus at all.\n“What do you remember?” she asked him.\nNam put his bag down. “That red bicycle at the market.”\nMai waited. She could think of ten red bikes at the market on any day.\n“It was right in front of the bus door,” he said. “The driver called out, ‘Can somebody move that red bike? My riders can't get off!’ Then a man came running with a fish in a bag. He had to move the bike with one hand.”\nNow Mai could see it. The fish had swung back and hit the man right on the leg."
+    },
+    {
+     "text": "“Maybe the driver will remember that,” Mai said.\n“The office is just past the next stop,” said Nam. “We can walk.”\nThey went on foot, past a woman cutting fruit and a little boy trying to jump over every line in the road. Nam had to pull Mai to one side to give the boy room. This time when she laughed, Nam laughed too.\nThe bus office had a glass door with a map on it. Inside, a man at a desk was eating an orange. He moved the orange to a little plate when he saw them.\n“Did you miss your bus?” he asked.\n“I lost something on one yesterday,” Mai said. “A recorder. It's about this big.” She showed him with her hands. “My grandmother told a story for my school project, and her voice is on it.”\nThe man wiped his fingers on a paper towel. “Do you know which bus?”\n“Route six,” said Mai. “I only saw the big number.”\n“Then let's start with where you got on.” He pulled a clipboard toward him. “Do you remember the stop?”"
+    },
+    {
+     "text": "“The one by the park,” Mai said. “We got on across from the gate.”\n“About what time?”\nMai looked at Nam. They'd bought cold drinks on the way to the stop. She wasn't sure how long they'd stood there finishing them.\n“Wait,” Nam said. “I sent my mom a message when we were getting on. She wanted me home to help make dinner.”\nHe took out his phone and moved his finger up the screen. Then he held it out for Mai to see. His message said, “On the bus now. Please save me some rice.” It was sent at 4:18.\nThe man looked at the schedule on his clipboard. “One bus left the park at four. The next one left at four fifteen. Did yours stop at the market?”\n“Yes,” Nam said. “A red bicycle blocked the door. The driver had to call out for someone to move it.”\n“We were there for a few minutes,” Mai added.\nThe man ran his finger down the page. “The four fifteen reaches the market a few minutes after the park,” he said. “That fits. You were on bus twenty-four.”"
+    },
+    {
+     "text": "“Twenty-four,” Mai said. “We just saw it go by.”\n“It's out on the same route today.” The man took his phone from the desk. “I'll call the driver. She might be at the last stop by now.”\nHe tapped the screen and put the phone to his ear. Mai could hear a clock on the wall. The second hand seemed to take a long time to move.\n“If she finds it, will you play it for me again?” Nam asked quietly.\nMai turned to him. “You've heard it.”\n“Only once. Your grandma tries to say the same thing three times, right?”\n“Twice,” Mai said. “The third time she just laughs.”\nNam nodded as if that was the part he'd been waiting to hear.\nThe man at the desk sat up. Someone had answered. “Hi. Are you still driving twenty-four today?” He listened, then looked over at Mai and gave her a small nod.\nMai put her hands flat on her knees. The man picked up a pen.\n“Two students are here with me,” he said into the phone. “They think they left something on your bus yesterday.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bicycle",
+     "def": "A bike with two wheels that you move with your feet."
+    },
+    {
+     "word": "route",
+     "def": "The way a bus goes, with stops along it."
+    },
+    {
+     "word": "clipboard",
+     "def": "A flat board that holds paper in place so you can write on it."
+    },
+    {
+     "word": "schedule",
+     "def": "A list that shows the times when things should happen."
+    },
+    {
+     "word": "blocked",
+     "def": "Was in the way so people or things could not get past."
+    }
+   ],
+   "read_aloud": "Mai tried to picture the bus from yesterday. She could see the back of the seat in front of her. There had been a little star drawn on it. She could hear her grandmother's laugh, too. Nam had smiled before he even got to the funny part. But Mai couldn't see the outside of the bus at all.",
+   "questions": [
+    {
+     "q": "Why was Nam hurt?",
+     "choices": [
+      "Mai left without him.",
+      "Mai kept asking after he answered.",
+      "Mai lost his school bag.",
+      "Mai laughed at his story."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the two buses have in common?",
+     "choices": [
+      "The same driver",
+      "The same small white number",
+      "A bicycle by the door",
+      "The same big green number"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What kept people from getting off at the market?",
+     "choices": [
+      "A red bicycle",
+      "A bag of fish",
+      "A fallen book",
+      "A glass door"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Nam find out when they got on?",
+     "choices": [
+      "He called his mom.",
+      "He asked the driver.",
+      "He checked a message he sent.",
+      "He looked at the office clock."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who did the worker call?",
+     "choices": [
+      "Mai's grandmother",
+      "The driver of bus 24",
+      "The man with the fish",
+      "Nam's mom"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Nam explains his hurt",
+    "Mai says sorry",
+    "Two buses pass",
+    "Red bicycle at market",
+    "Nam checks his message",
+    "Worker calls the driver"
+   ],
+   "dictation": [
+    "Mai stood up so fast that her bag fell over.",
+    "Then he held it out for Mai to see.",
+    "The bus office had a glass door with a map on it."
+   ]
+  },
+  {
+   "id": "s5-u33-c4",
+   "n": 4,
+   "title": "Under the Seat",
+   "pages": [
+    {
+     "text": "The man at the bus office put down his phone. “She’s at the end of her route. She’ll have a look now.”\n“Can we wait here?” Mai asked.\n“Of course.” He pointed to two chairs by the door. One had a bag on it, so Mai and Nam stood.\nOutside, a bus pulled in. Mai went to the door before she could stop herself.\n“That’s the one we saw at the stop,” Nam said. “Look at the paper in the front window.”\nMai looked. There it was, a piece of white paper with a big black number on it. She had never paid much attention to those numbers before. She had only looked for the name of the market.\nShe came back and stood next to Nam. “What if somebody found it before the driver got there?”\n“They might have given it to her.”\n“Wouldn’t she have said?”\nNam thought about that. “Maybe they gave it to another driver.”\nMai knew he was trying to help. She put both hands in her coat pockets so she would stop pulling at the hole in her bag."
+    },
+    {
+     "text": "When the phone rang, Mai turned so fast that her bag hit the door. The man at the desk listened for a moment.\n“All right,” he said. “I’ll tell them.”\nHe put down the phone. “She looked all the way down the bus. There’s nothing on the floor.”\nMai nodded. She could feel Nam looking at her.\n“Come on,” she said to him. Then she took one step toward the door and stopped.\nOn the ride home, she’d had her bag on her lap. She could see herself sitting there again, with her knee up against the seat in front. She had turned the bag sideways so Nam could get past her when he got off.\n“I was in the last row,” she said. “By the window. Could it be up beside the seat somewhere?”\nThe man looked out at the buses. “It could.”\n“Can we look when she gets back?”\nHe picked up the phone again. While he waited for the driver to answer, Mai kept one hand on the door. Then she let it go."
+    },
+    {
+     "text": "The driver said they could look when she got back to the station. It would be about twenty minutes. Mai and Nam went outside to wait where they could see the buses come in.\nMai set her bag between her feet. “You can go if you need to.”\n“I know,” Nam said. He sat down beside her.\nFor a while they watched people getting on and off the buses. A little boy got off with his father, walked three steps, and went back for the stone he had left on his seat. He held it up for his father to see. His father looked at it as if he’d never seen a stone before.\nMai smiled. “I used to bring home rocks in my shoes.”\n“Didn’t that hurt?”\n“I took my shoes off first.”\n“Oh,” Nam said. “That’s better than what I was thinking.”\nHe put his feet straight out in front of him and took two little steps without getting up. Mai laughed. It felt good to laugh about something that had nothing to do with her bag."
+    },
+    {
+     "text": "When their bus came in, Nam saw it first. “That’s her,” he said.\nMai could see the driver through the front window. She was the woman who had called out about the red bicycle at the market. The bus came to a stop, and the driver opened the door.\n“Wait there a second,” she called to them.\nAn older man was still making his way down the bus. He held on to each seat as he passed it. At the door he turned back to the driver.\n“See you tomorrow,” he said.\n“If you’re on time.”\n“I was on time once.”\n“I remember,” she said, and he laughed as he stepped down.\nThen the driver waved Mai and Nam on. “Show me where you were sitting.”\nMai went to the last row. She sat down by the window and put her bag on her lap, just as she had on the way home. When she turned it sideways, the hole in the pocket was right next to the wall.\n“Here,” she said. “It would have fallen right here.”"
+    },
+    {
+     "text": "Mai ran her hand along the side of the seat. Her fingers came back gray with dust.\n“Can you see anything?” she asked.\n“Move your bag a little.” Nam turned on the light on his phone and held it over her shoulder. A thin line of light went down into the gap between the seat and the wall.\n“There’s a piece of paper,” he said.\nMai bent close. There was an old ticket down there, folded in half. Behind it she saw something black. When she moved her head a little, she could see that it made a small loop.\n“That’s the cord,” she said.\n“Can you get it?”\n“Keep the light steady.”\nMai slid two fingers down beside the seat. She could just touch the end of the loop. It moved away from her the first time she touched it. She came at it from the other side and got one finger through. The recorder caught under the edge of the seat. Mai pulled it a little toward the window, and up it came.\n“You got it,” Nam said. He still had his phone light on. The driver had come to the back of the bus, and now all three of them were looking at the little recorder in Mai’s hand."
+    },
+    {
+     "text": "Mai pressed play. For a second, all she could hear was the sound of her own hand moving the recorder on the table. Then her grandmother said, “So I told him to let go. And he said, ‘I did. Back by the tree.’”\nHer grandmother’s laugh filled the empty bus. Mai knew the little breath that came next. At home, she heard it from the kitchen when her grandmother got to the good part of a story and tried to keep talking. Sure enough, her grandmother started the sentence again and got only two words out.\nNam sat down in the next seat. “That’s my favorite part.”\n“Mine too,” Mai said.\nThe driver smiled. “Did she stay on the bike?”\n“For about three more seconds,” Mai said. She left the recorder playing so the driver could hear what happened next.\nThey stayed in the last row until the story was over. The driver laughed when Mai’s grandmother got up out of the ditch and asked to try again.\n“Did she get it the next time?” the driver asked."
+    },
+    {
+     "text": "“She did,” Mai said. “But she likes telling this part better.”\nAt the front of the bus, Mai thanked the driver for letting them look. Then she started to put the recorder in the outside pocket of her bag. Her hand stopped halfway there.\nNam saw what she was doing. “You know there’s a hole in that pocket, right?”\n“I heard something about that.” Mai opened the big part of her bag and put the recorder between two books. She closed the bag and gave it a little shake. Everything stayed inside.\nOn the way back past the office, she said, “Thanks for staying.”\nNam held the door for her. “I wanted to know if it was there too.”\nMai went in to tell the man at the desk they’d found it. When she came out again, Nam was waiting by the door, holding it open with his foot."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "pocket",
+     "def": "A small part of a bag or clothes that you can put things in."
+    },
+    {
+     "word": "sideways",
+     "def": "To or toward one side."
+    },
+    {
+     "word": "station",
+     "def": "A place where buses or trains stop and people get on or off."
+    },
+    {
+     "word": "dust",
+     "def": "Very small bits of dirt that sit on things."
+    },
+    {
+     "word": "gap",
+     "def": "An open space between two things."
+    },
+    {
+     "word": "loop",
+     "def": "A part of a cord or line that goes around like a circle."
+    },
+    {
+     "word": "steady",
+     "def": "Held still so it does not move or shake."
+    }
+   ],
+   "read_aloud": "Her grandmother’s laugh filled the empty bus. Mai knew the little breath that came next. At home, she heard it from the kitchen when her grandmother got to the good part of a story and tried to keep talking. Sure enough, her grandmother started the sentence again and got only two words out.",
+   "questions": [
+    {
+     "q": "What did the driver find when she first looked at the floor?",
+     "choices": [
+      "An old ticket",
+      "The recorder",
+      "Nothing",
+      "A stone"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where had Mai been sitting on the ride home?",
+     "choices": [
+      "In the last row",
+      "Beside the driver",
+      "Near the front door",
+      "In the middle row"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the driver ask Mai and Nam to wait before getting on?",
+     "choices": [
+      "She had to call the office",
+      "She was looking under a seat",
+      "Another bus was coming in",
+      "A rider was still getting off"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Nam use to help Mai see beside the seat?",
+     "choices": [
+      "The light over the door",
+      "The light on his phone",
+      "A light from the office",
+      "A light on his bag"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Mai put the recorder before leaving the bus?",
+     "choices": [
+      "In her coat pocket",
+      "In her outside pocket",
+      "Between two books",
+      "In Nam’s bag"
+     ],
+     "answer": 2
+    }
+   ],
+   "retell_keys": [
+    "Driver checks the floor",
+    "Mai remembers her seat",
+    "Last rider gets off",
+    "Nam shines his light",
+    "Mai pulls the cord",
+    "Grandmother’s laugh fills bus"
+   ],
+   "dictation": [
+    "She could just touch the end of the loop.",
+    "She had turned the bag sideways so Nam could get past her when he got off.",
+    "Mai opened the big part of her bag and put the recorder between two books."
+   ]
+  },
+  {
+   "id": "s5-u33-c5",
+   "n": 5,
+   "title": "My Turn to Talk",
+   "pages": [
+    {
+     "text": "Mai set the recorder on her grandmother's kitchen table. Her grandmother moved a bowl of green beans out of the way.\n\"Do I have to tell it again?\" she asked.\n\"No. This time you get to hear yourself.\"\nMai pressed play. At first there was only the sound of a chair moving. Then her grandmother's voice came out of the little recorder.\n\"I told my brother to let go. Then I yelled at him for letting go.\"\nAt the table, her grandmother shook her head. \"I really did yell at him, too. Poor boy.\"\nOn the recording, she tried to tell what happened next, but she couldn't get the words out. She was laughing too hard. Soon she was laughing at the table, too. Mai took a green bean from the bowl and broke it in half.\n\"I thought I might have to ask you to do the whole thing again,\" Mai said.\nHer grandmother held out her hand for the two pieces of bean. \"Did something happen to it?\"\nMai looked down at the recorder. There was still a little dust on the cord."
+    },
+    {
+     "text": "\"It fell out of my bag on the bus,\" Mai said. \"But at first I thought Nam had it. I called him and asked if he'd taken it. He said no, and I kept asking.\"\n\"Did he get mad?\"\n\"He hung up. Then a coin fell out of my bag, right in front of me. That's how I found the hole.\"\nHer grandmother picked up another bean. She waited while Mai told her about the message she sent Nam and how he met her at the bus stop anyway.\n\"I had to ask him for help after I'd tried to blame him,\" Mai said. \"He was the one who remembered the red bicycle at the market. That helped the woman at the bus office find our bus.\"\n\"And where was this little thing?\" Her grandmother touched the recorder with one finger.\n\"Between the last seat and the wall. Nam held up his phone so I could see the cord.\"\nMai's grandmother broke the bean in two. \"You kept my story. What are you going to do with yours?\"\nMai reached for another bean and found that the bowl was empty."
+    },
+    {
+     "text": "\"I don't know,\" she said. \"The project is about the day you learned to ride a bike.\"\n\"That's the part I told.\" Her grandmother took the bowl to the sink. \"I didn't know there was a whole other part until you came in here.\"\nMai looked at the recorder. She could tell the class how they found it. That part would be easy. It was the phone call with Nam that she wanted to leave out. But if she left it out, no one in class would know why it was hard to ask him for help.\n\"Can I put a little bit of my story after yours?\" she asked. \"You'll still get to tell the whole thing.\"\n\"You have my permission,\" her grandmother said. \"Do I get to hear your part before school does?\"\n\"If I can get through it.\"\nHer grandmother turned on the water. \"If you get stuck, start the sentence again. You heard me do it.\"\nMai laughed. \"You did it three times.\"\n\"Well, there you go. You get at least three.\"\nAfter dinner, Mai set the recorder on the table again. Her grandmother sat across from her with both hands around a cup of tea."
+    },
+    {
+     "text": "Mai pressed the button. \"On the way home, I lost this recorder. My friend Nam helped me get it back.\"\nShe stopped and looked at her grandmother. \"That sounds like the whole thing took five minutes.\"\n\"How long did it take?\"\n\"Most of the next day. And I thought about it all night.\"\nThis time, Mai started with the phone call. She said what she'd asked Nam and what he'd said back. She paused for a moment before she told how he still came to meet her. Then she told how they went to the bus office to ask for help and how he'd held the light while she reached for the cord.\nWhen she finished, her grandmother leaned across the table. \"Can I hear that last bit again?\"\nMai pressed replay. They listened until Mai's voice said, \"I pressed play right there on the bus. The first thing we heard was my grandmother laughing.\"\nHer grandmother put down her tea. \"Leave that bit in.\"\nThe next morning, Mai found Nam outside their classroom. He was sitting on the floor with his back against the wall. He scooted over to make room for her."
+    },
+    {
+     "text": "\"I added something to my project,\" she said. \"It's about getting the recorder back. You're in it. Want to hear it before I play it in class?\"\nNam looked up. \"Do you do my voice?\"\n\"Why would I do your voice?\"\n\"I don't know. People do voices.\"\nMai sat down beside him and held the recorder between them. Two kids went past, talking, so she waited until they were gone. Then she played him the new part. When it was over, Nam took the recorder and played the last few words again.\n\"You know, I heard her laugh before that,\" he said. \"The first time, when you let me listen on the bus. I nearly missed our stop.\"\nMai smiled. She remembered having to touch his arm to get him to look up.\n\"So can I play it in class?\" she asked.\n\"Sure,\" he said and handed it back. \"You really could have done my voice, though.\"\nWhen it was Mai's turn, her teacher helped her set up the recorder on the front desk. Mai had checked the sound at home, but now it seemed too quiet. She turned it up a little."
+    },
+    {
+     "text": "Her grandmother began with the bike. It was too big for her, and her brother had to hold the back of the seat while she climbed on. A boy near the front looked down at his paper. Mai wondered if he was listening. Then her grandmother got to the part where she yelled at her brother for letting go, and the boy looked up.\nMai knew what was coming next. She looked over at Nam as her grandmother began to laugh. He was already smiling. By the time her grandmother tried to start the sentence again, several kids were laughing with her.\nThen the room got quiet, and Mai heard her own voice. At the part about the phone call, she looked down at her hands. When she got to the part where Nam met her at the bus stop, she looked up again. He was watching her, so she stayed there beside the desk and listened with him to the end."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "recording",
+     "def": "Sound that you save so you can hear it again."
+    },
+    {
+     "word": "blame",
+     "def": "Say or think that someone caused a problem."
+    },
+    {
+     "word": "permission",
+     "def": "When someone says you can do something."
+    },
+    {
+     "word": "paused",
+     "def": "Stopped for a short time and then went on."
+    },
+    {
+     "word": "replay",
+     "def": "Play a sound or video again."
+    },
+    {
+     "word": "scooted",
+     "def": "Moved a little to one side while sitting."
+    }
+   ],
+   "read_aloud": "Mai knew what was coming next. She looked over at Nam as her grandmother began to laugh. He was already smiling. By the time her grandmother tried to start the sentence again, several kids were laughing with her.\nThen the room got quiet, and Mai heard her own voice.",
+   "questions": [
+    {
+     "q": "How did Mai find the hole in her bag?",
+     "choices": [
+      "Nam showed it to her.",
+      "A coin fell out.",
+      "Her grandmother found it.",
+      "She saw it on the bus."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Nam remember about the stop at the market?",
+     "choices": [
+      "A bag on a seat",
+      "A phone on the floor",
+      "A boy with a bowl",
+      "A red bicycle"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Which part did Mai want to leave out at first?",
+     "choices": [
+      "Her phone call with Nam",
+      "Her grandmother's laugh",
+      "The light from Nam's phone",
+      "The trip to the bus office"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Mai do before playing her new part in class?",
+     "choices": [
+      "She called the driver.",
+      "She took another bus.",
+      "She played it for Nam.",
+      "She asked Nam to read it."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was Nam doing when Mai looked at him as her grandmother began to laugh?",
+     "choices": [
+      "Writing on his paper",
+      "Smiling",
+      "Looking for his phone",
+      "Talking to the teacher"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Grandmother hears her laugh",
+    "Mai explains the loss",
+    "Grandmother asks about Mai's story",
+    "Mai records her part",
+    "Nam hears it first",
+    "Nam smiles in class"
+   ],
+   "dictation": [
+    "Mai set the recorder on her grandmother's kitchen table.",
+    "She looked over at Nam as her grandmother began to laugh.",
+    "A boy near the front looked down at his paper."
+   ]
+  }
+ ]
+}

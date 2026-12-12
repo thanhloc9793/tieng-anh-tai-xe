@@ -1,0 +1,610 @@
+{
+ "unit": 9,
+ "title": "Room for One More",
+ "kind": "Family story",
+ "names": [
+  "Mia",
+  "Leo",
+  "June"
+ ],
+ "keys": [
+  "Last dinner before moving",
+  "Old table too wide",
+  "Milk on the floor",
+  "Wood under June's bed",
+  "Mia's folding table idea",
+  "Testing with cardboard",
+  "Dad builds the table",
+  "Room for a neighbor"
+ ],
+ "journal": [
+  "Why does Mia put a note on the table? Write what you think she wants her dad to understand.",
+  "Think about a tight spot where you had to stop or park while driving for work in your city. What did you do?",
+  "Write a note from Mia to her dad explaining her folding table idea.",
+  "Write about a day when traffic in your city changed your plans after work. What happened when you got home?"
+ ],
+ "opinion": [
+  "Do you think Mia should ask her dad to keep the old table somewhere? Why?",
+  "Do you think the family should keep eating in the kitchen after Leo spills his milk? Why?",
+  "Do you think June did the right thing by bringing the piece of wood? Why?",
+  "Do you think Mia should stay awake to talk to her dad when he gets home? Why?"
+ ],
+ "summary_prompt": "Tell how Mia's family makes room to eat together after they move.",
+ "model_summary": "Mia loves her family's big kitchen table, but it is too wide for their new apartment. At their small table, Leo bumps the fridge and spills his milk. Then Mia finds a piece of the old table under June's bed. She sees a shelf that folds against a wall and draws a plan for a table that works the same way. The family uses cardboard to find a place where the fridge door can open. On his day off, Dad builds the table. At dinner, a neighbor comes by, and everyone moves over so she can stay for soup.",
+ "chapters": [
+  {
+   "id": "s5-u9-c1",
+   "n": 1,
+   "title": "The Last Dinner",
+   "pages": [
+    {
+     "text": "Mia could hear Leo eating from the other end of the kitchen table.\n“Do you have to eat a carrot that loud?” she asked.\nLeo picked up another carrot. “This one might be quieter.”\nIt wasn't. Mia laughed with her mouth closed because she had a carrot in it, too.\nDad was on the kitchen floor with the last box between his knees. He pulled a long piece of tape across the top. It made such a loud sound that Leo put down his carrot.\n“You win, Dad,” he said.\nDad looked up. “What did I win?”\n“The loud game. Mia started it.”\n“I did not,” Mia said, but she was still smiling.\nDad had taken the clock off the wall that morning. Now there was a clean circle where it had been. Mia kept looking up at it to see the time. She looked up again now, and it came to her that they would never have dinner in this kitchen again. In the morning, they were moving to their new apartment.\nGrandma June came in with her bowl. She sat next to Mia and moved a little piece of carrot out of the way with her finger."
+    },
+    {
+     "text": "“Look what I found,” she said.\nAt first Mia thought June meant the carrot. Then she saw the scratch in the wood. It was a thin white line, about as long as her little finger. She ran her finger along the scratch in the table. The wood was smooth on both sides of it.\n“You were five,” June said. “You wanted to cut an apple all by yourself.”\n“I wanted to make you breakfast.”\n“You did. I got one little piece and a whole apple with a hole in it.”\n“Did she cut her finger?” Leo asked.\n“No,” June said. “The table got the worst of it.”\nMia remembered how she'd put a plate over the line so June wouldn't see it. Then she'd had to move the plate to give June her breakfast. She had stood there with the plate in both hands, waiting for June to be mad. June had asked if they could share the apple.\nLeo held his little finger next to the line. His finger was still too short.\n“Was I there?” he asked.\n“You were still in bed,” Mia said. She didn't really remember that part, but it was the best answer she could think of. Back then, Leo had spent a lot of time in bed."
+    },
+    {
+     "text": "Dad got up and carried the last box to the hall. Mia looked at the floor where it had been. She had seen nearly everything in the kitchen go into a box. Dad had even found a box for the plant by the window. Its leaves stuck out of the top.\nShe went to get a piece of paper and a pen from her school bag. She wrote three words, then put the paper in the middle of the table.\nTake me, too.\nLeo came around to read it. He leaned on Mia's shoulder while he worked out the words.\n“Are you going to hide?” he asked her.\n“It's from the table,” Mia said.\n“Oh.” Leo stood up straight. Then he pushed the paper a little closer to Dad's empty place.\nDad came back and picked up the note. He read it, then sat down in his chair.\n“I measured the new kitchen twice,” he said. “Once on my own and once with June. This table is too wide.”\n“What if we turn it the other way?” Mia asked.\n“I tried that on paper. We'd have to climb over it to get to the fridge.”"
+    },
+    {
+     "text": "Leo put his hands flat on the table. “I can do that.”\n“What if I'm carrying hot soup?” June asked.\nLeo thought about it. “You can pass it to me first.”\nDad smiled, and Mia almost did, too. Then she looked down at the little white line by her bowl. She had thought it would be there every time she came into the kitchen, even when she was as old as June.\n“Where will it go?” she asked.\n“The people moving in here said they'd like to keep it,” Dad said. “They have two kids.”\nMia wondered which kid would sit in her chair. She pulled her feet up onto it so she could rest her chin on her knees.\nDad got up to take the bowls to the sink. When he reached for Mia's, she held on to it.\n“Can we sit here a little longer?” she asked.\nDad let go of the bowl. “Sure.”\nJune got the last apple from the kitchen window and cut it into four pieces. She put a piece in front of everyone. Leo ate his down to the skin, then asked if anyone needed help with theirs."
+    },
+    {
+     "text": "June gave him the last bite of hers. He took it back to his chair and ate it very slowly. Mia could see him trying to make it last.\nWhen it was time to get ready for bed, Mia folded the note and put it in her pocket. She turned off the kitchen light, then stood in the hall until she could see the table again. In the dark, she could just make out the backs of the four chairs.\nLeo came back in his socks. He reached for her hand and stood beside her.\n“Come on,” he said at last. “I saved you a place by the sink.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "tape",
+     "def": "a thin strip that sticks things together"
+    },
+    {
+     "word": "scratch",
+     "def": "a thin mark made by something sharp"
+    },
+    {
+     "word": "smooth",
+     "def": "even to the touch, with no little bumps"
+    },
+    {
+     "word": "measured",
+     "def": "found out how long, high, or wide something was"
+    },
+    {
+     "word": "wide",
+     "def": "having a lot of space from one side to the other"
+    },
+    {
+     "word": "folded",
+     "def": "bent one part over another part"
+    }
+   ],
+   "read_aloud": "Dad let go of the bowl. “Sure.”\nJune got the last apple from the kitchen window and cut it into four pieces. She put a piece in front of everyone. Leo ate his down to the skin, then asked if anyone needed help with theirs.",
+   "questions": [
+    {
+     "q": "When is Mia's family moving?",
+     "choices": [
+      "That afternoon",
+      "The next morning",
+      "The next week",
+      "After Leo's birthday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Mia scratch the table?",
+     "choices": [
+      "She dropped a bowl.",
+      "She moved a box.",
+      "She pushed a chair.",
+      "She tried to cut an apple."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who is asking to come along in Mia's note?",
+     "choices": [
+      "The table",
+      "Leo",
+      "June",
+      "The plant"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why can't they bring the big table?",
+     "choices": [
+      "It has a broken leg.",
+      "It's too short for Dad.",
+      "It's too wide for the kitchen.",
+      "It's too hard to clean."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mia ask to do after dinner?",
+     "choices": [
+      "Help Dad pack",
+      "Sit a little longer",
+      "Visit the new apartment",
+      "Cut another apple"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "The last kitchen dinner",
+    "Dad packs a box",
+    "June shows the scratch",
+    "The table's note",
+    "The table is wide",
+    "One last apple"
+   ],
+   "dictation": [
+    "Dad was on the kitchen floor with the last box between his knees.",
+    "She ran her finger along the scratch in the table.",
+    "She put a piece in front of everyone."
+   ]
+  },
+  {
+   "id": "s5-u9-c2",
+   "n": 2,
+   "title": "Try My Chair",
+   "pages": [
+    {
+     "text": "Mia carried one end of the new table into the kitchen. Dad carried the other. It was so light that she could have held up her end with one hand. She held on with both anyway.\n\"A little closer to the window,\" Dad said.\n\"My left or your left?\"\nDad looked down at his feet. \"Let's just go toward the window.\"\nThey set the small table under the kitchen window. From there, Mia could see a tree almost close enough to touch. In the old kitchen, all she could see from her chair was the side of the house next door. She had never thought she might like the view from a different chair.\nShe got four bowls out of a box and set a place for everyone. At the old table, she used to have to walk around to put down the last bowl. Here she could stand in one spot and reach all four places.\nLeo came in with his cup of milk. \"Where do I sit?\"\nMia pointed. \"Right across from me. Like always.\"\nLeo put his cup down and pulled out his chair. The back of the chair hit the fridge with a bang. He jumped and put his hand on the table, right where his cup was. Milk ran across the table and into his empty bowl."
+    },
+    {
+     "text": "Leo looked down at it. \"Can I have my noodles in there anyway?\"\n\"Only if you want milk for sauce,\" Dad said.\nLeo thought about it for a second. \"I don't.\"\nJune got a cloth from the sink. Mia picked up the bowls while June wiped the table. Then Mia saw a drop of milk on Leo's sock.\n\"Hold still,\" she said, and wiped his foot with the dry end of the cloth. Leo laughed and pulled his foot away.\nDad brought the pot of noodles over. There was no room for it in the middle of the table, so he stood by the stove and filled each bowl. Mia carried the bowls back one at a time. When she came back with the last one, Leo was still standing by the fridge.\n\"Try my chair,\" Mia told him.\nLeo sat down in Mia's chair. \"This one's good. I can see the tree.\"\nMia tried his chair. She could get into it if she turned sideways, but when she sat down, her knees hit the table. Her spoon jumped right out of her bowl."
+    },
+    {
+     "text": "\"Here, take mine,\" Dad said. \"I've got longer legs. I can stick them out this way.\"\nHe showed her. One of his feet slid right into the little space where June had put her feet.\n\"I was using that spot,\" June said.\nDad pulled his foot back. \"So you were.\"\nJune moved her chair a little to one side. Dad tried the chair by the fridge. Then Leo said he wanted to see if he could get into it sideways like Mia had. He got halfway in and had to back out again.\nBy the time everyone sat down, the noodles were cold. Leo took a bite and looked surprised.\n\"Mine taste like the ones you put in my lunch,\" he said.\n\"Those are the same noodles,\" Dad said. \"I just don't usually take this long to get to the table.\"\nAfter dinner, Dad took the bowls to the sink. Leo got down to look under the table for Mia's spoon. He came back up with the spoon and a little piece of tape stuck to his arm. He left the tape there."
+    },
+    {
+     "text": "Mia ran her finger along the edge of the table. There wasn't a mark on it anywhere. She knew just where her finger would have caught on the old table, in the scratch she'd made with the apple knife.\n\"What are you looking for?\" June asked.\n\"Nothing,\" Mia said. Then she looked up. \"Did we ever have trouble getting everybody around the old table?\"\n\"Oh, sure. When your dad was little, some friends came over for dinner. They brought their kids, and one of the kids brought a friend of her own. Your dad gave up his chair and said he'd eat under the table.\"\n\"Did you let him?\"\n\"He'd already taken his plate down there by the time I found out.\" June smiled. \"I told him to come back up. I knew how to make room.\"\nJune took two place mats and laid them side by side on the small table. She pushed them together so their edges touched.\n\"Think of this as the top of our old table,\" she said. \"Put your hands on that end.\"\nMia put both hands on her mat. June took hold of the other one."
+    },
+    {
+     "text": "\"Now pull.\"\nThey each pulled a mat toward them. A gap opened in the middle.\n\"The two ends of the old table slid apart just like that,\" June said. \"Then I put an extra piece of wood in the middle. Help me find something about this big.\"\nMia picked up a piece of cardboard from one of the boxes. She slipped it between the two mats. June pushed her end in until it touched the cardboard. Mia did the same.\n\"Then we pulled up more chairs,\" June said. \"Your dad came out from under the table when he heard there was apple pie.\"\nMia put her hand flat on the cardboard. All those years she'd thought of the old table as one big thing. She looked at the piece in the middle and tried to remember if she'd seen it on moving day."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "fridge",
+     "def": "A cold place in the kitchen where you keep food and drinks."
+    },
+    {
+     "word": "noodles",
+     "def": "Long, thin pieces of food that you cook in water."
+    },
+    {
+     "word": "sideways",
+     "def": "With one side going first."
+    },
+    {
+     "word": "place mat",
+     "def": "A small, flat thing you put under a plate or bowl."
+    },
+    {
+     "word": "gap",
+     "def": "An open space between two things."
+    },
+    {
+     "word": "slid",
+     "def": "Moved along the top of something without lifting up."
+    },
+    {
+     "word": "cardboard",
+     "def": "Thick, strong paper often used to make boxes."
+    }
+   ],
+   "read_aloud": "Leo put his cup down and pulled out his chair. The back of the chair hit the fridge with a bang. He jumped and put his hand on the table, right where his cup was. Milk ran across the table and into his empty bowl.",
+   "questions": [
+    {
+     "q": "Where do Mia and Dad put the small table?",
+     "choices": [
+      "By the front door",
+      "Under the window",
+      "Beside the sink",
+      "Next to the stove"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Leo's chair hit?",
+     "choices": [
+      "A box",
+      "The stove",
+      "The window",
+      "The fridge"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why are the noodles cold when everyone sits down?",
+     "choices": [
+      "They spent time changing seats",
+      "Leo put milk on them",
+      "Dad left them by the window",
+      "June put them in the fridge"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did Dad go with his plate when he was little?",
+     "choices": [
+      "Out the door",
+      "Behind a chair",
+      "Under the table",
+      "Up to his room"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did June make the old table bigger?",
+     "choices": [
+      "She moved it to the window",
+      "She put extra wood in the middle",
+      "She set it on two boxes",
+      "She put a second table beside it"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Table under the window",
+    "Four places for dinner",
+    "Leo spills his milk",
+    "New seats, cold noodles",
+    "June pulls mats apart",
+    "Wood in the middle"
+   ],
+   "dictation": [
+    "They set the small table under the kitchen window.",
+    "The back of the chair hit the fridge with a bang.",
+    "Mia put her hand flat on the cardboard."
+   ]
+  },
+  {
+   "id": "s5-u9-c3",
+   "n": 3,
+   "title": "Under the Bed",
+   "pages": [
+    {
+     "text": "The morning after the milk spill, Mia went looking for the piece of wood that used to go in the middle of their old table. She started with the boxes by the kitchen door. The first one held cups. The next one held winter clothes. In the third box, under a pile of towels, she found one of Leo's shoes.\n\"I told you it came with us,\" Leo said. He put it on. His other foot was still bare.\n\"Did you see a piece of wood when we moved?\" Mia asked.\n\"I saw Dad carry a door.\"\n\"That was a door.\"\n\"I know. I held it open for him.\"\nMia looked behind the boxes and then behind the small table. She could still see a drop of milk on the floor where it was hard to reach. Last night, every time one of them moved a chair, someone else had to move, too. She wanted a place where they could all sit down and eat while the food was still hot.\nFrom the next room, June called, \"Mia, what are you looking for?\""
+    },
+    {
+     "text": "June was sitting on the side of her bed, pulling on her socks. When Mia told her what she was looking for, June lifted the edge of the blanket.\n\"Have a look under here.\"\nMia got down on the floor. At first all she saw was a brown bag. Then she pushed it out of the way and there it was, flat on the floor under the bed. She took hold of one end and pulled.\n\"You brought it!\" she said.\n\"Well, I couldn't carry the whole table out by myself,\" June said. \"But I could carry that piece. I took it down while your dad was getting the last box.\"\nMia ran her hand over the wood. It was lighter in the middle than at the ends. She thought of June opening the old table when someone came to dinner. The person at each end had to get up and pull. Then June would bring this piece out, and everybody would sit down again.\n\"What are you going to do with it?\" June asked.\nMia looked back at the boxes in the hall. \"Can I borrow two of those?\""
+    },
+    {
+     "text": "Mia found two boxes that were the same height and put them a short way apart. She laid the wood across them. Then she brought two empty bowls from the kitchen and set one at each end.\n\"Leo,\" she called. \"Come and see where you're having lunch.\"\nLeo came in wearing both shoes. One was on the wrong foot. He sat on the floor at his end and looked into his bowl.\n\"What are we having?\"\n\"Right now we're just seeing if it works.\"\n\"Can we see if it works with toast?\"\nHe leaned on the wood to get a better look at Mia's bowl. His end went down, her end went up, and both bowls wobbled. Mia caught hers with both hands. Leo caught his against his shirt.\n\"Good thing we weren't having soup,\" he said.\nMia moved the boxes farther apart and pressed down with one hand. This time one of the boxes bent a little. The wood moved again.\n\"It tips when I push here,\" she said.\nJune came to the door with her shopping bag. \"Come get some bread with me. You can have a think on the way.\""
+    },
+    {
+     "text": "At the shop, June was paying for the bread when Mia saw a woman set a bag on a small shelf. It stuck out from the wall, just inside the door. The woman put two apples in her bag. Then she lifted the shelf a little, moved a short arm under it, and let the shelf fold down flat against the wall.\nMia stopped with one hand on the door. A man came in, and she stepped back to let him pass. There was room for him and his big bag now that the wood was flat against the wall. A moment ago he would have had to turn to get by.\n\"Could you put it up again?\" Mia asked the woman.\n\"Sure.\" The woman lifted the shelf. \"See this bit that lets it move? That's called a hinge. And this arm under it holds it up.\"\nMia pressed a hand on the end. It felt steady.\n\"Can we go home now?\" she asked June.\nJune held up the bread. \"I thought you might want to eat first.\"\n\"I want to draw something before I forget it.\""
+    },
+    {
+     "text": "At home, Mia took a sheet of paper and sat on the kitchen floor. She drew a wall and a long piece of wood sticking out from it. Under the wood, she drew the little arm she had seen at the shop. Then she drew the same wall again, with the wood flat against it. In that picture there was room for Leo to walk past with both arms out.\nLeo came in with two pieces of toast. He gave her the one with the bite out of it.\n\"Is that our wood?\" he asked.\n\"Yes. We could put it up to eat and fold it down when we're done.\"\n\"Where would I sit?\"\nMia drew him at one end with a bowl in front of him. She drew his feet sticking out under the wood.\n\"My shoes go the other way,\" he said.\nMia looked down. He had fixed them while she was at the shop. She rubbed out the shoes and drew them again. Then she drew a second bowl at the other end and left the picture where Dad would see it in the morning."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "leaned",
+     "def": "Put some of your weight on something."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved a little from side to side."
+    },
+    {
+     "word": "tips",
+     "def": "Moves so that one end goes down and the other goes up."
+    },
+    {
+     "word": "shelf",
+     "def": "A flat place where you can put things, often on a wall."
+    },
+    {
+     "word": "hinge",
+     "def": "A small part that joins two things and lets one of them swing."
+    },
+    {
+     "word": "steady",
+     "def": "Firm and able to stay in place without moving."
+    }
+   ],
+   "read_aloud": "Mia stopped with one hand on the door. A man came in, and she stepped back to let him pass. There was room for him and his big bag now that the wood was flat against the wall. A moment ago he would have had to turn to get by.",
+   "questions": [
+    {
+     "q": "Where did Mia find the piece of wood?",
+     "choices": [
+      "Behind the small table",
+      "Under June's bed",
+      "In a box of towels",
+      "By the kitchen door"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did June bring the piece of wood?",
+     "choices": [
+      "She needed a new shelf.",
+      "Leo asked for it.",
+      "It was part of her bed.",
+      "She could carry it herself."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happened when Leo leaned on the wood?",
+     "choices": [
+      "His end went down.",
+      "His end went up.",
+      "A box fell over.",
+      "A bowl broke."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What gave Mia an idea for using their wood?",
+     "choices": [
+      "A bag of apples",
+      "June's shopping bag",
+      "A shelf that folded down",
+      "A door that swung open"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who did Mia leave her drawing for?",
+     "choices": [
+      "June",
+      "Dad",
+      "Leo",
+      "The woman at the shop"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mia checks the boxes",
+    "Wood under June's bed",
+    "Two boxes and bowls",
+    "Leo tips the wood",
+    "Shelf at the shop",
+    "Mia draws her idea"
+   ],
+   "dictation": [
+    "She took hold of one end and pulled.",
+    "Mia found two boxes that were the same height and put them a short way apart.",
+    "In that picture there was room for Leo to walk past with both arms out."
+   ]
+  },
+  {
+   "id": "s5-u9-c4",
+   "n": 4,
+   "title": "Almost Ready",
+   "pages": [
+    {
+     "text": "Dad had one shoe on when Mia put her drawing next to his cup.\n“Can I show you something before you go?”\n“If I can put my other shoe on while you show me.”\nMia held the paper where he could see it. In her picture, the piece of wood from their old table was up against the wall. She had drawn it again just below that, with four bowls on it.\n“So it comes down when we want to eat?” Dad asked.\n“Yes. And when we're done, we put it back up. We could walk through the kitchen without making Leo get out of his chair.”\n“Hey,” said Leo from the doorway. “Sometimes I want to get out of my chair.”\n“Like when it's time to wash the bowls?” Mia asked.\nLeo went back down the hall. Dad laughed and put on his other shoe.\n“How far would it stick out?” he asked.\nMia put her hands on the paper. Then she looked at the real wall. She had made the kitchen look much bigger in her drawing.\nDad took a piece of cardboard from an empty box. He put it over the wood, and Mia drew around the wood with a pencil. Then Dad cut along her lines."
+    },
+    {
+     "text": "“Hold this end,” he said. “Right where you want the table.”\nMia held her end against the wall, and Dad held up the other end. It felt like a table already. Mia could see where Dad would sit and where June would put the big bowl of rice.\n“Leo,” Dad called. “Can you open the fridge for us?”\nLeo came back so fast that Mia knew he had been just down the hall, listening.\n“How far?” he asked.\n“All the way.”\nThe fridge door hit the cardboard. One corner went up and Mia's end came down.\n“I can get my hand in,” Leo said. He reached through the gap and came out with an apple.\n“Now try taking out the milk,” Dad said.\nLeo tried. The milk got as far as the door, and there it stayed.\n“We could have water with dinner,” Leo said. He took a bite of his apple.\nJune came in and took the cardboard from Mia. She moved it to the wall by the window.\n“Try it here,” she said.\nMia held one end, and June held the other. Leo opened the fridge again. This time the door went all the way back. He took out the milk with both hands and set it on the little table."
+    },
+    {
+     "text": "“Nobody even asked me to move,” he said.\nDad pulled a chair over to the cardboard. He sat down and looked out the window.\n“I can see the tree from here,” he said. “Do I get this seat?”\n“Only if you get there before me,” said June.\nMia looked down at her drawing. The table by the window would go the other way. She turned the paper, but now all the bowls looked as if they might fall off.\nDad stood up and took his keys. “I can build it when I get home. Leave the wood out for me, will you?”\nMia set the wood by the window. She put the pencil on top so Dad could find it.\nAt dinner, Dad's bowl sat by the window on the little table. Mia had put a plate over it to keep the rice warm. Every time she heard feet in the hall, she looked up. Once the feet stopped right outside, but they went on again.\nJune's phone rang just as Leo was trying to get the last bit of egg onto his spoon. June listened for a moment, then held the phone out to Mia."
+    },
+    {
+     "text": "“I'm still in traffic,” Dad said. “We sat at the same light for so long I watched a man walk past us with his dog. Then he came back the other way.”\n“Did you get past the light yet?” Mia asked.\n“We did. Now there's another one. I think you'll be in bed by the time I get home.”\nMia looked at the wood. All day, she had thought about holding it while Dad worked.\n“Will you leave my dinner out?” Dad asked.\n“It's right here,” she said. “I gave you the big piece of egg.”\n“Good,” Dad said. “I've had a long time to get hungry.”\nAfter dinner, Leo put his apple on the piece of wood by the window. It was the same apple from the morning, with one bite out of it.\n“That's where my bowl goes,” he said.\n“You haven't even picked a chair.”\n“I picked a bowl spot.”\nMia got her drawing and turned it the right way up. She rubbed out the table and drew it again by the window. This time she drew the fridge door all the way open. She left a little space between the door and the table."
+    },
+    {
+     "text": "“Will he know where to put it?” Leo asked.\nMia drew a circle around the spot on the wall. Then she carried the drawing to the little table and set it beside Dad's bowl. She put the pencil across the paper so it would stay there when he picked up his dinner.\nAt bedtime, Mia could still see a little light from the kitchen under her door. She thought of Dad sitting by the window, lifting the plate off his bowl. The first thing he would see when he looked down was the big piece of egg. The next thing would be her drawing."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "doorway",
+     "def": "the open space you walk through when a door is open"
+    },
+    {
+     "word": "stick out",
+     "def": "reach past the side of something"
+    },
+    {
+     "word": "pencil",
+     "def": "a tool you write with that makes marks you can rub away"
+    },
+    {
+     "word": "traffic",
+     "def": "cars and other things moving or waiting on a road"
+    },
+    {
+     "word": "rubbed out",
+     "def": "made a mark go away by rubbing it"
+    },
+    {
+     "word": "circle",
+     "def": "a round line that joins its own ends"
+    }
+   ],
+   "read_aloud": "June came in and took the cardboard from Mia. She moved it to the wall by the window.\n“Try it here,” she said.\nMia held one end, and June held the other. Leo opened the fridge again. This time the door went all the way back. He took out the milk with both hands and set it on the little table.",
+   "questions": [
+    {
+     "q": "When does Mia first show Dad her drawing?",
+     "choices": [
+      "After dinner",
+      "Before he goes to work",
+      "At bedtime",
+      "When he gets home"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens the first time Leo opens the fridge?",
+     "choices": [
+      "The milk falls out.",
+      "The door opens all the way.",
+      "The apple falls down.",
+      "The door hits the cardboard."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where does June move the cardboard?",
+     "choices": [
+      "To the wall by the window",
+      "To the hall",
+      "To the floor by the fridge",
+      "To the little table"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Dad say Mia will be in bed when he gets home?",
+     "choices": [
+      "He went to buy milk.",
+      "He lost his keys.",
+      "He is still in traffic.",
+      "He took the dog out."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mia draw a circle around?",
+     "choices": [
+      "Leo's bowl",
+      "The spot for the table",
+      "The fridge door",
+      "Dad's piece of egg"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Mia shows her drawing",
+    "The door hits cardboard",
+    "June tries another wall",
+    "Dad gets home late",
+    "Mia circles the spot",
+    "Drawing beside Dad's bowl"
+   ],
+   "dictation": [
+    "Dad had one shoe on when Mia put her drawing next to his cup.",
+    "He sat down and looked out the window.",
+    "Mia drew a circle around the spot on the wall."
+   ]
+  },
+  {
+   "id": "s5-u9-c5",
+   "n": 5,
+   "title": "Pull Up a Chair",
+   "pages": [
+    {
+     "text": "On Dad’s day off, Mia woke to the sound of a chair moving across the kitchen floor. She ran in with one sock on.\nDad was standing by the window with her drawing in his hand. The old piece of wood lay on the little table. He had moved the table away from the wall.\n“Did you see where I made the circle?” Mia asked.\n“I did. Come tell me if I’ve got the right spot.”\nMia stood where June had held the cardboard the night before. Then she called Leo, who came in with his eyes half shut.\n“Open the fridge,” she said.\n“Are we having breakfast?”\n“In a minute. Open it all the way.”\nLeo pulled the door open. Dad held the wood out from the wall, and the door went right past it.\nLeo took out the milk. “Good,” he said. “Now can we have breakfast?”\nJune came in and looked down at Mia’s feet. “I think that sock by your bed is waiting for you.”\n“It can wait a little longer,” said Mia. She wanted to see what Dad would do first."
+    },
+    {
+     "text": "After breakfast, Dad took a drill out of his bag. He set a little box of screws on the floor next to him.\n“Can I give you those?” Leo asked.\n“One at a time,” Dad said. “They’re easy to lose.”\nDad held a hinge against the wall. Leo gave him a screw, and the drill made a short, loud sound. Leo jumped. By the third screw, he was making the sound right along with it.\nWhen it was time to put up the wood, Dad rested one end on the little table. Mia held the other end with both hands. The wood felt twice as heavy as it had under June’s bed.\n“A little higher, Mia. That’s it. Hold it steady.”\nLeo put a screw into Dad’s open hand. Mia watched it turn until its round head was flat against the hinge.\nDad put two legs under the wood. He showed Mia how they could fold up when the table was down. Then he moved the little table out of the way.\n“You can let go now,” he said."
+    },
+    {
+     "text": "Mia took away one hand, then the other. The wood stayed right where it was.\nDad gave the table a good push with both hands. Then he showed Mia how to lift it, open the legs, and set it down again. She tried it once with Dad holding one end. The second time, he just watched.\nJune came over and ran her hand along the edge. “I used to pull the old table open right here,” she said. “Your dad would hold one end, and I’d hold the other.”\n“Did he make the drill sound, too?” Leo asked.\n“He made a sound when it was time to wash the dishes,” June said. “A long, sad sound.”\nDad made it again, and Mia laughed so hard she had to sit down.\nIn the evening, Mia put four bowls on the table. Leo carried over the spoons, three in one hand and one in the other. June brought the soup and filled each bowl with the big ladle.\nMia sat by the window. Across from her, Leo opened the fridge to get the milk. He did it without moving a single chair."
+    },
+    {
+     "text": "Then someone knocked.\nMia opened the door. Their neighbor stood in the hall with a blue bowl in her hands.\n“June lent me this while I was putting things away,” she said. “My own bowls were in a box marked ‘Books.’ I found them this morning.”\n“Where were the books?” Leo called from the table.\n“In a box marked ‘Bowls.’”\nJune laughed. “Well, at least you found both.”\nThe neighbor held out the blue bowl to Mia. Then she looked past her into the kitchen. “Oh, you’re eating. I can come back.”\nMia took the bowl. It was the same size as the four on the table. She could see a little space next to hers if she moved her glass.\n“Would you like to stay for soup?” Mia asked.\n“I’d love some,” the neighbor said. “Have you got another chair?”\nMia looked around. Dad had brought all four chairs to the table. She was about to give the neighbor her own when Leo put down his spoon.\n“I know what we can use,” he said, and ran down the hall."
+    },
+    {
+     "text": "Leo came back with the little stool he used to reach the sink. He set it beside Mia’s chair and sat on it himself. His chin was just above the table.\n“You take my chair,” he told the neighbor. “I can see my soup from here.”\nDad moved his chair toward the window, and June pulled hers a little closer to the wall. Mia moved her glass and set the blue bowl in the space beside hers. June filled it, right up to the little blue line inside.\nFor a while there was just the sound of spoons. Then the neighbor told them what else she had found in the box of bowls. It was one of her shoes.\n“Just one?” Leo asked.\n“Just one. So if you see me looking in the box marked ‘Winter Coats,’ you’ll know why.”\nAfter dinner, Dad reached for his bowl. Mia still had both hands around hers. The neighbor was asking June about the old kitchen, and June had only just started to tell her about the apple.\n“Can we leave the table up a little longer?” Mia asked.\nDad put his bowl back down. “Sure,” he said. “I want to hear this part.”"
+    }
+   ],
+   "new_words": [
+    {
+     "word": "drill",
+     "def": "A tool that turns very fast to make holes or put in screws."
+    },
+    {
+     "word": "screw",
+     "def": "A small metal piece that you turn into wood or a wall to hold things together."
+    },
+    {
+     "word": "ladle",
+     "def": "A large, deep spoon used to put soup into bowls."
+    },
+    {
+     "word": "neighbor",
+     "def": "A person who lives near you."
+    },
+    {
+     "word": "lent",
+     "def": "Let someone use something for a while and give it back later."
+    },
+    {
+     "word": "stool",
+     "def": "A seat with no back that is often low."
+    }
+   ],
+   "read_aloud": "Leo came back with the little stool he used to reach the sink. He set it beside Mia’s chair and sat on it himself. His chin was just above the table.\n“You take my chair,” he told the neighbor. “I can see my soup from here.”",
+   "questions": [
+    {
+     "q": "Why does Mia ask Leo to open the fridge all the way?",
+     "choices": [
+      "To get the milk",
+      "To see if the door hits the wood",
+      "To find the soup",
+      "To help Dad find his tools"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How do Mia and Leo help Dad put up the table?",
+     "choices": [
+      "Mia holds the wood and Leo passes screws.",
+      "Mia opens the legs and Leo moves chairs.",
+      "Mia draws a window and Leo holds a bowl.",
+      "Mia brings soup and Leo sets the table."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the neighbor knock on the door?",
+     "choices": [
+      "She wants to borrow a chair.",
+      "She is looking for her shoes.",
+      "She wants to see the table.",
+      "She is bringing back June’s bowl."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who sits on the little stool at dinner?",
+     "choices": [
+      "Mia",
+      "June",
+      "Leo",
+      "The neighbor"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mia ask Dad to do after dinner?",
+     "choices": [
+      "Tell the story about the apple",
+      "Leave the table up longer",
+      "Bring her another bowl",
+      "Move the table to the window"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Check the fridge door",
+    "Hold the wood",
+    "Try the new table",
+    "Invite the neighbor",
+    "Fetch the little stool",
+    "Leave the table up"
+   ],
+   "dictation": [
+    "The old piece of wood lay on the little table.",
+    "Mia moved her glass and set the blue bowl in the space beside hers.",
+    "In the evening, Mia put four bowls on the table."
+   ]
+  }
+ ]
+}

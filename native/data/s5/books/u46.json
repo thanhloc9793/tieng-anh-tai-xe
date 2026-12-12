@@ -1,0 +1,640 @@
+{
+ "unit": 46,
+ "title": "A Seat in the Shade",
+ "kind": "Short story",
+ "names": [
+  "Linh",
+  "Mai"
+ ],
+ "keys": [
+  "Lunch in the shade",
+  "Money trouble shared",
+  "The Saturday delivery",
+  "Father's eye appointment",
+  "Mai speaks up",
+  "Linh's apology",
+  "Two Monday deliveries",
+  "Lunch together again"
+ ],
+ "journal": [
+  "Why do you think Mai tells Linh about her rent? Use one moment from Chapter 1 to explain.",
+  "Write about a time someone offered you a job or asked a favor while you were driving for work in your city. What did you have to check before you could answer?",
+  "What does Mai want Linh to hear in Chapter 3? Write what you think Mai says after she puts down her spoon.",
+  "Write about a time you asked for a different work time or a different delivery in your city. What did you say, and what happened?"
+ ],
+ "opinion": [
+  "Do you think sharing lunch can help two busy adults become close friends? Why?",
+  "Do you think Mai should tell the shop owner how she feels when he offers to pay her early? Why?",
+  "Do you think Linh should have gone looking for Mai when she missed lunch? Why?",
+  "Do you think Mai made a good choice when she called the shop owner herself? Why?"
+ ],
+ "summary_prompt": "Summarize the whole story in your own words, from the lunches Linh and Mai share to what brings them back to the same table.",
+ "model_summary": "Linh and Mai drive around the city for work and often eat lunch together. One rainy day, Mai tells Linh that she is short on rent after paying to fix her scooter. Linh wants to help, so she tells a shop owner that Mai can deliver some boxes on Saturday. She also tells him about the rent. Mai has promised to take her father to an eye appointment, and she is hurt that Linh shared her private trouble. When Mai misses lunch, Linh finds her and listens to what she has to say. Later, Linh says she is sorry. Mai calls the shop owner herself and asks for work during the week. He gives her two deliveries on Monday. Mai spends Saturday morning with her father. After her deliveries on Monday, she sits down with Linh and tells her about her father's new glasses.",
+ "chapters": [
+  {
+   "id": "s5-u46-c1",
+   "n": 1,
+   "title": "The Seat by the Wall",
+   "pages": [
+    {
+     "text": "At noon, the seat by the wall was the best seat at the lunch stand. You could sit in the shade and put your feet up on a low step. From the other seat, you could watch the street, but the sun was right in your eyes.\nLinh got there first on Tuesday. She set her bag on the seat by the wall and sat down across from it. The woman at the stand brought her a glass of cold water.\n\"Is Mai coming?\" she asked.\n\"She said she was five minutes away.\"\n\"When did she say that?\"\nLinh looked at her phone. \"Twenty minutes ago.\"\nThe woman laughed and brought a second glass anyway. She knew how things went on the road. Linh and Mai spent their days taking food and boxes all over the city. Sometimes a trip took five minutes. Sometimes you sat through three green lights without moving. And sometimes you got all the way to a door and heard, from the other side, \"Oh, I gave you my old address.\"\nMai pulled up ten minutes later. Before she took off her hat, she put one hand on the wall and stood there with her eyes closed."
+    },
+    {
+     "text": "\"Don't tell me,\" Linh said. \"You went to the wrong address.\"\n\"I went to the right address. That was the nice part. The man with the money was at the wrong address.\"\nLinh took her bag off the seat. Mai sat down and drank nearly all her water in one go.\n\"Why didn't you take this seat?\" Mai asked. \"Your face is red.\"\n\"You saved it for me yesterday.\"\n\"Yesterday you had hot soup in your bag and hot soup in your shoe. You needed it.\"\n\"Today you need it. Look at you.\"\nMai filled both glasses from the bottle on the table. That was how it worked with the seat. Whoever got there first put a bag or a hat on it. They'd been doing it since the day Mai found Linh trying to eat lunch with one hand while she held a piece of paper over her head with the other.\nThe woman brought them rice and fried fish. Mai broke a piece of fish in two to let it cool. Across the street, a man stood outside a shop and pulled shirts off a line. He took three at a time until he had a pile under his chin."
+    },
+    {
+     "text": "\"He knows something we don't,\" said Mai.\nA drop of water hit the table between their plates. Linh picked up both glasses while Mai pulled the table back under the awning. A moment later, the rain came down so hard that Linh couldn't see the far side of the street.\nMai looked at her phone. \"I've got a box to pick up at one.\"\n\"Tell them you're still eating.\"\n\"That's your answer to everything.\"\n\"It works at lunch.\"\nMai called the shop. The woman there told her to wait until the rain slowed. She had just washed the floor and didn't want Mai walking in with wet shoes. Mai put her phone down and reached for her fish. By then it was cool enough to eat.\n\"Speaking of wet shoes,\" Linh said, \"did I ever tell you about the day I lost one?\"\nMai turned her chair so she could see Linh better. \"You told me you lost a shoe. You never told me how.\"\n\"I was taking two bowls of soup to a woman on the third floor. I got off my scooter and stepped into water up to my knees. When I pulled my foot out, the shoe stayed down there.\""
+    },
+    {
+     "text": "\"So you put the soup down and got it back.\"\n\"Where was I going to put two bowls of soup? On the water?\"\nMai laughed. \"What did you do?\"\n\"I went up the stairs with one shoe. The woman opened the door and looked down. I thought she was going to ask what happened. She said, 'Did you bring two spoons?'\"\n\"Did you?\"\n\"Of course I did. And when I came back down, my shoe was gone. I looked all the way to the corner.\"\nMai looked out at the water running along the curb. \"For all you know, that shoe is still going.\"\n\"Your turn,\" Linh said. \"Worst day on the road.\"\nMai thought for a while. \"There was a man who asked me to take a cake to his sister. He said she lived just past the bridge. I asked him which bridge. He said, 'The one by the big tree.'\"\n\"Oh, good. There's only one big tree in the whole city.\"\n\"Right. So I called his sister. She told me how to get there, and I was doing fine until I took a turn too fast. I heard the box slide. I pulled over and looked inside. The whole top of the cake was stuck to the lid.\""
+    },
+    {
+     "text": "\"What did she say when she saw it?\"\n\"She asked me to come in. I thought she was going to call her brother and tell him what I'd done. She went to the kitchen and came back with two forks. We ate the top right off the lid.\"\nLinh smiled. \"How is that your worst day?\"\n\"I had another cake in the bag. I still had to make the next delivery.\"\nThe rain had been hitting the awning so hard that they'd had to lean close to hear each other. Now Linh could hear the woman at the stand washing dishes. On the far side of the street, the man with the shirts opened his shop door and looked up at the sky.\nMai picked up her keys. Then she put them down again.\n\"You know how my scooter was making that awful sound last week?\"\n\"I heard you coming from half a block away.\"\n\"Well, it's quiet now.\" Mai ran one finger around the bottom of her glass. \"The repair cost more than I thought it would. I paid for it this morning. Now I'm short on rent.\""
+    },
+    {
+     "text": "Linh put her spoon down. \"When is it due?\"\n\"Friday. I counted what I had last night. Then I counted it again this morning, as if there might be more of it after I'd slept.\"\nLinh knew that trick. She'd done it with a bill on the table and her feet still in her work shoes.\nA bus went by, sending water across the road. Mai watched it go.\n\"I almost told you when I got here,\" she said. \"Then I sat down and thought I'd like to eat my fish first.\"\n\"I'm glad you told me,\" Linh said.\nMai nodded. For a while they sat without talking. Linh poured a little more water into Mai's glass. A drop fell from the edge of the awning and landed right where their table had been.\nMai's phone rang. It was the woman from the shop. The box was ready, and there was a dry place to park around the back. Mai said she'd be there in ten minutes. She put her phone away and stood up. Then she bent down to pick up Linh's bag from the step, where the water was starting to reach it.\n\"Here,\" she said, handing it over. She took a step toward her scooter, stopped, and pointed back at Linh's plate. There was one piece of fried fish left.\n\"Are you saving that for me, too?\""
+    }
+   ],
+   "new_words": [
+    {
+     "word": "shade",
+     "def": "A place where something keeps the sun off you."
+    },
+    {
+     "word": "scooter",
+     "def": "A small bike with a motor and a place to rest your feet."
+    },
+    {
+     "word": "awning",
+     "def": "A cover that sticks out over a door or window to keep off sun and rain."
+    },
+    {
+     "word": "curb",
+     "def": "The raised edge between the street and the place where people walk."
+    },
+    {
+     "word": "lid",
+     "def": "The top you put on a box or pot to close it."
+    },
+    {
+     "word": "delivery",
+     "def": "A trip to bring something to a person or place."
+    },
+    {
+     "word": "repair",
+     "def": "Work done to fix something."
+    },
+    {
+     "word": "rent",
+     "def": "Money you pay to live in a place owned by someone else."
+    }
+   ],
+   "read_aloud": "At noon, the seat by the wall was the best seat at the lunch stand. You could sit in the shade and put your feet up on a low step. From the other seat, you could watch the street, but the sun was right in your eyes.",
+   "questions": [
+    {
+     "q": "How did Linh save the seat for Mai?",
+     "choices": [
+      "She moved the table.",
+      "She put her bag on it.",
+      "She asked for another chair.",
+      "She put a glass on it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did the friends stay at the lunch stand after they started eating?",
+     "choices": [
+      "They were waiting for soup.",
+      "Mai had lost her keys.",
+      "Linh had a box to open.",
+      "It was raining hard."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did the woman on the third floor ask Linh about?",
+     "choices": [
+      "The two spoons",
+      "Her missing shoe",
+      "The wet stairs",
+      "The price of lunch"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was Mai short on rent?",
+     "choices": [
+      "She lost her money.",
+      "She paid for lunch.",
+      "Fixing her scooter cost more than she thought.",
+      "She paid for a cake."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai point to before she left?",
+     "choices": [
+      "The seat by the wall",
+      "The last piece of fish",
+      "The water by the step",
+      "Linh's glass"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh saves Mai's seat",
+    "Heavy rain at lunch",
+    "Linh loses a shoe",
+    "Mai tells her cake story",
+    "Mai is short on rent",
+    "The last piece of fish"
+   ],
+   "dictation": [
+    "She set her bag on the seat by the wall and sat down across from it.",
+    "A drop of water hit the table between their plates.",
+    "Mai ran one finger around the bottom of her glass."
+   ]
+  },
+  {
+   "id": "s5-u46-c2",
+   "n": 2,
+   "title": "Saturday Morning",
+   "pages": [
+    {
+     "text": "On Friday morning, Linh carried a box into a shop that sold cups and bowls. The owner was on his hands and knees, looking under a table.\n“Did you lose something?” Linh asked.\n“A cup,” he said. “Well, half a cup. I found the other half.”\nLinh put the box on the counter. From where she stood, she could see a white piece by his left foot.\n“Don't move,” she said. “Look down.”\nHe picked it up. “Good. Now I can stop telling people to watch where they walk.”\nWhile he washed his hands, Linh looked out at the street. Mai usually came this way in the morning. If she went by now, Linh could tell her to hurry at lunch. The woman at the stand had said she was making fried fish again, and it went fast on Fridays.\nThe owner came back and put his hand on a stack of boxes by the door. “Are you working tomorrow morning?”\n“I'm taking my sister's boys to the park,” Linh said. “They've been asking me all week.”\n“Do you know anyone who could take these boxes for me?”"
+    },
+    {
+     "text": "“Mai can do it,” Linh said. “She's here most days. You might know her. She has a red scooter.”\n“The one who helped me get my cart in when it started raining?”\n“That sounds like her. Where are the boxes going?”\n“To a man who sells soup near the bus station. He needs the bowls before ten. I'll pay for each trip if she needs to go twice.”\nLinh looked at the boxes. Mai could probably take two at a time if she put the smaller one on top. It was a short ride, too. Last night Linh had tried to think of a way to help with the rent. Now here was a job she could pass on to Mai before lunch.\n“She could really use the money,” Linh said. “Her scooter repair cost more than she thought it would. Now she doesn't have enough for rent.”\nThe owner pressed down a loose end of tape on the top box. “Tell her to come by. I'll be here all afternoon.”\nOutside, Linh sent Mai a message. “The cup shop has a job for you. Can you stop by today?”"
+    },
+    {
+     "text": "Mai read the message outside her father's place. She had stopped to bring him some rice and found him by the open door, trying to read the date on a bag of bread. He held it away from his face, then brought it close again.\n“Is that a six or an eight?” he asked.\n“That's the price, Dad. The date's on the other side.”\n“That's a good price.” He turned the bag over and gave it to her. “Now tell me if I can still eat it.”\nShe told him he could. Then she took a folded piece of paper off the table. It had the time of his eye appointment and the address of the clinic. He had called twice that week to make sure she could go with him.\n“I'll be here at eight tomorrow,” she said. “You can eat first. We have plenty of time.”\n“Will you come in with me?” her father asked. “I do all right when they ask me to read the big letters. It's when they start asking me questions that I forget what I meant to say.”"
+    },
+    {
+     "text": "“I'll come in,” Mai said. “Tell me what you want to ask, and I'll write it down.”\nBy the time Mai reached the cup shop, the sun was low enough to shine through the front door. She could see the owner at the counter with a glass of water. He moved it out of the light and waved her in.\n“Mai, right? Thanks for coming. The boxes are here.”\nMai looked down. There were three of them. “How heavy are they?”\n“The big one is the lightest. Just cups in that one.” He wrote something on a piece of paper and handed it to her. “Linh told me about your rent. I can pay you today if that helps.”\nMai looked at the address on the paper. She read the first line twice. She knew the street. She had gone down it that morning. For a moment she could only think about how strange it was to hear the word rent in this man's voice.\nHe took a step toward the boxes. “You can pick them up any time after seven tomorrow. He just needs them by ten.”"
+    },
+    {
+     "text": "“Tomorrow morning?” Mai asked.\n“Right. His place opens for lunch at eleven.”\n“I promised to take my father to an eye appointment,” Mai said. “I have to be at his place at eight.”\n“Could you come at seven? I live upstairs. I can open the shop a little early.”\nMai did the math in her head. If the man at the soup place opened his door right away, she might make it to her father's on time. But people often said they would be there and then went out to buy eggs or take a child to school. Her father would be at the door with his shoes on by seven thirty. He would keep getting up to look for her every time he heard a scooter.\n“Seven won't work for me,” she said.\nThe owner picked up his glass. “I thought when Linh said you could do it, she'd already talked to you.”\nMai ran her finger along the edge of the paper. “What else did she tell you?”\n“Just about the scooter and the rent,” he said. He set the glass back down. “Did I say something I shouldn't have?”"
+    },
+    {
+     "text": "“I only told Linh,” Mai said.\nFrom the street came the sound of someone calling for a child to come home. The owner looked out the door, then back at Mai.\n“I understand,” he said. He put both hands flat on the counter. “You can leave the paper here if you like.”\nMai had already folded it in half. She looked at it for a moment, then put it in her pocket.\n“I'll keep it for now,” she said. She wanted to get outside.\nShe sat on her scooter with both feet on the ground. She tried to remember who had been at the lunch stand when she told Linh. The rain had been coming down so hard that even the woman standing over the fish couldn't have heard her. Mai had waited until Linh put down her spoon. Then she had said the whole thing in a low voice, with her eyes on her plate.\nShe had been glad she'd told Linh. All the way home that day, she'd felt a little better. She'd even laughed in the street when she thought about asking for that last piece of fish."
+    },
+    {
+     "text": "That evening, Mai put the shop owner's paper on her kitchen table. A little later Linh sent another message.\n“Did you get to the shop?”\nMai typed, “Yes.” She started to add that she had to take her father to the clinic. She could already hear Linh saying it was fine, they could find another morning. Mai set the phone down before she sent anything.\nShe warmed the rice she had kept for herself. While she ate, she thought of calling Linh. They often talked this time of day. Sometimes Linh would tell her about a dog that had followed her for two whole streets, or Mai would ask if Linh had found a good place to buy eggs. A call could go on until one of them had to get up and wash the dishes.\nWhen Mai picked up the phone again, she wrote, “Yes, I went. Can we talk tomorrow?”\nLinh wrote back, “Sure. We can talk at lunch.”\nMai read the message while she stood at the sink. She thought of the seat by the wall and how, most days, seeing Linh there made her take the last few steps a little faster."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "counter",
+     "def": "A high table in a shop where people pay or get things."
+    },
+    {
+     "word": "stack",
+     "def": "A group of things with each one on top of another."
+    },
+    {
+     "word": "cart",
+     "def": "A small thing with wheels that you push to carry things."
+    },
+    {
+     "word": "tape",
+     "def": "A long, thin piece that sticks to things and holds them together."
+    },
+    {
+     "word": "folded",
+     "def": "Bent over so one part lay against another."
+    },
+    {
+     "word": "appointment",
+     "def": "A time you set to meet someone, such as a doctor."
+    },
+    {
+     "word": "address",
+     "def": "The words and numbers that tell you where a place is."
+    },
+    {
+     "word": "clinic",
+     "def": "A place where you go to see a doctor or get care."
+    }
+   ],
+   "read_aloud": "“Will you come in with me?” her father asked. “I do all right when they ask me to read the big letters. It's when they start asking me questions that I forget what I meant to say.”\n“I'll come in,” Mai said. “Tell me what you want to ask, and I'll write it down.”",
+   "questions": [
+    {
+     "q": "Who did Linh say could take the boxes?",
+     "choices": [
+      "Her sister",
+      "Mai",
+      "Her father",
+      "The soup seller"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the owner offer to do for Mai?",
+     "choices": [
+      "Give her some bowls",
+      "Take her father to the clinic",
+      "Fix her scooter",
+      "Pay her that day"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where had Mai promised to go with her father?",
+     "choices": [
+      "To the eye clinic",
+      "To the lunch stand",
+      "To the bus station",
+      "To the park"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What hurt Mai most at the shop?",
+     "choices": [
+      "The boxes were heavy",
+      "The shop was closing",
+      "The owner knew about her rent",
+      "The ride was long"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When did Linh say they could talk?",
+     "choices": [
+      "That evening",
+      "At lunch the next day",
+      "Before seven",
+      "After the appointment"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Boxes for Saturday",
+    "Linh tells the owner",
+    "Mai's promise to Dad",
+    "An offer to pay early",
+    "Mai hears about rent",
+    "A talk at lunch"
+   ],
+   "dictation": [
+    "She sat on her scooter with both feet on the ground.",
+    "She started to add that she had to take her father to the clinic.",
+    "He would keep getting up to look for her every time he heard a scooter."
+   ]
+  },
+  {
+   "id": "s5-u46-c3",
+   "n": 3,
+   "title": "Two Empty Seats",
+   "pages": [
+    {
+     "text": "The next day, Linh got to the lunch stand just before noon. Both seats by the wall were free. She put her helmet on Mai's seat and went to order.\n“Two plates?” the woman at the stand asked.\n“Yes, please. Fish on both.”\nLinh had almost ordered eggs. Then she saw that there were only two pieces of fish left, and she knew which one Mai would want. Mai always took the tail. She said the best part was the thin bit at the end that made a sound when you bit it.\nThe woman brought the plates and put a small dish between them. Linh moved it to Mai's side. Mai liked to put a little of the hot sauce on her rice and then spend half of lunch saying she'd put on too much.\nA scooter pulled up, and Linh turned. A man got off with a box under his arm. Linh looked down the road again. At this time of day, even a short ride could take twenty minutes.\nLinh sent Mai a message. “Got your seat. And the tail.”"
+    },
+    {
+     "text": "She ate a bite of rice while she waited. A little later, two women came up to the table. One had a bag of oranges in each hand.\n“Is anyone sitting here?” she asked.\n“My friend's coming,” Linh said.\nThe woman set the bags down and moved them to her other hand. “Come on,” she said to her friend. “There's a place across the street.”\nLinh checked her phone again. Yesterday, after Mai went to the shop, Linh had asked how it went. Mai had sent back just one word. “Later.”\nAt the time, Linh had been at the end of a long line of scooters. She'd put her phone in her pocket and thought she'd hear the rest over lunch.\nBy the time the woman came back to fill Linh's glass, the fish on both plates had gone cold. Linh took another bite anyway. She looked at Mai's plate and tried to think of the last time she'd eaten a whole lunch here by herself.\nA message came as Linh was getting up to pay.\n“I'm behind the rice shop. Come by if you have time.”"
+    },
+    {
+     "text": "The rice shop was on the next street. Linh put Mai's lunch in a box and took both helmets off the table before she remembered she'd brought only one. The other was hanging from the chair beside hers. A man at the next table reached for it.\n“Sorry,” Linh said, handing it to him. Then she told the woman at the stand that the seats were free.\nShe left her scooter where it was and walked. She passed the front of the rice shop and went down the narrow alley beside it. She had made a delivery here once, when a truck was blocking the front door. There was a low wall out back where the shop workers sometimes sat to eat.\nMai was there with a bowl on her knees. She was using the back of her spoon to push a bit of egg to one side.\n“Were you here the whole time?” Linh asked.\n“Since twelve,” Mai said.\nLinh held up the box. “I got you fish.”\nMai looked down at her bowl. “I already bought lunch.”\n“Right.” Linh set the box on the wall between them. From where she stood, she could see the back door of the shop and a row of wet shoes beside it."
+    },
+    {
+     "text": "“About Saturday,” Mai said. “I told the man I'd get back to him. My dad has his eye appointment that morning. He's been asking me all week what time I'll come get him.”\n“How long will you be there?” Linh asked.\n“I don't know. Last time we waited an hour just to get in.”\n“I can ask the shop owner to change the delivery time,” Linh said. “He might even be glad to have someone come later. I could stop there on my way back.”\nMai set down her spoon. “I'd like to finish what I came here to say.”\nLinh had already put a hand in her pocket for her phone. She took her hand out, picked up the box, and sat down next to Mai.\nFor a moment, they watched water run from a pipe into the gutter. A leaf was stuck across the opening. The water went around both sides of it.\n“He had the address ready when I got there,” Mai said. “I thought, good, I can see how far it is. Then he said you told him about my rent. He said he could pay me right there.”"
+    },
+    {
+     "text": "Linh looked down at the box in her lap.\n“He was trying to be kind,” Mai went on. “He even spoke a little more softly. But there was a woman waiting to pay behind me. I remember she had a receipt in her hand. I don't know if she heard him. I do know I wanted to get out of that shop.”\nMai picked up her spoon, then set it down again.\n“I only told you how short I was because you asked why I'd gone so quiet in the rain. I was glad you asked, actually. I'd been thinking about that money all day, and it felt good to tell somebody.”\n“Remember how hard it was raining?” Mai asked. “You had to move your chair because the water was hitting your foot.”\n“Both feet by the end,” Linh said.\nMai almost smiled. “When I rode home, I was still short on rent. But I felt better than I had when I got there.” She rubbed a drop of water off the side of her bowl. “Then yesterday that man said it out loud, and I had to stand there and decide what face to make. I hadn't even told my sister yet.”"
+    },
+    {
+     "text": "Linh could remember what she'd said in the shop. She'd said, “Oh, call Mai. That money would really help her this week.” The man had asked why, and she'd told him. It had taken less time than it took to put a box on the back of her scooter.\n“I wanted you to get the work,” Linh said.\n“I know.” Mai looked at her. “You could have told me there was work. I would have been glad to hear about it.”\nSomeone opened the shop door behind them. A young man came out with a bucket and poured gray water down the gutter. The leaf came loose and went past Linh's shoe. The man took the bucket back inside and shut the door.\nMai pulled her feet back under the wall. “I went by the lunch stand before you got there. I nearly sat down in our place.”\n“What made you leave?”\n“The woman saw me and said she'd get two glasses. I suddenly thought I'd sit there and say nothing. We'd eat, and you'd ask about Saturday, and I'd say it was fine.” Mai looked down the alley toward the street. “I've done that before with people. Then a week goes by and I still know exactly what I wanted to say.”"
+    },
+    {
+     "text": "Linh turned the lunch box so the wet corner was away from her leg. “I'm glad you sent me the message.”\n“I wrote it twice,” Mai said. “The first time I just wrote that I'd eaten already.”\nLinh waited. She wanted to hear if there was more.\n“I kept thinking about when I'd see him again,” Mai said. “I go into that shop for work. I want to be able to walk in and ask if he's got a box that needs taking across town. Yesterday I felt like I had to tell him how I was going to get by.”\nLinh nodded. Out on the street someone called for a driver, and a scooter started up.\n“Did you eat your fish?” Mai asked.\n“Some of it. Mine had a lot of bones.”\n“That's because you keep ordering the wrong end.”\nMai put her bowl down on the wall. Linh opened the box, and Mai broke off a piece of the tail with her fingers. It didn't make much of a sound when she bit it. She chewed for a while, then held the box out to Linh, who took a piece too.\n“When he asked why I needed the money,” Mai said, “I wish you'd just said he could call me.”\nLinh set the box down so she could look at her. Mai still had a little more to say."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "helmet",
+     "def": "A hard hat that keeps your head safe."
+    },
+    {
+     "word": "alley",
+     "def": "A small, narrow street between or behind buildings."
+    },
+    {
+     "word": "pipe",
+     "def": "A long, round thing that water can go through."
+    },
+    {
+     "word": "gutter",
+     "def": "A low part along the side of a road where water runs."
+    },
+    {
+     "word": "receipt",
+     "def": "A piece of paper that shows what you paid for."
+    }
+   ],
+   "read_aloud": "“Remember how hard it was raining?” Mai asked. “You had to move your chair because the water was hitting your foot.”\n“Both feet by the end,” Linh said.\nMai almost smiled. “When I rode home, I was still short on rent. But I felt better than I had when I got there.”",
+   "questions": [
+    {
+     "q": "What did Linh put on Mai's seat to save it?",
+     "choices": [
+      "A bag of oranges",
+      "Her helmet",
+      "A glass of water",
+      "A box of fish"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Linh find Mai eating lunch?",
+     "choices": [
+      "Across the street",
+      "Inside the rice shop",
+      "At the lunch stand",
+      "On a low wall"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why was Mai busy on Saturday morning?",
+     "choices": [
+      "Her father had an eye appointment.",
+      "She had to get her scooter fixed.",
+      "She had promised to work.",
+      "Her sister was coming to visit."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What made Mai want to leave the shop the day before?",
+     "choices": [
+      "The shop was about to close.",
+      "She had lost the address.",
+      "The owner spoke about her rent.",
+      "The boxes were too heavy."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai wish Linh had said when the owner asked about the money?",
+     "choices": [
+      "He could call Mai.",
+      "He could pay Mai later.",
+      "Mai was free on Saturday.",
+      "Mai needed a bigger job."
+     ],
+     "answer": 0
+    }
+   ],
+   "retell_keys": [
+    "Linh saves Mai's seat",
+    "Both plates grow cold",
+    "Mai eats behind the shop",
+    "Linh offers another time",
+    "Mai talks about the shop",
+    "Linh stays and listens"
+   ],
+   "dictation": [
+    "A man got off with a box under his arm.",
+    "She left her scooter where it was and walked.",
+    "Linh turned the lunch box so the wet corner was away from her leg."
+   ]
+  },
+  {
+   "id": "s5-u46-c4",
+   "n": 4,
+   "title": "Mai Makes the Call",
+   "pages": [
+    {
+     "text": "Mai picked up her spoon again. There was still a little rice in the bottom of her bowl. A drop of water fell from the roof and hit the wall between her and Linh.\n\"I knew you wanted to help,\" Mai said. \"I kept thinking that all the way home. And then I'd hear him say the word rent again. He said it so easily. I couldn't even look at him.\"\nLinh looked down at her hands. She had been ready to tell Mai how she'd only said it to one person, and only because there was a job. Now she pictured Mai standing in that shop with the address in her hand and the owner looking at her, waiting for an answer.\n\"I should have asked you about the job, and I should have kept your rent to myself. I'm sorry.\"\nMai took a bite. Linh let her eat. Out on the street, someone called to a man to move his scooter.\n\"I can call him,\" Linh said after a while. \"I can tell him I had no right to say that.\""
+    },
+    {
+     "text": "Mai took a drink of water. \"I want to talk to him myself. But if you see him first, don't tell him I'm calling, all right?\"\n\"All right.\"\n\"And don't ask him to move the job. Dad and I might go for soup after his appointment. He always says he wants to go right home, and then we pass the soup place and he says, 'Well, we're here now.'\"\nLinh smiled. \"Does he make you sit right by the door?\"\n\"Every time. Then he tells me to move my chair because I'm in the way.\"\nMai scraped the last bit of rice out of her bowl. Linh almost asked when she was going to call. Her own phone was right there in her pocket, and she could have brought up the shop number in a few seconds. She left it where it was.\nA woman came out of the back door of the shop with a bag of trash. Linh stood to let her pass. One of Mai's feet had gone to sleep, and when Mai got down from the wall, she had to put a hand on Linh's arm."
+    },
+    {
+     "text": "\"Give me a second,\" Mai said.\nLinh stood still. Mai put her foot down flat and waited until she could feel her toes again.\n\"Did you eat?\" Mai asked.\n\"I had a few bites. I left my plate at the stand.\"\n\"You should go back. She'll give it away if you wait much longer.\"\n\"She might have to pay someone to eat it by now.\"\nMai laughed and took her empty bowl inside. When she came out, Linh was by the road, putting on her helmet. Mai raised a hand. Linh raised hers back, then waited for a bus to pass before she pulled into the street. Mai watched until the bus and Linh were both gone.\nMai had a box to take to a bakery before two. When she got there, the baker was standing on a chair, trying to get a bag down from a high shelf. The chair wobbled as he reached up. Mai put the box on the floor and held the back of the chair until he got down.\n\"You could keep that bag on a lower shelf,\" she said."
+    },
+    {
+     "text": "\"Then I'd have to bend down.\"\n\"That would be hard on the chair.\"\nHe looked at the chair and laughed. He signed for the box and brought Mai a glass of water. She took it outside and sat on the step. The paper with the Saturday address was still in her pocket. At the bottom, the shop owner had written his number. She put the glass down and entered the number on her phone. The screen was cracked across the middle. She checked the number twice before she pressed the call button.\nThe shop owner picked up on the third ring. Mai could hear paper moving and someone counting in the room with him.\n\"It's Mai,\" she said. \"I stopped by yesterday about the boxes.\"\n\"Oh, good. Will eight work for you?\"\nMai took a breath. \"I can't do Saturday. I've already got plans that morning. And I wanted to ask you something. If we talk about a job, can we just talk about the job? Yesterday you asked me about something that was private.\"\nThe paper stopped moving. For a moment Mai thought the call had dropped. She moved the phone away from her ear to look at the screen."
+    },
+    {
+     "text": "\"Yes,\" he said. \"I shouldn't have brought that up. I'm sorry, Mai.\"\nShe put the phone back to her ear. A woman with a little boy stopped at the bakery window. The boy stood on his toes to see the cakes.\n\"Do you have any deliveries during the week?\" Mai asked.\n\"I've got two short runs on Monday,\" the shop owner said. \"One box goes to a shoe shop on River Street. The other goes to a woman on Park Road. You can pick them both up at nine.\"\nMai opened the map on her phone and put the call on speaker. The baker came to the door, saw that she was busy, and took the empty glass from the step.\n\"What number on River Street?\" she asked.\n\"Sixty-eight.\"\nShe found it on the map. The front of the shop faced the river, but there was a courtyard behind it where she could leave her scooter. She'd been there once to get a heel fixed. The man had asked her to take off both shoes, and she'd had to stand on the cold floor in her bare feet while he checked that the heels were the same height."
+    },
+    {
+     "text": "\"And the one on Park Road?\" she asked. \"Is that near the school?\"\n\"Across from it,\" he said. \"Number twelve, above the fruit shop. She needs it before eleven. I can give you the rest of the morning for the shoe shop.\"\nMai found the fruit shop on the map. She knew a shortcut from there to the river, but there was road work at one end of it. She looked at the next street over. It would take a few minutes more. She could do Park Road first and still get to the shoe shop before lunch.\n\"How much for the two?\" she asked.\nHe told her. Mai looked at the map again. She would have time for another job in the afternoon if one came up.\n\"Yes, I can do both,\" she said. \"I'll be at your shop at nine on Monday.\"\nA moment after she hung up, her phone buzzed. The owner had sent both addresses and the amount he would pay. Mai saved the message. Then she turned over the paper in her lap and wrote Monday on the back."
+    },
+    {
+     "text": "Mai was getting ready to leave when she saw a message from Linh. It was a picture of a plate with one piece of fried fish on it. Under it, Linh had written, \"I went back. She told me to take my plate and get out of her way.\"\nMai smiled. \"Did you eat the fish?\"\n\"Of course I ate the fish.\"\nMai put her phone in her pocket and picked up her helmet. Then she set it back down and took the phone out again. She wanted to tell Linh about the call. She could tell her just the part she wanted to share.\n\"He's got two jobs for me Monday,\" she wrote. \"I'm taking them.\"\nA minute passed before Linh wrote back. \"I'm glad. See you at lunch if you make it?\"\n\"If I make it,\" Mai wrote.\nShe pulled her helmet on. Inside the bakery, the little boy from the window was carrying a bag with both hands. His mother held the door for him, and Mai moved her scooter back to give them room."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "bakery",
+     "def": "A shop that makes or sells bread and cakes."
+    },
+    {
+     "word": "wobbled",
+     "def": "Moved from side to side as if it might fall."
+    },
+    {
+     "word": "cracked",
+     "def": "Had a thin line where it had started to break."
+    },
+    {
+     "word": "courtyard",
+     "def": "An open space with buildings or walls around it."
+    },
+    {
+     "word": "shortcut",
+     "def": "A way to get somewhere faster."
+    },
+    {
+     "word": "buzzed",
+     "def": "Made a low sound like a bee."
+    }
+   ],
+   "read_aloud": "Mai took a breath. \"I can't do Saturday. I've already got plans that morning. And I wanted to ask you something. If we talk about a job, can we just talk about the job? Yesterday you asked me about something that was private.\"\nThe paper stopped moving.",
+   "questions": [
+    {
+     "q": "What does Linh offer to do after she says she's sorry?",
+     "choices": [
+      "Bring Mai some soup",
+      "Call the shop owner",
+      "Pay Mai's rent",
+      "Take Mai's father to his appointment"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Mai turn down the Saturday job?",
+     "choices": [
+      "The boxes are too heavy",
+      "The shop is too far away",
+      "She wants more money",
+      "She already has plans"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Mai ask the shop owner to talk about when they speak?",
+     "choices": [
+      "The job",
+      "Her father",
+      "Her rent",
+      "Linh's lunch"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mai check before she takes the Monday jobs?",
+     "choices": [
+      "The size of the boxes",
+      "The weather",
+      "The two addresses",
+      "The baker's phone number"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Mai choose to tell Linh about the call?",
+     "choices": [
+      "The owner brought up her rent again",
+      "She took two Monday jobs",
+      "She can work on Saturday",
+      "She needs help finding the shoe shop"
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Linh says she's sorry",
+    "Mai makes the call",
+    "Saturday is already planned",
+    "Two Monday jobs",
+    "Mai checks both addresses",
+    "Mai shares her news"
+   ],
+   "dictation": [
+    "She checked the number twice before she pressed the call button.",
+    "The boy stood on his toes to see the cakes.",
+    "She could tell her just the part she wanted to share."
+   ]
+  },
+  {
+   "id": "s5-u46-c5",
+   "n": 5,
+   "title": "Room for Two",
+   "pages": [
+    {
+     "text": "On Saturday morning, Mai found her father at the front door with his shoes on and his old glasses in his shirt pocket. She looked at the clock above him.\n\"We have half an hour, Dad.\"\n\"I know,\" he said. \"I've been ready for forty minutes.\"\nShe took his glasses out of his pocket and gave them to him. He put them on, looked up at the clock, and took them off again.\n\"Still blurry?\" she asked.\n\"Only the numbers. The rest of the clock looks fine.\"\nMai laughed and got her keys. She had told the shop owner she couldn't take the Saturday job. The two Monday deliveries were still on her phone, each with a little note about where to stop. She put the phone away. They had time to take the road by the river, where her father liked to look at the small boats.\nAt the end of their street, he called from behind her, \"Go slow. I want to see who's out this early.\"\nAt the clinic, Mai's father sat in a big chair and read letters from the far wall. He got through the first two lines. On the third, he squinted and leaned forward."
+    },
+    {
+     "text": "\"Is that an E?\" he asked.\nThe woman beside the chair said, \"What do you think?\"\n\"I think you put it too far away.\"\nThe woman laughed. She set a pair of glasses on his nose and asked him to try again. This time he read the whole line, then the one below it. He sat back and looked at Mai.\n\"That's a new shirt,\" he said.\n\"I've had it since last summer.\"\n\"Well, I can see the little flowers now.\"\nIn the front room, the woman brought out a box of glasses. Mai's father asked if he could try on as many as he liked. Mai looked at the clock, then at his face. She had seen that same look when he went to buy a new rice pot and came home three hours later.\n\"Take your time, Dad,\" she said.\nThe first pair had thin brown frames. Mai's father put them on and turned his head from side to side in front of the mirror. Then he took them off and asked to see the blue pair. He tried a round pair, a square pair, and a pair so wide that Mai could see the ends from behind him. The sixth pair was black. He wore it for a while without saying anything."
+    },
+    {
+     "text": "\"Those?\" Mai asked.\n\"No,\" he said. \"Where are the brown ones?\"\nBy the time they sat down for soup, the morning was almost over. Her father bent over his bowl, and the steam covered his new glasses. He took them off and set them on the table. Mai moved them away from his elbow.\n\"Would you like me to tell you what's in your soup?\" she asked.\nHe took a bite. \"I know what an onion tastes like.\"\nShe gave him the onions from her bowl. He gave her a piece of chicken. They stayed until the woman at the soup stand came to fill their cups a second time.\nOn Monday, the shop owner had both boxes ready when Mai arrived. He showed her which one to take first and gave her the number of the man who would meet her. She read the address back to him. Then she put the bigger box on her scooter and tied it down.\nThe first address was on a street with a line of small shops. Mai found number eighteen between a shop that sold shoes and one that sold lamps. The door was shut. She called the man, who told her he was waiting outside number eighteen with his hand up."
+    },
+    {
+     "text": "Mai looked down the street. All she could see was a woman washing her front step and a dog asleep under a chair.\n\"Can you see a shoe shop?\" Mai asked.\n\"No. I can see a man cutting hair.\"\nIt turned out there were two number eighteens on the same street. One was on the other side of a bridge. Mai asked the man to stay where he was. Then she got back on her scooter and went to find the bridge.\nThe man was still holding up his hand when she found him. He helped her with the box and signed the paper on the back of her seat. By then, Mai had just enough time to get back to the shop and take the second box across town. That door was open, and the woman inside knew her name. Mai was glad to hear it.\nWhen both jobs were done, Mai took the signed papers back to the shop. The owner counted out her pay in front of her.\n\"I'll put the name of the nearest shop next to the address next time,\" he said."
+    },
+    {
+     "text": "\"The man cutting hair would be a good start.\"\nHe wrote it down. Then he asked if he could call her when he had more work during the week.\n\"Yes,\" she said. \"Tell me the day and time, and I'll see if I can do it.\"\nOutside, she put the money in her bag and checked the time. She was late for lunch. She went to the stand anyway.\nA woman in a white shirt was sitting in the seat by the wall. She had set her bag on the ground and was eating fish with her eyes on a book. Mai slowed down at the edge of the stand. Then she heard Linh call her name.\nLinh was at a little table in the sun, with one hand up. There was a bowl in front of her and an empty chair across from her.\n\"Want me to move over?\" Linh asked.\nMai picked up the empty chair and pulled it closer to Linh's. One leg caught on the ground and made a loud sound. The woman by the wall looked up from her book. Mai lifted the chair the rest of the way."
+    },
+    {
+     "text": "\"Did you eat already?\" Linh asked.\n\"I had half an egg before eight. Does that count?\"\nLinh pushed the menu toward her. It was warm from lying in the sun. Mai put a finger on the fish, and the woman at the stand nodded from beside the big pot.\n\"My dad tried on six pairs of glasses,\" Mai said.\n\"Which ones did he get?\"\n\"The first pair. He knew he liked them as soon as he put them on. He told me that on the way home.\"\nLinh rested her spoon on the edge of her bowl. \"Then why did he try on five more?\"\n\"He said he liked having someone bring him things while he sat down.\"\nLinh laughed, and Mai did too. Then Mai told her about the spoon her father had dropped at the soup stand. He had been so pleased he could see it under the next table that he called the woman over to show her where it had gone.\n\"Did he pick it up?\" Linh asked.\n\"Of course. After the woman told him she could see it, too.\""
+    },
+    {
+     "text": "Mai's fish came with rice and a small bowl of soup. She broke off a piece and tasted it. She had been hungry on the bridge, but she had forgotten just how hungry she was.\nLinh had finished eating when her phone rang. She looked at the screen and told Mai she had to pick up a box two streets away in ten minutes. She put the phone down and stayed in her chair.\n\"How did your morning go?\" she asked.\nMai told her about the two doors with the same number. Linh waited while she took a bite of rice, and Mai told her about the man with his hand in the air. When she got to the part about finding him, Linh looked down the street and held up her own hand, high and straight. A man walking past raised his hand back.\n\"Now he thinks you know him,\" Mai said.\n\"I'll have to wave tomorrow, too.\"\nBy then the woman with the book had left, and there were two empty chairs by the wall. Mai could see them from where she sat. She turned back to Linh and slid her plate between them. There was one piece of fried fish left. Linh reached for her spoon, and Mai broke the piece in two."
+    }
+   ],
+   "new_words": [
+    {
+     "word": "blurry",
+     "def": "hard to see clearly"
+    },
+    {
+     "word": "squinted",
+     "def": "closed the eyes a little to see better"
+    },
+    {
+     "word": "frames",
+     "def": "the parts that hold the glass in a pair of glasses"
+    },
+    {
+     "word": "steam",
+     "def": "the white cloud you can see rising from very hot water or food"
+    },
+    {
+     "word": "elbow",
+     "def": "the part in the middle of your arm that bends"
+    }
+   ],
+   "read_aloud": "By the time they sat down for soup, the morning was almost over. Her father bent over his bowl, and the steam covered his new glasses. He took them off and set them on the table. Mai moved them away from his elbow.",
+   "questions": [
+    {
+     "q": "What did Mai and her father do after he got his glasses?",
+     "choices": [
+      "They bought a rice pot.",
+      "They had hot soup.",
+      "They watched boats.",
+      "They went back to the clinic."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which pair of glasses did Mai's father buy?",
+     "choices": [
+      "The wide pair",
+      "The blue pair",
+      "The black pair",
+      "The first pair"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why did Mai's first delivery take longer?",
+     "choices": [
+      "Two doors had the same number.",
+      "Her scooter needed a repair.",
+      "The box was too heavy.",
+      "The man left to get lunch."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where was Linh sitting when Mai reached the lunch stand?",
+     "choices": [
+      "On the low wall",
+      "Beside the big pot",
+      "At a table in the sun",
+      "Next to the woman with the book"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Mai do with the last piece of fish?",
+     "choices": [
+      "She put it in her soup.",
+      "She broke it in two.",
+      "She saved it for her father.",
+      "She ate it on her way out."
+     ],
+     "answer": 1
+    }
+   ],
+   "retell_keys": [
+    "Saturday eye appointment",
+    "Six pairs of glasses",
+    "Soup with Dad",
+    "Two doors numbered eighteen",
+    "Lunch in the sun",
+    "Sharing the last piece"
+   ],
+   "dictation": [
+    "There was one piece of fried fish left.",
+    "Then she got back on her scooter and went to find the bridge.",
+    "Mai found number eighteen between a shop that sold shoes and one that sold lamps."
+   ]
+  }
+ ]
+}

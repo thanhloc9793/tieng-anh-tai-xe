@@ -1,0 +1,76 @@
+{
+ "weeks": [
+  {
+   "week": 1,
+   "lessons": 5,
+   "manifest": "w01/manifest.json",
+   "bytes": 16272468
+  },
+  {
+   "week": 2,
+   "lessons": 5,
+   "manifest": "w02/manifest.json",
+   "bytes": 14350236
+  },
+  {
+   "week": 3,
+   "lessons": 5,
+   "manifest": "w03/manifest.json",
+   "bytes": 15174308
+  },
+  {
+   "week": 4,
+   "lessons": 5,
+   "manifest": "w04/manifest.json",
+   "bytes": 14852438
+  },
+  {
+   "week": 5,
+   "lessons": 5,
+   "manifest": "w05/manifest.json",
+   "bytes": 15379344
+  },
+  {
+   "week": 6,
+   "lessons": 5,
+   "manifest": "w06/manifest.json",
+   "bytes": 16550517
+  },
+  {
+   "week": 7,
+   "lessons": 5,
+   "manifest": "w07/manifest.json",
+   "bytes": 16295978
+  },
+  {
+   "week": 8,
+   "lessons": 5,
+   "manifest": "w08/manifest.json",
+   "bytes": 16945852
+  },
+  {
+   "week": 9,
+   "lessons": 5,
+   "manifest": "w09/manifest.json",
+   "bytes": 16725913
+  },
+  {
+   "week": 10,
+   "lessons": 5,
+   "manifest": "w10/manifest.json",
+   "bytes": 16819682
+  },
+  {
+   "week": 11,
+   "lessons": 5,
+   "manifest": "w11/manifest.json",
+   "bytes": 19725470
+  },
+  {
+   "week": 12,
+   "lessons": 5,
+   "manifest": "w12/manifest.json",
+   "bytes": 20357113
+  }
+ ]
+}
